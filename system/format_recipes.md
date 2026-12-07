@@ -1,7 +1,7 @@
 # Exact ViralHunter format recipes (David, Dec 7: "do exactly what the formats from ViralHunter are providing")
 Production copies the winning format as closely as possible: same length, scene type, shot order, camera style,
-on-screen text placement/style/timing, music type and CTA. Only these change: our own AI characters (never the
-competitor's people), our own wording (never word-for-word), our product link/keyword, and two guardrails:
+on-screen text placement/style/timing, music type and CTA. Only these change (and they ALWAYS change): our own AI characters (never the
+competitor's people), our own wording everywhere: on-screen text, caption and first comment (never word-for-word or near word-for-word from any competitor or from an example David shares — examples show structure only), our product link/keyword, and two guardrails:
   G1. A visible "AI-generated" label on screen + the platform AI label (the winners carry Instagram's "AI content" tag too).
   G2. No AI character claims to personally use or recommend a product ("what we take", "I use") — CTA says
       "for the link" instead. Fictional characters may show ages as on-screen labels ("Me: 54 / Him: 58").
@@ -18,8 +18,7 @@ Source: https://www.instagram.com/p/Df3CnewJ2qJ/  (also 7.6M DgLqXSYS6cw, 2.6M D
   4. 11-16 s: a second shopper (50s, blue shirt, pearl necklace) gets the same stamp press, smiling; then a profile shot.
   5. 16-20 s: cut to a marble vanity: the stamp printed on the back of a hand (product close-up), compact in view.
 - On-screen text: one white sentence-case line with dark shadow at upper third for the whole video, two emojis
-  (e.g. "Every mom with invisible brows needs this for the holidays 🎁😍" -> write our own line each time);
-  last shot adds bottom line "Comment BROWS for the link ⬇️".
+  written fresh for each video (never the competitor's line); the last shot adds a bottom keyword-CTA line with BROWS.
 - Audio: trending/upbeat song, no narration. Caption: ALL-CAPS-ish hook question + emojis, 1-line benefit
   ("fuller-looking brows"), "💬 Comment BROWS for the link!", "Follow for more easy beauty hacks!", hashtags
   #SparseBrows #EyebrowStamp #Over40Beauty #MatureBeauty #EyebrowHacks, "#ad", "AI-generated video."
@@ -35,8 +34,9 @@ Source: https://www.instagram.com/p/DgdQZYxBohP/ (sister post DgbWgr5uFON 75.4x 
   dark jeans) dances/gestures playfully toward camera; woman (50s, cream blouse, wide beige trousers) laughs behind him.
   He ends with a cheeky thumb-point toward her.
 - On-screen text: white bold labels "Me: 54" (over her) and "Him: 58" (over him) from frame 1; text then builds line by
-  line in the middle: a quoted line from her ("You're 57. Act your age!"), his reply ("Nah, I'd rather act how I feel 😂"),
-  "His face says it all 😂", then "Comment ENERGY for the link 👇" (G2: never "what we take").
+  line in the middle: a short quoted line from her teasing him about his age, his playful comeback, a one-line punchline
+  reacting to his expression, then the keyword CTA "for the link" (G2: never "what we take"). Write NEW lines every
+  time; never reuse the competitor's lines.
 - Audio: trending upbeat song, no narration. Caption: relatable 50+ couple story + NAD+ explainer lines (approved facts),
   "#ad", "Comment ENERGY for the link", "Talk to your doctor before starting a supplement", AI label,
   "General education, not medical advice."
