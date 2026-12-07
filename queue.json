@@ -17,7 +17,8 @@
    "youtube": "ok:https://www.youtube.com/watch?v=En0zOEGs9Ns",
    "tiktok": "ok:https://tiktok.com/@mindandsleep.lab/video/7716640082303765774",
    "facebook": "ok:102648042679059_1149203778024557"
-  }
+  },
+  "category": "health"
  },
  {
   "id": "GBL_A01",
@@ -37,7 +38,8 @@
    "youtube": "defer:windsor daily limit",
    "tiktok": "ok:https://tiktok.com/@glowandbrowlab/video/7716640141946768654",
    "facebook": "ok:1448097148395695_122094029793583013"
-  }
+  },
+  "category": "beauty"
  },
  {
   "id": "MSL_B01",
@@ -57,7 +59,8 @@
    "youtube": "pending",
    "tiktok": "pending",
    "facebook": "pending"
-  }
+  },
+  "category": "health"
  },
  {
   "id": "GBL_A02",
@@ -77,7 +80,8 @@
    "youtube": "pending",
    "tiktok": "pending",
    "facebook": "pending"
-  }
+  },
+  "category": "beauty"
  },
  {
   "id": "CEC_C01",
@@ -94,7 +98,8 @@
   "slot": "15:38",
   "platforms": {
    "facebook": "ok:buffer:6b171936505fea916557dff0"
-  }
+  },
+  "category": "health"
  },
  {
   "id": "CEC_E01",
@@ -112,6 +117,13 @@
   "slot": "19:20",
   "platforms": {
    "facebook": "pending"
+  },
+  "category": "health",
+  "format_source": {
+   "account": "strongerwith.sofia",
+   "url": "ViralHunter magnesium search, Dec 7",
+   "outlier": "3.6x",
+   "age": "1w"
   }
  }
 ]
