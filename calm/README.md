@@ -42,6 +42,9 @@ Never: treats/cures/fixes insomnia or anxiety, doses, prices, before/after claim
 ## Competitors
 - ViralHunter bucket "Calm Evening Club" (15 accounts, added Dec 7): livshealthfinds, strongerwith.sofia, adoseofwellness_, agelesswithclara, dana.secondlife, life.withmarci, susan.radcliffe.health, susan.themenoreset, robynparker_health_journey, miajoneswellness, oliviabennett.help, jennifer.smith.wellness, cellular.wellness.elena, margaretwellness, agingwithana. Apply the 3x rule to this bucket (see system/course_alignment.md).
 
+## No double production
+- While CEC is at 1 post/day: if queue.json already has a CEC item dated tomorrow, produce nothing for CEC that night.
+
 ## Content mix (week 1-3: 1 post/day, 19:20 slot; week 4 on: up to 3/day like the other pages)
 Research Dec 7: magnesium + sleep content is one of TikTok's biggest wellness trends (the "sleepy girl mocktail",
 magnesium glycinate "evening routine" videos with millions of views; experts call the evidence promising but limited).
