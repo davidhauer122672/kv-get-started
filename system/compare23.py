@@ -3,7 +3,7 @@
 Usage: python3 compare23.py config.json
 Config keys:
   out, title (header, 2 lines max), hook (big opening line), pairs:[{bad,bad_label,good,good_label,fact}],
-  tiles_dir, end_title, end_line, end_cta, handle, disclaimer, theme ("night" | "blush")
+  tiles_dir, end_title, end_line, end_cta, handle, disclaimer, theme ("night" | "blush" | "dusk")
 Exactly 23.0 s, 1080x1920, 30 fps, H.264 + AAC.
 """
 import json, sys, os, math, subprocess, wave
@@ -25,6 +25,8 @@ FM = lambda s: font('Poppins-Medium.ttf', s)
 THEMES = {
     'night': dict(top=(14, 22, 48), bot=(36, 48, 92), text=(255, 255, 255), accent=(255, 205, 90), sub=(200, 210, 235), card=(255, 255, 255, 235)),
     'blush': dict(top=(250, 236, 230), bot=(238, 214, 206), text=(92, 52, 40), accent=(190, 110, 90), sub=(130, 90, 78), card=(255, 255, 255, 240)),
+    # Calm Evening Club: dusk lavender -> plum, apricot accent (matches the cup-and-moon logo)
+    'dusk': dict(top=(58, 36, 74), bot=(118, 84, 140), text=(255, 247, 238), accent=(248, 188, 139), sub=(231, 221, 240), card=(255, 255, 255, 238)),
 }
 T = THEMES[CFG.get('theme', 'night')]
 GREEN, RED = (46, 184, 92), (232, 64, 64)
@@ -34,7 +36,7 @@ def bg():
     top, bot = np.array(T['top']), np.array(T['bot'])
     arr = (top * (1 - g) + bot * g)[:, None, :].repeat(W, 1)
     im = Image.fromarray(arr.astype('uint8'), 'RGB')
-    if CFG.get('theme', 'night') == 'night':
+    if CFG.get('theme', 'night') in ('night', 'dusk'):
         d = ImageDraw.Draw(im); rng = np.random.default_rng(7)
         for _ in range(140):
             x, y = rng.integers(0, W), rng.integers(0, int(H * 0.7)); r = rng.choice([1, 1, 2])
@@ -94,7 +96,7 @@ def frame(t):
     if t < HOOK_END:
         k = ease_out_back(t / 0.5)
         f = FB(int(96 * max(0.3, k)))
-        ctext(d, 600, CFG['hook'], f, T['accent'], stroke=4, sfill=(0, 0, 0, 120) if CFG.get('theme') == 'night' else None)
+        ctext(d, 600, CFG['hook'], f, T['accent'], stroke=4, sfill=(0, 0, 0, 120) if CFG.get('theme') in ('night', 'dusk') else None)
         p0 = pairs[0]
         b = tile(p0['bad'], 380); g = tile(p0['good'], 380)
         im2 = im.convert('RGBA'); im2.alpha_composite(b, (int(W * 0.27 - b.width / 2), 1060)); im2.alpha_composite(g, (int(W * 0.73 - g.width / 2), 1060))

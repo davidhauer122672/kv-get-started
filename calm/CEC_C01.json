@@ -1,0 +1,20 @@
+{
+ "out": "CEC_C01_magnesium_snack_swaps.mp4",
+ "tiles_dir": "calm/c01_tiles",
+ "theme": "dusk",
+ "handle": "@calmeveningclub",
+ "title": "5 Evening Snack Swaps\nWith Magnesium",
+ "hook": "Still snacking on THIS at night?",
+ "hook_sub": "Save this for tonight",
+ "pairs": [
+  {"bad":"chips","bad_label":"Salty chips","good":"pumpkin_seeds","good_label":"Pumpkin seeds","fact":"Pumpkin seeds are one of the richest food sources of magnesium."},
+  {"bad":"candy","bad_label":"Candy bar","good":"dark_chocolate","good_label":"Dark chocolate","fact":"Dark chocolate has more magnesium than milk chocolate."},
+  {"bad":"cookies","bad_label":"Cookies","good":"almonds","good_label":"Almonds","fact":"A small handful of almonds adds magnesium and fiber."},
+  {"bad":"ice_cream","bad_label":"Ice cream","good":"banana","good_label":"Banana","fact":"Bananas contain magnesium and potassium."},
+  {"bad":"white_toast","bad_label":"White toast","good":"avocado_toast","good_label":"Avocado toast","fact":"Avocado and whole grains both add magnesium."}
+ ],
+ "end_title": "Which swap will you try tonight?",
+ "end_line": "Save this for later",
+ "end_cta": "Follow @calmeveningclub",
+ "disclaimer": "General education, not medical advice."
+}
