@@ -36,5 +36,24 @@
    "youtube": "pending",
    "tiktok": "pending"
   }
+ },
+ {
+  "id": "MSL_B01",
+  "page": "sleep",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_B01_luna_calm_night_habits_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_B01_luna_calm_night_habits_up.mp4",
+  "caption": "7 small habits for calmer nights \ud83c\udf19\nEasy bedtime habits: dim lights, phone across the room, a cooler room and an earlier last coffee.\nFollow for nightly sleep tips \ud83d\ude34\nWhich one will you try tonight?\nLuna is an AI-generated host.\n#sleep #sleeptips #bedtimeroutine #calm\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": true,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-07",
+  "slot": "18:41",
+  "platforms": {
+   "instagram": "pending",
+   "youtube": "pending",
+   "tiktok": "pending"
+  }
  }
 ]
