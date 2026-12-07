@@ -95,5 +95,23 @@
   "platforms": {
    "facebook": "ok:buffer:6b171936505fea916557dff0"
   }
+ },
+ {
+  "id": "CEC_E01",
+  "page": "CEC",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_E01_evie_8pm_habit_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_E01_evie_8pm_habit_up.mp4",
+  "caption": "Do this at 8 PM if your evenings never feel calm \ud83c\udf19\nA simple wind-down hour many women 50+ like:\n1. Dim the lights and put the phone across the room\n2. Swap the late coffee for a warm, caffeine-free tea\n3. A small magnesium-rich snack: pumpkin seeds, almonds or a banana\n4. Cool the bedroom a little\n5. Same lights-out time every night\nWhich one will you start tonight? Tell us below \ud83d\udc47\nEvie is an AI-generated host.\n#eveningroutine #winddown #magnesium #sleeptips #over50\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": true,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "format": "SOP B-roll + text (recreated from @strongerwith.sofia 3.6x outlier, ViralHunter, Dec 7)",
+  "date": "2026-12-08",
+  "slot": "19:20",
+  "platforms": {
+   "facebook": "pending"
+  }
  }
 ]
