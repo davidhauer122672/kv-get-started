@@ -18,8 +18,8 @@ PLAN FORMAT (one file per day): {"date": "YYYY-MM-DD", "items": [
     "config": "path/to/config.json", "caption": "...", "keyword": "BROWS"|null, "ad": false,
     "ai_host": false, "slot": "08:47"}]}
 QUEUE FORMAT (queue.json, list): {"id", "page", "video_url", "video_url_alt", "caption", "is_ai_generated": true,
-   "ad": bool, "keyword", "date", "slot", "platforms": {"instagram": "pending"|"<result>", "youtube": ..., "tiktok": ...}}
-Facebook gets the Instagram Reel through Instagram's "share Reels to Facebook" setting.
+   "ad": bool, "keyword", "date", "slot", "platforms": {"instagram": "pending"|"<result>", "facebook": ..., "youtube": ..., "tiktok": ...}}  (page "CEC": facebook only)
+Facebook is posted directly (Windsor for MSL/GBL, Buffer for CEC).
 """
 import json, os, subprocess, sys, shutil, datetime
 
@@ -102,7 +102,7 @@ def save_q(q, msg='Update posting queue'):
 def queue(args):
     q = load_q()
     if args[0] == 'add':
-        item = json.load(open(args[1])); item.setdefault('platforms', {'instagram': 'pending', 'youtube': 'pending', 'tiktok': 'pending'})
+        item = json.load(open(args[1])); item.setdefault('platforms', {'facebook': 'pending'} if item.get('page') == 'CEC' else {'instagram': 'pending', 'facebook': 'pending', 'youtube': 'pending', 'tiktok': 'pending'})
         item.setdefault('is_ai_generated', True); q.append(item); save_q(q); print('queued', item['id'])
     elif args[0] == 'due':
         now = datetime.datetime.now()
