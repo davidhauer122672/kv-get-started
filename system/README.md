@@ -100,3 +100,4 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 ## Third page: Calm Evening Club (Dec 7)
 - Page key "CEC". FACEBOOK ONLY via Buffer channel 6b1718d05ead0a865d4b6234. Full rules, assets, approved magnesium facts and affiliate link: calm/README.md. Same posting/compliance rules as MSL and GBL.
 - Ramp: new accounts post 1/day (19:20 slot) for the first 3 weeks, then up to 3/day.
+- Page keys in queue.json: "sleep" or "MSL" = Mind & Sleep Lab; "glow" or "GBL" = Glow & Brow Lab; "CEC" = Calm Evening Club (Facebook only). New items use MSL / GBL / CEC.
