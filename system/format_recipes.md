@@ -43,3 +43,31 @@ Source: https://www.instagram.com/p/DgdQZYxBohP/ (sister post DgbWgr5uFON 75.4x 
 - Use for MSL (NAD+, ENERGY). CEC variant: evening/bedtime couple humor, CTA "the magnesium link is in our Page's Links".
 
 ## HEALTH R2 — "AI host B-roll + text (READ CAPTION)" (strongerwith.sofia, 3.6x) — used for CEC_E01 (calm/CEC_E01.json).
+
+## JAKE TRAN RULES (approved by David, Dec 7) — apply to EVERY recipe
+J1 PACKAGING FIRST: before any generation, write (a) the on-screen hook line for 0-2 s, (b) the cover frame: pick the
+   most striking moment and store "cover_offset_ms" in the queue item (posting sets it as the Reel/Short cover).
+J2 STORY ARC, compressed for short-form: HOOK (0-2 s, pattern break + specific audience) -> TENSION (the problem / old
+   way) -> PAYOFF (reveal, before->after, punchline) -> CTA. Every recipe's shots are mapped to these four beats.
+J3 PIVOT RULE: if a page posts 10 videos in a row with no RISING/WINNER, stop that angle: pick a different winner,
+   setting or hook family for the next 10. Report it.
+J4 QUALITY BEFORE VOLUME: ramp a page to 3/day only while its last 7 days have >= 1 RISING and average watch >= 50%.
+
+## TRANSPLANT TEST (J5, Dec 7 -> Dec 21): one post per page per day uses a format from ANOTHER niche
+Queue field "test_arm": "transplant" (that one) or "copy" (all others). The nightly report compares the arms per page
+(avg views, watch %, shares, follows, keyword comments) and after 14 days keeps the winner's share of slots.
+Source buckets for transplants: ViralHunter "General" and "Make Money Online" (3x+, <= 3 weeks).
+
+### TRANSPLANT T1 — "Back then 🤢 vs in 2026 😍" (sitnstride.usa, 15.7M views, 99x+, 15 s)
+Source: https://www.instagram.com/p/DgExViQzWHe/ (same family: tallbuddy_usa 7.2M, roofstash 9.4M "Comment SPACE")
+- HOOK 0-4 s: real-life scene of the clumsy OLD way, white text "<Thing> back then 🤢".
+- TENSION->PAYOFF 4-10 s: hands showing the NEW way/product close-up at home, text "<Thing> in 2026 😍".
+- PAYOFF/CTA 10-15 s: three happy people (our AI characters, 60s) using it together outdoors, text
+  "Comment <KEYWORD> if you need one!" Trending upbeat audio, no voice.
+- GBL: brows back then 🤢 (20 minutes with a pencil, uneven) -> brows in 2026 😍 (stamp press) -> three friends with
+  matching soft brows, "Comment BROWS if you need one!" (AI-generated demo label).
+- MSL (education, no product claim): bedtime back then 🤢 (phone in bed, late coffee) -> bedtime in 2026 😍 (dim lamp,
+  tea, phone across the room) -> couple relaxing, "Comment CALM for our wind-down list".
+- CEC: evenings back then 🤢 (scrolling, 7 PM coffee) -> evenings in 2026 😍 (tea, lamp, pumpkin seeds) -> three friends
+  on a porch at dusk, "Follow for a calm evening tip every day".
+Write new on-screen lines each time (structure only, never the source's words).

@@ -22,3 +22,6 @@ Applies to every task tagged category "beauty". Health tasks use guidelines/heal
 7. Metrics (course): avg watch >= 50% (>= 100% for videos under 10 s), skip rate < 25% (hook in first 1-2 s),
    shares + comments drive reach. Hook good + body weak (low skip, low watch) -> rework the body next post.
 8. Automation: EverSell (promo MENTOR30 = first month free). Post at least once per day.
+
+## Jake Tran rules (Dec 7)
+Apply J1-J5 from system/format_recipes.md: hook + cover frame planned first, hook->tension->payoff->CTA arc, 10-post pivot, quality-gated ramp, 1 transplant-format post per page per day (test_arm) until Dec 21.

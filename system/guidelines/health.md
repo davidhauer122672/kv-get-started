@@ -16,3 +16,6 @@ Applies to every task tagged category "health". Beauty tasks use guidelines/beau
    (CTA "for the link", not "what we take").
 5. Volume: >= 1 post/day per page (MSL up to 3/day; CEC 1/day until Dec 28). Facebook + Instagram for every MSL video.
 6. Metrics: avg watch >= 50% (>= 100% under 10 s), skip rate < 25% (fix the hook), shares + comments; 3x-rule remakes of risers.
+
+## Jake Tran rules (Dec 7)
+Apply J1-J5 from system/format_recipes.md: hook + cover frame planned first, hook->tension->payoff->CTA arc, 10-post pivot, quality-gated ramp, 1 transplant-format post per page per day (test_arm) until Dec 21.

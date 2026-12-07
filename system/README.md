@@ -118,3 +118,8 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 ## Automatic first comment + Facebook via Buffer (David, Dec 7)
 - Every post gets the page's own first comment right after publishing: system/first_comment.md. Queue fields first_comment (IG) and first_comment_fb (FB). Production writes them for every item.
 - Facebook for ALL pages now posts through Buffer (so the first comment can be attached); Windsor facebook_organic is the backup.
+
+## Jake Tran plan (approved Dec 7)
+- J1-J4 (packaging first + cover_offset_ms, hook->tension->payoff->CTA, 10-post pivot, quality-gated ramp) and the
+  J5 TRANSPLANT TEST (1 post/page/day from another niche, Dec 7-21, queue field test_arm) are in system/format_recipes.md.
+- Monetization streams and unlock tracking: system/monetization.md; sponsorship pitch: system/brand_pitch.md.
