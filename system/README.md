@@ -114,3 +114,7 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
   If no ViralHunter source fits, produce nothing for that slot and say so in the report.
 
 - EXACT FORMATS (David, Dec 7): every video follows system/format_recipes.md (or a new recipe written the same way from a ViralHunter winner): same length, scenes, shot order, text style/timing, music type and CTA. Only guardrails G1 (AI label) and G2 (no personal product-use claims) differ.
+
+## Automatic first comment + Facebook via Buffer (David, Dec 7)
+- Every post gets the page's own first comment right after publishing: system/first_comment.md. Queue fields first_comment (IG) and first_comment_fb (FB). Production writes them for every item.
+- Facebook for ALL pages now posts through Buffer (so the first comment can be attached); Windsor facebook_organic is the backup.

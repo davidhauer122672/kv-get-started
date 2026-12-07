@@ -58,9 +58,12 @@
    "instagram": "pending",
    "youtube": "pending",
    "tiktok": "pending",
-   "facebook": "pending"
+   "facebook": "pending",
+   "first_comment": "pending"
   },
-  "category": "health"
+  "category": "health",
+  "first_comment": "7 small habits for calmer nights \ud83c\udf19 Dim lights, phone across the room and an earlier last coffee are the easy wins. Which one are you trying tonight? Tell us \ud83d\udc47 Make sure you're following so you catch tomorrow's tip. #over50 #sleeptips #healthyaging",
+  "first_comment_fb": "7 small habits for calmer nights \ud83c\udf19 Dim lights, phone across the room and an earlier last coffee are the easy wins. Which one are you trying tonight? Tell us \ud83d\udc47 Make sure you're following so you catch tomorrow's tip. #over50 #sleeptips #healthyaging"
  },
  {
   "id": "GBL_A02",
@@ -79,9 +82,12 @@
    "instagram": "pending",
    "youtube": "pending",
    "tiktok": "pending",
-   "facebook": "pending"
+   "facebook": "pending",
+   "first_comment": "pending"
   },
-  "category": "beauty"
+  "category": "beauty",
+  "first_comment": "Wax strip vs brow gel \u2728 A little gel and a sharp pencil go a long way for softer brows. Which tip surprised you most? \ud83d\udc47 Follow for more easy beauty hacks! #BrowTips #Over40Beauty",
+  "first_comment_fb": "Wax strip vs brow gel \u2728 A little gel and a sharp pencil go a long way for softer brows. Which tip surprised you most? \ud83d\udc47 Follow for more easy beauty hacks! #BrowTips #Over40Beauty"
  },
  {
   "id": "CEC_C01",
@@ -116,7 +122,8 @@
   "date": "2026-12-08",
   "slot": "19:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "pending",
+   "first_comment": "pending"
   },
   "category": "health",
   "format_source": {
@@ -124,6 +131,7 @@
    "url": "ViralHunter magnesium search, Dec 7",
    "outlier": "3.6x",
    "age": "1w"
-  }
+  },
+  "first_comment_fb": "Do this at 8 PM \ud83c\udf19 Lights low, phone away, warm caffeine-free tea and a small magnesium-rich snack like pumpkin seeds. Which step are you starting tonight? Tell us \ud83d\udc47 Follow Calm Evening Club so you catch tomorrow's tip."
  }
 ]
