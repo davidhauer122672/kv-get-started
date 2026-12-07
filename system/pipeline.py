@@ -14,7 +14,7 @@ Commands
   check   FILE.mp4             Print duration, size, resolution; fail if not 9:16 1080x1920 or over 3.8 MB upload copy.
 
 PLAN FORMAT (one file per day): {"date": "YYYY-MM-DD", "items": [
-   {"id": "GBL_A03", "page": "glow"|"sleep", "kind": "compare23"|"product18"|"render23"|"animated",
+   {"id": "GBL_A03", "page": "glow"|"sleep", "kind": "compare23"|"product18"|"render23"|"animated"|"broll",
     "config": "path/to/config.json", "caption": "...", "keyword": "BROWS"|null, "ad": false,
     "ai_host": false, "slot": "08:47"}]}
 QUEUE FORMAT (queue.json, list): {"id", "page", "video_url", "video_url_alt", "caption", "is_ai_generated": true,
@@ -30,7 +30,7 @@ BRANCH = 'media'
 QUEUE = os.environ.get('POST_QUEUE', os.path.join(REPO, 'queue.json'))  # lives in the media branch so cloud runs can read it
 RAW = f'https://raw.githubusercontent.com/{OWNER_REPO}/{BRANCH}/v/'
 CDN = f'https://cdn.jsdelivr.net/gh/{OWNER_REPO}@{BRANCH}/v/'
-RENDERERS = {'compare23': 'compare23.py', 'product18': 'product18.py', 'render23': 'render23.py', 'animated': 'animated_compare.py'}
+RENDERERS = {'compare23': 'compare23.py', 'product18': 'product18.py', 'render23': 'render23.py', 'animated': 'animated_compare.py', 'broll': 'broll_text.py'}
 
 def sh(cmd, **kw):
     r = subprocess.run(cmd, capture_output=True, text=True, **kw)
