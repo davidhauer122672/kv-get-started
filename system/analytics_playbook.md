@@ -92,3 +92,15 @@ Decisions:
 
 ## 6. Daily report (keep it to 10 lines)
 Date - per page: posts reviewed, FAIL/RISING at 24 h, WINNERS at 3 days and why, bottleneck, posts created today (titles), anything that needs David (credentials or permissions only).
+
+## Posting times (researched Dec 7, 2026 — all times America/New_York)
+Slots: 08:20, 12:20, 19:20 (posting runs fire 8:22 AM, 12:22 PM, 7:22 PM daily).
+Why:
+- Evening is the strongest single window: Iconosquare (4M posts, Nov 2025–Oct 2026) found 7–10 pm, especially weekends, beat usual engagement by 7.7–10.9% on Instagram, Facebook and TikTok; YouTube Shorts peak Friday 4–7 pm (Buffer, 1.8M videos) / weekend 5–8 pm (Iconosquare).
+- Midday: Sprout Social (≈2B engagements) — Instagram Mon 2–4, Tue 1–7, Wed 12–9, Thu 12–2; TikTok Tue–Thu 2–6 pm; Facebook Tue/Wed 12–8 pm.
+- Morning: Buffer — Instagram/Facebook strong ~9 am weekdays; TikTok Sunday 9 am. Later (6M posts) found early-morning Instagram strong.
+- Our competitor set (4,983 trending health Reels, ViralHunter): hour of posting has only a weak effect; best median views at 7 pm (≈38.7k) and 10 pm (≈39.6k), weakest block 3–6 pm (only 7.2% of top-10% videos vs ≈10–14% elsewhere, 5 pm hour median ≈18k). Day of week barely matters (Fri/Sat/Thu medians ≈32k vs Sun ≈23k).
+Rules:
+- 19:20 gets each page's strongest education video (reaches all 4 platforms). 12:20 the second education video. 08:20 the remaining item (affiliate/product allowed in 08:20 or 12:20, never all affiliate in the evening).
+- Avoid 3–6 pm ET for new posts.
+- Studies disagree (Sprout favors weekday afternoons and says avoid weekends; Buffer and Iconosquare favor weekends/evenings), so timing is a starting point: every Monday, once a page has ≥20 posts, compare median 24-h views by slot per platform. If one slot beats another by ≥30% for 2 weeks running, move the slot assignment toward it (keep 3 slots; slot times may shift within 07:00–22:00, avoiding 15:00–18:00) and tell David in the report; changing the posting task's run times is done with update_trigger on trig_016TJftDSqtmPtRErYCvcWKL.
