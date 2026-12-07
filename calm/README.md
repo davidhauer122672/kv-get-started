@@ -39,6 +39,9 @@ https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9A
 Ad posts: start with "#ad", include "Talk to your doctor before starting a supplement", end with "General education, not medical advice."
 Never: treats/cures/fixes insomnia or anxiety, doses, prices, before/after claims, "doctor recommended".
 
+## Competitors
+- ViralHunter bucket "Calm Evening Club" (15 accounts, added Dec 7): livshealthfinds, strongerwith.sofia, adoseofwellness_, agelesswithclara, dana.secondlife, life.withmarci, susan.radcliffe.health, susan.themenoreset, robynparker_health_journey, miajoneswellness, oliviabennett.help, jennifer.smith.wellness, cellular.wellness.elena, margaretwellness, agingwithana. Apply the 3x rule to this bucket (see system/course_alignment.md).
+
 ## Content mix (week 1-3: 1 post/day, 19:20 slot; week 4 on: up to 3/day like the other pages)
 Research Dec 7: magnesium + sleep content is one of TikTok's biggest wellness trends (the "sleepy girl mocktail",
 magnesium glycinate "evening routine" videos with millions of views; experts call the evidence promising but limited).
@@ -47,4 +50,5 @@ A. Animated cartoon food comparison, theme "dusk" ("5 evening snack swaps with m
 B. Evie (AI host) 23 s explainer: "Magnesium glycinate vs citrate: what's the difference", "What the research says so far". Education unless it links the product.
 C. Evening ritual recipe: caffeine-free wind-down drink (tart cherry juice + sparkling water; magnesium powder optional, "ask your doctor"). Ad version = affiliate (IG + FB only).
 D. Relatable "evenings after 50" humor hook (no age claim for the host).
+E. Course SOP "B-roll + text": Evie B-roll (no talking, 6-8 s) recreating a 3x winner's first seconds, reworded on-screen hook + "(READ CAPTION)", tips in caption. Counts as the AI-host slot.
 Exactly 1 in 4 posts uses the AI host; about 2 of 3 posts are pure education (no product, no link).
