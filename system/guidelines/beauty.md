@@ -9,13 +9,10 @@ Applies to every task tagged category "beauty". Health tasks use guidelines/heal
    (thebrowshortcut 12.6M / 7.6M, beutybliss_babe, browlyn_co), toner-pad close-ups, and "under $10" lists.
 2. Products (50% commission, beauty.viralhunter.app dashboard, Solae via EverSell): Eyebrow Stamp Kit (main), Hairline
    Powder, Nail Pen Bundle. Course tutorials/prompts exist only for the stamp (powder/pen marked pending).
-3. Eyebrow Stamp video recipe (course prompt doc, adapted to our compliance):
-   - Course: avatar headshot on white background with faded brows -> Genjutsu (Lite) recreates the reference video with
-     our avatar, product kept consistent, stamp print on the hand looks like a real brow, no text baked into the video.
-   - OUR RULE: no AI-generated before/after "result" shown as if real. Allowed: hands/brand-photo application motion,
-     the stamp print on the back of the hand, our avatar holding the product, cartoon comparisons, brand product photos
-     (Solae plain product shots only, never their model or before/after images). Any AI demo is labeled
-     "AI-generated demo" on screen. (Pending David's decision on fully AI-rendered application videos.)
+3. Eyebrow Stamp videos copy the ViralHunter winner EXACTLY (system/format_recipes.md BEAUTY R1): store-surprise
+   stamp presses on our own AI shoppers, reveal reactions, stamp print on the hand, one-line text, "Comment BROWS".
+   Course prompt doc rules apply (product consistent, print looks like a real brow, sparse -> full, no baked-in text).
+   Guardrails: on-screen "AI-generated demo" + platform AI label; never Solae's model or before/after images.
 4. Avatar (course template): Higgsfield headshot, plain white background, soft lighting, no accessories or text, 9:16;
    fields hair, eyes, skin tone, age range, body type, clothing. Always labeled AI-generated; no invented life details.
 5. Account warm-up (new beauty accounts): scroll Reels a few minutes, interact only with beauty-niche content, follow

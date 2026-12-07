@@ -112,3 +112,5 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 - Content format MUST come from ViralHunter: system/formats_library.json (refreshed weekly from the ViralHunter buckets
   "Beauty", "Mind & Sleep Lab", "Calm Evening Club") or a fresher ViralHunter pick. Queue items carry "format_source".
   If no ViralHunter source fits, produce nothing for that slot and say so in the report.
+
+- EXACT FORMATS (David, Dec 7): every video follows system/format_recipes.md (or a new recipe written the same way from a ViralHunter winner): same length, scenes, shot order, text style/timing, music type and CTA. Only guardrails G1 (AI label) and G2 (no personal product-use claims) differ.

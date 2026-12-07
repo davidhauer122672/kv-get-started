@@ -11,7 +11,8 @@ Applies to every task tagged category "health". Beauty tasks use guidelines/beau
 3. Products: NAD+ (MSL, keyword ENERGY), Magnesium Glycinate (CEC). Approved facts only (system/README.md, calm/README.md).
    "#ad" first + "Talk to your doctor before starting a supplement" on product posts. End with
    "General education, not medical advice." Never treats/cures/reverses/prevents; no prices; no doses.
-4. Hosts are labeled AI; never present them as doctors/health professionals; no invented ages or life stories
-   (competitor first-person "I'm 54..." hooks are rewritten to second person).
+4. Copy the winner's format exactly (system/format_recipes.md). Characters are labeled AI and never presented as doctors;
+   fictional characters may carry on-screen age labels as the winner does, but never claim to use/take a product
+   (CTA "for the link", not "what we take").
 5. Volume: >= 1 post/day per page (MSL up to 3/day; CEC 1/day until Dec 28). Facebook + Instagram for every MSL video.
 6. Metrics: avg watch >= 50% (>= 100% under 10 s), skip rate < 25% (fix the hook), shares + comments; 3x-rule remakes of risers.
