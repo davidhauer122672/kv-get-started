@@ -98,5 +98,5 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 - Cloud downloads of Higgsfield results need the domain d8j0ntlcm91z4.cloudfront.net allowed in claude.ai Settings → Capabilities. If a download fails with a network/proxy error, stop, queue nothing for that item, and report it.
 
 ## Third page: Calm Evening Club (Dec 7)
-- Page key "CEC". Full rules, assets, approved magnesium facts and affiliate link: calm/README.md. Same posting/compliance rules as MSL and GBL.
+- Page key "CEC". FACEBOOK ONLY via Buffer channel 6b1718d05ead0a865d4b6234. Full rules, assets, approved magnesium facts and affiliate link: calm/README.md. Same posting/compliance rules as MSL and GBL.
 - Ramp: new accounts post 1/day (19:20 slot) for the first 3 weeks, then up to 3/day.
