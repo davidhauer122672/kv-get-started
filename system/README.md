@@ -104,3 +104,11 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 
 ## Course alignment (Dec 7, latest)
 - Read system/course_alignment.md before planning: 3x rule (<= 3 weeks old), recreate don't reinvent, SOP "B-roll + text" format in every page's rotation, Facebook + Instagram for every MSL/GBL video, Content Innovation / DFY scripts.
+
+## Categories: HEALTH vs BEAUTY (David, Dec 7 — overrides anything above)
+- Every task, plan item and queue item is tagged "category": "health" or "beauty".
+  MSL (Mind & Sleep Lab) and CEC (Calm Evening Club) = health -> system/guidelines/health.md.
+  GBL (Glow & Brow Lab) = beauty -> system/guidelines/beauty.md.
+- Content format MUST come from ViralHunter: system/formats_library.json (refreshed weekly from the ViralHunter buckets
+  "Beauty", "Mind & Sleep Lab", "Calm Evening Club") or a fresher ViralHunter pick. Queue items carry "format_source".
+  If no ViralHunter source fits, produce nothing for that slot and say so in the report.

@@ -1,0 +1,17 @@
+# HEALTH guidelines (pages: Mind & Sleep Lab "MSL", Calm Evening Club "CEC")
+Source: course "Health Niche Training: STEP BY STEP PROCESS (Sep 2026)" + its Looms/SOPs (see system/course_alignment.md).
+Applies to every task tagged category "health". Beauty tasks use guidelines/beauty.md instead.
+
+1. FORMAT FROM VIRALHUNTER (mandatory): pick from system/formats_library.json "health_msl" / "health_cec" or a fresher
+   ViralHunter pick (bucket "Mind & Sleep Lab", "Calm Evening Club", "Health Short Form"); >= 3x outlier, <= 3 weeks old.
+   Record it in the queue item: "category": "health", "format_source": {account, url, outlier, age}.
+2. Recreate, don't reinvent: same hook structure, setting, motion, pacing, on-screen text style; swap in our host or
+   cartoon characters. Formats: cartoon healthy-vs-unhealthy comparison; numbered "rules we never break"/list; SOP
+   "B-roll + text (READ CAPTION)"; relatable 50+ humor; NAD+/magnesium explainer.
+3. Products: NAD+ (MSL, keyword ENERGY), Magnesium Glycinate (CEC). Approved facts only (system/README.md, calm/README.md).
+   "#ad" first + "Talk to your doctor before starting a supplement" on product posts. End with
+   "General education, not medical advice." Never treats/cures/reverses/prevents; no prices; no doses.
+4. Hosts are labeled AI; never present them as doctors/health professionals; no invented ages or life stories
+   (competitor first-person "I'm 54..." hooks are rewritten to second person).
+5. Volume: >= 1 post/day per page (MSL up to 3/day; CEC 1/day until Dec 28). Facebook + Instagram for every MSL video.
+6. Metrics: avg watch >= 50% (>= 100% under 10 s), skip rate < 25% (fix the hook), shares + comments; 3x-rule remakes of risers.

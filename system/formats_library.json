@@ -1,0 +1,35 @@
+{
+ "captured": "2026-12-07",
+ "source": "ViralHunter Videos, sort Outlier Score, last 90 days filtered to <= 3 weeks old, per bucket. Refresh weekly (see README).",
+ "rule": "Every produced video must name one entry (or a fresher ViralHunter pick) in its queue item field format_source. No ViralHunter source = do not produce.",
+ "beauty": [
+  {"account":"thebrowshortcut","age":"2w","outlier":"99x+","views":"12.6M","url":"https://www.instagram.com/p/Df3CnewJ2qJ/","hook":"Survived the 90s skinny brow trend? This little brow trick is a game changer for sparse brows","cta":"Comment BROWS"},
+  {"account":"thebrowshortcut","age":"1w","outlier":"99x+","views":"7.6M","url":"https://www.instagram.com/p/DgLqXSYS6cw/","hook":"Auntie's about to show up with brand new brows (holiday glow-up)","cta":"Comment BROWS"},
+  {"account":"thebrowshortcut","age":"2w","outlier":"99x+","views":"2.6M","url":"https://www.instagram.com/p/Df5p5xgPIB_/","hook":"Her reaction says everything (lifts the stamp)","cta":"Comment BROWS"},
+  {"account":"thebrowshortcut","age":"2w","outlier":"99x+","views":"2.3M","url":"https://www.instagram.com/p/DgBp6FqJeqD/","hook":"All I want for Christmas is my eyebrows back","cta":"Comment BROWS"},
+  {"account":"thebrowshortcut","age":"2w","outlier":"34.7x","views":"118K","url":"https://www.instagram.com/p/Df5Qq5kz1JL/","hook":"My eyebrows are sisters... but they're not even related (uneven brows humor)","cta":"Comment BROWS"},
+  {"account":"beutybliss_babe","age":"3w","outlier":"35.4x","views":"131K","url":"https://www.instagram.com/p/Dfo_qeiMy33/","hook":"This brow hack makes everything so easy","cta":"Comment I WANT"},
+  {"account":"beutybliss_babe","age":"1w","outlier":"35.2x","views":"194K","url":"https://www.instagram.com/p/DgVWKZIoQ03/","hook":"Just stamp, blend, and you're done","cta":"Comment BROWS"},
+  {"account":"browlyn_co","age":"3w","outlier":"33.4x","views":"185K","url":"https://www.instagram.com/p/DfxZ8Y0tbOM/","hook":"No-eyebrows stamp demo (silent, text-led)","cta":"Comment STAMP"},
+  {"account":"browlyn_co","age":"1w","outlier":"32.4x","views":"185K","url":"https://www.instagram.com/p/DgHbXwUtr0K/","hook":"No-eyebrows stamp demo (silent, text-led)","cta":"Comment BROW"},
+  {"account":"thisuseris2pretty","age":"1w","outlier":"99x+","views":"3.3M","url":"https://www.instagram.com/p/DgRqQd7hPxH/","hook":"Don't sleep on these toner pads (product close-up, minimal text)","cta":"link in bio"},
+  {"account":"juliemarieesposito","age":"3w","outlier":"36.6x","views":"61.5K","url":"https://www.instagram.com/p/Dfx9wrlhHSE/","hook":"Skincare under $10 from an esthetician (list format)","cta":"link in bio"},
+  {"account":"elenaskintips","age":"4d","outlier":"35.2x","views":"134K","url":"https://www.instagram.com/p/DgeIJECOWiK/","hook":"My no.1 essential (comment keyword for full routine)","cta":"Comment GLASS"}
+ ],
+ "health_msl": [
+  {"account":"katie_wellness_tips","age":"5d","outlier":"75.4x","views":"55.7K","url":"https://www.instagram.com/p/DgbWgr5uFON/","hook":"\"When did we turn into roommates?\" relationship-after-50 hook (no host age claims for us)"},
+  {"account":"katie_wellness_tips","age":"5d","outlier":"72.3x","views":"53.4K","url":"https://www.instagram.com/p/DgdQZYxBohP/","hook":"When the 3 PM crash used to hit vs. now (before/after humor)"},
+  {"account":"agelessella.nad","age":"1d","outlier":"72.8x","views":"54.6K","url":"https://www.instagram.com/p/DgnDKgoxq_3/","hook":"I practice this so I can get off the floor without help (mobility list)"},
+  {"account":"ageless_with_ava","age":"3w","outlier":"65.8x","views":"97.0K","url":"https://www.instagram.com/p/DfnjZS-TZlo/","hook":"To my American ladies over 50 (couple routine)"},
+  {"account":"wellnesswithyoli","age":"2w","outlier":"33.2x","views":"24.4K","url":"https://www.instagram.com/p/Df0t3pCuosl/","hook":"6 rules we never break (save-this list)"},
+  {"account":"wellness.deborah.hayes","age":"2w","outlier":"30.9x","views":"36.8K","url":"https://www.instagram.com/p/DgD2txctkGR/","hook":"10 rules we never break (morning sunlight...) list"},
+  {"account":"thrivingwithdiane","age":"2w","outlier":"32.1x","views":"33.5K","url":"https://www.instagram.com/p/Df7i2ztB4h-/","hook":"Comment ENERGY for the NAD+ I use (save this post)"},
+  {"account":"patricia_morgan52","age":"1d","outlier":"32.1x","views":"408K","url":"https://www.instagram.com/p/Dgl8hA_R_uv/","hook":"Couple humor skit (relationship humor)"},
+  {"account":"age_with_karen","age":"2w","outlier":"30.2x","views":"427K","url":"https://www.instagram.com/p/Df-JNzLBCTS/","hook":"I eat my skincare (morning spoonful routine) - adapt only with approved facts"}
+ ],
+ "health_cec": [
+  {"account":"strongerwith.sofia","age":"1w","outlier":"3.6x","views":"398","url":"viralhunter magnesium search","hook":"3 PM used to own me... the thing I do (READ CAPTION) - AI host B-roll + text; used for CEC_E01"},
+  {"account":"livshealthfinds","age":"1mo","outlier":"13.1x","views":"4.4K","url":"viralhunter magnesium search","hook":"Best thing I ever did was stop ignoring these signs (magnesium) - too old for the 3x rule, use only as a hook reference"},
+  {"account":"itscharles.health","age":"2mo","outlier":"7.8x","views":"253K","url":"viralhunter magnesium search","hook":"No-bake brownies packed with magnesium (recipe) - reference only (older than 3 weeks)"}
+ ]
+}
