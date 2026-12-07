@@ -96,3 +96,7 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 - The old CLAUDE_mac_old.md rules "8 videos/day" and "nothing is posted without David's approval" are retired: David set full automation on Dec 7 (max 3 posts per account per day).
 - No double production: before producing, pull `media` and read queue.json. If a page already has 3 items dated tomorrow, produce nothing more for that page (two daily tasks exist: the Mac one at 7:41 PM and the cloud one at 8:21 PM as backup).
 - Cloud downloads of Higgsfield results need the domain d8j0ntlcm91z4.cloudfront.net allowed in claude.ai Settings → Capabilities. If a download fails with a network/proxy error, stop, queue nothing for that item, and report it.
+
+## Third page: Calm Evening Club (Dec 7)
+- Page key "CEC". Full rules, assets, approved magnesium facts and affiliate link: calm/README.md. Same posting/compliance rules as MSL and GBL.
+- Ramp: new accounts post 1/day (19:20 slot) for the first 3 weeks, then up to 3/day.
