@@ -1,0 +1,50 @@
+{
+ "out": "/home/claude/beauty/GBL_C01_brow_swaps.mp4",
+ "tiles_dir": "/home/claude/beauty/tiles",
+ "theme": "blush",
+ "handle": "@glowandbrowlab",
+ "title": "5 Easy Swaps\nfor Softer Brows",
+ "hook": "Still doing THIS to your brows?",
+ "pairs": [
+  {
+   "bad": "tweezers",
+   "bad_label": "Over-plucking",
+   "good": "spoolie",
+   "good_label": "Brush + trim",
+   "fact": "Brush brows up first, then trim only the long strays."
+  },
+  {
+   "bad": "black_pencil",
+   "bad_label": "Black pencil",
+   "good": "brown_pencil",
+   "good_label": "Soft brown",
+   "fact": "One shade lighter than your hair often looks softer."
+  },
+  {
+   "bad": "marker",
+   "bad_label": "Hard lines",
+   "good": "brow_stamp",
+   "good_label": "Brow stamp",
+   "fact": "A stamp gives a soft, even front in seconds."
+  },
+  {
+   "bad": "bar_soap",
+   "bad_label": "Harsh soap",
+   "good": "cleanser",
+   "good_label": "Gentle cleanser",
+   "fact": "Harsh soap can leave the skin around brows dry."
+  },
+  {
+   "bad": "tanning_oil",
+   "bad_label": "Tanning oil",
+   "good": "sunscreen",
+   "good_label": "Daily SPF",
+   "fact": "Daily SPF helps protect your skin from the sun."
+  }
+ ],
+ "end_title": "Which swap are you trying first?",
+ "end_line": "Save this for your next brow day",
+ "end_cta": "Follow @glowandbrowlab",
+ "disclaimer": "General beauty tips. AI-generated page.",
+ "hook_sub": "Save this for brow day"
+}

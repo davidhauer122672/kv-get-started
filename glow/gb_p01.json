@@ -1,0 +1,32 @@
+{
+ "out": "/home/claude/beauty/GBL_P01_brow_stamp.mp4",
+ "theme": "blush",
+ "handle": "@glowandbrowlab",
+ "hook": "No steady hand needed?",
+ "hook_sub": "A 5-second brow look",
+ "scenes": [
+  {
+   "img": "/home/claude/beauty/solae_stamp_4.jpg",
+   "title": "Stamp, don't draw",
+   "sub": "Load the stencil, press it onto your brow",
+   "dur": 3.5
+  },
+  {
+   "img": "/home/claude/beauty/solae_stamp_0.png",
+   "title": "2 stencils, 3 shades",
+   "sub": "Light brown, dark brown, soft black",
+   "dur": 3.5
+  },
+  {
+   "img": "/home/claude/beauty/solae_stamp_3.jpg",
+   "title": "Made for all-day wear",
+   "sub": "Waterproof and sweatproof, per Solae",
+   "dur": 3.5
+  }
+ ],
+ "cta_title": "Want the link?",
+ "keyword": "BROWS",
+ "cta_line": "Comment BROWS and we'll DM it to you. Affiliate link.",
+ "credit": "Product photos: Solae",
+ "ad_tag": "#ad"
+}

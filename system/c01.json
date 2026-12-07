@@ -1,0 +1,19 @@
+{
+ "out": "/home/claude/renderer/MSL_C01_sleep_swaps.mp4",
+ "tiles_dir": "/home/claude/research/tiles",
+ "theme": "night",
+ "handle": "@mindandsleep.lab",
+ "title": "5 Bedtime Swaps\nfor Better Sleep",
+ "hook": "Stop having THESE before bed",
+ "pairs": [
+  {"bad":"energy_drink","bad_label":"Energy drink","good":"tart_cherries","good_label":"Tart cherries","fact":"Tart cherries naturally contain a little melatonin."},
+  {"bad":"candy","bad_label":"Candy bar","good":"kiwi","good_label":"Kiwi","fact":"Two kiwis before bed were linked to better sleep in a small study."},
+  {"bad":"coffee","bad_label":"Late coffee","good":"chamomile","good_label":"Chamomile tea","fact":"Caffeine can stay in your system for hours after your last cup."},
+  {"bad":"chips","bad_label":"Salty chips","good":"almonds","good_label":"Almonds","fact":"Almonds are a source of magnesium."},
+  {"bad":"soda","bad_label":"Soda","good":"warm_milk","good_label":"Warm milk","fact":"A warm, caffeine-free drink can be part of a calm bedtime routine."}
+ ],
+ "end_title": "Which swap will you try tonight?",
+ "end_line": "Save this for later",
+ "end_cta": "Follow @mindandsleep.lab",
+ "disclaimer": "General education, not medical advice."
+}
