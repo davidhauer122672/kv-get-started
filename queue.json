@@ -73,7 +73,9 @@
    "views": "24.4K",
    "age": "2w at Dec 7 capture",
    "recipe": "numbered 'rules we never break' list (formats_library health_msl)"
-  }
+  },
+  "format_id": "M05",
+  "legacy_format": true
  },
  {
   "id": "GBL_A02",
@@ -106,7 +108,8 @@
    "outlier": "median 7.1M views",
    "age": "not re-verified <=3w",
    "own_proof": "follow-up to riser GBL_A01 (6.2k IG views, 70% avg watch in ~5 h)"
-  }
+  },
+  "format_id": "A01"
  },
  {
   "id": "CEC_C01",
@@ -151,7 +154,11 @@
    "outlier": "3.6x",
    "age": "1w"
   },
-  "first_comment_fb": "Do this at 8 PM 🌙 Lights low, phone away, warm caffeine-free tea and a small magnesium-rich snack like pumpkin seeds. Which step are you starting tonight? Tell us 👇 Follow Calm Evening Club so you catch tomorrow's tip."
+  "first_comment_fb": "Do this at 8 PM 🌙 Lights low, phone away, warm caffeine-free tea and a small magnesium-rich snack like pumpkin seeds. Which step are you starting tonight? Tell us 👇 Follow Calm Evening Club so you catch tomorrow's tip.",
+  "format_id": "C01",
+  "legacy_format": true,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000
  },
  {
   "id": "MSL_A02",
@@ -183,7 +190,8 @@
    "facebook": "pending",
    "youtube": "pending",
    "tiktok": "pending"
-  }
+  },
+  "format_id": "A01"
  },
  {
   "id": "MSL_T01",
@@ -216,7 +224,8 @@
    "facebook": "pending",
    "youtube": "pending",
    "tiktok": "pending"
-  }
+  },
+  "format_id": "T01"
  },
  {
   "id": "GBL_T01",
@@ -248,7 +257,8 @@
    "instagram": "pending",
    "facebook": "pending"
   },
-  "recut": "Dec 7 night: re-cut from #ad product CTA to checklist CTA (G4, David approved in chat); on-screen end line \"Comment BROWS for our 7-day soft brow checklist\""
+  "recut": "Dec 7 night: re-cut from #ad product CTA to checklist CTA (G4, David approved in chat); on-screen end line \"Comment BROWS for our 7-day soft brow checklist\"",
+  "format_id": "T01"
  },
  {
   "id": "GBL_R01",
@@ -281,7 +291,8 @@
    "facebook": "pending",
    "youtube": "pending",
    "tiktok": "pending"
-  }
+  },
+  "format_id": "A01"
  },
  {
   "id": "GBL_R02",
@@ -314,7 +325,8 @@
    "facebook": "pending",
    "youtube": "pending",
    "tiktok": "pending"
-  }
+  },
+  "format_id": "A01"
  },
  {
   "id": "GBL_R03",
@@ -347,7 +359,8 @@
    "facebook": "pending",
    "youtube": "pending",
    "tiktok": "pending"
-  }
+  },
+  "format_id": "A01"
  },
  {
   "id": "GBL_K01",
@@ -383,6 +396,7 @@
   "platforms": {
    "instagram": "pending",
    "facebook": "pending"
-  }
+  },
+  "format_id": "A01"
  }
 ]

@@ -96,3 +96,20 @@ G4 SELL IN THE DM, NOT THE FEED: direct product (#ad) posts are max 1 in 5 per p
 G5 WINNER MULTIPLIER + FOLLOW CAPTURE: any WIN/RISING post gets 3 remakes within 72 h (new hook / new setting /
    shorter cut), tagged "remake_of": <id>, plus the G2 carousel. Pin the top 3 winners per profile (report to David
    if pinning can't be done by API). Bios name the series. Track follows per 1,000 views per post.
+
+## TOP FORMATS ONLY (David, Dec 7 late — overrides every earlier format mix)
+Produce ONLY formats whose library entry is tier "top" and "usable" in `python3 system/formats_check.py --write`
+(top = >= 50x outlier, >= 1M views, or our own RISING/WINNER). Queue items carry "format_id" (library id, e.g. A01)
+and qa_check.py blocks items without a usable top-tier format_id. Allowed now:
+| id | format | pages | proof | renderer |
+|----|--------|-------|-------|----------|
+| TF1 | Animated A-vs-B comparison series (G1 C1, 8-12 s, Team 1 or 2, send line) | GBL, MSL, CEC | own riser GBL_A01 (6.2k views/5 h, 70% watch) + nutri_balance_zone (median 7.1M) — library A01/A02 | c1 (or animated for 4-pair 20 s) |
+| TF2 | Store-surprise brow stamp (BEAUTY R1) | GBL (counts as the 1-in-5 product demo) | thebrowshortcut 12.6M, 99x — B01-B04 | t1-style scenes + c1 overlays |
+| TF3 | Old way vs 2026 way (TRANSPLANT T1) | all, 1/page/day until the Dec 21 verdict | sitnstride.usa 15.7M, 99x — T01-T03 | t1 |
+| TF4 | Couple age-label humor (HEALTH R1) | MSL, CEC | katie_wellness_tips 75x / 72x — M01, M02 | broll-style clip + text build |
+| TF5 | Product close-up, minimal text | GBL (1-in-5 product demo) | thisuseris2pretty 3.3M, 99x — B10 | product18-style with Solae plain photos |
+| TF6 | Mobility how-to list (AI character demo, no first-person claims) | MSL | agelessella.nad 72.8x — M03 | t1 scenes |
+RETIRED (do not produce): AI-host talking lists (render23; Luna/Claire 4-83 views, <15% watch), static compare23 grids,
+brand-photo #ad promos (product18 as a promo: 11% watch), SOP B-roll+text from <50x sources. Already-queued items post as planned.
+Budget unchanged: <= 100 Higgsfield credits/day across all pages; cheapest path first (reuse winner clips for remakes,
+gpt_image_2_6 stills 0.75 cr, grok_video_v15_lite 5 s clips 5 cr). No paid ads (rulebook Stage 1 + David's budget OK required).

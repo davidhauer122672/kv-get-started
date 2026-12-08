@@ -22,7 +22,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "B02",
@@ -41,7 +43,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
     "expires": "2026-12-21",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "B03",
@@ -60,7 +64,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "B04",
@@ -79,7 +85,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "B05",
@@ -98,7 +106,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "B06",
@@ -117,7 +127,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-16",
     "expires": "2026-12-07",
-    "status": "expired"
+    "status": "expired",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "B07",
@@ -136,7 +148,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
     "expires": "2026-12-21",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "B08",
@@ -155,7 +169,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-16",
     "expires": "2026-12-07",
-    "status": "expired"
+    "status": "expired",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "B09",
@@ -174,7 +190,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
     "expires": "2026-12-21",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "B10",
@@ -193,7 +211,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
     "expires": "2026-12-21",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "B11",
@@ -212,7 +232,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-16",
     "expires": "2026-12-07",
-    "status": "expired"
+    "status": "expired",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "B12",
@@ -231,7 +253,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-12-03",
     "expires": "2026-12-24",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "standard",
+    "usable": false
    }
   ],
   "health_msl": [
@@ -251,7 +275,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-12-02",
     "expires": "2026-12-23",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "M02",
@@ -269,7 +295,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-12-02",
     "expires": "2026-12-23",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "M03",
@@ -287,7 +315,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-12-06",
     "expires": "2026-12-27",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "M04",
@@ -305,7 +335,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-16",
     "expires": "2026-12-07",
-    "status": "expired"
+    "status": "expired",
+    "tier": "top",
+    "usable": false
    },
    {
     "id": "M05",
@@ -323,7 +355,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "M06",
@@ -341,7 +375,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "M07",
@@ -359,7 +395,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "M08",
@@ -377,7 +415,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-12-06",
     "expires": "2026-12-27",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "M09",
@@ -395,7 +435,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
-    "status": "expiring"
+    "status": "expiring",
+    "tier": "standard",
+    "usable": false
    }
   ],
   "health_cec": [
@@ -415,7 +457,9 @@
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
     "expires": "2026-12-21",
-    "status": "fresh"
+    "status": "fresh",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "C02",
@@ -431,7 +475,9 @@
     "recipe": null,
     "bucket": "Calm Evening Club",
     "status": "reference",
-    "captured": "2026-12-07"
+    "captured": "2026-12-07",
+    "tier": "standard",
+    "usable": false
    },
    {
     "id": "C03",
@@ -447,7 +493,9 @@
     "recipe": null,
     "bucket": "Calm Evening Club",
     "status": "reference",
-    "captured": "2026-12-07"
+    "captured": "2026-12-07",
+    "tier": "standard",
+    "usable": false
    }
   ],
   "animated_comparison": [
@@ -466,7 +514,10 @@
     "bucket": "Health Short Form",
     "note": "Age of the individual winners not recorded: re-pick a <=3-week outlier in ViralHunter and replace this entry. Our own proof: GBL_A01 6.2k IG views / 70% watch in 5 h (Dec 7).",
     "captured": "2026-12-07",
-    "status": "unverified"
+    "status": "unverified",
+    "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
+    "tier": "top",
+    "usable": true
    },
    {
     "id": "A02",
@@ -483,7 +534,10 @@
     "bucket": "Health Short Form",
     "note": "Age of the individual winners not recorded: re-pick a <=3-week outlier in ViralHunter and replace this entry. Our own proof: GBL_A01 6.2k IG views / 70% watch in 5 h (Dec 7).",
     "captured": "2026-12-07",
-    "status": "unverified"
+    "status": "unverified",
+    "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
+    "tier": "top",
+    "usable": true
    }
   ],
   "transplant": [
@@ -502,7 +556,11 @@
     "bucket": "General",
     "note": "Age not recorded at capture; confirm in ViralHunter.",
     "captured": "2026-12-07",
-    "status": "unverified"
+    "status": "unverified",
+    "tier": "top",
+    "approved_until": "2026-12-21",
+    "approved_note": "J5 transplant test approved by David Dec 7",
+    "usable": true
    },
    {
     "id": "T02",
@@ -519,7 +577,11 @@
     "bucket": "General",
     "note": "Age not recorded at capture; confirm in ViralHunter.",
     "captured": "2026-12-07",
-    "status": "unverified"
+    "status": "unverified",
+    "tier": "top",
+    "approved_until": "2026-12-21",
+    "approved_note": "J5 transplant test approved by David Dec 7",
+    "usable": true
    },
    {
     "id": "T03",
@@ -536,16 +598,20 @@
     "bucket": "General",
     "note": "Age not recorded at capture; confirm in ViralHunter.",
     "captured": "2026-12-07",
-    "status": "unverified"
+    "status": "unverified",
+    "tier": "top",
+    "approved_until": "2026-12-21",
+    "approved_note": "J5 transplant test approved by David Dec 7",
+    "usable": true
    }
   ]
  },
  "checked": "2026-12-08",
  "usable_counts": {
-  "beauty": 9,
-  "health_msl": 8,
-  "health_cec": 1,
-  "animated_comparison": 0,
-  "transplant": 0
+  "beauty": 5,
+  "health_msl": 3,
+  "health_cec": 0,
+  "animated_comparison": 2,
+  "transplant": 3
  }
 }

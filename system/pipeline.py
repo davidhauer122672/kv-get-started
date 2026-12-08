@@ -8,7 +8,7 @@ Commands
   render  PLAN.json            Render every item in a day plan (compare23 / product18 / render23 / animated / broll / t1),
                                make upload copies, and print a summary.
   host    FILE.mp4 [...]       Copy files into the media branch, commit, push, print public URLs.
-  queue   add ITEM.json        Append a post to queue.json (see QUEUE FORMAT below).
+  queue   add ITEM.json        Run the QA gate (qa_check.py), then append a post to queue.json (see QUEUE FORMAT below).
   queue   due [--slot HH:MM]   Print queued posts whose slot time has come and are not posted yet (JSON).
   queue   done ID PLATFORM RESULT   Mark one platform of a post as posted (RESULT = id/url or "failed: ...").
   check   FILE.mp4             Print duration, size, resolution; fail if not 9:16 1080x1920 or over 3.8 MB upload copy.
@@ -77,7 +77,7 @@ def render(plan_path):
 def host(files):
     os.makedirs(os.path.join(REPO, 'v'), exist_ok=True)
     sh(['git', '-C', REPO, 'checkout', '-q', BRANCH])
-    sh(['git', '-C', REPO, 'pull', '-q', '--depth', '1', 'origin', BRANCH])
+    sync_pull()
     urls = {}
     for f in files:
         name = os.path.basename(f); shutil.copy(f, os.path.join(REPO, 'v', name))
@@ -90,10 +90,22 @@ def git_sync(msg):
     if subprocess.run(['git', '-C', REPO, 'diff', '--cached', '--quiet']).returncode == 0: return
     sh(['git', '-C', REPO, '-c', 'user.name=davidhauer122672', '-c', 'user.email=davidhauer122672@users.noreply.github.com',
         'commit', '-qm', msg + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'])
-    sh(['git', '-C', REPO, '-c', 'push.negotiate=true', 'push', '-q', 'origin', BRANCH])
+    for attempt in range(3):  # BMP: another run may have pushed meanwhile -> rebase and retry
+        r = subprocess.run(['git', '-C', REPO, '-c', 'push.negotiate=true', 'push', '-q', 'origin', BRANCH], capture_output=True, text=True)
+        if r.returncode == 0: return
+        sync_pull()
+    raise SystemExit('FAILED: git push after 3 attempts\n' + r.stderr)
+
+def sync_pull():
+    """Rebase local work onto origin/media (never a merge, never --depth: shallow pulls caused divergent-branch failures Dec 7)."""
+    sh(['git', '-C', REPO, 'fetch', '-q', 'origin', BRANCH])
+    stash = subprocess.run(['git', '-C', REPO, 'stash', '-q', '--include-untracked'], capture_output=True, text=True)
+    sh(['git', '-C', REPO, '-c', 'user.name=davidhauer122672', '-c', 'user.email=davidhauer122672@users.noreply.github.com', 'rebase', '-q', f'origin/{BRANCH}'])
+    if 'No local changes' not in (stash.stdout + stash.stderr):
+        subprocess.run(['git', '-C', REPO, 'stash', 'pop', '-q'], capture_output=True, text=True)
 
 def load_q():
-    sh(['git', '-C', REPO, 'checkout', '-q', BRANCH]); sh(['git', '-C', REPO, 'pull', '-q', '--depth', '1', 'origin', BRANCH])
+    sh(['git', '-C', REPO, 'checkout', '-q', BRANCH]); sync_pull()
     return json.load(open(QUEUE)) if os.path.exists(QUEUE) else []
 
 def save_q(q, msg='Update posting queue'):
@@ -102,6 +114,10 @@ def save_q(q, msg='Update posting queue'):
 def queue(args):
     q = load_q()
     if args[0] == 'add':
+        qa = subprocess.run([sys.executable, os.path.join(HERE, 'qa_check.py'), args[1]], capture_output=True, text=True)
+        print(qa.stdout.strip())
+        if qa.returncode != 0 and '--force' not in args:
+            raise SystemExit(f'QA gate blocked {args[1]} (fix the ERRORs; --force only with David\'s OK)')
         item = json.load(open(args[1])); item.setdefault('platforms', {'facebook': 'pending'} if item.get('page') == 'CEC' else {'instagram': 'pending', 'facebook': 'pending', 'youtube': 'pending', 'tiktok': 'pending'})
         item.setdefault('is_ai_generated', True); q.append(item); save_q(q); print('queued', item['id'])
     elif args[0] == 'due':
