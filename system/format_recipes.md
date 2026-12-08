@@ -88,7 +88,7 @@ G2 SEND + SAVE BUILT IN: every video carries one on-screen send line that names 
    2-4 = the points, 5 = checklist + send line); queue field "format": "carousel", "images": [5 urls].
 G3 COMMENT ENGINE: every comparison asks "Team 1 or Team 2? Comment 1 or 2 👇" (on-screen + caption first line
    after the hook). Every education post offers a free checklist: "Comment <KEYWORD> for the <checklist name>"
-   (keywords: GBL BROWS, MSL SLEEP, CEC CALM). The posting task replies to new comments (see first_comment.md).
+   (keywords: GBL BROWS, MSL WINDDOWN, CEC UNWIND). The posting task replies to new comments (see first_comment.md).
 G4 SELL IN THE DM, NOT THE FEED: direct product (#ad) posts are max 1 in 5 per page. The keyword DM sends the
    free checklist (system/checklists/), which ends with the clearly marked affiliate link (#ad, affiliate link,
    + "Talk to your doctor before starting a supplement" for NAD+/magnesium). Never promise the product in the

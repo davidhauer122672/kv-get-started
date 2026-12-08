@@ -5,6 +5,16 @@
   "dm_live": "BROWS DM live on Instagram but still sends the Solae link; David to add checklist",
   "made": "2026-12-07"
  },
- "MSL_SLEEP": null,
- "CEC_CALM": null
+ "MSL_WINDDOWN": {
+  "name": "7-night wind-down list",
+  "url": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_checklist_SLEEP_7night.jpg",
+  "dm_live": "LIVE EverSell Instagram, public reply \"Sent! Check your DMs for the wind-down list\"",
+  "made": "2026-12-07"
+ },
+ "CEC_UNWIND": {
+  "name": "Calm evening checklist",
+  "url": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_checklist_CALM_evening.jpg",
+  "dm_live": "LIVE Meta Business Suite Comment to message (Messenger), public reply \"Sent! Check your messages...\"",
+  "made": "2026-12-07"
+ }
 }
