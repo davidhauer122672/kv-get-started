@@ -136,3 +136,15 @@ G1-G5 in system/format_recipes.md; comment replies in system/first_comment.md; D
 ## Monetization rulebook (David, Dec 7 late — overrides earlier volume/spend notes where they conflict)
 Read system/monetization_rulebook.md before planning: stage gates per page, spend/kill rules, Monday scorecard
 (append to system/revenue_log.csv), GBL first as the profit engine, 30-day plan.
+
+## Scale BMPs (David, Dec 7 late: "top producing viral formats only", same stack, same budget)
+1. TOP FORMATS ONLY: run `python3 system/formats_check.py --write` first; produce only "usable" top-tier entries
+   (format_recipes.md TOP FORMATS ONLY table, TF1-TF6). Every queue item carries "format_id".
+2. QA GATE: `pipeline.py queue add` runs system/qa_check.py and refuses items with ERRORs (compliance, routing, caps,
+   live keywords, format tier, dead-zone slots). Check the whole queue: `python3 system/qa_check.py --queue`.
+3. METRICS STORE: the nightly run saves one snapshot per day to system/metrics/<date>.json (row schema in scorecard.py)
+   and runs `python3 system/scorecard.py` (Mondays: `--append` to revenue_log.csv). Stage and J4 ramp come from it.
+4. GIT SAFETY: pipeline syncs with fetch + rebase and retries pushes (two scheduled runs can overlap).
+5. FUNNEL ASSETS: checklist images for BROWS, SLEEP, CALM in system/checklists/urls.json (system/checklist_card.py).
+6. BUDGET: <= 100 Higgsfield credits/day, no paid ads, no new tools; remakes reuse winner clips first.
+7. MAP: the system map is in the Claude Doc "Faceless Pages: Gaps, Growth Reality & Monetization Rulebook".
