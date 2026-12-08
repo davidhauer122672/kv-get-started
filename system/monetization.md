@@ -10,3 +10,8 @@ Tracked weekly by the nightly run (Mondays) and shown on the dashboard "Monetiza
 | 4 | Brand sponsorships | each page | ~10k followers on one platform + 3 winners in 30 days | pitch template: system/brand_pitch.md |
 | 5 | Spanish-language page of the best page | best of MSL/GBL | 10+ WINNER videos on that page | needs David (new account, password/codes) |
 | 6 | Own product | later | proven audience demand | not started |
+
+## Follower snapshots (Monday checks)
+| Date | MSL IG | MSL FB | MSL TT | MSL YT | GBL IG | GBL FB | GBL TT | GBL YT | CEC FB | Changes |
+|------|--------|--------|--------|--------|--------|--------|--------|--------|--------|---------|
+| 2026-12-07 | 87 | 65 | 0 | 0 | 0 | 0 | 0 | 0 | n/a (Buffer has no follower count) | Baseline. No stream unlocked; YPP 0/1,000 subs on both channels; FB monetization not yet offered (check Professional dashboard). Windsor TRIAL = cached counts. |

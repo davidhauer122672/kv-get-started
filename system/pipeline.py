@@ -5,7 +5,7 @@ Runs in the cloud workspace (it needs git push access to the media branch).
 Media branch: github.com/davidhauer122672/kv-get-started, branch "media", folder v/.
 
 Commands
-  render  PLAN.json            Render every item in a day plan (compare23 / product18 / render23 / animated),
+  render  PLAN.json            Render every item in a day plan (compare23 / product18 / render23 / animated / broll / t1),
                                make upload copies, and print a summary.
   host    FILE.mp4 [...]       Copy files into the media branch, commit, push, print public URLs.
   queue   add ITEM.json        Append a post to queue.json (see QUEUE FORMAT below).
@@ -14,7 +14,7 @@ Commands
   check   FILE.mp4             Print duration, size, resolution; fail if not 9:16 1080x1920 or over 3.8 MB upload copy.
 
 PLAN FORMAT (one file per day): {"date": "YYYY-MM-DD", "items": [
-   {"id": "GBL_A03", "page": "glow"|"sleep", "kind": "compare23"|"product18"|"render23"|"animated"|"broll",
+   {"id": "GBL_A03", "page": "glow"|"sleep", "kind": "compare23"|"product18"|"render23"|"animated"|"broll"|"t1",
     "config": "path/to/config.json", "caption": "...", "keyword": "BROWS"|null, "ad": false,
     "ai_host": false, "slot": "08:47"}]}
 QUEUE FORMAT (queue.json, list): {"id", "page", "video_url", "video_url_alt", "caption", "is_ai_generated": true,

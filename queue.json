@@ -43,7 +43,7 @@
  },
  {
   "id": "MSL_B01",
-  "page": "sleep",
+  "page": "MSL",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_B01_luna_calm_night_habits_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_B01_luna_calm_night_habits_up.mp4",
   "caption": "7 small habits for calmer nights 🌙\nEasy bedtime habits: dim lights, phone across the room, a cooler room and an earlier last coffee.\nFollow for nightly sleep tips 😴\nWhich one will you try tonight?\nLuna is an AI-generated host.\n#sleep #sleeptips #bedtimeroutine #calm\nGeneral education, not medical advice.",
@@ -52,18 +52,28 @@
   "ad": false,
   "affiliate": false,
   "keyword": null,
-  "date": "2026-12-07",
-  "slot": "18:41",
+  "date": "2026-12-08",
+  "slot": "08:20",
   "platforms": {
-   "instagram": "err:compliance:daily cap 3/account reached",
-   "youtube": "skip:policy",
-   "tiktok": "err:compliance:daily cap 3/account reached",
-   "facebook": "err:compliance:daily cap 3/account reached",
-   "first_comment": "skip:not posted (cap)"
+   "instagram": "pending",
+   "facebook": "pending",
+   "youtube": "skip:policy (ai_host)",
+   "tiktok": "pending"
   },
   "category": "health",
-  "first_comment": "7 small habits for calmer nights 🌙 Dim lights, phone across the room and an earlier last coffee are the easy wins. Which one are you trying tonight? Tell us 👇 Make sure you're following so you catch tomorrow's tip. #over50 #sleeptips #healthyaging",
-  "first_comment_fb": "7 small habits for calmer nights 🌙 Dim lights, phone across the room and an earlier last coffee are the easy wins. Which one are you trying tonight? Tell us 👇 Make sure you're following so you catch tomorrow's tip. #over50 #sleeptips #healthyaging"
+  "first_comment": "7 small habits for calmer nights 🌙 Dim lights, the phone parked across the room and an earlier last coffee are the easy wins. Which one are you starting tonight? 👇 Follow along so tomorrow's tip reaches you. #over50 #sleeptips #healthyaging",
+  "first_comment_fb": "7 small habits for calmer nights 🌙 Dim lights, the phone parked across the room and an earlier last coffee are the easy wins. Which one are you starting tonight? 👇 Follow Mind & Sleep Lab so tomorrow's tip reaches you.",
+  "history": "Dec 7 18:41 slot blocked by daily cap (never posted); re-queued Dec 8 08:20 at David's request",
+  "test_arm": "copy",
+  "cover_offset_ms": 1500,
+  "format_source": {
+   "account": "wellnesswithyoli",
+   "url": "https://www.instagram.com/p/Df0t3pCuosl/",
+   "outlier": "33.2x",
+   "views": "24.4K",
+   "age": "2w at Dec 7 capture",
+   "recipe": "numbered 'rules we never break' list (formats_library health_msl)"
+  }
  },
  {
   "id": "GBL_A02",

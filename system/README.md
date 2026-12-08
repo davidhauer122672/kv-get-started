@@ -126,3 +126,7 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 
 ## Growth plan (approved Dec 7 evening)
 G1-G5 in system/format_recipes.md; comment replies in system/first_comment.md; DM checklists in system/checklists/.
+## Dec 7 night additions
+- Renderer `t1` (system/transplant_t1.py): TRANSPLANT T1 "old way vs 2026 way". Plan item kind "t1", config {out, handle, ai_label, y, scenes:[{file, text, dur}]}; text may include emoji (Noto Color Emoji). Higgsfield: gpt_image_2_6 stills (0.75 cr) -> grok_video_v15_lite 5 s clips (5 cr) = about 17 credits per video.
+- formats_library.json is now {"sections": {beauty, health_msl, health_cec, animated_comparison, transplant}} with ids (B01, M05, A01, T01...), format, recipe, est_posted, expires and status. Run `python3 system/formats_check.py --write` before planning; use only fresh/expiring entries; animated_comparison and transplant entries are "unverified" (age not recorded) until someone re-picks them in ViralHunter.
+- J4 in practice: a page with no RISING post or <50% avg watch gets 2 posts/day (1 copy + 1 transplant); David can override (Dec 7: MSL_B01 added at 08:20 on Dec 8 at his request).
