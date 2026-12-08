@@ -7,6 +7,6 @@ disclosed affiliate line. Files hosted with `pipeline.py host`; URLs go in the D
 Health checklists end "General education, not medical advice." Never claim treats/cures/reverses/prevents.
 
 ## DM automation status (production and posting MUST check this before offering a keyword)
-- GBL BROWS: LIVE (EverSell, Instagram) — currently sends the Solae link; switch to checklist once its URL exists.
+- GBL BROWS: LIVE (EverSell, Instagram) — currently sends the Solae link. Checklist image is ready: https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_BROWS_7day.jpg (Dec 7). David: add it to the BROWS DM (checklist first, then the disclosed affiliate line).
 - MSL SLEEP: NOT LIVE yet — do not offer "Comment SLEEP" until this line says LIVE; use "Comment 1 or 2" prompts instead.
 - CEC CALM: NOT LIVE yet (Facebook) — same rule.
