@@ -198,5 +198,36 @@
    "youtube": "pending",
    "tiktok": "pending"
   }
+ },
+ {
+  "id": "GBL_T01",
+  "page": "GBL",
+  "category": "beauty",
+  "format_source": {
+   "account": "sitnstride.usa",
+   "url": "https://www.instagram.com/p/DgExViQzWHe/",
+   "outlier": "99x+",
+   "views": "15.7M",
+   "recipe": "format_recipes.md TRANSPLANT T1",
+   "bucket": "General"
+  },
+  "test_arm": "transplant",
+  "cover_offset_ms": 7000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T01_brows_old_vs_2026_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T01_brows_old_vs_2026_up.mp4",
+  "caption": "#ad STILL DOING BROWS THE OLD WAY? \ud83e\udd22\u270f\ufe0f\nA brow stamp gives a soft, fuller-looking brow in about 5 seconds: load the stencil, press, lift. Waterproof, smudge-resistant, 3 shades.\n\ud83d\udcac Comment BROWS and we'll DM you the link (affiliate link, we may earn a commission).\nFollow for more easy beauty hacks! \ud83d\udc95\nWhich way are you doing brows right now?\nAI-generated demo video. Results vary.\n#EyebrowStamp #SparseBrows #MatureBeauty #BrowHacks #Over40Beauty",
+  "first_comment": "#ad Pencil struggles vs one quick press \u2728 The stamp lays down a soft, fuller-looking brow shape in seconds, no steady hand needed. Type BROWS below and our DM brings you the link. Tap follow first so the message reaches you. #EyebrowStamp #BrowTips #Over50Beauty",
+  "first_comment_fb": "#ad Pencil struggles vs one quick press \u2728 A soft, fuller-looking brow shape in seconds, no steady hand needed. Link (affiliate link, #ad): https://solaecosmetics.com/products/stamp?sca_ref=12913817.EbBSHOpNql Follow Glow & Brow Lab for more easy beauty hacks.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "BROWS",
+  "date": "2026-12-08",
+  "slot": "12:20",
+  "platforms": {
+   "instagram": "pending",
+   "facebook": "pending"
+  }
  }
 ]
