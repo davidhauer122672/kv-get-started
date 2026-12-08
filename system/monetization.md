@@ -1,4 +1,5 @@
 # Monetization plan (Jake Tran J6, approved Dec 7)
+Stage gates, spend/kill rules and the weekly scorecard: system/monetization_rulebook.md (Dec 7).
 Stream order for these pages: affiliate (live) -> platform payouts -> sponsorships -> Spanish page -> own product (later).
 Tracked weekly by the nightly run (Mondays) and shown on the dashboard "Monetization" card (saved rows, editable).
 

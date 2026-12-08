@@ -132,3 +132,7 @@ G1-G5 in system/format_recipes.md; comment replies in system/first_comment.md; D
 - J4 in practice: a page with no RISING post or <50% avg watch gets 2 posts/day (1 copy + 1 transplant); David can override (Dec 7: MSL_B01 added at 08:20 on Dec 8 at his request).
 - Renderers added Dec 7 night: `c1` (system/comparison_c1.py, G1 "A vs B" 8-12 s with team line, send line and frozen split-screen end frame; config hook, left_label, right_label, send_line, send_at, clips[{file,dur,speed}], hold, theme) and system/carousel5.py (G2 5-slide 1080x1350 carousel from a winner's frames; config out_prefix, video, frame_times, crop_top, slides[{title, body, small}]).
 - Checklist images: system/checklists/urls.json (GBL BROWS made Dec 7).
+
+## Monetization rulebook (David, Dec 7 late — overrides earlier volume/spend notes where they conflict)
+Read system/monetization_rulebook.md before planning: stage gates per page, spend/kill rules, Monday scorecard
+(append to system/revenue_log.csv), GBL first as the profit engine, 30-day plan.
