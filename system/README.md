@@ -123,3 +123,6 @@ Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes a
 - J1-J4 (packaging first + cover_offset_ms, hook->tension->payoff->CTA, 10-post pivot, quality-gated ramp) and the
   J5 TRANSPLANT TEST (1 post/page/day from another niche, Dec 7-21, queue field test_arm) are in system/format_recipes.md.
 - Monetization streams and unlock tracking: system/monetization.md; sponsorship pitch: system/brand_pitch.md.
+
+## Growth plan (approved Dec 7 evening)
+G1-G5 in system/format_recipes.md; comment replies in system/first_comment.md; DM checklists in system/checklists/.

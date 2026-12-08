@@ -71,3 +71,28 @@ Source: https://www.instagram.com/p/DgExViQzWHe/ (same family: tallbuddy_usa 7.2
 - CEC: evenings back then 🤢 (scrolling, 7 PM coffee) -> evenings in 2026 😍 (tea, lamp, pumpkin seeds) -> three friends
   on a porch at dusk, "Follow for a calm evening tip every day".
 Write new on-screen lines each time (structure only, never the source's words).
+
+## GROWTH PLAN (approved by David, Dec 7 evening) — G-rules override earlier slot mixes
+Evidence: GBL "tweezers vs a spoolie" comparison = 8,522 IG views vs 4-208 for every other post (14 days);
+#ad product posts 4-100 views; 0 comments on all 32 Buffer posts. Targets: engagement >= 2% of views
+(likes 1.2% + saves 0.4% + sends 0.3% + comments 0.2%), follows 0.3-1.5% of views, 1M views/month in 60-90 days.
+
+G1 COMPARISON CORE (recipe C1 "A vs B"): ~2 of every 3 posts per page are a named comparison series.
+   GBL "Brow habit swaps", MSL "Your brain at bedtime: A vs B", CEC "Your evening: A vs B".
+   Beats: HOOK 0-2 s split-screen "Your <thing> on A vs B" -> TENSION A side (the habit people do) ->
+   PAYOFF B side (the better habit) -> CTA frame. 8-12 s. Final 1.5 s = clean split-screen with both labels
+   (screenshot frame; also the cover_offset_ms). Fresh topic each time; one topic never twice in 14 days.
+G2 SEND + SAVE BUILT IN: every video carries one on-screen send line that names a person
+   ("Send this to the friend who still plucks 😅", "Send to your night-owl friend"), and education/list posts end on
+   a checklist frame. The day after any WIN/RISING video, make a 5-slide CAROUSEL of it (slide 1 = hook,
+   2-4 = the points, 5 = checklist + send line); queue field "format": "carousel", "images": [5 urls].
+G3 COMMENT ENGINE: every comparison asks "Team 1 or Team 2? Comment 1 or 2 👇" (on-screen + caption first line
+   after the hook). Every education post offers a free checklist: "Comment <KEYWORD> for the <checklist name>"
+   (keywords: GBL BROWS, MSL SLEEP, CEC CALM). The posting task replies to new comments (see first_comment.md).
+G4 SELL IN THE DM, NOT THE FEED: direct product (#ad) posts are max 1 in 5 per page. The keyword DM sends the
+   free checklist (system/checklists/), which ends with the clearly marked affiliate link (#ad, affiliate link,
+   + "Talk to your doctor before starting a supplement" for NAD+/magnesium). Never promise the product in the
+   free post; the post offers the checklist only.
+G5 WINNER MULTIPLIER + FOLLOW CAPTURE: any WIN/RISING post gets 3 remakes within 72 h (new hook / new setting /
+   shorter cut), tagged "remake_of": <id>, plus the G2 carousel. Pin the top 3 winners per profile (report to David
+   if pinning can't be done by API). Bios name the series. Track follows per 1,000 views per post.

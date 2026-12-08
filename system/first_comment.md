@@ -32,3 +32,11 @@ BEAUTY product (GBL, Solae, keyword BROWS):
 BEAUTY education (GBL): "<hook echo> Which tip surprised you most? 👇 Follow for more easy beauty hacks! #BrowTips #Over40Beauty"
 Links: NAD+ https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas
   Magnesium: see calm/README.md. Solae stamp: see glow/README.md.
+
+## Growth plan G3 (Dec 7): first comment + replies
+- Comparison posts: first comment = "Team 1 or Team 2? 👇" + one-line tip + send line. No product.
+- Education posts: first comment = "Comment <KEYWORD> and we'll DM you the <checklist name> 📋" + follow line.
+- REPLIES (posting task, each run): for posts from the last 48 h, reply once to each top-level comment without a
+  reply from the page (max 20 per run per account). Short, warm, on-topic, fresh wording, no links, no product,
+  no medical claims. For "1"/"2" answers, agree and add one tip. For a keyword comment: "Sent! Check your DMs 💌"
+  (only on pages where the DM automation for that keyword is live).
