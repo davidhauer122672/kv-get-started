@@ -221,10 +221,11 @@
   "date": "2026-12-08",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "ok:18661676092042063",
+   "facebook": "ok:buffer:6b183d3fc1c9f3d548b07619",
+   "youtube": "ok:https://www.youtube.com/watch?v=pmH4NeZbI8M",
+   "tiktok": "ok:https://tiktok.com/@mindandsleep.lab/video/7716985262131252493",
+   "first_comment": "ok:ig+fb"
   },
   "format_id": "T01"
  },
@@ -255,8 +256,11 @@
   "date": "2026-12-08",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending"
+   "instagram": "ok:buffer:6b183d2435476d35ec96cb9f (https://www.instagram.com/reel/DgsiGVAu03B/)",
+   "facebook": "ok:buffer:6b183d4bc1c9f3d548b07ab2 (1448097148395695_122094559401583013)",
+   "tiktok": "skip:branded",
+   "youtube": "skip:policy",
+   "first_comment": "ok:ig+fb"
   },
   "recut": "Dec 7 night: re-cut from #ad product CTA to checklist CTA (G4, David approved in chat); on-screen end line \"Comment BROWS for our 7-day soft brow checklist\"",
   "format_id": "T01"
