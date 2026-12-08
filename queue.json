@@ -165,5 +165,38 @@
    "youtube": "pending",
    "tiktok": "pending"
   }
+ },
+ {
+  "id": "MSL_T01",
+  "page": "MSL",
+  "category": "health",
+  "format_source": {
+   "account": "sitnstride.usa",
+   "url": "https://www.instagram.com/p/DgExViQzWHe/",
+   "outlier": "99x+",
+   "views": "15.7M",
+   "recipe": "format_recipes.md TRANSPLANT T1",
+   "bucket": "General"
+  },
+  "test_arm": "transplant",
+  "cover_offset_ms": 6000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T01_bedtime_old_vs_2026_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T01_bedtime_old_vs_2026_up.mp4",
+  "caption": "Bedtime the old way \ud83e\udd22 vs the 2026 way \ud83d\ude0d\nPhone across the room, a dim lamp and a warm caffeine-free tea: small changes that make winding down feel easier.\nFollow for a calmer-night tip every evening \ud83c\udf19\nWhich one are you switching first?\nAI-generated video.\n#sleep #bedtimeroutine #sleeptips #over50\nGeneral education, not medical advice.",
+  "first_comment": "Old bedtime vs new bedtime \ud83d\ude34 Parking the phone out of arm's reach is the simplest swap to start with. Are you a phone-in-bed person? \ud83d\udc47 Stick around for tomorrow's wind-down idea. #sleeptips #eveningroutine #healthyaging",
+  "first_comment_fb": "Old bedtime vs new bedtime \ud83d\ude34 Parking the phone out of arm's reach is the simplest swap to start with. Are you a phone-in-bed person? \ud83d\udc47 Follow Mind & Sleep Lab for tomorrow's wind-down idea.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-08",
+  "slot": "12:20",
+  "platforms": {
+   "instagram": "pending",
+   "facebook": "pending",
+   "youtube": "pending",
+   "tiktok": "pending"
+  }
  }
 ]
