@@ -32,7 +32,7 @@ ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts
 Sunday ViralHunter refresh: ck-int-comp-mgr + ck-int-trend-scout (new outliers, cross-reference). Monday:
 ck-rev-lead + ck-rev-affiliate-mgr (scorecard, RPM, link checks), ck-str-portfolio (page stages), bot grading.
 
-## Improvement shift (hourly, D-030)
+## Improvement shift (every 6 hours, D-030)
 ck-brain picks the 3 highest-value backlog items across all bots (BOT_FRAMEWORK.md section 4 order) and runs those
 bots: fixes first, then polishing tomorrow's queue, research for proof, reusable assets, SOP refinement. No posting,
 no governance changes, no credits beyond the day's pace, proven methods only.

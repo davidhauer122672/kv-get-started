@@ -36,7 +36,7 @@ Applies to all 50 bots and the Brain. Bound by `COMPENDIUM.md` (it wins). Each b
 
 ## 4. Improvement backlog (the 24/7 rule)
 Bots run in every scheduled run (posting hourly at :22, production 7:41 PM, morning plan 7:43 AM, evening review
-9:13 PM, Sunday ViralHunter refresh) and in the hourly **improvement shift** (D-030). When assigned work is done,
+9:13 PM, Sunday ViralHunter refresh) and in the **improvement shift every 6 hours** (D-030; changed from hourly by David, Dec 9). When assigned work is done,
 a bot works its SOP backlog in this order: (1) fix anything flagged by QA or the evening review, (2) polish queued
 items for tomorrow (hooks, covers, captions) inside the rules, (3) research to strengthen proof (ViralHunter
 cross-reference, fact checks), (4) build reusable assets (prompt library, cast refs, checklists), (5) refine its own

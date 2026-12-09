@@ -213,7 +213,7 @@ daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 
 one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
-answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (Dec 8 2026).
+answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (every 6 hours) (Dec 8 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `intake_protocol.md` ·
@@ -232,7 +232,7 @@ bots `.claude/agents/ck-*.md`.
    Brain approves are applied; a lesson that touches a rule becomes a proposal for David.
 3. Weekly grading (A/B/C/F, `bot_eval.py` → `bot_scorecard.md`). C → Improvement Policy; F or a serious compliance
    incident → the bot's SOP version is replaced; role, mission, reporting line and these rules never change that way.
-4. Around the clock: scheduled runs plus the hourly improvement shift; finished work is followed by polishing,
+4. Around the clock: scheduled runs plus the improvement shift every 6 hours (David, Dec 9); finished work is followed by polishing,
    research and asset building. Only proven methods, checked and approved by the Brain.
 
 ## Part 17. Changelog
@@ -246,3 +246,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.5 | 2026-12-08 | Keywords set to HAIRLINE and NAILPEN (EverSell flagged HAIR matching "chair"/"hair" and PEN matching "open"/"happen"); EverSell triggers created with checklists and disclosed links | David D-025 + Brain, Dec 8 |
 | 1.6 | 2026-12-08 | Part 18: bot SOPs (sops.py), learning mode, weekly grading, Improvement Policies and SOP replacement, workflows, hourly improvement shift (D-029, D-030) | David, Dec 8 10:50 PM |
 | 1.7 | 2026-12-08 | Weekly ViralHunter refresh: 22 new library entries (B20-B26, M10-M15, C04-C05, A03-A04, T10-T14), new recipes HEALTH R3 (husband at the door) and HEALTH R4 (age ledger) in format_recipes.md, D-026 cross-reference marks (vh_check) on all 70 non-ViralHunter entries (48 confirmed, 22 cold); no rule changed | Sunday format refresh task (Part 3.5, D-026) |
+| 1.7 | 2026-12-09 | Improvement shift changed from hourly to every 6 hours | David, Dec 9 12:13 AM |
