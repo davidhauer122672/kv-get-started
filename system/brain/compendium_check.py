@@ -13,6 +13,11 @@ for row in gov.splitlines():
 sk = os.path.join(ROOT, '.claude', 'skills')
 for name in sorted(os.listdir(sk)) if os.path.isdir(sk) else []:
     if os.path.isfile(os.path.join(sk, name, 'SKILL.md')) and name not in comp: missing.append(f'skill {name}')
+import glob
+for f in sorted(glob.glob(os.path.join(B, 'sources', 'SRC-*.md'))):  # ten questions per source (intake step 4)
+    body = open(f, encoding='utf-8').read(); m = re.search(r'^##[^\n]*10 questions[^\n]*\n(.*?)(?=^## |\Z)', body, re.M | re.S | re.I)
+    n = len(re.findall(r'^\s*\d+\.\s', m.group(1), re.M)) if m else 0
+    if n != 10: missing.append(f'{os.path.basename(f)} has {n} numbered questions (needs exactly 10)')
 v = re.search(r'COMPENDIUM \(v([\d.]+)', comp)
 if not v or not re.search(r'^\|\s*' + re.escape(v.group(1)) + r'\s*\|', comp, re.M): missing.append('changelog row for header version')
 for m in missing: print('OUT OF SYNC:', m)

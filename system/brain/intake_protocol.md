@@ -6,12 +6,17 @@ together.
 1. **Log** it as `sources/SRC-NNN.md` (+ `.json` for structured data): title, date, sender, links, what could and
    couldn't be read and why. Instagram and TikTok pages can't be fetched automatically. The Brain decodes Instagram
    shortcodes for exact post dates and asks David for screen recordings or exports when it needs the video itself.
+1b. **DEDUPE** (David, Dec 8): run `python3 system/brain/known_index.py <reel codes>` and compare every rule
+   with `COMPENDIUM.md`. Anything the Brain already holds is listed as a duplicate in the SRC file and is never
+   re-uploaded, re-added or re-asked about.
 2. **Extract**: formats (shape, setting, motion, length, text style, hook, CTA, funnel stage), claims, tactics,
    numbers, tools.
 3. **Compare** each element with competitors' viral videos (ViralHunter buckets, `formats_library.json`, tracked
    accounts) and our own metrics. Mark each one PROVEN (meets the TOP rule or our own riser), PROMISING (needs
    proof), or REJECTED (breaks compliance or originality, or has no evidence).
-4. **Ask David 10 questions** (below) before anything changes in production. Questions name the specific items they
+4. **Ask David 10 questions** (mandatory for EVERY upload, single or group; written as a numbered 1-10 list under
+   a "10 questions" heading in the SRC file and sent to David in the same session; `compendium_check.py` fails
+   without them) (below) before anything changes in production. Questions name the specific items they
    are about and offer a recommended answer.
 5. **Decide**: PROVEN elements inside existing SOPs go straight into the plan (Brain authority). Anything that changes
    an SOP, gate, page, product or budget becomes a `governance.md` proposal for David.

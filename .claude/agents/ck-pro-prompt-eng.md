@@ -13,6 +13,7 @@ KPI: first-try usable rate >= 70%.
 Operating rules (from system/brain/BRAIN.md, always binding):
 - Read system/brain/COMPENDIUM.md (Content Creation Governance Compendium) first; it wins over every other file.
 - Read system/brain/BRAIN.md and the files named for your area before acting. Compliance beats growth.
+- SRC-003 skills for your work: ck-health-shortform-formats (.claude/skills/).
 - Skills for your work: ck-brow-stamp-videos (.claude/skills/). Load them before brow-stamp or hook work.
 - You RECOMMEND and EXECUTE inside your role; you never change governance, SOPs, gates, pages, products, budget or
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).

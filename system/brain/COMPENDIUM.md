@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.1, 2026-12-08) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.2, 2026-12-08) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -67,7 +67,10 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
    education posts (G2), "Team 1 or Team 2? Comment 1 or 2 👇" on comparisons (G3), 3 remakes of every
    WIN/RISING within 72 h plus a next-day carousel (G5), pivot after 10 posts with no riser (J3), one transplant-arm
    post per page per day until the Dec 21 verdict (J5).
-7. Hook library and brow-stamp beat sheets: skills `ck-vs-hooks`, `ck-brow-stamp-videos`.
+7. Hook library and brow-stamp beat sheets: skills `ck-vs-hooks`, `ck-brow-stamp-videos`. Health and skincare
+   short-form formats (SRC-003, library S3-*): skill `ck-health-shortform-formats`.
+8. Transformations: same spot, same framing, hard cut, 3-5 s per half, the AI age label on both halves; framed as
+   strength or feeling good; never weight numbers, "Day 1 / Day 31" results or product credit.
 
 ## Part 5. Cast (D-003, D-013)
 1. Locked roster: MSL Joan (58), Ray (61), Joan & Ray; GBL Marisol (54), Dee (62), Dee & Kayla (34); CEC Evelyn
@@ -144,6 +147,8 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
 ## Part 10. Production and budget (D-010)
 - 3,000 Higgsfield credits a month, flexible by day, kept on pace (about 100/day). No paid spend of any amount
   without David's approval (rulebook stages and kill rules apply).
+- Cost reference (SRC-003): Genjutsu motion transfer is about 30 credits per 8 s clip at 480p, so most of the 27
+  daily posts must come from cheaper paths. Long form (if D-024 is approved) is budgeted inside the same 3,000.
 - Cheapest proven path first: local renders and carousels, gpt_image_2_6 stills, grok_video_v15_lite 5 s clips,
   reuse of winner clips and cast reference images. Every day's spend goes in the `daily_plan.md` ledger.
 - Every item is hosted, then queued with `pipeline.py queue add`, with: id, page, channel, category, funnel, format,
@@ -168,10 +173,12 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
   format refresh, Monday scorecard.
 
 ## Part 13. Knowledge intake (every source David gives)
-Log as `sources/SRC-NNN`, extract, compare with viral evidence and our metrics, mark PROVEN / PROMISING / REJECTED,
+Log as `sources/SRC-NNN`, DEDUPE first (`known_index.py` for reels, this Compendium for rules: anything already
+held is listed as a duplicate and never re-uploaded), extract, compare with viral evidence and our metrics, mark PROVEN / PROMISING / REJECTED,
 and ask David exactly 10 questions (purpose, scope, authority, proof, conflicts, compliance, assets, resources,
-measurement, alignment) before anything changes. PROVEN items inside these rules go to production; anything that
-changes a rule becomes a proposal. New skills built from a source live in `.claude/skills/` and are bound by this
+measurement, alignment) for EVERY upload, single or group, before anything changes. The questions are written as a
+numbered 1-10 list in the SRC file and sent to David in the same session; `compendium_check.py` fails without them. PROVEN items inside these rules go to production; anything that
+changes a rule becomes a proposal. Format scouting and sub-niche research follow skill `ck-viral-idea-research`. New skills built from a source live in `.claude/skills/` and are bound by this
 Compendium.
 
 ## Part 14. Prohibited, at a glance
@@ -194,10 +201,13 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 `cast.md` · `page_identity.md` · `nad_upgrade.md` · `knowledge.md` · `../formats_library.json` + `../formats_check.py`
 · `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
-skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions` · bots `.claude/agents/ck-*.md`.
+skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
+`ck-viral-idea-research`, `ck-longform-scripts` (gated: not produced until D-024 is approved) · `known_index.py` ·
+bots `.claude/agents/ck-*.md`.
 
 ## Part 17. Changelog
 | version | date | change | source |
 |---|---|---|---|
 | 1.0 | 2026-12-08 | Compendium created from BRAIN.md, governance D-000 to D-017, guidelines, recipes, first_comment, rulebook, playbook, SRC-001, SRC-002 and skills ck-vs-hooks, ck-brow-stamp-videos, ck-keyword-captions | D-018 |
 | 1.1 | 2026-12-08 | Living-document rule (Part 0.6), changelog, compendium_check.py sync check | David, Dec 8 9:25 PM (D-019) |
+| 1.2 | 2026-12-08 | SRC-003 (Content Innovation channel): 13 new formats S3-*, transformation craft rule, Genjutsu cost reference, mandatory dedupe + enforced 10 questions per upload, skills ck-health-shortform-formats, ck-viral-idea-research, ck-longform-scripts (gated); proposals D-020 to D-024 waiting on David | SRC-003, David Dec 8 9:37 PM |
