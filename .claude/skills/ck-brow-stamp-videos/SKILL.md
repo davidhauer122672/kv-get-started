@@ -46,3 +46,19 @@ motion from our own/stock hand footage; text overlay with pipeline.py. Reuse win
 
 ## Caption
 Use skill ck-keyword-captions (BROWS bank). Add "#ad" when the caption or first comment carries the affiliate link.
+
+## SRC-004 additions (BFCM + Christmas doc, Nov 19)
+Library B17-B19 are TOP by views but their post dates are unknown (Drive copies), so they are unverified: use them
+only as the body under a usable hook or as a remake of B01-B04 until David decides (SRC-004 question 4).
+**B17 Christmas Approach (20M+, 23 s)**: in store, the kit is held up to 3 shoppers in turn (each nods yes first),
+press, reveal. Crop to the best 10-12 s.
+**B18 Demo + Product (1M+, 11 s, 8 beats)**: car, points at sparse brow → product off the shelf → box on table →
+open → stamp into powder → print on hand → second woman holds stamps over both brows → third stamps at home.
+**B19 Store Hook Stitch (5M+, 16 s)**: mall selfie with coffee → store entrance with a line → product off shelf →
+stamp out of the bag in the car → powder press → hand test → 3 women stamp → kit back in the bag at a cafe. The
+hook text stays up the whole video.
+**Christmas window (until Dec 25)**: Christmas music bed + Christmas wording on screen; gift framing ("the gift for
+the mom whose brows have faded"). No sale prices or "Black Friday deal" claims in posts (prices are banned).
+**Hook-text patterns (rewrite every time)**: gift call-out to a family member · "Don't show this to the friend who
+spends 20 minutes on her brows" · "I almost didn't share this, but if your brows are barely there…". Banned: "fix
+your biggest insecurity", first-person "watch me fix…at 48", keyword BROW (ours is BROWS).

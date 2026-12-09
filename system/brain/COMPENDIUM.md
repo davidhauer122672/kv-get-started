@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.2, 2026-12-08) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.3, 2026-12-08) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -69,7 +69,9 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
    post per page per day until the Dec 21 verdict (J5).
 7. Hook library and brow-stamp beat sheets: skills `ck-vs-hooks`, `ck-brow-stamp-videos`. Health and skincare
    short-form formats (SRC-003, library S3-*): skill `ck-health-shortform-formats`.
-8. Transformations: same spot, same framing, hard cut, 3-5 s per half, the AI age label on both halves; framed as
+8. Christmas window (until Dec 25): Christmas music bed and gift wording on brow posts (skill `ck-brow-stamp-videos`);
+   never sale prices. Store-approach scenes always show consent first.
+9. Transformations: same spot, same framing, hard cut, 3-5 s per half, the AI age label on both halves; framed as
    strength or feeling good; never weight numbers, "Day 1 / Day 31" results or product credit.
 
 ## Part 5. Cast (D-003, D-013)
@@ -202,7 +204,8 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 · `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
-`ck-viral-idea-research`, `ck-longform-scripts` (gated: not produced until D-024 is approved) · `known_index.py` ·
+`ck-viral-idea-research`, `ck-longform-scripts` (gated: not produced until D-024 is approved), `ck-beauty-product-styles`
+(gated: Hairline Powder and Nail Pen are not ours until D-025 is approved) · `known_index.py` ·
 bots `.claude/agents/ck-*.md`.
 
 ## Part 17. Changelog
@@ -211,3 +214,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.0 | 2026-12-08 | Compendium created from BRAIN.md, governance D-000 to D-017, guidelines, recipes, first_comment, rulebook, playbook, SRC-001, SRC-002 and skills ck-vs-hooks, ck-brow-stamp-videos, ck-keyword-captions | D-018 |
 | 1.1 | 2026-12-08 | Living-document rule (Part 0.6), changelog, compendium_check.py sync check | David, Dec 8 9:25 PM (D-019) |
 | 1.2 | 2026-12-08 | SRC-003 (Content Innovation channel): 13 new formats S3-*, transformation craft rule, Genjutsu cost reference, mandatory dedupe + enforced 10 questions per upload, skills ck-health-shortform-formats, ck-viral-idea-research, ck-longform-scripts (gated); proposals D-020 to D-024 waiting on David | SRC-003, David Dec 8 9:37 PM |
+| 1.3 | 2026-12-08 | SRC-004 (beauty posts): Christmas window rule, BFCM styles B17-B19 (unverified), skill ck-beauty-product-styles (gated), proposal D-025 (new beauty products) | SRC-004, David Dec 8 10:05 PM |
