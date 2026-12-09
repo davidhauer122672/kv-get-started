@@ -24,6 +24,8 @@ APPROVED line. To change one, it proposes a new decision that supersedes it.
 | D-015 | Posting runner + daily production run updated to the 24/day split, 12 hourly slots, 3,000 credits a month, funnel tags; qa_check caps updated | APPROVED |
 | D-016 | NAD+ GLOW facts (`nad_upgrade.md` §2) + GLOW keyword DM on GBL Instagram (EverSell, set up by David; GLOW goes live in qa_check once David confirms it works) | APPROVED |
 
+Note Dec 8: David renamed the D-016 keyword from GLOW to RADIANT and set it up in EverSell; RADIANT added to qa_check KEYWORDS_LIVE.
+
 ## Waiting on David
 | ID | Proposal | Why | Brain's recommendation |
 |----|----------|-----|------------------------|

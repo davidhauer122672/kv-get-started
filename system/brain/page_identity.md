@@ -9,7 +9,7 @@ What stays constant per page (identity = who and what, not how it looks):
 |---|---|---|---|
 | Promise | Better evenings and energy after 50, research-first | Easy beauty that works with your age | Slow, calm evenings, Facebook community |
 | Cast (D-013, cast.md) | Joan, Ray, Joan & Ray | Marisol, Dee, Dee & Kayla | Evelyn, Evelyn & Walt |
-| Keywords | ENERGY (NAD+), WINDDOWN (checklist) | BROWS (Solae/checklist), GLOW (NAD+, D-016) | UNWIND (magnesium checklist) |
+| Keywords | ENERGY (NAD+), WINDDOWN (checklist) | BROWS (Solae/checklist), RADIANT (NAD+ GLOW angle, D-016; renamed from GLOW Dec 8) | UNWIND (magnesium checklist) |
 | Labels | AI label in caption + platform; health footer | AI label; "AI-generated demo. Results vary." | AI label; health footer |
 | Funnel/day | 5 top · 4 middle · 1 bottom (+1 middle until Dec 28) | 5 top · 4 middle · 1 bottom (+1 top +1 bottom until Dec 28) | 2 top · 1 middle · 1 bottom (1/day until Dec 28) |
 Brand colours are used only on our own graphics (checklists, carousel covers, end frames): MSL navy #1F2A44 / gold

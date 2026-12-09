@@ -45,7 +45,7 @@ types passwords, never buys followers or engagement, never copies other creators
 - Split (D-006 working split): **MSL 10 / GBL 10 / CEC 4**. CEC stays at 1/day until Dec 28 (its
   3 spare slots go to MSL +1 and GBL +2). Per page per day: MSL 5T/4M/1B, GBL 5T/4M/1B, CEC 2T/1M/1B.
 - When new channels are created, the Brain asks David how to split again before planning.
-- Products: MSL bottom = NAD+ (ENERGY); GBL bottom = Solae (BROWS) or NAD+ (GLOW), alternating; CEC bottom =
+- Products: MSL bottom = NAD+ (ENERGY); GBL bottom = Solae (BROWS) or NAD+ GLOW angle (keyword RADIANT, live Dec 8), alternating; CEC bottom =
   magnesium (UNWIND).
 - Budget: **3,000 Higgsfield credits per month**, flexible by day. The Brain tracks spend in `daily_plan.md` and
   keeps the month on pace: about 100 a day on average, front-loading days with more proven-format renders.

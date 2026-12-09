@@ -14,10 +14,10 @@ Health checklists end "General education, not medical advice." Never claim treat
   checklist + disclosed magnesium glycinate link. (CALM was rejected: it is inside the page name and everyday comments.)
 - Older keyword triggers still on in EverSell MSL: ENERGY (NAD+), CALM (magnesium) — keep, but new posts use WINDDOWN.
 
-- GBL GLOW: NOT LIVE YET (D-016 approved Dec 8; David sets it up in EverSell). Checklist:
-  https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_GLOW_7day.jpg
-  EverSell setup (Instagram @glowandbrowlab): trigger = comment contains GLOW (any post); public reply
-  "Sent! Check your DMs 💌"; DM 1: "Here's your 7-day glow checklist ✨ <checklist link>"; DM 2: "#ad Curious about
-  NAD+? Here's the liposomal NAD+ we feature (affiliate link): <NAD+ link from first_comment.md> Talk to your doctor
-  before starting a supplement. General education, not medical advice." Require follow first: on.
-  When it works, tell Claude "GLOW is live" and GLOW is added to qa_check KEYWORDS_LIVE.
+- GBL RADIANT (NAD+ GLOW angle): LIVE (EverSell, Instagram @glowandbrowlab, Dec 8). David renamed the keyword from GLOW to
+  RADIANT (GLOW stays the name of the NAD+ skin angle; captions offer "comment RADIANT"). Trigger on, any post; public reply
+  "Sent! Check your DMs 💌"; opening DM = 7-day glow checklist
+  https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_GLOW_7day.jpg + "#ad Curious about
+  NAD+? Here's the liposomal NAD+ we feature (affiliate link): <link> Talk to your doctor before starting a supplement.
+  General education, not medical advice." EverSell has no "require follow first" setting, so that is not on.
+  Live test comment from a second account not yet confirmed (David to comment RADIANT from a personal account).

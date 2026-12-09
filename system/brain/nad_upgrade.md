@@ -14,7 +14,7 @@ lines are structure references, never text to reuse.
 ENERGY (MSL): "NAD+ is a molecule every cell uses to turn food into energy." · "NAD+ levels tend to decline with
 age." · "Research on NAD+ supplements in people is still early." · Always: "#ad" first, "Talk to your doctor before
 starting a supplement", "General education, not medical advice."
-GLOW (GBL), **pending D-016**: "Skin cells use NAD+ for energy and everyday repair work, like every cell." ·
+GLOW (GBL), **approved D-016; keyword RADIANT, live Dec 8**: "Skin cells use NAD+ for energy and everyday repair work, like every cell." ·
 "Levels tend to decline with age." · "Research on NAD+ supplements and skin is still early." Same #ad, doctor and
 education lines.
 Never: fixes, reverses, anti-aging results, "instead of Botox/fillers", before/after credited to NAD+, energy or skin
@@ -31,7 +31,7 @@ promises, doses, prices, "what I use / I take".
 | middle | Same-spot strength routine with a label per move, 7-10 s cut (N205/N303/N305 family) + "Read caption 👇", NAD+ as one habit in the caption | MSL | promising: needs an outlier check in ViralHunter |
 | middle | Morning glow routine at the kitchen counter, product-free steps, NAD+ as one habit in the caption (N509/N510) | GBL | N510 needs D-011 |
 | bottom | Couple age-label humor + ENERGY (M01/M02, 75x) | MSL | usable |
-| bottom | "Guess my age" pop-ups on a labeled AI character (N514) / "my under-eyes at 50s" photo carousel (N513) + GLOW | GBL | needs D-012 + D-016 |
+| bottom | "Guess my age" pop-ups on a labeled AI character (N514) / "my under-eyes at 50s" photo carousel (N513) + RADIANT | GBL | D-012 + D-016 approved |
 
 ## 4. Ready-to-produce NAD+ packets (Brain-approvable once their format is usable)
 Ages appear only as on-screen labels on AI characters. Captions follow §2. Cast is in `cast.md`.
@@ -46,9 +46,9 @@ Ages appear only as on-screen labels on AI characters. Captions follow §2. Cast
    "Comment ENERGY for the link". #ad caption with the ENERGY facts.
 5. **GBL top · A01 comparison**: "Brows at 50: tweezers 🤢 vs spoolie 😍". Team 1 or 2, send line. (Solae-free.)
 6. **GBL middle · morning glow routine (pending D-011)**: Marisol at the counter: water, SPF, brushed-up brows,
-   10 s, "Read caption 👇". Caption lists the steps + "comment GLOW for our 7-day glow checklist" (after D-016).
+   10 s, "Read caption 👇". Caption lists the steps + "comment RADIANT for our 7-day glow checklist" (live Dec 8).
 7. **GBL bottom · "Guess my age" + GLOW (pending D-012/D-016)**: Dee on the couch, viewer guesses pop up, reveal
-   label "62 (AI character)", caption: GLOW facts + "Comment GLOW for the link", #ad.
+   label "62 (AI character)", caption: GLOW facts + "Comment RADIANT for the link", #ad.
 8. **Christmas couple dance (pending D-011)**: Ray and Joan in the living room by the tree, 9 s cut, "After 35 years
    together, he still…" text build. Top funnel, follow CTA. MSL + CEC.
 
