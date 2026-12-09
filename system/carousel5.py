@@ -4,7 +4,8 @@ Usage: python3 carousel5.py config.json
 Config: out_prefix (writes <prefix>_1.jpg ... _5.jpg), video (source winner, frames used as backgrounds),
         frame_times [5 seconds], theme ("blush"|"night"), handle, ai_label,
         slides: [{title, body (optional, \\n allowed), small (optional)}] x5  (slide 1 = hook, 2-4 = points,
-        5 = checklist + send line). Emoji allowed (Noto Color Emoji).
+        5 = checklist + send line). v_align "center" (default, D-023) or "top" (legacy); center_y (0.5; a slide may override it, e.g. 0.68 to sit below centered faces).
+        No emoji in on-screen text (Compendium Part 9).
 """
 import json, sys, os, subprocess, tempfile, unicodedata
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -58,13 +59,21 @@ for i, sl in enumerate(C['slides']):
     if i > 0: bg = bg.filter(ImageFilter.GaussianBlur(6))
     im = bg.convert('RGBA'); shade = Image.new('RGBA', (W, H), (20, 12, 20, 70 if i == 0 else 140)); im.alpha_composite(shade)
     d = ImageDraw.Draw(im)
-    y = 110 if i == 0 else 180
-    y = draw(im, d, sl['title'], y, F('Poppins-Bold.ttf', 72 if i == 0 else 60), (255, 255, 255))
-    if sl.get('body'):
-        y += 30
-        y = draw(im, d, sl['body'], y, F('Poppins-Medium.ttf', 50), (255, 255, 255), align='left' if i == 4 else 'center', x0=140)
-    if sl.get('small'):
-        draw(im, d, sl['small'], H - 300 if i else H - 220, F('Poppins-Bold.ttf', 44), ACC)
+    def block(img, dr, y0):
+        y = draw(img, dr, sl['title'], y0, F('Poppins-Bold.ttf', 72 if i == 0 else 60), (255, 255, 255))
+        if sl.get('body'):
+            y += 30
+            y = draw(img, dr, sl['body'], y, F('Poppins-Medium.ttf', 50), (255, 255, 255), align='left' if i == 4 else 'center', x0=140)
+        if sl.get('small') and C.get('v_align', 'center') == 'center':
+            y += 40; y = draw(img, dr, sl['small'], y, F('Poppins-Bold.ttf', 44), ACC)
+        return y
+    if C.get('v_align', 'center') == 'center':  # D-023: text block dead center in the safe zone (default)
+        scratch = Image.new('RGBA', (W, H)); hgt = block(scratch, ImageDraw.Draw(scratch), 0)
+        block(im, d, int(H * sl.get('center_y', C.get('center_y', 0.5)) - hgt / 2))
+    else:  # legacy top layout (pre-D-023)
+        block(im, d, 110 if i == 0 else 180)
+        if sl.get('small'):
+            draw(im, d, sl['small'], H - 300 if i else H - 220, F('Poppins-Bold.ttf', 44), ACC)
     sm = F('Poppins-Medium.ttf', 28)
     d.text((W // 2, H - 80), f"{C.get('ai_label', 'AI-generated')}  ·  {C.get('handle', '')}  ·  {i + 1}/5", font=sm, fill=(255, 255, 255), anchor='mt', stroke_width=3, stroke_fill=(0, 0, 0))
     out = f"{C['out_prefix']}_{i + 1}.jpg"; im.convert('RGB').save(out, quality=90); outs.append(out)

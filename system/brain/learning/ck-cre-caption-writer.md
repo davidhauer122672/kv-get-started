@@ -8,6 +8,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 ## Run log and candidate lessons
+- 2026-12-09 (improvement shift 06 ET): follow-first line added to keyword captions MSL_T02 and CEC_T01 (Part 8); GBL_K01 caption rewritten (opening line matched GBL_R03, send line matched GBL_R01, no follow line); GBL_R03 opening rewritten pain-point-first (it repeated GBL_A01 of Dec 7 word for word). Result: shared-sentence scan over all same-page captions since Dec 3 finds 0 shared lines among queued items (only posted A01/A02 pairs remain); qa_check PASS. Candidate lesson: a hook-echo first line copied from the source winner collides with that winner's caption inside 7 days (evidence: GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03); write remake captions with a new pain-point opening by default.
 
 ## Retired versions
 (none)

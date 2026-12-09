@@ -1,0 +1,41 @@
+{
+ "out_prefix": "v/GBL_K01_soft_brows",
+ "video": "v/GBL_A01_brow_habit_choices_up.mp4",
+ "frame_times": [
+  4.4,
+  0.2,
+  3.3,
+  8.0,
+  11.0
+ ],
+ "crop_top": 240,
+ "theme": "blush",
+ "handle": "@glowandbrowlab",
+ "ai_label": "AI-generated",
+ "v_align": "center",
+ "center_y": 0.5,
+ "slides": [
+  {
+   "title": "Brows getting thinner every year?\nTweezers vs a spoolie",
+   "small": "Swipe for 3 swaps, then tell us 1, 2 or 3",
+   "center_y": 0.69
+  },
+  {
+   "title": "1. Put the tweezers down",
+   "body": "Plucking a little more every week can leave brows looking thinner. Tidy only the obvious strays."
+  },
+  {
+   "title": "2. Brush up with a spoolie",
+   "body": "Brushing brows up and out makes them look fuller and softer in seconds."
+  },
+  {
+   "title": "3. Go one shade softer",
+   "body": "Light, hair-like strokes in a soft shade look more natural than one hard line."
+  },
+  {
+   "title": "Soft brow checklist",
+   "body": "• Spoolie every morning\n• Tweezers only for strays\n• Soft shade, light strokes\n• Gentle makeup removal",
+   "small": "Send this to a friend who over-plucks"
+  }
+ ]
+}

@@ -2902,7 +2902,7 @@
     "comment_magnet": false,
     "est_posted": "2026-11-25",
     "expires": "2026-12-16",
-    "status": "fresh",
+    "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
@@ -3242,7 +3242,7 @@
     "comment_magnet": false,
     "est_posted": "2026-11-17",
     "expires": "2026-12-08",
-    "status": "expiring",
+    "status": "expired",
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
@@ -3279,7 +3279,7 @@
    }
   ]
  },
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "usable_counts": {
   "beauty": 18,
   "health_msl": 16,
