@@ -1,0 +1,191 @@
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.0, 2026-12-08)
+Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
+This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
+labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
+working detail; **where any file, skill, prompt or habit disagrees with this Compendium, this Compendium wins.**
+
+## Part 0. Precedence and change control
+1. Order of authority: (a) law and platform policy -> (b) this Compendium -> (c) approved decisions in
+   `governance.md` -> (d) the detail files in Part 16 -> (e) skills in `.claude/skills/` -> (f) bot judgment.
+2. Compliance beats growth, always. No growth target, deadline or instruction overrides Part 6.
+3. Only David changes this Compendium, governance, SOPs, gates, pages, channels, products, keywords, cast, budget or
+   proof rules. The Brain drafts the change as a `governance.md` proposal with evidence; David approves or declines.
+   Each approved change gets a decision number (D-0xx), a date, and an edit here with the version bumped.
+4. The Brain may decide alone only what Part 11 lists as Brain authority.
+5. Superseded rules (kept for history, never applied): page split D-005/D-006 (24/day by page), CEC 1/day until
+   Dec 28, health.md "MSL up to 3/day", J4 ramp limit, rulebook Stage 0 "2 posts/day", "1 of every 4 posts is an
+   AI host", AI-host talking lists, static compare grids, brand-photo #ad promos, keyword GLOW (now RADIANT).
+
+## Part 1. Studio, pages and channels
+| page | category | promise | channels |
+|---|---|---|---|
+| Mind & Sleep Lab (MSL) | health | better evenings and energy after 50, research-first | Instagram, Facebook, TikTok, YouTube |
+| Glow & Brow Lab (GBL) | beauty | easy beauty that works with your age | Instagram, Facebook, TikTok, YouTube |
+| Calm Evening Club (CEC) | health | slow, calm evenings, Facebook community | Facebook |
+9 channels in total. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
+Identity that never changes per page: promise, cast (Part 5), keywords (Part 8), labels. Brand colours only on our
+own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227, CEC amber #D9822B / sage #8FA98A.
+
+## Part 2. Volume and schedule (D-017, from Dec 10, 2026)
+1. **3 completely different posts per channel per day. Each post lives on ONE channel only.** 9 channels = 27/day.
+2. "Different" means a different video or carousel: a new hook line, new on-screen text, new caption and a different
+   cut at minimum. One set of footage may feed several channels only as such a re-cut; never the same file twice.
+3. Mix per day: 15 top / 9-10 middle / 2-3 bottom. Bottom posts: MSL Instagram and GBL Instagram daily, CEC Facebook
+   on even dates. TikTok and YouTube carry top and middle only.
+4. Each account's 3 posts are at least 2 hours apart. Posting hours 07:20-14:20 and 18:20-21:20 ET; 15:00-18:00 unused.
+   The exact grid is `daily_plan.md`; the posting runner fires at :22 each slot hour.
+5. Caps are hard: `qa_check.py` blocks any item that names more than one channel or a 4th post on a channel that day.
+6. When budget or time can't cover 27: fill bottom slots, then one top post per channel, then the rest; report the
+   shortfall. Never pad with a post that fails Part 3 or Part 6.
+
+## Part 3. Proof rule: nothing is made without proof
+1. Every post names a `format_id` from `formats_library.json` that `formats_check.py` marks **usable TOP tier**, or is
+   a remake of our own RISING/WINNER post. No proof = no production.
+2. TOP tier = >= 50x outlier, or >= 1M views, or our own riser. Freshness: posted within 21 days; >= 1M-view formats
+   stay usable 60 days (D-011). Comment magnets (>= 1,000 comments and comments >= 50% of likes) are usable in
+   bottom slots only (D-012).
+3. Post dates come from the source (Instagram shortcode decoding, ViralHunter age). Unknown age = unverified = not
+   usable alone.
+4. Facts must be on the approved facts list (Part 6.2). New facts need research backing and David's approval.
+5. Formats are refreshed weekly (Sunday ViralHunter task) and on every new source (Part 13).
+
+## Part 4. Craft standards (every post)
+1. Length 7-10 s by default; crop longer references to their best 7-10 s. Carousels: 5 slides, 1080x1350.
+2. Packaging first (J1): write the frame-1 hook line and pick the cover frame (`cover_offset_ms`) before generating.
+3. Arc (J2): hook (0-2 s, pattern break + named audience) -> tension -> payoff -> CTA.
+4. Hook on screen from frame 1, upper third, readable in under 2 s. No freeze frames; every clip moves (a zoom on a
+   still doesn't count). "Read caption 👇" cue in the last 2-3 s of middle and bottom posts.
+5. Style: copy the look of the post the `format_id` names (setting, light, colour, camera, text style, music mood,
+   pacing) (D-014). Copy the style, never the footage, words or people.
+6. Series and growth rules: comparison core (G1), one named send line per video and checklist end frame on
+   education posts (G2), "Team 1 or Team 2? Comment 1 or 2 👇" on comparisons (G3), 3 remakes of every
+   WIN/RISING within 72 h plus a next-day carousel (G5), pivot after 10 posts with no riser (J3), one transplant-arm
+   post per page per day until the Dec 21 verdict (J5).
+7. Hook library and brow-stamp beat sheets: skills `ck-vs-hooks`, `ck-brow-stamp-videos`.
+
+## Part 5. Cast (D-003, D-013)
+1. Locked roster: MSL Joan (58), Ray (61), Joan & Ray; GBL Marisol (54), Dee (62), Dee & Kayla (34); CEC Evelyn
+   (66), Evelyn & Walt (69). Bibles and reference sheets in `cast.md`; one locked reference sheet per character.
+2. Every character is fictional, AI-generated and labeled AI. Ages appear only as on-screen labels, never in dialogue
+   as a personal claim. No invented life stories presented as real.
+3. Characters never claim to use, take, buy or own a product, never give medical advice, never present as doctors
+   or professionals. Banned: "I use", "I take", "what we take", "my favorite", "until I tried this", "where I got mine".
+4. New characters only with David's approval.
+
+## Part 6. Compliance (never waived)
+### 6.1 Claims
+- Never say or imply that anything treats, cures, heals, reverses, prevents or guarantees. No before/after results
+  credited to a product. No prices. No doses. No "instead of Botox/fillers", "aging backwards", "fixes your skin".
+- Beauty wording: "fuller-looking brows"; never permanent or medical. Beauty demos labeled "AI-generated demo".
+### 6.2 Approved facts (the only product statements allowed)
+- NAD+ ENERGY (MSL): a molecule every cell uses to turn food into energy; levels tend to decline with age; research
+  on NAD+ supplements in people is still early.
+- NAD+ GLOW angle (GBL, D-016): skin cells use NAD+ for energy and everyday repair work, like every cell; levels tend
+  to decline with age; research on NAD+ supplements and skin is still early.
+- Magnesium (CEC): a mineral used in hundreds of body processes, including muscle and nerve function; many adults
+  don't get enough from food; research on magnesium and sleep is limited and mixed; ask a doctor first if on
+  medication or with kidney problems.
+- Solae brow stamp (GBL): stamp, press, done; fuller-looking brows in seconds; no steady hand needed.
+### 6.3 Required lines and labels
+- "AI-generated" in every caption, on screen, and the platform AI label set on every channel.
+- Any post or comment carrying an affiliate link or product pitch: "#ad" (first in the caption for supplements).
+- Supplement posts and DMs: "Talk to your doctor before starting a supplement."
+- Health and NAD+ captions end: "General education, not medical advice."
+### 6.4 Platform rules
+- TikTok: never #ad, affiliate links, "link in bio" or a "comment WORD" offer (branded-content rule); use
+  `caption_tiktok`. YouTube: no AI-host items, no #ad or affiliate items. CEC: Facebook only.
+- Never buy followers, likes, comments or views. Any warning, strike or reach restriction: pause product posts on
+  that account 7 days and tell David.
+### 6.5 Originality (D-004)
+- Our own cast, our own words, own or licensed-stock motion only. Never another creator's footage, voice, music
+  stems, characters or motion drivers. Never reuse a competitor's or example's text word for word or near it, and
+  never reuse our own caption twice. Sources give structure only.
+- No real person's likeness; no retailer or brand names in hooks other than our own product's.
+### 6.6 Consent and decency
+- Scenes show consent before anyone touches anyone (store-approach styles: she agrees on camera first). No anger,
+  threats or humiliation as a hook; fails are harmless and comic. No content aimed at minors.
+
+## Part 7. Funnel (D-001, D-005)
+| stage | job | product | where |
+|---|---|---|---|
+| top | reach: comments, shares, follows | none | every channel |
+| middle | value people save: routine, list, comparison | product only as one habit in the caption | every channel (product mention only on IG/FB) |
+| bottom | conversion: the caption sells | #ad, affiliate via keyword DM or FB comment link | MSL IG, GBL IG daily; CEC FB even dates |
+Direct #ad posts: max 1 in 5 per page (G4). Sell in the DM, not the feed: the keyword DM sends the free checklist
+first, then the disclosed affiliate line.
+
+## Part 8. Keywords and DM automation
+| page | keyword | sends | status |
+|---|---|---|---|
+| MSL | WINDDOWN | 7-night wind-down list + disclosed NAD+ link | live (EverSell, Instagram) |
+| MSL | ENERGY | NAD+ link (older trigger) | live, legacy |
+| GBL | BROWS | Solae link (+ 7-day brow checklist) | live (EverSell, Instagram) |
+| GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
+| CEC | UNWIND | calm evening checklist + disclosed magnesium link | live (Meta, Messenger) |
+Only keywords in `qa_check.py` KEYWORDS_LIVE may be offered. A new keyword needs David's approval and a passed test
+from an account that has never commented on the page. Keyword CTAs add a follow-first line.
+
+## Part 9. Captions, first comments and replies
+- Caption shape: hook echo -> one fact or tip -> keyword or question CTA -> follow-first line -> required lines ->
+  3-5 hashtags. End with a question where possible. 1-3 emoji in the caption, none in on-screen text.
+- Keyword captions: skill `ck-keyword-captions`. Every caption is new wording.
+- First comment on every IG/FB post (first_comment.md): structure only, fresh wording; product comments carry #ad;
+  Facebook product comments carry the affiliate link "(affiliate link, #ad)".
+- Replies: once per top-level comment within 48 h, max 20 per run per account; short, warm, on-topic, no links, no
+  product, no medical claims; "Sent! Check your DMs 💌" only for live keywords. Never reply to abuse or spam; never
+  delete or hide comments.
+
+## Part 10. Production and budget (D-010)
+- 3,000 Higgsfield credits a month, flexible by day, kept on pace (about 100/day). No paid spend of any amount
+  without David's approval (rulebook stages and kill rules apply).
+- Cheapest proven path first: local renders and carousels, gpt_image_2_6 stills, grok_video_v15_lite 5 s clips,
+  reuse of winner clips and cast reference images. Every day's spend goes in the `daily_plan.md` ledger.
+- Every item is hosted, then queued with `pipeline.py queue add`, with: id, page, channel, category, funnel, format,
+  format_id, format_source, test_arm, remake_of, cover_offset_ms, video_url(+alt), caption, caption_tiktok,
+  first_comment(_fb), is_ai_generated, ai_host, ad, affiliate, keyword, date, slot, and platforms = exactly one
+  channel.
+
+## Part 11. Approval gates and authority (D-007)
+A post is approved by the Brain only when ALL pass: (1) usable TOP format or own riser; (2) funnel tag matches the
+grid; (3) approved facts only; (4) labels and required lines; (5) craft standards; (6) cast rules; (7) originality;
+(8) one channel and the cap; (9) `qa_check.py` passes. Compliance can block any item.
+Brain authority: approve passing posts, plan the grid, pick usable formats, assign bots, spend inside budget, write
+captions/comments/replies inside the rules, make G5 remakes. Everything else is David's (Part 0.3).
+
+## Part 12. Measurement and learning
+- Targets: engagement >= 2% of views; follows 3-15 per 1,000 views; avg watch >= 50% (>= 100% under 10 s); skip rate
+  < 25%; DM rate >= 0.2%; RPM >= $0.50 on GBL by day 30.
+- 24 h failing check and 72 h review (analytics_playbook.md). Compare by channel, funnel stage and format_id.
+- Retire a topic after 2 fails (30 days); a hook id after 2 fails (7 days); pivot after 10 posts with no riser.
+- Lessons go into `knowledge.md` as PROVEN / REJECTED with evidence and date.
+- Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
+  format refresh, Monday scorecard.
+
+## Part 13. Knowledge intake (every source David gives)
+Log as `sources/SRC-NNN`, extract, compare with viral evidence and our metrics, mark PROVEN / PROMISING / REJECTED,
+and ask David exactly 10 questions (purpose, scope, authority, proof, conflicts, compliance, assets, resources,
+measurement, alignment) before anything changes. PROVEN items inside these rules go to production; anything that
+changes a rule becomes a proposal. New skills built from a source live in `.claude/skills/` and are bound by this
+Compendium.
+
+## Part 14. Prohibited, at a glance
+First-person product use by AI cast · medical or permanent claims · prices or doses · unlabeled AI · missing #ad ·
+TikTok/YouTube product posts · copied footage, words or motion · invented personal ages or life stories · unconsented
+touching · buying engagement · cross-posting one post to several channels (from Dec 10) · offering a keyword that
+isn't live · typing passwords · any change to these rules without David.
+
+## Part 15. Decision register (all approved by David)
+D-000 Brain + 50 bots, 10 questions per source · D-001 affiliate first, funnel labels · D-002 NAD+ ENERGY (MSL) and
+GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D-005/D-006 24/day page split
+(superseded by D-017) · D-007 Brain approves posts, David approves governance · D-008 per-page identity · D-009 morning
+plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
+bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
+daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
+one channel per post, 27/day · D-018 this Compendium v1.0 is the single content criteria (Dec 8 2026).
+
+## Part 16. Detail files (bound by this Compendium)
+`BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `intake_protocol.md` ·
+`cast.md` · `page_identity.md` · `nad_upgrade.md` · `knowledge.md` · `../formats_library.json` + `../formats_check.py`
+· `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
+`../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
+skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions` · bots `.claude/agents/ck-*.md`.

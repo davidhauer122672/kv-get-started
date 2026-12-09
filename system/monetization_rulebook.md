@@ -1,3 +1,5 @@
+> Governed by system/brain/COMPENDIUM.md (Coastalkey Content Creation Governance Compendium). Where this file disagrees, the Compendium wins.
+
 # Monetization rulebook (David asked for it Dec 7; overrides earlier volume/spend notes where they conflict)
 Goal hierarchy: revenue per 1,000 views (RPM) first, owned audience (email) second, followers third.
 2M followers in 30 days needs ~130-670M views (0.3-1.5% follow rate); not a planning target. Planning target for

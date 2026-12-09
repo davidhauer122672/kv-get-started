@@ -12,12 +12,13 @@ MSL 11, GBL 12. Caps are enforced by qa_check.py and the posting runner (D-015).
 | 11:20 | MSL facebook middle · GBL youtube top |
 | 12:20 | MSL instagram middle · GBL facebook top |
 | 13:20 | GBL instagram middle · MSL tiktok middle |
-| 14:20 | CEC facebook middle · GBL tiktok middle |
-| 18:20 | CEC facebook bottom · MSL facebook top · MSL youtube middle |
+| 14:20 | CEC facebook middle · GBL tiktok middle · GBL youtube middle |
+| 18:20 | CEC facebook bottom on even dates, middle on odd dates · MSL facebook top · MSL youtube middle |
 | 19:20 | MSL instagram bottom · GBL tiktok top |
-| 20:20 | GBL instagram bottom · MSL tiktok top · GBL youtube middle |
+| 20:20 | GBL instagram bottom · MSL tiktok top |
 | 21:20 | GBL facebook middle · MSL youtube top · GBL youtube top |
-Totals: 27 = 9 channels x 3; 15 top / 9 middle / 3 bottom. Bottom products: MSL NAD+ (ENERGY), GBL Solae (BROWS) or
+Totals: 27 = 9 channels x 3; 15 top / 9-10 middle / 2-3 bottom. CEC sells every other day so each page stays at
+or under 1 #ad post in 5 (G4). Every account has its 3 posts at least 2 hours apart. Bottom products: MSL NAD+ (ENERGY), GBL Solae (BROWS) or
 NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 
 ## Credit ledger (budget D-010: 3,000 a month, flexible by day)

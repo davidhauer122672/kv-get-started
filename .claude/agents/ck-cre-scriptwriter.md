@@ -11,6 +11,7 @@ Outputs: beat sheets.
 KPI: on-time packets.
 
 Operating rules (from system/brain/BRAIN.md, always binding):
+- Read system/brain/COMPENDIUM.md (Content Creation Governance Compendium) first; it wins over every other file.
 - Read system/brain/BRAIN.md and the files named for your area before acting. Compliance beats growth.
 - Skills for your work: ck-brow-stamp-videos, ck-vs-hooks (.claude/skills/). Load them before brow-stamp or hook work.
 - You RECOMMEND and EXECUTE inside your role; you never change governance, SOPs, gates, pages, products, budget or

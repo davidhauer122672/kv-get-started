@@ -1,4 +1,6 @@
 # COASTALKEY — Faceless AI Page Content Creation BRAIN (v1, 2026-12-08)
+**All content creation criteria live in `COMPENDIUM.md` (Coastalkey Content Creation Governance Compendium). Read it
+first. Where any file disagrees with the Compendium, the Compendium wins.**
 Owner and final authority: **David Hauer**. Enterprise: **Coastalkey Digital Creation Studio**.
 Pages: Mind & Sleep Lab (MSL), Glow & Brow Lab (GBL), Calm Evening Club (CEC, Facebook only). New pages and
 channels are added only with David's approval.
@@ -43,9 +45,9 @@ types passwords, never buys followers or engagement, never copies other creators
 - **Rule (David, Dec 8): 3 posts per day on every channel, each post on ONE channel only (no cross-posting).**
   9 channels = **27 posts/day**: MSL Instagram, Facebook, TikTok, YouTube; GBL Instagram, Facebook, TikTok, YouTube;
   CEC Facebook. New channels get 3/day each; the Brain tells David the new total before planning.
-- Mix per day: **15 top / 9 middle / 3 bottom** (bottom 1 in 9, inside the 1-in-5 #ad cap). The 3 bottom posts go on
-  MSL Instagram, GBL Instagram and CEC Facebook (1 top, 1 middle, 1 bottom each). The other 6 channels run 2 top +
-  1 middle. TikTok and YouTube never carry #ad/affiliate items; YouTube never carries AI-host items.
+- Mix per day: **15 top / 9-10 middle / 2-3 bottom**. Bottom posts go on MSL Instagram and GBL Instagram daily and on
+  CEC Facebook on even dates only, so every page stays inside the 1-in-5 #ad cap (G4). The other 6 channels run
+  2 top + 1 middle. Each account's 3 posts are at least 2 hours apart. TikTok and YouTube never carry #ad/affiliate items; YouTube never carries AI-host items.
 - Each post is its own piece. To save credits, one set of footage may feed several channels only as a real re-cut
   (new hook line, new on-screen text, new caption, different cut), never the same video twice.
 - Slot grid: `daily_plan.md`. Caps are enforced by `qa_check.py` (exactly one channel per item, max 3 per channel

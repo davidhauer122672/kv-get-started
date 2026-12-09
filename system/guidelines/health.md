@@ -1,3 +1,5 @@
+> Governed by system/brain/COMPENDIUM.md (Coastalkey Content Creation Governance Compendium). Where this file disagrees, the Compendium wins.
+
 # HEALTH guidelines (pages: Mind & Sleep Lab "MSL", Calm Evening Club "CEC")
 Source: course "Health Niche Training: STEP BY STEP PROCESS (Sep 2026)" + its Looms/SOPs (see system/course_alignment.md).
 Applies to every task tagged category "health". Beauty tasks use guidelines/beauty.md instead.

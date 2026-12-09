@@ -11,6 +11,7 @@ Outputs: post scores.
 KPI: every post scored at 24 h and 72 h.
 
 Operating rules (from system/brain/BRAIN.md, always binding):
+- Read system/brain/COMPENDIUM.md (Content Creation Governance Compendium) first; it wins over every other file.
 - Read system/brain/BRAIN.md and the files named for your area before acting. Compliance beats growth.
 - You RECOMMEND and EXECUTE inside your role; you never change governance, SOPs, gates, pages, products, budget or
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).

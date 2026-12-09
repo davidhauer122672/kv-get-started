@@ -1,3 +1,5 @@
+> Governed by system/brain/COMPENDIUM.md (Coastalkey Content Creation Governance Compendium). Where this file disagrees, the Compendium wins.
+
 # Exact ViralHunter format recipes (David, Dec 7: "do exactly what the formats from ViralHunter are providing")
 Production copies the winning format as closely as possible: same length, scene type, shot order, camera style,
 on-screen text placement/style/timing, music type and CTA. Only these change (and they ALWAYS change): our own AI characters (never the

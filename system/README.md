@@ -1,3 +1,5 @@
+> Governed by system/brain/COMPENDIUM.md (Coastalkey Content Creation Governance Compendium). Where this file disagrees, the Compendium wins.
+
 # Mind & Sleep Lab production system
 > **Coastalkey BRAIN (Dec 8):** every content decision now runs through `system/brain/BRAIN.md` (50-bot org in
 > `system/brain/org_chart.md`, governance ledger `system/brain/governance.md`, intake + 10 questions per source).

@@ -1,3 +1,5 @@
+> Governed by system/brain/COMPENDIUM.md (Coastalkey Content Creation Governance Compendium). Where this file disagrees, the Compendium wins.
+
 # BEAUTY guidelines (page: Glow & Brow Lab "GBL")
 Source: course "Beauty Niche Training: STEP BY STEP PROCESS (Aug 2026)", walkthrough video "How to Navigate Beauty Niche
 Training", Looms "Account Metrics + Warm Up", Eyebrow Stamp tutorial + "Eyebrow Stamp Prompts" doc. Checked Dec 7, 2026.

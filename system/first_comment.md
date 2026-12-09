@@ -1,3 +1,5 @@
+> Governed by system/brain/COMPENDIUM.md (Coastalkey Content Creation Governance Compendium). Where this file disagrees, the Compendium wins.
+
 # Automatic first comment (David, Dec 7)
 Every post gets ONE comment from the page's own account immediately after it publishes, aligned with that video.
 STRUCTURE ONLY from the example David gave (a competitor's caption): hook echo -> one fact -> keyword CTA -> a reason to
