@@ -334,10 +334,11 @@
   "date": "2026-12-09",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "ok:buffer:6b198ea71875c1663d7c9a70",
+   "facebook": "ok:buffer:6b198ecf90cc519c49159f8f",
+   "youtube": "ok:https://www.youtube.com/watch?v=jkpzd30K4YI",
+   "tiktok": "ok:buffer:6b198eba45ebad6d3fbd2139",
+   "first_comment": "ok:ig; fb err:buffer refuses firstComment on Facebook reels"
   },
   "format_id": "A01",
   "funnel": "top",
@@ -495,10 +496,11 @@
   "date": "2026-12-09",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending",
+   "instagram": "ok:17924682555239902",
    "facebook": "skip:brain-hold (on-screen \"Comment WINDDOWN\" but WINDDOWN DM is live on Instagram only, Part 8/14)",
    "youtube": "skip:policy",
-   "tiktok": "skip:branded"
+   "tiktok": "skip:branded",
+   "first_comment": "ok:ig"
   },
   "history": [
    "2026-12-09 improvement shift 06 ET: affiliate=true (WINDDOWN DM sends the disclosed NAD+ link; system/README.md TikTok branded-content rule, Compendium 6.4), TikTok/YouTube skipped; follow-first line added (Part 8); Facebook copy no longer offers WINDDOWN (live on Instagram only), gives list steps instead",
