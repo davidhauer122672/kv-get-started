@@ -46,6 +46,33 @@ Source: https://www.instagram.com/p/DgdQZYxBohP/ (sister post DgbWgr5uFON 75.4x 
 
 ## HEALTH R2 — "AI host B-roll + text (READ CAPTION)" (strongerwith.sofia, 3.6x) — used for CEC_E01 (calm/CEC_E01.json).
 
+## HEALTH R3 — "Husband at the door" (weekly refresh Dec 8; beats R1: 4.46M / 2.17M vs 75x on 56K)
+Sources: miajoneswellness https://www.instagram.com/p/Df_GhqWRtzL/ (495x, 4.46M, 27 s), ageless_with_ava
+https://www.instagram.com/p/DgBUdblzEHR/ (713x, 2.17M, 30 s), agelessella.nad https://www.instagram.com/p/DgkhGZ9R4q-/ (690x, 16 s).
+Library M12 (MSL), C04 (CEC); older DFY family N207-N209.
+- Setting: warm home hallway or bedroom doorway at golden hour/evening, front door in the back of frame, soft practical lights.
+- Shot: one continuous shot (or 2 cuts), camera behind and slightly beside the wife at chest height.
+  HOOK 0-3 s: she waits facing the door; the "years together" line is on screen from frame 1.
+  TENSION 3-8 s: door opens, the husband steps in (smart jacket); she reacts (hands to head, sways toward him).
+  PAYOFF 8-14 s: he breaks into a playful dance in the doorway, she laughs; optional cut to his laughing close-up.
+  CTA 14-16 s: second text line (a question about what keeps them going at their two on-screen ages) then the keyword line.
+- On-screen text: white bold sentence case, centered in the safe zone (D-023), lines stack top to bottom; ages only as labels.
+  Write NEW lines every time. CTA offers our free checklist (MSL WINDDOWN, CEC UNWIND), never "what we take" (Compendium 5.3).
+- Audio: trending upbeat or romantic song, no voice. Length: crop to 10-16 s (Compendium 4.1 default 7-10 s; the hook and CTA must fit).
+- Cast: MSL Joan & Ray, CEC Evelyn & Walt (evening, cosy). Caption per Compendium Part 9 + "AI-generated".
+
+## HEALTH R4 — "Age ledger" text block (weekly refresh Dec 8; 1,316x / 1.12M)
+Sources: katie_wellness_tips https://www.instagram.com/p/DggUIc4BrtG/ (1,316x, 1.12M, 11 s), ageless_with_ava
+https://www.instagram.com/p/DgObrSSTlqk/ (302x, 1.07M), sloane.digital.ai https://www.instagram.com/p/Df92kndxguv/ (653x, 8 s),
+agelessnora https://www.instagram.com/p/Dgd6QqhJXUE/ (605x). Library M11, M15, T11.
+- Shot: one continuous shot of one character doing something light (dancing on a terrace at dusk under string lights, pouring
+  coffee/tea at a kitchen counter). Paper confetti or soft motion so the clip never freezes.
+- On-screen text (whole video, centered block, readable in 2 s for line 1): header "being <decade> is <word>...", then 4-5 short
+  age swaps in the pattern "on paper <label age> / at <moment> <funny age>", last line a music or evening moment. Our own swaps
+  every time (MSL: bedtime, 9 PM, getting up; CEC: tea, porch, early nights). Ages are on-screen labels only.
+- Audio: trending song, no voice. Length 8-11 s. CTA in caption (keyword checklist) + "Read caption 👇" in the last 2 s.
+- Cast: MSL Joan (58) or Ray (61); CEC Evelyn (66). Middle-funnel; no product on screen.
+
 ## JAKE TRAN RULES (approved by David, Dec 7) — apply to EVERY recipe
 J1 PACKAGING FIRST: before any generation, write (a) the on-screen hook line for 0-2 s, (b) the cover frame: pick the
    most striking moment and store "cover_offset_ms" in the queue item (posting sets it as the Reel/Short cover).

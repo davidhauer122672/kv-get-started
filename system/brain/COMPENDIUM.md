@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.6, 2026-12-08) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.7, 2026-12-08) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -245,3 +245,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.4 | 2026-12-08 | David's answers to SRC-003 and SRC-004: D-020 to D-028 approved (comment-reason hooks, caption collisions, FB CTA, centered safe zone, long-form test, Hairline Powder + Nail Pen, ViralHunter cross-reference standing rule, CEC uses walking/mobility formats, B17-B19 fresh to Jan 18) | David, Dec 8 10:27 PM |
 | 1.5 | 2026-12-08 | Keywords set to HAIRLINE and NAILPEN (EverSell flagged HAIR matching "chair"/"hair" and PEN matching "open"/"happen"); EverSell triggers created with checklists and disclosed links | David D-025 + Brain, Dec 8 |
 | 1.6 | 2026-12-08 | Part 18: bot SOPs (sops.py), learning mode, weekly grading, Improvement Policies and SOP replacement, workflows, hourly improvement shift (D-029, D-030) | David, Dec 8 10:50 PM |
+| 1.7 | 2026-12-08 | Weekly ViralHunter refresh: 22 new library entries (B20-B26, M10-M15, C04-C05, A03-A04, T10-T14), new recipes HEALTH R3 (husband at the door) and HEALTH R4 (age ledger) in format_recipes.md, D-026 cross-reference marks (vh_check) on non-ViralHunter entries; no rule changed | Sunday format refresh task (Part 3.5, D-026) |

@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-07",
+ "captured": "2026-12-08",
  "source": "ViralHunter Videos, sort Outlier Score, last 90 days filtered to <= 3 weeks old, per bucket. Refresh weekly (see README).",
  "rule": "Every produced video must name one entry (or a fresher ViralHunter pick) in its queue item field format_source. No ViralHunter source = do not produce.",
  "how_to_use": "Pick an entry with status fresh/expiring from the page's section (or animated_comparison / transplant), copy its id + account + url + outlier + age into the queue item's format_source. Run `python3 system/formats_check.py --write` before planning; if a section has 0 usable entries, report \"stale formats library\" to David. Add new ViralHunter picks with captured=<date>, age as seen in ViralHunter (e.g. 4d, 2w).",
@@ -136,7 +136,8 @@
     "status": "expired",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "stale": true
    },
    {
     "id": "B07",
@@ -180,7 +181,8 @@
     "status": "expired",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "stale": true
    },
    {
     "id": "B09",
@@ -246,7 +248,8 @@
     "status": "expired",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "stale": true
    },
    {
     "id": "B12",
@@ -290,7 +293,9 @@
     "status": "unverified",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "quick brow-stamp demos: beutybliss_babe 228x 1.02M, browlyn_co 215x 1.26M"
    },
    {
     "id": "B14",
@@ -312,7 +317,9 @@
     "status": "unverified",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no car-POV brow outliers in Beauty/General (21 d)"
    },
    {
     "id": "B15",
@@ -336,7 +343,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "store-run brow family: bella_browsbeauty 4928x, thebrowshortcut 385x",
+    "stale": true
    },
    {
     "id": "B16",
@@ -360,7 +370,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "store brow family: bella_browsbeauty 4928x, browfi_co 208x",
+    "stale": true
    },
    {
     "id": "S3-DgNzBw",
@@ -385,7 +398,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no face-massage outliers in Beauty (only CEC 24x / MSL 12x)"
    },
    {
     "id": "S3-DgGAHO",
@@ -410,7 +425,9 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "\"N things to stop/start after 40\" text lists: lashtruth.nora 19x"
    },
    {
     "id": "S3-DgGYaX",
@@ -435,7 +452,9 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "habit text lists: lashtruth.nora 19x, 6x"
    },
    {
     "id": "S3-DgAnHG",
@@ -460,7 +479,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no 30-day challenge outliers in Beauty"
    },
    {
     "id": "S3-Df8Yo9",
@@ -485,7 +506,9 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no bedtime/wake-up skin outliers in Beauty"
    },
    {
     "id": "S3-DfHl5m",
@@ -510,7 +533,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "close-up then/now problem framing: thisuseris2pretty 522x, 7825x",
+    "stale": true
    },
    {
     "id": "B17",
@@ -532,7 +558,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "approved_until": "2027-01-18"
+    "approved_until": "2027-01-18",
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "Christmas store approach: bella_browsbeauty 4928x, thebrowshortcut DgjAAb0CYFk 385x"
    },
    {
     "id": "B18",
@@ -554,7 +582,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "approved_until": "2027-01-18"
+    "approved_until": "2027-01-18",
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "demo + product: thebrowshortcut 208x, browlyn_co 215x"
    },
    {
     "id": "B19",
@@ -576,7 +606,214 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "approved_until": "2027-01-18"
+    "approved_until": "2027-01-18",
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "store hook: thebrowshortcut 1356x, browfi_co 208x"
+   },
+   {
+    "id": "B20",
+    "account": "thebrowshortcut",
+    "age": "3d",
+    "outlier": "385.1x",
+    "views": "2.22M",
+    "likes": "8.4K",
+    "comments": "243",
+    "url": "https://www.instagram.com/p/DgjAAb0CYFk/",
+    "source_url": "https://www.instagram.com/p/DgjAAb0CYFk/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "R1 store-surprise brow stamp: 2-word pain-point hook + 'watch this' (Christmas store)",
+    "recipe": "format_recipes.md BEAUTY R1",
+    "bucket": "Beauty",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-05",
+    "structure": "Bright beauty store with Christmas decor; handheld POV; a woman in red holds still while a friend's hand brings the clear stamp to her brow; reveal smile; ALL-CAPS two-word pain-point question + a 'watch' command as one top line all video; trending holiday song, no narration; caption keyword CTA (BROWS) + follow line. ~15-20 s.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-05",
+    "expires": "2027-02-03",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B21",
+    "account": "browfi_co",
+    "age": "20d",
+    "outlier": "207.6x",
+    "views": "3.21M",
+    "likes": "",
+    "comments": "293",
+    "url": "https://www.instagram.com/p/Df5crIIvSJW/",
+    "source_url": "https://www.instagram.com/p/Df5crIIvSJW/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "R1 store-surprise brow stamp: gift-for-mom line (holiday)",
+    "recipe": "format_recipes.md BEAUTY R1",
+    "bucket": "Beauty",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-18",
+    "structure": "Blush-pink arched beauty store, terrazzo floor; selfie-height handheld; a shopper (50s, red top) is offered the stamp by a second woman, press shown in close-up, then a big smile reveal close to camera; one white sentence-case line at top naming a gift recipient + 2 emoji; no voice, trending audio; caption = keyword CTA only. 19 s.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 19,
+    "est_posted": "2026-11-18",
+    "expires": "2027-01-17",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B22",
+    "account": "bella_browsbeauty",
+    "age": "17d",
+    "outlier": "4928.2x",
+    "views": "26.54M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgBPwIIhfss/",
+    "source_url": "https://www.instagram.com/p/DgBPwIIhfss/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "R1 store-surprise brow stamp: drugstore aisle, named-audience Christmas line",
+    "recipe": "format_recipes.md BEAUTY R1",
+    "bucket": "General",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-21",
+    "structure": "Big-box drugstore beauty aisle, fluorescent light; handheld at shoulder height; friend's hand holds the clear stamp in frame from second 1, then presses it on a smiling woman (60s) while a second friend watches; one top line calling out women whose brows 'disappear' + gift angle; no voice. 21 s. Largest brow outlier this week (26.5M) - confirms R1 family across buckets.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 21,
+    "est_posted": "2026-11-21",
+    "expires": "2027-01-20",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B23",
+    "account": "beutybliss_babe",
+    "age": "20d",
+    "outlier": "227.7x",
+    "views": "1.02M",
+    "likes": "",
+    "comments": "2.4K",
+    "url": "https://www.instagram.com/p/Df4b_IZIhJi/",
+    "source_url": "https://www.instagram.com/p/Df4b_IZIhJi/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "brow-stamp quick demo: bold question hook (anytime/anywhere)",
+    "recipe": "skill ck-brow-stamp-videos",
+    "bucket": "Beauty",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-18",
+    "structure": "Short demo: ALL-CAPS question hook promising perfect brows on the go, quick press-and-lift close-ups, reveal; trending audio; comment-a-phrase CTA in caption. Same family as B06/B07 (now top tier by views).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-18",
+    "expires": "2027-01-17",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B24",
+    "account": "browlyn_co",
+    "age": "3d",
+    "outlier": "215.0x",
+    "views": "1.26M",
+    "likes": "2.0K",
+    "comments": "85",
+    "url": "https://www.instagram.com/p/Dgk6gDzqFgJ/",
+    "source_url": "https://www.instagram.com/p/Dgk6gDzqFgJ/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "no-eyebrows stamp demo (silent, text-led)",
+    "recipe": "skill ck-brow-stamp-videos",
+    "bucket": "Beauty",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-05",
+    "structure": "Same family as B08/B09: silent close-up stamp demo on sparse brows, single caption-style CTA line, no voice; short loop. Now top tier (1.26M, 215x).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-05",
+    "expires": "2027-02-03",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B25",
+    "account": "thebrowshortcut",
+    "age": "6d",
+    "outlier": "208.0x",
+    "views": "1.11M",
+    "likes": "",
+    "comments": "112",
+    "url": "https://www.instagram.com/p/DgdrJ6apYLE/",
+    "source_url": "https://www.instagram.com/p/DgdrJ6apYLE/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "R1 store-surprise brow stamp: named-audience opener ('ladies with barely-there brows') + holiday glow-up",
+    "recipe": "format_recipes.md BEAUTY R1",
+    "bucket": "Beauty",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-02",
+    "structure": "R1 shots; the hook names the exact audience first, then a holiday glow-up angle; caption keyword CTA.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-02",
+    "expires": "2027-01-31",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B26",
+    "account": "thisuseris2pretty",
+    "age": "10d",
+    "outlier": "522.3x",
+    "views": "220.5K",
+    "likes": "962",
+    "comments": "19",
+    "url": "https://www.instagram.com/p/DgSqIdFRz2a/",
+    "source_url": "https://www.instagram.com/p/DgSqIdFRz2a/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "product close-up: 'if it looks like this / you want it like this' 3-part problem framing",
+    "recipe": "format_recipes.md (TF5 product close-up)",
+    "bucket": "Beauty",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-28",
+    "structure": "Same family as B10: three quick body-area close-ups each split into 'looks like this' vs 'want it like this', then the product in hand; minimal text, trending audio. For GBL use it for HAIRLINE (part line) or brows, never a before/after credited to the product (Compendium 6.1): show the problem framing + an 'AI-generated demo' label.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-28",
+    "expires": "2026-12-19",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
    }
   ],
   "health_msl": [
@@ -662,7 +899,8 @@
     "status": "expired",
     "tier": "top",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "stale": true
    },
    {
     "id": "M05",
@@ -792,7 +1030,10 @@
     "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "mobility: thrivingwithdiane 771x, ageless_with_ava 105x",
+    "stale": true
    },
    {
     "id": "S3-DezQMY",
@@ -818,7 +1059,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "walk + add moves: ageless_with_ava DgGxkXuTM4y 105x",
+    "stale": true
    },
    {
     "id": "S3-Df2ych",
@@ -843,7 +1087,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "one-move core: lena.livewell.longevity 34x 1.43M"
    },
    {
     "id": "S3-DgNlYH",
@@ -868,7 +1114,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x"
    },
    {
     "id": "S3-DfP0gH",
@@ -893,7 +1141,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "habit lists: wellness.deborah.hayes 228x, wellnesswithyoli 79x",
+    "stale": true
    },
    {
     "id": "S3-Df_Uxz",
@@ -918,7 +1169,9 @@
     "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "walk + add: ageless_with_ava 105x"
    },
    {
     "id": "S3-DfxEL_",
@@ -940,6 +1193,201 @@
     "funnel_hint": "bottom",
     "est_posted": "2026-11-15",
     "expires": "2027-01-14",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "\"act your age\" pushback: wellnesswithyoli 47x, katie_wellness_tips 40x",
+    "stale": true
+   },
+   {
+    "id": "M10",
+    "account": "wellnesswithyoli",
+    "age": "17d",
+    "outlier": "1481.6x",
+    "views": "2.90M",
+    "likes": "36K",
+    "comments": "598",
+    "url": "https://www.instagram.com/p/Df-_GM5PW_9/",
+    "source_url": "https://www.instagram.com/p/Df-_GM5PW_9/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword (checklist)",
+    "category": "health",
+    "page": "MSL",
+    "format": "family age-label lineup (parent + two adult kids, matching outfits)",
+    "recipe": "format_recipes.md HEALTH R1 (label lineup variant)",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-21",
+    "structure": "Street with palm trees and mural wall, full-body static/slow push; three people in identical outfits stand in a row, white bold age labels over each head from frame 1; they break into a synced dance/pose; a one-line caption-style punchline bottom center joking the parent 'understood the assignment'; trending audio, no narration. 18 s. Our cast: GBL Dee (62) & Kayla (34) as a two-person version; MSL Joan & Ray couple labels. Ages only as on-screen labels.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 18,
+    "sister_urls": [
+     "https://www.instagram.com/p/DgYySpvPHEh/ (247.9x, 485K)"
+    ],
+    "est_posted": "2026-11-21",
+    "expires": "2027-01-20",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M11",
+    "account": "katie_wellness_tips",
+    "age": "5d",
+    "outlier": "1315.9x",
+    "views": "1.12M",
+    "likes": "",
+    "comments": "299",
+    "url": "https://www.instagram.com/p/DggUIc4BrtG/",
+    "source_url": "https://www.instagram.com/p/DggUIc4BrtG/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword (WINDDOWN)",
+    "category": "health",
+    "page": "MSL",
+    "format": "age-ledger text block ('my age depends on what I'm doing'), one shot",
+    "recipe": "format_recipes.md HEALTH R4",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-03",
+    "structure": "One continuous shot: a woman dances alone on a rooftop terrace at dusk under string lights, paper confetti falls; a large centered white text block appears from frame 1: a header line about being in your 50s, then 4-5 short 'on paper X / at <moment> Y' age swaps ending on a music/nostalgia line; trending song, no voice. 11 s. New recipe HEALTH R4.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 11,
+    "sister_urls": [
+     "https://www.instagram.com/p/DgObrSSTlqk/ (ageless_with_ava 302x, 1.07M)",
+     "https://www.instagram.com/p/Df92kndxguv/ (sloane.digital.ai 652.7x, MMO)"
+    ],
+    "est_posted": "2026-12-03",
+    "expires": "2027-02-01",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M12",
+    "account": "ageless_with_ava",
+    "age": "17d",
+    "outlier": "712.7x",
+    "views": "2.17M",
+    "likes": "",
+    "comments": "1.8K",
+    "url": "https://www.instagram.com/p/DgBUdblzEHR/",
+    "source_url": "https://www.instagram.com/p/DgBUdblzEHR/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment WINDDOWN",
+    "category": "health",
+    "page": "MSL",
+    "format": "husband arrives at the door: wife's reaction (couple, years-together)",
+    "recipe": "format_recipes.md HEALTH R3",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-21",
+    "structure": "Warm apartment/hallway at evening; camera behind the wife in a long robe; the front door opens, husband (silver hair, suit) walks in; she runs/sways toward him, he laughs and dances; text builds center-bottom: line 1 'my husband after N years together' (from frame 1), line 2 a question about what keeps them going at their two ages, line 3 keyword CTA in green; trending song, no voice. 16-30 s. New recipe HEALTH R3. Our CTA offers the checklist, never 'what we take' (Compendium 5.3).",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 30,
+    "sister_urls": [
+     "https://www.instagram.com/p/DgkhGZ9R4q-/ (agelessella.nad 689.6x, 458K, 16 s)",
+     "https://www.instagram.com/p/Df_GhqWRtzL/ (miajoneswellness 495x, 4.46M)"
+    ],
+    "est_posted": "2026-11-21",
+    "expires": "2027-01-20",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M13",
+    "account": "susan.radcliffe.health",
+    "age": "9d",
+    "outlier": "631.1x",
+    "views": "1.49M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgV9eGJMc12/",
+    "source_url": "https://www.instagram.com/p/DgV9eGJMc12/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "birthday-cake strength stunt + age reveal",
+    "recipe": "format_recipes.md HEALTH R1 (age-label family)",
+    "bucket": "Calm Evening Club",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-29",
+    "structure": "Home gym with desert window; a woman hangs from a pull-up bar, smiling, while a second person's hands bring in a birthday cake with number candles; bold white ALL-CAPS line mid-frame: age statement then 'never felt better'; no product on screen. 15 s. For us: Joan (58) or Ray (61) holding a dead hang / plank, cake with label candles; ages as labels only; no product credit; CTA = checklist keyword.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 15,
+    "sister_urls": [
+     "https://www.instagram.com/p/DgnCrNUxTGu/ (agelessella.nad 397.4x, 298K)"
+    ],
+    "est_posted": "2026-11-29",
+    "expires": "2027-01-28",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M14",
+    "account": "wellness.deborah.hayes",
+    "age": "5d",
+    "outlier": "228.2x",
+    "views": "271.6K",
+    "likes": "",
+    "comments": "106",
+    "url": "https://www.instagram.com/p/DgfmM-SNWcL/",
+    "source_url": "https://www.instagram.com/p/DgfmM-SNWcL/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "numbered 'rules we never break at <ages>' couple list",
+    "recipe": "format_recipes.md HEALTH R2",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-03",
+    "structure": "Couple shot (one scene or a few B-roll clips) with a title card naming the rule count and their two ages; the list lives in the caption (read-caption style) with one emoji per habit; same family as M05/M06, now top tier (>= 50x).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-03",
+    "expires": "2026-12-24",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M15",
+    "account": "agelessnora",
+    "age": "5d",
+    "outlier": "605.1x",
+    "views": "635.3K",
+    "likes": "",
+    "comments": "209",
+    "url": "https://www.instagram.com/p/Dgd6QqhJXUE/",
+    "source_url": "https://www.instagram.com/p/Dgd6QqhJXUE/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "self-deprecating aging-frustrations list (age opener + 3-4 comic lines)",
+    "recipe": "format_recipes.md HEALTH R4",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-03",
+    "structure": "One shot of a woman (70s) at home with a text block: age opener, then 3-4 comic everyday-aging frustrations (getting up, evenings out), ending on a turn toward feeling good; trending audio. Same family as the age ledger (M11).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-03",
+    "expires": "2026-12-24",
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
@@ -1030,7 +1478,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "gentle movement: susan.radcliffe.health 73x, miajoneswellness 67x",
+    "stale": true
    },
    {
     "id": "S3C-Df_Uxz",
@@ -1053,6 +1504,68 @@
     "est_posted": "2026-11-21",
     "expires": "2026-12-12",
     "status": "expiring",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "gentle movement / walking: miajoneswellness 67x, robynparker 9x"
+   },
+   {
+    "id": "C04",
+    "account": "miajoneswellness",
+    "age": "17d",
+    "outlier": "495.0x",
+    "views": "4.46M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Df_GhqWRtzL/",
+    "source_url": "https://www.instagram.com/p/Df_GhqWRtzL/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment UNWIND (Messenger)",
+    "category": "health",
+    "page": "CEC",
+    "format": "husband arrives at the door (calm-evening framing, Evelyn & Walt)",
+    "recipe": "format_recipes.md HEALTH R3",
+    "bucket": "Calm Evening Club",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-21",
+    "structure": "Bright hallway with a lantern chandelier, arched front door; camera behind the wife (green dress, barefoot) as the husband steps in; she reacts with hands on head, he dances in the doorway; text: 'my husband after all these years' line top, then a question about what keeps them going at their ages + keyword CTA lower; no voice. 27 s. CEC: Evelyn & Walt at dusk, CTA = UNWIND checklist.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 27,
+    "est_posted": "2026-11-21",
+    "expires": "2027-01-20",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "C05",
+    "account": "cellular.wellness.elena",
+    "age": "12d",
+    "outlier": "2205.2x",
+    "views": "1.08M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgNzml1hrii/",
+    "source_url": "https://www.instagram.com/p/DgNzml1hrii/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment UNWIND",
+    "category": "health",
+    "page": "CEC",
+    "format": "6-second extreme close-up + curiosity object + 'things I do (and don't)' text; list in caption",
+    "recipe": "format_recipes.md HEALTH R2",
+    "bucket": "Calm Evening Club",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-26",
+    "structure": "Extreme face close-up, a woman (60s) brings an unexpected small food item to her lips (curiosity), white centered text: age line + 'N things I do (and don't) ...'; the list itself is in the caption (read-caption); 6 s loop. CEC: '7 things I do (and don't) after 7 PM' with Evelyn holding a tea cup; never 'look 30' or any age-reversal claim (Compendium 6.1).",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 6,
+    "est_posted": "2026-11-26",
+    "expires": "2027-01-25",
+    "status": "fresh",
     "tier": "top",
     "bottom_only": false,
     "usable": true
@@ -1100,6 +1613,65 @@
     "tier": "top",
     "usable": true,
     "bottom_only": false
+   },
+   {
+    "id": "A03",
+    "account": "diet.xperts",
+    "age": "3d",
+    "outlier": "412.4x",
+    "views": "20.49M",
+    "likes": "",
+    "comments": "133",
+    "url": "https://www.instagram.com/p/DgkUKtYNX0x/",
+    "source_url": "https://www.instagram.com/p/DgkUKtYNX0x/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Follow",
+    "category": "health+beauty",
+    "page": "MSL, GBL, CEC",
+    "format": "animated two-character organ comparison + numbered list (3D cartoon)",
+    "recipe": "analytics_playbook.md format A",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-05",
+    "structure": "3D cartoon: an unhealthy and a healthy version of the same organ as two characters side by side; title card top; each beat the healthy one picks a better item while the other reacts; 'Follow!' corner tag; 44 s. Gives A01/A02 a dated, current proof.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 44,
+    "est_posted": "2026-12-05",
+    "expires": "2027-02-03",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "A04",
+    "account": "diet.xperts",
+    "age": "5d",
+    "outlier": "127.1x",
+    "views": "6.32M",
+    "likes": "",
+    "comments": "115",
+    "url": "https://www.instagram.com/p/DgeoKfwNg-u/",
+    "source_url": "https://www.instagram.com/p/DgeoKfwNg-u/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Follow",
+    "category": "health+beauty",
+    "page": "GBL",
+    "format": "animated 'N foods for <hair/skin>' list",
+    "recipe": "analytics_playbook.md format A",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-12-03",
+    "structure": "Same diet.xperts cartoon list family applied to hair; for GBL only with approved wording (no growth or medical claims).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-03",
+    "expires": "2027-02-01",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
    }
   ],
   "transplant": [
@@ -1194,7 +1766,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "problem -> solution reveals dominate General: blindhavenco 9503x, merquin_co 1642x"
    },
    {
     "id": "T05",
@@ -1218,7 +1792,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "source reel still current: amavellebeauty DgNhr4lR0Yu 1177x"
    },
    {
     "id": "T06",
@@ -1242,7 +1818,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no prototype-vs-final outliers in General/MMO"
    },
    {
     "id": "T07",
@@ -1266,7 +1844,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no \"don't let <audience> see this\" outliers in General/MMO"
    },
    {
     "id": "T08",
@@ -1290,7 +1870,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "source reel still current: fuzzyfreaksusa 6345x"
    },
    {
     "id": "T09",
@@ -1311,6 +1893,159 @@
     "adapted": "",
     "est_posted": "2026-11-24",
     "expires": "2027-01-23",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "source reel current (merquin_co 1947x) + DgLLsoAtVFW 6625x 16.6M"
+   },
+   {
+    "id": "T10",
+    "account": "theselenemuse",
+    "age": "14d",
+    "outlier": "244.2x",
+    "views": "2.00M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgIcSKKBpWO/",
+    "source_url": "https://www.instagram.com/p/DgIcSKKBpWO/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Team 1 or Team 2? Comment 1 or 2",
+    "category": "transplant",
+    "page": "GBL, MSL",
+    "format": "split-screen 'A vs B' same person, labels on top (WEARING vs STYLING)",
+    "recipe": "format_recipes.md G1 C1",
+    "bucket": "Make Money Online",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-24",
+    "structure": "Static wide shot, cream panelled wall, two copies of the same woman side by side with serif labels at top; left stays as-is, right changes one item at a time until the look is finished; music only. 21 s. GBL: 'drawing vs stamping' brows; MSL: 'resting vs winding down'. Fits G1 comparison core.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 21,
+    "sister_urls": [
+     "https://www.instagram.com/p/DgX5FGYBnuG/ (245.8x, 2.45M)"
+    ],
+    "est_posted": "2026-11-24",
+    "expires": "2027-01-23",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T11",
+    "account": "sloane.digital.ai",
+    "age": "18d",
+    "outlier": "652.7x",
+    "views": "148.2K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Df92kndxguv/",
+    "source_url": "https://www.instagram.com/p/Df92kndxguv/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "MSL, CEC",
+    "format": "age-ledger text block, kitchen coffee one shot (8 s)",
+    "recipe": "format_recipes.md HEALTH R4",
+    "bucket": "Make Money Online",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-20",
+    "structure": "AI host at a kitchen counter pouring coffee, serif text block centered: age header + 'on paper / in my head / after 9 PM' age swaps; 8 s. Same family as M11 (HEALTH R4).",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 8,
+    "est_posted": "2026-11-20",
+    "expires": "2026-12-11",
+    "status": "expiring",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T12",
+    "account": "roofstash",
+    "age": "15d",
+    "outlier": "18534.6x",
+    "views": "9.44M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgGE3OzBP4c/",
+    "source_url": "https://www.instagram.com/p/DgGE3OzBP4c/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment <KEYWORD>",
+    "category": "transplant",
+    "page": "MSL, GBL, CEC",
+    "format": "T1 family: 'Comment <WORD> if you want this' cinematic product moment",
+    "recipe": "format_recipes.md TRANSPLANT T1",
+    "bucket": "General",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-23",
+    "structure": "Dated proof for T03 (roofstash): dreamy outdoor product moment + comment-keyword caption.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-23",
+    "expires": "2027-01-22",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T13",
+    "account": "tallbuddy_usa",
+    "age": "13d",
+    "outlier": "10741.4x",
+    "views": "7.17M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgLqTQZFim_/",
+    "source_url": "https://www.instagram.com/p/DgLqTQZFim_/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment <KEYWORD>",
+    "category": "transplant",
+    "page": "MSL, GBL, CEC",
+    "format": "T1 family: relatable couple purchase joke + comment keyword",
+    "recipe": "format_recipes.md TRANSPLANT T1",
+    "bucket": "General",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-25",
+    "structure": "Dated proof for T02 (tallbuddy_usa): silent couple-humor clip, caption frames the purchase as worth it + keyword.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-25",
+    "expires": "2027-01-24",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T14",
+    "account": "merquin_co",
+    "age": "13d",
+    "outlier": "6624.8x",
+    "views": "16.65M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgLLsoAtVFW/",
+    "source_url": "https://www.instagram.com/p/DgLLsoAtVFW/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "transplant",
+    "page": "GBL",
+    "format": "T09 family: 'the best <thing> doesn't exist' split-screen race with 10 sec vs 10 min labels",
+    "recipe": "skill ck-vs-hooks H7",
+    "bucket": "General",
+    "captured": "2026-12-08",
+    "date_seen": "2026-12-08",
+    "posted": "2026-11-25",
+    "structure": "Snowy driveway, car split by an orange center line; two people race (gadget vs old tool); top line hook + green/white time labels at the bottom; 19 s. Confirms T09 / skill ck-vs-hooks H7. GBL: stamp (10 sec) vs pencil (10 min).",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 19,
+    "est_posted": "2026-11-25",
+    "expires": "2027-01-24",
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
@@ -1342,7 +2077,10 @@
     "status": "expired",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no gym before/after two-clip outliers in MSL",
+    "stale": true
    },
    {
     "id": "N102",
@@ -1368,7 +2106,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no gym before/after two-clip outliers in MSL",
+    "stale": true
    },
    {
     "id": "N103",
@@ -1394,7 +2135,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no daughter-styles-mom outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)",
+    "stale": true
    },
    {
     "id": "N104",
@@ -1420,7 +2164,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no gym before/after two-clip outliers in MSL",
+    "stale": true
    },
    {
     "id": "N105",
@@ -1446,7 +2193,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no gym before/after two-clip outliers in MSL",
+    "stale": true
    },
    {
     "id": "N106",
@@ -1472,7 +2222,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no gym before/after two-clip outliers in MSL",
+    "stale": true
    },
    {
     "id": "N107",
@@ -1498,7 +2251,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "dancing at home: katie_wellness_tips 1316x, wellnesswithyoli 47x",
+    "stale": true
    },
    {
     "id": "N108",
@@ -1524,7 +2280,9 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x"
    },
    {
     "id": "N203",
@@ -1550,7 +2308,9 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no event-backdrop close-up outliers in MSL"
    },
    {
     "id": "N204",
@@ -1576,7 +2336,9 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "coffee one-shot relatable: wellnesswithyoli 79x, katie_wellness_tips 75x"
    },
    {
     "id": "N205",
@@ -1602,7 +2364,9 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "labelled move lists: ageless_with_ava 105x"
    },
    {
     "id": "N206",
@@ -1628,7 +2392,9 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "age-ledger relatable text: katie_wellness_tips 1316x"
    },
    {
     "id": "N207",
@@ -1654,7 +2420,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "husband-at-door couple: ageless_with_ava 713x 2.17M, agelessella.nad 690x",
+    "stale": true
    },
    {
     "id": "N208",
@@ -1680,7 +2449,10 @@
     "status": "expired",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "husband-at-door couple: ageless_with_ava 713x",
+    "stale": true
    },
    {
     "id": "N209",
@@ -1706,7 +2478,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "husband-at-door couple: ageless_with_ava 713x",
+    "stale": true
    },
    {
     "id": "N301",
@@ -1732,7 +2507,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "food lists: diet.xperts 412x 20.5M",
+    "stale": true
    },
    {
     "id": "N302",
@@ -1758,7 +2536,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no group-class Q&A outliers in MSL",
+    "stale": true
    },
    {
     "id": "N303",
@@ -1784,7 +2565,9 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "labelled move lists: ageless_with_ava 105x"
    },
    {
     "id": "N305",
@@ -1810,7 +2593,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "walk + add: ageless_with_ava 105x",
+    "stale": true
    },
    {
     "id": "N306",
@@ -1836,7 +2622,9 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "habit lists: wellnesswithyoli 79x"
    },
    {
     "id": "N501",
@@ -1862,7 +2650,9 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no night-walk no-makeup outliers in Beauty"
    },
    {
     "id": "N502",
@@ -1888,7 +2678,10 @@
     "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "selfie skincare-routine creators: sophiaskintips 87x, elenaskintips 115x",
+    "stale": true
    },
    {
     "id": "N503",
@@ -1914,7 +2707,8 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "stale": true
    },
    {
     "id": "N504",
@@ -1940,7 +2734,9 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "\"skip the needles\" angle: justin.gwang 71x 1.18M (our wording never says instead of Botox)"
    },
    {
     "id": "N505",
@@ -1966,7 +2762,9 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "before/after close-up framing: thisuseris2pretty 522x"
    },
    {
     "id": "N506",
@@ -1992,7 +2790,9 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "selfie routine lists: elenaskintips 115x, jae.kim.skin 14x"
    },
    {
     "id": "N507",
@@ -2018,7 +2818,9 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x"
    },
    {
     "id": "N508",
@@ -2044,7 +2846,9 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "recipe/routine keyword posts: ken.remedie 11x 1.6M"
    },
    {
     "id": "N509",
@@ -2070,7 +2874,9 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no ice-water face outliers in Beauty"
    },
    {
     "id": "N510",
@@ -2096,7 +2902,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "recipe/smoothie posts: ken.remedie 11x 1.6M",
+    "stale": true
    },
    {
     "id": "N511",
@@ -2122,7 +2931,9 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no multi-clip before-story outliers in Beauty"
    },
    {
     "id": "N512",
@@ -2148,7 +2959,10 @@
     "status": "expired",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no photo before/after outliers in Beauty (and \"aging backwards\" is banned wording)",
+    "stale": true
    },
    {
     "id": "N513",
@@ -2174,7 +2988,9 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no photo-carousel outliers in Beauty"
    },
    {
     "id": "N514",
@@ -2200,7 +3016,9 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no guess-my-age outliers in Beauty (MSL only: ageless_with_ava 203x)"
    },
    {
     "id": "N601",
@@ -2226,7 +3044,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "aging-frustrations list: agelessnora 605x",
+    "stale": true
    },
    {
     "id": "N602",
@@ -2252,7 +3073,9 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no street-walk age outliers in Beauty"
    },
    {
     "id": "N603",
@@ -2278,7 +3101,10 @@
     "status": "expired",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "\"nobody told us to slow down\" couple: ageless_with_ava 713x, agelessella.nad 690x",
+    "stale": true
    },
    {
     "id": "N604",
@@ -2304,7 +3130,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "80s-song nostalgia: ageless_with_ava 302x 1.07M"
    },
    {
     "id": "N605",
@@ -2330,7 +3158,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "relatable 50s humor one shot: katie_wellness_tips 1316x"
    },
    {
     "id": "N607",
@@ -2356,7 +3186,9 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "dancing at home: katie_wellness_tips 1316x"
    },
    {
     "id": "N608",
@@ -2382,7 +3214,9 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "dancing / act your age: wellnesswithyoli 47x"
    },
    {
     "id": "N609",
@@ -2408,17 +3242,34 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "vh_check": "2026-12-08 confirmed",
+    "vh_evidence": "parent-with-adult-kids age labels: wellnesswithyoli 1482x"
    }
   ]
  },
  "checked": "2026-12-08",
  "usable_counts": {
-  "beauty": 14,
-  "health_msl": 10,
-  "health_cec": 2,
-  "animated_comparison": 2,
-  "transplant": 9,
-  "nad_dfy": 14
+  "beauty": 18,
+  "health_msl": 16,
+  "health_cec": 4,
+  "animated_comparison": 4,
+  "transplant": 12,
+  "nad_dfy": 10
+ },
+ "vh_refresh": {
+  "date": "2026-12-08",
+  "added": {
+   "beauty": 7,
+   "health_msl": 6,
+   "health_cec": 2,
+   "animated_comparison": 2,
+   "transplant": 5
+  },
+  "vh_check": {
+   "confirmed": 48,
+   "cold": 21
+  },
+  "searched": "Beauty: hairline/hair powder 0 posts (90 d), nail pen 1 post at 4x (thebrowshortcut DghZaNTJ_Y1), brow stamp 10 (21 d)"
  }
 }
