@@ -51,6 +51,7 @@ for sec, items in lib['sections'].items():
         approved = e.get('approved_until') and today.isoformat() <= e['approved_until']
         e['bottom_only'] = e['tier'] == 'top_bottom_only'
         e['usable'] = e['tier'] in ('top', 'top_bottom_only') and (e['status'] in ('fresh', 'expiring') or bool(e.get('own_proof')) or bool(approved))
+        if 'cold' in str(e.get('vh_check', '')) and not e.get('own_proof'): e['usable'] = False  # D-026: ViralHunter shows the family cold
         if e['usable']: usable[sec] += 1
         print(f"{sec:22} {e['id']:8} {e['tier']:8} {e['status']:10} {'USE' if e['usable'] else '-':4} {e.get('expires','-'):10} {e['account'][:24]:24} {e['format'][:40]}")
 print('usable TOP-tier formats per section:', json.dumps(usable))
