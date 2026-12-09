@@ -439,5 +439,41 @@
    "youtube": "pending",
    "tiktok": "pending"
   }
+ },
+ {
+  "id": "MSL_T02",
+  "page": "MSL",
+  "category": "health",
+  "format": "video",
+  "format_id": "T02",
+  "format_source": {
+   "account": "tallbuddy_usa",
+   "library_id": "T02",
+   "outlier": "7.2M views (same family as sitnstride.usa 15.7M, 99x+)",
+   "recipe": "format_recipes.md TRANSPLANT T1",
+   "bucket": "General"
+  },
+  "test_arm": "transplant",
+  "remake_of": null,
+  "cover_offset_ms": 1500,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T02_afternoon_old_vs_2026_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T02_afternoon_old_vs_2026_up.mp4",
+  "caption": "3rd coffee at 4 PM back then \ud83e\udd22 vs afternoons in 2026 \ud83d\ude0d\nCaffeine can stay in your system for hours, so many people move their last coffee earlier and switch to caffeine-free tea, water and a short walk in the afternoon.\nComment WINDDOWN and we'll DM you our free 7-night wind-down list \ud83d\udccb\nWhich afternoon looks more like yours?\nAI-generated video.\n#sleep #sleeptips #eveningroutine #over50\nGeneral education, not medical advice.",
+  "caption_tiktok": "3rd coffee at 4 PM back then \ud83e\udd22 vs afternoons in 2026 \ud83d\ude0d\nCaffeine can stay in your system for hours, so many people move their last coffee earlier and switch to caffeine-free tea, water and a short walk in the afternoon.\nFollow for a calmer-night tip every day \ud83c\udf19\nWhich afternoon looks more like yours?\nAI-generated video.\n#sleep #sleeptips #eveningroutine #over50\nGeneral education, not medical advice.",
+  "first_comment": "Comment WINDDOWN and we'll DM you the 7-night wind-down list \ud83d\udccb Moving that last coffee to lunchtime is a simple first step. Follow so our DM can reach you \ud83d\udc8c #sleeptips #caffeine #healthyaging",
+  "first_comment_fb": "Comment WINDDOWN and we'll send you our 7-night wind-down list \ud83d\udccb Moving that last coffee to lunchtime is a simple first step. Follow Mind & Sleep Lab for a calmer-night tip every day. General education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": "WINDDOWN",
+  "date": "2026-12-09",
+  "slot": "12:20",
+  "platforms": {
+   "instagram": "pending",
+   "facebook": "pending",
+   "youtube": "pending",
+   "tiktok": "pending"
+  }
  }
 ]
