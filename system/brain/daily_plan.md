@@ -94,3 +94,39 @@ MSL_R01 queued Dec 9. **MSL_A02 and GBL_A02 have no remakes queued.**
 - GBL_R03 (Dec 10 08:20 IG) hook moved into the safe zone, pain point first, at 0 credits with
   `system/hook_reoverlay.py`; use the same tool for any other pre-D-023 render that gets re-queued.
 - MSL_R01 (today 19:20) cleared: caption no longer carries the kiwi study clause, Brain-approved; P-004 stays open.
+
+## Improvement shift 2026-12-09 18 ET: fact and disclosure pre-screen for tonight's Dec 10 production (19:41)
+Fixes made: GBL_R01 (today 19:20) caption and GBL_K01 (Dec 10 FB) slide 2 still carried the "plucking leaves brows
+thinner over time" outcome clause that the fact-checker removed from GBL_R03 at 12 ET (P-004 open). Both now habit-only
+(caption edit; slide re-rendered locally, 0 credits); qa_check 7/7 PASS. Formats: all 26 grid format_ids USE on Dec 10
+(formats_check --date 2026-12-10), library unchanged.
+Gate-3 risks in the morning grid's hook ideas (write these habit-only or swap the angle, so nothing is held tonight):
+- 13:20 GBL IG middle A04 "N foods for skin": any food-to-skin benefit is a non-product fact outside Part 6.2 (P-004).
+  Keep the A04 animated list format, make it winter skin HABITS with look-only wording (e.g. lukewarm water, moisturise
+  on damp skin, SPF on winter walks, gentle cleanser), no "foods for skin" claims.
+- 14:20 GBL YT middle A03 "Tweezers vs spoolie: which thins brows?": the "thins brows" premise is the same held
+  outcome claim. Use "which one leaves brows looking fuller in the mirror" (instant look) instead.
+- 10:20 MSL YT A03 "Your gut at midnight": organ reactions may be comic expressions only; no on-screen or caption text
+  saying what a food does to digestion or sleep (MSL_R01 precedent: habit-only).
+- 11:20 MSL FB M14 rules, 12:20 MSL IG S3-DfP0gH 7 habits, 13:20 MSL TT M03, 18:20 MSL YT S3-DezQMY: habits and moves
+  only, no outcome promises ("boosts energy", "fixes stiffness"); no NAD+ mention in middle slots unless it is the one
+  caption habit with the approved ENERGY wording, #ad and the doctor line (IG/FB only).
+Bottom slots (even date):
+- 18:20 CEC FB bottom (D-022): caption opens "#ad", uses "Link's in the caption 👇" with the disclosed magnesium link
+  (system/README.md) marked "(affiliate link, #ad)", the full Part 6.2 magnesium fact incl. "ask a doctor first if on
+  medication or with kidney problems", "Talk to your doctor before starting a supplement.", "AI-generated video.",
+  "General education, not medical advice." No "Comment UNWIND" on this one (D-022 replaces the comment keyword on FB
+  bottom posts).
+- 19:20 MSL IG bottom N508 (WINDDOWN): "#ad" first; ENERGY facts word for word ("levels tend to decline with age",
+  "research on NAD+ supplements in people is still early"), not first_comment.md's older "after 50 the body makes less
+  NAD+"; doctor line, education line, follow-first line.
+- 20:20 GBL IG bottom S3-DgGYaX: BROWS (rotation), Solae facts only. The BROWS DM may still send only the Solae link
+  (checklists/urls.json: David to add the checklist), so the CTA must not promise a free checklist unless David has
+  confirmed it; say what the DM sends ("our brow-stamp pick, affiliate link") and keep #ad.
+Top-slot stamp demos (B20-B25 at 08:20, 10:20, 11:20, 19:20, 21:20): top = no product (Part 7). No Solae name, link,
+keyword or #ad; caption mentions no product; "AI-generated demo" label on screen and in caption. Open question for
+the evening review: whether an unbranded stamp demo counts as "product" under Part 7 top (the morning plan placed them).
+Posting note: Buffer refused the Facebook first comment on GBL_R02 (12:24 ET) after 5 earlier FB reel first comments
+succeeded (MSL_T01, GBL_T01, MSL_A02, GBL_A02, CEC_E01). Tonight's FB legs (GBL_R01, MSL_R01, CEC_T01) and GBL_K01
+carry no disclosure or link in first_comment_fb, so a refusal loses only engagement, not compliance. Keep every FB
+disclosure and link in the caption (D-022), never only in the first comment.
