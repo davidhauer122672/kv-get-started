@@ -1569,6 +1569,35 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true
+   },
+   {
+    "id": "S3C-DgNlYH",
+    "account": "coachgreen.pt",
+    "age": "12d",
+    "outlier": "",
+    "views": "3.7M",
+    "likes": "40.3K",
+    "comments": "218",
+    "url": "https://www.instagram.com/p/DgNlYHPIUna/",
+    "hook": "(structure only; see skill ck-health-shortform-formats)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "CEC",
+    "format": "mobility, one shot, floor mat + counter (calm-evening framing, D-027)",
+    "recipe": "skill ck-health-shortform-formats",
+    "bucket": "SRC-003",
+    "captured": "2026-12-08",
+    "funnel_hint": "middle",
+    "est_posted": "2026-11-26",
+    "expires": "2027-01-25",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true,
+    "vh_check": "2026-12-09 confirmed",
+    "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x; gentle movement: susan.radcliffe.health 73x, miajoneswellness 67x",
+    "note": "Mirror of S3-DgNlYH for CEC under D-027 (MSL walking/mobility formats in calm-evening framing): slow evening stretch at the kitchen counter, Evelyn or Evelyn & Walt, calm pacing; structure only.",
+    "added": "2026-12-09"
    }
   ],
   "animated_comparison": [
@@ -3254,7 +3283,7 @@
  "usable_counts": {
   "beauty": 18,
   "health_msl": 16,
-  "health_cec": 4,
+  "health_cec": 5,
   "animated_comparison": 4,
   "transplant": 12,
   "nad_dfy": 10
