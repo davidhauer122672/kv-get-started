@@ -1,14 +1,14 @@
 ---
 name: ck-beauty-product-styles
-description: Coastalkey beat sheets for Hairline Powder and Nail Pen videos (SRC-004 beauty posts). Approved by David (D-025); keywords HAIR and PEN go live only after their DM test.
+description: Coastalkey beat sheets for Hairline Powder and Nail Pen videos (SRC-004 beauty posts). Approved by David (D-025); keywords HAIRLINE and NAILPEN go live only after their DM test.
 ---
 # Hairline Powder and Nail Pen styles (SRC-004, gated by D-025)
-Status: **approved (D-025, Dec 8)**: Hairline Powder (keyword HAIR) and Nail Pen (keyword PEN) join GBL's selling
+Status: **approved (D-025, Dec 8)**: Hairline Powder (keyword HAIRLINE) and Nail Pen (keyword NAILPEN) join GBL's selling
 rotation once each keyword passes its DM test. No view proof in the doc: pair each body with a usable hook
 (ck-vs-hooks) and cross-check ViralHunter (D-026). All Compendium rules apply (AI label, "AI-generated demo. Results vary.",
 consent in store scenes, no first-person use, no medical claims, our own words).
 
-## Hairline Powder (source keyword HAIR; ours to be approved)
+## Hairline Powder (source keyword HAIR; ours HAIRLINE)
 1. Holiday store approach (13 s, one shot): shopper agrees, puff on temple and hairline, compact mirror, reaction.
 2. Store demo + product (11 s): grey roots → powder dabbed → friends react → off the shelf → box to camera → bag →
    second woman.
@@ -18,7 +18,7 @@ consent in store scenes, no first-person use, no medical claims, our own words).
    look of a thin part" instead.
 5. Stylist hairline fill (28 s; crop to 10-12 s): wand on a thin temple, close-up fill, finished hairline, box.
 
-## Nail Pen (source keyword PEN; ours to be approved)
+## Nail Pen (source keyword PEN; ours NAILPEN)
 1. Messy polish vs pen (13 s): drips and a knocked-over bottle → kit → pen paints toes and nails → finished.
 2. Concept vs product (13 s): same beats with "The concept 🤢 Vs… The product ✅" text (pairs with hook T06).
 3. Store find + demo (16 s): gasp at the display → box → pen → paint → lamp cure → finished → pen and lamp up.

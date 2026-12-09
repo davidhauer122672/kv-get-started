@@ -23,9 +23,9 @@ Health checklists end "General education, not medical advice." Never claim treat
   Tested Dec 8 9:02 PM: comment "radiant" got the public reply in 14 s and EverSell sent the opening DM (1 sent).
   Note: the first test (8:56 PM, "RADIANT") got nothing; the second worked. Test from an account that has not commented before.
 
-- GBL HAIR (Hairline Powder, D-025): NOT LIVE YET (EverSell trigger being set up Dec 8). Checklist:
+- GBL HAIRLINE (Hairline Powder, D-025): EverSell trigger ON Dec 8 (public reply "Sent! Check your DMs 💌"); NOT LIVE in qa_check until a DM test passes. Checklist:
   https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_HAIR_7day.jpg
   Link: https://solaecosmetics.com/products/powder?sca_ref=12913817.EbBSHOpNql
-- GBL PEN (Nail Pen Bundle, D-025): NOT LIVE YET (EverSell trigger being set up Dec 8). Checklist:
+- GBL NAILPEN (Nail Pen Bundle, D-025): EverSell trigger ON Dec 8 (public reply "Sent! Check your DMs 💅"); NOT LIVE in qa_check until a DM test passes. Checklist:
   https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_PEN_7day.jpg
   Link: https://solaecosmetics.com/products/pen?sca_ref=12913817.EbBSHOpNql

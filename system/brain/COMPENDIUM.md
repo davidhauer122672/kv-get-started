@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.4, 2026-12-08) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.5, 2026-12-08) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -129,7 +129,7 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 | top | reach: comments, shares, follows | none | every channel |
 | middle | value people save: routine, list, comparison | product only as one habit in the caption | every channel (product mention only on IG/FB) |
 | bottom | conversion: the caption sells | #ad, affiliate via keyword DM or FB comment link | MSL IG, GBL IG daily; CEC FB even dates |
-GBL's daily selling slot rotates BROWS, RADIANT, HAIR and PEN (D-028; a keyword runs only once live).
+GBL's daily selling slot rotates BROWS, RADIANT, HAIRLINE and NAILPEN (D-028; a keyword runs only once live).
 Direct #ad posts: max 1 in 5 per page (G4). Sell in the DM, not the feed: the keyword DM sends the free checklist
 first, then the disclosed affiliate line.
 
@@ -140,8 +140,8 @@ first, then the disclosed affiliate line.
 | MSL | ENERGY | NAD+ link (older trigger) | live, legacy |
 | GBL | BROWS | Solae link (+ 7-day brow checklist) | live (EverSell, Instagram) |
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
-| GBL | HAIR | 7-day hairline checklist + disclosed Solae hairline powder link | approved D-025; live after DM test |
-| GBL | PEN | 7-day easy nails checklist + disclosed Solae nail pen link | approved D-025; live after DM test |
+| GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
+| GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | CEC | UNWIND | calm evening checklist + disclosed magnesium link | live (Meta, Messenger) |
 Only keywords in `qa_check.py` KEYWORDS_LIVE may be offered. A new keyword needs David's approval and a passed test
 from an account that has never commented on the page. Keyword CTAs add a follow-first line.
@@ -212,7 +212,7 @@ bottom slots only · D-013 cast roster · D-014 style copies the referenced post
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
 one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
-long-form test · D-025 Hairline Powder + Nail Pen (HAIR, PEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
+long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers (Dec 8 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
@@ -221,7 +221,7 @@ answers · D-028 SRC-004 answers (Dec 8 2026).
 · `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
-`ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIR and PEN offered only once
+`ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIRLINE and NAILPEN offered only once
 live) · `known_index.py` ·
 bots `.claude/agents/ck-*.md`.
 
@@ -233,3 +233,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.2 | 2026-12-08 | SRC-003 (Content Innovation channel): 13 new formats S3-*, transformation craft rule, Genjutsu cost reference, mandatory dedupe + enforced 10 questions per upload, skills ck-health-shortform-formats, ck-viral-idea-research, ck-longform-scripts (gated); proposals D-020 to D-024 waiting on David | SRC-003, David Dec 8 9:37 PM |
 | 1.3 | 2026-12-08 | SRC-004 (beauty posts): Christmas window rule, BFCM styles B17-B19 (unverified), skill ck-beauty-product-styles (gated), proposal D-025 (new beauty products) | SRC-004, David Dec 8 10:05 PM |
 | 1.4 | 2026-12-08 | David's answers to SRC-003 and SRC-004: D-020 to D-028 approved (comment-reason hooks, caption collisions, FB CTA, centered safe zone, long-form test, Hairline Powder + Nail Pen, ViralHunter cross-reference standing rule, CEC uses walking/mobility formats, B17-B19 fresh to Jan 18) | David, Dec 8 10:27 PM |
+| 1.5 | 2026-12-08 | Keywords set to HAIRLINE and NAILPEN (EverSell flagged HAIR matching "chair"/"hair" and PEN matching "open"/"happen"); EverSell triggers created with checklists and disclosed links | David D-025 + Brain, Dec 8 |
