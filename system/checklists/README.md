@@ -20,4 +20,5 @@ Health checklists end "General education, not medical advice." Never claim treat
   https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_GLOW_7day.jpg + "#ad Curious about
   NAD+? Here's the liposomal NAD+ we feature (affiliate link): <link> Talk to your doctor before starting a supplement.
   General education, not medical advice." EverSell has no "require follow first" setting, so that is not on.
-  Live test comment from a second account not yet confirmed (David to comment RADIANT from a personal account).
+  Tested Dec 8 9:02 PM: comment "radiant" got the public reply in 14 s and EverSell sent the opening DM (1 sent).
+  Note: the first test (8:56 PM, "RADIANT") got nothing; the second worked. Test from an account that has not commented before.
