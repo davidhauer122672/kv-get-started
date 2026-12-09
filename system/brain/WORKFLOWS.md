@@ -1,0 +1,38 @@
+# Coastalkey bot workflows: who works with whom (v1, 2026-12-08)
+Each run below is executed by the named bots in order, each following its SOP (`.claude/agents/<bot>.md`) and
+BOT_FRAMEWORK.md. Arrows are handoffs; every handoff carries the 5-line report.
+
+## New source (any time David uploads)
+ck-int-src-mgr (log, dedupe, dates) → ck-int-doc-analyst + ck-int-video-analyst (extract) → ck-int-fact-checker
+(claims) → ck-int-comp-mgr (ViralHunter cross-reference, D-026) → ck-int-lead (verdicts + 10 questions) → ck-brain
+(asks David; PROVEN items into library/skills; Compendium sync) → ck-str-lead (use cases).
+
+## Morning plan 07:43
+ck-ops-lead (health: connectors, compendium_check) → ck-int-comp-mgr (formats_check) → ck-str-plan-mgr + ck-str-calendar
+(27-slot grid, keyword rotation, long-form slot) → ck-str-funnel (only live keywords) → ck-qac-lead (qa_check on today's
+queue) → ck-brain (approve/hold, digest to David). Mondays: ck-ana-lead supplies KPI data → ck-brain grades all bots
+(bot_eval.py) and applies Improvement Policies or replacements.
+
+## Posting slots, hourly at :22
+ck-dis-pub-mgr → ck-dis-ig-fb / ck-dis-tt-yt (one channel per item) → ck-qac-disclosure (labels) → ck-dis-replier +
+ck-dis-dm-ops (replies, DM health) → ck-dis-community-mgr → ck-dis-lead (report; incidents to ck-ops-lead).
+
+## Production 19:41
+ck-ana-mgr (metrics) → ck-ana-analyst (scores) → ck-ana-remake (G5 briefs) → ck-str-plan-mgr (tomorrow's grid) →
+ck-cre-script-mgr with ck-cre-hook-writer + ck-cre-scriptwriter → ck-cre-copy-mgr with ck-cre-caption-writer →
+ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keeper → ck-pro-video-mgr + ck-pro-motion →
+ck-pro-post-mgr with ck-pro-editor + ck-pro-graphics → ck-qac-mgr with ck-qac-health, ck-qac-disclosure,
+ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → ck-brain (report to David).
+
+## Evening review 21:13
+ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts) → ck-ana-remake (risers) → ck-brain
+(promote or reject every bot's candidate lessons, ledger, governance proposals, Compendium sync).
+
+## Weekly
+Sunday ViralHunter refresh: ck-int-comp-mgr + ck-int-trend-scout (new outliers, cross-reference). Monday:
+ck-rev-lead + ck-rev-affiliate-mgr (scorecard, RPM, link checks), ck-str-portfolio (page stages), bot grading.
+
+## Improvement shift (hourly, D-030)
+ck-brain picks the 3 highest-value backlog items across all bots (BOT_FRAMEWORK.md section 4 order) and runs those
+bots: fixes first, then polishing tomorrow's queue, research for proof, reusable assets, SOP refinement. No posting,
+no governance changes, no credits beyond the day's pace, proven methods only.

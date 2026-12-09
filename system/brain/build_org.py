@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """build_org.py - generate org_chart.md and .claude/agents/ck-*.md (Claude Code subagents) from org.json.
 Usage: python3 system/brain/build_org.py   (run from anywhere). Fails if the staff count is not 50."""
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from sops import SOPS
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(H, '..', '..'))
 org = json.load(open(os.path.join(H, 'org.json')))
 bots = [dict(zip(['id', 'level', 'title', 'reports_to', 'mission', 'outputs', 'kpi'], b), div=d)
@@ -32,7 +33,9 @@ def chain(b):
     while cur != 'ck-brain':
         c.append(cur); cur = next(x for x in bots if x['id'] == cur)['reports_to']
     return ' -> '.join(c + ['ck-brain', 'David'])
-COMMON = """Operating rules (from system/brain/BRAIN.md, always binding):
+COMMON = """Operating rules (always binding):
+- Read system/brain/COMPENDIUM.md (Content Creation Governance Compendium) first; it wins over every other file.
+- Follow system/brain/BOT_FRAMEWORK.md: standard cycle, learning mode, evaluations, improvement backlog.
 - Read system/brain/BRAIN.md and the files named for your area before acting. Compliance beats growth.
 - You RECOMMEND and EXECUTE inside your role; you never change governance, SOPs, gates, pages, products, budget or
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
@@ -51,8 +54,20 @@ for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], r
             f"Chain of command: {b['id']} -> {chain(b) if b['id'] != 'ck-brain' else 'David (final approval on governance/SOP)'}.",
             f"Direct reports: {', '.join(reports) if reports else 'none'}.", '',
             f"Mission: {b['mission']}", f"Outputs: {b['outputs']}.", f"KPI: {b['kpi']}.", '', COMMON]
+    sop = SOPS[b['id']]
+    body += ['', '## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)',
+             f"When you run: {'; '.join(sop['run'])}.", 'Workflow:'] + [f"{i}. {st}" for i, st in enumerate(sop['steps'], 1)] + [
+             f"Co-bots you hand off to: {', '.join(sop['handoff'])}.", f"Quality checks before handoff: {'; '.join(sop['checks'])}.",
+             f"Learning mode: after every run append to system/brain/learning/{b['id']}.md the result for: {sop['learn']}; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons (\"Active lessons\").",
+             f"When your work is done (improvement backlog): {'; '.join(sop['idle'])}; then the framework backlog order.",
+             f"Skills: {', '.join(sop['skills']) if sop['skills'] else 'none specific'} (.claude/skills/).",
+             'Evaluation: graded weekly by the Brain (A/B/C/F). C = Improvement Policy in your learning log; F or a serious compliance incident = SOP version replaced (BOT_FRAMEWORK.md section 5). Only proven methods, approved by the Brain.']
+    LD = os.path.join(H, 'learning'); os.makedirs(LD, exist_ok=True); lf = os.path.join(LD, b['id'] + '.md')
+    if not os.path.exists(lf):
+        open(lf, 'w').write(f"# Learning log: {b['id']} ({b['title']})\nSOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md\n\n## Active lessons (Brain-approved, max 15)\n(none yet)\n\n## Improvement Policies\n(none)\n\n## Run log and candidate lessons\n\n## Retired versions\n(none)\n")
     if b['id'] == 'ck-brain':
         body += ['', 'As the Brain you may approve posts that pass BRAIN.md section 4, assign any bot, and spend credits within '
-                 'the monthly budget. For every new source, run system/brain/intake_protocol.md and ask David exactly 10 questions.']
+                 'the monthly budget. For every new source, run system/brain/intake_protocol.md and ask David exactly 10 questions. '
+                 'Mondays: grade all 50 bots (python3 system/brain/bot_eval.py) into bot_scorecard.md and apply BOT_FRAMEWORK.md section 5.']
     open(os.path.join(AD, b['id'] + '.md'), 'w').write('\n'.join(body) + '\n')
 print(f"org ok: {len(bots)} bots ({lv}), {len(org['divisions'])} divisions; wrote org_chart.md and {len(bots)+1} agent files")
