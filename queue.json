@@ -302,8 +302,10 @@
   "format_id": "A01",
   "funnel": "top",
   "history": [
-   "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)"
-  ]
+   "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)",
+   "2026-12-09 morning plan: Brain approved (gates 1-9; rendered Dec 7 before D-020/D-023, so the top-third hook is grandfathered)"
+  ],
+  "brain": "approved 2026-12-09"
  },
  {
   "id": "GBL_R02",
@@ -340,8 +342,10 @@
   "format_id": "A01",
   "funnel": "top",
   "history": [
-   "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)"
-  ]
+   "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)",
+   "2026-12-09 morning plan: Brain approved (gates 1-9; rendered Dec 7 before D-020/D-023, so the top-third hook is grandfathered)"
+  ],
+  "brain": "approved 2026-12-09"
  },
  {
   "id": "GBL_R03",
@@ -453,8 +457,10 @@
   },
   "funnel": "top",
   "history": [
-   "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)"
-  ]
+   "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)",
+   "2026-12-09 morning plan: Brain hold (gate 3, kiwi study fact pending David, P-004)"
+  ],
+  "brain": "hold: caption's kiwi sleep-study line is a new health fact not on the approved facts list (Part 3.4, gate 3); needs David's OK or a caption without that clause"
  },
  {
   "id": "MSL_T02",
@@ -487,13 +493,16 @@
   "slot": "12:20",
   "platforms": {
    "instagram": "pending",
-   "facebook": "pending",
+   "facebook": "skip:brain-hold (on-screen \"Comment WINDDOWN\" but WINDDOWN DM is live on Instagram only, Part 8/14)",
    "youtube": "skip:policy",
    "tiktok": "skip:branded"
   },
   "history": [
-   "2026-12-09 improvement shift 06 ET: affiliate=true (WINDDOWN DM sends the disclosed NAD+ link; system/README.md TikTok branded-content rule, Compendium 6.4), TikTok/YouTube skipped; follow-first line added (Part 8); Facebook copy no longer offers WINDDOWN (live on Instagram only), gives list steps instead"
-  ]
+   "2026-12-09 improvement shift 06 ET: affiliate=true (WINDDOWN DM sends the disclosed NAD+ link; system/README.md TikTok branded-content rule, Compendium 6.4), TikTok/YouTube skipped; follow-first line added (Part 8); Facebook copy no longer offers WINDDOWN (live on Instagram only), gives list steps instead",
+   "2026-12-09 morning plan: funnel tag fixed to bottom (keyword DM delivers the disclosed affiliate link, Part 7); Instagram approved; Facebook leg held because the video itself offers WINDDOWN"
+  ],
+  "funnel": "bottom",
+  "brain": "approved 2026-12-09 (instagram only; facebook held: on-screen WINDDOWN not live on Facebook)"
  },
  {
   "id": "CEC_T01",
@@ -526,7 +535,10 @@
    "facebook": "pending"
   },
   "history": [
-   "2026-12-09 improvement shift 06 ET: affiliate=true (UNWIND DM sends the disclosed magnesium link); follow-first line added (Part 8)"
-  ]
+   "2026-12-09 improvement shift 06 ET: affiliate=true (UNWIND DM sends the disclosed magnesium link); follow-first line added (Part 8)",
+   "2026-12-09 morning plan: funnel tag fixed to bottom (UNWIND DM delivers the disclosed magnesium link, Part 7); approved (pre-D-017 date, so the odd-date CEC selling rule does not apply yet; rendered Dec 8 before D-023)"
+  ],
+  "funnel": "bottom",
+  "brain": "approved 2026-12-09"
  }
 ]
