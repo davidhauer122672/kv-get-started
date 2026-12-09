@@ -92,10 +92,11 @@
   "date": "2026-12-08",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "ok:buffer:6b189fc6545de439139a387f (https://www.instagram.com/reel/DgtSQqVh3VW/)",
+   "facebook": "ok:buffer:6b189fd1545de439139a3c9f (https://www.facebook.com/reel/1473886414932337/)",
+   "youtube": "ok:buffer:6b18a007b49ffbcc70603332 (Windsor daily limit)",
+   "tiktok": "ok:https://tiktok.com/@glowandbrowlab/video/7717093643311467790",
+   "first_comment": "ok:ig+fb"
   },
   "category": "beauty",
   "first_comment": "Team 1 or Team 2? 👇 A clear brow gel and a freshly sharpened pencil do a lot of quiet work. Send this to the friend who still waxes everything 😅 #BrowTips #BeautyOver50 #BrowHabitChoices",
@@ -145,8 +146,8 @@
   "date": "2026-12-08",
   "slot": "19:20",
   "platforms": {
-   "facebook": "pending",
-   "first_comment": "pending"
+   "facebook": "ok:buffer:6b189fe7c3b2b8bca204a419 (1513627585163365_122103093585572101)",
+   "first_comment": "ok:fb"
   },
   "category": "health",
   "format_source": {
@@ -187,10 +188,11 @@
   "date": "2026-12-08",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "ok:18124183952061972",
+   "facebook": "ok:buffer:6b189f9f545de439139a25df",
+   "youtube": "ok:buffer:6b18a004db94c08c06d83033 (Windsor daily limit)",
+   "tiktok": "ok:https://tiktok.com/@mindandsleep.lab/video/7717093512352697614",
+   "first_comment": "ok:ig+fb"
   },
   "format_id": "A01"
  },
