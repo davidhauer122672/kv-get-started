@@ -29,4 +29,6 @@ Note Dec 8: David renamed the D-016 keyword from GLOW to RADIANT and set it up i
 ## Waiting on David
 | ID | Proposal | Why | Brain's recommendation |
 |----|----------|-----|------------------------|
-| (none) | | | |
+| P-001 (2026-12-08) | Add a required `funnel` field (top/middle/bottom) to every queue item and make qa_check.py reject items without it | Gate 2 requires a funnel tag, but none of the 13 Dec 8-10 queue items carries one; the evening review has to infer stages (today: 0 bottom posts ran vs 3 in the mix) | Approve: stage results can't be scored reliably without it |
+| P-002 (2026-12-08) | Block format M05 (AI-host talking list) in formats_check/qa_check, not just in knowledge.md | MSL_B01 still posted Dec 8 after the Dec 7 retirement: 4 IG views, 12% watch, 75% skip; D01 12v, N01 7v | Approve: hard block stops retired formats re-entering via re-queues |
+| P-003 (2026-12-08) | Production run must write credits used per render to the queue item and the ledger | Dec 8 credits were not reported; ledger pace can't be checked (balance 2,722.25 used as baseline) | Approve |

@@ -23,3 +23,20 @@ Totals: MSL 10 (11 until Dec 28), GBL 10 (12), CEC 4 (1). Mix 12 top / 9 middle 
 | date | planned posts | credits used | month to date | pace (vs 100/day) | note |
 |---|---|---|---|---|---|
 | 2026-12-08 | n/a | n/a | n/a | n/a | Brain v1 installed; ledger starts Dec 9 |
+| 2026-12-08 | 6 posted (MSL 3, GBL 2, CEC 1) vs 24 in the mix | not reported by the production run | not reported | unknown | Higgsfield balance 2,722.25 credits (ultra) read 02:15 UTC Dec 9 = baseline; production run must log credits per render from Dec 9 |
+
+## Evening review 2026-12-08: G5 remake briefs for the next production run
+Queue check: GBL_A01 riser already has 4 remakes queued (GBL_R01, R02 Dec 9; GBL_R03, GBL_K01 Dec 10). MSL_C01 remake
+MSL_R01 queued Dec 9. **MSL_A02 and GBL_A02 have no remakes queued.**
+- **MSL_RM_A02a** (remake_of MSL_A02, format A01, top, 19:20 slot): "Your brain at bedtime: <late heavy snack> vs
+  <light approved option>" cartoon split, 20 s, same layout, colours, pacing and narrator as MSL_A02; new food pair
+  taken ONLY from the approved facts list (fact check before render). Add a closing question card in the last 2 s
+  (like rate is 0.27%). Cover = both brains side by side.
+- **MSL_RM_A02b** (remake_of MSL_A02, format A01, top): same reason it worked (bedtime food duel, 65% watch, 10%
+  skip) with a new setting and a 12 s cut to test watch % on a shorter version.
+- **GBL_RM_A02a** (remake_of GBL_A02, format A01, top): hold until the 24 h check (Dec 9 ~19:25 ET) confirms RISING
+  (needs 4x GBL median or like rate >= 1.8% with 1,000+ views; now 1,827 views, 0.71% likes). If confirmed: new brow
+  habit pair from approved facts, same look, closing question card.
+- Do NOT queue more M05 host lists (MSL_B01 flop, see knowledge.md). Hold further T01-style transplants until the
+  Dec 9 T02/T03 24 h read.
+
