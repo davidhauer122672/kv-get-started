@@ -475,5 +475,36 @@
    "youtube": "pending",
    "tiktok": "pending"
   }
+ },
+ {
+  "id": "CEC_T01",
+  "page": "CEC",
+  "category": "health",
+  "format": "video",
+  "format_id": "T03",
+  "format_source": {
+   "account": "roofstash",
+   "library_id": "T03",
+   "outlier": "9.4M views, 'Comment SPACE' (same family as sitnstride.usa 15.7M, 99x+)",
+   "recipe": "format_recipes.md TRANSPLANT T1 (CEC variant)",
+   "bucket": "General"
+  },
+  "test_arm": "transplant",
+  "remake_of": null,
+  "cover_offset_ms": 5500,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_T01_evenings_old_vs_2026_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_T01_evenings_old_vs_2026_up.mp4",
+  "caption": "Evenings back then \ud83e\udd22 vs evenings in 2026 \ud83d\ude0d\nCoffee and endless scrolling out, a low lamp, a warm caffeine-free tea and a small handful of pumpkin seeds in.\nComment UNWIND and we'll message you our free calm evening checklist \ud83d\udccb\nWhich evening sounds more like yours?\nAI-generated video.\n#eveningroutine #winddown #calmevening #over50\nGeneral education, not medical advice.",
+  "first_comment_fb": "Comment UNWIND and we'll message you the calm evening checklist \ud83d\udccb Tonight, try parking the phone in another room for the last hour. Follow Calm Evening Club for a calm evening tip every day \ud83c\udf19 General education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": "UNWIND",
+  "date": "2026-12-09",
+  "slot": "19:20",
+  "platforms": {
+   "facebook": "pending"
+  }
  }
 ]
