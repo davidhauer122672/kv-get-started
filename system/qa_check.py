@@ -58,20 +58,44 @@ def check(it):
     elif it.get('legacy_format'): W.append(f'legacy format {fid} (queued before TOP FORMATS ONLY)')
     elif USABLE[fid].get('bottom_only') and it.get('funnel') != 'bottom': E.append(f'format_id {fid} is a comment-magnet format: bottom-funnel slots only (D-012)')
     if it.get('slot') and '15:00' <= it['slot'] < '18:00': E.append('slot in the 3-6 PM dead zone')
+    E += channel_errors(it)
     return E, W
 
+CHANNELS = {'MSL': ('instagram', 'facebook', 'tiktok', 'youtube'), 'GBL': ('instagram', 'facebook', 'tiktok', 'youtube'),
+            'CEC': ('facebook',)}
+D017 = '2026-12-10'   # D-017 (David, Dec 8): 3 posts per day per channel, each post on ONE channel only (9 channels = 27/day)
+
 def PAGE_CAP(p, d):
-    """D-005/D-006/D-015 (David, Dec 8): 24 posts/day = MSL 10, GBL 10, CEC 4; until 2026-12-28 CEC 1, MSL 11, GBL 12."""
+    """Before D-017: D-005/D-006/D-015 page caps. From D-017: 3 per channel per day (MSL 12, GBL 12, CEC 3)."""
+    if d >= D017: return 3 * len(CHANNELS.get(p, ()))
     early = d < '2026-12-28'
     return {'MSL': 11 if early else 10, 'GBL': 12 if early else 10, 'CEC': 1 if early else 4}.get(p, 3)
 
+def channels(it):
+    return [k for k in (it.get('platforms') or {}) if k != 'first_comment']
+
+def channel_errors(it):
+    """D-017: from 2026-12-10 every item names exactly one channel of its page; bottom/#ad items only on instagram/facebook."""
+    E = []
+    if (it.get('date') or '') < D017: return E
+    ch = channels(it)
+    if len(ch) != 1: E.append(f'D-017: item must target exactly one channel, has {ch}')
+    elif ch[0] not in CHANNELS.get(it.get('page'), ()): E.append(f'D-017: {ch[0]} is not a channel of {it.get("page")}')
+    elif (it.get('ad') or it.get('affiliate') or it.get('funnel') == 'bottom') and ch[0] in ('tiktok', 'youtube'):
+        E.append('D-017: bottom/#ad items go on instagram or facebook only')
+    return E
+
 def daily_caps(items):
-    E = []; cnt = {}
+    E = []; cnt = {}; chc = {}
     for i in items:
         k = (i.get('page'), i.get('date')); cnt[k] = cnt.get(k, 0) + 1
+        if (i.get('date') or '') >= D017:
+            for c in channels(i): kk = (i.get('page'), c, i.get('date')); chc[kk] = chc.get(kk, 0) + 1
     for (p, d), n in cnt.items():
         cap = PAGE_CAP(p, d)
         if n > cap: E.append(f'{p} {d}: {n} items > cap {cap}')
+    for (p, c, d), n in chc.items():
+        if n > 3: E.append(f'D-017 {p} {c} {d}: {n} items > 3 per channel')
     return E
 
 if __name__ == '__main__':

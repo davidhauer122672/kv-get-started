@@ -39,12 +39,17 @@ types passwords, never buys followers or engagement, never copies other creators
 7. **MEASURE → LEARN.** The evening review scores posts (24 h failing check, 72 h review), feeds risers into G5
    remakes, retires losers, and logs lessons into `knowledge.md`.
 
-## 3. Volume and mix (D-005, D-006)
-- **24 posts/day in total**: 12 top funnel (reach, no product), 9 middle (value or saves, product as one habit),
-  3 bottom (conversion, #ad). Bottom = 1 in 8, inside the 1-in-5 #ad cap.
-- Split (D-006 working split): **MSL 10 / GBL 10 / CEC 4**. CEC stays at 1/day until Dec 28 (its
-  3 spare slots go to MSL +1 and GBL +2). Per page per day: MSL 5T/4M/1B, GBL 5T/4M/1B, CEC 2T/1M/1B.
-- When new channels are created, the Brain asks David how to split again before planning.
+## 3. Volume and mix (D-017 from Dec 10; replaces the D-005/D-006 page split)
+- **Rule (David, Dec 8): 3 posts per day on every channel, each post on ONE channel only (no cross-posting).**
+  9 channels = **27 posts/day**: MSL Instagram, Facebook, TikTok, YouTube; GBL Instagram, Facebook, TikTok, YouTube;
+  CEC Facebook. New channels get 3/day each; the Brain tells David the new total before planning.
+- Mix per day: **15 top / 9 middle / 3 bottom** (bottom 1 in 9, inside the 1-in-5 #ad cap). The 3 bottom posts go on
+  MSL Instagram, GBL Instagram and CEC Facebook (1 top, 1 middle, 1 bottom each). The other 6 channels run 2 top +
+  1 middle. TikTok and YouTube never carry #ad/affiliate items; YouTube never carries AI-host items.
+- Each post is its own piece. To save credits, one set of footage may feed several channels only as a real re-cut
+  (new hook line, new on-screen text, new caption, different cut), never the same video twice.
+- Slot grid: `daily_plan.md`. Caps are enforced by `qa_check.py` (exactly one channel per item, max 3 per channel
+  per day) and the posting runner. Items dated before Dec 10 keep their old multi-platform routing.
 - Products: MSL bottom = NAD+ (ENERGY); GBL bottom = Solae (BROWS) or NAD+ GLOW angle (keyword RADIANT, live Dec 8), alternating; CEC bottom =
   magnesium (UNWIND).
 - Budget: **3,000 Higgsfield credits per month**, flexible by day. The Brain tracks spend in `daily_plan.md` and

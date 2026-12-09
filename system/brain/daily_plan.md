@@ -2,22 +2,23 @@
 Mix (D-005): 24/day = 12 top / 9 middle / 3 bottom. Split (D-006): MSL 10, GBL 10, CEC 4; until Dec 28 CEC 1,
 MSL 11, GBL 12. Caps are enforced by qa_check.py and the posting runner (D-015).
 
-## Slot grid (D-015: 12 hourly slots, America/New_York; posting runner fires at :22; dead zone 15:00-18:00 unused)
-| slot | MSL | GBL | CEC (from Dec 28) | CEC (until Dec 28) |
-|---|---|---|---|---|
-| 07:20 | top | top | | |
-| 08:20 | top | top | top | |
-| 09:20 | middle | middle | | |
-| 10:20 | top | top | | |
-| 11:20 | middle | middle | | |
-| 12:20 | top | top | middle | |
-| 13:20 | middle | middle | | |
-| 14:20 | top | top | | |
-| 18:20 | bottom | bottom | | |
-| 19:20 | middle | middle | top | top |
-| 20:20 | middle (until Dec 28) | top + bottom (until Dec 28: GLOW and BROWS both run) | bottom | |
-| 21:20 | | | | |
-Totals: MSL 10 (11 until Dec 28), GBL 10 (12), CEC 4 (1). Mix 12 top / 9 middle / 3 bottom.
+## Slot grid (D-017 from Dec 10: 3 per channel, one channel per post, 27/day; runner fires at :22; 15:00-18:00 unused)
+| slot | posts (page channel funnel) |
+|---|---|
+| 07:20 | MSL instagram top · MSL facebook top |
+| 08:20 | GBL instagram top · GBL facebook top |
+| 09:20 | CEC facebook top · MSL tiktok top |
+| 10:20 | GBL tiktok top · MSL youtube top |
+| 11:20 | MSL facebook middle · GBL youtube top |
+| 12:20 | MSL instagram middle · GBL facebook top |
+| 13:20 | GBL instagram middle · MSL tiktok middle |
+| 14:20 | CEC facebook middle · GBL tiktok middle |
+| 18:20 | CEC facebook bottom · MSL facebook top · MSL youtube middle |
+| 19:20 | MSL instagram bottom · GBL tiktok top |
+| 20:20 | GBL instagram bottom · MSL tiktok top · GBL youtube middle |
+| 21:20 | GBL facebook middle · MSL youtube top · GBL youtube top |
+Totals: 27 = 9 channels x 3; 15 top / 9 middle / 3 bottom. Bottom products: MSL NAD+ (ENERGY), GBL Solae (BROWS) or
+NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 
 ## Credit ledger (budget D-010: 3,000 a month, flexible by day)
 | date | planned posts | credits used | month to date | pace (vs 100/day) | note |

@@ -362,12 +362,10 @@
   "date": "2026-12-10",
   "slot": "08:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "pending"
   },
-  "format_id": "A01"
+  "format_id": "A01",
+  "funnel": "top"
  },
  {
   "id": "GBL_K01",
@@ -401,10 +399,10 @@
   "date": "2026-12-10",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending",
    "facebook": "pending"
   },
-  "format_id": "A01"
+  "format_id": "A01",
+  "funnel": "top"
  },
  {
   "id": "MSL_R01",
