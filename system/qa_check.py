@@ -48,6 +48,10 @@ def check(it):
     if it.get('format') == 'carousel' and len(it.get('images') or []) != 5: E.append('carousel needs 5 images')
     if it.get('cover_offset_ms') is None and it.get('format') != 'carousel': W.append('no cover_offset_ms (J1)')
     if it.get('test_arm') not in ('copy', 'transplant'): W.append('test_arm missing')
+    fun = it.get('funnel')  # Brain D-001/D-005: every item is tagged top / middle / bottom
+    if fun not in ('top', 'middle', 'bottom'): W.append('funnel tag missing (top/middle/bottom, brain/BRAIN.md)')
+    elif fun == 'top' and (it.get('ad') or it.get('affiliate')): E.append('top-funnel item carries a product/affiliate offer')
+    elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate'): W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif fid not in USABLE and not it.get('legacy_format'): E.append(f'format_id {fid} is not a usable top-tier format')

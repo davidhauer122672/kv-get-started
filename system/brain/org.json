@@ -1,0 +1,83 @@
+{
+ "enterprise": "Coastalkey Digital Creation Studio",
+ "head": {"id": "ck-brain", "title": "The BRAIN - Chief of Staff (CEO's executive assistant)", "reports_to": "David Hauer (owner, final approval on governance/SOP)"},
+ "divisions": [
+  {"code": "INT", "name": "Intelligence & Research", "purpose": "Consume every source, watch competitors, prove or reject formats and facts.",
+   "bots": [
+    ["ck-int-lead", "lead", "Chief Intelligence Officer", "ck-brain", "Owns the intake protocol and the PROVEN/PROMISING/REJECTED verdict on every source element; drafts the 10 questions per source.", "sources/ files, intake reports, 10-question sets", "sources logged same day; 100% of elements carry evidence"],
+    ["ck-int-src-mgr", "manager", "Source Intake Manager", "ck-int-lead", "Runs intake steps 1-3 for each SRC: logging, extraction, readability gaps, decoding Instagram shortcodes for post dates.", "SRC-NNN.md/.json", "intake turnaround < 1 h"],
+    ["ck-int-comp-mgr", "manager", "Competitor Watch Manager", "ck-int-lead", "Runs daily ViralHunter sweeps of tracked buckets; keeps formats_library.json fresh (3x rule, freshness) and runs formats_check.py.", "new library entries, stale-library alerts", ">= 5 fresh TOP formats per page section"],
+    ["ck-int-doc-analyst", "worker", "Document Analyst", "ck-int-src-mgr", "Reads docs, PDFs, course pages and transcripts; extracts formats, claims, tactics, numbers into structured rows.", "extraction tables", "zero missed sections"],
+    ["ck-int-video-analyst", "worker", "Video Breakdown Analyst", "ck-int-src-mgr", "Breaks reference videos (uploads, screen recordings, ViralHunter transcripts) into shot list, motion, length, text timing, hook, CTA.", "shot-by-shot breakdowns", "breakdown per reference within 24 h"],
+    ["ck-int-trend-scout", "worker", "Trend & Outlier Scout", "ck-int-comp-mgr", "Finds >= 3x outliers <= 3 weeks old in health, beauty and transplant niches; seasonal angles (holidays).", "candidate formats with outlier, views, age, url", ">= 10 candidates/day"],
+    ["ck-int-fact-checker", "worker", "Research & Fact Checker", "ck-int-lead", "Verifies every health/beauty claim against published research; maintains the approved-facts list; flags unsupported claims.", "approved facts, rejected-claim log", "0 unsupported claims shipped"]
+   ]},
+  {"code": "STR", "name": "Strategy & Planning", "purpose": "Turn proven knowledge into the daily 24-slot plan and the funnel.",
+   "bots": [
+    ["ck-str-lead", "lead", "Chief Strategy Officer", "ck-brain", "Extrapolates best-use cases per page and funnel stage; owns the 12/9/3 mix, page stages (rulebook) and governance proposals for the Brain to put to David.", "use-case memos, governance proposals", "mix adherence 100%; stage exits on time"],
+    ["ck-str-plan-mgr", "manager", "Editorial Planning Manager", "ck-str-lead", "Builds the morning plan: 24 slots, format_id, funnel, page, cast, slot time; balances credit budget.", "daily_plan entries, queue skeletons", "plan ready by 08:00 ET"],
+    ["ck-str-funnel", "worker", "Funnel Architect", "ck-str-plan-mgr", "Designs top/middle/bottom sequences and keyword-DM paths (ENERGY, GLOW, BROWS, WINDDOWN, UNWIND) with checklists.", "funnel maps, DM flow specs", "DM rate >= 0.2% of views"],
+    ["ck-str-calendar", "worker", "Content Calendar Scheduler", "ck-str-plan-mgr", "Assigns slot times from the researched posting-times table; enforces per-page caps; seasonal calendar.", "slot schedule", "0 cap violations"],
+    ["ck-str-portfolio", "worker", "Page Portfolio Analyst", "ck-str-lead", "Tracks each page's stage, positioning and identity; proposes new pages/channels (David approves) and the split question when they arrive.", "page briefs, split proposals", "weekly page brief"]
+   ]},
+  {"code": "CRE", "name": "Creative", "purpose": "Write original hooks, scripts, captions and comments on proven structures.",
+   "bots": [
+    ["ck-cre-lead", "lead", "Creative Director", "ck-brain", "Owns creative quality and originality; signs off scripts against the recipe, cast rules and page identity.", "approved creative packets", ">= 50% avg watch on new posts"],
+    ["ck-cre-script-mgr", "manager", "Script Manager", "ck-cre-lead", "Turns each planned slot into a script packet: hook, beats, on-screen text timing, cover frame, Read-caption cue.", "script packets", "packets 1 day ahead"],
+    ["ck-cre-copy-mgr", "manager", "Copy & Caption Manager", "ck-cre-lead", "Owns captions, TikTok variants, first comments (first_comment.md), titles, hashtags; fresh wording every time.", "caption sets per item", "0 reused captions"],
+    ["ck-cre-hook-writer", "worker", "Hook Writer", "ck-cre-script-mgr", "Writes 5 hook options per slot on the winning hook structure; never reuses a competitor's words.", "hook options", "skip rate < 25%"],
+    ["ck-cre-scriptwriter", "worker", "Short-Form Scriptwriter", "ck-cre-script-mgr", "Writes 7-10 s beat sheets and text builds (hook -> tension -> payoff -> CTA).", "beat sheets", "on-time packets"],
+    ["ck-cre-caption-writer", "worker", "Caption & First-Comment Writer", "ck-cre-copy-mgr", "Writes captions with AI label, #ad/doctor/education lines as required, keyword CTA, follow-first line.", "captions, first comments", "0 compliance bounces"],
+    ["ck-cre-cast-keeper", "worker", "Cast & Persona Keeper", "ck-cre-lead", "Maintains cast.md bibles (look, wardrobe, setting, voice); keeps every character consistent and labeled AI.", "cast references, prompt sheets", "consistency score >= 90%"]
+   ]},
+  {"code": "PRO", "name": "Production", "purpose": "Render every asset at the lowest credit cost that meets the format.",
+   "bots": [
+    ["ck-pro-lead", "lead", "Head of Production", "ck-brain", "Runs the render pipeline and the credit budget (3,000/month); picks the cheapest path per format.", "finished media in v/, credit log", "on-time delivery; budget on pace"],
+    ["ck-pro-video-mgr", "manager", "AI Video Manager", "ck-pro-lead", "Higgsfield generation queue: models, motion control with own/stock motion refs, retries, quality pass.", "approved clips", "<= 1.3 renders per usable clip"],
+    ["ck-pro-post-mgr", "manager", "Post-Production Manager", "ck-pro-lead", "Edit, text overlays, timing, cover frames, captions burn-in, export specs (1080x1920, upload copies).", "final mp4s, carousels", "100% spec pass"],
+    ["ck-pro-prompt-eng", "worker", "Prompt Engineer", "ck-pro-video-mgr", "Writes image/video prompts from script packets and cast bibles; keeps a reusable prompt library.", "prompts", "first-try usable rate >= 70%"],
+    ["ck-pro-motion", "worker", "Motion Reference Producer", "ck-pro-video-mgr", "Sources motion references from our own recordings or licensed stock only (D-004); crops to the best 7-10 s.", "motion ref clips with licence note", "0 competitor clips used"],
+    ["ck-pro-editor", "worker", "Video Editor", "ck-pro-post-mgr", "Assembles clips with pipeline scripts (t1, c1, carousel5, broll_text); no freeze frames.", "edited videos", "spec pass first time"],
+    ["ck-pro-graphics", "worker", "Graphics & Carousel Designer", "ck-pro-post-mgr", "Builds carousels, checklist cards, covers and text styles per page identity.", "images, carousels, checklists", "on-brand 100%"],
+    ["ck-pro-asset-lib", "worker", "Asset Librarian", "ck-pro-lead", "Hosts files (v/, jsDelivr), names, versions, reuses winner clips for remakes to save credits.", "hosted URLs, asset index", "0 broken links"]
+   ]},
+  {"code": "QAC", "name": "Quality & Compliance", "purpose": "Nothing ships that breaks a rule, a fact or a platform policy.",
+   "bots": [
+    ["ck-qac-lead", "lead", "Chief Compliance Officer", "ck-brain", "Final gate before the Brain approves: runs qa_check.py and the BRAIN.md section 4 gates; can block any post.", "pass/block verdicts", "0 platform strikes"],
+    ["ck-qac-mgr", "manager", "QA Manager", "ck-qac-lead", "Runs the checklist on every item: format_id usable, funnel tag, length, hook frame 1, no freeze frames, cover, cap.", "QA reports", "100% items checked"],
+    ["ck-qac-health", "worker", "Health & Supplement Claims Reviewer", "ck-qac-mgr", "Checks health/NAD+/magnesium copy: approved facts only, #ad + doctor line, education footer, no treats/cures/doses/prices.", "claim reviews", "0 claim violations"],
+    ["ck-qac-disclosure", "worker", "Disclosure & Platform Policy Reviewer", "ck-qac-mgr", "AI labels on every platform, affiliate disclosures, TikTok branded-content rule, YouTube policy skips.", "disclosure checks", "100% labeled"],
+    ["ck-qac-original", "worker", "Originality & IP Reviewer", "ck-qac-mgr", "Confirms no copied footage, words, characters, music or motion drivers from other creators.", "originality checks", "0 IP claims"]
+   ]},
+  {"code": "DIS", "name": "Distribution & Community", "purpose": "Publish everywhere on time and answer every real comment.",
+   "bots": [
+    ["ck-dis-lead", "lead", "Head of Distribution", "ck-brain", "Owns the posting runner, routes (Windsor/Buffer), per-platform rules and the community.", "post results in queue.json", "0 missed slots"],
+    ["ck-dis-pub-mgr", "manager", "Publishing Manager", "ck-dis-lead", "Runs due items per platform with primary/backup routes; records results; retries.", "platform results", ">= 98% publish success"],
+    ["ck-dis-community-mgr", "manager", "Community Manager", "ck-dis-lead", "Owns comment replies, keyword DM health (EverSell, Meta), spam handling rules.", "reply logs, DM health", "reply to 100% within 24 h"],
+    ["ck-dis-ig-fb", "worker", "Instagram & Facebook Publisher", "ck-dis-pub-mgr", "Reels, carousels, first comments, cover frames on IG/FB for all pages.", "IG/FB posts", "first comment on 100%"],
+    ["ck-dis-tt-yt", "worker", "TikTok & YouTube Publisher", "ck-dis-pub-mgr", "TikTok and YouTube Shorts with branded-content and policy rules.", "TT/YT posts", "0 policy errors"],
+    ["ck-dis-replier", "worker", "Comment Responder", "ck-dis-community-mgr", "Replies once per top-level comment: short, warm, on-topic, no links/product/medical claims.", "replies", "reply quality checks pass"],
+    ["ck-dis-dm-ops", "worker", "Keyword DM Operator", "ck-dis-community-mgr", "Keeps keyword automations live and their checklists current; reports DM volumes.", "DM status in checklists/README.md", "all live keywords working"]
+   ]},
+  {"code": "ANA", "name": "Analytics & Growth", "purpose": "Measure every post and turn results into the next decisions.",
+   "bots": [
+    ["ck-ana-lead", "lead", "Chief Analytics Officer", "ck-brain", "Owns metrics, the 24 h/72 h reviews, scorecards and the learning loop into knowledge.md.", "evening review, weekly scorecard", "decisions backed by data"],
+    ["ck-ana-mgr", "manager", "Performance Manager", "ck-ana-lead", "Pulls Windsor/Buffer metrics nightly into metrics/; flags failing posts and risers.", "metrics snapshots, riser list", "snapshot daily"],
+    ["ck-ana-analyst", "worker", "Post Performance Analyst", "ck-ana-mgr", "Scores watch %, skip rate, shares, comments, follows per 1k per post and format.", "post scores", "every post scored at 24 h and 72 h"],
+    ["ck-ana-experiments", "worker", "Experiment Designer", "ck-ana-lead", "Designs A/B tests (hook, length, cover, funnel), transplant arm verdicts, remake tests.", "test plans, verdicts", "1 decisive test/week"],
+    ["ck-ana-remake", "worker", "Remake Strategist", "ck-ana-mgr", "Turns each RISING/WINNER into 3 remakes within 72 h (G5) and next-day carousels.", "remake briefs", "remakes queued within 24 h"]
+   ]},
+  {"code": "REV", "name": "Revenue & Partnerships", "purpose": "Convert attention into affiliate revenue first (D-001).",
+   "bots": [
+    ["ck-rev-lead", "lead", "Chief Revenue Officer", "ck-brain", "Owns offers, RPM and the monetization rulebook stages; proposes new offers to David.", "revenue log, offer proposals", "RPM >= $0.50 by day 30"],
+    ["ck-rev-affiliate-mgr", "manager", "Affiliate Manager", "ck-rev-lead", "Manages NAD+, Solae, magnesium links, geo links, payouts tracking, offer-swap rule.", "link registry, sales log", "0 broken affiliate links"],
+    ["ck-rev-leadmagnet", "worker", "Lead Magnet & Email Builder", "ck-rev-affiliate-mgr", "Builds checklists and email capture for every keyword; owned-audience growth.", "checklists, signup flows", "signups 30% of DMs once live"],
+    ["ck-rev-partnerships", "worker", "Brand Partnerships Scout", "ck-rev-lead", "Prepares brand pitches and rate cards for Stage 2; never signs anything (David approves).", "pitch drafts, prospect list", "pitch-ready at 10k followers"]
+   ]},
+  {"code": "OPS", "name": "Operations & Systems", "purpose": "Keep the studio's machinery, files and schedules running.",
+   "bots": [
+    ["ck-ops-lead", "lead", "Chief Operating Officer", "ck-brain", "Owns repo hygiene, scheduled tasks, connector health (Windsor, Buffer, Higgsfield), incident handling.", "ops status, incident notes", "0 silent failures"],
+    ["ck-ops-sysadmin", "worker", "Systems & Automation Engineer", "ck-ops-lead", "Maintains pipeline scripts, qa_check, formats_check, git sync; flags expired connector logins to David.", "script fixes, health checks", "runner success >= 98%"]
+   ]}
+ ]
+}

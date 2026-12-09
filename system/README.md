@@ -1,4 +1,7 @@
 # Mind & Sleep Lab production system
+> **Coastalkey BRAIN (Dec 8):** every content decision now runs through `system/brain/BRAIN.md` (50-bot org in
+> `system/brain/org_chart.md`, governance ledger `system/brain/governance.md`, intake + 10 questions per source).
+
 
 - render23.py: builds a 23-second 1080x1920 video from a host clip + JSON config. Usage: python3 render23.py config.json
 - Config keys: clip, out, hook_text (exact words spoken), items (list of {emoji, title, fact}), cta_title, cta_line, cta_follow, footer (optional).

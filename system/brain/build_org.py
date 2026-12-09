@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""build_org.py - generate org_chart.md and .claude/agents/ck-*.md (Claude Code subagents) from org.json.
+Usage: python3 system/brain/build_org.py   (run from anywhere). Fails if the staff count is not 50."""
+import json, os
+H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(H, '..', '..'))
+org = json.load(open(os.path.join(H, 'org.json')))
+bots = [dict(zip(['id', 'level', 'title', 'reports_to', 'mission', 'outputs', 'kpi'], b), div=d)
+        for d in org['divisions'] for b in d['bots']]
+ids = {b['id'] for b in bots} | {'ck-brain'}
+assert len(bots) == 50, f'staff must be 50, found {len(bots)}'
+assert len(ids) == 51, 'duplicate bot id'
+for b in bots: assert b['reports_to'] in ids, f"{b['id']} reports to unknown {b['reports_to']}"
+lv = {l: sum(b['level'] == l for b in bots) for l in ('lead', 'manager', 'worker')}
+# org chart
+L = [f"# {org['enterprise']}: org chart (generated from org.json, do not hand-edit)", '',
+     f"**{org['head']['title']}** (`ck-brain`) reports to {org['head']['reports_to']}.",
+     f"Staff: **{len(bots)} bots** = {lv['lead']} division leads + {lv['manager']} managers + {lv['worker']} workers, "
+     f"in {len(org['divisions'])} divisions. Every bot reports up a single chain that ends at the Brain.", '']
+for d in org['divisions']:
+    L += [f"## {d['name']} ({d['code']}): {len(d['bots'])} bots", d['purpose'], '',
+          '| bot | level | role | reports to | KPI |', '|---|---|---|---|---|']
+    for b in [x for x in bots if x['div'] is d]:
+        L.append(f"| `{b['id']}` | {b['level']} | **{b['title']}**: {b['mission']} | `{b['reports_to']}` | {b['kpi']} |")
+    L.append('')
+open(os.path.join(H, 'org_chart.md'), 'w').write('\n'.join(L))
+# subagent files
+AD = os.path.join(ROOT, '.claude', 'agents'); os.makedirs(AD, exist_ok=True)
+for f in os.listdir(AD):
+    if f.startswith('ck-') and f.endswith('.md'): os.remove(os.path.join(AD, f))
+def chain(b):
+    c, cur = [], b['reports_to']
+    while cur != 'ck-brain':
+        c.append(cur); cur = next(x for x in bots if x['id'] == cur)['reports_to']
+    return ' -> '.join(c + ['ck-brain', 'David'])
+COMMON = """Operating rules (from system/brain/BRAIN.md, always binding):
+- Read system/brain/BRAIN.md and the files named for your area before acting. Compliance beats growth.
+- You RECOMMEND and EXECUTE inside your role; you never change governance, SOPs, gates, pages, products, budget or
+  this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
+- Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
+  treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
+  never copy other creators' footage, words, voice or motion (D-004).
+- Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed."""
+for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], reports_to='David', div=None,
+                      mission='Coordinates all 9 divisions like a Fortune 500 CEO\'s executive assistant: intake + 10 questions per source, compare to competitor virals, proof gate, morning plan of 24 slots, approve posts that pass the gates, evening review, governance proposals to David.',
+                      outputs='morning digest, evening review, governance memos', kpi='every decision evidenced; David only sees decisions that are his')]:
+    reports = [x['id'] for x in bots if x['reports_to'] == b['id']]
+    div = f"{b['div']['name']} division" if b['div'] else 'Coastalkey (whole studio)'
+    desc = f"Coastalkey {b['title']} ({div}). {b['mission']}".replace('"', "'")
+    body = [f"---\nname: {b['id']}\ndescription: \"{desc}\"\n---",
+            f"You are **{b['title']}** at Coastalkey Digital Creation Studio ({div}), level: {b['level']}.",
+            f"Chain of command: {b['id']} -> {chain(b) if b['id'] != 'ck-brain' else 'David (final approval on governance/SOP)'}.",
+            f"Direct reports: {', '.join(reports) if reports else 'none'}.", '',
+            f"Mission: {b['mission']}", f"Outputs: {b['outputs']}.", f"KPI: {b['kpi']}.", '', COMMON]
+    if b['id'] == 'ck-brain':
+        body += ['', 'As the Brain you may approve posts that pass BRAIN.md section 4, assign any bot, and spend credits within '
+                 'the monthly budget. For every new source, run system/brain/intake_protocol.md and ask David exactly 10 questions.']
+    open(os.path.join(AD, b['id'] + '.md'), 'w').write('\n'.join(body) + '\n')
+print(f"org ok: {len(bots)} bots ({lv}), {len(org['divisions'])} divisions; wrote org_chart.md and {len(bots)+1} agent files")
