@@ -361,9 +361,9 @@
   "remake_of": "GBL_A01",
   "remake_type": "shorter cut (6.5 s)",
   "cover_offset_ms": 5700,
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R03_tweezers_vs_spoolie_short_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R03_tweezers_vs_spoolie_short_up.mp4",
-  "caption": "Sparse-looking brows lately? Tweezers vs a spoolie ✨\nTeam 1 or Team 2? Comment 1 or 2 👇\nQuick brow fact: a few upward strokes with a spoolie help brows look fuller, while frequent plucking can make them look thinner over the years.\nSend to your brow buddy 💕\nNew here? Follow for more 10-second brow swaps\nBe honest: when did you last reach for the tweezers?\nAI-generated video.\n#browtips #fullbrows #beautyover50 #browhabitswaps",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R03_tweezers_vs_spoolie_short_c.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R03_tweezers_vs_spoolie_short_c.mp4",
+  "caption": "Sparse-looking brows lately? Tweezers vs a spoolie ✨\nTeam 1 or Team 2? Comment 1 or 2 👇\nQuick brow habit: brush up with a spoolie before you pluck; a few upward strokes make brows look fuller in seconds.\nSend to your brow buddy 💕\nNew here? Follow for more 10-second brow swaps\nBe honest: when did you last reach for the tweezers?\nAI-generated video.\n#browtips #fullbrows #beautyover50 #browhabitswaps",
   "first_comment": "Team 1 or Team 2? 👇 Brush up first, then decide if anything really needs plucking. #BrowTips #BeautyOver50 #BrowHabitSwaps",
   "first_comment_fb": "Team 1 or Team 2? 👇 Brush up first, then decide if anything really needs plucking.",
   "is_ai_generated": true,
@@ -379,7 +379,9 @@
   "format_id": "A01",
   "funnel": "top",
   "history": [
-   "2026-12-09 improvement shift 06 ET: caption opening rewritten pain-point-first (D-020); it repeated GBL_A01 (Dec 7) word for word (D-021)"
+   "2026-12-09 improvement shift 06 ET: caption opening rewritten pain-point-first (D-020); it repeated GBL_A01 (Dec 7) word for word (D-021)",
+   "2026-12-09 improvement shift 12 ET: on-screen hook moved off the top edge into the safe zone above the faces and rewritten pain-point-first, no on-screen emoji (D-020/D-023): \"Sparse brows after 50? / Tweezers vs a spoolie\"; free local re-overlay (system/hook_reoverlay.py), new file name so the CDN serves the new cut; 0 credits",
+   "2026-12-09 improvement shift 12 ET (ck-int-fact-checker + ck-cre-caption-writer): dropped the long-term \"plucking makes brows look thinner over the years\" outcome line (non-product fact not on the approved list; same open question as P-004); caption now states a habit and an instant cosmetic look only"
   ]
  },
  {
@@ -439,7 +441,7 @@
   "cover_offset_ms": 1500,
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R01_candy_vs_kiwi_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R01_candy_vs_kiwi_up.mp4",
-  "caption": "Your brain at bedtime: candy bar vs kiwi 🌙🥝\nTeam 1 or Team 2? Comment 1 or 2 👇\nA big sugary snack late at night can leave you feeling wired; a light piece of fruit like kiwi is an easy swap (one small study linked kiwi before bed to falling asleep a little faster).\nSend this to your midnight-snack buddy 😅\nFollow for more Your brain at bedtime: A vs B 😴\nWhich team are you tonight?\nAI-generated video.\n#sleep #bedtime #sleeptips #healthyhabits\nGeneral education, not medical advice.",
+  "caption": "Your brain at bedtime: candy bar vs kiwi 🌙\nTeam 1 or Team 2? Comment 1 or 2 👇\nCraving something sweet late at night? A light piece of fruit like kiwi is an easy swap for a big candy bar.\nSend this to your midnight-snack buddy 😅\nNew here? Follow for a new bedtime A vs B every night\nWhich team are you tonight?\nAI-generated video.\n#sleep #bedtime #sleeptips #healthyhabits\nGeneral education, not medical advice.",
   "first_comment": "Team 1 or Team 2? 👇 If you want something sweet at night, a kiwi or a few berries is a gentler pick than a candy bar. Tag the friend who keeps chocolate on the nightstand 🍫 #sleeptips #bedtimeroutine #healthyaging",
   "first_comment_fb": "Team 1 or Team 2? 👇 If you want something sweet at night, a kiwi or a few berries is a gentler pick than a candy bar. Send this to the friend who keeps chocolate on the nightstand 🍫 General education, not medical advice.",
   "is_ai_generated": true,
@@ -458,9 +460,10 @@
   "funnel": "top",
   "history": [
    "2026-12-09 improvement shift 06 ET: funnel=top (G5 remake of a top A01 comparison, no product)",
-   "2026-12-09 morning plan: Brain hold (gate 3, kiwi study fact pending David, P-004)"
+   "2026-12-09 morning plan: Brain hold (gate 3, kiwi study fact pending David, P-004)",
+   "2026-12-09 improvement shift 12 ET: caption rewritten without the kiwi sleep-study clause and the \"leave you feeling wired\" effect line (no health-outcome fact left; habit swap only), emoji 5 -> 3 (Part 9); video frames checked: on-screen text carries no sleep claim. Gate 3 now passes without P-004"
   ],
-  "brain": "hold: caption's kiwi sleep-study line is a new health fact not on the approved facts list (Part 3.4, gate 3); needs David's OK or a caption without that clause"
+  "brain": "approved 2026-12-09 improvement shift 12 ET (Brain): gate-3 hold cleared by removing the kiwi study clause from the caption (the alternative the morning hold named); all Part 11 gates pass; P-004 stays open for David as a standing-rule question"
  },
  {
   "id": "MSL_T02",

@@ -86,3 +86,11 @@ MSL_R01 queued Dec 9. **MSL_A02 and GBL_A02 have no remakes queued.**
 - Do NOT queue more M05 host lists (MSL_B01 flop, see knowledge.md). Hold further T01-style transplants until the
   Dec 9 T02/T03 24 h read.
 
+## Improvement shift 2026-12-09 12 ET: pre-checks for tonight's Dec 10 production (19:41)
+- All 26 grid format_ids re-run in formats_check (12:15 ET): every one is USE on Dec 10, none cold; nearest expiry
+  S3-DgGYaX Dec 14. No swaps needed.
+- Dec 10 is even: the 20:20 GBL Instagram bottom row (S3-DgGYaX) must carry BROWS, not RADIANT (rotation, Part 7), with
+  Solae facts only; CEC 18:20 Facebook becomes bottom/UNWIND with the D-022 "Link's in the caption 👇" CTA.
+- GBL_R03 (Dec 10 08:20 IG) hook moved into the safe zone, pain point first, at 0 credits with
+  `system/hook_reoverlay.py`; use the same tool for any other pre-D-023 render that gets re-queued.
+- MSL_R01 (today 19:20) cleared: caption no longer carries the kiwi study clause, Brain-approved; P-004 stays open.
