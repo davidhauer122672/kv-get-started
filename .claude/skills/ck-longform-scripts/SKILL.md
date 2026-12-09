@@ -1,10 +1,9 @@
 ---
 name: ck-longform-scripts
-description: Coastalkey long-form (1-2:40 min) script architectures from SRC-003, rebuilt to our compliance rules. Use ONLY after governance D-024 (long-form test) is approved by David.
+description: Coastalkey long-form (1-2:40 min) script architectures from SRC-003, rebuilt to our compliance rules. Approved test (D-024): 1 long-form post per page per week.
 ---
 # Long-form script architectures (SRC-003, gated by D-024)
-Status: **not in production** until `governance.md` shows D-024 APPROVED. Until then the Brain may draft scripts
-for David's review only.
+Status: **approved (D-024, Dec 8)**: 1 long-form post per page per week, Instagram or Facebook only.
 
 ## Why the source pushes long form
 The course claims long form (1-2:40 min, short caption) gets fewer views but higher buying intent than 7-10 s clips,

@@ -94,6 +94,16 @@ def daily_caps(items):
     for (p, d), n in cnt.items():
         cap = PAGE_CAP(p, d)
         if n > cap: E.append(f'{p} {d}: {n} items > cap {cap}')
+    import difflib
+    seen = sorted([i for i in items if i.get('caption')], key=lambda i: i.get('date', ''))
+    for a_i, a in enumerate(seen):  # D-021 (David, Dec 8): no near-identical captions on one page within 7 days
+        for b in seen[a_i + 1:]:
+            if a.get('page') != b.get('page'): continue
+            try: gap = (dt.date.fromisoformat(b['date']) - dt.date.fromisoformat(a['date'])).days
+            except Exception: continue
+            if gap > 7: continue
+            if difflib.SequenceMatcher(None, a['caption'], b['caption']).ratio() >= 0.85:
+                E.append(f"D-021 {a.get('id')} and {b.get('id')}: near-identical captions within 7 days")
     for (p, c, d), n in chc.items():
         if n > 3: E.append(f'D-017 {p} {c} {d}: {n} items > 3 per channel')
     return E

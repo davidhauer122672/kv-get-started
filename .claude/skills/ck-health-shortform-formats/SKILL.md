@@ -35,6 +35,6 @@ All rules in `system/brain/COMPENDIUM.md` win over this skill (claims, labels, c
 industry doesn't want you to know", celebrity photos or clips, "this is Botox / a facelift", prices, DIY remedies
 presented as treatments, and reusing the source's on-screen lines or captions.
 
-## Waiting on David (do not apply until governance.md marks them approved)
+## Approved by David Dec 8 (now in the Compendium)
 D-020 comment-reason hooks · D-021 same-week caption collision rule · D-022 Facebook "Link's in the caption 👇" CTA ·
 D-023 centered safe-zone text placement · D-024 long-form (1-2:40 min) test slots. See SRC-003.md.

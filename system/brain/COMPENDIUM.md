@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.3, 2026-12-08) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.4, 2026-12-08) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -34,7 +34,9 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 
 ## Part 2. Volume and schedule (D-017, from Dec 10, 2026)
 1. **3 completely different posts per channel per day. Each post lives on ONE channel only.** 9 channels = 27/day.
-2. "Different" means a different video or carousel: a new hook line, new on-screen text, new caption and a different
+2. Long form (D-024): 1 post of 1-2:40 min per page per week on Instagram or Facebook, built with skill
+   `ck-longform-scripts`; it counts as one of that channel's 3 posts that day.
+3. "Different" means a different video or carousel: a new hook line, new on-screen text, new caption and a different
    cut at minimum. One set of footage may feed several channels only as such a re-cut; never the same file twice.
 3. Mix per day: 15 top / 9-10 middle / 2-3 bottom. Bottom posts: MSL Instagram and GBL Instagram daily, CEC Facebook
    on even dates. TikTok and YouTube carry top and middle only.
@@ -54,12 +56,17 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
    usable alone.
 4. Facts must be on the approved facts list (Part 6.2). New facts need research backing and David's approval.
 5. Formats are refreshed weekly (Sunday ViralHunter task) and on every new source (Part 13).
+6. ViralHunter cross-reference (D-026, standing): every content decision and every intake is checked against the
+   current ViralHunter outliers in the page's buckets before production. Formats confirmed there rank first; a
+   format the buckets contradict (the style has gone cold) is held. Course-reported sales are not proof (D-027).
 
 ## Part 4. Craft standards (every post)
 1. Length 7-10 s by default; crop longer references to their best 7-10 s. Carousels: 5 slides, 1080x1350.
 2. Packaging first (J1): write the frame-1 hook line and pick the cover frame (`cover_offset_ms`) before generating.
 3. Arc (J2): hook (0-2 s, pattern break + named audience) -> tension -> payoff -> CTA.
-4. Hook on screen from frame 1, upper third, readable in under 2 s. No freeze frames; every clip moves (a zoom on a
+4. Hook on screen from frame 1, dead center in the safe zone (D-023): face inside the center zone, captions at the
+   bottom of it, nothing at the top, bottom or side edges. Readable in under 2 s. Every on-screen hook gives a reason
+   to comment: the pain point first, then the keyword (D-020); "Read caption" alone is not a comment reason. No freeze frames; every clip moves (a zoom on a
    still doesn't count). "Read caption 👇" cue in the last 2-3 s of middle and bottom posts.
 5. Style: copy the look of the post the `format_id` names (setting, light, colour, camera, text style, music mood,
    pacing) (D-014). Copy the style, never the footage, words or people.
@@ -122,6 +129,7 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 | top | reach: comments, shares, follows | none | every channel |
 | middle | value people save: routine, list, comparison | product only as one habit in the caption | every channel (product mention only on IG/FB) |
 | bottom | conversion: the caption sells | #ad, affiliate via keyword DM or FB comment link | MSL IG, GBL IG daily; CEC FB even dates |
+GBL's daily selling slot rotates BROWS, RADIANT, HAIR and PEN (D-028; a keyword runs only once live).
 Direct #ad posts: max 1 in 5 per page (G4). Sell in the DM, not the feed: the keyword DM sends the free checklist
 first, then the disclosed affiliate line.
 
@@ -132,6 +140,8 @@ first, then the disclosed affiliate line.
 | MSL | ENERGY | NAD+ link (older trigger) | live, legacy |
 | GBL | BROWS | Solae link (+ 7-day brow checklist) | live (EverSell, Instagram) |
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
+| GBL | HAIR | 7-day hairline checklist + disclosed Solae hairline powder link | approved D-025; live after DM test |
+| GBL | PEN | 7-day easy nails checklist + disclosed Solae nail pen link | approved D-025; live after DM test |
 | CEC | UNWIND | calm evening checklist + disclosed magnesium link | live (Meta, Messenger) |
 Only keywords in `qa_check.py` KEYWORDS_LIVE may be offered. A new keyword needs David's approval and a passed test
 from an account that has never commented on the page. Keyword CTAs add a follow-first line.
@@ -139,7 +149,9 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
 ## Part 9. Captions, first comments and replies
 - Caption shape: hook echo -> one fact or tip -> keyword or question CTA -> follow-first line -> required lines ->
   3-5 hashtags. End with a question where possible. 1-3 emoji in the caption, none in on-screen text.
-- Keyword captions: skill `ck-keyword-captions`. Every caption is new wording.
+- Keyword captions: skill `ck-keyword-captions`. Every caption is new wording. No two near-identical captions on one
+  page within 7 days (D-021; qa_check blocks it).
+- Facebook selling posts: "Link's in the caption 👇" with the disclosed affiliate link, not a comment keyword (D-022).
 - First comment on every IG/FB post (first_comment.md): structure only, fresh wording; product comments carry #ad;
   Facebook product comments carry the affiliate link "(affiliate link, #ad)".
 - Replies: once per top-level comment within 48 h, max 20 per run per account; short, warm, on-topic, no links, no
@@ -169,6 +181,8 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
 - Targets: engagement >= 2% of views; follows 3-15 per 1,000 views; avg watch >= 50% (>= 100% under 10 s); skip rate
   < 25%; DM rate >= 0.2%; RPM >= $0.50 on GBL by day 30.
 - 24 h failing check and 72 h review (analytics_playbook.md). Compare by channel, funnel stage and format_id.
+- New formats: judged at 7 days on engagement >= 2% and >= 3 follows per 1,000 views; long form on keyword DMs per
+  1,000 views vs short form; new products over 14 days on DMs per 1,000 views and 2% engagement (D-027, D-028).
 - Retire a topic after 2 fails (30 days); a hook id after 2 fails (7 days); pivot after 10 posts with no riser.
 - Lessons go into `knowledge.md` as PROVEN / REJECTED with evidence and date.
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
@@ -196,7 +210,10 @@ GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D
 plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
 bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
-one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain (Dec 8 2026).
+one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
+same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
+long-form test · D-025 Hairline Powder + Nail Pen (HAIR, PEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
+answers · D-028 SRC-004 answers (Dec 8 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `intake_protocol.md` ·
@@ -204,8 +221,8 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 · `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
-`ck-viral-idea-research`, `ck-longform-scripts` (gated: not produced until D-024 is approved), `ck-beauty-product-styles`
-(gated: Hairline Powder and Nail Pen are not ours until D-025 is approved) · `known_index.py` ·
+`ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIR and PEN offered only once
+live) · `known_index.py` ·
 bots `.claude/agents/ck-*.md`.
 
 ## Part 17. Changelog
@@ -215,3 +232,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.1 | 2026-12-08 | Living-document rule (Part 0.6), changelog, compendium_check.py sync check | David, Dec 8 9:25 PM (D-019) |
 | 1.2 | 2026-12-08 | SRC-003 (Content Innovation channel): 13 new formats S3-*, transformation craft rule, Genjutsu cost reference, mandatory dedupe + enforced 10 questions per upload, skills ck-health-shortform-formats, ck-viral-idea-research, ck-longform-scripts (gated); proposals D-020 to D-024 waiting on David | SRC-003, David Dec 8 9:37 PM |
 | 1.3 | 2026-12-08 | SRC-004 (beauty posts): Christmas window rule, BFCM styles B17-B19 (unverified), skill ck-beauty-product-styles (gated), proposal D-025 (new beauty products) | SRC-004, David Dec 8 10:05 PM |
+| 1.4 | 2026-12-08 | David's answers to SRC-003 and SRC-004: D-020 to D-028 approved (comment-reason hooks, caption collisions, FB CTA, centered safe zone, long-form test, Hairline Powder + Nail Pen, ViralHunter cross-reference standing rule, CEC uses walking/mobility formats, B17-B19 fresh to Jan 18) | David, Dec 8 10:27 PM |

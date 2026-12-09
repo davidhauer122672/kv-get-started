@@ -1,11 +1,11 @@
 ---
 name: ck-beauty-product-styles
-description: Coastalkey beat sheets for Hairline Powder and Nail Pen videos (SRC-004 beauty posts). GATED - use only after David approves adding these products and keywords to Glow & Brow Lab (governance D-025).
+description: Coastalkey beat sheets for Hairline Powder and Nail Pen videos (SRC-004 beauty posts). Approved by David (D-025); keywords HAIR and PEN go live only after their DM test.
 ---
 # Hairline Powder and Nail Pen styles (SRC-004, gated by D-025)
-Status: **not in production.** New products and keywords need David's approval (Compendium Part 0.3). No usable
-proof yet: the doc gives no view counts and the 4 Instagram originals are 2025 to Nov 2026 posts. Until D-025 is
-approved, only draft for David's review. All Compendium rules apply (AI label, "AI-generated demo. Results vary.",
+Status: **approved (D-025, Dec 8)**: Hairline Powder (keyword HAIR) and Nail Pen (keyword PEN) join GBL's selling
+rotation once each keyword passes its DM test. No view proof in the doc: pair each body with a usable hook
+(ck-vs-hooks) and cross-check ViralHunter (D-026). All Compendium rules apply (AI label, "AI-generated demo. Results vary.",
 consent in store scenes, no first-person use, no medical claims, our own words).
 
 ## Hairline Powder (source keyword HAIR; ours to be approved)

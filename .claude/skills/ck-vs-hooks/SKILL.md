@@ -9,7 +9,7 @@ D-011). Record the id in the queue item's `format_id` and `format_source`. Usabl
 ## Rules that always apply (BRAIN.md gates win over this skill)
 - Write NEW wording every time. The lines below are structures and our own examples, never the course's or the
   competitor's lines. Never paste a line from the source doc.
-- Hook on frame 1, text in the upper third, readable in under 2 s. Plan hook line + `cover_offset_ms` BEFORE
+- Hook on frame 1, dead center in the safe zone (D-023), readable in under 2 s, pain point first then keyword (D-020). Plan hook line + `cover_offset_ms` BEFORE
   generating (J1). Arc: hook -> tension -> payoff -> CTA (J2).
 - On-screen "AI-generated demo" label + platform AI label. AI characters never say they use, bought or own the
   product ("my brows now", "where I got mine" are banned). Use third person or a caption-only CTA "for the link".

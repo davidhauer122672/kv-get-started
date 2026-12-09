@@ -27,17 +27,20 @@ APPROVED line. To change one, it proposes a new decision that supersedes it.
 | D-018 | Coastalkey Content Creation Governance Compendium v1.0 (`COMPENDIUM.md`) is the single criteria for all content; it wins over every other file. Mix adjusted so CEC sells on even dates only (1-in-5 #ad cap) and each account's posts are 2 h apart | APPROVED (David, Dec 8 9:23 PM: "All content creation criteria is based on Coastalkey content creation governance compendium") |
 | D-019 | The Compendium is a living document: every new or changed rule, skill or content SOP updates it in the same commit (version + changelog); `compendium_check.py` enforces it | APPROVED (David, Dec 8 9:25 PM) |
 
+| D-020 | Comment-reason hooks: every on-screen hook names a pain point first, then the keyword (SRC-003) | APPROVED (David, Dec 8 10:27 PM) |
+| D-021 | No two near-identical captions on any page in the same 7 days (SRC-003 caption-collision rule) | APPROVED (David, Dec 8 10:27 PM) |
+| D-022 | Facebook bottom posts use "Link's in the caption 👇" with the disclosed affiliate link instead of a comment keyword (SRC-003) | APPROVED (David, Dec 8 10:27 PM) |
+| D-023 | Centered safe-zone text (hook dead center, captions at the bottom of the safe zone, nothing at edges) vs our upper-third hook (SRC-003) | APPROVED as SWITCH to centered safe zone (David, Dec 8 10:27 PM) |
+| D-024 | Long-form test: 1 post of 1-2:40 min per page per week on IG/FB, skill ck-longform-scripts, inside the 3,000 credits | APPROVED (David, Dec 8 10:27 PM): 1 long-form post per page per week, IG/FB |
+| D-025 | Add Hairline Powder (keyword HAIR) and/or Nail Pen (keyword PEN) to Glow & Brow Lab with EverSell DMs and checklists (SRC-004; skill ck-beauty-product-styles) | APPROVED both products, keywords HAIR and PEN (David, Dec 8 10:27 PM); live in qa_check after a passed DM test |
+| D-026 | Standing rule (David): every content decision and every source intake is cross-referenced against ViralHunter (current outliers in the page's buckets) before production; a format the ViralHunter buckets contradict is held | APPROVED (David, Dec 8 10:27 PM) |
+| D-027 | SRC-003 answers: formats first; CEC may use MSL walking/mobility formats in calm-evening framing; course-reported sales are not proof (formats stay PROMISING until our posts rise); long-form rejects kept; deeper long-form banks to be read as SRC-005; success = 2% engagement + 3 follows/1k in 7 days, long form judged on DMs/1k, retire after 2 fails | APPROVED (David: "go with your recommendations", Dec 8 10:27 PM) |
+| D-028 | SRC-004 answers: Christmas brow styles first; B17-B19 fresh until 2027-01-18 (doc date Nov 19); consent-first store scenes; "covers the look of a thin part" wording; new products funded inside 3,000 credits by moving brow slots; judged on DMs/1k + 2% engagement over 14 days; GBL selling slot rotates BROWS, RADIANT, HAIR, PEN | APPROVED (David, Dec 8 10:27 PM) |
 Note Dec 8: David renamed the D-016 keyword from GLOW to RADIANT and set it up in EverSell; RADIANT added to qa_check KEYWORDS_LIVE.
 
 ## Waiting on David
 | ID | Proposal | Why | Brain's recommendation |
 |----|----------|-----|------------------------|
-| D-020 | Comment-reason hooks: every on-screen hook names a pain point first, then the keyword (SRC-003) | Source: "Read caption" alone doesn't earn comments; we have 0 comments on most posts | Approve |
-| D-021 | No two near-identical captions on any page in the same 7 days (SRC-003 caption-collision rule) | Protects reach and originality | Approve |
-| D-022 | Facebook bottom posts use "Link's in the caption 👇" with the disclosed affiliate link instead of a comment keyword (SRC-003) | Facebook has no keyword DM on MSL/GBL | Approve as a 14-day test |
-| D-023 | Centered safe-zone text (hook dead center, captions at the bottom of the safe zone, nothing at edges) vs our upper-third hook (SRC-003) | Conflicts with current craft rule | A/B test 7 days |
-| D-024 | Long-form test: 1 post of 1-2:40 min per page per week on IG/FB, skill ck-longform-scripts, inside the 3,000 credits | Course claims higher buying intent; costs more credits | Approve test |
-| D-025 | Add Hairline Powder (keyword HAIR) and/or Nail Pen (keyword PEN) to Glow & Brow Lab with EverSell DMs and checklists (SRC-004; skill ck-beauty-product-styles) | Course says they win this month; GBL is our profit page | Decide per product; recommend Hairline Powder first (fits 50+ audience), Nail Pen later |
 | P-001 (2026-12-08) | Add a required `funnel` field (top/middle/bottom) to every queue item and make qa_check.py reject items without it | Gate 2 requires a funnel tag, but none of the 13 Dec 8-10 queue items carries one; the evening review has to infer stages (today: 0 bottom posts ran vs 3 in the mix) | Approve: stage results can't be scored reliably without it |
 | P-002 (2026-12-08) | Block format M05 (AI-host talking list) in formats_check/qa_check, not just in knowledge.md | MSL_B01 still posted Dec 8 after the Dec 7 retirement: 4 IG views, 12% watch, 75% skip; D01 12v, N01 7v | Approve: hard block stops retired formats re-entering via re-queues |
 | P-003 (2026-12-08) | Production run must write credits used per render to the queue item and the ledger | Dec 8 credits were not reported; ledger pace can't be checked (balance 2,722.25 used as baseline) | Approve |

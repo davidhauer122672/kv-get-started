@@ -527,11 +527,12 @@
     "recipe": "skill ck-brow-stamp-videos",
     "bucket": "SRC-004",
     "captured": "2026-12-08",
-    "note": "Post date unknown (Drive copy): unverified until David approves a date rule or our own remake rises.",
+    "note": "D-028: fresh until 2027-01-18 (doc date Nov 19).",
     "status": "unverified",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": true,
+    "approved_until": "2027-01-18"
    },
    {
     "id": "B18",
@@ -548,11 +549,12 @@
     "recipe": "skill ck-brow-stamp-videos",
     "bucket": "SRC-004",
     "captured": "2026-12-08",
-    "note": "Post date unknown (Drive copy): unverified until David approves a date rule or our own remake rises.",
+    "note": "D-028: fresh until 2027-01-18 (doc date Nov 19).",
     "status": "unverified",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": true,
+    "approved_until": "2027-01-18"
    },
    {
     "id": "B19",
@@ -569,11 +571,12 @@
     "recipe": "skill ck-brow-stamp-videos",
     "bucket": "SRC-004",
     "captured": "2026-12-08",
-    "note": "Post date unknown (Drive copy): unverified until David approves a date rule or our own remake rises.",
+    "note": "D-028: fresh until 2027-01-18 (doc date Nov 19).",
     "status": "unverified",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": true,
+    "approved_until": "2027-01-18"
    }
   ],
   "health_msl": [
@@ -1002,6 +1005,57 @@
     "tier": "standard",
     "usable": false,
     "bottom_only": false
+   },
+   {
+    "id": "S3C-DezQMY",
+    "account": "yourcoachsusie",
+    "age": "47d",
+    "outlier": "",
+    "views": "est>=1M (likes>=100K)",
+    "likes": "213.6K",
+    "comments": "3.9K",
+    "url": "https://www.instagram.com/p/DezQMYCO9S5/",
+    "hook": "(structure only; see skill ck-health-shortform-formats)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "CEC",
+    "format": "walk-then-add strength moves, labelled (calm-evening framing, D-027)",
+    "recipe": "skill ck-health-shortform-formats",
+    "bucket": "SRC-003",
+    "captured": "2026-12-08",
+    "funnel_hint": "middle",
+    "tier_override": "top",
+    "est_posted": "2026-10-22",
+    "expires": "2026-12-21",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "S3C-Df_Uxz",
+    "account": "sophia.remedies",
+    "age": "17d",
+    "outlier": "161x",
+    "views": "908.0K",
+    "likes": "11.5K",
+    "comments": "4.3K",
+    "url": "https://www.instagram.com/p/Df_UxzvttyD/",
+    "hook": "(structure only; see skill ck-health-shortform-formats)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "CEC",
+    "format": "walk every day + add this (161x outlier) (calm-evening framing, D-027)",
+    "recipe": "skill ck-health-shortform-formats",
+    "bucket": "SRC-003",
+    "captured": "2026-12-08",
+    "funnel_hint": "middle",
+    "est_posted": "2026-11-21",
+    "expires": "2026-12-12",
+    "status": "expiring",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
    }
   ],
   "animated_comparison": [
@@ -2360,9 +2414,9 @@
  },
  "checked": "2026-12-08",
  "usable_counts": {
-  "beauty": 11,
+  "beauty": 14,
   "health_msl": 10,
-  "health_cec": 0,
+  "health_cec": 2,
   "animated_comparison": 2,
   "transplant": 9,
   "nad_dfy": 14
