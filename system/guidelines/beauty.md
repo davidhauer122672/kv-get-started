@@ -28,3 +28,7 @@ Apply J1-J5 from system/format_recipes.md: hook + cover frame planned first, hoo
 
 ## Growth plan G1-G5 (Dec 7 evening)
 Follow G1-G5 in system/format_recipes.md: comparison series core (~2/3 of posts), send line + checklist frame, next-day carousel of winners, "comment 1 or 2" + checklist keyword, max 1 in 5 direct #ad posts, 3 remakes of every WIN/RISING within 72 h. GBL keyword BROWS. Target: engagement >= 2% of views.
+
+## SRC-002 (Dec 8): Eyebrow Stamp Winning Content
+Brow-stamp posts load skills ck-vs-hooks (hook), ck-brow-stamp-videos (body) and ck-keyword-captions (caption) in
+.claude/skills/. Keyword stays BROWS; the NAD+ GLOW angle uses RADIANT.

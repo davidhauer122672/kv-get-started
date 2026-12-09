@@ -1,0 +1,160 @@
+{
+ "id": "SRC-002",
+ "title": "Eyebrow Stamp Winning Content - December 2026",
+ "doc": "https://docs.google.com/document/d/14sJRCI-TXJUDeOjt2prUeE9ZucihgFmjhYq-GJckqfY/edit?tab=t.0",
+ "received": "2026-12-08",
+ "sender": "David",
+ "drive_folder": "https://drive.google.com/drive/folders/1y3llZKF7vocZzalIM7Plcas4SkuDeqDp",
+ "videos": [
+  {
+   "id": "B13",
+   "src": "V1",
+   "name": "Quick Demo Stitch",
+   "length": "6 s, 4 scenes",
+   "code": null,
+   "drive": "https://drive.google.com/file/d/1gYZZmVBcP5saNVMkms-b-zOJPjvw1dX5/view",
+   "beats": "powder press -> print on back of hand -> stamp lifts showing brow shape -> woman 1 stamps -> woman 2 stamps -> reaction",
+   "posted": null,
+   "age_at_capture": null
+  },
+  {
+   "id": "B02",
+   "src": "V2",
+   "name": "Holiday Store Approach",
+   "length": "20 s, 4 scenes",
+   "code": "DgLqXSYS6cw",
+   "existing": true,
+   "beats": "store: stamp held up behind shopper -> press -> reaction; shopper 2 same; kit open; print on hand",
+   "posted": "2026-11-25",
+   "age_at_capture": "13d"
+  },
+  {
+   "id": "B14",
+   "src": "V3",
+   "name": "Car POV",
+   "length": "7 s, 1 continuous shot",
+   "code": null,
+   "drive": "https://drive.google.com/file/d/1YYLqdp5s0Wy_OFryhEfk6EdGIb1oHPsy/view",
+   "beats": "in car: points at thin brow, stamp in hand -> press -> lift, brow filled -> talks to camera",
+   "posted": null,
+   "age_at_capture": null
+  },
+  {
+   "id": "B15",
+   "src": "V4",
+   "name": "Store Run + Car Try-On",
+   "length": "10 s, 4 scenes",
+   "code": "Da6mjcqsGxk",
+   "beats": "store gasp at shelf -> hand over mouth -> box grabbed -> box to camera -> car: stamp on brow -> lift -> filled -> reaction",
+   "posted": "2026-07-18",
+   "age_at_capture": "143d"
+  },
+  {
+   "id": "B16",
+   "src": "V5",
+   "name": "Store Find Stitch",
+   "length": "17 s, 9 scenes",
+   "code": "DeFMXx9tIdD",
+   "beats": "store spot + gasp -> kits on shelf -> kit in basket -> powder press -> print on hand -> press on brow -> filled -> kit into handbag",
+   "posted": "2026-10-04",
+   "age_at_capture": "65d"
+  }
+ ],
+ "hooks": [
+  {
+   "id": "T04",
+   "src": "H1",
+   "name": "The Problem vs The Solution",
+   "views": "13M",
+   "speed": "1 day",
+   "code": "DgKgHS8PD3H",
+   "length": "4 s hook of 18 s",
+   "text_pattern": "\"The problem <emoji>\" -> \"Vs...\" -> \"The solution <emoji>\"",
+   "what": "over-the-top version of the problem, then Vs..., product solves it",
+   "posted": "2026-11-25",
+   "age_at_capture": "13d"
+  },
+  {
+   "id": "T05",
+   "src": "H2",
+   "name": "The Skeptical Partner (doc: Angry Partner)",
+   "views": "11.3M",
+   "speed": "1 day",
+   "code": "DgNhr4lR0Yu",
+   "length": "4 s hook of 12 s",
+   "text_pattern": "no text; the reaction is the hook",
+   "what": "partner objects, then the reveal wins him over",
+   "adapted": "consent-safe: the woman asks for the stamp; partner is doubtful (never furious, never a stranger touching someone)",
+   "posted": "2026-11-26",
+   "age_at_capture": "12d"
+  },
+  {
+   "id": "T06",
+   "src": "H3",
+   "name": "The Prototype vs The Final Product",
+   "views": "10M",
+   "speed": "1 day",
+   "code": "DgODjrWBPdq",
+   "length": "5 s hook of 15 s",
+   "text_pattern": "\"The Prototype <emoji>:\" -> \"Vs...\" -> \"The Final Product <emoji>\" (also The Concept / The Idea)",
+   "what": "homemade prototype fails, then the real product; most repeated format on the tracker (5 of 40)",
+   "posted": "2026-11-26",
+   "age_at_capture": "12d"
+  },
+  {
+   "id": "T07",
+   "src": "H4",
+   "name": "Don't Let Them See This",
+   "views": "8.9M",
+   "speed": "1 day",
+   "code": "DgN0h8dNl9T",
+   "length": "4 s hook of 17 s",
+   "text_pattern": "\"DON'T let a <audience> see this...<emoji>\"",
+   "what": "calls out one audience; drives tags and sends",
+   "posted": "2026-11-26",
+   "age_at_capture": "12d"
+  },
+  {
+   "id": "T01",
+   "src": "H5",
+   "name": "Back Then vs Now",
+   "views": "15.4M",
+   "speed": "2 days",
+   "code": "DgExViQzWHe",
+   "length": "4 s hook of 15 s",
+   "existing": true,
+   "text_pattern": "\"<thing> back then <emoji>\" -> \"Vs...\" -> \"<thing> in 2026 <emoji>\"",
+   "what": "public fail of the old way, then the 2026 version",
+   "posted": "2026-11-23",
+   "age_at_capture": "15d"
+  },
+  {
+   "id": "T08",
+   "src": "H6",
+   "name": "Stop Buying Stupid Things",
+   "views": "5M",
+   "speed": "1 day",
+   "code": "DgF0cbhJBrE",
+   "length": "whole 6 s video",
+   "text_pattern": "Partner: \"Stop buying <thing>...\" Me: <emoji>",
+   "what": "partner complains, then ends up using it too (twist at the end)",
+   "adapted": "no age in the line (rule: no invented personal ages); the twist shows the partner curious, labeled AI",
+   "posted": "2026-11-23",
+   "age_at_capture": "15d"
+  },
+  {
+   "id": "T09",
+   "src": "H7",
+   "name": "The Best One Doesn't Exist",
+   "views": "4.3M",
+   "speed": "1 day",
+   "code": "DgI0WE4tPyc",
+   "length": "4 s hook of 18 s",
+   "text_pattern": "\"The best <thing> doesn't exist... <emoji>\" + \"10 min vs 10 sec\" labels",
+   "what": "split-screen race, old way vs product",
+   "posted": "2026-11-24",
+   "age_at_capture": "14d"
+  }
+ ],
+ "captions_keyword": "BROWS (doc uses BROW on screen; our live keyword is BROWS)"
+}

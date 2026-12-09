@@ -97,6 +97,12 @@ G5 WINNER MULTIPLIER + FOLLOW CAPTURE: any WIN/RISING post gets 3 remakes within
    shorter cut), tagged "remake_of": <id>, plus the G2 carousel. Pin the top 3 winners per profile (report to David
    if pinning can't be done by API). Bios name the series. Track follows per 1,000 views per post.
 
+## SRC-002 SKILLS (Dec 8) — brow-stamp styles, viral hooks, keyword captions
+Load and follow before scripting any GBL brow post or any transplant-arm post: `.claude/skills/ck-vs-hooks/SKILL.md`
+(T01, T04-T09: 7 hook formats, all TOP/fresh), `.claude/skills/ck-brow-stamp-videos/SKILL.md` (5 beat sheets; B02 usable,
+B13-B16 only as a body under a usable hook), `.claude/skills/ck-keyword-captions/SKILL.md` (BROWS/RADIANT caption shape).
+Intake report and David's 10 questions: system/brain/sources/SRC-002.md.
+
 ## TOP FORMATS ONLY (David, Dec 7 late — overrides every earlier format mix)
 Produce ONLY formats whose library entry is tier "top" and "usable" in `python3 system/formats_check.py --write`
 (top = >= 50x outlier, >= 1M views, or our own RISING/WINNER). Queue items carry "format_id" (library id, e.g. A01)
