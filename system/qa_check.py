@@ -12,7 +12,7 @@ USABLE = {e['id']: e for sec in LIB['sections'].values() for e in sec if e.get('
 BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversing|prevent(s|ed|ing)?|heal(s|ed)?|guarantee[sd]?)\b', re.I)
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 PRICE = re.compile(r'[$€£]\s?\d')
-KEYWORDS_LIVE = {'BROWS', 'ENERGY'}  # system/checklists/README.md: SLEEP and CALM not live yet
+KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live
 
 def check(it):
     E, W = [], []
