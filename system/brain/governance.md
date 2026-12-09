@@ -16,14 +16,15 @@ APPROVED line. To change one, it proposes a new decision that supersedes it.
 | D-009 | Brain rhythm: morning plan + evening review as scheduled tasks | APPROVED |
 | D-010 | Production budget: 3,000 Higgsfield credits a month; daily use may vary for the best credit efficiency | APPROVED (replaces "<= 100 credits/day") |
 | D-000 | Build the Brain + 50-bot staff; ingest SRC-001 for the NAD+ upgrade; Brain asks 10 questions per source | APPROVED |
+| D-006 | Mix 12 top / 9 middle / 3 bottom per day confirmed; per-page split MSL 10 / GBL 10 / CEC 4 (until Dec 28: MSL 11 / GBL 12 / CEC 1) is the working split | APPROVED (mix) · split = Brain's working default; David can change it any time |
+| D-011 | Evergreen window: formats with >= 1M views stay usable 60 days after posting (others 21) | APPROVED (formats_check.py) |
+| D-012 | Comment-magnet tier: >= 1,000 comments and comments >= 50% of likes = usable for BOTTOM-funnel slots only | APPROVED (formats_check.py tier `top_bottom_only`, qa_check enforces) |
+| D-013 | Cast roster in `cast.md` | APPROVED |
+| D-014 | Style follows each referenced post: every post copies its reference post's look (setting, light, colours, text style, music, pacing); pages keep only cast, keywords and labels constant | APPROVED as modified by David |
+| D-015 | Posting runner + daily production run updated to the 24/day split, 12 hourly slots, 3,000 credits a month, funnel tags; qa_check caps updated | APPROVED |
+| D-016 | NAD+ GLOW facts (`nad_upgrade.md` §2) + GLOW keyword DM on GBL Instagram (EverSell, set up by David; GLOW goes live in qa_check once David confirms it works) | APPROVED |
 
 ## Waiting on David
 | ID | Proposal | Why | Brain's recommendation |
 |----|----------|-----|------------------------|
-| D-006 | Daily split MSL 10 / GBL 10 / CEC 4 (CEC 1/day until Dec 28; spare slots to MSL +1, GBL +2) | Question 10 went unanswered; assumed so the plan can run | Approve, or ramp 12 → 24 over 2 weeks to protect reach |
-| D-011 | **Evergreen exemption**: a format with >= 1M views stays usable for 60 days (not 21), with `approved_until` | 7 of the 9 top-tier DFY formats (couple dance, transformations, daughter outfit swap) expired under the 3-week rule | Approve for N101, N103, N207, N208, N502, N510 |
-| D-012 | **Comment-magnet tier**: comments >= 50% of likes and >= 1,000 comments = TOP for BOTTOM-funnel slots only | The GLOW bottom-funnel refs prove conversion, not reach; without this, GBL GLOW has 0 usable bottom formats | Approve, bottom-funnel only, claims rewritten to approved facts |
-| D-013 | Cast roster in `cast.md` (names, looks, ages shown as labels, pages) | D-003 approves the idea; the specific people are a new creation | Approve as drafted |
-| D-014 | Page identity guides in `page_identity.md` | D-008 approves the idea; the guides themselves are SOPs | Approve as drafted |
-| D-015 | Update the two existing scheduled tasks to the Brain's decisions: "posting slots" (cap 3/day → D-006 split, more slot times) and "daily analytics + production" (≤100 credits/day → 3,000/month; 3/page → 24/day mix; funnel tags) + qa_check daily cap | Both still enforce the Dec 7 limits, so 24/day can't be produced or posted until they change | Approve, then Claude edits both scheduled tasks and qa_check |
-| D-016 | NAD+ GLOW approved facts (`nad_upgrade.md` §2) + GLOW keyword DM on GBL Instagram (EverSell) | GLOW is a new keyword and offer for GBL | Approve the facts; David sets up the EverSell keyword GLOW |
+| (none) | | | |

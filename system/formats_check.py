@@ -26,7 +26,14 @@ def tier(e):
     x = num(str(e.get('outlier', '')).split('x')[0]) if 'x' in str(e.get('outlier', '')) else 0
     v = num(e.get('views'))
     if 'median' in str(e.get('views', '')) or 'median' in str(e.get('outlier', '')): v = max(v, num(str(e.get('views', '')).replace('median', '')))
-    return 'top' if x >= 50 or v >= 1e6 else 'standard'
+    if x >= 50 or v >= 1e6: return 'top'
+    # D-012 (David, Dec 8): comment magnet = >= 1,000 comments and comments >= 50% of likes -> TOP for BOTTOM-funnel slots only
+    c, l = num(e.get('comments')), num(e.get('likes'))
+    if c >= 1000 and (not l or c >= 0.5 * l): return 'top_bottom_only'
+    return 'standard'
+def window(e):
+    """D-011 (David, Dec 8): formats with >= 1M views stay usable 60 days after posting; others 21 days (3x rule)."""
+    return 60 if num(e.get('views')) >= 1e6 else 21
 usable = {}
 for sec, items in lib['sections'].items():
     usable[sec] = 0
@@ -36,13 +43,14 @@ for sec, items in lib['sections'].items():
         if e.get('status') == 'reference': pass
         elif d is None: e['status'] = 'unverified'; e.pop('est_posted', None); e.pop('expires', None)
         else:
-            post = cap - dt.timedelta(days=d); exp = post + dt.timedelta(days=21)
+            post = cap - dt.timedelta(days=d); exp = post + dt.timedelta(days=window(e))
             e['est_posted'], e['expires'] = post.isoformat(), exp.isoformat()
             left = (exp - today).days
             e['status'] = 'expired' if left < 0 else 'expiring' if left <= 7 else 'fresh'
         e['tier'] = tier(e)
         approved = e.get('approved_until') and today.isoformat() <= e['approved_until']
-        e['usable'] = e['tier'] == 'top' and (e['status'] in ('fresh', 'expiring') or bool(e.get('own_proof')) or bool(approved))
+        e['bottom_only'] = e['tier'] == 'top_bottom_only'
+        e['usable'] = e['tier'] in ('top', 'top_bottom_only') and (e['status'] in ('fresh', 'expiring') or bool(e.get('own_proof')) or bool(approved))
         if e['usable']: usable[sec] += 1
         print(f"{sec:22} {e['id']:8} {e['tier']:8} {e['status']:10} {'USE' if e['usable'] else '-':4} {e.get('expires','-'):10} {e['account'][:24]:24} {e['format'][:40]}")
 print('usable TOP-tier formats per section:', json.dumps(usable))

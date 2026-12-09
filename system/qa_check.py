@@ -56,15 +56,21 @@ def check(it):
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif fid not in USABLE and not it.get('legacy_format'): E.append(f'format_id {fid} is not a usable top-tier format')
     elif it.get('legacy_format'): W.append(f'legacy format {fid} (queued before TOP FORMATS ONLY)')
+    elif USABLE[fid].get('bottom_only') and it.get('funnel') != 'bottom': E.append(f'format_id {fid} is a comment-magnet format: bottom-funnel slots only (D-012)')
     if it.get('slot') and '15:00' <= it['slot'] < '18:00': E.append('slot in the 3-6 PM dead zone')
     return E, W
+
+def PAGE_CAP(p, d):
+    """D-005/D-006/D-015 (David, Dec 8): 24 posts/day = MSL 10, GBL 10, CEC 4; until 2026-12-28 CEC 1, MSL 11, GBL 12."""
+    early = d < '2026-12-28'
+    return {'MSL': 11 if early else 10, 'GBL': 12 if early else 10, 'CEC': 1 if early else 4}.get(p, 3)
 
 def daily_caps(items):
     E = []; cnt = {}
     for i in items:
         k = (i.get('page'), i.get('date')); cnt[k] = cnt.get(k, 0) + 1
     for (p, d), n in cnt.items():
-        cap = 1 if p == 'CEC' and d < '2026-12-28' else 3
+        cap = PAGE_CAP(p, d)
         if n > cap: E.append(f'{p} {d}: {n} items > cap {cap}')
     return E
 

@@ -81,7 +81,7 @@ for r in refs:
         views=("1M+ (est. from %s likes)" % r['likes']) if L >= 1e5 else ("unknown (%s likes)" % (r['likes'] or 'n/a')),
         url=r['url'], hook=r['their_hook'], cta=("Comment " + r['cta']) if r['cta'] != 'FOLLOW' else 'Follow (no product)',
         category='health' if page == 'MSL' else 'beauty', page=page, format=f"DFY {r['shape']}: {r['concept']}",
-        recipe="brain/nad_upgrade.md", bucket="NAD+ DFY (SRC-001)", captured="2026-12-08", funnel=r['funnel'],
+        likes=r['likes'], comments=r['comments'], recipe="brain/nad_upgrade.md", bucket="NAD+ DFY (SRC-001)", captured="2026-12-08", funnel=r['funnel'],
         comment_magnet=r['comment_magnet']))
 lib['sections']['nad_dfy'] = sec
 json.dump(lib, open(lib_p, 'w'), indent=1, ensure_ascii=False)

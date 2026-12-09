@@ -21,10 +21,11 @@
     "bucket": "Beauty",
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
-    "expires": "2026-12-14",
-    "status": "expiring",
+    "expires": "2027-01-22",
+    "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "B02",
@@ -42,10 +43,11 @@
     "bucket": "Beauty",
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
-    "expires": "2026-12-21",
+    "expires": "2027-01-29",
     "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "B03",
@@ -63,10 +65,11 @@
     "bucket": "Beauty",
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
-    "expires": "2026-12-14",
-    "status": "expiring",
+    "expires": "2027-01-22",
+    "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "B04",
@@ -84,10 +87,11 @@
     "bucket": "Beauty",
     "captured": "2026-12-07",
     "est_posted": "2026-11-23",
-    "expires": "2026-12-14",
-    "status": "expiring",
+    "expires": "2027-01-22",
+    "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "B05",
@@ -108,7 +112,8 @@
     "expires": "2026-12-14",
     "status": "expiring",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "B06",
@@ -129,7 +134,8 @@
     "expires": "2026-12-07",
     "status": "expired",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "B07",
@@ -150,7 +156,8 @@
     "expires": "2026-12-21",
     "status": "fresh",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "B08",
@@ -171,7 +178,8 @@
     "expires": "2026-12-07",
     "status": "expired",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "B09",
@@ -192,7 +200,8 @@
     "expires": "2026-12-21",
     "status": "fresh",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "B10",
@@ -210,10 +219,11 @@
     "bucket": "Beauty",
     "captured": "2026-12-07",
     "est_posted": "2026-11-30",
-    "expires": "2026-12-21",
+    "expires": "2027-01-29",
     "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "B11",
@@ -234,7 +244,8 @@
     "expires": "2026-12-07",
     "status": "expired",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "B12",
@@ -255,7 +266,8 @@
     "expires": "2026-12-24",
     "status": "fresh",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    }
   ],
   "health_msl": [
@@ -277,7 +289,8 @@
     "expires": "2026-12-23",
     "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "M02",
@@ -297,7 +310,8 @@
     "expires": "2026-12-23",
     "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "M03",
@@ -317,7 +331,8 @@
     "expires": "2026-12-27",
     "status": "fresh",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "M04",
@@ -337,7 +352,8 @@
     "expires": "2026-12-07",
     "status": "expired",
     "tier": "top",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "M05",
@@ -357,7 +373,8 @@
     "expires": "2026-12-14",
     "status": "expiring",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "M06",
@@ -377,7 +394,8 @@
     "expires": "2026-12-14",
     "status": "expiring",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "M07",
@@ -397,7 +415,8 @@
     "expires": "2026-12-14",
     "status": "expiring",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "M08",
@@ -417,7 +436,8 @@
     "expires": "2026-12-27",
     "status": "fresh",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "M09",
@@ -437,7 +457,8 @@
     "expires": "2026-12-14",
     "status": "expiring",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    }
   ],
   "health_cec": [
@@ -459,7 +480,8 @@
     "expires": "2026-12-21",
     "status": "fresh",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "C02",
@@ -477,7 +499,8 @@
     "status": "reference",
     "captured": "2026-12-07",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    },
    {
     "id": "C03",
@@ -495,7 +518,8 @@
     "status": "reference",
     "captured": "2026-12-07",
     "tier": "standard",
-    "usable": false
+    "usable": false,
+    "bottom_only": false
    }
   ],
   "animated_comparison": [
@@ -517,7 +541,8 @@
     "status": "unverified",
     "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "A02",
@@ -537,7 +562,8 @@
     "status": "unverified",
     "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
     "tier": "top",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    }
   ],
   "transplant": [
@@ -560,7 +586,8 @@
     "tier": "top",
     "approved_until": "2026-12-21",
     "approved_note": "J5 transplant test approved by David Dec 7",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "T02",
@@ -581,7 +608,8 @@
     "tier": "top",
     "approved_until": "2026-12-21",
     "approved_note": "J5 transplant test approved by David Dec 7",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    },
    {
     "id": "T03",
@@ -602,7 +630,8 @@
     "tier": "top",
     "approved_until": "2026-12-21",
     "approved_note": "J5 transplant test approved by David Dec 7",
-    "usable": true
+    "usable": true,
+    "bottom_only": false
    }
   ],
   "nad_dfy": [
@@ -618,15 +647,18 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY 2 clips transformation: same gym mirror, before -> after hard cut",
+    "likes": "1.2M",
+    "comments": "5.3K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2025-07-05",
-    "expires": "2025-07-26",
+    "expires": "2025-09-03",
     "status": "expired",
     "tier": "top",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -641,6 +673,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY 2 clips transformation: lift mirror -> gym mirror",
+    "likes": "33.6K",
+    "comments": "493",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -650,6 +684,7 @@
     "expires": "2025-08-30",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -664,16 +699,19 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: doorway outfit swap, daughter styles her",
+    "likes": "453.0K",
+    "comments": "3.5K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2026-11-14",
-    "expires": "2026-12-05",
-    "status": "expired",
+    "expires": "2027-01-13",
+    "status": "fresh",
     "tier": "top",
-    "usable": false
+    "bottom_only": false,
+    "usable": true
    },
    {
     "id": "N104",
@@ -687,6 +725,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY 2 clips transformation: same gym, same move, two years apart",
+    "likes": "3.8K",
+    "comments": "318",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -696,6 +736,7 @@
     "expires": "2026-12-04",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -710,6 +751,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY 2 clips transformation: same gym one year apart, arms",
+    "likes": "47.4K",
+    "comments": "547",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -719,6 +762,7 @@
     "expires": "2026-10-29",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -733,6 +777,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY 2 clips transformation: before -> gym mirror after",
+    "likes": "33.3K",
+    "comments": "1.5K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -742,6 +788,7 @@
     "expires": "2026-12-05",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -756,6 +803,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: dancing at home",
+    "likes": "34.5K",
+    "comments": "3.4K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -765,6 +814,7 @@
     "expires": "2026-11-06",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -779,6 +829,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY 2 clips transformation: same selfie angle, skin before/after",
+    "likes": "256",
+    "comments": "1.0K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -787,8 +839,9 @@
     "est_posted": "2026-12-05",
     "expires": "2026-12-26",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N203",
@@ -802,6 +855,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: close-up at event backdrop",
+    "likes": "3.2K",
+    "comments": "210",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -811,6 +866,7 @@
     "expires": "2026-12-13",
     "status": "expiring",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -825,6 +881,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: porch with coffee",
+    "likes": "4.6K",
+    "comments": "387",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -834,6 +892,7 @@
     "expires": "2026-12-14",
     "status": "expiring",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -848,6 +907,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY cut reference list: one spot, kettlebell moves, label per move",
+    "likes": "10.5K",
+    "comments": "3.0K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -857,6 +918,7 @@
     "expires": "2026-12-13",
     "status": "expiring",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -871,6 +933,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: kitchen with coffee, relatable text",
+    "likes": "6.9K",
+    "comments": "369",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -880,6 +944,7 @@
     "expires": "2026-12-15",
     "status": "expiring",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -894,16 +959,19 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: couple dancing in kitchen",
+    "likes": "173K",
+    "comments": "2.7K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2026-11-11",
-    "expires": "2026-12-02",
-    "status": "expired",
+    "expires": "2027-01-10",
+    "status": "fresh",
     "tier": "top",
-    "usable": false
+    "bottom_only": false,
+    "usable": true
    },
    {
     "id": "N208",
@@ -917,15 +985,18 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: couple dancing in living room",
+    "likes": "130K",
+    "comments": "7.6K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2026-08-31",
-    "expires": "2026-09-21",
+    "expires": "2026-10-30",
     "status": "expired",
     "tier": "top",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -940,6 +1011,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: Christmas couple dance",
+    "likes": "15.1K",
+    "comments": "992",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -949,6 +1022,7 @@
     "expires": "2026-01-05",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -963,6 +1037,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY list over B-roll: dumbbell moves at home behind snack list",
+    "likes": "26.5K",
+    "comments": "1.3K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -972,6 +1048,7 @@
     "expires": "2025-02-12",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -986,6 +1063,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY Q&A 3 clips: group fitness class",
+    "likes": "62.1K",
+    "comments": "3.9K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -995,6 +1074,7 @@
     "expires": "2024-10-11",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1009,6 +1089,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY cut reference list: 3 chair/kitchen moves with labels",
+    "likes": "17.9K",
+    "comments": "152",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1018,6 +1100,7 @@
     "expires": "2026-12-17",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1032,6 +1115,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY cut reference list: daily walk then push-ups, heel raises, sit-to-stands",
+    "likes": "26.2K",
+    "comments": "844",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1041,6 +1126,7 @@
     "expires": "2026-11-17",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1055,6 +1141,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY habits list 2-3 clips: floor exercises at home",
+    "likes": "18.9K",
+    "comments": "624",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1064,6 +1152,7 @@
     "expires": "2026-12-09",
     "status": "expiring",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1078,6 +1167,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: walking outside at night",
+    "likes": "4.4K",
+    "comments": "6.8K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1086,8 +1177,9 @@
     "est_posted": "2026-11-30",
     "expires": "2026-12-21",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N502",
@@ -1101,16 +1193,19 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: bathroom selfie, skincare routine",
+    "likes": "143.1K",
+    "comments": "567",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2026-10-15",
-    "expires": "2026-11-05",
-    "status": "expired",
+    "expires": "2026-12-14",
+    "status": "expiring",
     "tier": "top",
-    "usable": false
+    "bottom_only": false,
+    "usable": true
    },
    {
     "id": "N503",
@@ -1124,6 +1219,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: hallway clip filmed by daughter",
+    "likes": "80.8K",
+    "comments": "509",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1133,6 +1230,7 @@
     "expires": "2026-11-02",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1147,6 +1245,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY 2 clips: close-up face",
+    "likes": "770",
+    "comments": "1.3K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1155,8 +1255,9 @@
     "est_posted": "2026-12-04",
     "expires": "2026-12-25",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N505",
@@ -1170,6 +1271,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY 2 clips: selfie before/after products",
+    "likes": "689",
+    "comments": "550",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1179,6 +1282,7 @@
     "expires": "2026-12-23",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1193,6 +1297,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: close selfie listing treatments",
+    "likes": "3.9K",
+    "comments": "10.9K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1201,8 +1307,9 @@
     "est_posted": "2026-11-23",
     "expires": "2026-12-14",
     "status": "expiring",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N507",
@@ -1216,6 +1323,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY 2 clips: side close-up -> selfie",
+    "likes": "1.7K",
+    "comments": "3.8K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1224,8 +1333,9 @@
     "est_posted": "2026-11-27",
     "expires": "2026-12-18",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N508",
@@ -1239,6 +1349,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY carousel (clip + 5 recipe slides): intro clip + recipe slides",
+    "likes": "5.3K",
+    "comments": "16.3K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1247,8 +1359,9 @@
     "est_posted": "2026-11-29",
     "expires": "2026-12-20",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N509",
@@ -1262,6 +1375,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: kitchen counter, face in ice water",
+    "likes": "7.6K",
+    "comments": "463",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1271,6 +1386,7 @@
     "expires": "2026-12-16",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1285,16 +1401,19 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY recipe clips: juicing ingredients in kitchen",
+    "likes": "244.9K",
+    "comments": "5.8K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "middle",
     "comment_magnet": false,
     "est_posted": "2026-10-24",
-    "expires": "2026-11-14",
-    "status": "expired",
+    "expires": "2026-12-23",
+    "status": "fresh",
     "tier": "top",
-    "usable": false
+    "bottom_only": false,
+    "usable": true
    },
    {
     "id": "N511",
@@ -1308,6 +1427,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY 5 clips story: before-story clips -> me now",
+    "likes": "1.2K",
+    "comments": "2.7K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1316,8 +1437,9 @@
     "est_posted": "2026-11-22",
     "expires": "2026-12-13",
     "status": "expiring",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N512",
@@ -1331,6 +1453,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot + photos: single shot + before/after photo pairs",
+    "likes": "",
+    "comments": "6.7K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1339,7 +1463,8 @@
     "est_posted": "2026-10-27",
     "expires": "2026-11-17",
     "status": "expired",
-    "tier": "standard",
+    "tier": "top_bottom_only",
+    "bottom_only": true,
     "usable": false
    },
    {
@@ -1354,6 +1479,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY photo carousel: 4-5 photo slides",
+    "likes": "3.6K",
+    "comments": "3.7K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1362,8 +1489,9 @@
     "est_posted": "2026-11-29",
     "expires": "2026-12-20",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false
+    "tier": "top_bottom_only",
+    "bottom_only": true,
+    "usable": true
    },
    {
     "id": "N514",
@@ -1377,6 +1505,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: couch, guessed-age pop-ups",
+    "likes": "12.4K",
+    "comments": "516",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1386,6 +1516,7 @@
     "expires": "2026-12-18",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1400,6 +1531,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: in bed, lines of text appear",
+    "likes": "28.3K",
+    "comments": "753",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1409,6 +1542,7 @@
     "expires": "2026-12-03",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1423,6 +1557,8 @@
     "category": "beauty",
     "page": "GBL",
     "format": "DFY one shot: walking down the street",
+    "likes": "14.4K",
+    "comments": "847",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1432,6 +1568,7 @@
     "expires": "2026-12-20",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1446,6 +1583,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY 2-3 clips: morning on front porch",
+    "likes": "53.9K",
+    "comments": "674",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1455,6 +1594,7 @@
     "expires": "2026-10-07",
     "status": "expired",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1469,15 +1609,18 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY nostalgia recreate: recreated dance + era clips",
+    "likes": "162.1K",
+    "comments": "2.5K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2026-11-28",
-    "expires": "2026-12-19",
+    "expires": "2027-01-27",
     "status": "fresh",
     "tier": "top",
+    "bottom_only": false,
     "usable": true
    },
    {
@@ -1492,15 +1635,18 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: cooking in kitchen",
+    "likes": "140.8K",
+    "comments": "1.6K",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
     "funnel": "top",
     "comment_magnet": false,
     "est_posted": "2026-11-19",
-    "expires": "2026-12-10",
-    "status": "expiring",
+    "expires": "2027-01-18",
+    "status": "fresh",
     "tier": "top",
+    "bottom_only": false,
     "usable": true
    },
    {
@@ -1515,6 +1661,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: dancing in living room",
+    "likes": "64.2K",
+    "comments": "686",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1524,6 +1672,7 @@
     "expires": "2026-12-26",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1538,6 +1687,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: dancing at home",
+    "likes": "15.5K",
+    "comments": "636",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1547,6 +1698,7 @@
     "expires": "2026-12-08",
     "status": "expiring",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    },
    {
@@ -1561,6 +1713,8 @@
     "category": "health",
     "page": "MSL",
     "format": "DFY one shot: evening event, three people",
+    "likes": "20.9K",
+    "comments": "336",
     "recipe": "brain/nad_upgrade.md",
     "bucket": "NAD+ DFY (SRC-001)",
     "captured": "2026-12-08",
@@ -1570,6 +1724,7 @@
     "expires": "2026-12-18",
     "status": "fresh",
     "tier": "standard",
+    "bottom_only": false,
     "usable": false
    }
   ]
@@ -1581,6 +1736,6 @@
   "health_cec": 0,
   "animated_comparison": 2,
   "transplant": 3,
-  "nad_dfy": 2
+  "nad_dfy": 14
  }
 }

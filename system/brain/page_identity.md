@@ -1,15 +1,16 @@
-# Per-page identity guides (D-008 approved per-page identity; these guides are pending D-014)
-Look and feel are warm real-life phone-shot scenes (the proven DFY style), with a distinct identity per page.
-Same rules everywhere: hook on frame 1, 7-10 s default, motion in every clip, AI label line in the caption.
+# Style guide: D-014 (David, Dec 8): "Style guide is based on each individual post that is referenced"
+There is no fixed per-page visual style. **Every post copies the look of the reference post its `format_id` names**:
+setting type, light, colour grade, camera angle and motion, text style and position, font weight, music mood, pacing
+and length. The Script Manager writes a "style sheet" line into each script packet from the reference (or its
+breakdown), and the Originality Reviewer checks that we copied the style, not the footage, words or people.
 
+What stays constant per page (identity = who and what, not how it looks):
 | | Mind & Sleep Lab (MSL) | Glow & Brow Lab (GBL) | Calm Evening Club (CEC) |
 |---|---|---|---|
 | Promise | Better evenings and energy after 50, research-first | Easy beauty that works with your age | Slow, calm evenings, Facebook community |
-| Mood | warm lamp light, night blues, calm humor | bright daylight, fresh, playful confidence | amber dusk, cozy, gentle |
-| Colors (hex) | navy #1F2A44, lamp gold #F2B05E, cream #F6EFE4 | blush #F4C7C3, gold #C9A227, ink #2B2B2B | amber #D9822B, sage #8FA98A, linen #F3EDE2 |
-| Text style | white bold, soft shadow, sentence case | ALL-CAPS hook line + emoji, then sentence case | large serif-feel, sentence case, fewer words |
-| Settings | kitchen, bedroom, porch, garage gym | vanity, bathroom, doorway, street | armchair, porch at dusk, evening kitchen |
-| Music | upbeat trend on top posts; soft on middle | trending pop | slow acoustic / oldies vibe (platform library) |
-| Cast | Joan, Ray, Joan & Ray | Marisol, Dee, Dee & Kayla | Evelyn, Evelyn & Walt |
-| Keywords | ENERGY (NAD+), WINDDOWN (checklist) | BROWS (Solae/checklist), GLOW (NAD+, pending D-016) | UNWIND (magnesium checklist) |
-| Funnel/day | 5 top · 4 middle · 1 bottom | 5 top · 4 middle · 1 bottom | 2 top · 1 middle · 1 bottom (1/day until Dec 28) |
+| Cast (D-013, cast.md) | Joan, Ray, Joan & Ray | Marisol, Dee, Dee & Kayla | Evelyn, Evelyn & Walt |
+| Keywords | ENERGY (NAD+), WINDDOWN (checklist) | BROWS (Solae/checklist), GLOW (NAD+, D-016) | UNWIND (magnesium checklist) |
+| Labels | AI label in caption + platform; health footer | AI label; "AI-generated demo. Results vary." | AI label; health footer |
+| Funnel/day | 5 top · 4 middle · 1 bottom (+1 middle until Dec 28) | 5 top · 4 middle · 1 bottom (+1 top +1 bottom until Dec 28) | 2 top · 1 middle · 1 bottom (1/day until Dec 28) |
+Brand colours are used only on our own graphics (checklists, carousel covers, end frames): MSL navy #1F2A44 / gold
+#F2B05E, GBL blush #F4C7C3 / gold #C9A227, CEC amber #D9822B / sage #8FA98A.

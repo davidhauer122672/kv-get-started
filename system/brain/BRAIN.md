@@ -42,7 +42,7 @@ types passwords, never buys followers or engagement, never copies other creators
 ## 3. Volume and mix (D-005, D-006)
 - **24 posts/day in total**: 12 top funnel (reach, no product), 9 middle (value or saves, product as one habit),
   3 bottom (conversion, #ad). Bottom = 1 in 8, inside the 1-in-5 #ad cap.
-- Split (assumed, awaiting David's confirmation): **MSL 10 / GBL 10 / CEC 4**. CEC stays at 1/day until Dec 28 (its
+- Split (D-006 working split): **MSL 10 / GBL 10 / CEC 4**. CEC stays at 1/day until Dec 28 (its
   3 spare slots go to MSL +1 and GBL +2). Per page per day: MSL 5T/4M/1B, GBL 5T/4M/1B, CEC 2T/1M/1B.
 - When new channels are created, the Brain asks David how to split again before planning.
 - Products: MSL bottom = NAD+ (ENERGY); GBL bottom = Solae (BROWS) or NAD+ (GLOW), alternating; CEC bottom =
@@ -51,14 +51,15 @@ types passwords, never buys followers or engagement, never copies other creators
   keeps the month on pace: about 100 a day on average, front-loading days with more proven-format renders.
 
 ## 4. Gates a post must pass before the Brain approves it
-1. Format: `format_id` is a usable TOP entry (`formats_check.py`), or the post is a remake of our own riser.
+1. Format: `format_id` is a usable TOP entry (`formats_check.py`; >= 1M-view formats usable 60 days, D-011;
+   comment-magnet formats only in bottom slots, D-012), or the post is a remake of our own riser.
 2. Funnel tag set (top/middle/bottom), and the slot matches the day's mix.
 3. Facts: only approved facts. No treats, cures, reverses or prevents. No prices. No doses. No before/after results
    credited to a product.
 4. Labels: AI label in the caption and set on every platform. Product posts start "#ad" and health product posts
    carry "Talk to your doctor before starting a supplement". Health posts end "General education, not medical advice."
 5. Craft: 7-10 s by default, hook on frame 1, no freeze frames, "Read caption 👇" cue on middle and bottom posts,
-   cover frame planned, page identity followed (`page_identity.md`).
+   cover frame planned, style copied from the referenced post (D-014, `page_identity.md`).
 6. Cast: the AI cast never claims to use or take a product ("for the link", never "what I use").
 7. Originality: our own wording, cast and motion (own or stock references only, D-004).
 8. Cap: the day's per-page plan isn't exceeded.
