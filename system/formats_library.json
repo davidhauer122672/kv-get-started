@@ -2708,7 +2708,9 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "stale": true
+    "stale": true,
+    "vh_check": "2026-12-08 cold",
+    "vh_evidence": "no mom-filmed-by-daughter outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)"
    },
    {
     "id": "N504",
@@ -3268,7 +3270,7 @@
   },
   "vh_check": {
    "confirmed": 48,
-   "cold": 21
+   "cold": 22
   },
   "searched": "Beauty: hairline/hair powder 0 posts (90 d), nail pen 1 post at 4x (thebrowshortcut DghZaNTJ_Y1), brow stamp 10 (21 d)"
  }
