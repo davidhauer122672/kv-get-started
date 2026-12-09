@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.0, 2026-12-08)
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.1, 2026-12-08) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -15,6 +15,12 @@ working detail; **where any file, skill, prompt or habit disagrees with this Com
 5. Superseded rules (kept for history, never applied): page split D-005/D-006 (24/day by page), CEC 1/day until
    Dec 28, health.md "MSL up to 3/day", J4 ramp limit, rulebook Stage 0 "2 posts/day", "1 of every 4 posts is an
    AI host", AI-host talking lists, static compare grids, brand-photo #ad promos, keyword GLOW (now RADIANT).
+6. **Living document (David, Dec 8):** the Compendium changes with the Brain. In the SAME commit that adds or
+   changes a rule, decision, SOP, skill, keyword, channel, format rule or procedure for content creation, the Brain
+   updates the matching Part here, bumps the version (minor for additions, major for a rule reversal) and adds a
+   line to the Changelog (Part 17). `python3 system/brain/compendium_check.py` must pass before every push; it fails
+   when a decision in `governance.md` or a skill in `.claude/skills/` is missing from the Compendium. The morning plan
+   and evening review run it and fix any gap (recording only what David already approved; anything new is a proposal).
 
 ## Part 1. Studio, pages and channels
 | page | category | promise | channels |
@@ -181,7 +187,7 @@ GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D
 plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
 bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
-one channel per post, 27/day · D-018 this Compendium v1.0 is the single content criteria (Dec 8 2026).
+one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain (Dec 8 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `intake_protocol.md` ·
@@ -189,3 +195,9 @@ one channel per post, 27/day · D-018 this Compendium v1.0 is the single content
 · `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions` · bots `.claude/agents/ck-*.md`.
+
+## Part 17. Changelog
+| version | date | change | source |
+|---|---|---|---|
+| 1.0 | 2026-12-08 | Compendium created from BRAIN.md, governance D-000 to D-017, guidelines, recipes, first_comment, rulebook, playbook, SRC-001, SRC-002 and skills ck-vs-hooks, ck-brow-stamp-videos, ck-keyword-captions | D-018 |
+| 1.1 | 2026-12-08 | Living-document rule (Part 0.6), changelog, compendium_check.py sync check | David, Dec 8 9:25 PM (D-019) |

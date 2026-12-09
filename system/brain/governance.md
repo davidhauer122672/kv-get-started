@@ -25,6 +25,7 @@ APPROVED line. To change one, it proposes a new decision that supersedes it.
 | D-016 | NAD+ GLOW facts (`nad_upgrade.md` §2) + GLOW keyword DM on GBL Instagram (EverSell, set up by David; GLOW goes live in qa_check once David confirms it works) | APPROVED |
 | D-017 | Volume rule: 3 posts per day per channel, each post on one channel only; 9 channels = 27/day; mix 15 top / 9 middle / 3 bottom (bottom on MSL IG, GBL IG, CEC FB); replaces the D-005/D-006 page split from Dec 10 | APPROVED (David, Dec 8 9:20 PM; the funnel placement is the Brain's assumption and David may change it) |
 | D-018 | Coastalkey Content Creation Governance Compendium v1.0 (`COMPENDIUM.md`) is the single criteria for all content; it wins over every other file. Mix adjusted so CEC sells on even dates only (1-in-5 #ad cap) and each account's posts are 2 h apart | APPROVED (David, Dec 8 9:23 PM: "All content creation criteria is based on Coastalkey content creation governance compendium") |
+| D-019 | The Compendium is a living document: every new or changed rule, skill or content SOP updates it in the same commit (version + changelog); `compendium_check.py` enforces it | APPROVED (David, Dec 8 9:25 PM) |
 
 Note Dec 8: David renamed the D-016 keyword from GLOW to RADIANT and set it up in EverSell; RADIANT added to qa_check KEYWORDS_LIVE.
 
