@@ -1603,5 +1603,30 @@
    "2026-12-10 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered hook + comment-reason card, D-020/D-023)"
   ],
   "brain": "approved 2026-12-10"
+ },
+ {
+  "id": "GBL_A01_RP1",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "A01 cartoon comparison (repost)",
+  "format_id": "A01",
+  "remake_of": "GBL_A01",
+  "test_arm": "copy",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_A01_brow_habit_choices_up.mp4",
+  "caption": "Tweezers or a spoolie: which team are your brows on? 🪞✨\nBrushing brows up and tidying only the strays is a gentle habit for a softer, fuller-looking shape.\nTeam 1 or Team 2? Comment 1 or 2 👇\nFollow for more Brow Habit Choices 💕\nAI-generated video.\n#browtips #beautyover50 #brows #eyebrows",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "17:46",
+  "platforms": {
+   "instagram": "ok:windsor:18190609666414689",
+   "first_comment": "err:windsor needs Instagram Login for comments on GBL"
+  },
+  "brain": "approved 2026-12-10 by David's direct instruction (repost of the 175.9K-view riser, Instagram only; 4th GBL IG post today and a same-file repost, both outside Part 2 by David's order)"
  }
 ]
