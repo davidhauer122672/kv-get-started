@@ -925,5 +925,41 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_X02",
+  "page": "GBL",
+  "channel": "youtube",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "A04",
+  "format_source": {
+   "account": "diet.xperts",
+   "library_id": "A04",
+   "outlier": "animated_comparison TOP (USE Dec 10)",
+   "recipe": "animated 'N things for skin' list, habits version"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 2000,
+  "caption": "Dull-looking skin every winter? \u2744\ufe0f\n3 tiny habits worth keeping: lukewarm water instead of hot, moisturiser on damp skin, and SPF on winter walks.\nSubscribe for easy beauty that works with your age\nWhich one do you skip most?\nAI-generated video.\n#shorts #winterskincare #beautyover50 #skincarehabits",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "14:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X02_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X02_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
