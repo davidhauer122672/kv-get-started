@@ -1556,5 +1556,44 @@
    "2026-12-10 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered hook + comment-reason card, D-020/D-023)"
   ],
   "brain": "approved 2026-12-10"
+ },
+ {
+  "id": "MSL_F02",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "S3-DfxEL_",
+  "format_source": {
+   "account": "livinglikerc.fit",
+   "library_id": "S3-DfxEL_",
+   "outlier": "48x, 1.6M views (formats_check Dec 11: USE, fresh to Jan 14; D-026 confirmed)",
+   "recipe": "skill ck-health-shortform-formats ('act your age? nah', Ray)"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 16500,
+  "caption": "Ever been told to act your age? \ud83d\ude43\nRay's answer: lace up, a few minutes with the jump rope, then a coffee that tastes earned.\nWhat's one thing you'll never give up, whatever the birthday says? Tell us below \ud83d\udc47\nSubscribe for more 50+ mornings that don't follow the script\nAI-generated video. Ray is an AI character.\n#shorts #over50 #morningroutine #agingwell\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "10:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F02_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F02_d11_up.mp4",
+  "credits": 0,
+  "flow_credits": 30,
+  "lane": "B",
+  "history": [
+   "2026-12-10 Flow morning videos (lane B, D-033): 3 x Veo 3.1 Lite 8 s Frames shots from Nano Banana 3 start frames (Flow Characters Joan MSL / Ray MSL), free 1080p upscale, joined to 23 s with system/flow23.py; one channel (D-017)",
+   "2026-12-10 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered hook + comment-reason card, D-020/D-023)"
+  ],
+  "brain": "approved 2026-12-10"
  }
 ]
