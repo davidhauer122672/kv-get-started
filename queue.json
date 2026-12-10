@@ -294,10 +294,11 @@
   "date": "2026-12-09",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "ok:buffer:6b19f14fe0c82bff34fd9bc1",
+   "facebook": "ok:buffer:6b19f159e0c82bff34fd9bfb",
+   "youtube": "ok:buffer:6b19f170ffb6fd582ec70096",
+   "tiktok": "ok:buffer:6b19f165ffb6fd582ec6f969",
+   "first_comment": "ok:ig; fb err:buffer refuses firstComment on Facebook reels"
   },
   "format_id": "A01",
   "funnel": "top",
@@ -455,10 +456,11 @@
   "date": "2026-12-09",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending",
-   "facebook": "pending",
-   "youtube": "pending",
-   "tiktok": "pending"
+   "instagram": "ok:18081380105745144",
+   "facebook": "ok:buffer:6b19f130d456f1c6e62ed2d6",
+   "youtube": "ok:buffer:6b19f13be63d8e6a1bceccaa",
+   "tiktok": "ok:buffer:6b19f11898a36609c6ce5a1a",
+   "first_comment": "ok:ig; fb err:buffer refuses firstComment on Facebook reels"
   },
   "funnel": "top",
   "history": [
@@ -539,7 +541,8 @@
   "date": "2026-12-09",
   "slot": "19:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b19f173e63d8e6a1bceeac2",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "history": [
    "2026-12-09 improvement shift 06 ET: affiliate=true (UNWIND DM sends the disclosed magnesium link); follow-first line added (Part 8)",
