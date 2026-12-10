@@ -407,3 +407,92 @@ repeating the same format on the same channel as Dec 10 (ck-str-plan-mgr decides
 - Bottom: MSL IG 19:20 = N504 or N507 with WINDDOWN (no echo of MSL_K02) · GBL IG 20:20 = S3-DgGAHO with RADIANT
   (06 ET disclosure map).
 Credits: 0 used by this shift.
+
+## Improvement shift 2026-12-10 18 ET (Brain; 0 credits)
+Last commit 17:46 ET (David's GBL_A01 repost, 27 min old): no collision. Run at 18:13 ET, before the 18:22 runner.
+qa_check before: 29 PASS, 1 BLOCK (GBL_A01_RP1) + 2 day-level cap errors, none caused by this shift.
+
+### 1. Flag: GBL Instagram over cap after the instructed repost (ck-qac-lead + ck-dis-lead; for the runner and evening review)
+GBL_A01_RP1 (repost of GBL_A01 on Instagram at 17:46, David's instruction, posted, media 18190609666414689) makes GBL
+Instagram 4 items on Dec 10 (R03, K02, RP1, X03 pending 20:20) and GBL 13 items vs the 12 page cap; qa_check prints
+"D-017 GBL instagram 4 > 3" and "slot in the 3-6 PM dead zone" for RP1. Every pending GBL item still PASSes on its own.
+Whether GBL_X03 (today's BROWS #ad bottom, IG 20:20) posts as a 4th IG post is a cap question on David's own
+instruction: not changed by this shift. Evening review: record the cause next to the cap errors so tomorrow's checks
+read clean, and ask David if reposts count toward the 3/channel cap. Also: RP1's first comment failed ("windsor needs
+Instagram Login for comments on GBL"); the Buffer route comments fine on IG (GBL_R03, GBL_K02), so this is a Windsor
+permission only, not an outage. Reconnecting GBL Instagram with comment access in Windsor fixes it when David next
+signs in (not urgent).
+
+### 2. Polish: Dec 10 evening + Dec 11 captions, and Dec 11 bottom pre-packets (ck-qac-original, ck-cre-hook-writer + ck-cre-caption-writer + ck-qac-health)
+`caption_scan.py --from 2026-12-10 --only-pending` and `--from 2026-12-11`: 0 line collisions. Two bottom packets
+drafted for the 19:41 production (Dec 11 is odd: bottom = MSL IG 19:20 + GBL IG 20:20). Both passed qa_check as scratch
+items (PASS; only the FB first-comment warning, IG-only items). Whole-caption similarity to same-page Dec 4-10 items is
+at most 0.53; the closest single lines (0.72-0.76) are reworded below.
+**Do not use N504 or N507 for these slots** (on the 12 ET shortlist): N504's source hook is "People told me to get
+Botox, fillers... but" (Part 6.1 bans "instead of Botox/fillers") and N507's is a before/after "skin when my energy
+was gone -> after" (no before/after credited to a product). Both are GBL beauty formats anyway.
+- **MSL IG 19:20 bottom, WINDDOWN, format N605** (MSL, top tier, usable to Jan 18, D-026 confirmed: one shot, cooking
+  in the kitchen, lines of text appear). Joan alone in a lamp-lit kitchen, AI label throughout, 23 s (D-032). On-screen
+  hook dead center from frame 1 (D-020/D-023): "Lying awake replaying the whole day? / Comment WINDDOWN". Beats: 0-3 s
+  hook · 3-8 kettle on, caffeine-free mug · 8-13 phone face down on the counter · 13-18 big light off, two lamps on ·
+  18-21 to-do list written on paper · 21-23 "Read caption 👇" cue (cue text without emoji on screen). Joan never
+  mentions or holds NAD+ (Part 5.3); no sleep outcome claims. cover_offset_ms 1000 (hook + Joan at the kettle). Does not
+  echo MSL_K02's "Low energy by evening and wired at bedtime?".
+  Caption: `#ad Lying awake replaying the whole day? 🌙` / `A 4-step kitchen wind-down: kettle on for a caffeine-free
+  mug, phone left on the counter, two lamps instead of the big light, tomorrow's to-do list on paper.` / `Comment
+  WINDDOWN and the free 7-night wind-down list comes to your DMs, with our NAD+ pick inside (affiliate link). Hit follow
+  first so the message gets through.` / `About NAD+: a molecule every cell uses to turn food into energy; levels tend to
+  decline with age; research on NAD+ supplements in people is still early.` / `Talk to your doctor before starting a
+  supplement.` / `Kettle, phone, lamps or list: where would you start?` / `AI-generated video.` / `#eveningritual
+  #over50women #calmnights #slowevenings` / `General education, not medical advice.`
+  First comment: `#ad Type WINDDOWN below for the free 7-night list (our NAD+ pick is in the DM too, affiliate link) 📋
+  Easiest step to start with: the to-do list on paper, then lights down. Talk to your doctor before starting a
+  supplement.`
+- **GBL IG 20:20 bottom, RADIANT, format S3-DgGAHO** (beauty comment magnet, bottom only, usable to Dec 14, D-026
+  confirmed: "5 things to start now" text block in a parked car). Marisol in the driver's seat, daylight, text block
+  appears line by line, AI label throughout, 23 s. Hook: "Makeup sitting on tired-looking skin by noon? / 5 things to
+  start now / Comment RADIANT". Look-only habits on screen; NAD+ facts in the caption only (Part 6.2 GLOW wording).
+  Not GBL_X02's "Dull-looking skin every winter?".
+  Caption: `#ad Makeup sitting on tired-looking skin by noon? ✨` / `5 things to start now: SPF every morning (winter
+  too), a gentle cleanser at night, moisturizer on still-damp skin, water with breakfast, a fresh pillowcase every
+  week.` / `Type RADIANT in the comments for The 7-Day Glow Checklist for Skin Over 50 by DM, plus our NAD+ pick
+  (affiliate link) 💌 Follow first so it lands.` / `About NAD+: skin cells use NAD+ for energy and everyday repair work,
+  like every cell; levels tend to decline with age; research on NAD+ supplements and skin is still early.` / `Talk to
+  your doctor before starting a supplement.` / `Which of the 5 is already on your list?` / `AI-generated video.` /
+  `#skinover50 #winterskincare #matureskin #glowroutine` / `General education, not medical advice.`
+  First comment: `#ad RADIANT below = the 7-Day Glow Checklist in your DMs (NAD+ pick inside, affiliate link) 💌 Start
+  with the damp-skin moisturizer step tonight. Talk to your doctor before starting a supplement.`
+- Both: ad + affiliate true (P-007 hand rule), IG only, re-run caption_scan before `queue add`.
+
+### 3. J5 transplant-arm TikTok pre-packets for Dec 11 (ck-int-comp-mgr + ck-cre-hook-writer + ck-cre-scriptwriter)
+Part 4.6 needs one transplant-arm post per page per day; the 12 ET shortlist puts GBL on TT 10:20 (T04) and MSL on TT
+20:20 (T14). Neither is a T01-T03 "back then vs 2026" hook (P-009). TikTok: no product, keyword, #ad or link (6.4).
+On-screen text without emoji (Part 9). 23 s, centered safe zone, AI label throughout, closing comment-reason card.
+- **GBL TT 10:20, T04** (Problem vs Solution, 13M, usable to Jan 24). Animated or Marisol. Hook: "Brow powder ending up
+  on your cheeks?" 0-4 s "THE PROBLEM": a heavily loaded brush, powder falls, comic flinch · 4-5 s "VS..." · 5-18 s "THE
+  SOLUTION" in three look-only beats: tap the brush off on the back of the hand, short light strokes from the arch out,
+  a clear gel to set · 18-23 s card "Tapper or loader? Comment 1 or 2". No product or brand on screen. Pick this pain
+  point over any R01 pair-bank idea so the two cannot overlap if GBL_R01 rises.
+- **MSL TT 20:20, T14** (split-screen race with time labels, 16.65M, 6,625x, usable to Jan 24). Ray on both halves,
+  orange center line, top-line hook: "Getting up off the floor harder every year?" Left "THE STRUGGLE: 10 MIN" (comic,
+  harmless: rolling, reaching for the sofa, a sigh); right "SIDE, KNEE, STAND: 10 SEC" (roll to the side, one knee,
+  hand on the knee, stand). Time labels green/white at the bottom of the safe zone. 18-23 s card "Which half is you?
+  Comment 1 or 2". How-to movement only: no health facts, no "prevents falls", no outcome claims.
+Captions are written fresh at 19:41 and scanned.
+
+### 4. Fact check: first_comment.md NAD+ template line (ck-int-fact-checker; for the evening review)
+The template's "After 50 the body makes less NAD+" (open since 18 ET Dec 9) was checked against published research.
+Massudi et al. 2012 (PLoS One, PMID 22848760, human skin) and Clement et al. 2019 (Rejuvenation Res, PMID 30124109,
+human plasma) show a gradual fall in NAD+ levels with age. Neither shows a threshold at 50, and both measure levels, not
+how much the body "makes". So the line claims more than the evidence, and more than Part 6.2. Ready replacement, Part
+6.2 word for word: "NAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age;
+research on NAD+ supplements in people is still early." Not edited here (detail file, evening-review item per the 12 ET
+shift). Until it is fixed, every NAD+ item should carry its own first_comment so the runner never falls back to the
+template (MSL_K02 and both item-2 packets do).
+
+### 5. SOP text out of step with D-030 (ck-ops-lead; proposal for the evening review, nothing edited)
+`sops.py` still labels the shift "hourly improvement shift" (R_SHIFT), so all 50 agent files say hourly. WORKFLOWS.md
+says the shift picks "the 3 highest-value backlog items", but the scheduled shift prompt picks 5. D-030 (every 6 hours)
+is already approved, so renaming R_SHIFT to "improvement shift every 6 hours" and rebuilding the agents records an
+approved decision. The 3 vs 5 count needs David's word.
+Credits: 0 used by this shift. qa_check after: unchanged (29 PASS, the same RP1 BLOCK and 2 cap errors; no new BLOCK).

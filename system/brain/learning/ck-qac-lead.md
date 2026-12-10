@@ -13,6 +13,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - INCIDENT (minor, 2026-12-09): CEC_T01 (FB bottom) shipped with 'Comment UNWIND' instead of D-022's 'Link's in the caption' CTA; approved at 07:43 and flagged by ck-qac-disclosure at 18 ET but not changed before 19:22. No disclosure missing (no link or pitch in the post). Next FB bottom (CEC_X03 Dec 10) uses the D-022 CTA.
 - 2026-12-10 (morning plan 07:43 ET): qa_check --queue: 27/27 PASS, 0 BLOCK (warnings are first_comment / first_comment_fb fields only). Brain: 25 pending Dec 10 items approved (GBL_R03 and GBL_K01 newly; 23 re-confirmed), 2 already posted, 0 held. Candidate lesson: none.
+- 2026-12-10 (improvement shift 18 ET): queue QA before the 18:22 slot: 29 PASS, 1 BLOCK (GBL_A01_RP1, David-instructed IG repost at 17:46, posted) + day-level errors GBL IG 4 > 3 and GBL 13 > 12. Not caused by any bot; cause recorded in daily_plan.md for the runner and evening review, nothing changed. Result: 0 new BLOCKs; all pending GBL items PASS on their own. Candidate lesson: none (one case).
 
 ## Retired versions
 (none)

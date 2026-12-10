@@ -14,6 +14,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROMOTED (2026-12-09 evening review): see Active lessons.
 - INCIDENT (minor, 2026-12-09): GBL_R02 posted 12:24 ET on IG/FB/TT/YT with 'tweezers used too often can leave them looking thinner over time', the clause held under P-004 and removed from GBL_R03 at 12 ET. Not a banned claim (look-only, no product); not serious. Fix: lesson above.
+- 2026-12-10 (improvement shift 18 ET): checked first_comment.md's 'After 50 the body makes less NAD+' against Massudi et al. 2012 (PLoS One, PMID 22848760) and Clement et al. 2019 (Rejuvenation Res, PMID 30124109): both show a gradual age-related decline in NAD+ levels, no threshold at 50, and they measure levels, not how much the body makes. Result: line marked as claiming more than the evidence; the Part 6.2 replacement is ready for the evening review (detail file, not edited). Candidate lesson: none.
 
 ## Retired versions
 (none)
