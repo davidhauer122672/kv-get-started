@@ -889,5 +889,41 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_X01",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "B10",
+  "format_source": {
+   "account": "thisuseris2pretty",
+   "library_id": "B10",
+   "outlier": "beauty TOP (USE Dec 10)",
+   "recipe": "product close-up, minimal text"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 3000,
+  "caption": "Brows uneven in photos? \ud83e\udeae\nBefore any pencil or powder, brush brows up and out with a clean spoolie, then fill only the gaps with light strokes. It's the cheapest brow trick there is.\nFollow for a 10-second brow tip every day\nWhich brow is your 'difficult' one, left or right?\nAI-generated video.\n#browtok #browtips #beautyover50 #spoolie",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "14:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X01_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X01_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
