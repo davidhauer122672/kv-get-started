@@ -852,5 +852,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_R08",
+  "page": "GBL",
+  "channel": "youtube",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own winner GBL_A01 (tweezers vs spoolie)",
+   "library_id": "A01",
+   "outlier": "171k IG views, 17.5 s avg watch (88%), skip 19%",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "cover_offset_ms": 1500,
+  "caption": "Skin feeling tight after washing? \ud83e\udee7\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nA gentle cleanser and patting dry with a soft towel feel kinder on skin than harsh soap and a rough rub.\nSubscribe for more Brow & Glow Habit Choices\nSoap bar or gentle cleanser at your sink?\nAI-generated video.\n#shorts #skincarehabits #beautyover50 #gentleskincare",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "21:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "remake_type": "new cut: soap pair then towel pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R08_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R08_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
