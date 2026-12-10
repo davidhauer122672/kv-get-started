@@ -12,6 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (production 19:41, Dec 10 items): Approved 25 items for Dec 10; 0 held.
 
 - INCIDENT (minor, 2026-12-09): CEC_T01 (FB bottom) shipped with 'Comment UNWIND' instead of D-022's 'Link's in the caption' CTA; approved at 07:43 and flagged by ck-qac-disclosure at 18 ET but not changed before 19:22. No disclosure missing (no link or pitch in the post). Next FB bottom (CEC_X03 Dec 10) uses the D-022 CTA.
+- 2026-12-10 (morning plan 07:43 ET): qa_check --queue: 27/27 PASS, 0 BLOCK (warnings are first_comment / first_comment_fb fields only). Brain: 25 pending Dec 10 items approved (GBL_R03 and GBL_K01 newly; 23 re-confirmed), 2 already posted, 0 held. Candidate lesson: none.
 
 ## Retired versions
 (none)

@@ -384,8 +384,10 @@
   "history": [
    "2026-12-09 improvement shift 06 ET: caption opening rewritten pain-point-first (D-020); it repeated GBL_A01 (Dec 7) word for word (D-021)",
    "2026-12-09 improvement shift 12 ET: on-screen hook moved off the top edge into the safe zone above the faces and rewritten pain-point-first, no on-screen emoji (D-020/D-023): \"Sparse brows after 50? / Tweezers vs a spoolie\"; free local re-overlay (system/hook_reoverlay.py), new file name so the CDN serves the new cut; 0 credits",
-   "2026-12-09 improvement shift 12 ET (ck-int-fact-checker + ck-cre-caption-writer): dropped the long-term \"plucking makes brows look thinner over the years\" outcome line (non-product fact not on the approved list; same open question as P-004); caption now states a habit and an instant cosmetic look only"
-  ]
+   "2026-12-09 improvement shift 12 ET (ck-int-fact-checker + ck-cre-caption-writer): dropped the long-term \"plucking makes brows look thinner over the years\" outcome line (non-product fact not on the approved list; same open question as P-004); caption now states a habit and an instant cosmetic look only",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
+  ],
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_K01",
@@ -425,8 +427,10 @@
   "funnel": "top",
   "history": [
    "2026-12-09 improvement shift 06 ET: slides re-rendered (D-023 centered text, D-020 pain-point-first hook, no on-screen emoji; config system/carousels/GBL_K01.json); caption rewritten (D-021: opening line matched GBL_R03, send line matched GBL_R01; follow line added)",
-   "2026-12-09 improvement shift 18 ET: slide 2 re-rendered at 0 credits; 'Plucking a little more every week can leave brows looking thinner' (long-term outcome claim, P-004) replaced by a habit-only line; slides 1, 3-5 unchanged"
-  ]
+   "2026-12-09 improvement shift 18 ET: slide 2 re-rendered at 0 credits; 'Plucking a little more every week can leave brows looking thinner' (long-term outcome claim, P-004) replaced by a habit-only line; slides 1, 3-5 unchanged",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
+  ],
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_R01",
@@ -584,9 +588,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X01_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "CEC_X02",
@@ -621,9 +626,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X02_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "CEC_X03",
@@ -658,9 +664,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X03_d10_up.mp4",
   "credits": 6.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 6.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 6.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_K02",
@@ -700,9 +707,10 @@
   ],
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_R04",
@@ -738,9 +746,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R04_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_R05",
@@ -775,9 +784,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R05_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_R06",
@@ -812,9 +822,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R06_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_R07",
@@ -849,9 +860,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R07_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_R08",
@@ -886,9 +898,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R08_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_X01",
@@ -922,9 +935,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X01_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_X02",
@@ -958,9 +972,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X02_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_X03",
@@ -995,9 +1010,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X03_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "GBL_X04",
@@ -1032,9 +1048,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X04_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_K01",
@@ -1074,9 +1091,10 @@
   ],
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_K02",
@@ -1115,9 +1133,10 @@
   ],
   "credits": 0.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 0.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 0.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_R02",
@@ -1191,9 +1210,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R03_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_R04",
@@ -1228,9 +1248,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R04_d10_up.mp4",
   "credits": 0,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_X01",
@@ -1303,9 +1324,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X02_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_X03",
@@ -1339,9 +1361,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X03_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_X04",
@@ -1376,9 +1399,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X04_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_X05",
@@ -1412,9 +1436,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X05_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_X06",
@@ -1448,9 +1473,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X06_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  },
  {
   "id": "MSL_X07",
@@ -1484,8 +1510,9 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X07_d10_up.mp4",
   "credits": 8.75,
   "history": [
-   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
   ],
-  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+  "brain": "approved 2026-12-10"
  }
 ]

@@ -29,6 +29,53 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-09 | 27-slot grid planned; 5 items queued (15 channel posts, pre-D-017 routing): 10 approved, 5 held | 0 since baseline (balance 2,722.25 at 07:43 ET = baseline) | 277.75 below a full 3,000 month (Dec 1-8 spend before baseline not itemised) | under pace (0 vs ~100/day); Dec 10-31 has room for ~123/day | production run must log credits per render (P-003) |
 | 2026-12-09 CLOSED (evening review 21:13) | 27-slot grid; 14 channel posts went out (5 different posts, pre-D-017 cross-posts): MSL IG 2, FB 1, TT 1, YT 1; GBL IG 2, FB 2, TT 2, YT 2; CEC FB 1 | 121.25 (all in the 19:41 production for Dec 10); 0 Flow credits used | 399 of 3,000 Higgsfield (balance 2,601 read 02:13 UTC Dec 10); Flow not yet used this cycle | day over the 100 pace by 21; month under pace (399 vs ~871 for Dec 1-9) | 13 of 27 slots unfilled today; Dec 10 queue 27/27 |
 | 2026-12-10 (made Dec 9 19:41) | 27 of 27 queued (25 made tonight + GBL_R03, GBL_K01) | 121.25 (15 stills x 0.75 + 13 clips x 8 + 1 clip x 6; 10 items at 0) | 399 of 3,000 (balance 2,601) | over the 100 pace by 21; Dec 10-31 leaves ~118/day | first day at full D-017 volume |
+| 2026-12-10 (morning plan 07:43) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); 2 posted at 07:22 (MSL_X01 IG, MSL_R02 FB) | 0 since the Dec 9 close (Higgsfield balance 2,601 ultra at 07:43 ET); Flow 0 this cycle | 399 of 3,000 Higgsfield | month under pace (399 vs ~968 for Dec 1-10); Dec 11-31 has room for ~124/day | tonight's 19:41 production makes Dec 11 at 23 s (D-032); log every generation here (D-034) |
+
+## Morning plan 2026-12-10 (ck-str-plan-mgr + ck-str-calendar + ck-str-funnel; Brain-checked)
+First day under D-017. Date is even: bottom = MSL IG 19:20 (WINDDOWN), GBL IG 20:20 (BROWS, rotation after RADIANT
+Dec 9), CEC FB 18:20 (magnesium, D-022 "Link's in the caption"). HAIRLINE and NAILPEN still not in KEYWORDS_LIVE: not
+offered. All 27 slots are filled by the queue built at the Dec 9 19:41 production, each item one channel, 3 per channel,
+>= 2 h apart per account, every format_id usable non-cold TOP today (formats_check Dec 10) or an own riser (A01).
+Hooks are the queued pain-point-first lines (D-020); centered safe zone (D-023). Cuts are 6-10 s (made before D-032;
+Brain ruling P-008). Long form (D-024): MSL FB carried to the 19:41 production but still has no usable long-form
+format_id (06 ET shift item 4); 11:20 MSL FB runs the short M14 post.
+| slot | id | page | channel | funnel | format_id | cast | hook (pain point first) |
+|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_X01 | MSL | instagram | top | M12 | Joan & Ray | "Husband home exhausted again?" (posted 07:22) |
+| 07:20 | MSL_R02 | MSL | facebook | top | A01 (MSL_A02 riser) | animated | "Candy craving after dinner?" (posted 07:22) |
+| 08:20 | GBL_R03 | GBL | instagram | top | A01 (GBL_A01 riser) | animated | "Sparse brows after 50? / Tweezers vs a spoolie" |
+| 08:20 | GBL_R04 | GBL | facebook | top | A01 (GBL_A02 riser) | animated | "Waking up in last night's makeup?" |
+| 09:20 | CEC_X01 | CEC | facebook | top | C04 | Evelyn & Walt | "Evenings feel rushed?" |
+| 09:20 | MSL_R03 | MSL | tiktok | top | A01 (MSL_A02) | animated | "Sweet tooth at 10 PM?" |
+| 10:20 | GBL_R05 | GBL | tiktok | top | A01 (GBL_A02) | animated | "Brows looking harsh by lunch?" |
+| 10:20 | MSL_R04 | MSL | youtube | top | A01 (MSL_A02) | animated | "Heavy snack right before bed?" |
+| 11:20 | GBL_R06 | GBL | youtube | top | A01 (GBL_A02) | animated | "Skipping sunscreen in winter?" |
+| 11:20 | MSL_X02 | MSL | facebook | middle | M14 | Joan | "Evenings wired, mornings foggy?" |
+| 12:20 | GBL_K01 | GBL | facebook | top | A01 carousel (GBL_A01) | animated stills | "Brows getting thinner every year?" |
+| 12:20 | MSL_K01 | MSL | instagram | middle | A01 carousel (MSL_A02) | animated stills | "Snacking late every night?" |
+| 13:20 | GBL_K02 | GBL | instagram | middle | A01 carousel (GBL_A02) | animated stills | "Brows looking messy by noon?" |
+| 13:20 | MSL_X03 | MSL | tiktok | middle | M03 | Ray | "Back tight every morning?" |
+| 14:20 | CEC_X02 | CEC | facebook | middle | S3C-DgNlYH | Evelyn | "Hips stiff after sitting all evening?" |
+| 14:20 | GBL_X01 | GBL | tiktok | middle | B10 | product hands | "Brows uneven in photos?" |
+| 14:20 | GBL_X02 | GBL | youtube | middle | A04 | animated | "Dull-looking skin every winter?" (habits, look-only) |
+| 18:20 | CEC_X03 | CEC | facebook | bottom | C05 | Evelyn | "Can't switch off at night?" magnesium link in caption, #ad |
+| 18:20 | MSL_X04 | MSL | facebook | top | M15 | Joan | "Aging frustrations nobody warned us about" |
+| 18:20 | MSL_X05 | MSL | youtube | middle | S3-DezQMY | Ray | "Walking but still stiff?" |
+| 19:20 | GBL_R07 | GBL | tiktok | top | A01 (GBL_A01) | animated | "Brows drawn on too dark?" |
+| 19:20 | MSL_K02 | MSL | instagram | bottom | N508 | Joan | "Low energy by evening and wired at bedtime?" WINDDOWN, #ad |
+| 20:20 | GBL_X03 | GBL | instagram | bottom | S3-DgGYaX | Marisol | "Brows looking sparse after 50?" BROWS, #ad |
+| 20:20 | MSL_X06 | MSL | tiktok | top | T11 (J5 arm) | Joan | "My age depends on the day" |
+| 21:20 | GBL_R08 | GBL | youtube | top | A01 (GBL_A01) | animated | "Skin feeling tight after washing?" |
+| 21:20 | GBL_X04 | GBL | facebook | middle | T10 (J5 arm) | Marisol | "Rushed mornings showing on your face?" |
+| 21:20 | MSL_X07 | MSL | youtube | top | A03 | animated | "Raiding the fridge at midnight?" |
+Mix 15 top / 9 middle / 3 bottom; per page MSL 12, GBL 12, CEC 3; #ad posts today MSL 1, GBL 1, CEC 1 (G4 1-in-5 per
+page holds over the week). TikTok/YouTube items carry no keyword, #ad or AI host. J5 transplant arm: MSL_X06, GBL_X04;
+CEC has none today (T10 pre-packet ready for Dec 11). Formats: S3-DeXfCO expires today (not used); T11 last usable
+Dec 11; S3-DgGAHO/S3-DgGYaX/N502/N506 Dec 14. Approvals: 25 pending items approved 2026-12-10 (GBL_R03 and GBL_K01
+newly, the other 23 re-confirmed); 0 held.
+Dec 11 production target (19:41, 23 s): odd date, bottom = MSL IG 19:20 (WINDDOWN, no echo of MSL_K02) and GBL IG 20:20
+(RADIANT, NAD+ GLOW facts only); CEC 18:20 middle. Fill order: G5 remakes (GBL_RM_A02c/d, MSL_RM_A02c/d; GBL_R01 /
+MSL_R01 packets only if RISING at ~19:25), CEC T10 transplant, then new formats. Briefs: shifts 00 ET and 06 ET above.
 
 ## Morning plan 2026-12-09 (ck-str-plan-mgr + ck-str-calendar; Brain-checked)
 Date is odd: CEC 18:20 is middle. GBL selling keyword today: RADIANT (BROWS ran Dec 8; HAIRLINE and NAILPEN are not in

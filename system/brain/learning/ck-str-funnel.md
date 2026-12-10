@@ -12,6 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PENDING (2026-12-09 evening review): 'check on-screen keyword CTAs per channel' - 1 item (MSL_T02); below the proof bar.
 - 2026-12-10 (improvement shift 06 ET): Dec 11 bottom map: MSL IG 19:20 + GBL IG 20:20 only (odd date, CEC middle); GBL rotation -> RADIANT (Dec 10 BROWS); HAIRLINE/NAILPEN still not live, not offered. Result: 2 of 2 bottom slots mapped to live keywords. Candidate lesson: none.
+- 2026-12-10 (morning plan 07:43 ET): even date: bottom MSL IG WINDDOWN (MSL_K02), GBL IG BROWS (GBL_X03, rotation after RADIANT Dec 9), CEC FB magnesium link in caption (CEC_X03, D-022). Only live keywords offered; BROWS caption promises the brow-stamp pick, not a checklist (BROWS DM still link-only). Dec 11 GBL keyword = RADIANT. Candidate lesson: none.
 
 ## Retired versions
 (none)

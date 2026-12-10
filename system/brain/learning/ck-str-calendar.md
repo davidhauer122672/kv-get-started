@@ -9,6 +9,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Run log and candidate lessons
 - 2026-12-09 (morning plan 07:43 ET): slot times and 2 h spacing per account checked against the daily_plan grid; long-form week: MSL FB Thu, GBL IG Fri, CEC FB Sat. Candidate lesson: none.
+- 2026-12-10 (morning plan 07:43 ET): 3 posts per channel at >= 2 h apart on all 9 accounts, slot times match the grid; CEC 18:20 bottom (even date). Long form: MSL FB slot carried, GBL IG Fri Dec 11, CEC FB Sat Dec 12 (all pending a long-form format_id). Candidate lesson: none.
 
 ## Retired versions
 (none)
