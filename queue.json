@@ -1118,5 +1118,43 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 0.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_R02",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_A02 (spicy wings vs oatmeal)",
+   "library_id": "A01",
+   "outlier": "1,935 IG views, 14.3 s avg watch (71%), skip 25% at ~24 h (~10x MSL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_A02",
+  "cover_offset_ms": 1500,
+  "caption": "Candy craving after dinner? \ud83c\udf6c\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nIf you snack after dinner, a small handful of pumpkin seeds is an easy swap for a bag of sour gummies.\nSend this to the friend with the candy drawer \ud83d\ude05\nFollow Mind & Sleep Lab for a new bedtime A vs B\nWhat's your go-to after-dinner snack?\nAI-generated video.\n#bedtime #snackswaps #sleeptips #over50\nGeneral education, not medical advice.",
+  "first_comment_fb": "Team 1 or Team 2? \ud83d\udc47 Pumpkin seeds or gummies: be honest about which one lives in your kitchen.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "07:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "remake_type": "new cut: gummies pair then wings pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R02_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R02_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
