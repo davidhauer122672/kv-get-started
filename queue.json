@@ -815,5 +815,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_R07",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own winner GBL_A01 (tweezers vs spoolie)",
+   "library_id": "A01",
+   "outlier": "171k IG views, 17.5 s avg watch (88%), skip 19%",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "cover_offset_ms": 1500,
+  "caption": "Brows drawn on too dark? \ud83d\udd8a\ufe0f\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nA soft brown pencil in light strokes looks more natural than a dark, heavy line.\nFollow for more Brow Habit Choices\nWhat shade is your brow pencil right now?\nAI-generated video.\n#browtok #browtips #beautyover50 #naturalbrows",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "19:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "remake_type": "new cut: marker pair then towel pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R07_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R07_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
