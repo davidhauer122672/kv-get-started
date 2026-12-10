@@ -661,5 +661,47 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 6.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_K02",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "36.6k IG views, 15 s avg watch (75%), skip 19% at ~24 h (~30x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "caption": "Brows looking messy by noon? \ud83d\udc95\nSwipe for 4 easy swaps: clear brow gel, a sharp pencil with light strokes, makeup off before bed and sunscreen on winter walks.\nSave this for your next bathroom-counter reset.\nNew here? Follow Glow & Brow Lab for easy beauty that works with your age\nWhich swap do you need most?\nAI-generated images.\n#browtips #beautyover50 #winterskincare #browgel",
+  "first_comment": "Which swap do you need most: gel, pencil, remover or SPF? \ud83d\udc47 #browtips #beautyover50",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "13:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "remake_type": "G5 next-day 5-slide carousel",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K02_winter_brow_swaps_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K02_winter_brow_swaps_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K02_winter_brow_swaps_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K02_winter_brow_swaps_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K02_winter_brow_swaps_5.jpg"
+  ],
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
