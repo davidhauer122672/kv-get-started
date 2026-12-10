@@ -58,7 +58,7 @@ Library M12 (MSL), C04 (CEC); older DFY family N207-N209.
   CTA 14-16 s: second text line (a question about what keeps them going at their two on-screen ages) then the keyword line.
 - On-screen text: white bold sentence case, centered in the safe zone (D-023), lines stack top to bottom; ages only as labels.
   Write NEW lines every time. CTA offers our free checklist (MSL WINDDOWN, CEC UNWIND), never "what we take" (Compendium 5.3).
-- Audio: trending upbeat or romantic song, no voice. Length: crop to 10-16 s (Compendium 4.1 default 7-10 s; the hook and CTA must fit).
+- Audio: trending upbeat or romantic song, no voice. Length: 23 s (Compendium 4.1, D-032); the hook and CTA must fit.
 - Cast: MSL Joan & Ray, CEC Evelyn & Walt (evening, cosy). Caption per Compendium Part 9 + "AI-generated".
 
 ## HEALTH R4 — "Age ledger" text block (weekly refresh Dec 8; 1,316x / 1.12M)

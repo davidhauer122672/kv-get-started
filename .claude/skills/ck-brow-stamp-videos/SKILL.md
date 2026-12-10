@@ -17,7 +17,7 @@ skill ck-vs-hooks (format_id = the hook's id) or as a B01-B04 remake. B02 can be
 - No retailer names (the source says Costco; we say "the store" or nothing). No prices.
 - Keyword CTA: "Comment BROWS for the link ⬇️" in the last 1-2 s (BROWS is live). Never "BROW".
 - Stranger-approach scenes: the woman always agrees on camera first (nod or holds out her face). No unconsented touching.
-- Length 7-10 s by default (crop the long styles to their best 7-10 s); no freeze frames.
+- Length 23 s (Compendium 4.1, D-032): crop longer styles to their best 23 s, extend shorter ones with more beats; no freeze frames.
 
 ## Beat sheets (times are where each beat lands)
 **V1 Quick Demo Stitch (6 s, 4 scenes)**: 0.3 s stamp into powder -> 1.1 s print on back of hand -> 1.7 s stamp lifts,

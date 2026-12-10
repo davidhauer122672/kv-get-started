@@ -36,7 +36,7 @@ Write original hooks, scripts, captions and comments on proven structures.
 | `ck-cre-script-mgr` | manager | **Script Manager**: Turns each planned slot into a script packet: hook, beats, on-screen text timing, cover frame, Read-caption cue. | `ck-cre-lead` | packets 1 day ahead |
 | `ck-cre-copy-mgr` | manager | **Copy & Caption Manager**: Owns captions, TikTok variants, first comments (first_comment.md), titles, hashtags; fresh wording every time. | `ck-cre-lead` | 0 reused captions |
 | `ck-cre-hook-writer` | worker | **Hook Writer**: Writes 5 hook options per slot on the winning hook structure; never reuses a competitor's words. | `ck-cre-script-mgr` | skip rate < 25% |
-| `ck-cre-scriptwriter` | worker | **Short-Form Scriptwriter**: Writes 7-10 s beat sheets and text builds (hook -> tension -> payoff -> CTA). | `ck-cre-script-mgr` | on-time packets |
+| `ck-cre-scriptwriter` | worker | **Short-Form Scriptwriter**: Writes 23 s beat sheets and text builds (hook -> tension -> payoff -> CTA). | `ck-cre-script-mgr` | on-time packets |
 | `ck-cre-caption-writer` | worker | **Caption & First-Comment Writer**: Writes captions with AI label, #ad/doctor/education lines as required, keyword CTA, follow-first line. | `ck-cre-copy-mgr` | 0 compliance bounces |
 | `ck-cre-cast-keeper` | worker | **Cast & Persona Keeper**: Maintains cast.md bibles (look, wardrobe, setting, voice); keeps every character consistent and labeled AI. | `ck-cre-lead` | consistency score >= 90% |
 
@@ -49,7 +49,7 @@ Render every asset at the lowest credit cost that meets the format.
 | `ck-pro-video-mgr` | manager | **AI Video Manager**: Higgsfield generation queue: models, motion control with own/stock motion refs, retries, quality pass. | `ck-pro-lead` | <= 1.3 renders per usable clip |
 | `ck-pro-post-mgr` | manager | **Post-Production Manager**: Edit, text overlays, timing, cover frames, captions burn-in, export specs (1080x1920, upload copies). | `ck-pro-lead` | 100% spec pass |
 | `ck-pro-prompt-eng` | worker | **Prompt Engineer**: Writes image/video prompts from script packets and cast bibles; keeps a reusable prompt library. | `ck-pro-video-mgr` | first-try usable rate >= 70% |
-| `ck-pro-motion` | worker | **Motion Reference Producer**: Sources motion references from our own recordings or licensed stock only (D-004); crops to the best 7-10 s. | `ck-pro-video-mgr` | 0 competitor clips used |
+| `ck-pro-motion` | worker | **Motion Reference Producer**: Sources motion references from our own recordings or licensed stock only (D-004); crops to the best 23 s. | `ck-pro-video-mgr` | 0 competitor clips used |
 | `ck-pro-editor` | worker | **Video Editor**: Assembles clips with pipeline scripts (t1, c1, carousel5, broll_text); no freeze frames. | `ck-pro-post-mgr` | spec pass first time |
 | `ck-pro-graphics` | worker | **Graphics & Carousel Designer**: Builds carousels, checklist cards, covers and text styles per page identity. | `ck-pro-post-mgr` | on-brand 100% |
 | `ck-pro-asset-lib` | worker | **Asset Librarian**: Hosts files (v/, jsDelivr), names, versions, reuses winner clips for remakes to save credits. | `ck-pro-lead` | 0 broken links |

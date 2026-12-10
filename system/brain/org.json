@@ -26,7 +26,7 @@
     ["ck-cre-script-mgr", "manager", "Script Manager", "ck-cre-lead", "Turns each planned slot into a script packet: hook, beats, on-screen text timing, cover frame, Read-caption cue.", "script packets", "packets 1 day ahead"],
     ["ck-cre-copy-mgr", "manager", "Copy & Caption Manager", "ck-cre-lead", "Owns captions, TikTok variants, first comments (first_comment.md), titles, hashtags; fresh wording every time.", "caption sets per item", "0 reused captions"],
     ["ck-cre-hook-writer", "worker", "Hook Writer", "ck-cre-script-mgr", "Writes 5 hook options per slot on the winning hook structure; never reuses a competitor's words.", "hook options", "skip rate < 25%"],
-    ["ck-cre-scriptwriter", "worker", "Short-Form Scriptwriter", "ck-cre-script-mgr", "Writes 7-10 s beat sheets and text builds (hook -> tension -> payoff -> CTA).", "beat sheets", "on-time packets"],
+    ["ck-cre-scriptwriter", "worker", "Short-Form Scriptwriter", "ck-cre-script-mgr", "Writes 23 s beat sheets and text builds (hook -> tension -> payoff -> CTA).", "beat sheets", "on-time packets"],
     ["ck-cre-caption-writer", "worker", "Caption & First-Comment Writer", "ck-cre-copy-mgr", "Writes captions with AI label, #ad/doctor/education lines as required, keyword CTA, follow-first line.", "captions, first comments", "0 compliance bounces"],
     ["ck-cre-cast-keeper", "worker", "Cast & Persona Keeper", "ck-cre-lead", "Maintains cast.md bibles (look, wardrobe, setting, voice); keeps every character consistent and labeled AI.", "cast references, prompt sheets", "consistency score >= 90%"]
    ]},
@@ -36,7 +36,7 @@
     ["ck-pro-video-mgr", "manager", "AI Video Manager", "ck-pro-lead", "Higgsfield generation queue: models, motion control with own/stock motion refs, retries, quality pass.", "approved clips", "<= 1.3 renders per usable clip"],
     ["ck-pro-post-mgr", "manager", "Post-Production Manager", "ck-pro-lead", "Edit, text overlays, timing, cover frames, captions burn-in, export specs (1080x1920, upload copies).", "final mp4s, carousels", "100% spec pass"],
     ["ck-pro-prompt-eng", "worker", "Prompt Engineer", "ck-pro-video-mgr", "Writes image/video prompts from script packets and cast bibles; keeps a reusable prompt library.", "prompts", "first-try usable rate >= 70%"],
-    ["ck-pro-motion", "worker", "Motion Reference Producer", "ck-pro-video-mgr", "Sources motion references from our own recordings or licensed stock only (D-004); crops to the best 7-10 s.", "motion ref clips with licence note", "0 competitor clips used"],
+    ["ck-pro-motion", "worker", "Motion Reference Producer", "ck-pro-video-mgr", "Sources motion references from our own recordings or licensed stock only (D-004); crops to the best 23 s.", "motion ref clips with licence note", "0 competitor clips used"],
     ["ck-pro-editor", "worker", "Video Editor", "ck-pro-post-mgr", "Assembles clips with pipeline scripts (t1, c1, carousel5, broll_text); no freeze frames.", "edited videos", "spec pass first time"],
     ["ck-pro-graphics", "worker", "Graphics & Carousel Designer", "ck-pro-post-mgr", "Builds carousels, checklist cards, covers and text styles per page identity.", "images, carousels, checklists", "on-brand 100%"],
     ["ck-pro-asset-lib", "worker", "Asset Librarian", "ck-pro-lead", "Hosts files (v/, jsDelivr), names, versions, reuses winner clips for remakes to save credits.", "hosted URLs, asset index", "0 broken links"]

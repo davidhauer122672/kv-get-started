@@ -35,26 +35,29 @@ video (it multiplies the cost); images may use x2-x4 because they are free.
 | Pre-post QA | `qa_check.py` + Brain gates | Part 11 | none |
 | Publish / measure / DMs | Windsor, Buffer, EverSell, Meta | unchanged | Windsor ⇄ Buffer |
 
-## 3. The daily 27 (one channel per post, Part 2)
+## 3. The daily 27 (one channel per post, Part 2; every video 23 s, D-032)
+A 23 s video needs 3 generated shots (8 + 8 + 7 s), so a Flow video costs 30 credits and a Higgsfield one ~29.
 | lane | posts/day | engine | credits/day |
 |---|---|---|---|
-| A. Carousels + stills (IG, FB; TikTok photo mode) | 8 | Nano Banana 3 + pipeline + Canva | 0 |
-| B. Scene videos, 8 s | 8 | Flow Veo 3.1 Lite (x1) | 80 Flow |
-| C. Animated comparisons | 4 | local render on Nano Banana art | 0 |
-| D. AI-host / lipsync, motion-transfer, transplant T1 | 4 | Higgsfield | ~70 Higgsfield |
-| E. G5 remakes of risers | 3 | re-cut of the winner's own clips (new hook/text/cut) | 0-15 Higgsfield |
-| **Total** | **27** | | **~80 Flow + ~85 Higgsfield** |
-Flow pace: 80/day x 30 = 2,400 of ~2,500; the first generation each morning (a lane B clip) unlocks the next day's 50.
-Higgsfield pace stays under 100/day. If a riser appears, lane B shifts 1-2 clips to Omni hero shots (24 each) and
-lane A absorbs the slot. Last 3 days of the Flow cycle (6th-8th): leftover credits go into extra lane B clips.
+| A. Carousels + stills (IG, FB; TikTok photo mode) | 10 | Nano Banana 3 + pipeline + Canva | 0 |
+| B. Scene videos, 23 s (3 x Veo 3.1 Lite 8 s, x1) | 2 | Flow | 60 + 20 retake reserve = 80 Flow |
+| C. Local motion renders, 23 s (animated comparisons, text-motion on Nano Banana art) | 6 | pipeline | 0 |
+| D. AI-host lipsync, motion transfer, transplant T1, 23 s | 3 | Higgsfield (+ ElevenLabs) | ~90 Higgsfield |
+| E. G5 remakes + re-cuts of our own clips, 23 s (new hook, text, cut) | 6 | pipeline on existing footage | 0-10 |
+| **Total** | **27** | | **~80 Flow + ~95 Higgsfield** |
+Flow pace: 80/day x 30 = 2,400 of ~2,500; the first shot each morning unlocks the next day's 50. Higgsfield stays at
+~100/day. Every new Flow or Higgsfield shot is banked in the asset library so lanes C and E can re-cut it later (Part
+2.3: never the same file twice). If a riser appears, its remakes take lane E first; Omni 1.2 Flash hero shots (24 per
+8 s) replace one lane B Veo shot when the reference needs it. Last 3 days of the Flow cycle (6th-8th): leftover
+credits become extra lane B videos.
 
 ## 4. One video, start to finish (lane B)
-1. Brain picks a usable TOP `format_id`; hook writer writes the frame-1 line (J1) and cover moment.
-2. Prompt engineer writes the start frame prompt from the reference post's look (D-014) and the cast bible.
-3. Nano Banana 3, 9:16, 2K, x4 (free) -> pick the best frame; save new faces as Flow Characters.
-4. Approval card to David: prompt, model, outputs, credits, balance after (standing rule).
-5. Veo 3.1 Lite, Frames mode, start frame = step 3, 9:16, x1 (10 credits). One retake max per slot.
-6. Free upscale to 1080p, download, host, `pipeline.py render` for hook text, labels, CTA cue, cover.
+1. Brain picks a usable TOP `format_id`; hook writer writes the frame-1 line (J1), the 23 s beat sheet (3 shots) and cover moment.
+2. Prompt engineer writes 3 start-frame prompts from the reference post's look (D-014) and the cast bible.
+3. Nano Banana 3, 9:16, 2K, x4 (free) per shot -> pick the best frames; save new faces as Flow Characters.
+4. Approval card to David: prompts, model, outputs, credits (30), balance after (standing rule).
+5. Veo 3.1 Lite, Frames mode, 9:16, x1, three shots (8 + 8 + 8 s, trimmed to 23). One retake max per video.
+6. Free upscale to 1080p, download, host, `pipeline.py render` joins the shots and adds hook text, labels, CTA cue, cover.
 7. `qa_check.py` + Brain gates; queue on exactly one channel; Windsor/Buffer post; metrics feed the evening review.
 
 ## 5. Quality bar (adds to Part 4)
@@ -64,6 +67,6 @@ lane A absorbs the slot. Last 3 days of the Flow cycle (6th-8th): leftover credi
 - Never the same file on two channels; re-cuts follow Part 2.3.
 
 ## 6. What David approves (P-005)
-Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split; Nano Banana 3 becomes
+Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split (23 s videos, D-032); Nano Banana 3 becomes
 the default for all stills, carousels and start frames; Veo 3.1 Lite x1 the default scene-video engine; Higgsfield
 focuses on lipsync, motion transfer and T1; daily approval card covers both budgets.

@@ -65,7 +65,7 @@ types passwords, never buys followers or engagement, never copies other creators
    credited to a product.
 4. Labels: AI label in the caption and set on every platform. Product posts start "#ad" and health product posts
    carry "Talk to your doctor before starting a supplement". Health posts end "General education, not medical advice."
-5. Craft: 7-10 s by default, hook on frame 1, no freeze frames, "Read caption 👇" cue on middle and bottom posts,
+5. Craft: 23 s per video (D-032), hook on frame 1, no freeze frames, "Read caption 👇" cue on middle and bottom posts,
    cover frame planned, style copied from the referenced post (D-014, `page_identity.md`).
 6. Cast: the AI cast never claims to use or take a product ("for the link", never "what I use").
 7. Originality: our own wording, cast and motion (own or stock references only, D-004).

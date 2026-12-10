@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.8, 2026-12-09) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.9, 2026-12-09) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -61,7 +61,9 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
    format the buckets contradict (the style has gone cold) is held. Course-reported sales are not proof (D-027).
 
 ## Part 4. Craft standards (every post)
-1. Length 7-10 s by default; crop longer references to their best 7-10 s. Carousels: 5 slides, 1080x1350.
+1. Length **23 s** for every short-form video (D-032, David Dec 9; ViralHunter cross-check: winners in our buckets run
+   6-44 s, median 19 s, 8 of 12 between 15 and 30 s). Shorter references are extended with more beats of the same
+   format, longer ones cut to their best 23 s. Long form (D-024) is separate. Carousels: 5 slides, 1080x1350.
 2. Packaging first (J1): write the frame-1 hook line and pick the cover frame (`cover_offset_ms`) before generating.
 3. Arc (J2): hook (0-2 s, pattern break + named audience) -> tension -> payoff -> CTA.
 4. Hook on screen from frame 1, dead center in the safe zone (D-023): face inside the center zone, captions at the
@@ -229,7 +231,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (every 6 hours) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s (Dec 9 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `intake_protocol.md` ·
@@ -264,3 +266,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.7 | 2026-12-08 | Weekly ViralHunter refresh: 22 new library entries (B20-B26, M10-M15, C04-C05, A03-A04, T10-T14), new recipes HEALTH R3 (husband at the door) and HEALTH R4 (age ledger) in format_recipes.md, D-026 cross-reference marks (vh_check) on all 70 non-ViralHunter entries (48 confirmed, 22 cold); no rule changed | Sunday format refresh task (Part 3.5, D-026) |
 | 1.7 | 2026-12-09 | Improvement shift changed from hourly to every 6 hours | David, Dec 9 12:13 AM |
 | 1.8 | 2026-12-09 | SRC-006 (Hormozi business rules, faceless pages + Studio only): checklist standard (MAGIC names, "week 2" ending via tested trigger), true-date urgency only, review order More -> Better -> New, Open To Goal, Monday Constraint question, business-reference sources stay principles, focus rule for new additions, higher-commission preference | David, Dec 9 8:04 PM (D-031) |
+| 1.9 | 2026-12-09 | Video length set to 23 s (Part 4.1) after a ViralHunter cross-check of measured winner lengths; BRAIN.md, recipes, bot SOPs and skills ck-brow-stamp-videos, ck-health-shortform-formats updated | David, Dec 9 8:20 PM (D-032) |
