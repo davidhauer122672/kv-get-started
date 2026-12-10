@@ -623,7 +623,8 @@
   "date": "2026-12-10",
   "slot": "14:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1afc2050fca4d995268d03",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_X02_d10_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X02_d10_up.mp4",
@@ -935,7 +936,7 @@
   "date": "2026-12-10",
   "slot": "14:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1afc0e625585b8a1c860e3"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X01_d10_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X01_d10_up.mp4",
@@ -972,7 +973,7 @@
   "date": "2026-12-10",
   "slot": "14:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1afc32244e24c9f77de698 (Windsor daily limit)"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X02_d10_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X02_d10_up.mp4",
