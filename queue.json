@@ -1304,5 +1304,41 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_X03",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "M03",
+  "format_source": {
+   "account": "agelessella.nad",
+   "library_id": "M03",
+   "outlier": "health_msl TOP (USE Dec 10)",
+   "recipe": "mobility list"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 1400,
+  "caption": "Back tight every morning? \ud83e\uddd8\n3 gentle moves on the mat: cat-cow x5, knees to chest x5, then child's pose for 5 slow breaths. Move slowly and skip anything that hurts.\nFollow for one easy move a day after 50\nWhich one do you already do?\nAI-generated video.\n#mobility #over50 #morningroutine #stretching\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "13:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X03_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X03_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
