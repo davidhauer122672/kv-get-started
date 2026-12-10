@@ -699,7 +699,8 @@
   "date": "2026-12-10",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:buffer:6b1aee0cab704ba41572c89f",
+   "first_comment": "ok:ig"
   },
   "remake_type": "G5 next-day 5-slide carousel",
   "images": [
@@ -1362,7 +1363,7 @@
   "date": "2026-12-10",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1aee17ab704ba41572c9ab"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X03_d10_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X03_d10_up.mp4",
