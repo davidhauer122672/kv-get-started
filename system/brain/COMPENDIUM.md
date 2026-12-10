@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.7, 2026-12-08) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.8, 2026-12-09) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -130,7 +130,8 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 | middle | value people save: routine, list, comparison | product only as one habit in the caption | every channel (product mention only on IG/FB) |
 | bottom | conversion: the caption sells | #ad, affiliate via keyword DM or FB comment link | MSL IG, GBL IG daily; CEC FB even dates |
 GBL's daily selling slot rotates BROWS, RADIANT, HAIRLINE and NAILPEN (D-028; a keyword runs only once live).
-Direct #ad posts: max 1 in 5 per page (G4). Sell in the DM, not the feed: the keyword DM sends the free checklist
+Direct #ad posts: max 1 in 5 per page (G4). Urgency only from true dates (e.g. the Christmas window); never invented
+scarcity, countdowns or guarantees (D-031). Sell in the DM, not the feed: the keyword DM sends the free checklist
 first, then the disclosed affiliate line.
 
 ## Part 8. Keywords and DM automation
@@ -143,6 +144,10 @@ first, then the disclosed affiliate line.
 | GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | CEC | UNWIND | calm evening checklist + disclosed magnesium link | live (Meta, Messenger) |
+Checklist standard (D-031, SRC-006): every keyword checklist is named in the MAGIC shape (number + interval + goal + who,
+e.g. "The 7-Night Wind-Down Checklist for Women Over 50") and ends with an easy way to ask for more ("week 2"), sent
+only through a trigger that has passed a DM test; until then the ending is a follow line. Each step leads naturally to
+the product habit without outcome claims. Names per keyword: `../checklists/README.md`.
 Only keywords in `qa_check.py` KEYWORDS_LIVE may be offered. A new keyword needs David's approval and a passed test
 from an account that has never commented on the page. Keyword CTAs add a follow-first line.
 
@@ -185,6 +190,12 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
   1,000 views vs short form; new products over 14 days on DMs per 1,000 views and 2% engagement (D-027, D-028).
 - Retire a topic after 2 fails (30 days); a hook id after 2 fails (7 days); pivot after 10 posts with no riser.
 - Lessons go into `knowledge.md` as PROVEN / REJECTED with evidence and date.
+- Action order in every review (D-031): More (remake what rises, G5) -> Better (fix the weakest craft step) -> New
+  (new formats). Open To Goal: production keeps filling until the day's 27 slots are queued or the credit pace stops it,
+  and reports the gap. The Monday scorecard answers one Constraint question: "What stops us doing the current activity
+  at 10x the volume?" and names one fix.
+- SRC-006 tests: checklist changes judged on keyword DMs per 1,000 views and checklist reply rate over 14 days; callout
+  hooks on skip rate < 25% and 2% engagement over 7 days.
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
   format refresh, Monday scorecard.
 
@@ -196,12 +207,16 @@ measurement, alignment) for EVERY upload, single or group, before anything chang
 numbered 1-10 list in the SRC file and sent to David in the same session; `compendium_check.py` fails without them. PROVEN items inside these rules go to production; anything that
 changes a rule becomes a proposal. Format scouting and sub-niche research follow skill `ck-viral-idea-research`. New skills built from a source live in `.claude/skills/` and are bound by this
 Compendium.
+Business-reference sources (e.g. SRC-006, Hormozi's rules) are principles used inside these rules, never rules on their own;
+their quoted lines are not used on pages until checked against the original. New pages, channels or products follow
+"focus": one at a time, proven before the next (D-031). Revenue prefers higher-commission products when choosing what to
+sell, with no new spend.
 
 ## Part 14. Prohibited, at a glance
 First-person product use by AI cast · medical or permanent claims · prices or doses · unlabeled AI · missing #ad ·
 TikTok/YouTube product posts · copied footage, words or motion · invented personal ages or life stories · unconsented
 touching · buying engagement · cross-posting one post to several channels (from Dec 10) · offering a keyword that
-isn't live · typing passwords · any change to these rules without David.
+isn't live · invented scarcity, countdowns or guarantees · unsolicited cold DMs · typing passwords · any change to these rules without David.
 
 ## Part 15. Decision register (all approved by David)
 D-000 Brain + 50 bots, 10 questions per source · D-001 affiliate first, funnel labels · D-002 NAD+ ENERGY (MSL) and
@@ -213,7 +228,8 @@ daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 
 one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
-answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (every 6 hours) (Dec 8 2026).
+answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (every 6 hours) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
+principles inside current rules (Dec 9 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `intake_protocol.md` ·
@@ -247,3 +263,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.6 | 2026-12-08 | Part 18: bot SOPs (sops.py), learning mode, weekly grading, Improvement Policies and SOP replacement, workflows, hourly improvement shift (D-029, D-030) | David, Dec 8 10:50 PM |
 | 1.7 | 2026-12-08 | Weekly ViralHunter refresh: 22 new library entries (B20-B26, M10-M15, C04-C05, A03-A04, T10-T14), new recipes HEALTH R3 (husband at the door) and HEALTH R4 (age ledger) in format_recipes.md, D-026 cross-reference marks (vh_check) on all 70 non-ViralHunter entries (48 confirmed, 22 cold); no rule changed | Sunday format refresh task (Part 3.5, D-026) |
 | 1.7 | 2026-12-09 | Improvement shift changed from hourly to every 6 hours | David, Dec 9 12:13 AM |
+| 1.8 | 2026-12-09 | SRC-006 (Hormozi business rules, faceless pages + Studio only): checklist standard (MAGIC names, "week 2" ending via tested trigger), true-date urgency only, review order More -> Better -> New, Open To Goal, Monday Constraint question, business-reference sources stay principles, focus rule for new additions, higher-commission preference | David, Dec 9 8:04 PM (D-031) |

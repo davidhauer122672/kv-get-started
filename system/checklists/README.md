@@ -4,6 +4,14 @@ disclosed affiliate line. Files hosted with `pipeline.py host`; URLs go in the D
 - GBL  BROWS -> "7-day soft brow checklist" ... last line: "#ad Want a quick stamp shortcut? Solae brow stamp (affiliate link): <link>"
 - MSL  WINDDOWN -> "7-night wind-down list" ... last line: "#ad Curious about NAD+? (affiliate link): <link> Talk to your doctor before starting a supplement."
 - CEC  UNWIND -> "Calm evening checklist" ... last line: "#ad Magnesium glycinate (affiliate link): <link> Talk to your doctor before starting a supplement."
+MAGIC names (D-031, SRC-006), used on the next rebuild of each checklist image and in the DM opening line:
+- BROWS: "The 7-Day Soft-Brow Checklist for Women Over 50"
+- RADIANT: "The 7-Day Glow Checklist for Skin Over 50"
+- HAIRLINE: "The 7-Day Hairline Checklist for a Fuller-Looking Part" (look only, no growth claims)
+- NAILPEN: "The 7-Day Easy Nails Checklist for Women Over 50"
+- WINDDOWN: "The 7-Night Wind-Down Checklist for Women Over 50"
+- UNWIND: "The 7-Night Calm Evening Checklist"
+Ending: one easy ask for more. Until a "week 2" DM trigger passes a test, the line is "Follow @<page> for week 2 💌".
 Health checklists end "General education, not medical advice." Never claim treats/cures/reverses/prevents.
 
 ## DM automation status (production and posting MUST check this before offering a keyword)
