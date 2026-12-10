@@ -587,5 +587,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "CEC_X02",
+  "page": "CEC",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "S3C-DgNlYH",
+  "format_source": {
+   "account": "coachgreen.pt",
+   "library_id": "S3C-DgNlYH",
+   "outlier": "health_cec TOP (USE Dec 10; D-027 walking/mobility in calm-evening framing)",
+   "recipe": "mobility, one shot, floor mat + counter"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 1500,
+  "caption": "Hips stiff after sitting all evening? \ud83e\udde1\nTwo easy moves while the kettle boils: 10 slow calf raises holding the counter, then 5 small hip circles each way. Gentle, slow, and stop if anything hurts.\nFollow Calm Evening Club for a calm-evening idea every day\nWhere do you feel stiff after a long sit?\nAI-generated video.\n#calmevening #gentlemovement #over60 #mobility\nGeneral education, not medical advice.",
+  "first_comment_fb": "Kettle on, 10 calf raises, 5 hip circles each way \u2615 Try it tonight and tell us how it felt.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "14:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_X02_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X02_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
