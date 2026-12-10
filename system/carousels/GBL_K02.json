@@ -1,0 +1,41 @@
+{
+ "crop_top": 240,
+ "v_align": "center",
+ "center_y": 0.5,
+ "ai_label": "AI-generated",
+ "out_prefix": "v/GBL_K02_winter_brow_swaps",
+ "video": "v/GBL_A02_brow_habit_choices_2_up.mp4",
+ "frame_times": [
+  1.0,
+  2.5,
+  7.5,
+  12.5,
+  13.8
+ ],
+ "theme": "blush",
+ "handle": "@glowandbrowlab",
+ "slides": [
+  {
+   "title": "Brows looking messy by noon?\n4 easy swaps",
+   "small": "Swipe, then tell us which one you need most",
+   "center_y": 0.69
+  },
+  {
+   "title": "1. Brow gel, not wax strips",
+   "body": "A clear brow gel brushes hairs into place in seconds."
+  },
+  {
+   "title": "2. Keep your pencil sharp",
+   "body": "A sharp tip draws light, hair-like strokes that look softer."
+  },
+  {
+   "title": "3. Makeup off before bed",
+   "body": "A gentle remover at night is an easy habit to keep."
+  },
+  {
+   "title": "Your 4-swap checklist",
+   "body": "\u2022 Clear brow gel\n\u2022 Sharp pencil, light strokes\n\u2022 Gentle remover at night\n\u2022 Sunscreen on winter walks",
+   "small": "Send this to your beauty buddy"
+  }
+ ]
+}

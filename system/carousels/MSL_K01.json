@@ -1,0 +1,41 @@
+{
+ "crop_top": 240,
+ "v_align": "center",
+ "center_y": 0.5,
+ "ai_label": "AI-generated",
+ "out_prefix": "v/MSL_K01_bedtime_snack_swaps",
+ "video": "v/MSL_A02_sleep_food_choices_2_up.mp4",
+ "frame_times": [
+  3.0,
+  2.0,
+  12.5,
+  15.6,
+  13.5
+ ],
+ "theme": "night",
+ "handle": "@mindandsleep.lab",
+ "slides": [
+  {
+   "title": "Snacking late every night?\nYour brain at bedtime",
+   "small": "Swipe for 3 easy swaps, then tell us 1, 2 or 3",
+   "center_y": 0.69
+  },
+  {
+   "title": "1. Heavy plate? Go smaller",
+   "body": "Swap a big spicy plate for a small bowl of warm oatmeal."
+  },
+  {
+   "title": "2. Sweet tooth? Go lighter",
+   "body": "Swap a bowl of ice cream for a banana or a few slices of fruit."
+  },
+  {
+   "title": "3. Candy habit? Go crunchy",
+   "body": "Swap sour gummies for a small handful of pumpkin seeds."
+  },
+  {
+   "title": "Bedtime snack checklist",
+   "body": "\u2022 Small portion\n\u2022 Light, not heavy\n\u2022 Finish a little earlier\n\u2022 Water nearby",
+   "small": "Send this to your midnight-snack buddy"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "crop_top": 240,
+ "v_align": "center",
+ "center_y": 0.5,
+ "ai_label": "AI-generated",
+ "out_prefix": "v/MSL_K02_winddown_habits",
+ "video": "/tmp/claude-0/-home-claude-kv-get-started/4f51cbb7-e2a7-54ae-9a84-665b6f4dc9e2/scratchpad/render/k02_src.mp4",
+ "frame_times": [
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  2.5
+ ],
+ "theme": "night",
+ "handle": "@mindandsleep.lab",
+ "slides": [
+  {
+   "title": "Low energy by evening?\nWired at bedtime?",
+   "small": "Swipe: 3 wind-down habits + our 7-night list"
+  },
+  {
+   "title": "1. Lights low after dinner",
+   "body": "Switch to a lamp or two once the dishes are done."
+  },
+  {
+   "title": "2. Phone charges outside the bedroom",
+   "body": "Plug it in across the room or in the kitchen."
+  },
+  {
+   "title": "3. Last coffee before noon",
+   "body": "Move the afternoon cup to a caffeine-free tea or water."
+  },
+  {
+   "title": "Want all 7 nights?",
+   "body": "Comment WINDDOWN and we'll DM you our free 7-night wind-down list.",
+   "small": "#ad: the DM also includes our NAD+ pick (affiliate link)"
+  }
+ ]
+}
