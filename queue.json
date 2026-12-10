@@ -1035,5 +1035,47 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_K01",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_A02 (spicy wings vs oatmeal)",
+   "library_id": "A01",
+   "outlier": "1,935 IG views, 14.3 s avg watch (71%), skip 25% at ~24 h (~10x MSL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_A02",
+  "caption": "Snacking late every night? \ud83c\udf19\nSwipe for 3 easy bedtime snack swaps from our brain duel: smaller plate, lighter sweet, crunchy instead of candy.\nSave it for tonight's kitchen raid.\nNew here? Follow for a bedtime A vs B every night\nWhich swap are you trying first: 1, 2 or 3?\nAI-generated images.\n#bedtimesnack #sleeptips #over50 #healthyhabits\nGeneral education, not medical advice.",
+  "first_comment": "1, 2 or 3? \ud83d\udc47 Tell us which swap you're trying tonight. #bedtimesnack #sleeptips",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "12:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "remake_type": "G5 next-day 5-slide carousel",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K01_bedtime_snack_swaps_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K01_bedtime_snack_swaps_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K01_bedtime_snack_swaps_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K01_bedtime_snack_swaps_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K01_bedtime_snack_swaps_5.jpg"
+  ],
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
