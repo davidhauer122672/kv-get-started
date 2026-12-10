@@ -55,7 +55,7 @@ credits become extra lane B videos.
 1. Brain picks a usable TOP `format_id`; hook writer writes the frame-1 line (J1), the 23 s beat sheet (3 shots) and cover moment.
 2. Prompt engineer writes 3 start-frame prompts from the reference post's look (D-014) and the cast bible.
 3. Nano Banana 3, 9:16, 2K, x4 (free) per shot -> pick the best frames; save new faces as Flow Characters.
-4. Approval card to David: prompts, model, outputs, credits (30), balance after (standing rule).
+4. Brain approves inside the lane and credit pace (D-034); the prompts, model, outputs, credits (30) and balance after go in the ledger.
 5. Veo 3.1 Lite, Frames mode, 9:16, x1, three shots (8 + 8 + 8 s, trimmed to 23). One retake max per video.
 6. Free upscale to 1080p, download, host, `pipeline.py render` joins the shots and adds hook text, labels, CTA cue, cover.
 7. `qa_check.py` + Brain gates; queue on exactly one channel; Windsor/Buffer post; metrics feed the evening review.
@@ -69,4 +69,4 @@ credits become extra lane B videos.
 ## 6. What David approved (D-033)
 Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split (23 s videos, D-032); Nano Banana 3 becomes
 the default for all stills, carousels and start frames; Veo 3.1 Lite x1 the default scene-video engine; Higgsfield
-focuses on lipsync, motion transfer and T1; daily approval card covers both budgets.
+focuses on lipsync, motion transfer and T1; Brain approves generations within both budgets (D-034, no approval card).

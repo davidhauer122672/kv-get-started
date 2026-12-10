@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.10, 2026-12-09) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.11, 2026-12-09) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -170,8 +170,9 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
   (account davidhauer122672, ~2,500 credits per cycle: 1,000 monthly, resets the 9th at 7:01 AM, + 50 daily unlocked
   by the day's first generation; about 80/day). Which tool makes which part of each post, the daily lanes and the
   per-video steps: `production_model.md`. Flow defaults: 9:16, Veo 3.1 Lite, x1 for video; Nano Banana 3 images are
-  free. Every Flow or Higgsfield generation goes on the daily approval card (prompt, model, outputs, credits, balance
-  after) before it is submitted. No paid spend of any amount
+  free. The Brain approves every Flow and Higgsfield generation inside these lanes and the daily credit pace;
+  no approval card from David (D-034). Each generation is logged in the `daily_plan.md` ledger (prompt, model, outputs,
+  credits, balance after). Beyond-budget spend or new paid spend still needs David. No paid spend of any amount
   without David's approval (rulebook stages and kill rules apply).
 - Cost reference (SRC-003): Genjutsu motion transfer is about 30 credits per 8 s clip at 480p, so most of the 27
   daily posts must come from cheaper paths. Long form (if D-024 is approved) is budgeted inside the same 3,000.
@@ -236,7 +237,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (every 6 hours) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow (Dec 9 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -273,3 +274,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.8 | 2026-12-09 | SRC-006 (Hormozi business rules, faceless pages + Studio only): checklist standard (MAGIC names, "week 2" ending via tested trigger), true-date urgency only, review order More -> Better -> New, Open To Goal, Monday Constraint question, business-reference sources stay principles, focus rule for new additions, higher-commission preference | David, Dec 9 8:04 PM (D-031) |
 | 1.9 | 2026-12-09 | Video length set to 23 s (Part 4.1) after a ViralHunter cross-check of measured winner lengths; BRAIN.md, recipes, bot SOPs and skills ck-brow-stamp-videos, ck-health-shortform-formats updated | David, Dec 9 8:20 PM (D-032) |
 | 1.10 | 2026-12-09 | Part 10: Google Flow added as the second production budget; Production Model v1 (`production_model.md`) adopted | David, Dec 9 8:23 PM (D-033) |
+| 1.11 | 2026-12-09 | Part 10: approval card dropped; the Brain approves generations and postings within the D-033 budgets and logs each in the ledger | David, Dec 9 8:25 PM (D-034) |
