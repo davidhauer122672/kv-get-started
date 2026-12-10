@@ -1230,5 +1230,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_X01",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "M12",
+  "format_source": {
+   "account": "ageless_with_ava",
+   "library_id": "M12",
+   "outlier": "health_msl TOP (formats_check Dec 10: USE)",
+   "recipe": "husband arrives at the door, wife reacts"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 6200,
+  "caption": "Husband home exhausted again? \ud83d\ude2e\u200d\ud83d\udca8\nSome evenings the best plan is a warm kitchen, a sit-down and nothing else on the list.\nComment 1 if this is your house every weeknight.\nNew here? Follow Mind & Sleep Lab for calmer evenings after 50\nWhat's the first thing he does when he walks in?\nAI-generated video.\n#over50 #marriedlife #eveningroutine #relatable\nGeneral education, not medical advice.",
+  "first_comment": "Comment 1 if this is your house \ud83d\ude02 Then tell us: who's more tired at 6 PM, you or him? #over50 #eveningroutine",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "07:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X01_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X01_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
