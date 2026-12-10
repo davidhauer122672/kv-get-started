@@ -1449,5 +1449,41 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_X07",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A03",
+  "format_source": {
+   "account": "diet.xperts",
+   "library_id": "A03",
+   "outlier": "animated_comparison TOP (USE Dec 10)",
+   "recipe": "animated two-character organ comparison"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 2500,
+  "caption": "Raiding the fridge at midnight? \ud83c\udf54\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nIf you're hungry late, a small bowl of yogurt is a lighter pick than a giant burger.\nSubscribe for a new midnight snack duel \ud83c\udf19\nWhat's in your fridge right now?\nAI-generated video.\n#shorts #midnightsnack #bedtime #snackswaps\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "21:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X07_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X07_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
