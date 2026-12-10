@@ -1193,5 +1193,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_R04",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_A02 (spicy wings vs oatmeal)",
+   "library_id": "A01",
+   "outlier": "1,935 IG views, 14.3 s avg watch (71%), skip 25% at ~24 h (~10x MSL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_A02",
+  "cover_offset_ms": 1500,
+  "caption": "Heavy snack right before bed? \ud83c\udf57\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nA big spicy plate late at night can feel heavy at bedtime; a small bowl of warm oatmeal is an easy swap.\nSubscribe for a new bedtime A vs B \ud83d\ude34\nWhich one did you have last night?\nAI-generated video.\n#shorts #bedtime #sleeptips #snackswaps\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "10:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "remake_type": "new cut: wings pair then ice cream pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R04_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R04_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
