@@ -818,7 +818,7 @@
   "date": "2026-12-10",
   "slot": "11:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1ad1f5800fdb40647e5e7d"
   },
   "remake_type": "new cut: sunscreen pair then makeup pair, new hook",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R06_d10_up.mp4",
@@ -1321,7 +1321,8 @@
   "date": "2026-12-10",
   "slot": "11:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1ad1e9c5714f8d6e1a6877",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X02_d10_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X02_d10_up.mp4",
