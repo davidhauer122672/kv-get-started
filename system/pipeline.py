@@ -30,7 +30,7 @@ BRANCH = 'media'
 QUEUE = os.environ.get('POST_QUEUE', os.path.join(REPO, 'queue.json'))  # lives in the media branch so cloud runs can read it
 RAW = f'https://raw.githubusercontent.com/{OWNER_REPO}/{BRANCH}/v/'
 CDN = f'https://cdn.jsdelivr.net/gh/{OWNER_REPO}@{BRANCH}/v/'
-RENDERERS = {'compare23': 'compare23.py', 'product18': 'product18.py', 'render23': 'render23.py', 'animated': 'animated_compare.py', 'broll': 'broll_text.py', 't1': 'transplant_t1.py', 'c1': 'comparison_c1.py'}
+RENDERERS = {'compare23': 'compare23.py', 'product18': 'product18.py', 'render23': 'render23.py', 'animated': 'animated_compare.py', 'broll': 'broll_text.py', 't1': 'transplant_t1.py', 'c1': 'comparison_c1.py', 'flow23': 'flow23.py'}
 
 def sh(cmd, **kw):
     r = subprocess.run(cmd, capture_output=True, text=True, **kw)
