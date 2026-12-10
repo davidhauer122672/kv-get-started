@@ -8,6 +8,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 ## Run log and candidate lessons
+- 2026-12-09 (production 19:41, Dec 10 items): Hosted 22 videos + 15 carousel images on media/v (raw URLs 200), queued 25 items via pipeline queue add.
 
 ## Retired versions
 (none)

@@ -27,6 +27,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-08 | n/a | n/a | n/a | n/a | Brain v1 installed; ledger starts Dec 9 |
 | 2026-12-08 | 6 posted (MSL 3, GBL 2, CEC 1) vs 24 in the mix | not reported by the production run | not reported | unknown | Higgsfield balance 2,722.25 credits (ultra) read 02:15 UTC Dec 9 = baseline; production run must log credits per render from Dec 9 |
 | 2026-12-09 | 27-slot grid planned; 5 items queued (15 channel posts, pre-D-017 routing): 10 approved, 5 held | 0 since baseline (balance 2,722.25 at 07:43 ET = baseline) | 277.75 below a full 3,000 month (Dec 1-8 spend before baseline not itemised) | under pace (0 vs ~100/day); Dec 10-31 has room for ~123/day | production run must log credits per render (P-003) |
+| 2026-12-10 (made Dec 9 19:41) | 27 of 27 queued (25 made tonight + GBL_R03, GBL_K01) | 121.25 (15 stills x 0.75 + 13 clips x 8 + 1 clip x 6; 10 items at 0) | 399 of 3,000 (balance 2,601) | over the 100 pace by 21; Dec 10-31 leaves ~118/day | first day at full D-017 volume |
 
 ## Morning plan 2026-12-09 (ck-str-plan-mgr + ck-str-calendar; Brain-checked)
 Date is odd: CEC 18:20 is middle. GBL selling keyword today: RADIANT (BROWS ran Dec 8; HAIRLINE and NAILPEN are not in
@@ -130,3 +131,17 @@ Posting note: Buffer refused the Facebook first comment on GBL_R02 (12:24 ET) af
 succeeded (MSL_T01, GBL_T01, MSL_A02, GBL_A02, CEC_E01). Tonight's FB legs (GBL_R01, MSL_R01, CEC_T01) and GBL_K01
 carry no disclosure or link in first_comment_fb, so a refusal loses only engagement, not compliance. Keep every FB
 disclosure and link in the caption (D-022), never only in the first comment.
+
+## Production 2026-12-09 19:41 ET for Dec 10 (ck-ana-* -> ck-pro-asset-lib -> Brain)
+24 h review: GBL_A02 RISING (36.6k IG views, 75% watch, skip 19%) and MSL_A02 RISING (1,935 IG, ~10x MSL median, 71%
+watch). GBL_T01 and MSL_T01 FAIL (43% / 41% watch, skip 32-34%): T01 is the 2nd transplant fail, topic retired 30 days.
+Every post is under the 2% engagement target (best 0.61%).
+G5 queued: GBL_A02 -> GBL_R04 (FB 08:20), GBL_R05 (TT 10:20), GBL_R06 (YT 11:20) + carousel GBL_K02 (IG 13:20);
+MSL_A02 -> MSL_R02 (FB 07:20), MSL_R03 (TT 09:20), MSL_R04 (YT 10:20) + carousel MSL_K01 (IG 12:20); GBL_A01 -> GBL_R07
+(TT 19:20), GBL_R08 (YT 21:20). All new 2-pair cuts with new hooks at 0 credits (system/beats_render.py).
+New posts (1 still + 1 clip each): MSL_X01 M12, MSL_X02 M14, MSL_X03 M03, MSL_X04 M15, MSL_X05 S3-DezQMY, MSL_X06 T11
+(transplant), MSL_X07 A03, GBL_X01 B10, GBL_X02 A04, GBL_X03 S3-DgGYaX (bottom, BROWS), GBL_X04 T10 (transplant), CEC_X01
+C04, CEC_X02 S3C-DgNlYH, CEC_X03 C05 (bottom, magnesium link in caption, D-022). MSL_K02 N508 carousel (bottom, WINDDOWN).
+Mix 15 top / 9 middle / 3 bottom; 3 per channel; 2 h spacing; qa_check 25/25 PASS.
+Not made: long form (D-024 MSL FB Thu 11:20; short M14 post in its place, carry to Fri/Sat); CEC transplant arm; morning
+grid cards B21-B25/B20 store-surprise stamps and M10 (needs adult children not in the cast roster).

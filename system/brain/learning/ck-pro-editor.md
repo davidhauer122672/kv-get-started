@@ -9,6 +9,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Run log and candidate lessons
 - 2026-12-09 (improvement shift 12 ET): GBL_R03 (Dec 10 08:20 IG): burned-in top-edge hook blurred out and a new 2-line hook drawn in the safe zone above the faces ('Sparse brows after 50?' / 'Tweezers vs a spoolie'), on-screen emoji removed; built the reusable tool system/hook_reoverlay.py (output verified byte-identical to the hand render on 3 frames). Result: 0 credits, 3 frames checked (0 s, 3.5 s, 6.3 s): hook clear of the top UI band, faces and labels untouched, cover frame 5.7 s shows the new hook. Candidate lesson: pre-D-023 renders on a soft-bokeh background can be fixed free by blur-band + re-overlay instead of a re-generation (evidence: GBL_R03; needs >= 3 items before promotion).
+- 2026-12-09 (production 19:41, Dec 10 items): Re-cuts blur the old top title and bottom Follow/handle row (edges, D-023) and redraw pair labels lower in the safe zone.
 
 ## Retired versions
 (none)
