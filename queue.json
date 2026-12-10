@@ -778,5 +778,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_R06",
+  "page": "GBL",
+  "channel": "youtube",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "36.6k IG views, 15 s avg watch (75%), skip 19% at ~24 h (~30x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "cover_offset_ms": 1500,
+  "caption": "Skipping sunscreen in winter? \u2600\ufe0f\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nWinter sun still counts: sunscreen on your walk is an easy habit, and makeup off before bed is the other one.\nSubscribe for more Brow & Glow Habit Choices\nDo you wear SPF in December?\nAI-generated video.\n#shorts #beautyover50 #sunscreen #skincarehabits",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "11:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "remake_type": "new cut: sunscreen pair then makeup pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R06_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R06_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
