@@ -624,5 +624,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "CEC_X03",
+  "page": "CEC",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "bottom",
+  "format": "video",
+  "format_id": "C05",
+  "format_source": {
+   "account": "cellular.wellness.elena",
+   "library_id": "C05",
+   "outlier": "health_cec TOP (USE Dec 10)",
+   "recipe": "6-second extreme close-up + curiosity object"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 1800,
+  "caption": "#ad Can't switch off at night? \ud83c\udf19\nA slow, caffeine-free cup in a quiet chair by the window is where a calm evening starts.\nMany of you ask about magnesium: a mineral used in hundreds of body processes, including muscle and nerve function; many adults don't get enough from food; research on magnesium and sleep is limited and mixed. Ask a doctor first if you're on medication or have kidney problems.\nLink's in the caption \ud83d\udc47 Our magnesium pick (affiliate link, #ad): https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas\nTalk to your doctor before starting a supplement.\nWhat helps you slow down in the evening?\nFollow Calm Evening Club for a calm-evening idea every day\nAI-generated video.\n#calmevening #eveningroutine #slowliving #over60\nGeneral education, not medical advice.",
+  "first_comment_fb": "What's in your evening cup tonight? \u2615 Tell us below.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "18:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_X03_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X03_d10_up.mp4",
+  "credits": 6.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 6.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
