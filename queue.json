@@ -1267,5 +1267,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_X02",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "M14",
+  "format_source": {
+   "account": "wellness.deborah.hayes",
+   "library_id": "M14",
+   "outlier": "health_msl TOP (USE Dec 10)",
+   "recipe": "numbered 'rules we never break'"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 1200,
+  "caption": "Evenings wired, mornings foggy? \ud83c\udf19\nOur 3 evening rules: big lights off after dinner, last coffee before noon, and the phone sleeps in the kitchen.\nSmall, boring habits, and they're the ones that stick.\nFollow Mind & Sleep Lab for one simple evening habit a day\nWhich rule would be hardest in your house?\nAI-generated video.\n#eveningroutine #sleephabits #over50 #healthyaging\nGeneral education, not medical advice.",
+  "first_comment_fb": "Rule 3 is the hard one for most people \ud83d\ude05 Tonight, try charging the phone in the kitchen and tell us tomorrow how it went.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "11:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X02_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X02_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
