@@ -1413,5 +1413,41 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_X06",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "T11",
+  "format_source": {
+   "account": "sloane.digital.ai",
+   "library_id": "T11",
+   "outlier": "transplant TOP (expiring Dec 11, USE Dec 10)",
+   "recipe": "age-ledger text block, kitchen coffee"
+  },
+  "test_arm": "transplant",
+  "remake_of": null,
+  "cover_offset_ms": 5200,
+  "caption": "My age depends on the day \u2615\nKnees on the stairs: 80. Music taste: 25. Bedtime: 9 PM, so basically 90.\nWhat's your number today? Tell us in the comments \ud83d\udc47\nFollow for more life-after-50 truths\nAI-generated video.\n#over50 #agingjokes #relatable #lifeafter50\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "20:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X06_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X06_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
