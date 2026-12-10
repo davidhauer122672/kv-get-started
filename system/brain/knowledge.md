@@ -30,3 +30,25 @@
 - 2026-12-08 (evening review, early read ~9 h) · T01 "old way vs 2026" transplant underperforms on our pages:
   MSL_T01 183 IG views / 37% watch / skip 40%; GBL_T01 344 IG views / 36% watch / skip 38%; TT 18%. Both below the
   50% watch line. PROMISING-at-best until the 24 h check; T02/T03 transplants (Dec 9) are the second test.
+
+## Evening review 2026-12-09 (21:13 ET; Windsor IG fresh pull 02:13 UTC Dec 10, Facebook via Windsor, TT/YT via Buffer)
+PROVEN
+- 2026-12-09 · A01 riser re-cuts keep the riser's watch time on Instagram: GBL_R02 1,659 IG views / 94% watch (9.2 of
+  9.8 s) at ~9 h; GBL_R01 1,751 IG views / 84% watch at ~2 h; MSL_R01 153 IG / 72% at ~2 h. 3 of 3 re-cuts above the
+  50% watch line, every non-A01 format today sits at 30% (MSL_T02). Evidence ids: GBL_R01, GBL_R02, MSL_R01.
+- 2026-12-09 · A01 reach comes from watch time, not likes, now on 6 posts: like rate GBL_A01 0.29%, GBL_A02 0.50%
+  (187 / 37,720), MSL_A02 0.21%, GBL_R02 0.60%, GBL_R01 0.23%, MSL_R01 0.65% (1/153). All under the 0.8% fail line
+  and the 1.8% riser line; comments stay at 1 per post (our own first comment). "Better" step for A01: engagement.
+- 2026-12-09 · GBL_A02 confirmed RISING at 26 h: 37,720 IG views (reach 25,124), 75% watch, skip 19.3%, 11 shares,
+  6 saves; ~23x GBL IG median (~1,650). MSL_A02 RISING at 26 h: 1,936 IG (~16x MSL IG median ~124), 71% watch, skip
+  25.2%. Both already have G5 sets queued for Dec 10 (R02-R06, K01-K02).
+- 2026-12-09 · Buffer cannot post first comments on Facebook reels any more: 4 of 4 refused today (GBL_R02, GBL_R01,
+  MSL_R01, CEC_T01) after 5 successes Dec 8. Facebook disclosures and links must live in the caption (D-022 already).
+REJECTED
+- 2026-12-09 · Third transplant flop (T-family "back then vs 2026"): MSL_T02 IG 13 views at ~9 h, 30% watch (4.2 of
+  14 s), skip 67%; with MSL_T01 (37% watch, skip 34%) and GBL_T01 (43%, skip 32%) the old-vs-2026 transplant arm is
+  0 for 3 on our pages. T01 topic already retired 30 days; T02 is on track to its 24 h FAIL (read Dec 10 ~12:25 ET).
+- 2026-12-09 · 2-pair 8-10 s re-cuts lose the hook: IG skip GBL_R02 32.4%, GBL_R01 30.7%, MSL_R01 39.8% vs 18.6-25.2%
+  on the 20 s originals. Early (2 of 3 under 24 h); recheck at 24 h. Note D-032 (23 s) now replaces 7-10 s cuts.
+- 2026-12-09 · TikTok/YouTube re-posts of the same files: 0-3 views per post today (GBL_R02 TT 0, YT 3; R01/MSL_R01
+  0 at 2 h). Facebook reels: 53-229 impressions, 0 reactions. Instagram is where A01 grows.

@@ -12,5 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (improvement shift 18 ET): label scan of all 16 queue items (posted and pending): AI label in every caption and caption_tiktok, education line on every health caption, no #ad or link on TikTok captions, no FB first comment with an unlabeled link. Result: 0 disclosure misses. Open for the evening review: CEC_T01 (today 19:20 FB bottom) uses 'Comment UNWIND' while D-022 says FB bottom posts use 'Link's in the caption' instead of a comment keyword (Part 8 still lists UNWIND live on Messenger); left as the Brain approved it this morning. Candidate lesson: none.
 - 2026-12-09 (production 19:41, Dec 10 items): AI-generated in all 25 captions and on screen ('AI-generated demo' on GBL_X03); #ad first on the 3 bottom posts; doctor line on MSL_K02 and CEC_X03; no #ad, affiliate or keyword on TT/YT items.
 
+- PROPOSAL (2026-12-09 evening review): derive affiliate=true from KEYWORDS_LIVE in qa_check touches a gate -> governance P-007 for David.
+
 ## Retired versions
 (none)

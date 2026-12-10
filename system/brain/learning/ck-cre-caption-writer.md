@@ -2,7 +2,8 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-09) When a fact is pulled from one item, grep the whole queue (captions, caption_tiktok, first comments, carousel configs) for the same idea the same run (GBL_R01, GBL_K01, GBL_R02).
+- (2026-12-09) Remake captions open with a new pain-point line, never the source winner's hook echo; batch remakes share no sentence (GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03, GBL_R01/R02/R03 shared lines).
 
 ## Improvement Policies
 (none)
@@ -12,6 +13,9 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (improvement shift 12 ET): MSL_R01 caption rewritten habit-only (kiwi study clause and 'feeling wired' effect line out), follow line rewritten, emoji 5 -> 3 (Part 9); GBL_R03 fact line replaced by a habit + instant-look line. Result: qa_check PASS on both, 0 D-021 collisions. Candidate lesson: none new (supports the 06 ET lesson on fresh remake openings).
 - 2026-12-09 (improvement shift 18 ET): GBL_R01 (today 19:20, 4 channels) caption: 'while plucking too often can leave them looking sparse over time' replaced by 'save the tweezers for the odd stray hair' (habit-only, same P-004 hold as GBL_R03). Result: qa_check PASS, 0 D-021 collisions, pushed before the 19:22 runner. Candidate lesson: when a fact is pulled from one item, grep the whole queue (captions, first comments and carousel configs) for the same idea the same day (evidence: the 12 ET audit fixed GBL_R03 but missed GBL_R01 caption and GBL_K01 slide 2).
 - 2026-12-09 (production 19:41, Dec 10 items): Caption shape (hook echo, tip, CTA, follow line, labels, 3-5 hashtags) on all 25; habit-only facts; bottom posts: #ad first, Part 6.2 facts word for word, doctor line, D-022 link on CEC.
+
+- PROMOTED (2026-12-09 evening review): see Active lessons.
+- INCIDENT (minor, 2026-12-09): same GBL_R02 clause shipped (see ck-int-fact-checker).
 
 ## Retired versions
 (none)

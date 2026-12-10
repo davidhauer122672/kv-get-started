@@ -27,6 +27,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-08 | n/a | n/a | n/a | n/a | Brain v1 installed; ledger starts Dec 9 |
 | 2026-12-08 | 6 posted (MSL 3, GBL 2, CEC 1) vs 24 in the mix | not reported by the production run | not reported | unknown | Higgsfield balance 2,722.25 credits (ultra) read 02:15 UTC Dec 9 = baseline; production run must log credits per render from Dec 9 |
 | 2026-12-09 | 27-slot grid planned; 5 items queued (15 channel posts, pre-D-017 routing): 10 approved, 5 held | 0 since baseline (balance 2,722.25 at 07:43 ET = baseline) | 277.75 below a full 3,000 month (Dec 1-8 spend before baseline not itemised) | under pace (0 vs ~100/day); Dec 10-31 has room for ~123/day | production run must log credits per render (P-003) |
+| 2026-12-09 CLOSED (evening review 21:13) | 27-slot grid; 14 channel posts went out (5 different posts, pre-D-017 cross-posts): MSL IG 2, FB 1, TT 1, YT 1; GBL IG 2, FB 2, TT 2, YT 2; CEC FB 1 | 121.25 (all in the 19:41 production for Dec 10); 0 Flow credits used | 399 of 3,000 Higgsfield (balance 2,601 read 02:13 UTC Dec 10); Flow not yet used this cycle | day over the 100 pace by 21; month under pace (399 vs ~871 for Dec 1-9) | 13 of 27 slots unfilled today; Dec 10 queue 27/27 |
 | 2026-12-10 (made Dec 9 19:41) | 27 of 27 queued (25 made tonight + GBL_R03, GBL_K01) | 121.25 (15 stills x 0.75 + 13 clips x 8 + 1 clip x 6; 10 items at 0) | 399 of 3,000 (balance 2,601) | over the 100 pace by 21; Dec 10-31 leaves ~118/day | first day at full D-017 volume |
 
 ## Morning plan 2026-12-09 (ck-str-plan-mgr + ck-str-calendar; Brain-checked)
@@ -145,3 +146,34 @@ C04, CEC_X02 S3C-DgNlYH, CEC_X03 C05 (bottom, magnesium link in caption, D-022).
 Mix 15 top / 9 middle / 3 bottom; 3 per channel; 2 h spacing; qa_check 25/25 PASS.
 Not made: long form (D-024 MSL FB Thu 11:20; short M14 post in its place, carry to Fri/Sat); CEC transplant arm; morning
 grid cards B21-B25/B20 store-surprise stamps and M10 (needs adult children not in the cast roster).
+
+## Evening review 2026-12-09 (21:13 ET; ck-ana-lead + ck-ana-analyst, Brain-checked)
+Scores (IG fresh from Windsor 02:13 UTC; FB Windsor; TT/YT Buffer):
+| post | funnel | format_id | channel results | read |
+|---|---|---|---|---|
+| GBL_R02 (12:20) | top | A01 re-cut | IG 1,659v 94% watch skip 32% 10L 1c; FB 229 impr 0L; TT 0; YT 3 | solid IG, under riser line (~1x median), skip > 25% |
+| GBL_R01 (19:20) | top | A01 re-cut | IG 1,751v in ~2 h, 84% watch, skip 31%, 4L; FB 53 impr; TT/YT 0 | best pace of the day; 24 h check Dec 10 ~19:25 ET (riser needs ~6.6k IG) |
+| MSL_R01 (19:20) | top | A01 re-cut | IG 153v in ~2 h, 72% watch, skip 40%; FB 145 impr; TT/YT 0 | already above MSL IG median (~124); skip high |
+| MSL_T02 (12:20) | bottom | T02 | IG 13v at ~9 h, 30% watch, skip 67%, 0 keyword DMs | worst; heading to FAIL (3rd transplant flop) |
+| CEC_T01 (19:20) | bottom | T03 | FB 0 impr at last read (CEC page not in Windsor) | no data; recheck 24 h |
+By stage: top 12 channel posts = 3,999 views+impressions, 15 likes; bottom 2 = 13 views, 0 DMs; middle 0 posted.
+By channel: Instagram carries 99% of views; FB 427 impressions over 3 posts; TT/YT 3 views over 6 posts.
+24 h check (Dec 8 evening posts at ~26 h): GBL_A02 RISING (37,720 IG, 75% watch, skip 19%; like rate 0.50% is under
+the 0.8% line, so it is a views riser with an engagement gap); MSL_A02 RISING (1,936 IG, 71% watch, skip 25.2%);
+CEC_E01 FAIL (26 FB impressions). 72 h review: no post is 72 h old yet (Dec 7 posts reach 72 h on Dec 10 ~09-15 ET).
+Volume rule: Dec 9 ran before D-017 (binds Dec 10), so 5 posts went to 14 channels as cross-posts; 13 of 27 slots
+empty. Dec 10 queue checked: 27 items, each one channel, 3 per channel, 2 h spacing.
+Remakes (G5) confirmed in the Dec 10 queue: GBL_A02 -> GBL_R04/R05/R06 + GBL_K02; MSL_A02 -> MSL_R02/R03/R04 + MSL_K01;
+GBL_A01 -> GBL_R03, GBL_K01, GBL_R07, GBL_R08. Nothing missing.
+**Length gap (D-032):** all 25 Dec 10 videos are 6-10 s; they were made at 19:41, before David approved 23 s at 20:20.
+Brain ruling (same as the pre-D-023 renders): Dec 10 items stand as made; every item produced from the Dec 10 19:41 run
+on is 23 s. Flagged to David; he can order the Dec 10 items held instead.
+Remake briefs for the Dec 10 19:41 production (Dec 11 slots, More -> Better -> New):
+- GBL_RM_A02c/d (remake_of GBL_A02, A01, top, IG 07:20-class slot + FB): 23 s = 4 pairs x ~5 s + 3 s closing question
+  card ("Team 1 or Team 2?" as on-screen text, D-020 comment reason). Same set, colours, pacing as GBL_A02; new brow
+  habit pairs, habit-only and look-only wording (P-004 open). Fix the like-rate gap: the question card, not more text.
+- MSL_RM_A02c/d (remake_of MSL_A02, A01, top, IG + FB): 23 s, 4 bedtime food/habit pairs written as lighter/heavier
+  habits only (no outcome facts), closing question card. Cover = both brains side by side.
+- GBL_R01 / MSL_R01: if either is RISING at its 24 h read (Dec 10 ~19:25 ET), add 3 remakes at 23 s + a Dec 12 carousel.
+- J5 transplant arm continues (Compendium 4.6) but not with the "back then vs 2026" hooks T01-T03 (0 for 3); use other
+  usable transplant formats (T10, T11 already queued Dec 10). Stopping the arm early would be a rule change for David.

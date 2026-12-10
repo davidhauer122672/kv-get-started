@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-09) A fact audit covers every queued item due before the next check, not only the items named in the hold (GBL_R02 posted 12:24 ET with the held plucking-thins clause after the 12 ET audit scanned R03/MSL_R01 only).
 
 ## Improvement Policies
 (none)
@@ -11,6 +11,9 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (improvement shift 00 ET): checked MSL_R01 (Dec 9 19:20) kiwi line against Lin et al. 2011, Asia Pac J Clin Nutr 20(2):169-74, PMID 21669584 (24 adults 20-55 with sleep problems, 2 kiwifruit 1 h before bed for 4 weeks, uncontrolled, sleep onset latency down about 35%). Result: caption wording 'one small study linked kiwi before bed to falling asleep a little faster' is supported and suitably hedged; 0 changes. Open question for the evening review: Compendium 6.2 lists product statements only; confirm whether non-product food facts like this need David's approval under Part 3.4. Candidate lesson: none.
 - 2026-12-09 (improvement shift 12 ET): audited both remaining Dec 9-10 non-product facts in the queue: MSL_R01 kiwi sleep-study clause (Lin et al. 2011, small, 24 adults) and GBL_R03 'frequent plucking makes brows look thinner over the years' (long-term outcome claim). Both are outside Compendium 6.2 and wait on P-004, so both were replaced with habit-only wording. Result: 0 unapproved facts left in queued captions (7 items scanned). Candidate lesson: none.
 - 2026-12-09 (improvement shift 18 ET): pre-screened the 26 hook ideas on tonight's Dec 10 grid for gate 3: 2 carry non-approved outcome premises (13:20 GBL IG A04 'foods for skin'; 14:20 GBL YT A03 'which thins brows'), 1 needs care (10:20 MSL YT A03 gut reactions), MSL habit/move slots need outcome-free wording; habit-only rewrites written into daily_plan.md. Also found first_comment.md's NAD+ template ('after 50 the body makes less NAD+') drifts from the Part 6.2 wording ('levels tend to decline with age'); flagged, not edited (detail file). Result: 2 likely gate-3 holds headed off before production; 2 missed claims in queued items fixed (GBL_R01, GBL_K01). Candidate lesson: none new (see caption-writer's queue-wide grep lesson).
+
+- PROMOTED (2026-12-09 evening review): see Active lessons.
+- INCIDENT (minor, 2026-12-09): GBL_R02 posted 12:24 ET on IG/FB/TT/YT with 'tweezers used too often can leave them looking thinner over time', the clause held under P-004 and removed from GBL_R03 at 12 ET. Not a banned claim (look-only, no product); not serious. Fix: lesson above.
 
 ## Retired versions
 (none)
