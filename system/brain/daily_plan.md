@@ -30,6 +30,24 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-09 CLOSED (evening review 21:13) | 27-slot grid; 14 channel posts went out (5 different posts, pre-D-017 cross-posts): MSL IG 2, FB 1, TT 1, YT 1; GBL IG 2, FB 2, TT 2, YT 2; CEC FB 1 | 121.25 (all in the 19:41 production for Dec 10); 0 Flow credits used | 399 of 3,000 Higgsfield (balance 2,601 read 02:13 UTC Dec 10); Flow not yet used this cycle | day over the 100 pace by 21; month under pace (399 vs ~871 for Dec 1-9) | 13 of 27 slots unfilled today; Dec 10 queue 27/27 |
 | 2026-12-10 (made Dec 9 19:41) | 27 of 27 queued (25 made tonight + GBL_R03, GBL_K01) | 121.25 (15 stills x 0.75 + 13 clips x 8 + 1 clip x 6; 10 items at 0) | 399 of 3,000 (balance 2,601) | over the 100 pace by 21; Dec 10-31 leaves ~118/day | first day at full D-017 volume |
 | 2026-12-10 (morning plan 07:43) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); 2 posted at 07:22 (MSL_X01 IG, MSL_R02 FB) | 0 since the Dec 9 close (Higgsfield balance 2,601 ultra at 07:43 ET); Flow 0 this cycle | 399 of 3,000 Higgsfield | month under pace (399 vs ~968 for Dec 1-10); Dec 11-31 has room for ~124/day | tonight's 19:41 production makes Dec 11 at 23 s (D-032); log every generation here (D-034) |
+| 2026-12-10 (Flow morning videos, lane B) | 2 videos for Dec 11 queued + approved: MSL_F01 (FB 18:20 top, M12), MSL_F02 (YT 10:20 top, S3-DfxEL_) | **Flow 70** (7 Veo 3.1 Lite shots x 10; 1 failed retake refunded); Nano Banana 3 images 0 (24 frames + 2 Character portraits); Higgsfield 0 | Flow balance 1,050 -> **980** (read 13:35 UTC; cycle resets Jan 9) | under the 80/day Flow cap by 10 | first Flow generations of the cycle; Flow Characters "Joan MSL" and "Ray MSL" created |
+
+### Flow generation log 2026-12-10 (project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034)
+| # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
+|---|---|---|---|---|---|---|
+| C1 | Character "Ray MSL" | Nano Banana 3, character builder | Ray per cast.md: salt-and-pepper beard, tortoiseshell glasses, plaid flannel over grey henley, head and shoulders | 1 portrait | 0 | 1,050 |
+| C2 | Character "Joan MSL" | Nano Banana 3, character builder | Joan per cast.md: silver bob, glasses on a gold chain, oatmeal cardigan over navy top | 1 portrait | 0 | 1,050 |
+| I1-I6 | start frames (F02 S1-S3, F01 S1-S3) | Nano Banana 3, 9:16, 2K, x4 | garage gym bench laces / jump rope / coffee toast (Ray); lamp-lit Christmas hallway wait (Joan), door opens in snow, doorway shuffle dance (Joan & Ray) | 24 images, best 1 of 4 picked per shot | 0 | 1,050 |
+| V1 | MSL_F01 S1 | Veo 3.1 Lite, Frames, 9:16, 720p, 8 s, x1 | she waits, rocks on heels, door handle turns | 1 | 10 | REJECTED (camera drifted to a second door) |
+| V2 | MSL_F01 S2 | Veo 3.1 Lite, Frames, 9:16, x1 | husband steps in from snow, she laughs hands on head | 1 | 10 | used |
+| V3 | MSL_F01 S3 | Veo 3.1 Lite, Frames, 9:16, x1 | his shuffle dance, they sway together | 1 | 10 | used |
+| V4 | MSL_F02 S1 | Veo 3.1 Lite, Frames, 9:16, x1 | ties laces, shrug at camera, stands | 1 | 10 | used |
+| V5 | MSL_F02 S2 | Veo 3.1 Lite, Frames, 9:16, x1 | steady jump rope, double-bounce laugh | 1 | 10 | used |
+| V6 | MSL_F02 S3 | Veo 3.1 Lite, Frames, 9:16, x1 | coffee toast, sip, wink | 1 | 10 | used |
+| V7 | MSL_F01 S1 retake | Veo 3.1 Lite, Frames, 9:16, x1 | locked-off camera, she stays in place | 0 (Flow "audio generation failed") | 0 (refunded) | - |
+| V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
+All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
+Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
 
 ## Morning plan 2026-12-10 (ck-str-plan-mgr + ck-str-calendar + ck-str-funnel; Brain-checked)
 First day under D-017. Date is even: bottom = MSL IG 19:20 (WINDDOWN), GBL IG 20:20 (BROWS, rotation after RADIANT
