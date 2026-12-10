@@ -741,5 +741,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_R05",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "36.6k IG views, 15 s avg watch (75%), skip 19% at ~24 h (~30x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "cover_offset_ms": 1500,
+  "caption": "Brows looking harsh by lunch? \u270f\ufe0f\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nA freshly sharpened pencil and light, hair-like strokes look softer than a heavy line.\nFollow for a new brow A vs B every day\nDull pencil or sharp: which one's in your bag?\nAI-generated video.\n#browtok #browtips #beautyover50 #makeuptips",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "10:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "remake_type": "new cut: pencil pair then sunscreen pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R05_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R05_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
