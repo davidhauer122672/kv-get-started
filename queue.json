@@ -703,5 +703,43 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_R04",
+  "page": "GBL",
+  "channel": "facebook",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "36.6k IG views, 15 s avg watch (75%), skip 19% at ~24 h (~30x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "cover_offset_ms": 1500,
+  "caption": "Waking up in last night's makeup? \ud83d\ude34\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nA gentle remover before bed and a clear brow gel in the morning are two of the easiest beauty swaps there are.\nSend this to your 'too tired to wash my face' friend \ud83d\ude05\nFollow Glow & Brow Lab for more Brow Habit Choices\nWhich one are you guilty of?\nAI-generated video.\n#beautyover50 #browtips #nightroutine #skincarehabits",
+  "first_comment_fb": "Team 1 or Team 2? \ud83d\udc47 No judgement if you've fallen asleep in mascara this week.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "08:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "remake_type": "new cut: makeup pair then wax pair, new hook",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R04_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R04_d10_up.mp4",
+  "credits": 0,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
