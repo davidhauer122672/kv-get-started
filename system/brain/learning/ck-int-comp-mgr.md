@@ -12,6 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (morning plan 07:43 ET): formats_check --write: usable TOP per section beauty 18, health_msl 16, health_cec 5, animated_comparison 4, transplant 12, nad_dfy 10; no section at 0. 22 entries ViralHunter-cold (D-026), all already unusable. Expiring soon: S3-DeXfCO Dec 10, T11 Dec 11, S3-Df_Uxz/S3C-Df_Uxz Dec 12. Candidate lesson: none.
 - 2026-12-09 (improvement shift 12 ET): re-verified all 26 format_ids on tonight's Dec 10 production grid with formats_check --write: 26/26 USE on Dec 10, 0 cold, library unchanged; nearest expiry S3-DgGYaX Dec 14. Result: 0 swaps needed. Candidate lesson: none.
 - 2026-12-09 (improvement shift 18 ET): formats_check --write (library unchanged) and --date 2026-12-10 over all 26 grid format_ids: 26/26 USE on Dec 10, 0 cold; S3-DgGYaX (bottom only) and N508 (bottom only) sit in bottom slots as required. Result: 0 swaps. Candidate lesson: none.
+- 2026-12-10 (improvement shift 00 ET): formats_check --write (library unchanged); 16/16 Dec 10 format_ids USE today. T11 usable through Dec 11 only, S3-DgGYaX through Dec 14. Listed J5 transplant formats usable for Dec 11+ without T01-T03: T04, T05, T08, T09, T10, T12, T13, T14 (daily_plan.md). Result: 0 swaps needed. Candidate lesson: none.
 
 ## Retired versions
 (none)

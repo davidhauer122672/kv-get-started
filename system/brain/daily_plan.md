@@ -177,3 +177,46 @@ Remake briefs for the Dec 10 19:41 production (Dec 11 slots, More -> Better -> N
 - GBL_R01 / MSL_R01: if either is RISING at its 24 h read (Dec 10 ~19:25 ET), add 3 remakes at 23 s + a Dec 12 carousel.
 - J5 transplant arm continues (Compendium 4.6) but not with the "back then vs 2026" hooks T01-T03 (0 for 3); use other
   usable transplant formats (T10, T11 already queued Dec 10). Stopping the arm early would be a rule change for David.
+
+## Improvement shift 2026-12-10 00 ET (Brain; 0 credits)
+Caption collisions fixed in the Dec 10 queue (D-021 + the P-006 hand check, ck-qac-original/ck-cre-copy-mgr): 9 lines
+reworded in fresh words, nothing else changed. CEC_X02 and CEC_X03 repeated CEC_X01's follow line word for word; GBL_R08
+repeated GBL_R06's subscribe line; GBL_K01's hashtag set was GBL_R02's (Dec 9) exactly; MSL_X06's hashtags were
+MSL_X04's; GBL_X04 / GBL_R07 / MSL_K01 / MSL_K02 lines were 0.93-0.97 similar to same-page lines from Dec 8-10. After:
+0 same-page caption lines >= 0.85 similar over Dec 3-10; qa_check 27/27 PASS, 0 BLOCK.
+Disclosure and claim audit (ck-qac-disclosure + ck-qac-health), all 27 Dec 10 items: AI label 27/27; education footer
+15/15 health items; #ad first 3/3 product items; doctor line 2/2 supplement items; follow-first line 2/2 keyword items;
+CEC_X03's #ad, magnesium facts and affiliate link are in the caption (Buffer refuses FB first comments, knowledge.md
+Dec 9), first_comment_fb carries no disclosure; 12/12 TikTok/YouTube items carry no #ad, keyword, affiliate or "link in
+bio"; affiliate flag true on 3/3 product items; emoji 1-3 and hashtags 3-5 on 27/27; 0 banned claim words.
+Format freshness (ck-int-comp-mgr, formats_check --write): 16/16 Dec 10 format_ids USE today. Expiring: T11 (MSL_X06)
+usable through Dec 11 only; S3-DgGYaX (GBL_X03) through Dec 14. J5 transplant formats usable for Dec 11+ without the
+"back then vs 2026" hooks T01-T03: T04, T05, T08, T09, T10, T12, T13, T14 (T06, T07 not usable). CEC still has no
+transplant-arm item; Dec 11 production can fill it from that list (CEC calm-evening framing, D-027).
+
+### Pre-packets for the Dec 10 19:41 production (Dec 11 slots; ck-cre-scriptwriter + ck-cre-hook-writer)
+From the evening-review remake briefs. Format A01 (own riser remakes, G5), top funnel, 23 s (D-032), centered safe-zone
+text (D-023), habit-only and look-only wording (P-004 open: no outcome facts), no product, no emoji on screen. Every
+pair below is new: none repeats a pair used Dec 7-10 (coffee/chamomile, candy/kiwi, gummies/pumpkin seeds, ice
+cream/banana, spicy plate or wings/oatmeal, burger/yogurt; tweezers/spoolie, wax/gel, pencil sharpness or shade,
+remover, sunscreen, soap/cleanser). The render path and lane are ck-pro-lead's call at 19:41 (production_model.md).
+Timing for all four: 0-5 s pair 1 with the hook on screen from frame 1 to 3 s · 5-10 pair 2 · 10-15 pair 3 · 15-20
+pair 4 · 20-23 closing question card "Team 1 or Team 2? Comment 1 or 2" (G3, the D-020 comment reason) ·
+cover_offset_ms 1000 (both characters side by side) · AI label on screen throughout. Captions and first comments are
+written fresh at 19:41 and run through the collision scan above.
+- GBL_RM_A02c (remake_of GBL_A02). Hook options: "Brows gone patchy by 3 PM? / Team 1 or Team 2?" or "Brows never match
+  in photos? / Which team are you?". Pairs (Team 1 / Team 2): towel-rubbing brows dry / patting dry around them ·
+  doing brows under the overhead bathroom light / by the window in daylight · rushing brows in the car mirror / 30 calm
+  seconds at the counter · making both brows identical / matching only the height of the tails.
+- GBL_RM_A02d (remake_of GBL_A02). Hook options: "Brows look drawn on? / Team 1 or Team 2?" or "Over-plucked by the
+  magnifying mirror? / Pick a team". Pairs: filling brows before foundation / after foundation · tweezing under a dim
+  lamp / in daylight · checking brows only in a magnifying mirror / from arm's length in a normal mirror · gripping the
+  pencil near the tip / holding it further back for a lighter hand.
+- MSL_RM_A02c (remake_of MSL_A02). Hook options: "Kitchen raid every night? / Team 1 or Team 2?" or "Snacking at 11 PM
+  again? / Which brain are you?". Pairs (heavier pick / lighter pick): a big slice of cake / a few berries · a bag of
+  salty chips / a small bowl of plain popcorn · a cola after dinner / a warm caffeine-free mug · cold pizza at 11 PM /
+  a slice of toast.
+- MSL_RM_A02d (remake_of MSL_A02). Hook options: "Dessert in bed again? / Team 1 or Team 2?" or "Late-night fridge
+  visits? / Pick your brain". Pairs: dessert eaten in bed / a pear at the table · fizzy soda / sparkling water · a late
+  cheese board / a few crackers · leftover pasta straight from the fridge / a cup of warm broth.
+Covers: both brains (MSL) or both brow characters (GBL) side by side, as GBL_A02 / MSL_A02. Credits: 0 used by this shift.

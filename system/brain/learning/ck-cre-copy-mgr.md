@@ -12,6 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (production 19:41, Dec 10 items): 25 captions, all new wording; D-021 check over the 7-day window: 0 collisions.
 
 - PROPOSAL (2026-12-09 evening review): shared-sentence check in qa_check touches a gate -> governance P-006 for David.
+- 2026-12-10 (improvement shift 00 ET): rewrote 9 colliding caption lines in the Dec 10 queue (CEC_X02, CEC_X03, GBL_R08, GBL_K01, GBL_X04, GBL_R07, MSL_K01, MSL_X06, MSL_K02): follow/subscribe lines and hashtag sets only, structure and required lines untouched. Result: qa_check 27/27 PASS, 0 BLOCK; 0 same-page lines >= 0.85 similar in 7 days. Candidate lesson: keep a per-page bank of follow lines and hashtag sets and tick each one used in the last 7 days (evidence: 7 of 9 collisions today were follow lines or hashtag sets).
 
 ## Retired versions
 (none)

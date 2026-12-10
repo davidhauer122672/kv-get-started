@@ -13,6 +13,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (production 19:41, Dec 10 items): AI-generated in all 25 captions and on screen ('AI-generated demo' on GBL_X03); #ad first on the 3 bottom posts; doctor line on MSL_K02 and CEC_X03; no #ad, affiliate or keyword on TT/YT items.
 
 - PROPOSAL (2026-12-09 evening review): derive affiliate=true from KEYWORDS_LIVE in qa_check touches a gate -> governance P-007 for David.
+- 2026-12-10 (improvement shift 00 ET): audited all 27 Dec 10 items: AI label 27/27, #ad first 3/3, doctor line 2/2, follow-first 2/2, affiliate flag 3/3, CEC_X03 link + #ad in the caption (not the FB first comment), 12/12 TikTok/YouTube items clean of #ad, keywords and links. Result: 0 misses, 0 changes. Candidate lesson: none.
 
 ## Retired versions
 (none)
