@@ -961,5 +961,42 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "GBL_X03",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "bottom",
+  "format": "video",
+  "format_id": "S3-DgGYaX",
+  "format_source": {
+   "account": "beauty.nncy",
+   "library_id": "S3-DgGYaX",
+   "outlier": "beauty top_bottom_only (USE Dec 10, bottom slots only)",
+   "recipe": "small habits text list, one shot"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 2400,
+  "caption": "#ad Brows looking sparse after 50? \u2728\n3 tiny habits: spoolie up every morning, tweezers only for strays, and a soft stamped shape on the days you want more.\nAbout the Solae brow stamp: stamp, press, done; fuller-looking brows in seconds; no steady hand needed.\nComment BROWS and we'll DM you our brow-stamp pick (affiliate link) \ud83d\udc8c Follow first so our DM can reach you.\nShopping for mom this Christmas? Send her this \ud83c\udf81\nWhich habit do you already do?\nAI-generated demo video. Results vary.\n#browtips #sparsebrows #over50beauty #browstamp",
+  "first_comment": "#ad Comment BROWS and we'll DM you our brow-stamp pick (affiliate link) \ud83d\udc8c Spoolie first, stamp second. AI-generated demo. Results vary.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "BROWS",
+  "date": "2026-12-10",
+  "slot": "20:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X03_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X03_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
