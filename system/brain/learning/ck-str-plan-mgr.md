@@ -13,6 +13,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (production 19:41, Dec 10 items): Dec 10 grid filled 27/27 (15 top / 9 middle / 3 bottom), every account 2 h apart, CEC 18:20 bottom (even date), GBL bottom on BROWS. Long-form slot (MSL FB 11:20, D-024) not made: filled with a short M14 middle post. Candidate lesson: fill G5 re-cuts into TT/YT top slots first; they keep fresh-credit posts for IG/FB and cast formats (evidence: 10 of 25 items at 0 credits).
 
 - PENDING (2026-12-09 evening review): 'plan next day's grid in the morning' and 'G5 re-cuts into TT/YT first' - 1 day each; TT/YT re-posts drew 0-3 views on Dec 9, so the second is doubtful.
+- 2026-12-10 (improvement shift 06 ET): long-form slots (GBL IG Fri Dec 11, CEC FB Sat Dec 12, MSL carried) have no long-form format_id in formats_library.json, so Part 3.1 blocks them as written; options (a) scout dated long-form proof Sunday, (b) proposal to treat long form as an extended cut of a usable short format, set out for the evening review. Result: blocker named before production. Candidate lesson: none.
 
 ## Retired versions
 (none)

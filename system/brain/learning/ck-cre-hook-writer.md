@@ -9,6 +9,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): 25 hooks pain point first (D-020), 2 lines max, centered (D-023); comment reasons: Team 1/2 on comparisons, 'Comment 1 if' on relatable posts. No uppercase word after 'Comment' unless it is a live keyword.
+- 2026-12-10 (improvement shift 06 ET): wrote 2 hook options for the CEC Dec 11 T10 transplant packet and 3 each for the GBL_R01 / MSL_R01 G5 contingency packets (daily_plan.md); all pain point first, centered, no claims. Result: 8 hooks ready for 19:41, 0 credits. Candidate lesson: none (no metrics yet).
 
 ## Retired versions
 (none)

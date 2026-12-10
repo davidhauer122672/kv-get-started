@@ -14,6 +14,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROPOSAL (2026-12-09 evening review): derive affiliate=true from KEYWORDS_LIVE in qa_check touches a gate -> governance P-007 for David.
 - 2026-12-10 (improvement shift 00 ET): audited all 27 Dec 10 items: AI label 27/27, #ad first 3/3, doctor line 2/2, follow-first 2/2, affiliate flag 3/3, CEC_X03 link + #ad in the caption (not the FB first comment), 12/12 TikTok/YouTube items clean of #ad, keywords and links. Result: 0 misses, 0 changes. Candidate lesson: none.
+- 2026-12-10 (improvement shift 06 ET): pre-07:20 recheck of CEC_X03 and MSL_K02 (6.2 wording, doctor line, #ad first, footer, follow-first) 2/2 pass; Dec 11 bottom-slot required-line list written to daily_plan.md, incl. not borrowing first_comment.md's 'After 50 the body makes less NAD+' line. Result: 0 misses. Candidate lesson: none.
 
 ## Retired versions
 (none)

@@ -220,3 +220,79 @@ written fresh at 19:41 and run through the collision scan above.
   visits? / Pick your brain". Pairs: dessert eaten in bed / a pear at the table · fizzy soda / sparkling water · a late
   cheese board / a few crackers · leftover pasta straight from the fridge / a cup of warm broth.
 Covers: both brains (MSL) or both brow characters (GBL) side by side, as GBL_A02 / MSL_A02. Credits: 0 used by this shift.
+
+## Improvement shift 2026-12-10 06 ET (Brain; 0 credits)
+Last commit 00:16 ET (6 h old): no collision. Dec 10 queue re-read before the 07:20 slot: 27/27 PASS, 0 BLOCK; both
+supplement items (CEC_X03, MSL_K02) carry the full 6.2 fact wording, doctor line, #ad first and education footer; every
+IG item has `first_comment`, every FB item `first_comment_fb` (the remaining qa_check warnings are the other field only).
+Nothing to fix in today's queue. Work below is for tonight's 19:41 production (Dec 11 slots).
+
+### 1. CEC transplant-arm pre-packet for Dec 11 (gap flagged at 18 ET Dec 9 and 00 ET Dec 10; ck-int-comp-mgr + ck-cre-hook-writer + ck-cre-scriptwriter)
+Format **T10** (split-screen 'A vs B' same person, labels on top; 2.00M views, 244x, posted Nov 24, usable to Jan 23,
+D-026 confirmed). Not a T01-T03 "back then vs 2026" hook (P-009). No product, no keyword, so it fits the CEC 09:20 top
+slot (Dec 11 is odd: CEC has no bottom slot). Calm-evening framing (D-027), Evelyn alone (cast.md), AI label on screen.
+23 s (D-032): 0-3 s both halves visible, hook centered (D-023) · 3-8 / 8-13 / 13-18 s three paired moments (left / right)
+· 18-23 s closing question card "Team 1 or Team 2? Comment 1 or 2" (G3, D-020 comment reason). cover_offset_ms 1000.
+Top labels: "RUSHED" / "SLOW" (no claims, no numbers).
+- Hook options (pain point first): "Evenings slip away on your phone? / Same evening, two ways" or "Dinner over and
+  still wound up? / Which evening is yours?"
+- Pairs (left / right): phone in hand on the sofa with the TV on / reading lamp on, a book and a warm caffeine-free cup ·
+  dishes left for later and a cluttered counter / counter wiped, kettle on, one candle (battery) lit · overhead light
+  blazing / two small lamps · scrolling in bed / phone charging across the room, slippers by the bed.
+- Habit-only wording (P-004 open): no "helps you sleep", no outcome facts. Not used on CEC Dec 7-10 (C04 door scene,
+  C05 close-up, S3C-DgNlYH counter moves).
+- Path: lane C local render (`animated_compare.py` / split-screen on Nano Banana stills of Evelyn, 0 credits) or lane B
+  if ck-pro-lead wants motion. Caption written fresh at 19:41 through the D-021 scan.
+
+### 2. Dec 11 bottom slots, disclosure pre-screen (ck-str-funnel + ck-qac-disclosure)
+Dec 11 is odd: bottom = MSL IG 19:20 and GBL IG 20:20 only; CEC 18:20 is middle (no product, no #ad).
+- GBL keyword rotation (D-028): Dec 10 = BROWS (GBL_X03), so Dec 11 = **RADIANT** (live). HAIRLINE and NAILPEN are
+  still not in KEYWORDS_LIVE: never offered. Facts: the NAD+ GLOW wording of Part 6.2 only, word for word in meaning
+  (skin cells use NAD+ for energy and everyday repair work, like every cell; levels tend to decline with age; research on
+  NAD+ supplements and skin is still early). Checklist name: "The 7-Day Glow Checklist for Skin Over 50".
+- MSL: WINDDOWN ran Dec 9 (MSL_T02) and Dec 10 (MSL_K02); the caption, hook line and hashtags must not echo MSL_K02
+  (D-021). NAD+ ENERGY facts only.
+- Both items: `#ad` first, "Talk to your doctor before starting a supplement.", "General education, not medical
+  advice.", AI label, follow-first line after the keyword CTA, `affiliate: true` (P-007 hand rule), 3-5 hashtags,
+  1-3 emoji, IG only (no TikTok/YouTube copy). Do not borrow first_comment.md's NAD+ template line "After 50 the body
+  makes less NAD+": it is stronger than Part 6.2's "levels tend to decline with age" (open since the 18 ET Dec 9 shift).
+
+### 3. CEC format pool runs thin (ck-int-comp-mgr, formats_check --write today)
+Usable per section: beauty 18, health_msl 16, health_cec 5, animated 4, transplant 12, nad_dfy 10. CEC drops to **4**
+after Dec 12 (S3C-Df_Uxz expires) and to 3 after Dec 21 (S3C-DezQMY), under the SOP's 5-format alert line. Inside the
+rules today: D-027 lets CEC use MSL walking/mobility formats in calm-evening framing; the usable ones not yet mirrored
+are **M03** (mobility list, 72.8x, to Dec 27) and **S3-Df2ych** (one move, many muscles, 2.0M, to Jan 16, D-026
+confirmed). qa_check accepts any usable format_id, so no library edit is needed. For the Sunday Dec 13 ViralHunter
+refresh: scout the Calm Evening Club bucket first (target >= 3 new CEC formats dated after Nov 22). Also expiring:
+T11 after Dec 11 (MSL_X06 was its last use), N502/N506 Dec 14, S3-DgGYaX Dec 14.
+
+### 4. Long-form proof gap (ck-str-plan-mgr + ck-int-lead; for the evening review)
+This week's D-024 slots: GBL IG 12:20 Fri Dec 11, CEC FB 14:20 Sat Dec 12, MSL FB carried from Dec 10. No entry in
+`formats_library.json` is a long-form (1-2:40 min) format, so under Part 3.1 a long-form post has no usable
+`format_id` (the skill's architectures come from SRC-003 banks; course claims are not proof, D-027). Production
+skipped MSL's slot on Dec 9 for this reason among others. Options for the Brain: (a) keep skipping long form until a
+dated long-form outlier is found (scout it in the Sunday refresh: 1-2:40 min posts, >= 1M views or >= 50x, under 21
+days, in our buckets); (b) treat a long-form post as an extended cut of a usable TOP short format (e.g. the
+"movement routine" architecture on S3-DgNlYH or S3-Df2ych for CEC/MSL), which reads Part 3.1 and D-032 more widely
+than written and so would be a proposal for David. Brain recommendation: (a) now, and send (b) to David only if the
+Sunday refresh finds no long-form proof.
+
+### 5. G5 contingency packets for GBL_R01 / MSL_R01 (ck-ana-remake + ck-cre-hook-writer)
+For use only if the 24 h read (~19:25 ET) marks either RISING (evening-review brief: 3 remakes at 23 s + a Dec 12
+carousel). Format A01, top, 23 s = 4 pairs x ~5 s + 3 s question card, centered text, habit-only and look-only
+wording, no product. None of the pairs below repeats a pair used Dec 7-10 or in the GBL_RM_A02c/d and MSL_RM_A02c/d
+pre-packets above.
+- GBL_R01 (plucking theme). Hooks: "Brows thinner than they used to be? / Team 1 or Team 2?" · "Still tweezing every
+  morning? / Pick a team" · "Brow tails drifting down? / Which team are you?". Pair bank (Team 1 / Team 2): tweezing
+  every day / tidying once a week · pulling against the hair growth / pulling along it · plucking above the brow line /
+  only the strays below it · one hard drawn line / light hair-like strokes · starting the fill at the inner corner /
+  starting at the arch and blending inward · shaping brows to match a photo / following your own natural shape ·
+  drawing the tail lower than the start / ending the tail level with the start · skipping brow gel / a clear gel to set
+  them.
+- MSL_R01 (late snack theme). Hooks: "Midnight sugar run again? / Team 1 or Team 2?" · "Hungry right before bed? /
+  Which brain are you?" · "Snacking in front of the late film? / Pick your brain". Pair bank (heavier / lighter pick):
+  a glazed doughnut / a small handful of almonds · an energy drink / a glass of water · fried chicken / a boiled egg ·
+  a milkshake / a cup of warm milk · nachos with cheese / cucumber slices with hummus · a big muffin / a few walnuts ·
+  a bowl of sweet cereal / a small apple · a second dessert / a cup of caffeine-free herbal tea.
+Covers as the originals (both characters side by side). Captions written fresh at 19:41 and collision-scanned.
+Credits: 0 used by this shift.
