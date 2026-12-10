@@ -1077,5 +1077,46 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made at 0 credits (re-cut / local render); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_K02",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "bottom",
+  "format": "carousel",
+  "format_id": "N508",
+  "format_source": {
+   "account": "DFY (SRC-001)",
+   "library_id": "N508",
+   "outlier": "nad_dfy top_bottom_only (USE Dec 10, bottom slots only)",
+   "recipe": "carousel: clip + 5 slides"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "#ad Low energy by evening and wired at bedtime? \ud83c\udf19\nSwipe for 3 easy wind-down habits.\nComment WINDDOWN and we'll DM you our free 7-night wind-down list \ud83d\udccb The DM also includes our NAD+ pick (affiliate link). Follow first so our DM can reach you.\nAbout NAD+: a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nWhich habit are you starting tonight?\nAI-generated images.\n#eveningroutine #sleeptips #over50 #healthyaging\nGeneral education, not medical advice.",
+  "first_comment": "#ad Comment WINDDOWN for the free 7-night list \ud83d\udccb (the DM also has our NAD+ pick, affiliate link). Night 1 tip: lamps only after dinner. Talk to your doctor before starting a supplement.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "WINDDOWN",
+  "date": "2026-12-10",
+  "slot": "19:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K02_winddown_habits_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K02_winddown_habits_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K02_winddown_habits_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K02_winddown_habits_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K02_winddown_habits_5.jpg"
+  ],
+  "credits": 0.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 0.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
