@@ -12,3 +12,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-10 (improvement shift 12 ET): QA sweep of the 13 pending Dec 10 videos + 2 Dec 11 items: hook placement, TikTok product check on GBL_X01 (spoolie only, no product or brand). Result: 0 fixes needed beyond the 2 caption collisions; qa_check 29/29 PASS, 0 BLOCK. Candidate lesson: none.

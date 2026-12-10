@@ -361,3 +361,49 @@ pre-packets above.
   a bowl of sweet cereal / a small apple · a second dessert / a cup of caffeine-free herbal tea.
 Covers as the originals (both characters side by side). Captions written fresh at 19:41 and collision-scanned.
 Credits: 0 used by this shift.
+
+## Improvement shift 2026-12-10 12 ET (Brain; 0 credits)
+Last commit 11:23 ET (posting runner, 50 min old): no collision. qa_check before: 29/29 PASS, 0 BLOCK.
+
+### 1. Fix: same-day hashtag collision (ck-qac-original + ck-cre-copy-mgr)
+CEC_X03 (today 18:20 FB bottom) used exactly CEC_X01's hashtag set (posted 09:20 today); the 00 ET hand check missed
+it. Reworded to `#calmevening #bedtimeroutine #quietnights #over60`; nothing else changed (#ad, 6.2 facts, link,
+doctor line and footer untouched).
+
+### 2. Polish Dec 11 queue: MSL_F01, MSL_F02 (ck-cre-copy-mgr + ck-pro-editor)
+MSL_F01 follow line was 0.95 similar to MSL_X01 (Dec 10): now "Stick around: follow Mind & Sleep Lab for more little
+evening moments like this". Frame check of both files (0.5 / 2 / 8 / 16.5 / 17.5 / 21.5 s): 23.01 s, 1080x1920,
+hook centred from frame 1, AI label throughout, comment-reason card at the end ("Comment 1 = yes, 2 = not yet";
+"What won't you give up? Tell us below"), no claims, no product. Both stay Brain-approved.
+
+### 3. QA sweep of today's remaining videos (ck-qac-mgr)
+Frame 0.8 s of 13 pending Dec 10 videos (13:20-21:20): every hook sits clear of the top UI band and above faces, as
+the GBL_R03 re-overlay standard (text from ~215 px), so no re-overlay needed. GBL_X01 (TikTok B10) shows a spoolie
+only, no product or brand on screen or in the caption: fits the TikTok rule (Part 6.4).
+
+### 4. Asset: `system/caption_scan.py` (ck-qac-original)
+Read-only line-level caption scan (the P-006 hand check, automated; not a gate until David rules on P-006). Compares
+each caption / first-comment line with same-page lines from the 7 days before, skipping required lines and the G3
+"Team 1 or Team 2? Comment 1 or 2" line; hashtag lines compared as sets. Run: `python3 system/caption_scan.py --from
+<date> --only-pending`. Today: 2 hits found and fixed (items 1-2), 0 after. Suggest the 19:41 production runs it on
+Dec 11 before queue add. For the evening review: list it in Compendium Part 16 with hook_reoverlay.py if approved.
+
+### 5. Dec 11 format availability for the 19:41 production (ck-int-comp-mgr, formats_check --write)
+Usable TOP formats on Dec 11 (cold excluded): beauty 18, health_msl 16, health_cec 5, animated 4, transplant 12,
+nad_dfy 10. Last usable day Dec 11: T11. Dec 12: S3-Df_Uxz / S3C-Df_Uxz. Open slots 25 (MSL_F01 FB 18:20, MSL_F02 YT
+10:20 taken): 13 top / 10 middle / 2 bottom (odd date: CEC 18:20 middle). Shortlist per open slot that avoids
+repeating the same format on the same channel as Dec 10 (ck-str-plan-mgr decides; lanes are ck-pro-lead's call):
+- Top: MSL IG 07:20 + MSL FB 07:20 = MSL_RM_A02c/d (A01, pre-packets 00 ET) · GBL IG 08:20 + GBL FB 08:20 =
+  GBL_RM_A02c/d (A01) · CEC FB 09:20 = T10 CEC transplant pre-packet (06 ET) · MSL TT 09:20 = M13 or M01 · GBL TT
+  10:20 = T04 (GBL J5 arm; habit/look only, no product on TikTok) · GBL YT 11:20 = A02 (pair bank 06 ET) · GBL FB
+  12:20 = GBL_R01 G5 remake if RISING at 19:25, else A02 · GBL TT 19:20 = S3-DfHl5m (demo label, no product credit)
+  · MSL TT 20:20 = T14 (MSL J5 arm; not T01-T03) · MSL YT 21:20 = M01 or M11 · GBL YT 21:20 = A01 R01 pairs (06 ET)
+  or A02.
+- Middle: MSL FB 11:20 = S3-DfP0gH · MSL IG 12:20 = M03 as carousel/list · GBL IG 13:20 = B23 (product only as one
+  habit in the caption, IG) · MSL TT 13:20 = S3-DgNlYH · CEC FB 14:20 = M03 or S3-Df2ych in calm-evening framing
+  (D-027 borrow list) · GBL TT 14:20 = A04 (habit-only) · GBL YT 14:20 = S3-DfHl5m or A02 · CEC FB 18:20 =
+  S3C-Df_Uxz (last full day) or S3C-DezQMY · MSL YT 18:20 = S3-Df_Uxz (last full day) · GBL FB 21:20 = B21 or B22
+  (Christmas window, consent first, IG/FB only).
+- Bottom: MSL IG 19:20 = N504 or N507 with WINDDOWN (no echo of MSL_K02) · GBL IG 20:20 = S3-DgGAHO with RADIANT
+  (06 ET disclosure map).
+Credits: 0 used by this shift.

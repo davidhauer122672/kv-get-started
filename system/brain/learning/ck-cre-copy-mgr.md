@@ -16,3 +16,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-10 (improvement shift 12 ET): reworded CEC_X03 hashtags and the MSL_F01 follow line in fresh words after caption_scan.py hits; nothing else in either caption changed. Result: 0 line collisions >= 0.85 across pending Dec 10-11 items; qa_check 29/29 PASS. Candidate lesson: none new.

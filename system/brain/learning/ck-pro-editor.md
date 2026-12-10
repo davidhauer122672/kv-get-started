@@ -15,3 +15,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-10 (improvement shift 12 ET): frame-checked Dec 11 MSL_F01/MSL_F02 (6 frames each) and frame 0.8 s of 13 pending Dec 10 videos. Result: F01/F02 23.01 s, hook centred, AI label throughout, end comment card; all 13 Dec 10 hooks clear of the top UI band (GBL_R03 standard), 0 re-overlays needed, 0 credits. Candidate lesson: none (checks only).

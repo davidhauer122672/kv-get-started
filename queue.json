@@ -650,7 +650,7 @@
   "test_arm": "copy",
   "remake_of": null,
   "cover_offset_ms": 1800,
-  "caption": "#ad Can't switch off at night? 🌙\nA slow, caffeine-free cup in a quiet chair by the window is where a calm evening starts.\nMany of you ask about magnesium: a mineral used in hundreds of body processes, including muscle and nerve function; many adults don't get enough from food; research on magnesium and sleep is limited and mixed. Ask a doctor first if you're on medication or have kidney problems.\nLink's in the caption 👇 Our magnesium pick (affiliate link, #ad): https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas\nTalk to your doctor before starting a supplement.\nWhat helps you slow down in the evening?\nJoin Calm Evening Club with a follow for a slower evening, one night at a time\nAI-generated video.\n#calmevening #eveningroutine #slowliving #over60\nGeneral education, not medical advice.",
+  "caption": "#ad Can't switch off at night? 🌙\nA slow, caffeine-free cup in a quiet chair by the window is where a calm evening starts.\nMany of you ask about magnesium: a mineral used in hundreds of body processes, including muscle and nerve function; many adults don't get enough from food; research on magnesium and sleep is limited and mixed. Ask a doctor first if you're on medication or have kidney problems.\nLink's in the caption 👇 Our magnesium pick (affiliate link, #ad): https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas\nTalk to your doctor before starting a supplement.\nWhat helps you slow down in the evening?\nJoin Calm Evening Club with a follow for a slower evening, one night at a time\nAI-generated video.\n#calmevening #bedtimeroutine #quietnights #over60\nGeneral education, not medical advice.",
   "first_comment_fb": "What's in your evening cup tonight? ☕ Tell us below.",
   "is_ai_generated": true,
   "ai_host": false,
@@ -667,7 +667,8 @@
   "credits": 6.75,
   "history": [
    "2026-12-09 production 19:41 (Dec 10 grid): made 6.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
-   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)",
+   "2026-12-10 improvement shift 12 ET: hashtag set reworded (was identical to CEC_X01 same day, D-021 hand check / caption_scan.py); nothing else changed"
   ],
   "brain": "approved 2026-12-10"
  },
@@ -1536,7 +1537,7 @@
   "test_arm": "copy",
   "remake_of": null,
   "cover_offset_ms": 17500,
-  "caption": "Does every evening blur into the same one? 🏡\nSometimes all it takes is someone walking in the door and being a little silly for a minute.\nDoes yours still dance in the hallway? Comment 1 for yes, 2 for not yet.\nNew here? Follow Mind & Sleep Lab for cosier evenings after 50\nWho's the bigger goof at your house when the door opens?\nAI-generated video. Joan and Ray are AI characters.\n#over50 #marriedlife #christmasathome #relatable\nGeneral education, not medical advice.",
+  "caption": "Does every evening blur into the same one? 🏡\nSometimes all it takes is someone walking in the door and being a little silly for a minute.\nDoes yours still dance in the hallway? Comment 1 for yes, 2 for not yet.\nStick around: follow Mind & Sleep Lab for more little evening moments like this\nWho's the bigger goof at your house when the door opens?\nAI-generated video. Joan and Ray are AI characters.\n#over50 #marriedlife #christmasathome #relatable\nGeneral education, not medical advice.",
   "first_comment_fb": "1 or 2? 😄 And tell us the first thing your other half does when they get home.",
   "is_ai_generated": true,
   "ai_host": false,
@@ -1555,7 +1556,8 @@
   "lane": "B",
   "history": [
    "2026-12-10 Flow morning videos (lane B, D-033): 3 x Veo 3.1 Lite 8 s Frames shots from Nano Banana 3 start frames (Flow Characters Joan MSL / Ray MSL), free 1080p upscale, joined to 23 s with system/flow23.py; one channel (D-017) (shot 1 retaken once: camera drifted to a second door)",
-   "2026-12-10 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered hook + comment-reason card, D-020/D-023)"
+   "2026-12-10 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered hook + comment-reason card, D-020/D-023)",
+   "2026-12-10 improvement shift 12 ET: follow line reworded (0.95 similar to MSL_X01 Dec 10, D-021 hand check / caption_scan.py); nothing else changed"
   ],
   "brain": "approved 2026-12-10"
  },

@@ -25,3 +25,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-10 (improvement shift 12 ET): 5 items: (1) fix CEC_X03 same-day hashtag collision; (2) polish Dec 11 MSL_F01 caption + F01/F02 frame checks; (3) QA sweep of 13 pending Dec 10 videos; (4) asset caption_scan.py; (5) Dec 11 format shortlist for 19:41. Result: qa_check 29/29 PASS, 0 new BLOCK, compendium in sync, 0 credits. Left for the evening review (not edited, detail-file/system changes): first_comment.md NAD+ template line 'After 50 the body makes less NAD+' vs Part 6.2 and the fixed BEAUTY education template line (reused wording vs Part 9), both still live templates the posting run falls back to; caption_scan.py and hook_reoverlay.py for Part 16. Candidate lesson: none new.

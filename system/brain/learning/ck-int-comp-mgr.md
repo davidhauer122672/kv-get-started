@@ -18,3 +18,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-10 (improvement shift 12 ET): formats_check --write; Dec 11 usable map and a per-slot shortlist for the 25 open slots in daily_plan.md (no same format on the same channel as Dec 10; J5 arm T04 GBL / T14 MSL / T10 CEC, none of T01-T03). Result: usable counts unchanged (beauty 18, msl 16, cec 5, animated 4, transplant 12, nad 10); T11 last usable Dec 11, S3-Df_Uxz/S3C-Df_Uxz Dec 12. Candidate lesson: none new (CEC pool alert already logged 06 ET).
