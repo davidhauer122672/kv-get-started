@@ -1377,5 +1377,41 @@
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
   ],
   "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
+ },
+ {
+  "id": "MSL_X05",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "S3-DezQMY",
+  "format_source": {
+   "account": "yourcoachsusie",
+   "library_id": "S3-DezQMY",
+   "outlier": "health_msl TOP (USE Dec 10)",
+   "recipe": "walk-then-add strength moves"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "cover_offset_ms": 5800,
+  "caption": "Walking but still stiff? \ud83d\udeb6\nAfter 10 easy minutes of walking, add 5 slow sit-to-stands on a bench. Go at your own pace and use your hands if you need to.\nSubscribe for one simple move a day after 50\nDo you walk every day already?\nAI-generated video.\n#shorts #walking #over50 #strength\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-10",
+  "slot": "18:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X05_d10_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X05_d10_up.mp4",
+  "credits": 8.75,
+  "history": [
+   "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)"
+  ],
+  "brain": "approved 2026-12-09 production run (gates 1-9; qa_check PASS)"
  }
 ]
