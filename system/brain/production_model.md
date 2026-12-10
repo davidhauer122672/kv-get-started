@@ -1,6 +1,6 @@
-# Coastalkey Production Model v1 (PROPOSAL P-005, waiting on David)
+# Coastalkey Production Model v1 (APPROVED D-033, David Dec 9 8:23 PM)
 Drafted by the Brain on 2026-12-09 after Google Flow (Google AI Pro) joined the stack. Bound by `COMPENDIUM.md`;
-where they differ, the Compendium wins until David approves P-005. Volume rule, proof rule, compliance and
+where they differ, the Compendium wins. Volume rule, proof rule, compliance and
 approval gates do not change. This file decides **which tool makes which part of each post.**
 
 ## 1. Live inputs (read Dec 9, 8:15 PM)
@@ -66,7 +66,7 @@ credits become extra lane B videos.
 - Veo native audio is kept only when it fits the reference post's music mood; otherwise muted under the pipeline bed.
 - Never the same file on two channels; re-cuts follow Part 2.3.
 
-## 6. What David approves (P-005)
+## 6. What David approved (D-033)
 Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split (23 s videos, D-032); Nano Banana 3 becomes
 the default for all stills, carousels and start frames; Veo 3.1 Lite x1 the default scene-video engine; Higgsfield
 focuses on lipsync, motion transfer and T1; daily approval card covers both budgets.
