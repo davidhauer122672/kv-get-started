@@ -422,7 +422,8 @@
   "date": "2026-12-10",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1adfeb04b84f9ebb613459",
+   "first_comment": "ok:fb"
   },
   "format_id": "A01",
   "funnel": "top",
@@ -1083,7 +1084,8 @@
   "date": "2026-12-10",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:buffer:6b1adff6d8ebe6dfeac2038e",
+   "first_comment": "ok:ig"
   },
   "remake_type": "G5 next-day 5-slide carousel",
   "images": [
