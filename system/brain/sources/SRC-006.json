@@ -1,0 +1,71 @@
+{
+ "id": "SRC-006",
+ "title": "Alex Hormozi business rules ($100M Offers + $100M Leads), second-hand summary",
+ "received": "2026-12-09",
+ "sender": "David",
+ "kind": "pasted chat transcript",
+ "raw": "SRC-006_raw.txt",
+ "scope": "faceless AI pages + Coastalkey Studio only; property-management content excluded",
+ "duplicates": [
+  "Rule of 100 / volume = Part 2 D-017",
+  "More of what works = G5",
+  "Give until they ask = Part 7 + G4",
+  "Lead magnet first = Part 8",
+  "3 D's = D-029",
+  "Market > Offer > Persuasion = Part 3 + D-026",
+  "Hook/Retain/Reward = Part 4"
+ ],
+ "items": [
+  {
+   "id": "H1",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H2",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H3",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H4",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H5",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H6",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H7",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H8",
+   "verdict": "PROMISING"
+  },
+  {
+   "id": "H9",
+   "verdict": "DUPLICATE"
+  },
+  {
+   "id": "H10",
+   "verdict": "NEEDS_DAVID"
+  },
+  {
+   "id": "H11",
+   "verdict": "NEEDS_DAVID"
+  }
+ ],
+ "rejected": [
+  "invented scarcity/urgency",
+  "guarantees on supplement or beauty results",
+  "unsolicited cold DMs",
+  "paid-ad CFA math (no ad budget)"
+ ],
+ "status": "waiting on David's 10 answers"
+}
