@@ -1993,5 +1993,42 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R11_d11_up.mp4",
   "cover_offset_ms": 1000,
   "caption_tiktok": "Skin and brows looking tired by Friday? \ud83d\ude2e\u200d\ud83d\udca8\nMakeup off before bed, sunscreen even in winter, a gentle cleanser and patting dry instead of rubbing: four small swaps, one calmer routine.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow Glow & Brow Lab for more swaps like these\nAI-generated video.\n#skincareroutine #winterskin #over50 #beautyswaps"
+ },
+ {
+  "id": "GBL_R12",
+  "page": "GBL",
+  "channel": "youtube",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A01 (tweezers vs spoolie)",
+   "library_id": "A01",
+   "outlier": "176,843 IG views, 17.6 s avg watch, skip 18.5% at ~72 h (WINNER, ~140x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "caption": "Brow pencil looking harsh by noon? \u270f\ufe0f\nA sharp brown pencil, a calm minute at the counter and a clear gel instead of wax: the softer look comes from the habits, not the effort.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nSubscribe for a new brow habit duel most days\nWhich one are you swapping this week?\nAI-generated video.\n#shorts #browpencil #beautyover50 #makeuphabits",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "14:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of GBL_A01/A02 riser pairs + 1 new pair clip, \"Read caption\" cue, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R12_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R12_d11_up.mp4",
+  "cover_offset_ms": 1000
  }
 ]
