@@ -1826,7 +1826,8 @@
   "date": "2026-12-11",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:buffer:6b1c3f818f298016c656e795",
+   "first_comment": "ok:ig"
   },
   "credits": 0,
   "lane": "A",
@@ -2501,7 +2502,8 @@
   "date": "2026-12-11",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1c3f8df0acc85badd84c1a",
+   "first_comment": "skip:tiktok"
   },
   "credits": 0,
   "lane": "E",
