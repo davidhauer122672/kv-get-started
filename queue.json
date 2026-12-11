@@ -2533,5 +2533,43 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_RM_A02c_d11_up.mp4",
   "cover_offset_ms": 1000,
   "first_comment": "1 or 2? \ud83d\udc47 And be honest: cake or berries in your kitchen right now?"
+ },
+ {
+  "id": "MSL_X09",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "bottom",
+  "format": "video",
+  "format_id": "N605",
+  "format_source": {
+   "account": "DFY (SRC-001)",
+   "library_id": "N605",
+   "outlier": "nad_dfy TOP (formats_check Dec 11: USE, fresh to Jan 18, D-026 confirmed)",
+   "recipe": "one shot, cooking in kitchen, lines of text appear"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "#ad Lying awake replaying the whole day? \ud83c\udf19\nA 4-step kitchen wind-down: kettle on for a caffeine-free mug, phone left on the counter, two lamps instead of the big light, tomorrow's to-do list on paper.\nComment WINDDOWN and the free 7-night wind-down list comes to your DMs, with our NAD+ pick inside (affiliate link). Hit follow first so the message gets through.\nAbout NAD+: a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nKettle, phone, lamps or list: where would you start?\nAI-generated video. Joan is an AI character.\n#eveningritual #over50women #calmnights #slowevenings\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "WINDDOWN",
+  "date": "2026-12-11",
+  "slot": "19:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 23.75,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): Joan kitchen: 1 gpt_image_2_6 still (0.75) + grok_video_v15_lite 15 s + 8 s from the same frame (23 credits); 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X09_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X09_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "first_comment": "#ad Type WINDDOWN below for the free 7-night list (our NAD+ pick is in the DM too, affiliate link) \ud83d\udccb Easiest step to start with: the to-do list on paper, then lights down. Talk to your doctor before starting a supplement."
  }
 ]
