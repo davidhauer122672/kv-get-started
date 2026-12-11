@@ -1019,7 +1019,8 @@
   "credits": 8.75,
   "history": [
    "2026-12-09 production 19:41 (Dec 10 grid): made 8.75 credits (gpt_image_2_6 still + grok_video_v15_lite clip); centered safe-zone hook pain point first (D-020/D-023); one channel (D-017)",
-   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)"
+   "2026-12-10 morning plan: Brain approved (gates 1-9; qa_check PASS; under-23 s cut stands per the Brain ruling on pre-D-032 renders, P-008)",
+   "2026-12-10 20:22 runner: left pending, GBL instagram cap (D-017 3/day) already reached by R03, K02 and David's repost A01_RP1; awaiting David's ruling on whether reposts count"
   ],
   "brain": "approved 2026-12-10"
  },
@@ -1479,7 +1480,7 @@
   "date": "2026-12-10",
   "slot": "20:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1b506aac1d802c2be4ff3c"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X06_d10_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X06_d10_up.mp4",
