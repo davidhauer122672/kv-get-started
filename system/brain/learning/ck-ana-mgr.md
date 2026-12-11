@@ -21,3 +21,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - REJECTED 2026-12-10 evening review: contradicted by today's data; 22 of 23 Buffer posts kept their at-send snapshot (metricsUpdatedAt = sentAt). Windsor stays primary for IG and FB; Buffer only for TikTok/YouTube, read later in the day. (lesson: 'when Windsor says 'cache only', Buffer includeMetrics...')
 - 2026-12-11 (improvement shift 12 ET): Windsor IG + FB organic read 17:15 UTC (no cache age): 7 carousel reads and 2 riser-remake reads logged in daily_plan.md (shift 12 ET, item 2); Windsor FB post_video_views returns 0 on every video post, so FB video reach is read from post_impressions. Candidate lesson: none new.
+- 2026-12-11 (improvement shift 18 ET): Windsor IG read 23:20 UTC for Dec 10-11 posts. Result: GBL_A01_RP1 2,641 views at ~24.5 h; MSL_RM_A02c 1,342 and GBL_RM_A02c 1,664, both flat since 12 ET (+4 / +33). Candidate lesson: none.

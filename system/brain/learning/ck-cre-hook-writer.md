@@ -17,3 +17,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Retired versions
 (none)
 - 2026-12-11 (improvement shift 06 ET): 3 J5 hooks for Dec 12 (MSL T10, GBL T10, CEC T04) and the MSL M14 bottom hook, pain point first (D-020), none of T01-T03. Result: 4 hooks, 0 overlaps with the R01 bank, GBL_X05 or the A02c pairs. No candidate lesson.
+- 2026-12-11 (improvement shift 18 ET): Fixed the Dec 12 GBL TT T10 hook (repeated GBL_R05 within 7 days) and wrote a lane E hook bank: 6 MSL + 8 GBL hooks, each <= 0.67 similar to any same-page first line since Dec 5; 2 drafts dropped at 0.61-0.62. Candidate lesson: check a new hook against the same channel's last 7 days of first lines before handing it off (evidence: 06 ET T10 hook "harsh by lunchtime" vs GBL_R05 "harsh by lunch"; 1 item).

@@ -20,3 +20,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROMOTED (2026-12-10 evening review): see Active lessons.
 - 2026-12-11 (improvement shift 06 ET): line-level D-021 scan of the 3 Dec 12 bottom packets vs same-page Dec 5-12. Result: 3 lines caught and reworded (MSL question 1.00 vs MSL_X02, MSL CTA 0.79 vs MSL_K02, CEC hashtags 3 of 4 shared with CEC_X02); all lines now < 0.80. No candidate lesson.
+- 2026-12-11 (improvement shift 18 ET): Line-level scan of the 3 Dec 12 drafts + same-day CEC format overlap check (two walk-then-add formats on CEC FB Dec 12). Result: 2 line collisions reworded; the two CEC posts kept to different moves (chair sit-to-stands vs rolls/circles/wall push). Candidate lesson: none.

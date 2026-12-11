@@ -812,3 +812,64 @@ reads are still stale in Buffer, so their results can't yet show whether the re-
 ### 5. Carried for the evening review
 Lane A reach (item 2) and the draft's E-for-A swap; P-011 evidence (RP1 below RISING); P-012/P-013 still open; Part 16
 listing for prompt_library.md, caption_scan.py, hook_reoverlay.py. Credits: 0 used by this shift.
+
+## Improvement shift 2026-12-11 18 ET (Brain; 0 credits)
+Last commit 14:23 ET (runner, ~4 h old): no collision; the 19:41 production has not started. qa_check before: 29/29 PASS, 0
+BLOCK. Posting today: 17 of 27 Dec 11 posts done by 14:20, 0 failed (only the known FB-reel first-comment refusal on
+GBL_R10). Windsor IG read 23:20 UTC, no cache age reported (read-only).
+
+### 1. Research: GBL_A01_RP1 24 h verdict + early read of the 23 s remakes (ck-ana-mgr + ck-ana-analyst)
+| post | posted (ET) | age | IG views | reach | likes | avg watch | read |
+|---|---|---|---|---|---|---|---|
+| GBL_A01_RP1 (repost) | Dec 10 17:45 | ~24.5 h | 2,641 | 1,693 | 8 | 14.5 s | **24 h FAIL** on like rate 0.30% (< 0.8% with 500+ views); not RISING (needed ~6.6k) |
+| GBL_RM_A02c (23 s) | Dec 11 08:24 | ~10 h | 1,664 | 1,349 | 8 | 10.7 s = 47% | stalled (1,631 at 12 ET); like rate 0.48%, watch < 50% |
+| MSL_RM_A02c (23 s) | Dec 11 07:23 | ~11 h | 1,342 | 1,068 | 11 | 10.2 s = 44% | stalled (1,338 at 12 ET); like rate 0.82%, watch < 50% |
+| MSL_K05 carousel | Dec 11 12:23 | ~6 h | 1 | 0 | 0 | - | lane A pattern holds |
+| GBL_K04 carousel | Dec 11 13:23 | ~5 h | 21 | 9 | 0 | - | lane A pattern holds |
+Read: both 23 s remakes stopped growing between 12 and 18 ET and are on FAIL track at 24 h on avg watch (< 50% of the
+video, playbook 3); GBL also on like rate. The originals (GBL_A01 / A02) held 17.6 s / 15.0 s avg watch. That is 2 posts,
+not proof; the 24 h reads land ~07-08 ET Dec 12. P-011 evidence: the full-length riser repost did not rise (FAIL at 24 h
+on like rate) though its skip (23.8%) beat every remake. Nothing changed: D-032 (23 s) and P-011 are David's.
+
+### 2. Polish: Dec 12 J5 + CEC middle packets, hook fix and captions (ck-cre-hook-writer + ck-cre-caption-writer + ck-qac-health + ck-qac-original)
+**Fix:** the 06 ET GBL TikTok T10 hook "Brows look harsh by lunchtime?" repeats GBL_R05 (TT Dec 10, "Brows looking harsh
+by lunch?") and is close to GBL_R12 ("Brow pencil looking harsh by noon?") inside 7 days. New hook, pain point first,
+fits the "RUSHED / 2 MINUTES" labels: **"Doing your brows in a rush every morning? / Same brows, two mornings"**.
+**Overlap flag:** CEC FB Dec 12 runs two walk-then-add formats (14:20 S3C-Df_Uxz, 18:20 S3C-DezQMY). Kept distinct: 14:20
+adds one chair move at home; 18:20 keeps the hallway stroll + shoulder rolls / ankle circles / wall push. CEC_X04's
+calf raises are used by neither.
+Captions below passed qa_check as scratch items (PASS, only first-comment warnings for TikTok) and caption_scan against
+the queue: 0 line collisions >= 0.85 after 2 rewordings (GBL follow line 0.87 vs GBL_X05; CEC safety line 1.00 vs
+CEC_X04). TikTok: no product, keyword, #ad or link (6.4). Movement and habit only; no outcome facts.
+- **MSL TT 09:20, T10** (caption = caption_tiktok): `Dragging yourself out of bed every day? ☀️` / `Same morning, two ways: up with the first alarm, curtains open, a glass of water by the window, eggs and toast at the table and a short walk to the corner shop.` / `Team 1 or Team 2? Comment 1 or 2 👇` / `Follow Mind & Sleep Lab for a new morning duel most days` / `AI-generated video. Ray is an AI character.` / `#morningroutine #over50 #morninghabits #wakeupearly` / `General education, not medical advice.`
+- **GBL TT 19:20, T10** (caption = caption_tiktok): `Doing your brows in a rush every morning? ⏰` / `Same brows, two mornings: brushed up and out instead of flat, a pencil one shade lighter than your hair, and one brow at a time with the start points matched.` / `Team 1 or Team 2? Comment 1 or 2 👇` / `Tap follow if your mornings are rushed too 💕` / `AI-generated video. Marisol is an AI character.` / `#browtips #over50beauty #browpencil #morningbeauty`
+- **CEC FB 14:20 middle, S3C-Df_Uxz** (last usable day). Evelyn: 0-3 s hook centered "Still stiff after your daily walk? /
+  Add this when you get home" · 3-10 s garden-path walk at dusk · 10-20 s 5 slow sit-to-stands from a sturdy chair (count
+  labels 1-5) · 20-23 s "Read caption" cue. AI label throughout; no emoji on screen. Caption: `Still stiff after your daily walk? 🍂` / `Walk first, then add this at home: 5 slow sit-to-stands from a sturdy chair, feet flat, hands on your knees or arms crossed.` / `If your knees, hips or balance give you trouble, ask your doctor before trying it.` / `How many could you do tonight: 3, 4 or 5? Comment your number 👇` / `Like gentle evenings? Follow Calm Evening Club for one small idea most days` / `AI-generated video. Evelyn is an AI character.` / `#gentlemovement #over60 #eveningwalk #chairexercise` / `General education, not medical advice.`
+  First comment (FB): `Walk first, chair second 🪑 Pick a chair with no wheels and take it slow. Which part of your walk do you enjoy most?`
+Scratch items are not queued; the 19:41 production queues them with the rendered videos and re-runs caption_scan.
+
+### 3. Asset: lane E hook bank for the Dec 12 re-cuts (ck-cre-hook-writer)
+The draft grid has 12 lane E re-cuts of A01/A02 footage, and the last 7 days already used ~11 MSL snack hooks and ~20 GBL
+brow hooks. New pain-point-first hooks, each <= 0.67 similar to any same-page first line since Dec 5 (difflib); 2 MSL
+drafts dropped for 0.61-0.62 vs "Raiding the fridge at midnight?". Second screen line stays the G3 duel line. Pick the
+one whose pair matches the footage; one hook per post, never twice.
+- MSL (snack duel footage): "Second dessert 'just this once' again?" · "Eating in front of the TV till late?" · "Biscuit
+  tin empty by bedtime?" · "Midnight cereal bowl again?" · "Chocolate stash in the nightstand?" · "Late-night toast you
+  can't give up?"
+- GBL (tweezers vs spoolie / daylight footage): "Can't see your brows without your glasses?" · "Over-plucked one brow
+  again?" · "Tweezing in the car mirror?" · "Magnifying mirror making it worse?" · "Brow tails fading out toward your
+  temples?" · "Grey brow hairs poking straight up?" · "Brows going every direction after your shower?" · "Spending 10
+  minutes on brows every morning?"
+All look- and habit-only; no product, brand or outcome claim.
+
+### 4. Research: format freshness for Dec 12-13 (ck-int-comp-mgr; formats_check --write, --date 2026-12-13)
+Dec 12 unchanged: beauty 18, health_msl 15, health_cec 5, animated 4, transplant 12, nad_dfy 10. Dec 13: health_cec 4
+(S3C-Df_Uxz expires), health_msl 14, transplant 11. Library file unchanged by the write. CEC stays under the 5-format alert
+line until the Sunday Dec 13 refresh.
+
+### 5. Carried for the evening review
+(1) The 23 s remakes stalled with avg watch 44-47% (item 1): a Better (1) question for the Dec 12 production, judged at
+their 24 h reads; any change to the 23 s length is David's (D-032). (2) P-011: RP1 24 h FAIL (like rate). (3) Lane A
+carousels still 0-21 views. (4) Open: P-012, P-013, Part 16 listing for prompt_library.md, caption_scan.py,
+hook_reoverlay.py. Credits: 0 used by this shift.
