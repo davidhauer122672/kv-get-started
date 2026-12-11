@@ -1796,5 +1796,47 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K03_d11_5.jpg"
   ],
   "first_comment_fb": "Slide 5 is the checklist \ud83d\udc95 Which one are you doing differently tomorrow?"
+ },
+ {
+  "id": "GBL_K04",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A01 (tweezers vs spoolie)",
+   "library_id": "A01",
+   "outlier": "176,843 IG views, 17.6 s avg watch, skip 18.5% at ~72 h (WINNER, ~140x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "caption": "Still tweezing every morning? \ud83e\udee3\nSwipe for 4 gentle swaps from our tweezers vs spoolie duel: weekly tidies, pulling along the hair, strays only and light strokes.\nSave it for your next mirror moment \ud83d\udccc\nNew here? Follow Glow & Brow Lab for weekly brow duels\nWhich swap would make the biggest difference for you?\nAI-generated images.\n#tweezers #browcare #over50beauty #naturalbrows",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "13:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 carousel of the GBL_A01 WINNER (R01 plucking pair bank), 5 slides from own riser frames, carousel5.py, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K04_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K04_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K04_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K04_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K04_d11_5.jpg"
+  ],
+  "first_comment": "Save this one for the next tidy \ud83d\udccc Weekly tidiers, how long does yours take?"
  }
 ]
