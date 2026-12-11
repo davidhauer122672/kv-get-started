@@ -2261,5 +2261,47 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K03_d11_5.jpg"
   ],
   "first_comment_fb": "Slide 5 has the whole list \ud83d\udccc Pear at the table or dessert in bed: which one is you?"
+ },
+ {
+  "id": "MSL_K04",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "S3-DfP0gH",
+  "format_source": {
+   "account": "the.ageless.lucy.sterl (SRC-003)",
+   "library_id": "S3-DfP0gH",
+   "outlier": "health_msl TOP (formats_check Dec 11: USE, fresh to Jan 1)",
+   "recipe": "\"habits I never stop\" list as a 5-slide carousel"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "Evenings disappearing on you? \ud83d\udeb6\u200d\u2640\ufe0f\nSwipe for 5 evening habits worth keeping: a short walk after dinner, a wiped counter, tomorrow's clothes laid out, a paper book and a steady bedtime.\nSave this for tonight \ud83d\udccc\nFollow Mind & Sleep Lab for small evening habits after 50\nWhich one is already part of your night?\nAI-generated images. Joan is an AI character.\n#eveninghabits #slowliving #over50women #nightroutine\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "11:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): carousel, 5 slides on frames of tonight's Joan kitchen clips, carousel5.py, 0 extra credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K04_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K04_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K04_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K04_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K04_d11_5.jpg"
+  ],
+  "first_comment_fb": "Walk, counter, clothes, book or bedtime: which one would change your evening most? \ud83d\udc47"
  }
 ]
