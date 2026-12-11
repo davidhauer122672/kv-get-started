@@ -2105,5 +2105,43 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R14_d11_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R14_d11_up.mp4",
   "cover_offset_ms": 1000
+ },
+ {
+  "id": "GBL_RM_A02c",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "38,351 IG views, 15.0 s avg watch, skip 19.3% at ~48 h (WINNER)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "caption": "Brows gone patchy by 3 PM? \ud83e\udee3\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nPatting brows dry and doing them by a window in daylight are two of the gentlest habits on this list.\nSend this to the friend who does her brows at red lights \ud83d\ude97\nFollow Glow & Brow Lab for a new brow duel most days\nWhich pair caught you out?\nAI-generated video.\n#browhabits #over50beauty #eyebrowtips #softbrows",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "08:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 26,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 remake of GBL_A02 with 4 new pairs: 4 gpt_image_2_6 stills (3) + 4 grok_video_v15_lite clips 5+5+5+8 s (23); 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_RM_A02c_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_RM_A02c_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "first_comment": "1 or 2? \ud83d\udc47 Bonus question for the towel rubbers: how fast are you out the door in the morning?"
  }
 ]
