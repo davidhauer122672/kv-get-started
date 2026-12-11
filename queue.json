@@ -1754,5 +1754,47 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X04_d11_up.mp4",
   "cover_offset_ms": 1000,
   "first_comment_fb": "Calf raises, hip circles or leg swings: which one first? \ud83d\udc47"
+ },
+ {
+  "id": "GBL_K03",
+  "page": "GBL",
+  "channel": "facebook",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "38,351 IG views, 15.0 s avg watch, skip 19.3% at ~48 h (WINNER)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "caption": "Brows look drawn on by lunchtime? \u270f\ufe0f\nSwipe through 4 brow duels: foundation first, daylight tweezing, the arm's-length check and a lighter grip on the pencil.\nTeam 1 or Team 2 on the last one? Comment 1 or 2 \ud83d\udc47\nGlow & Brow Lab posts a new brow idea most days: follow along\nWhich duel do you lose most mornings?\nAI-generated images.\n#browroutine #beautyafter50 #browpencil #makeuptips",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "08:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 next-day carousel of GBL_A02 (RM_A02d pair bank), 5 slides from own riser frames, carousel5.py, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K03_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K03_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K03_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K03_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K03_d11_5.jpg"
+  ],
+  "first_comment_fb": "Slide 5 is the checklist \ud83d\udc95 Which one are you doing differently tomorrow?"
  }
 ]
