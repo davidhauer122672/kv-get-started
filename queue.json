@@ -2030,5 +2030,43 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R12_d11_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R12_d11_up.mp4",
   "cover_offset_ms": 1000
+ },
+ {
+  "id": "GBL_R13",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A01 (tweezers vs spoolie)",
+   "library_id": "A01",
+   "outlier": "176,843 IG views, 17.6 s avg watch, skip 18.5% at ~72 h (WINNER, ~140x GBL IG median)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "caption": "Doing your brows under the harsh bathroom light? \ud83d\udca1\nDaylight from a window shows what your brows really look like, and a spoolie beats the tweezers most mornings.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for a brow duel most days \ud83d\udc95\nAI-generated video.\n#browhacks #daylightmakeup #over50beauty #browhabitswaps",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "19:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of GBL_A01/A02 riser pairs + 2 new pair clips, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R13_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R13_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "caption_tiktok": "Doing your brows under the harsh bathroom light? \ud83d\udca1\nDaylight from a window shows what your brows really look like, and a spoolie beats the tweezers most mornings.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for a brow duel most days \ud83d\udc95\nAI-generated video.\n#browhacks #daylightmakeup #over50beauty #browhabitswaps"
  }
 ]
