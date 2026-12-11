@@ -1950,7 +1950,8 @@
   "date": "2026-12-11",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1c3196b64bd9c0f1d8a827",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 0,
   "lane": "E",
@@ -2342,7 +2343,8 @@
   "date": "2026-12-11",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:buffer:6b1c3188b64bd9c0f1d89a83",
+   "first_comment": "ok:ig"
   },
   "credits": 0,
   "lane": "A",
