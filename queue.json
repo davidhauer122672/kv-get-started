@@ -2181,5 +2181,43 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X05_d11_up.mp4",
   "cover_offset_ms": 1000,
   "caption_tiktok": "Brow powder ending up on your cheeks? \ud83d\ude05\nTap the brush on your hand first, then short light strokes from the arch out and a clear gel to finish.\nTapper or loader? Comment 1 or 2 \ud83d\udc47\nFollow Glow & Brow Lab for more 20-second brow fixes\nAI-generated demo video.\n#browpowder #makeuptips #over50beauty #browhacks"
+ },
+ {
+  "id": "GBL_X06",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "bottom",
+  "format": "video",
+  "format_id": "S3-DgGAHO",
+  "format_source": {
+   "account": "emilytassimakeup (SRC-003)",
+   "library_id": "S3-DgGAHO",
+   "outlier": "beauty comment magnet, bottom only (formats_check Dec 11: USE to Dec 14, D-026 confirmed)",
+   "recipe": "\"5 things to start now\" car text block"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "#ad Makeup sitting on tired-looking skin by noon? \u2728\n5 things to start now: SPF every morning (winter too), a gentle cleanser at night, moisturizer on still-damp skin, water with breakfast, a fresh pillowcase every week.\nType RADIANT in the comments for The 7-Day Glow Checklist for Skin Over 50 by DM, plus our NAD+ pick (affiliate link) \ud83d\udc8c Follow first so it lands.\nAbout NAD+: skin cells use NAD+ for energy and everyday repair work, like every cell; levels tend to decline with age; research on NAD+ supplements and skin is still early.\nTalk to your doctor before starting a supplement.\nWhich of the 5 is already on your list?\nAI-generated video. Marisol is an AI character.\n#skinover50 #winterskincare #matureskin #glowroutine\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "RADIANT",
+  "date": "2026-12-11",
+  "slot": "20:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 23.75,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): Marisol in the car: 1 gpt_image_2_6 still (0.75) + grok_video_v15_lite 15 s + 8 s (23); 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X06_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X06_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "first_comment": "#ad RADIANT below = the 7-Day Glow Checklist in your DMs (NAD+ pick inside, affiliate link) \ud83d\udc8c Start with the damp-skin moisturizer step tonight. Talk to your doctor before starting a supplement."
  }
 ]
