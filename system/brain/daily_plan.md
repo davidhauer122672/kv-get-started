@@ -34,6 +34,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-11 (made Dec 10 19:41) | 27 of 27 queued (25 made tonight + MSL_F01, MSL_F02): 13 top + 1 queued top / 11 middle / 2 bottom | **Higgsfield 173.5** (18 gpt_image_2_6 stills x 0.75 = 13.5; 18 grok_video_v15_lite clips = 160 s x 1 credit); Flow 0 (browser-only tool, not reachable from the cloud run) | Higgsfield balance 2,601 -> **2,427.5** (read 01:4x UTC Dec 11); **572.5 of 3,000** month to date | day over the ~124/day room by ~50; month still under pace (572.5 vs ~1,065 for Dec 1-11); Dec 12-31 leaves ~121/day | 7 generated videos (bottoms, J5 arms, 2 G5 remakes, CEC); 10 re-cuts and 8 carousels at 0 credits |
 | 2026-12-10 CLOSED (evening review 21:13) | 24 of 27 grid posts out by 21:16 + David's repost GBL_A01_RP1; 21:20 slot (GBL_R08, GBL_X04, MSL_X07) firing at 21:22 = 26 of 27 expected; GBL_X03 held (GBL IG cap) | Day total: Flow 70 (Dec 11 F01/F02) + Higgsfield 173.5 (Dec 11 production) | Higgsfield **572.5 of 3,000** (balance 2,427.5 ultra, read 02:16 UTC Dec 11); Flow 70 this cycle (balance 980) | month under pace (572.5 vs ~968 for Dec 1-10); Dec 11-31 leaves ~116/day Higgsfield | 1 channel per post held; GBL IG 4th post = David's repost |
 | 2026-12-11 (morning plan 07:44) | 27 of 27 queued and Brain-approved (15 top / 10 middle / 2 bottom); 2 posted at 07:22 (MSL_RM_A02c IG, MSL_K03 FB) | 0 since the Dec 10 close (Higgsfield balance 2,427.5 ultra, read 12:44 UTC); Flow not readable from the cloud run (last 980) | Higgsfield **572.5 of 3,000** | month under pace (572.5 vs ~1,065 for Dec 1-11); Dec 12-31 has room for ~121/day | tonight's 19:41 production makes Dec 12 (incl. GBL_X07 ~15 credits) |
+| 2026-12-11 (Flow morning videos, lane B) | 2 videos for Dec 12 queued + approved: MSL_F03 (IG 19:20 bottom, M14, WINDDOWN #ad), CEC_F01 (FB 09:20 top, T04, J5 transplant arm) | **Flow 70** (7 Veo 3.1 Lite shots kept x 10, incl. 1 retake; 2 'audio generation failed' outputs refunded); Nano Banana 3 images 0 (24 frames + 1 Character portrait); Higgsfield 0 | Flow balance 980 -> **970** read 13:3x UTC (includes the day's +50 unlock; refunds may still be landing) | under the 80/day Flow cap by 10 | Flow Character "Evelyn CEC" created; Dec 12 now has 25 open slots for the 19:41 production |
 
 ### Higgsfield generation log 2026-12-11 (production Dec 10 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -46,6 +47,23 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | GBL_X05 (T04) | gpt_image_2_6 x2 + grok 6 + 15 s | Marisol overloaded brow brush puff / tap-off, light strokes, clear gel | 2 + 2, used | 1.5 + 21 |
 | CEC_X04, CEC_K01, CEC_K02 | gpt_image_2_6 x4 + grok 15 + 8 s | Evelyn: sofa+phone (rushed), armchair+book (slow), counter calf raises, seated reach | 4 + 2, used | 3 + 23 |
 First-try usable 36 of 36. Total 173.5; balance after 2,427.5.
+
+### Flow generation log 2026-12-11 (Dec 12 lane B; project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034)
+| # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
+|---|---|---|---|---|---|---|
+| C1 | Character "Evelyn CEC" | Nano Banana 3, character builder | Evelyn per cast.md: white hair in a loose braid, cream cable-knit sweater, late sixties, calm | 1 portrait | 0 | 980 |
+| I1-I3 | start frames MSL_F03 S1-S3 | Nano Banana 3, 9:16, 2K, x4, Characters Joan MSL + Ray MSL | kitchen clear-up with clock at 7; arm-in-arm dusk walk under Christmas lights; sofa, TV off, paper books | 12 images, best 1 of 4 per shot | 0 | 980 |
+| I4-I6 | start frames CEC_F01 S1-S3 | Nano Banana 3, 9:16, 2K, x4, Character Evelyn CEC | sofa + phone, cold mug (sheepish); phone into wicker basket by the door; armchair, steaming mug, book | 12 images, best 1 of 4 per shot | 0 | 980 |
+| V1 | MSL_F03 S1 | Veo 3.1 Lite, Frames, 9:16, 720p, 8 s, x1 | locked-off: stack plates, wipe table, shared laugh, clock stays visible | 1 | 10 | used |
+| V2 | MSL_F03 S2 | Veo 3.1 Lite, Frames, 9:16, x1 | camera walks backwards, arm-in-arm stroll, she laughs | 0 (Flow "audio generation failed") | 0 (refunded) | - |
+| V3 | MSL_F03 S3 | Veo 3.1 Lite, Frames, 9:16, x1 | locked-off: page turn, smile, both wave goodnight, TV stays off | 1 | 10 | used |
+| V4 | CEC_F01 S1 | Veo 3.1 Lite, Frames, 9:16, x1 | locked-off: sips without looking, tea is cold, comic grimace + sigh | 1 | 10 | used |
+| V5 | CEC_F01 S2 | Veo 3.1 Lite, Frames, 9:16, x1 | phone into basket, satisfied pat, walks off lightly | 1 | 10 | used |
+| V6 | CEC_F01 S3 | Veo 3.1 Lite, Frames, 9:16, x1 | steam, slow sip, eyes close, settles with book | 1 | 10 | used |
+| V7 | MSL_F03 S2 retry (same prompt) | Veo 3.1 Lite, Frames, 9:16, x1 | as V2 | 0 (Flow "audio generation failed" again) | 0 (refunded) | - |
+| V8 | MSL_F03 S2 retake (the one retake; second walk frame, reworded, no "footsteps"/"no music" audio lines) | Veo 3.1 Lite, Frames, 9:16, x1 | camera glides backwards, arm in arm on snowy sidewalk, he laughs, soft winter ambience | 1 | 10 | used; balance read after all shots **970** |
+All 6 used shots upscaled to 1080p free, downloaded to the Mac (Downloads), staged and joined with `system/flow23.py` (MSL 7.5 + 7.5 + 8 s, CEC 8 + 7 + 8 s = 23.0 s). First-try usable 5 of 6 kept shots (the walk needed the retake; both Veo audio failures were on that walking prompt — lesson candidate for ck-pro-prompt-eng: on "audio generation failed", drop explicit sound lists from the prompt).
+Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC facebook 09:20 top** (CEC_F01, J5 arm per the 06 ET T04 pre-packet) and **MSL instagram 19:20 bottom** (MSL_F03, the 06 ET M14 WINDDOWN pre-packet). Dec 12 now has 25 open slots.
 
 ### Flow generation log 2026-12-10 (project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034)
 | # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
