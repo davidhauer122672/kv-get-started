@@ -2303,5 +2303,47 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K04_d11_5.jpg"
   ],
   "first_comment_fb": "Walk, counter, clothes, book or bedtime: which one would change your evening most? \ud83d\udc47"
+ },
+ {
+  "id": "MSL_K05",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "M03",
+  "format_source": {
+   "account": "agelessella.nad",
+   "library_id": "M03",
+   "outlier": "72.8x (formats_check Dec 11: USE, fresh to Dec 27)",
+   "recipe": "mobility list as a 5-slide carousel"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "Floor to standing feeling harder lately? \ud83e\uddd8\nSwipe for a simple 4-step way up: roll to your side, come onto one knee, hand on the knee, then stand slowly with a sofa arm nearby.\nSave it and practise it once tonight \ud83d\udccc\nCheck with your doctor first if you have joint or balance problems.\nFollow Mind & Sleep Lab for easy movement after 50\nWhich step is hardest for you?\nAI-generated images. Ray is an AI character.\n#mobilityover50 #strongerafter50 #movementmatters #healthyaging\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "12:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): carousel, 5 slides on tonight's Ray stills/clips, carousel5.py, 0 extra credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K05_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K05_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K05_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K05_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K05_d11_5.jpg"
+  ],
+  "first_comment": "Save it and try step 1 tonight \ud83d\udccc Which step feels hardest right now?"
  }
 ]
