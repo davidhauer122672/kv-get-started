@@ -595,3 +595,71 @@ remakes are read.
 Carried from shifts: first_comment.md NAD+ line now Part 6.2 word for word (fact check 18 ET). Not done: renaming
 R_SHIFT in sops.py to "improvement shift every 6 hours" and rebuilding the agents (records D-030; the run's tool check
 refused the rebuild, left for David or the next run).
+
+## Improvement shift 2026-12-11 06 ET (Brain; 0 credits)
+Last commit 00:17 ET (~6 h old): no collision. qa_check before: 27/27 Dec 11 PASS, 0 BLOCK. Runner safety before 07:22:
+0 past-date posts pending (GBL_X03 held; the 10 `err` entries are known first-comment failures, not posts).
+
+### 1. Fix: backup links of the 3 hook-fixed videos (ck-pro-asset-lib)
+GBL_R09 (YT 11:20), GBL_R11 (TT 14:20), MSL_R06 (YT 18:20) were re-rendered at 00 ET under the same file names. Primary
+raw URLs verified 200 with the new sizes (9.67 / 12.10 / 8.97 MB). The `@media` jsdelivr backup could still serve the
+cached hookless cut (jsdelivr is not reachable from the cloud run to check), so `video_url_alt` on all 3 now points at
+commit 4712381 (`@47123810…/v/…`), which can only serve the fixed file. No other Dec 11 item was re-rendered.
+
+### 2. Dec 12 format map (ck-int-comp-mgr; formats_check --write, --date 2026-12-12/13)
+Usable Dec 12: beauty 18, health_msl 14, health_cec 5, animated 4, transplant 11, nad_dfy 10. **CEC drops to 4 on Dec
+13** (S3C-Df_Uxz's last day is Dec 12): use it on Dec 12; D-027 borrows (M03, S3-Df2ych, S3-DezQMY, S3-DgNlYH) cover
+the gap until the Sunday Dec 13 refresh. Expiring soon: S3-DgGAHO / S3-DgGYaX / N502 / N506 Dec 14, B26 Dec 19.
+J5 arm for Dec 12 (none of T01-T03, P-009; no product, keyword or #ad on TikTok, 6.4):
+- **MSL TT 09:20 top, T10** (Ray, split screen, labels "MORNING A" / "MORNING B"): hook "Dragging yourself out of bed
+  every day? / Same morning, two ways" · pairs: snooze three times / up with the first alarm, curtains open · phone in bed
+  / glass of water by the window · skip breakfast / eggs and toast at the table · drive to the corner shop / walk there ·
+  18-23 s card "Team 1 or Team 2? Comment 1 or 2". Movement and habit only, no outcome facts.
+- **GBL TT 19:20 top, T10** (Marisol, split screen "RUSHED" / "2 MINUTES"): hook "Brows look harsh by lunchtime? / Same
+  brows, two mornings" · pairs: brows brushed flat / brushed up and out · pencil a shade too dark / a shade lighter than
+  the hair · both brows done at once in a hurry / one at a time, start points matched · card "Team 1 or Team 2? Comment
+  1 or 2". Look-only, no product or brand on screen. Not in the R01 pair bank, GBL_X05 (T04) or GBL_RM_A02c pairs.
+- **CEC FB 09:20 top, T04** (Evelyn, Problem vs Solution): hook "Tea gone cold again while you scroll?" · 0-4 s THE
+  PROBLEM: phone in hand, steam stops, comic sigh · 4-5 s VS · 5-18 s THE SOLUTION: phone into a basket by the door, kettle
+  on, lamp and a book in the armchair, a slow warm sip · card "Basket or no basket? Comment 1 or 2". Habit only.
+CEC Dec 12 then: 14:20 middle **S3C-Df_Uxz** (last usable day; "Read caption" cue), 18:20 bottom below.
+
+### 3. Dec 12 bottom pre-packets (ck-str-funnel + ck-cre-caption-writer + ck-qac-health + ck-qac-disclosure)
+Dec 12 is even: bottom = MSL IG 19:20 (WINDDOWN), GBL IG 20:20 (rotation D-028: Dec 11 RADIANT -> **BROWS**), CEC FB
+18:20 (magnesium, D-022 link in caption, no keyword). All three passed qa_check as scratch items (PASS; only the
+other-channel first-comment warning). D-021 scan vs same-page Dec 5-12 captions: whole caption max 0.49 (MSL), 0.70
+(CEC), every non-required line < 0.80. Caught and fixed while drafting: MSL's first draft reused MSL_X02's question
+word for word and two of its M14 rules (last coffee before noon, phone in the kitchen); CEC's hashtag set shared 3 of 4
+tags with CEC_X02.
+- **MSL IG 19:20, WINDDOWN, format M14** (numbered rules, usable to Dec 24; Joan & Ray, ages only as on-screen AI labels,
+  Part 5.2). Hook centered from frame 1: "Still scrolling at midnight? / 3 evening rules we never break / Comment
+  WINDDOWN". Beats: 0-3 hook · 3-8 rule 1 dinner plates cleared, clock at 7 · 8-13 rule 2 coats on, walk round the block
+  · 13-18 rule 3 TV off, paper books on the sofa · 18-21 both wave goodnight · 21-23 "Read caption" cue (no emoji on
+  screen). Nobody holds or mentions NAD+ (5.3). Stills: Joan + Ray descriptors from `prompt_library.md`.
+  Caption: `#ad Still scrolling at midnight? 🌙` / `3 evening rules, no exceptions: dinner wrapped up by 7, a 10-minute walk round the block after, and the TV off at 10 with a paper book instead.` / `Want all 7 nights? Comment WINDDOWN for the free wind-down list by DM, with our NAD+ pick inside (affiliate link). Tap follow first so it can reach you.` / `About NAD+: a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.` / `Talk to your doctor before starting a supplement.` / `Rule 1, 2 or 3: which would you break first?` / `AI-generated video. Joan and Ray are AI characters.` / `#bedtimeroutine #over50life #eveninghabits #screenfree` / `General education, not medical advice.`
+  First comment: `#ad Type WINDDOWN and the free 7-night list lands in your DMs (NAD+ pick inside, affiliate link) 📋 The 10-minute walk is the easiest one to try tonight. Talk to your doctor before starting a supplement.`
+- **CEC FB 18:20, magnesium, format S3C-DezQMY** (walk-then-add moves, usable to Dec 21). Evelyn: hallway stroll, then
+  shoulder rolls, ankle circles in a chair, a slow wall push (not CEC_X04's calf raises or seated reach). 23 s, labels
+  per move, AI label throughout. No sleep or muscle outcome claims; the fact is Part 6.2 word for word.
+  Caption: `#ad Restless after dinner? 🍂` / `A slow 10-minute stroll down the hall or round the block, then three gentle moves: shoulder rolls, ankle circles in a chair, and a slow wall push.` / `About magnesium: a mineral used in hundreds of body processes, including muscle and nerve function; many adults don't get enough from food; research on magnesium and sleep is limited and mixed. Ask a doctor first if you're on medication or have kidney problems.` / `Link's in the caption 👇 Our magnesium pick (affiliate link, #ad): https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas` / `Talk to your doctor before starting a supplement.` / `Which move would you add to your evening?` / `Like slow evenings? Tap follow, tomorrow brings a new one` / `AI-generated video. Evelyn is an AI character.` / `#calmevening #afterdinnerwalk #slowliving #over60` / `General education, not medical advice.`
+  First comment (FB): `Stroll first, then the three moves 🍂 Our magnesium pick: https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas (affiliate link, #ad). Talk to your doctor before starting a supplement.`
+- **GBL IG 20:20, BROWS: remake GBL_X03 at 23 s** (held Dec 10 on the cap, never posted; format S3-DgGYaX bottom-only,
+  usable to Dec 14). Its caption and first comment already passed QA and carry the Christmas gift line (Part 4.8, no
+  price). Extend the 8 s file to 23 s with 2 more beats of the same text-list shot (D-032): one new 15 s grok clip from
+  the same Marisol frame (15 credits; not a zoom on the still, which Part 4.4 does not count as motion). Queue as a new id (e.g. GBL_X07,
+  `remake_of: GBL_X03`) and leave GBL_X03 held; caption_scan will list GBL_X07 vs GBL_X03 as a match, which is expected
+  (X03 never ran). If S3-DgGYaX is past its date when this runs later than Dec 14, pick B23 instead.
+- All three: `ad` + `affiliate` true, `#ad` first, doctor line, education footer on health, AI label, one channel,
+  3-5 hashtags, 1-3 emoji. Re-run caption_scan before `queue add`.
+
+### 4. Asset: `system/brain/prompt_library.md` (ck-pro-prompt-eng)
+The SOP's prompt library did not exist; tonight's prompts lived only as short notes in the ledger. Pulled the full
+prompts of the Dec 10-11 stills from Higgsfield history (read-only, 0 credits): cast descriptors, 8 photoreal one-shots,
+6 split-screen / problem-solution halves and the A01 cartoon template, all first-try usable (36/36 Dec 11). For the
+evening review: list it in Compendium Part 16 (with caption_scan.py and hook_reoverlay.py) if approved.
+
+### 5. Carried for the evening review
+Better (2) carousel trigger from the Dec 10 review: GBL_K02 / MSL_K01 24 h reads land ~12-13 ET today; if either is
+still < 50 views, tonight's Dec 12 carousels lead slide 1 with the riser frame and a pain-point hook. Open from
+earlier shifts: sops.py R_SHIFT text (P-012), beats_render configs not saved next to outputs (ck-pro-post-mgr
+candidate). Credits: 0 used by this shift.

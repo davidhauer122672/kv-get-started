@@ -14,3 +14,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-11 (improvement shift 06 ET): pinned video_url_alt of GBL_R09, GBL_R11, MSL_R06 (re-rendered 00 ET under the same names) to commit 4712381; primary raw URLs verified 200 at the new sizes. Result: 0 Dec 11 items whose backup route can serve a stale cut (was 3). Candidate lesson: when a hosted file is replaced in place, pin its jsdelivr alt to the fixing commit the same run, because the @branch CDN cache can keep the old file (evidence: 3 items; cache not checkable from the cloud).

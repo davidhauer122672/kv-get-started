@@ -19,3 +19,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - PROMOTED (2026-12-10 evening review): see Active lessons.
+- 2026-12-11 (improvement shift 06 ET): built system/brain/prompt_library.md from the full Dec 10-11 still prompts (Higgsfield history, read-only): cast descriptors, 8 one-shots, 6 split/problem-solution halves, A01 cartoon template. Result: 0 -> 20 reusable first-try-usable prompts on file. No candidate lesson.

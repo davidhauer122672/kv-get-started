@@ -24,3 +24,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - INCIDENT 2026-12-10 (QA bounce, minor): first draft of the Dec 11 captions had 21 line collisions (caption_scan), 10 lines reworded before queueing. Nothing shipped. Counted at Monday grading.
+- 2026-12-11 (improvement shift 06 ET): Dec 12 bottom captions + first comments for MSL_X11 (WINDDOWN, M14) and CEC_X05 (magnesium, D-022 link). Result: qa_check PASS as scratch items; D-021 whole-caption max 0.49 / 0.70. Candidate lesson: before writing a caption on a format the page used in the last 7 days, read that post's caption first (evidence: MSL draft reused MSL_X02's question word for word and 2 of its 3 M14 rules; 1 item).

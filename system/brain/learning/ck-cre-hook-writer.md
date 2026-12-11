@@ -16,3 +16,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-11 (improvement shift 06 ET): 3 J5 hooks for Dec 12 (MSL T10, GBL T10, CEC T04) and the MSL M14 bottom hook, pain point first (D-020), none of T01-T03. Result: 4 hooks, 0 overlaps with the R01 bank, GBL_X05 or the A02c pairs. No candidate lesson.
