@@ -2250,7 +2250,8 @@
   "date": "2026-12-11",
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1beb4ea2410f7c17079816",
+   "first_comment": "ok:fb"
   },
   "credits": 0,
   "lane": "A",
@@ -2528,7 +2529,8 @@
   "date": "2026-12-11",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17935929789161516",
+   "first_comment": "ok:ig"
   },
   "credits": 26,
   "lane": "D",
