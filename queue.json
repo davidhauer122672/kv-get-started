@@ -1674,5 +1674,47 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K01_d11_5.jpg"
   ],
   "first_comment_fb": "Rushed or slow tonight? \ud83d\udc47 No judgement, most of us are a bit of both."
+ },
+ {
+  "id": "CEC_K02",
+  "page": "CEC",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "M03",
+  "format_source": {
+   "account": "agelessella.nad (D-027: CEC may use MSL mobility formats in calm-evening framing)",
+   "library_id": "M03",
+   "outlier": "72.8x (formats_check Dec 11: USE, fresh to Dec 27)",
+   "recipe": "mobility list as a 5-slide carousel"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "Stiff after an evening in your chair? \ud83c\udf3f\nSwipe for 4 gentle seated moves: a tall reach, ankle circles, shoulder rolls and slow neck tilts. Slow and easy, five minutes.\nSave this for after dinner \ud83d\udccc\nJoint or balance problems? Ask your doctor before trying these.\nJoin Calm Evening Club for gentle evenings after 60\nWhich move feels best for you?\nAI-generated images. Evelyn is an AI character.\n#gentlemovement #over60 #chairstretch #eveningcalm\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "14:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 1.5,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): carousel on 2 gpt_image_2_6 stills of Evelyn (1.5), carousel5.py; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K02_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K02_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K02_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K02_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K02_d11_5.jpg"
+  ],
+  "first_comment_fb": "Which one are you trying tonight: reach, ankles, shoulders or neck? \ud83d\udc47"
  }
 ]
