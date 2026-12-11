@@ -16,3 +16,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (morning plan 07:44 ET): bottom slots: MSL_X09 WINDDOWN, GBL_X06 RADIANT (rotation after BROWS Dec 10), both in KEYWORDS_LIVE; HAIRLINE/NAILPEN not offered. #ad today MSL 1 / GBL 1 / CEC 0. Candidate lesson: none.

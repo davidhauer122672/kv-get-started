@@ -20,3 +20,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (morning plan 07:44 ET): Dec 11 grid mapped in daily_plan.md: 27/27 queued, 15 top / 10 middle / 2 bottom (production note said 14/11; GBL_R14 is tagged top as the grid has it). Long form still unmade (P-013 raised). Candidate lesson: count the mix from the queue funnel tags, not the production note (evidence: Dec 11 note off by one).

@@ -14,3 +14,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (morning plan 07:44 ET): health check: compendium_check in sync (v1.11, 0 fixes), inbox empty, Higgsfield read 2,427.5 OK; Flow not reachable from the cloud run. Result: 0 incidents. Candidate lesson: none.

@@ -13,3 +13,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (morning plan 07:44 ET): slot check: every account 3 posts >= 2 h apart, one channel per item, CEC 18:20 middle on the odd date. Result: 0 conflicts. Candidate lesson: none.
