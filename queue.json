@@ -2495,5 +2495,43 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R08_d11_up.mp4",
   "cover_offset_ms": 1000,
   "caption_tiktok": "Wired at bedtime? \u2615\nLate coffee, an energy drink, sour gummies, cake at 10 PM: four evening habits and the lighter picks our brains went for instead.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for more bedtime swaps\nAI-generated video.\n#eveningswaps #caffeine #over50 #bedtimesnack\nGeneral education, not medical advice."
+ },
+ {
+  "id": "MSL_RM_A02c",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_A02 (spicy wings vs oatmeal)",
+   "library_id": "A01",
+   "outlier": "1,944 IG views, 14.3 s avg watch at ~48 h (~15x MSL IG median, WINNER)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_A02",
+  "caption": "Kitchen raid every night? \ud83c\udf70\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nA few berries, a small bowl of popcorn or a warm caffeine-free mug: lighter picks that feel easier late in the evening.\nSend this to your 11 PM snack partner \ud83d\ude05\nFollow Mind & Sleep Lab for a new bedtime duel most nights\nCake or berries: what's on your plate at 10 PM?\nAI-generated video.\n#latenightsnack #over50 #eveninghabits #sleepfoodchoices\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "07:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 26,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 remake of MSL_A02 with 4 new pairs: 4 gpt_image_2_6 stills (3 credits) + 4 grok_video_v15_lite clips 5+5+5+8 s (23 credits); 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_RM_A02c_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_RM_A02c_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "first_comment": "1 or 2? \ud83d\udc47 And be honest: cake or berries in your kitchen right now?"
  }
 ]
