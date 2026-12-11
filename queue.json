@@ -2660,5 +2660,45 @@
    "2026-12-11 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered pain-point hook + comment reason, D-020/D-023)"
   ],
   "brain": "approved 2026-12-12"
+ },
+ {
+  "id": "CEC_F01",
+  "page": "CEC",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "T04",
+  "format_source": {
+   "account": "SRC-002 (course hook tracker)",
+   "library_id": "T04",
+   "outlier": "13M views (formats_check Dec 12: USE, fresh to Jan 24, D-026 confirmed)",
+   "recipe": "skill ck-vs-hooks H1 Problem vs Solution; 06 ET shift J5 pre-packet (CEC FB 09:20)"
+  },
+  "test_arm": "transplant",
+  "remake_of": null,
+  "cover_offset_ms": 1500,
+  "caption": "Tea gone cold again while you scroll? \u2615\nTry this tonight: the phone goes in a basket by the door, the kettle goes on, and the armchair wins.\nBasket or no basket? Comment 1 for basket, 2 for no basket \ud83d\udc47\nNew here? Follow Calm Evening Club for one slow evening idea a day\nWhat would you do first with a phone-free hour?\nAI-generated video. Evelyn is an AI character.\n#calmevening #phonefree #teatime #over60\nGeneral education, not medical advice.",
+  "first_comment_fb": "1 or 2? \ud83e\uddfa And which tea goes in your evening mug?",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-12",
+  "slot": "09:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "B",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_F01_d12_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_F01_d12_up.mp4",
+  "flow_credits": 30,
+  "history": [
+   "2026-12-11 Flow morning videos (lane B, D-033): 3 x Veo 3.1 Lite 8 s Frames shots (cold-tea problem, phone into basket, armchair sip) from Nano Banana 3 start frames with new Flow Character Evelyn CEC; all first try; free 1080p upscale; joined to 23 s with system/flow23.py (centered hook from frame 1, AI label throughout, closing card); one channel (D-017)",
+   "2026-12-11 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; 23 s, D-032; centered pain-point hook + comment reason, D-020/D-023)"
+  ],
+  "brain": "approved 2026-12-12"
  }
 ]
