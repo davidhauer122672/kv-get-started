@@ -2143,5 +2143,43 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_RM_A02c_d11_up.mp4",
   "cover_offset_ms": 1000,
   "first_comment": "1 or 2? \ud83d\udc47 Bonus question for the towel rubbers: how fast are you out the door in the morning?"
+ },
+ {
+  "id": "GBL_X05",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "T04",
+  "format_source": {
+   "account": "SRC-002 (course hook transplant)",
+   "library_id": "T04",
+   "outlier": "13M views (formats_check Dec 11: USE, fresh to Jan 24)",
+   "recipe": "Problem vs Solution (J5 transplant arm)"
+  },
+  "test_arm": "transplant",
+  "remake_of": null,
+  "caption": "Brow powder ending up on your cheeks? \ud83d\ude05\nTap the brush on your hand first, then short light strokes from the arch out and a clear gel to finish.\nTapper or loader? Comment 1 or 2 \ud83d\udc47\nFollow Glow & Brow Lab for more 20-second brow fixes\nAI-generated demo video.\n#browpowder #makeuptips #over50beauty #browhacks",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "10:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 22.5,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): J5 transplant arm: 2 gpt_image_2_6 stills (1.5) + grok_video_v15_lite 6 s + 15 s (21), solution clip slowed to 17 s; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X05_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X05_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "caption_tiktok": "Brow powder ending up on your cheeks? \ud83d\ude05\nTap the brush on your hand first, then short light strokes from the arch out and a clear gel to finish.\nTapper or loader? Comment 1 or 2 \ud83d\udc47\nFollow Glow & Brow Lab for more 20-second brow fixes\nAI-generated demo video.\n#browpowder #makeuptips #over50beauty #browhacks"
  }
 ]
