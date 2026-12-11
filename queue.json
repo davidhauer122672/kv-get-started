@@ -1910,7 +1910,8 @@
   "date": "2026-12-11",
   "slot": "11:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1c237d2db604a5088d56cf (Windsor daily limit)",
+   "first_comment": "skip:youtube"
   },
   "credits": 0,
   "lane": "E",
@@ -2298,7 +2299,8 @@
   "date": "2026-12-11",
   "slot": "11:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1c236ef0acc85badcf6042",
+   "first_comment": "ok:fb"
   },
   "credits": 0,
   "lane": "A",
