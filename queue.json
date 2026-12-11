@@ -2219,5 +2219,47 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X06_d11_up.mp4",
   "cover_offset_ms": 1000,
   "first_comment": "#ad RADIANT below = the 7-Day Glow Checklist in your DMs (NAD+ pick inside, affiliate link) \ud83d\udc8c Start with the damp-skin moisturizer step tonight. Talk to your doctor before starting a supplement."
+ },
+ {
+  "id": "MSL_K03",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "top",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_A02 (spicy wings vs oatmeal)",
+   "library_id": "A01",
+   "outlier": "1,944 IG views, 14.3 s avg watch at ~48 h (~15x MSL IG median, WINNER)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_A02",
+  "caption": "Dessert in bed again? \ud83c\udf50\nSwipe through 4 late-night duels: a pear at the table, sparkling water, a few crackers and a mug of warm broth.\nTeam 1 or Team 2 on slide 2? Comment 1 or 2 \ud83d\udc47\nFollow Mind & Sleep Lab: one small evening swap at a time\nWhich swap would you actually make?\nAI-generated images.\n#bedtimesnacks #over50health #snackswaps #eveningroutine\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "07:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 next-day carousel of MSL_A02 (RM_A02d pair bank), 5 slides 1080x1350 from own riser frames, carousel5.py, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K03_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K03_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K03_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K03_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K03_d11_5.jpg"
+  ],
+  "first_comment_fb": "Slide 5 has the whole list \ud83d\udccc Pear at the table or dessert in bed: which one is you?"
  }
 ]
