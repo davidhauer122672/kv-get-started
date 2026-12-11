@@ -861,7 +861,7 @@
   "date": "2026-12-10",
   "slot": "19:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1b42645731822981874d8a"
   },
   "remake_type": "new cut: marker pair then towel pair, new hook",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R07_d10_up.mp4",
@@ -1131,7 +1131,8 @@
   "date": "2026-12-10",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:buffer:6b1b426f03cb1d9c11a9a1ca",
+   "first_comment": "ok:ig"
   },
   "images": [
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K02_winddown_habits_1.jpg",
