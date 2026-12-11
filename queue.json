@@ -1716,5 +1716,43 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_K02_d11_5.jpg"
   ],
   "first_comment_fb": "Which one are you trying tonight: reach, ankles, shoulders or neck? \ud83d\udc47"
+ },
+ {
+  "id": "CEC_X04",
+  "page": "CEC",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "S3C-DgNlYH",
+  "format_source": {
+   "account": "coachgreen.pt (SRC-003, CEC mirror)",
+   "library_id": "S3C-DgNlYH",
+   "outlier": "health_cec TOP (formats_check Dec 11: USE, fresh to Jan 25)",
+   "recipe": "mobility, one shot at the kitchen counter, labelled moves"
+  },
+  "test_arm": "copy",
+  "remake_of": null,
+  "caption": "Legs restless after a long evening sitting? \ud83c\udf19\nThree slow moves at the kitchen counter: calf raises, small hip circles and gentle leg swings, holding on the whole time.\nSave this for tonight \ud83d\udccc\nCheck with your doctor first if you have joint or balance problems.\nJoin Calm Evening Club for slower evenings\nWhich move would you try first?\nAI-generated video. Evelyn is an AI character.\n#eveningstretch #over60women #gentlemoves #slowevening\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "18:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 23.75,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): Evelyn at the counter: 1 gpt_image_2_6 still (0.75) + grok_video_v15_lite 15 s + 8 s (23), \"Read caption\" cue; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_X04_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_X04_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "first_comment_fb": "Calf raises, hip circles or leg swings: which one first? \ud83d\udc47"
  }
 ]
