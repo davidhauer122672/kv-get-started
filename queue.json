@@ -1556,7 +1556,8 @@
   "date": "2026-12-11",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1c85dae4127730e12cb691",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F01_d11_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F01_d11_up.mp4",
@@ -1746,7 +1747,8 @@
   "date": "2026-12-11",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1c85e522c25a30de452988",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 23.75,
   "lane": "D",
@@ -2429,7 +2431,8 @@
   "date": "2026-12-11",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1c85fa6424bceeb2e6d528 (Windsor daily limit)",
+   "first_comment": "skip:youtube"
   },
   "credits": 0,
   "lane": "E",
