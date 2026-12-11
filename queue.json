@@ -2571,5 +2571,43 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X09_d11_up.mp4",
   "cover_offset_ms": 1000,
   "first_comment": "#ad Type WINDDOWN below for the free 7-night list (our NAD+ pick is in the DM too, affiliate link) \ud83d\udccb Easiest step to start with: the to-do list on paper, then lights down. Talk to your doctor before starting a supplement."
+ },
+ {
+  "id": "MSL_X10",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "T14",
+  "format_source": {
+   "account": "merquin_co",
+   "library_id": "T14",
+   "outlier": "16.65M views, 6,625x (formats_check Dec 11: USE, fresh to Jan 24)",
+   "recipe": "split-screen race with time labels (J5 transplant arm)"
+  },
+  "test_arm": "transplant",
+  "remake_of": null,
+  "caption": "Getting up off the floor harder every year? \ud83d\ude05\nLeft: the 10-minute struggle. Right: roll to the side, one knee, hand on the knee, stand.\nWhich half is you? Comment 1 or 2 \ud83d\udc47\nFollow for more everyday moves after 50\nAI-generated video. Ray is an AI character.\n#over50 #mobility #relatable #floortostand\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "20:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 25.5,
+  "lane": "D",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): J5 transplant arm: 2 gpt_image_2_6 stills (1.5) + 2 grok_video_v15_lite 12 s clips (24) composed side by side, slowed to 23 s; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X10_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X10_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "caption_tiktok": "Getting up off the floor harder every year? \ud83d\ude05\nLeft: the 10-minute struggle. Right: roll to the side, one knee, hand on the knee, stand.\nWhich half is you? Comment 1 or 2 \ud83d\udc47\nFollow for more everyday moves after 50\nAI-generated video. Ray is an AI character.\n#over50 #mobility #relatable #floortostand\nGeneral education, not medical advice."
  }
 ]
