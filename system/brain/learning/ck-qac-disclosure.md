@@ -20,3 +20,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-11 (improvement shift 12 ET): AI label (caption + on screen) and #ad/affiliate flags on MSL_F03 / CEC_F01: 2/2 correct; CEC_F01 top carries no product, keyword or #ad. Candidate lesson: none new.

@@ -731,3 +731,84 @@ Better (2) carousel trigger from the Dec 10 review: GBL_K02 / MSL_K01 24 h reads
 still < 50 views, tonight's Dec 12 carousels lead slide 1 with the riser frame and a pain-point hook. Open from
 earlier shifts: sops.py R_SHIFT text (P-012), beats_render configs not saved next to outputs (ck-pro-post-mgr
 candidate). Credits: 0 used by this shift.
+
+## Improvement shift 2026-12-11 12 ET (Brain; 0 credits)
+Last commit 11:23 ET (runner, ~50 min old): no collision. qa_check before: 29/29 PASS, 0 BLOCK (Dec 11 + 2 queued Dec 12).
+Windsor read 17:15 UTC, no cache age reported (IG + FB organic, read-only).
+
+### 1. QA: Dec 12 items already queued (ck-qac-mgr + ck-qac-health + ck-qac-disclosure)
+MSL_F03 (MSL IG 19:20 bottom, M14 WINDDOWN) and CEC_F01 (CEC FB 09:20 top, T04 J5) from this morning's Flow run: both
+23.01 s, 1080x1920, audio present. Frame check at 0.1 / 1 / 1.5 / 6 / 12 / 18 / 21.5 / 22.8 s: hook on screen from frame 1,
+centered, pain point first then the comment reason (D-020/D-023); every shot moves; AI label (with on-screen age labels
+on MSL) throughout; "Read caption" cue in MSL_F03's last 2-3 s; no emoji on screen; nobody holds or names a product.
+Captions: #ad first, Part 6.2 NAD+ line word for word, doctor line, education footer, AI label, 4 hashtags, 1-2 emoji;
+CEC_F01 has no product, keyword or #ad (top). caption_scan --from 2026-12-11 --only-pending: 0 collisions. No edits needed.
+The 19:41 production must not remake the 06 ET MSL WINDDOWN or CEC J5 packets: MSL_F03 and CEC_F01 are those packets.
+
+### 2. Research: 24 h carousel read (ck-ana-mgr + ck-ana-analyst; the Better (2) trigger from the Dec 10 review)
+| post | ch | posted (ET) | views / impressions | reach |
+|---|---|---|---|---|
+| GBL_K02 | IG | Dec 10 13:23 | 51 | 13 |
+| MSL_K01 | IG | Dec 10 12:23 | 5 | 3 |
+| MSL_K02 (#ad WINDDOWN) | IG | Dec 10 19:23 | 4 | 2 |
+| GBL_K01 | FB | Dec 10 12:22 | 2 | 2 |
+| MSL_K03 | FB | Dec 11 07:23 | 6 (~5 h) | 5 |
+| GBL_K03 | FB | Dec 11 08:23 | 0 (~4 h) | 0 |
+| MSL_K04 | FB | Dec 11 11:23 | 0 (~1 h) | 0 |
+Same window, videos: MSL_RM_A02c IG 1,338 views in ~5 h (skip 28.8%, 10.2 s avg), GBL_RM_A02c IG 1,631 in ~4 h (skip
+30.2%, 10.8 s avg); FB videos Dec 9-10 39-404 impressions. The trigger is met (both IG carousels < 50 at 24 h), but the
+fix it names is already in place: GBL_K02, MSL_K01 and today's GBL_K04 slide 1 already use the riser frame and a
+pain-point hook (MSL_K05 uses its M03 photo frame with a pain-point hook). So the likely cause is the carousel format's distribution on these new accounts, not slide 1. For the evening
+review: lane A (10 carousels/day, D-033) is producing ~0 reach; whether to move carousel slots to 0-credit 23 s re-cuts
+is a lane change for David (proposal), not a shift edit. Also read: 23 s remakes skip 29-30% vs 31-63% for the Dec 10
+6-10 s re-cuts: better, still above the 25% target.
+GBL_A01_RP1 (David's repost): 2,560 IG views, skip 23.8% at ~18.5 h; RISING at 24 h needs ~6.6k, so it is tracking
+below RISING (evidence for P-011).
+
+### 3. Research: Dec 12 format freshness (ck-int-comp-mgr; formats_check --write, --date 2026-12-12)
+Usable Dec 12: beauty 18, health_msl 15, health_cec 5, animated 4, transplant 12, nad_dfy 10 (library rewritten, no
+entries added). Unchanged from 06 ET: S3C-Df_Uxz last day Dec 12 (CEC 14:20); S3-DgGAHO / S3-DgGYaX / N502 / N506 expire
+Dec 14, B26 Dec 19. A01/A02 show "unverified" age: they run only as G5 remakes of our own WINNERS (Part 3.1).
+
+### 4. Asset: Dec 12 grid draft for the 19:41 production (ck-str-plan-mgr + ck-str-calendar)
+Even date: bottom = MSL IG (WINDDOWN), GBL IG (BROWS, rotation D-028), CEC FB (magnesium, D-022). Mix 15 / 9 / 3; 3 per
+channel, >= 2 h apart (checked per channel); every post one channel. Fixed items in bold.
+| slot | channel | funnel | format_id | lane | item |
+|---|---|---|---|---|---|
+| 07:20 | MSL IG | top | A01 (MSL_A02 G5) | D | 23 s remake, new pairs |
+| 07:20 | GBL FB | top | A01 (GBL_A02) | E | 23 s re-cut of GBL_RM_A02c footage, new hook |
+| 08:20 | MSL FB | top | A01 (MSL_A02) | E | 23 s re-cut of MSL_RM_A02c footage |
+| 08:20 | GBL IG | top | A01 (GBL_A01/A02) | E | 23 s re-cut, pairs not used on IG since Dec 9 |
+| 09:20 | CEC FB | top | T04 | B | **CEC_F01 (queued)** |
+| 09:20 | MSL TT | top | T10 (J5) | C | 06 ET packet "MORNING A / B" |
+| 09:20 | GBL YT | top | A01 | E | re-cut |
+| 10:20 | MSL YT | top | A01 | E | re-cut |
+| 10:20 | GBL TT | top | A01 | E | re-cut |
+| 11:20 | GBL FB | middle | A01 | A | carousel (or E, see item 2) |
+| 12:20 | MSL FB | middle | S3-DfP0gH / M03 | A | carousel (or E) |
+| 12:20 | GBL IG | middle | B10 / A01 | A | carousel (or E) |
+| 12:20 | MSL TT | middle | A03 | C | animated comparison, Read caption |
+| 13:20 | MSL IG | middle | M03 / S3-Df2ych | A | carousel (or E) |
+| 13:20 | GBL YT | middle | A04 | C | animated comparison, Read caption |
+| 14:20 | MSL YT | middle | M03 | C | text-motion on Nano Banana art |
+| 14:20 | GBL TT | middle | A01 | E | re-cut, Read caption |
+| 14:20 | CEC FB | middle | S3C-Df_Uxz | C | 06 ET (last usable day) |
+| 18:20 | CEC FB | bottom | S3C-DezQMY | D | 06 ET magnesium packet (Higgsfield; Flow lane B is spent) |
+| 18:20 | MSL FB | top | A01 | E | re-cut |
+| 18:20 | GBL FB | top | A01 | E | re-cut |
+| 19:20 | MSL IG | bottom | M14 | B | **MSL_F03 (queued)** |
+| 19:20 | GBL TT | top | T10 (J5) | C | 06 ET packet "RUSHED / 2 MINUTES" |
+| 20:20 | GBL IG | bottom | S3-DgGYaX | D | 06 ET GBL_X07 (remake_of GBL_X03, 15 credits) |
+| 20:20 | MSL TT | top | A01 | E | re-cut |
+| 21:20 | MSL YT | top | A01 | E | re-cut |
+| 21:20 | GBL YT | top | A01 | E | re-cut |
+Lanes: A 4 / B 2 / C 6 / D 3 / E 12 (D-033 table: A 10 / E 6). The draft moves 6 lane A slots to lane E because of item
+2's reads (More before New, 0 credits). If the Brain keeps the D-033 split at 19:41, swap the six E slots at 07:20 GBL
+FB, 08:20 MSL FB, 09:20 GBL YT, 10:20 MSL YT, 14:20 GBL TT and 18:20 GBL FB back to carousels (FB) or TikTok photo-mode
+posts. Higgsfield: 3 lane D items, ~29 + ~29 + 15 = ~73 credits, under the ~100/day pace. #ad: MSL 1, GBL 1, CEC 1.
+J5 arm: MSL TT T10, GBL TT T10, CEC FB T04 (one per page). Watch (Dec 10 note): 12 posts share A01/A02 footage; TT/YT
+reads are still stale in Buffer, so their results can't yet show whether the re-cuts hold there.
+
+### 5. Carried for the evening review
+Lane A reach (item 2) and the draft's E-for-A swap; P-011 evidence (RP1 below RISING); P-012/P-013 still open; Part 16
+listing for prompt_library.md, caption_scan.py, hook_reoverlay.py. Credits: 0 used by this shift.

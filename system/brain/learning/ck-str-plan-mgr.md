@@ -22,3 +22,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - 2026-12-11 (morning plan 07:44 ET): Dec 11 grid mapped in daily_plan.md: 27/27 queued, 15 top / 10 middle / 2 bottom (production note said 14/11; GBL_R14 is tagged top as the grid has it). Long form still unmade (P-013 raised). Candidate lesson: count the mix from the queue funnel tags, not the production note (evidence: Dec 11 note off by one).
+- 2026-12-11 (improvement shift 12 ET): Dec 12 27-slot grid draft in daily_plan.md (15 / 9 / 3, 3 per channel, >= 2 h spacing checked, 5 fixed items placed, ~73 Higgsfield credits planned); lane split A 4 / E 12 offered with the D-033 fallback swap listed slot by slot. Candidate lesson: none new.

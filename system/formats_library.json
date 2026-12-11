@@ -503,7 +503,7 @@
     "funnel_hint": "top",
     "est_posted": "2026-11-20",
     "expires": "2026-12-11",
-    "status": "expired",
+    "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
@@ -810,7 +810,7 @@
     "source_tool": "ViralHunter weekly refresh",
     "est_posted": "2026-11-28",
     "expires": "2026-12-19",
-    "status": "expiring",
+    "status": "fresh",
     "tier": "top",
     "bottom_only": false,
     "usable": true
@@ -1987,10 +1987,10 @@
     "length_s": 8,
     "est_posted": "2026-11-20",
     "expires": "2026-12-11",
-    "status": "expired",
+    "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": true
    },
    {
     "id": "T12",
@@ -3279,13 +3279,13 @@
    }
   ]
  },
- "checked": "2026-12-12",
+ "checked": "2026-12-11",
  "usable_counts": {
   "beauty": 18,
   "health_msl": 15,
   "health_cec": 5,
   "animated_comparison": 4,
-  "transplant": 11,
+  "transplant": 12,
   "nad_dfy": 10
  },
  "vh_refresh": {
