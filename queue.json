@@ -1912,7 +1912,8 @@
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of GBL_A01/A02 riser pairs + 1 new pair clip, new hook, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of GBL_A01/A02 riser pairs + 1 new pair clip, new hook, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)",
+   "2026-12-11 improvement shift 00 ET (ck-qac-mgr found, ck-pro-post-mgr fixed): frame check showed no hook text 0-23 s (blurred band only; Part 4.4 hook from frame 1); added the beats_render hook block (pill, hook_y 400, AI label) \"Brows thinner than they used to be?\" / \"Team 1 or Team 2?\", from the caption's own opener, no emoji; same file name and URL, still 23.03 s 1080x1920, 0 credits; re-checked at 0.03/1.0/12/22.5 s"
   ],
   "brain": "approved 2026-12-10 production run",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R09_d11_up.mp4",
@@ -1987,7 +1988,8 @@
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of GBL_A01/A02 riser pairs + 1 new pair clip, \"Read caption\" cue, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of GBL_A01/A02 riser pairs + 1 new pair clip, \"Read caption\" cue, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)",
+   "2026-12-11 improvement shift 00 ET (ck-qac-mgr found, ck-pro-post-mgr fixed): frame check showed no hook text 0-23 s (blurred band only; Part 4.4 hook from frame 1); added the beats_render hook block (pill, hook_y 400, AI label) \"Skin and brows looking tired by Friday?\" / \"Which team are you?\", from the caption's own opener, no emoji; same file name and URL, still 23.03 s 1080x1920, 0 credits; re-checked at 0.03/1.0/12/22.5 s"
   ],
   "brain": "approved 2026-12-10 production run",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R11_d11_up.mp4",
@@ -2415,7 +2417,8 @@
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of MSL_A01/A02 riser pairs + 2 new pair clips, \"Read caption\" cue, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut of MSL_A01/A02 riser pairs + 2 new pair clips, \"Read caption\" cue, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)",
+   "2026-12-11 improvement shift 00 ET (ck-qac-mgr found, ck-pro-post-mgr fixed): frame check showed no hook text 0-23 s (blurred band only; Part 4.4 hook from frame 1); added the beats_render hook block (pill, hook_y 400, AI label) \"Sweet cravings after dinner?\" / \"Team 1 or Team 2?\", from the caption's own opener, no emoji; same file name and URL, still 23.03 s 1080x1920, 0 credits; re-checked at 0.03/1.0/12/22.5 s"
   ],
   "brain": "approved 2026-12-10 production run",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R06_d11_up.mp4",

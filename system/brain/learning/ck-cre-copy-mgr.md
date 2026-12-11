@@ -21,3 +21,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-10 (improvement shift 12 ET): reworded CEC_X03 hashtags and the MSL_F01 follow line in fresh words after caption_scan.py hits; nothing else in either caption changed. Result: 0 line collisions >= 0.85 across pending Dec 10-11 items; qa_check 29/29 PASS. Candidate lesson: none new.
 
 - PROMOTED (2026-12-10 evening review): see Active lessons.
+- 2026-12-11 (improvement shift 00 ET): caption_scan.py --from 2026-12-11 on all 27 Dec 11 items. Result: 1 hit, MSL_X09 = MSL_K02 on the Part 6.2 NAD+ fact line, which must be quoted word for word (not a collision); after the scan fix 0 collisions; no caption changed. No candidate lesson.

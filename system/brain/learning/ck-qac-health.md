@@ -17,3 +17,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - NOT PROMOTED 2026-12-10 evening review: 2 items (bar is 3), and gate 3 already covers it; keep doing it as part of gate 3. (lesson: 'read a format's source hook against Part 6.1...')
+- 2026-12-11 (improvement shift 00 ET): read all 27 Dec 11 captions and first comments against Part 6/9. Result: AI label 27/27; education footer on 16/16 health items; #ad first + doctor line + Part 6.2 fact word for word on the 2 bottom posts (MSL_X09 WINDDOWN, GBL_X06 RADIANT), affiliate=true on both; 11/11 TikTok/YouTube items free of #ad, links and keyword offers; GBL_X05 demo labeled "AI-generated demo"; no first-person product use, prices, doses or outcome claims; 0 fixes. No candidate lesson.

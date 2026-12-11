@@ -14,3 +14,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - SENT TO DAVID 2026-12-10 evening review as proposal P-010 (changes qa_check, a shared tool). (lesson: 'warn only for the field the item's channel uses...')
+- 2026-12-11 (improvement shift 00 ET): caption_scan.py now skips the 4 Compendium 6.2 approved-fact lines (NAD+ ENERGY, NAD+ GLOW, magnesium, Solae stamp) like the other required lines; advisory script only, no gate changed. Result: false positives 1 -> 0 on the Dec 11 queue. Candidate lesson: any line the Compendium requires word for word belongs in the scan's skip list (evidence: MSL_X09/MSL_K02 hit; 1 item).

@@ -16,7 +16,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 THRESH = 0.85
 REQUIRED = (re.compile(r'ai[- ]generated', re.I), re.compile(r'general education, not medical advice', re.I),
             re.compile(r'talk to your doctor', re.I), re.compile(r'^#ad$', re.I), re.compile(r'^\(?affiliate link', re.I),
-            re.compile(r'^team 1 or team 2\? comment 1 or 2', re.I))  # G3 series line (Compendium 4.6) repeats by rule
+            re.compile(r'^team 1 or team 2\? comment 1 or 2', re.I),  # G3 series line (Compendium 4.6) repeats by rule
+            # Compendium 6.2 approved facts must be quoted word for word, so they repeat by rule (shift 2026-12-11 00 ET)
+            re.compile(r'a molecule every cell uses to turn food into energy', re.I),
+            re.compile(r'skin cells use nad\+ for energy and everyday repair work', re.I),
+            re.compile(r'a mineral used in hundreds of body processes', re.I),
+            re.compile(r'stamp, press, done', re.I))
 
 
 def lines(item):
