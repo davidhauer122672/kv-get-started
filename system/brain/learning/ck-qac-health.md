@@ -11,5 +11,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (production 19:41, Dec 10 items): No treats/cures/prevents, no prices or doses; mobility posts say 'skip anything that hurts'. Food swaps written as lighter/heavier habits only (P-004 still open; no outcome facts used).
 - 2026-12-10 (improvement shift 18 ET): pre-screened the 12 ET shortlist for the Dec 11 MSL bottom slot: N504 (source hook 'Botox, fillers... but') and N507 (before/after 'skin when my energy was gone') both run into Part 6.1; steered production to N605 (MSL) and S3-DgGAHO (GBL). Result: 2 likely gate-3/6.1 holds headed off before production. Candidate lesson: read a format's source hook against Part 6.1 before shortlisting it, not only its usability (evidence: N504, N507 on the 12 ET shortlist; 2 items).
 
+- 2026-12-10 (production 19:41, Dec 11 items): health items: education footer 15/15, doctor line on MSL_X09, 6.2 facts word for word, mobility items carry the joint/balance doctor line, no outcome claims.
+
 ## Retired versions
 (none)

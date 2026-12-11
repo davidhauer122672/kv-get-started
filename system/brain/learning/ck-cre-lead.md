@@ -10,5 +10,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): Signed off 25 packets; held nothing.
 
+- 2026-12-10 (production 19:41, Dec 11 items): signed off 25 items; bottom slots use the 18 ET pre-packet captions word for word (already fact- and disclosure-checked).
+
 ## Retired versions
 (none)

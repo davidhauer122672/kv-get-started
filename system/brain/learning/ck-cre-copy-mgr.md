@@ -14,6 +14,8 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROPOSAL (2026-12-09 evening review): shared-sentence check in qa_check touches a gate -> governance P-006 for David.
 - 2026-12-10 (improvement shift 00 ET): rewrote 9 colliding caption lines in the Dec 10 queue (CEC_X02, CEC_X03, GBL_R08, GBL_K01, GBL_X04, GBL_R07, MSL_K01, MSL_X06, MSL_K02): follow/subscribe lines and hashtag sets only, structure and required lines untouched. Result: qa_check 27/27 PASS, 0 BLOCK; 0 same-page lines >= 0.85 similar in 7 days. Candidate lesson: keep a per-page bank of follow lines and hashtag sets and tick each one used in the last 7 days (evidence: 7 of 9 collisions today were follow lines or hashtag sets).
 
+- 2026-12-10 (production 19:41, Dec 11 items): 25 captions + first comments; caption_scan found 21 line collisions on the first draft (mostly follow/subscribe lines reused across tonight's items), 10 lines reworded, 1 left (required NAD+ fact line). Candidate lesson: write the follow/subscribe line per item from a fresh template list before drafting, not after; tonight 8 of 21 collisions were follow lines inside the same batch (evidence: caption_scan Dec 11 run).
+
 ## Retired versions
 (none)
 - 2026-12-10 (improvement shift 12 ET): reworded CEC_X03 hashtags and the MSL_F01 follow line in fresh words after caption_scan.py hits; nothing else in either caption changed. Result: 0 line collisions >= 0.85 across pending Dec 10-11 items; qa_check 29/29 PASS. Candidate lesson: none new.

@@ -12,5 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROMOTED (2026-12-09 evening review): see Active lessons.
 
+- 2026-12-10 (production 19:41, Dec 11 items): 18 gpt_image_2_6 stills + 18 grok_video_v15_lite clips; first-try usable 36/36 (100%). Candidate lesson: grok_video_v15_lite costs 1 credit per second at any length 5-15 s, so one 15 s + one 8 s clip from the same start frame gives a 23 s one-shot post for 23 credits with fewer joins (evidence: estimate_video_cost 10 s = 10, 15 s = 15; MSL_X09, GBL_X06, CEC_X04).
+
 ## Retired versions
 (none)

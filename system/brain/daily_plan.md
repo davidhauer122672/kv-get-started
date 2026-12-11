@@ -31,6 +31,19 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-10 (made Dec 9 19:41) | 27 of 27 queued (25 made tonight + GBL_R03, GBL_K01) | 121.25 (15 stills x 0.75 + 13 clips x 8 + 1 clip x 6; 10 items at 0) | 399 of 3,000 (balance 2,601) | over the 100 pace by 21; Dec 10-31 leaves ~118/day | first day at full D-017 volume |
 | 2026-12-10 (morning plan 07:43) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); 2 posted at 07:22 (MSL_X01 IG, MSL_R02 FB) | 0 since the Dec 9 close (Higgsfield balance 2,601 ultra at 07:43 ET); Flow 0 this cycle | 399 of 3,000 Higgsfield | month under pace (399 vs ~968 for Dec 1-10); Dec 11-31 has room for ~124/day | tonight's 19:41 production makes Dec 11 at 23 s (D-032); log every generation here (D-034) |
 | 2026-12-10 (Flow morning videos, lane B) | 2 videos for Dec 11 queued + approved: MSL_F01 (FB 18:20 top, M12), MSL_F02 (YT 10:20 top, S3-DfxEL_) | **Flow 70** (7 Veo 3.1 Lite shots x 10; 1 failed retake refunded); Nano Banana 3 images 0 (24 frames + 2 Character portraits); Higgsfield 0 | Flow balance 1,050 -> **980** (read 13:35 UTC; cycle resets Jan 9) | under the 80/day Flow cap by 10 | first Flow generations of the cycle; Flow Characters "Joan MSL" and "Ray MSL" created |
+| 2026-12-11 (made Dec 10 19:41) | 27 of 27 queued (25 made tonight + MSL_F01, MSL_F02): 13 top + 1 queued top / 11 middle / 2 bottom | **Higgsfield 173.5** (18 gpt_image_2_6 stills x 0.75 = 13.5; 18 grok_video_v15_lite clips = 160 s x 1 credit); Flow 0 (browser-only tool, not reachable from the cloud run) | Higgsfield balance 2,601 -> **2,427.5** (read 01:4x UTC Dec 11); **572.5 of 3,000** month to date | day over the ~124/day room by ~50; month still under pace (572.5 vs ~1,065 for Dec 1-11); Dec 12-31 leaves ~121/day | 7 generated videos (bottoms, J5 arms, 2 G5 remakes, CEC); 10 re-cuts and 8 carousels at 0 credits |
+
+### Higgsfield generation log 2026-12-11 (production Dec 10 19:41; Brain-approved under D-034)
+| item | model | prompt (short) | outputs | credits |
+|---|---|---|---|---|
+| GBL_RM_A02c | gpt_image_2_6 x4 + grok_video_v15_lite 5+5+5+8 s | fluffy brow characters on a blush vanity: towel rub/pat dry, ceiling light/daylight, car mirror/counter, ruler/tail brush | 4 stills, 4 clips, all used | 3 + 23 |
+| MSL_RM_A02c | gpt_image_2_6 x4 + grok 5+5+5+8 s | pink brain characters at a night kitchen table: cake/berries, chips/popcorn, cola/warm mug, cold pizza/toast | 4 + 4, all used | 3 + 23 |
+| MSL_X09 (N605) | gpt_image_2_6 x1 + grok 15 + 8 s | Joan in a lamp-lit kitchen: kettle, mug, phone face down; then list on paper, big light off | 1 + 2, used | 0.75 + 23 |
+| GBL_X06 (S3-DgGAHO) | gpt_image_2_6 x1 + grok 15 + 8 s | Marisol selfie in a parked car, counts to five; points down, waves | 1 + 2, used | 0.75 + 23 |
+| MSL_X10 (T14) | gpt_image_2_6 x2 + grok 12 + 12 s | Ray on the rug comic struggle / side-knee-stand, split screen | 2 + 2, used | 1.5 + 24 |
+| GBL_X05 (T04) | gpt_image_2_6 x2 + grok 6 + 15 s | Marisol overloaded brow brush puff / tap-off, light strokes, clear gel | 2 + 2, used | 1.5 + 21 |
+| CEC_X04, CEC_K01, CEC_K02 | gpt_image_2_6 x4 + grok 15 + 8 s | Evelyn: sofa+phone (rushed), armchair+book (slow), counter calf raises, seated reach | 4 + 2, used | 3 + 23 |
+First-try usable 36 of 36. Total 173.5; balance after 2,427.5.
 
 ### Flow generation log 2026-12-10 (project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034)
 | # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
@@ -496,3 +509,49 @@ says the shift picks "the 3 highest-value backlog items", but the scheduled shif
 is already approved, so renaming R_SHIFT to "improvement shift every 6 hours" and rebuilding the agents records an
 approved decision. The 3 vs 5 count needs David's word.
 Credits: 0 used by this shift. qa_check after: unchanged (29 PASS, the same RP1 BLOCK and 2 cap errors; no new BLOCK).
+
+## Production 2026-12-10 19:41 ET for Dec 11 (ck-ana-* -> ck-pro-asset-lib -> Brain)
+Run late-started 19:42 ET, unattended, cloud (no browser: Flow lane B not available).
+Analytics (system/metrics/2026-12-11.json; IG Windsor cache, rest Buffer): **GBL_A01 72 h WINNER 176,843 IG views** (17.6 s avg
+watch, skip 18.5%, 510 likes, 44 saves, eng 0.32%); GBL_A02 38,351 (0.56%); GBL_A01_RP1 (David's repost) 2,187 in ~3 h, skip
+23.7%. 24 h FAIL: GBL_R01 1,802 IG (skip 31%), MSL_R01 158 IG (< 250), GBL_R03 160 IG (skip 63%), MSL_T02 27 IG (3rd T
+fail, topic already retired). No Dec 10 post RISING; Buffer metrics were still empty for 17 of 27 Dec 10 posts at 00:45 UTC.
+Every post is under the 2% engagement target on real views (our own first comment counts as 1 comment on most posts).
+Read: the A01 winners hold < 20% skip at 20 s; their 6-10 s re-cuts sit at 31-63%. Tonight's remakes and re-cuts are 23 s.
+Dec 11 grid (odd date; CEC 18:20 middle; bottom = MSL IG WINDDOWN, GBL IG RADIANT): 27/27 queued, 3 per channel, 2 h spacing.
+| slot | id | page | channel | funnel | format_id | lane | note |
+|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_RM_A02c | MSL | instagram | top | A01 (MSL_A02) | D | 4 new pairs, 23 s |
+| 07:20 | MSL_K03 | MSL | facebook | top | A01 (MSL_A02) | A | carousel, RM_A02d pairs |
+| 08:20 | GBL_RM_A02c | GBL | instagram | top | A01 (GBL_A02) | D | 4 new pairs, 23 s |
+| 08:20 | GBL_K03 | GBL | facebook | top | A01 (GBL_A02) | A | carousel, RM_A02d pairs |
+| 09:20 | CEC_K01 | CEC | facebook | top | T10 (J5 arm) | A | rushed vs slow carousel |
+| 09:20 | MSL_R05 | MSL | tiktok | top | A01 (MSL_A02) | E | re-cut + new pairs |
+| 10:20 | GBL_X05 | GBL | tiktok | top | T04 (J5 arm) | D | problem vs solution |
+| 10:20 | MSL_F02 | MSL | youtube | top | S3-DfxEL_ | B | queued Dec 10 morning (Flow) |
+| 11:20 | MSL_K04 | MSL | facebook | middle | S3-DfP0gH | A | 5 evening habits carousel |
+| 11:20 | GBL_R09 | GBL | youtube | top | A01 (GBL_A01) | E | re-cut |
+| 12:20 | MSL_K05 | MSL | instagram | middle | M03 | A | floor-to-standing carousel |
+| 12:20 | GBL_R10 | GBL | facebook | top | A01 (GBL_A02) | E | re-cut |
+| 13:20 | GBL_K04 | GBL | instagram | middle | A01 (GBL_A01) | A | carousel, R01 plucking bank |
+| 13:20 | MSL_R08 | MSL | tiktok | middle | A01 (MSL_A02) | E | re-cut, Read caption |
+| 14:20 | CEC_K02 | CEC | facebook | middle | M03 (D-027) | A | seated moves carousel |
+| 14:20 | GBL_R11 | GBL | tiktok | middle | A01 (GBL_A02) | E | re-cut, Read caption |
+| 14:20 | GBL_R12 | GBL | youtube | middle | A01 (GBL_A01) | E | re-cut, Read caption |
+| 18:20 | CEC_X04 | CEC | facebook | middle | S3C-DgNlYH | D | counter moves, Read caption |
+| 18:20 | MSL_F01 | MSL | facebook | top | M12 | B | queued Dec 10 morning (Flow) |
+| 18:20 | MSL_R06 | MSL | youtube | middle | A01 (MSL_A02) | E | re-cut, Read caption |
+| 19:20 | MSL_X09 | MSL | instagram | bottom | N605 | D | WINDDOWN, #ad, 18 ET packet |
+| 19:20 | GBL_R13 | GBL | tiktok | top | A01 (GBL_A01) | E | re-cut |
+| 20:20 | GBL_X06 | GBL | instagram | bottom | S3-DgGAHO | D | RADIANT, #ad, 18 ET packet |
+| 20:20 | MSL_X10 | MSL | tiktok | top | T14 (J5 arm) | D | split-screen race |
+| 21:20 | GBL_K05 | GBL | facebook | middle | A01 (GBL_A02) | A | holiday brow carousel |
+| 21:20 | MSL_R07 | MSL | youtube | top | A01 (MSL_A02) | E | re-cut |
+| 21:20 | GBL_R14 | GBL | youtube | top | A01 (GBL_A02) | E | re-cut |
+Mix 14 top / 11 middle / 2 bottom. #ad today: MSL 1, GBL 1, CEC 0. J5 transplant arm: MSL_X10, GBL_X05, CEC_K01 (one per page).
+qa_check 25/25 PASS; caption_scan 1 advisory hit (the required NAD+ fact line). Every video 23 s (D-032), cover 1000 ms,
+centered hook from frame 1, AI label throughout (a persistent centered tag was added after the 8 s frame check found it only
+under the hook on new-clip segments). Long form (D-024): still no usable long-form format_id; not made (06 ET item 4 stands).
+Not used: GBL_R01 / MSL_R01 G5 packets (both FAIL, not RISING); B21/B22 store-approach (needs Flow/consent scenes, budget).
+Heavy reuse note: 10 of 27 posts are re-cuts of the A01/A02 riser footage plus tonight's 8 new pair clips (More before New,
+D-031). The evening review should watch whether these share-the-footage posts hold views on TikTok/YouTube.

@@ -12,5 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - REJECTED (2026-12-09 evening review): 'Buffer includeMetrics as the primary pull' - tonight Buffer IG metrics were hours stale or null (GBL_R01 IG null, R02 last 20:03 UTC) while Windsor IG had 1,751/1,659 views. Use Windsor for IG/FB and Buffer for TT/YT, cross-checked.
 
+- 2026-12-10 (production 19:41, Dec 11 items): snapshot system/metrics/2026-12-11.json (57 rows: 15 IG from Windsor cache, the rest Buffer includeMetrics). Buffer metrics for 17 of 27 Dec 10 posts were still empty at 00:45 UTC; Windsor IG refresh is cache-only on this plan. Candidate lesson: the 'comments' count on our small posts is our own first comment (1 on almost every IG/FB post); subtract it before scoring comment rate (evidence: MSL_K01 4v 1c, GBL_K02 26v 1c, MSL_K02 0v 1c).
+
 ## Retired versions
 (none)

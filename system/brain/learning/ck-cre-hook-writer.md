@@ -12,5 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-10 (improvement shift 06 ET): wrote 2 hook options for the CEC Dec 11 T10 transplant packet and 3 each for the GBL_R01 / MSL_R01 G5 contingency packets (daily_plan.md); all pain point first, centered, no claims. Result: 8 hooks ready for 19:41, 0 credits. Candidate lesson: none (no metrics yet).
 - 2026-12-10 (improvement shift 18 ET): wrote centered pain-point-first hooks for 4 Dec 11 slots (MSL IG bottom N605 'Lying awake replaying the whole day?', GBL IG bottom S3-DgGAHO 'Makeup sitting on tired-looking skin by noon?', GBL TT T04 'Brow powder ending up on your cheeks?', MSL TT T14 'Getting up off the floor harder every year?'), each checked against Dec 10 same-page/channel hooks. Result: 4 hooks ready for 19:41, 0 echoes of Dec 10 hooks. Candidate lesson: none (no metrics yet).
 
+- 2026-12-10 (production 19:41, Dec 11 items): 25 frame-1 hooks, pain point first (D-020), none repeating a Dec 4-10 hook; comment-reason line on every video.
+
 ## Retired versions
 (none)

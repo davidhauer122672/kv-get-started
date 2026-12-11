@@ -12,5 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (improvement shift 18 ET): GBL_K01 (Dec 10 FB carousel) slide 2 body re-rendered with carousel5.py from system/carousels/GBL_K01.json: outcome clause 'Plucking a little more every week can leave brows looking thinner' replaced by a habit-only line; centered (D-023), AI label and handle intact, slides 1 and 3-5 unchanged. Result: 1 slide re-rendered, 0 credits. Candidate lesson: none.
 - 2026-12-09 (production 19:41, Dec 10 items): 3 carousels (MSL_K01, GBL_K02, MSL_K02) 1080x1350; frames moved off the old end-card text (15.6 s, 13.8 s).
 
+- 2026-12-10 (production 19:41, Dec 11 items): 8 carousels x 5 slides (1080x1350), carousel5.py, centered text (D-023), AI label on every slide.
+
 ## Retired versions
 (none)

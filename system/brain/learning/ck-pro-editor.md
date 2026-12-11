@@ -13,6 +13,8 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PENDING (2026-12-09 evening review): blur-band + re-overlay fix - frame checks only; promote once >= 3 such items have 24 h watch/skip data.
 
+- 2026-12-10 (production 19:41, Dec 11 items): frame checks at 0.8/8/15/21.5 s on all 17 videos; hook moved below the face on the two selfie-style videos (GBL_X05, GBL_X06).
+
 ## Retired versions
 (none)
 - 2026-12-10 (improvement shift 12 ET): frame-checked Dec 11 MSL_F01/MSL_F02 (6 frames each) and frame 0.8 s of 13 pending Dec 10 videos. Result: F01/F02 23.01 s, hook centred, AI label throughout, end comment card; all 13 Dec 10 hooks clear of the top UI band (GBL_R03 standard), 0 re-overlays needed, 0 credits. Candidate lesson: none (checks only).

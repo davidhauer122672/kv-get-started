@@ -18,5 +18,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - INCIDENT (minor, 2026-12-09): same GBL_R02 clause shipped (see ck-int-fact-checker).
 - 2026-12-10 (improvement shift 18 ET): drafted captions + first comments for the 2 Dec 11 bottom slots (MSL WINDDOWN, GBL RADIANT) with #ad first, Part 6.2 wording word for word, doctor line, education footer, AI label, follow-first line, fresh hashtag sets. Result: qa_check PASS on both as scratch items, whole-caption similarity <= 0.53 vs same page Dec 4-10. Candidate lesson: none new.
 
+- 2026-12-10 (production 19:41, Dec 11 items): captions shaped hook echo -> tip -> CTA -> follow -> required lines -> 3-5 hashtags; 1-3 emoji; TikTok/YouTube carry no product, keyword or #ad.
+
 ## Retired versions
 (none)

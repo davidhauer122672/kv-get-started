@@ -12,5 +12,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROMOTED (2026-12-09 evening review): see Active lessons.
 
+- 2026-12-10 (production 19:41, Dec 11 items): 72 h: GBL_A01 WINNER 176,843 IG views (17.6 s avg, skip 18.5%, eng 0.32%); GBL_A02 38,351 (0.56%). 24 h: GBL_R01 1,802 and MSL_R01 158 IG = FAIL (skip 31% / 39%, under 250 views); GBL_R03 160 IG skip 63% FAIL. Every post still under the 2% engagement target on real views. Candidate lesson: the two A01 winners hold skip < 20% at 20 s; every 6-10 s re-cut of them sits at 31-63% skip (R01-R03), so length/opening is the gap, not the format (evidence: A01 18.5%, A02 19.3%, R01 31%, R02 33%, R03 63%).
+
 ## Retired versions
 (none)

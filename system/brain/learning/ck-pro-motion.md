@@ -10,5 +10,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): Every clip moves (no stills, no zoom-only); AI clip audio replaced by a soft generated bed so no generated speech ships.
 
+- 2026-12-10 (production 19:41, Dec 11 items): T14 split screen built from 2 clips slowed 1.92x to 23 s; T04 solution clip slowed 1.13x; every clip moves, no freeze frames.
+
 ## Retired versions
 (none)

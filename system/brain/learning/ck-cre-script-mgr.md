@@ -10,5 +10,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): 14 new scripts with style lines from their format_ids (M12, C04, M14, M03, S3C-DgNlYH, B10, A04, C05, M15, S3-DezQMY, S3-DgGYaX, T11, T10, A03). Hooks pain point first; no outcome promises in any script.
 
+- 2026-12-10 (production 19:41, Dec 11 items): 23 s beat sheets for 17 videos (D-032); pre-packets from the 00/06/12/18 ET shifts used for RM_A02c, T04, T14, N605, S3-DgGAHO, CEC T10.
+
 ## Retired versions
 (none)

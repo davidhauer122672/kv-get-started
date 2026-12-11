@@ -13,5 +13,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-09 evening review): '2-pair 8-10 s re-cut fits the 7-10 s rule' - D-032 (Dec 9 8:20 PM) makes every short video 23 s; also re-cuts show 31-40% IG skip vs 19-25% on the 20 s originals.
 - 2026-12-10 (improvement shift 06 ET): contingency G5 packets for GBL_R01 and MSL_R01 (used only if RISING at the ~19:25 ET 24 h read): 3 hooks + 8 new pairs each. Result: remakes can start at 19:41 without a brief step. Candidate lesson: none.
 
+- 2026-12-10 (production 19:41, Dec 11 items): G5: no Dec 10 post is RISING at 24 h, so the GBL_R01/MSL_R01 contingency packets were not used. Queued for Dec 11: GBL_RM_A02c, MSL_RM_A02c (new pairs), 8 re-cuts of A01/A02 footage + new pairs (GBL_R09-R14, MSL_R05-R08), carousels GBL_K03/K04/K05, MSL_K03.
+
 ## Retired versions
 (none)

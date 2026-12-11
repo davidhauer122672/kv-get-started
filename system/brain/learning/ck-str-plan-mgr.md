@@ -16,5 +16,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-10 (improvement shift 06 ET): long-form slots (GBL IG Fri Dec 11, CEC FB Sat Dec 12, MSL carried) have no long-form format_id in formats_library.json, so Part 3.1 blocks them as written; options (a) scout dated long-form proof Sunday, (b) proposal to treat long form as an extended cut of a usable short format, set out for the evening review. Result: blocker named before production. Candidate lesson: none.
 - 2026-12-10 (morning plan 07:43 ET): first D-017 day; grid in daily_plan.md maps all 27 queued items (15 top / 9 middle / 3 bottom, 3 per channel, one channel each). Long form still unfilled (no usable long-form format_id). Dec 11 target and fill order written for 19:41. Candidate lesson: none (Dec 9 lesson applied: the 19:41 production already had a full brief).
 
+- 2026-12-10 (production 19:41, Dec 11 items): Dec 11 grid (odd date): 25 open slots all filled (MSL_F01 FB 18:20, MSL_F02 YT 10:20 already queued) = 27/27; 13 top / 11 middle / 2 bottom + 1 top already queued; CEC 18:20 middle; 3 per channel, 2 h spacing.
+
 ## Retired versions
 (none)

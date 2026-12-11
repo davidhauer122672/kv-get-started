@@ -15,5 +15,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-10 (improvement shift 06 ET): 23 s beat sheet for the CEC Dec 11 T10 split-screen (3 paired moments + question card, Evelyn, habit-only) and 8-pair banks for GBL_R01 / MSL_R01 contingency remakes, checked against every pair used Dec 7-10 and in the 00 ET pre-packets. Result: 0 repeated pairs, 0 outcome facts. Candidate lesson: none.
 - 2026-12-10 (improvement shift 18 ET): 23 s beat sheets for 4 Dec 11 pre-packets (N605 kitchen wind-down, S3-DgGAHO car list, T04 problem/solution, T14 split-screen race) with hook from frame 1, comment-reason end card, no on-screen emoji, no outcome claims. Result: 4 packets in daily_plan.md for 19:41. Candidate lesson: none (no metrics yet).
 
+- 2026-12-10 (production 19:41, Dec 11 items): pair labels and list beats for 17 videos and 8 carousels (40 slides), habit-only and look-only wording (P-004).
+
 ## Retired versions
 (none)
