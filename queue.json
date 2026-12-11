@@ -1596,7 +1596,8 @@
   "date": "2026-12-11",
   "slot": "10:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:oUByyph3etg",
+   "first_comment": "skip:youtube"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F02_d11_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F02_d11_up.mp4",
@@ -2177,7 +2178,8 @@
   "date": "2026-12-11",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1c1553acf568b9ba3b13e5",
+   "first_comment": "skip:tiktok"
   },
   "credits": 22.5,
   "lane": "D",
