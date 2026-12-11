@@ -32,6 +32,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-10 (morning plan 07:43) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); 2 posted at 07:22 (MSL_X01 IG, MSL_R02 FB) | 0 since the Dec 9 close (Higgsfield balance 2,601 ultra at 07:43 ET); Flow 0 this cycle | 399 of 3,000 Higgsfield | month under pace (399 vs ~968 for Dec 1-10); Dec 11-31 has room for ~124/day | tonight's 19:41 production makes Dec 11 at 23 s (D-032); log every generation here (D-034) |
 | 2026-12-10 (Flow morning videos, lane B) | 2 videos for Dec 11 queued + approved: MSL_F01 (FB 18:20 top, M12), MSL_F02 (YT 10:20 top, S3-DfxEL_) | **Flow 70** (7 Veo 3.1 Lite shots x 10; 1 failed retake refunded); Nano Banana 3 images 0 (24 frames + 2 Character portraits); Higgsfield 0 | Flow balance 1,050 -> **980** (read 13:35 UTC; cycle resets Jan 9) | under the 80/day Flow cap by 10 | first Flow generations of the cycle; Flow Characters "Joan MSL" and "Ray MSL" created |
 | 2026-12-11 (made Dec 10 19:41) | 27 of 27 queued (25 made tonight + MSL_F01, MSL_F02): 13 top + 1 queued top / 11 middle / 2 bottom | **Higgsfield 173.5** (18 gpt_image_2_6 stills x 0.75 = 13.5; 18 grok_video_v15_lite clips = 160 s x 1 credit); Flow 0 (browser-only tool, not reachable from the cloud run) | Higgsfield balance 2,601 -> **2,427.5** (read 01:4x UTC Dec 11); **572.5 of 3,000** month to date | day over the ~124/day room by ~50; month still under pace (572.5 vs ~1,065 for Dec 1-11); Dec 12-31 leaves ~121/day | 7 generated videos (bottoms, J5 arms, 2 G5 remakes, CEC); 10 re-cuts and 8 carousels at 0 credits |
+| 2026-12-10 CLOSED (evening review 21:13) | 24 of 27 grid posts out by 21:16 + David's repost GBL_A01_RP1; 21:20 slot (GBL_R08, GBL_X04, MSL_X07) firing at 21:22 = 26 of 27 expected; GBL_X03 held (GBL IG cap) | Day total: Flow 70 (Dec 11 F01/F02) + Higgsfield 173.5 (Dec 11 production) | Higgsfield **572.5 of 3,000** (balance 2,427.5 ultra, read 02:16 UTC Dec 11); Flow 70 this cycle (balance 980) | month under pace (572.5 vs ~968 for Dec 1-10); Dec 11-31 leaves ~116/day Higgsfield | 1 channel per post held; GBL IG 4th post = David's repost |
 
 ### Higgsfield generation log 2026-12-11 (production Dec 10 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -555,3 +556,42 @@ under the hook on new-clip segments). Long form (D-024): still no usable long-fo
 Not used: GBL_R01 / MSL_R01 G5 packets (both FAIL, not RISING); B21/B22 store-approach (needs Flow/consent scenes, budget).
 Heavy reuse note: 10 of 27 posts are re-cuts of the A01/A02 riser footage plus tonight's 8 new pair clips (More before New,
 D-031). The evening review should watch whether these share-the-footage posts hold views on TikTok/YouTube.
+
+## Evening review 2026-12-10 (21:13 ET; ck-ana-lead + ck-ana-analyst, Brain-checked)
+Sources: Windsor IG + FB read 02:15 UTC Dec 11 (IG cache; FB fresh); Buffer includeMetrics for TikTok/YouTube (stale:
+22 of 23 Buffer posts still show their at-send snapshot, so TT/YT zeros are "no read yet", not results).
+**Volume (D-017):** first full day. Posted by 21:16: MSL IG 3, MSL FB 3, MSL TT 3, MSL YT 2 (+MSL_X07 21:22), GBL IG 3
+(R03, K02 + David's repost A01_RP1; GBL_X03 held), GBL FB 2 (+GBL_X04 21:22), GBL TT 3, GBL YT 2 (+GBL_R08 21:22), CEC FB
+3. Every post on one channel. Expected end of day 26 of 27 grid posts + RP1. GBL_X03 (BROWS #ad bottom) set to "held"
+in the queue: the runner treats past-date pending items as due, so it would have posted at 07:22 Dec 11 as a 4th GBL IG
+post and a 2nd GBL #ad that day. Not re-slotted (8 s, pre-D-032); production may remake it at 23 s for a later BROWS slot.
+| post | ch | funnel | format_id | result (age) | read |
+|---|---|---|---|---|---|
+| GBL_A01_RP1 | IG | top | A01 repost | 2,233 views, reach 1,422, 14.7 s avg, skip 23.7%, 8 likes (~3.5 h) | best today; 24 h check Dec 11 ~17:50 (RISING needs ~6.6k) |
+| MSL_X01 | IG | top | M12 | 257 views, 4.7 s avg, skip 38.6%, 0 likes, 1 save (~14 h) | FAIL track (skip) |
+| GBL_R03 | IG | top | A01 re-cut | 165 views, 4.5 s avg, skip 62.5% (~13 h) | FAIL track (< 250, skip) |
+| MSL_R03 | TT | top | A01 re-cut | 107 views, 6.1 s avg (Buffer, 1 h read) | only TT read |
+| MSL_X02 | FB | middle | M14 | 105 impressions, 0 reactions | best FB |
+| MSL_X04 / MSL_R02 | FB | top | M15 / A01 | 43 / 39 impressions | weak |
+| GBL_K02 / MSL_K01 | IG | middle | A01 carousels | 37 (reach 10) / 4 views | carousel reach near zero |
+| GBL_R04 / GBL_K01 | FB | top | A01 re-cut / carousel | 2 / 1 impressions | worst; GBL FB stalled today (232-404 on Dec 9) |
+| CEC_X01-X03 | FB | top/mid/bottom | C04, S3C-DgNlYH, C05 | 8 (1 like) / 0 / 0 | CEC still unread by Windsor |
+| MSL_K02 | IG | bottom | N508 | 0 views at ~1 h, 0 WINDDOWN DMs | too early |
+By stage: top 14 posted = 2,855 views+impr (622 without RP1); middle 8 = 146; bottom 2 = 0, 0 keyword DMs. By
+channel: IG 2,696, FB 198, TT 107, YT 0 read. By format: A01 full-length 2,233 vs A01 6-10 s re-cuts 2-165 per post.
+24 h check (Dec 9 posts): GBL_R01 1,802 IG skip 31.3% FAIL, GBL_R02 1,681 skip 32.6% FAIL, MSL_R01 158 FAIL, MSL_T02 27
+FAIL, CEC_T01 6 FB FAIL. 72 h review: GBL_A01 WINNER (176,945); GBL_A02 WINNER (38,355, ~70 h); MSL_A02 WINNER (1,944,
+~70 h); Dec 7 others FAIL/WEAK (GBL 1,235 skip 39%, MSL 171 / 124, host lists 17 / 8).
+Every post is under the 2% engagement target once our own first comment is removed.
+**G5 remakes:** GBL_A01, GBL_A02, MSL_A02 sets are all in the Dec 11 queue (GBL_RM_A02c, GBL_K03, GBL_R10/R11/R14,
+GBL_K05; MSL_RM_A02c, MSL_K03, MSL_R05-R08; GBL_R09/R12/R13, GBL_K04). No new riser today, so no new brief.
+Contingency: if GBL_A01_RP1 reads RISING at 24 h (Dec 11 ~17:50 ET), the Dec 11 19:41 production gives it no extra
+remakes (it is the same file as GBL_A01, whose G5 set is already running) and logs it as evidence that full-length
+riser files can be re-posted (a cap question for David, P-011).
+**More -> Better -> New for the Dec 11 19:41 production:** More = the A01/A02 23 s remakes already queued. Better = (1)
+skip rate: every short cut sits at 31-63% skip; judge tomorrow's 23 s posts on skip < 25%; (2) carousels: if the 24 h
+read still shows < 50 views, give carousel slide 1 the riser's frame and pain-point hook. New = none until the 23 s
+remakes are read.
+Carried from shifts: first_comment.md NAD+ line now Part 6.2 word for word (fact check 18 ET). Not done: renaming
+R_SHIFT in sops.py to "improvement shift every 6 hours" and rebuilding the agents (records D-030; the run's tool check
+refused the rebuild, left for David or the next run).

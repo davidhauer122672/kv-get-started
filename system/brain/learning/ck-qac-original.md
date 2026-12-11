@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-10) Scan each production batch against itself as well as the past 7 days, with hashtag lines compared as sets: same-batch repeats hit CEC_X01-X03, GBL_R06/R08, MSL_X04/X06, and same-day hashtag sets hit CEC_X03/X01, GBL_K01/R02, MSL_X06/X04 (system/caption_scan.py).
 
 ## Improvement Policies
 (none)
@@ -17,3 +17,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Retired versions
 (none)
 - 2026-12-10 (improvement shift 12 ET): built system/caption_scan.py (read-only line-level D-021/P-006 scan, G3 line and required lines skipped, hashtag lines as sets) and ran it on pending Dec 10-11 items. Result: 2 collisions found and fixed (CEC_X03 hashtag set = CEC_X01 same day; MSL_F01 follow line 0.95 vs MSL_X01), 0 after; 0 credits. Candidate lesson: same-day hashtag sets slip past whole-caption checks and hand checks; scan hashtag lines as sets on every batch (evidence: CEC_X03 vs CEC_X01, GBL_K01 vs GBL_R02 and MSL_X06 vs MSL_X04 at 00 ET = 3 items).
+
+- PROMOTED (2026-12-10 evening review): see Active lessons.

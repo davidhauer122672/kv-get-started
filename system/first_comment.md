@@ -17,8 +17,9 @@ writes them from the caption using the templates below.
 
 ## Templates (slots to fill with NEW wording each time; quoted words are illustrations, not text to paste)
 HEALTH product (MSL, NAD+, keyword ENERGY):
-  "<hook echo> 😂 After 50 the body makes less NAD+, a molecule every cell uses to turn food into energy (research is
-  still early). <keyword CTA in fresh words, e.g. 'Comment ENERGY and we'll DM the link'> <follow reason in fresh words, rotate:
+  "<hook echo> 😂 NAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age;
+  research on NAD+ supplements in people is still early. (Compendium 6.2 word for word; fixed 2026-12-10 evening
+  review after the fact check: no threshold at 50.) <keyword CTA in fresh words, e.g. 'Comment ENERGY and we'll DM the link'> <follow reason in fresh words, rotate:
   'Follow so the DM can reach you' / 'Hit follow first so our message lands' / 'Following us lets the link come through'>
   <3-5 hashtags chosen for this video, always incl. #ad>"
   FB adds: "Link (affiliate link, #ad): <NAD+ link> Talk to your doctor before starting a supplement."

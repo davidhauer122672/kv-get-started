@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-10) Subtract our own first comment before scoring comment rate: almost every IG/FB post shows 1 comment that is ours (MSL_K01 4v 1c, GBL_K02 37v 1c, MSL_K02 0v 1c, MSL_X01, GBL_R03).
 
 ## Improvement Policies
 (none)
@@ -16,3 +16,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- PROMOTED (2026-12-10 evening review): see Active lessons.
+
+- REJECTED 2026-12-10 evening review: contradicted by today's data; 22 of 23 Buffer posts kept their at-send snapshot (metricsUpdatedAt = sentAt). Windsor stays primary for IG and FB; Buffer only for TikTok/YouTube, read later in the day. (lesson: 'when Windsor says 'cache only', Buffer includeMetrics...')

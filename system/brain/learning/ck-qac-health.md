@@ -15,3 +15,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- NOT PROMOTED 2026-12-10 evening review: 2 items (bar is 3), and gate 3 already covers it; keep doing it as part of gate 3. (lesson: 'read a format's source hook against Part 6.1...')

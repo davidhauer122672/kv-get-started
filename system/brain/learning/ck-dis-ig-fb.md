@@ -15,3 +15,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- INCIDENT 2026-12-10 (failed handoff, non-compliance): GBL_A01_RP1 first comment failed (Windsor needs Instagram Login comment access on GBL); 7 Facebook reels again posted with no first comment (Buffer refuses on reels; disclosures already live in captions, D-022). Fix needs David to reconnect GBL Instagram in Windsor with comment access.

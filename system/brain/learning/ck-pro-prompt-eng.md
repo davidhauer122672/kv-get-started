@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-09) grok_video_v15_lite costs 1 credit per second at 480p and 720p alike: render at 720p (estimate_video_cost Dec 9; 14 clips at 8 credits, 1 at 6).
+- (2026-12-10) grok_video_v15_lite bills 1 credit per second (5-15 s), so a 23 s one-shot post = one 15 s + one 8 s clip from the same start frame for 23 credits with one join (MSL_X09, GBL_X06, CEC_X04; 36/36 first-try usable).
 
 ## Improvement Policies
 (none)
@@ -16,3 +17,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- PROMOTED (2026-12-10 evening review): see Active lessons.

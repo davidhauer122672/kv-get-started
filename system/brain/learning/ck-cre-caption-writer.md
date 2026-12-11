@@ -22,3 +22,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- INCIDENT 2026-12-10 (QA bounce, minor): first draft of the Dec 11 captions had 21 line collisions (caption_scan), 10 lines reworded before queueing. Nothing shipped. Counted at Monday grading.

@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-10) Check the on-screen AI label at a mid-video frame (~8 s and ~15 s), not only frame 1: 16 of 17 Dec 11 videos had it only under the 3 s hook until the 8 s frame check.
 
 ## Improvement Policies
 (none)
@@ -15,3 +15,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Retired versions
 (none)
 - 2026-12-10 (improvement shift 12 ET): QA sweep of the 13 pending Dec 10 videos + 2 Dec 11 items: hook placement, TikTok product check on GBL_X01 (spoolie only, no product or brand). Result: 0 fixes needed beyond the 2 caption collisions; qa_check 29/29 PASS, 0 BLOCK. Candidate lesson: none.
+
+- PROMOTED (2026-12-10 evening review): see Active lessons.

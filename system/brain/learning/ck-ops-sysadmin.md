@@ -12,3 +12,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- SENT TO DAVID 2026-12-10 evening review as proposal P-010 (changes qa_check, a shared tool). (lesson: 'warn only for the field the item's channel uses...')

@@ -14,3 +14,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- INCIDENT 2026-12-10 (QA bounce, minor, caught before queueing): 16 of 17 Dec 11 videos carried the on-screen AI label only under the 3 s hook; ck-qac-mgr's 8 s frame check caught it and a persistent tag was added. Nothing shipped without the label. First-pass quality miss, counted at Monday grading.

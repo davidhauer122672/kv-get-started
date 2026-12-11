@@ -52,3 +52,24 @@ REJECTED
   on the 20 s originals. Early (2 of 3 under 24 h); recheck at 24 h. Note D-032 (23 s) now replaces 7-10 s cuts.
 - 2026-12-09 · TikTok/YouTube re-posts of the same files: 0-3 views per post today (GBL_R02 TT 0, YT 3; R01/MSL_R01
   0 at 2 h). Facebook reels: 53-229 impressions, 0 reactions. Instagram is where A01 grows.
+
+## Evening review 2026-12-10 (21:13 ET; Windsor IG + FB read 02:15 UTC Dec 11, TT/YT via Buffer, last refreshed at post time)
+PROVEN
+- 2026-12-10 · Short re-cuts lose the A01 hook; full length keeps it (5 posts): 6-10 s re-cuts GBL_R01 skip 31.3%,
+  GBL_R02 32.6%, MSL_R01 38.7%, GBL_R03 62.5% (165 IG views); the full 20 s riser file reposted (GBL_A01_RP1, David's
+  order) held skip 23.7% and 14.7 s avg watch for 2,233 IG views in ~3.5 h vs GBL_A01 18.5% and GBL_A02 19.3%. Backs D-032
+  (23 s); judge the Dec 11 23 s remakes on skip < 25%.
+- 2026-12-10 · 72 h review: GBL_A02 WINNER (38,355 IG views at ~70 h, ~23x GBL IG median, skip 19.3%, 0.50% likes);
+  MSL_A02 WINNER (1,944 IG at ~70 h, ~16x MSL IG median, skip 25.2%); GBL_A01 WINNER confirmed (176,945). All three
+  win on views and watch, not engagement (0.21-0.50% likes). G5 sets for all three are in the Dec 11 queue.
+- 2026-12-10 · Instagram is still the only channel with reach: today's 24 posted items made ~3,000 views/impressions,
+  2,696 of them on Instagram (2,233 = the RP1 repost). Facebook 8-105 impressions per reel (GBL FB 1-2), TikTok 107 on
+  MSL_R03 and 0 on 8 other TT/YT posts at Buffer's last read.
+REJECTED
+- 2026-12-10 · New-format short posts made before D-032 (6-10 s) fail the 24 h line on IG: MSL_X01 (M12) 257 views at
+  ~14 h, 4.7 s avg, skip 38.6%, 0 likes; GBL_R03 (A01 re-cut) skip 62.5%. Early read; the 24 h checks are Dec 11 07:20-08:20.
+- 2026-12-10 · Carousels get almost no first-day reach on our pages (early, ~8-9 h): MSL_K01 IG 4 views, GBL_K02 IG 37
+  views (reach 10), GBL_K01 FB 1 impression. 3 posts. Recheck at 24 h before the Dec 11 set (8 carousels) is judged;
+  if it holds, carousels move to the "Better" list (cover slide = the A01 riser frame).
+- 2026-12-10 · Buffer post metrics are not a fresh source: 22 of 23 Buffer posts today show metricsUpdatedAt = the
+  minute they were sent (all zeros). Use Windsor for IG and FB; TikTok/YouTube reads need a later Buffer refresh.

@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-09) A01 posts win on watch time, not engagement: like rate 0.2-0.65% on 6 A01 posts incl. a 37.7k-view riser (GBL_A01, GBL_A02, MSL_A02, GBL_R01, GBL_R02, MSL_R01). Score A01 risers on views/watch, and report the like-rate gap as the 'Better' item.
+- (2026-12-10) Score re-cuts on skip rate against the riser's own length: 6-10 s re-cuts of A01 sit at 31-63% skip (GBL_R01 31%, GBL_R02 33%, MSL_R01 39%, GBL_R03 63%) while the 20 s files hold 18.5-23.7% (GBL_A01, GBL_A02, GBL_A01_RP1). Flag any cut under 23 s as the likely cause before blaming the format.
 
 ## Improvement Policies
 (none)
@@ -16,3 +17,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- PROMOTED (2026-12-10 evening review): see Active lessons.
+
+- 2026-12-10 (evening review 21:13 ET): scored Dec 10: best GBL_A01_RP1 2,233 IG / skip 23.7% (~3.5 h); worst GBL_K01 FB 1 impr, GBL_R04 FB 2; top 2,855 / middle 146 / bottom 0 views; IG 2,696 of ~3,000. 24 h FAIL: GBL_R01, GBL_R02, MSL_R01, MSL_T02, CEC_T01. 72 h WINNER: GBL_A01, GBL_A02, MSL_A02. Candidate lesson: carousels get < 40 first-day views on IG and 1 impression on FB (MSL_K01, GBL_K02, GBL_K01); recheck at 24 h before promoting.

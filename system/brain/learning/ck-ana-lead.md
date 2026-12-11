@@ -11,3 +11,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-10 (evening review 21:13 ET): Windsor IG cache + FB fresh read 02:15 UTC; Buffer TT/YT metrics frozen at send time for 22 of 23 posts. Volume: 26 of 27 grid posts expected (GBL_X03 held, GBL IG cap taken by David's repost), one channel per post. Candidate lesson: none new (Buffer staleness logged under ck-ana-mgr).
