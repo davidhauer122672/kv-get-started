@@ -1838,5 +1838,47 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K04_d11_5.jpg"
   ],
   "first_comment": "Save this one for the next tidy \ud83d\udccc Weekly tidiers, how long does yours take?"
+ },
+ {
+  "id": "GBL_K05",
+  "page": "GBL",
+  "channel": "facebook",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser GBL_A02 (wax strip vs brow gel)",
+   "library_id": "A01",
+   "outlier": "38,351 IG views, 15.0 s avg watch, skip 19.3% at ~48 h (WINNER)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "caption": "Holiday photos coming up? \ud83c\udf84\nFour brow habits to start this week: brush up first, fill by the window, set with clear gel and take it all off before bed.\nSend this to your holiday-party buddy \ud83d\udc8c\nFollow along for more holiday-season beauty ideas\nWhich party are you getting ready for?\nAI-generated images.\n#holidaymakeup #browtips #over50style #partyseason",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "21:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 carousel of GBL_A02 on tonight's brow-character stills, carousel5.py, 0 extra credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K05_d11_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K05_d11_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K05_d11_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K05_d11_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_K05_d11_5.jpg"
+  ],
+  "first_comment_fb": "Slide 5 is the checklist \ud83c\udf84 Which habit is new to you?"
  }
 ]
