@@ -2345,5 +2345,43 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K05_d11_5.jpg"
   ],
   "first_comment": "Save it and try step 1 tonight \ud83d\udccc Which step feels hardest right now?"
+ },
+ {
+  "id": "MSL_R05",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_A02 (spicy wings vs oatmeal)",
+   "library_id": "A01",
+   "outlier": "1,944 IG views, 14.3 s avg watch at ~48 h (~15x MSL IG median, WINNER)",
+   "recipe": "G5 remake (format_recipes.md G1 C1)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_A02",
+  "caption": "Snacking at 11 PM again? \ud83c\udf19\nWings or oatmeal, cola or a warm mug, candy or kiwi: which brain looks like yours after dark?\nComment 1 or 2 \ud83d\udc47\nMore brain-vs-brain snack duels on our page: follow along\nAI-generated video.\n#latenight #snackattack #over50 #bedtimehabits\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-11",
+  "slot": "09:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-10 production 19:41 (Dec 11 grid): G5 re-cut: MSL_A01/A02 riser pairs + tonight's new pair clips, new hook and order, beats_render, 0 credits; 23 s (D-032); centered safe-zone hook, pain point first (D-020/D-023); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-10 production run",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R05_d11_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R05_d11_up.mp4",
+  "cover_offset_ms": 1000,
+  "caption_tiktok": "Snacking at 11 PM again? \ud83c\udf19\nWings or oatmeal, cola or a warm mug, candy or kiwi: which brain looks like yours after dark?\nComment 1 or 2 \ud83d\udc47\nMore brain-vs-brain snack duels on our page: follow along\nAI-generated video.\n#latenight #snackattack #over50 #bedtimehabits\nGeneral education, not medical advice."
  }
 ]
