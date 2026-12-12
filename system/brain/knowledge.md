@@ -101,3 +101,10 @@ PROMISING (course-reported, D-027; judge on our data)
 REJECTED
 - 2026-12-12 · DC's core production move (Genjutsu motion swap of downloaded competitor reels) breaks D-004; invented life
   stories and first-person product DMs break Part 5.
+
+## SRC-008 intake 2026-12-12 (Faceless AI Pages community, posts after SRC-003)
+- Read in David's signed-in Chrome. New: Dec 8 long-form ENERGY tier-list and store-haul scripts, Dec 11 GLOW scripts, Dec 10 short-form NAD trends (15 videos), and 6 student long-form reels.
+- Verdicts are in `sources/SRC-008.md`. Tier list = the candidate that unblocks P-013. Celebrity and real before/after photos are rejected.
+- The course moved its NAD scripts to Thinbi Liposomal NAD+. Ours stays ArtNaturals pending David.
+- Risk: a student page got a 30-day Instagram message ban after DMs (Dec 12).
+- ViralHunter Dec 12: US 0 clicks / $0 all time (Dec 8-11 still in the 72 h lag); Worldwide 0 clicks since Dec 7.
