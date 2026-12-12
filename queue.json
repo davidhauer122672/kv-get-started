@@ -1872,7 +1872,8 @@
   "date": "2026-12-11",
   "slot": "21:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1cb01af30f22d7069fbca6",
+   "first_comment": "ok:fb"
   },
   "credits": 0,
   "lane": "A",
@@ -2111,7 +2112,8 @@
   "date": "2026-12-11",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1cb02ef30f22d7069fc4ea (Windsor daily limit)",
+   "first_comment": "skip:youtube"
   },
   "credits": 0,
   "lane": "E",
@@ -2473,7 +2475,8 @@
   "date": "2026-12-11",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1cb0306424bceeb2f1a4d5 (Windsor daily limit)",
+   "first_comment": "skip:youtube"
   },
   "credits": 0,
   "lane": "E",
