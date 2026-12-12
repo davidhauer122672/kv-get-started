@@ -1166,10 +1166,10 @@
     "funnel_hint": "middle",
     "est_posted": "2026-11-21",
     "expires": "2026-12-12",
-    "status": "expiring",
+    "status": "expired",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-08 confirmed",
     "vh_evidence": "walk + add: ageless_with_ava 105x"
    },
@@ -1503,10 +1503,10 @@
     "funnel_hint": "middle",
     "est_posted": "2026-11-21",
     "expires": "2026-12-12",
-    "status": "expiring",
+    "status": "expired",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-08 confirmed",
     "vh_evidence": "gentle movement / walking: miajoneswellness 67x, robynparker 9x"
    },
@@ -2906,7 +2906,7 @@
     "comment_magnet": true,
     "est_posted": "2026-11-29",
     "expires": "2026-12-20",
-    "status": "fresh",
+    "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": true,
@@ -3048,7 +3048,7 @@
     "comment_magnet": true,
     "est_posted": "2026-11-29",
     "expires": "2026-12-20",
-    "status": "fresh",
+    "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
@@ -3133,7 +3133,7 @@
     "comment_magnet": false,
     "est_posted": "2026-11-29",
     "expires": "2026-12-20",
-    "status": "fresh",
+    "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
@@ -3311,12 +3311,18 @@
    }
   ]
  },
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "usable_counts": {
   "beauty": 18,
+<<<<<<< Updated upstream
   "health_msl": 15,
   "health_cec": 5,
   "animated_comparison": 5,
+=======
+  "health_msl": 14,
+  "health_cec": 4,
+  "animated_comparison": 4,
+>>>>>>> Stashed changes
   "transplant": 11,
   "nad_dfy": 10
  },
