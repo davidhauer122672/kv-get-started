@@ -18,3 +18,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-12 (improvement shift 06 ET): checked sit-to-stand muscle labels (PMC8276699; Bournemouth EMG study) and isometric plank precautions (Mayo Clinic, BHF) for Dec 13 packets. Result: 2/2 PASS, descriptive only, no 6.2 change needed. Candidate lesson: none.

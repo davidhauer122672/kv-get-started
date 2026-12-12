@@ -28,3 +28,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-11 evening review): see Active lessons.
 - REJECTED (2026-12-11 evening review): 'count the mix from queue funnel tags' - 1 item, below the bar.
 - 2026-12-12 (improvement shift 00 ET): Dec 13 new-format suggestion per channel for the J3 pivot (daily_plan.md). Result: 9 of 9 channels have at least one unused usable TOP format; N504 excluded on its source angle. Candidate lesson: none.
+- 2026-12-12 (improvement shift 06 ET): Dec 13 IG/FB slot map v2 inside the J3 brief (A01 max 1/channel); B22 parked for the Dec 14 BROWS bottom; MSL YT moved off S3-Df2ych to keep one test per format per page per day. Result: 15/15 IG/FB slots mapped, 7 with packets. Candidate lesson: none.

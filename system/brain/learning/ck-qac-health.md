@@ -24,3 +24,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-11 (production 19:41, Dec 12 items): CEC_X06 magnesium line Part 6.2 word for word; mobility posts carry the doctor-check line. No candidate lesson.
 - 2026-12-12 (improvement shift 00 ET): health check of the 2 Dec 13 bottom pre-packets. Result: approved facts verbatim, #ad first, doctor and education lines, no product credit on the then/now halves. Candidate lesson: none.
+- 2026-12-12 (improvement shift 06 ET): compliance read of the 5 Dec 13 packets: no product, no outcome claim, ages as labels only, safety lines on the plank and sit-to-stand items, education footer on health. Result: 0 claim issues. Candidate lesson: none.

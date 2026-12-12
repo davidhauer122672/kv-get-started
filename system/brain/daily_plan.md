@@ -1053,3 +1053,82 @@ production renders, queues and re-scans them. Approved facts quoted word for wor
 ### 5. Carried for the evening review
 (1) Hook height vs D-023 (item 2). (2) The 23 s remakes' formal 24 h reads land 07-08 ET; they decide whether the Dec 13 A01 cap
 holds. (3) Open: P-011 to P-014. Credits: 0 used by this shift.
+
+
+## Improvement shift 2026-12-12 06 ET (Brain; 0 credits)
+Last commit 00:17 ET (~6 h old): no collision; Dec 12 posting starts 07:22. qa_check before: 27/27 Dec 12 PASS, 0 BLOCK; after:
+27/27 PASS, 0 BLOCK. Dec 12 first comments: every IG item has `first_comment` and every FB item `first_comment_fb` (the 34
+warnings are the channel-blind noise in P-010). caption_scan Dec 12: 0 hits. No QA, posting or review fix was open.
+
+### 1. Polish: Dec 13 J3 top/middle pre-packets for IG/FB (ck-cre-hook-writer + ck-cre-caption-writer + ck-qac-health)
+Complements the 00 ET bottom packets (M11 WINDDOWN, S3-DfHl5m RADIANT). All 5 passed qa_check as scratch items (PASS; warnings
+only: the other channel's first comment) and a line scan against every same-page item dated Dec 6-13 plus each other: highest line
+0.76, whole caption <= 0.30 (one follow line hit 0.85 vs GBL_X02 and one 0.79 vs MSL_X03 on the first pass; both reworded). Not
+queued; the 19:41 production renders, queues and re-scans them. Hooks: pain point first, then the comment reason (D-020), centered
+from frame 1 (D-023), no emoji on screen, ages only as labels (5.2), no product anywhere, 23 s (D-032).
+- **MSL IG 07:20 top, M13 (birthday-cake strength stunt), Ray + Joan.** On screen: "Feeling weaker every birthday?" / label
+  "Ray: 61" over him; Ray holds a forearm plank on a mat in the garage-gym corner while Joan walks in with a lit birthday cake;
+  mid-frame line "Plank first. Cake second." ; end "How many seconds could you hold?". Beats to 23 s: hold (with a subtle breath
+  sway, never frozen) -> cake enters -> he finishes, sits up, blows candles -> they laugh. Cover: cake entering frame.
+  Caption: `Feeling a little weaker with every birthday? 🎂` / `Ray's birthday rule: a 20-second forearm plank before the candles. Start on your knees if that's where you are today and add a few seconds each week.` / `Keep breathing through the hold, and check with your doctor first if you have back, shoulder, heart or blood pressure concerns.` / `How many seconds could you hold today? Comment your number 👇` / `Follow us for a strength-after-50 idea most days` / `AI-generated video. Ray and Joan are AI characters.` / `#over50fitness #strongafter50 #plank #birthdaygoals` / `General education, not medical advice.`
+  First comment: `Knees-down planks count too 💪 What number are you starting from this week?`
+- **GBL IG 08:20 top, M10 (age-label lineup), Dee + Kayla (cast note on M10).** On screen: "Told you're too old for this?" /
+  labels "Dee: 62" "Kayla: 34" over each head from frame 1; both in identical red holiday knits on a string-lit street, a synced
+  little pose/dance; bottom-center punchline "Guess who picked the sweaters."; end "Who wore it better? Comment DEE or KAYLA".
+  Caption: `Ever been told you're too old for matching holiday sweaters? 🎄` / `A style idea from Dee's closet: one bold colour near your face, like a red knit or a bright lip, and keep everything else simple.` / `Who wore it better, Dee or Kayla? Comment below 👇` / `Tap follow for style ideas that never ask your age` / `AI-generated video. Dee and Kayla are AI characters.` / `#over60style #momanddaughter #holidaysweater #agelessstyle`
+  First comment: `Team Dee or Team Kayla? We're staying out of the sweater debate 😄`
+- **MSL FB 18:20 top, M10, Joan + Ray.** On screen: "Too tired to be fun after 8 PM?" / labels "Joan: 58" "Ray: 61"; matching
+  plaid pajamas, a synced shuffle in the lamp-lit living room; punchline "He said no to matching pajamas. Twice."; end "Tag the
+  one who'd say no".
+  Caption: `Too tired to be any fun after 8 PM? 🛋️` / `One idea for the post-dinner slump: 10 minutes of music and moving around the living room before the TV goes on. Silly counts.` / `Who in your house would refuse the matching pajamas? Tag them 👇` / `Follow for easy evening ideas for two` / `AI-generated video. Joan and Ray are AI characters.` / `#over50couples #eveningroutine #couplegoals #matchingpajamas` / `General education, not medical advice.`
+  First comment (FB): `Song suggestions for the living-room dance? Drop one below 🎶`
+- **MSL FB 11:20 middle, S3-Df2ych (one move, many muscles), Ray.** On screen: "Need the armrests to stand up?" / "One move. Five
+  muscle groups."; Ray does slow hands-free sit-to-stands from a park bench; muscle labels pop over the body one per rep:
+  "thighs" "glutes" "hamstrings" "calves" "core"; "Read caption 👇" cue in the last 2-3 s (cue only, emoji in caption).
+  Caption: `Need the armrests to get out of a chair? 🪑` / `One move, many muscles: the sit-to-stand works the thighs, glutes, hamstrings and calves, plus the core that keeps you upright.` / `How to: sit tall near the front of a sturdy chair, feet hip-width apart, lean forward a little and stand up without your hands, then sit back down slowly. Try 5, rest, repeat.` / `Use your hands for as long as you need them, and check with your doctor first if you have knee, hip or balance problems.` / `How many can you do hands-free? Comment your number 👇` / `Follow for a two-minute strength move most days` / `AI-generated video. Ray is an AI character.` / `#over50fitness #sittostand #legstrength #healthyaging` / `General education, not medical advice.`
+  First comment (FB): `Chair tip: pick a sturdy one with no wheels and push it back against a wall 👍 Hands-free or hands-on today?`
+- **CEC FB 14:20 middle, M11 (age ledger, HEALTH R4 lists Evelyn), Evelyn.** One shot: Evelyn sways slowly with a tea mug by a
+  window at dusk, soft snow falling outside so the clip moves. Centered block: "Tired by 9 PM, wide awake at 2?" then "on paper
+  66 / with tea at 7 PM: 50 / on the porch at dusk: 40 / on the sofa by 9 PM: 90 / first snow outside: 8"; "Read caption" cue.
+  Caption: `Feel twice your age by 9 PM? 🍵` / `Evelyn's slow-evening swap: dim the big overhead light at sunset and keep one warm lamp on. A softer room makes the evening feel less rushed.` / `What's your age at 9 PM? Be honest 👇` / `Follow for one calm evening idea a day` / `AI-generated video. Evelyn is an AI character.` / `#calmevenings #over60 #eveningroutine #slowliving` / `General education, not medical advice.`
+  First comment (FB): `Our vote for the best age on the list: first snow outside the window ❄️ Which line is you?`
+
+### 2. Research: fact and proof check for the packets (ck-int-fact-checker + ck-int-comp-mgr)
+- Sit-to-stand muscle labels: EMG studies of sit-to-stand in older adults show the quadriceps and gluteus maximus as the main
+  movers with hamstrings, calf (soleus/gastrocnemius) and trunk muscles active (Frontiers in Aging Neuroscience 2021,
+  PMC8276699; Bournemouth EMG study of hip and thigh muscles in sit-to-stands, eprints.bournemouth.ac.uk/30976). The 5 labels
+  and "works ... muscles" wording are descriptive, not outcome claims. PASS.
+- Plank safety line: Mayo Clinic and the BHF on isometric holds advise breathing normally (no breath-holding) and checking with
+  a doctor with heart or blood-pressure conditions; the M13 caption carries both. No BP-lowering claim is made (not on 6.2). PASS.
+- formats_check --write (Dec 13 view, no library edit needed): M10, M11, M13, S3-Df2ych usable TOP to Jan 16-Feb 1. **Flag for
+  19:41:** S3C-Df_Uxz (CEC walk + add this) expired Dec 12, so CEC_X05's format cannot be re-run on Dec 13; CEC usable pool is
+  S3C-DezQMY, S3C-DgNlYH, C04, C05 (+ M11 via recipe R4). S3-DgNzBw and S3-DgAnHG are not USE (cold), so no GBL FB packet.
+
+### 3. Asset: draft start-frame prompts for the packets (ck-pro-prompt-eng + ck-cre-cast-keeper)
+Built on the prompt-library shared pattern and locked descriptors; untested, so they stay here (the library holds only first-try
+winners). Dee and Kayla had no locked descriptor; this one follows cast.md word for word where it can and is a proposal for the
+cast keeper to lock after first use.
+- M13: `Photorealistic vertical 9:16 phone video still. A man, 61, salt-and-pepper beard, reading glasses, plaid flannel shirt over a grey henley, holds a forearm plank on a grey exercise mat in a tidy garage gym corner, warm evening light. Behind him a woman, 58, silver bob haircut, reading glasses on a thin gold chain, oatmeal cardigan over a navy top, walks in smiling, carrying a small frosted birthday cake with lit candles. Both in the middle of the frame, empty space at top. No text, no logos, no supplements or bottles.`
+- M10 GBL: `Photorealistic vertical 9:16 phone video still. Two women side by side in identical red cable-knit holiday sweaters and jeans on an evening street with warm string lights: on the left a woman, 62, short natural grey curls, bold red lip; on the right her adult daughter, 34, dark hair in a low bun. Both mid-pose, laughing, full body, in the middle of the frame, empty space above their heads for labels. No text, no logos, no brand names.`
+- M10 MSL: `Photorealistic vertical 9:16 phone video still. A lamp-lit living room in the evening. A woman, 58, silver bob haircut, reading glasses on a thin gold chain, and a man, 61, salt-and-pepper beard, reading glasses, stand side by side in matching red plaid flannel pajamas, mid-dance step, laughing. Full body, in the middle of the frame, empty space above their heads. No text, no logos, no supplements or bottles.`
+- S3-Df2ych: `Photorealistic vertical 9:16 phone video still. A man, 61, salt-and-pepper beard, reading glasses, plaid flannel shirt over a grey henley, in a park on a cool clear afternoon, halfway up from a sturdy wooden park bench with his arms crossed over his chest, leaning slightly forward, steady and confident. Full body, side three-quarter view, in the middle of the frame, empty space at top. No text, no logos.`
+- M11 CEC: `Photorealistic vertical 9:16 phone video still. A woman, 66, long white hair in a single braid, soft cream knit sweater, stands by a window at dusk holding a warm mug of tea, swaying gently, eyes half closed and smiling; soft snow falling outside, one warm table lamp on. Subject in the center of the frame, empty space above and below for a text block. No text, no logos.`
+Lane estimate: 5 x gpt_image_2_6 (0.75) + 5 x 23 s grok_video_v15_lite (15 s + 8 s, 23 credits) = ~119 Higgsfield credits if all
+5 go to lane D; at ~100-115/day the 19:41 run should send 2-3 of them to Flow (Veo 3.1 Lite, 3 shots each) instead. Nothing generated.
+
+### 4. Plan: Dec 13 IG/FB slot map v2 (ck-str-plan-mgr), inside the evening review's J3 brief (A01 max 1 per channel)
+| channel | 1st | 2nd | 3rd |
+|---|---|---|---|
+| MSL IG | 07:20 top M13 (packet) | 12:20 middle A01 (the 1 A01) | 19:20 bottom M11 WINDDOWN (00 ET packet) |
+| MSL FB | 07:20 top A01 or M12 | 11:20 middle S3-Df2ych (packet) | 18:20 top M10 (packet) |
+| GBL IG | 08:20 top M10 Dee & Kayla (packet) | 13:20 middle A01 | 20:20 bottom S3-DfHl5m RADIANT (00 ET packet) |
+| GBL FB | 08:20 top A01 | 12:20 top B25/B21 only if framed top (else A04) | 21:20 middle B23/B24 demo, product as one habit in caption |
+| CEC FB | 09:20 top C04 or S3C-DgNlYH | 14:20 middle M11 Evelyn (packet) | 18:20 middle (odd date) S3C-DezQMY |
+**B22 (26.5M, drugstore store surprise) is parked for the next BROWS bottom slot (Dec 14, even date):** it is a stamp demo with a
+BROWS CTA in source, so it fits the bottom funnel (Part 7) and D-028's Christmas-brow-first rule, not a top slot. TT/YT keep the
+00 ET map (T13, T14, A03) except MSL YT: S3-Df2ych is now the MSL FB packet and one test per format per page per
+day keeps verdicts readable, so MSL YT takes S3-DgNlYH (usable to Jan 25) or the MSL YT A01.
+
+### 5. Carried for the evening review
+(1) Dee/Kayla descriptor to lock after first use (cast keeper). (2) Lane split for the 5 packets vs the credit pace. (3) Open:
+P-011 to P-014. Credits: 0 used by this shift.
