@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.14, 2026-12-12) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.15, 2026-12-12) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -163,7 +163,8 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
   page within 7 days (D-021; qa_check blocks it).
 - Facebook selling posts: "Link's in the caption 👇" with the disclosed affiliate link, not a comment keyword (D-022).
   14-day test (D-042, from Dec 12): MSL Facebook NAD+ bottom posts may add the free ViralHunter Worldwide NAD link for
-  non-US buyers next to the US link, both disclosed.
+  non-US buyers next to the US link, both disclosed. Rerouted by D-043: the test runs as one disclosed "Outside the US?" line in the
+  NAD DMs (ENERGY, WINDDOWN, RADIANT); no Facebook slot change. GBL bio link = disclosed Solae stamp link (D-044).
 - First comment on every IG/FB post (first_comment.md): structure only, fresh wording; product comments carry #ad;
   Facebook product comments carry the affiliate link "(affiliate link, #ad)".
 - Replies: once per top-level comment within 48 h, max 20 per run per account; short, warm, on-topic, no links, no
@@ -258,7 +259,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026) · D-043 Worldwide NAD test moved into the NAD DMs · D-044 GBL bio link = Solae stamp affiliate link (Dec 12 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -302,3 +303,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.12 | 2026-12-12 | Part 10: Higgsfield-out fallback to Google Flow (2-3 videos a day, 300-credit Flow reserve, 27 posts kept); Part 15: improvement shift once a day at 3:13 AM ET | David, Dec 12 9:35 AM (D-035) and 9:40 AM (D-036) |
 | 1.13 | 2026-12-12 | SRC-007 (DC Group onboarding hub, fully unlocked): 11 ck-dc-* skills (Part 16); Part 12 adds the click signal, per-page unit economics, conversion check and page audit; Part 13 SRC-007 note; proposals P-015 to P-018; no change to volume, grid or schedule | David, Dec 12 10:35 AM (D-037) |
 | 1.14 | 2026-12-12 | David's SRC-007 answers and proposals: D-038 (tracking first, Monday ViralHunter read, 14-day win line), D-039 DM disclosure, D-040 IG minimum age 25+, D-041 no Stories for now, D-042 Worldwide NAD link test on MSL FB | David, Dec 12 10:44 AM |
+| 1.15 | 2026-12-12 | D-043 Worldwide NAD link test rerouted into the NAD DMs (live in EverSell); D-044 GBL bio link = disclosed Solae stamp link (David sets it on the phone) | David, Dec 12 |

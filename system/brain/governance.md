@@ -50,6 +50,8 @@ APPROVED line. To change one, it proposes a new decision that supersedes it.
 | D-040 | P-016: Instagram minimum age 25+ for low-converting countries on @mindandsleep.lab and @glowandbrowlab (set on the phone app) | APPROVED (David, Dec 12 10:44 AM) |
 | D-041 | P-017 declined for now: no Stories while volume is frozen; revisit after 14 days of click data | APPROVED as declined (David, Dec 12 10:44 AM) |
 | D-042 | P-018: 14-day test of the free ViralHunter Worldwide NAD link on MSL Facebook NAD bottom posts (FB caption link), no spend | APPROVED (David, Dec 12 10:44 AM) |
+| D-043 | D-042 rerouted (no FB product slot in the D-017 grid): the Worldwide NAD link runs as one line in the NAD DMs ENERGY, WINDDOWN and RADIANT ("Outside the US? This NAD+ ships worldwide (#ad, affiliate link)"), 14-day test from Dec 12, no grid change. Live in EverSell Dec 12 | APPROVED (David, Dec 12) |
+| D-044 | @glowandbrowlab bio link = the disclosed Solae brow-stamp affiliate link (bio already carries #ad); set by David in the Instagram phone app (web can't edit links) | APPROVED (David, Dec 12); pending David's phone step |
 Note Dec 8: David renamed the D-016 keyword from GLOW to RADIANT and set it up in EverSell; RADIANT added to qa_check KEYWORDS_LIVE.
 
 ## Waiting on David
