@@ -1233,3 +1233,11 @@ So these are NEW renders of our own WINNER's format (Part 3.1 remake of a riser,
 - **Ending (23 s, D-032):** 3 s closing card "Team 1 or Team 2? Comment 1 or 2 👇"; hook on frame 1 with the first duel already
   moving (J3 "Better": no title beat). Caption fresh (D-021), "AI-generated video.", no product, top/middle funnel.
 - **Judge:** 24 h > 5,000 IG views and watch >= 80% = RISING (3 new-matchup G5 versions); 72 h < 2,000 retires that matchup set.
+
+## Open items closed 2026-12-12 13:00-13:40 ET (David: "complete all manual tasks")
+- Higgsfield vs Flow lung comparison finished as 4 shots (water, apple, broccoli, tomato) from existing clips, 0 credits; D-046
+  ends comparison testing.
+- D-031 MAGIC checklist names applied: 6 images rebuilt at the same URLs (jsDelivr purged), DM opening lines renamed in
+  EverSell (WINDDOWN, BROWS, HAIRLINE, NAILPEN, RADIANT) and Meta (UNWIND); every checklist now ends "Follow ... for week 2".
+- Brow Habit Choices part 3/4 brief written above for the 19:41 production.
+- Windsor GBL Instagram reconnect (Instagram Login for comments): started, waiting on David's Google passkey.
