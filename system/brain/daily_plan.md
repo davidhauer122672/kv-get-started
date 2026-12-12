@@ -37,6 +37,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-11 (Flow morning videos, lane B) | 2 videos for Dec 12 queued + approved: MSL_F03 (IG 19:20 bottom, M14, WINDDOWN #ad), CEC_F01 (FB 09:20 top, T04, J5 transplant arm) | **Flow 70** (7 Veo 3.1 Lite shots kept x 10, incl. 1 retake; 2 'audio generation failed' outputs refunded); Nano Banana 3 images 0 (24 frames + 1 Character portrait); Higgsfield 0 | Flow balance 980 -> **970** read 13:3x UTC (includes the day's +50 unlock; refunds may still be landing) | under the 80/day Flow cap by 10 | Flow Character "Evelyn CEC" created; Dec 12 now has 25 open slots for the 19:41 production |
 | 2026-12-12 (made Dec 11 19:41) | 27 of 27 queued (25 made tonight + MSL_F03, CEC_F01): 15 top / 9 middle / 3 bottom, 3 per channel, grid slots exactly | **Higgsfield 121** (8 gpt_image_2_6 stills x 0.75 = 6; 11 grok_video_v15_lite clips = 115 s x 1 credit); Flow 0 (browser-only, not reachable from the cloud run) | Higgsfield balance 2,427.5 -> **2,306.5** (read 01:4x UTC Dec 12); **693.5 of 3,000** month to date | day at the ~121/day room; month under pace (693.5 vs ~1,161 for Dec 1-12); Dec 13-31 leaves ~121/day | 5 generated videos (J5 x2, CEC x2, GBL BROWS bottom); 20 re-cuts at 0 credits from the raw Higgsfield clip library (49 clips downloaded, no burned text) |
 | 2026-12-11 CLOSED (evening review 21:13) | 24 of 27 Dec 11 grid posts out by 21:16, 3 at 21:22 (GBL_K05 FB, GBL_R14 YT, MSL_R07 YT) = 27 of 27 expected; 3 per channel, one channel per post, 0 failed posts (FB-reel first comments refused on GBL_R10, MSL_F01, CEC_X04, known) | Day total: Flow 70 (Dec 12 F03/F01, morning) + Higgsfield 121 (Dec 12 production) | Higgsfield **693.5 of 3,000** (balance 2,306.5 ultra, read 02:2x UTC Dec 12); Flow 140 this cycle (balance ~970) | month under pace (693.5 vs ~1,065 for Dec 1-11); Dec 12-31 leaves ~115/day Higgsfield | 0 RISING today; J3 pivot brief for the Dec 12 19:41 production below |
+| 2026-12-12 (morning plan 07:4x) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); 2 posted at 07:22 (MSL_R09 IG, MSL_R10 FB) | 0 since the Dec 11 close (Higgsfield balance 2,306.5 ultra, read this run); Flow not readable from the cloud run (last ~970) | Higgsfield **693.5 of 3,000** | month under pace (693.5 vs ~1,161 for Dec 1-12); Dec 12-31 has room for ~115/day | tonight's 19:41 production makes Dec 13 under the J3 pivot brief (A01 max 1 per channel) |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -93,6 +94,56 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-12 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
+Run 07:4x ET, cloud, unattended (Saturday: no Monday grading). Health: `compendium_check.py` "compendium in sync" (v1.11, 0 fixes);
+inbox empty (README only, no new source); Higgsfield balance 2,306.5 ultra (read this run, unchanged since the Dec 11 close).
+Formats (`formats_check --write`, 2026-12-12): usable TOP beauty 18, health_msl 15, health_cec 5, animated 4, transplant 11, nad_dfy 10;
+no section at 0; 22 entries ViralHunter-cold (D-026), none usable and none in today's queue. Last usable day today: S3-Df_Uxz /
+S3C-Df_Uxz (CEC_X05 uses it today; CEC pool drops to 4 on Dec 13). Expiring Dec 14: S3-DgGAHO, S3-DgGYaX, N502, N506.
+Even date: bottom = MSL IG 19:20 (WINDDOWN), GBL IG 20:20 (BROWS, rotation after RADIANT Dec 11), CEC FB 18:20 (magnesium, link in
+caption). Live keywords only (BROWS, ENERGY, WINDDOWN, UNWIND, RADIANT); HAIRLINE and NAILPEN still not in KEYWORDS_LIVE.
+All 27 slots filled by the Dec 11 19:41 production on the canonical grid; each row matches the grid funnel, one channel each,
+3 per channel, >= 2 h apart per account. Every format_id is usable non-cold TOP today or a remake of our own A01/A02 WINNER; the
+one top_bottom_only format (S3-DgGYaX) is in a bottom slot.
+| slot | id | page | channel | funnel | format_id | cast | hook (pain point first) |
+|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_R09 | MSL | instagram | top | A01 (MSL_A02 riser) | animated | "Still buzzing at bedtime?" (posted 07:22) |
+| 07:20 | MSL_R10 | MSL | facebook | top | A01 (MSL_A02 riser) | animated | "Crunchy snack habit after 9 PM?" (posted 07:22) |
+| 08:20 | GBL_R15 | GBL | instagram | top | A01 (GBL_A01 riser) | animated | "Over-plucked one brow again?" |
+| 08:20 | GBL_R17 | GBL | facebook | top | A01 (GBL_A01 riser) | animated | "Tweezing in the car mirror?" |
+| 09:20 | CEC_F01 | CEC | facebook | top | T04 (J5 arm) | Evelyn | "Tea gone cold again while you scroll?" |
+| 09:20 | MSL_X11 | MSL | tiktok | top | T10 (J5 arm) | Ray | "Dragging yourself out of bed every day?" |
+| 10:20 | GBL_R20 | GBL | tiktok | top | A01 (GBL_A01 riser) | animated | "Magnifying mirror making your brows worse?" |
+| 10:20 | MSL_R11 | MSL | youtube | top | A01 (MSL_A02 riser) | animated | "Second dessert 'just this once' again?" |
+| 11:20 | MSL_X14 | MSL | facebook | middle | S3-DfP0gH | Joan | "Evenings slipping away on the sofa?" |
+| 11:20 | GBL_R22 | GBL | youtube | top | A01 (GBL_A01 riser) | animated | "Spending 10 minutes on brows every morning?" |
+| 12:20 | MSL_X13 | MSL | instagram | middle | S3-DgNlYH | Ray | "Stiff after a day in the chair?" |
+| 12:20 | GBL_R18 | GBL | facebook | top | A01 (GBL_A02 riser) | animated | "Brows going every direction after your shower?" |
+| 13:20 | GBL_R16 | GBL | instagram | middle | A01 (GBL_A02 riser) | animated | "Grey brow hairs poking straight up?" |
+| 13:20 | MSL_R12 | MSL | tiktok | middle | A03 | animated | "Heavy dinner still with you at bedtime?" |
+| 14:20 | CEC_X05 | CEC | facebook | middle | S3C-Df_Uxz (last usable day) | Evelyn | "Still stiff after your daily walk?" |
+| 14:20 | GBL_R21 | GBL | tiktok | middle | A01 (GBL_A01 riser) | animated | "Brow tails fading out toward your temples?" |
+| 14:20 | GBL_R23 | GBL | youtube | middle | A01 (GBL_A02 riser) | animated | "Can't see your brows without your glasses?" |
+| 18:20 | CEC_X06 | CEC | facebook | bottom | S3C-DezQMY | Evelyn | "Restless after dinner?" magnesium #ad, link in caption (D-022) |
+| 18:20 | MSL_R14 | MSL | facebook | top | A01 (MSL_A02 riser) | animated | "Evening snacks and sips piling up again?" |
+| 18:20 | MSL_R13 | MSL | youtube | middle | A01 (MSL_A02 riser) | animated | "Fizzy drink with the late news?" |
+| 19:20 | MSL_F03 | MSL | instagram | bottom | M14 | Joan & Ray | "Still scrolling at midnight?" WINDDOWN, #ad |
+| 19:20 | GBL_X08 | GBL | tiktok | top | T10 (J5 arm) | Marisol | "Doing your brows in a rush every morning?" |
+| 20:20 | GBL_X07 | GBL | instagram | bottom | S3-DgGYaX (bottom-only) | Marisol | "Sparse-looking brows these days?" BROWS, #ad (remake of held GBL_X03) |
+| 20:20 | MSL_X12 | MSL | tiktok | top | M15 | Joan & Ray | "Lost your glasses again today?" |
+| 21:20 | GBL_R19 | GBL | facebook | middle | A01 (GBL_A02 riser) | animated | "Sleeping in your brow makeup?" |
+| 21:20 | MSL_X15 | MSL | youtube | top | S3-DfxEL_ | Ray | "Floor feels further away every year?" |
+| 21:20 | GBL_R24 | GBL | youtube | top | A01 (GBL_A02 riser) | animated | "Patchy brows in every holiday photo?" |
+Mix 15 top / 9 middle / 3 bottom. Per page MSL 12, GBL 12, CEC 3; #ad today MSL 1, GBL 1, CEC 1. TikTok/YouTube: no keyword, #ad
+or AI host. J5 arm: MSL_X11, GBL_X08, CEC_F01. A01 re-cuts: 17 of 27 today (the J3 cap of 1 per channel starts Dec 13).
+Long form (D-024): this week's CEC FB long-form post (planned Sat Dec 12) not made; still no usable long-form format_id (P-013),
+so 0 of 3 this week.
+**Approvals:** `qa_check --queue` 27/27 PASS, 0 BLOCK (warnings = other-channel first-comment noise, P-010). All 27 Dec 12 items
+pass every Part 11 gate; brain stays "approved 2026-12-12" (set at the 19:41 production, re-confirmed this run); 0 held; no
+content edited.
+**For the 19:41 production (Dec 13):** odd date, bottom = MSL IG WINDDOWN, GBL IG RADIANT, CEC 18:20 middle; J3 pivot brief and
+the 06 ET slot map v2 apply (A01 max 1 per channel, new non-cold formats one test per page); S3C-Df_Uxz not re-runnable.
 
 ## Morning plan 2026-12-11 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
 Run 07:44 ET, cloud, unattended. Health: `compendium_check.py` "compendium in sync" (v1.11, no fixes needed); inbox empty
