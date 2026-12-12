@@ -1216,3 +1216,20 @@ grid and tonight's 19:41 production stay exactly as planned; the slots below are
 Posted as extras on Dec 12 (ids MSL_V01, MSL_V02, GBL_V01); they do not count against or replace any grid slot (David). Judge at 24 h on Instagram views
 vs the 1,000-2,000 GBL/MSL IG baseline and watch %; a 24 h read above 5,000 earns 3 G5 remakes with NEW items (new food
 list / new shoppers), never re-cuts of the same file (the A01 re-cuts drew ~1,700; the new-matchup sequel drew 38K).
+
+## Brief for the 19:41 production 2026-12-12: "Brow Habit Choices" part 3 (Dec 13) and part 4 (Dec 14), GBL Instagram
+Open item from David's Dec 10 template plan (Content Flow setup chat), never written into the Brain until now. Evidence: GBL_A02
+(part 2: same characters and set, only new matchups) = WINNER 38,475 IG views; re-cuts/re-framings of the same footage = ~1,300-2,600.
+So these are NEW renders of our own WINNER's format (Part 3.1 remake of a riser, G5 "new items, never the same file"), not re-cuts.
+- **Slot:** Dec 13 GBL IG 13:20 (the day's 1 A01 slot in the J3 map) = part 3. Dec 14 GBL IG A01 slot = part 4. No other change to the grid.
+- **Locked:** the two A01 eyebrow characters (sad sparse brow = habit 1, happy fluffy brow = habit 2), pink vanity counter under
+  Hollywood mirror lights, "Brow Habit Choices" title on screen, bottom labels, 4 matchups of ~5 s, AI label. Same Higgsfield
+  recipe as GBL_A01/A02 (~17 credits per video, inside the day's pace; Flow D-036 fallback if Higgsfield < 90).
+- **New matchups (cosmetic wording only, none used in A01/A02 or the re-cuts):**
+  - Part 3: old mascara wand vs clean spoolie · heavy brow powder vs light clear gel · rough face scrub vs soft brush ·
+    picking at stray hairs vs leaving them to grow in.
+  - Part 4: rubbing with a cotton pad vs gentle press · harsh black pencil vs soft taupe pencil · hot water on the face vs
+    lukewarm · drawing one thick line vs light hair-like strokes.
+- **Ending (23 s, D-032):** 3 s closing card "Team 1 or Team 2? Comment 1 or 2 👇"; hook on frame 1 with the first duel already
+  moving (J3 "Better": no title beat). Caption fresh (D-021), "AI-generated video.", no product, top/middle funnel.
+- **Judge:** 24 h > 5,000 IG views and watch >= 80% = RISING (3 new-matchup G5 versions); 72 h < 2,000 retires that matchup set.
