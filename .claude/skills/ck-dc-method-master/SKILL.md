@@ -18,7 +18,7 @@ Bound by `system/brain/COMPENDIUM.md` (it wins over this skill) and `governance.
 | Render craft and credit discipline for videos already in the grid | `ck-dc-reel-production` |
 | On-screen hooks, captions and CTAs (AIDA, health and beauty mechanics) | `ck-dc-hooks-captions-aida` (+ `ck-keyword-captions`, `ck-vs-hooks`) |
 | G5 next-day carousels | `ck-dc-carousel-factory` |
-| Stories and highlights | `ck-dc-stories-nurture` (INACTIVE until David approves P-017) |
+| Stories and highlights | `ck-dc-stories-nurture` (INACTIVE: David declined Stories while volume is frozen (D-041); revisit after 14 days of click data) |
 | Page and profile conversion audit | `ck-dc-page-audit` |
 | Keyword DM agent quality, link routing, sales reconciliation | `ck-dc-monetization-funnel` |
 | Diagnosing posts (hook vs body vs CTA) and the click signal | `ck-dc-performance-loop` |
@@ -35,4 +35,4 @@ Bound by `system/brain/COMPENDIUM.md` (it wins over this skill) and `governance.
   - "Reversal" tie-ins in the avatar catalogue (Part 6.1).
   - Presenting avatars as health professionals.
 - **Duplicates (already in the Brain, not re-added):** 3× rule, B-roll + text SOP, archetype search terms, recreate-never-repost, AI label, affiliate disclosure, age-restriction steps, EverSell timing, LinkTwin note, warm-up, first-video checklist, Genjutsu cost, transformation craft, safe zone, eyebrow-stamp prompts (SRC-002).
-- **Needs David (proposals P-015 to P-018 in `governance.md`).**
+- **David's rulings:** D-038 to D-042 (Dec 12).

@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.13, 2026-12-12) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.14, 2026-12-12) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -109,11 +109,14 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 ### 6.3 Required lines and labels
 - "AI-generated" in every caption, on screen, and the platform AI label set on every channel.
 - Any post or comment carrying an affiliate link or product pitch: "#ad" (first in the caption for supplements).
+- Every keyword DM that carries an affiliate link: "#ad" and, for supplements, "Talk to your doctor before starting a
+  supplement" (D-039).
 - Supplement posts and DMs: "Talk to your doctor before starting a supplement."
 - Health and NAD+ captions end: "General education, not medical advice."
 ### 6.4 Platform rules
 - TikTok: never #ad, affiliate links, "link in bio" or a "comment WORD" offer (branded-content rule); use
   `caption_tiktok`. YouTube: no AI-host items, no #ad or affiliate items. CEC: Facebook only.
+- Instagram minimum age 25+ in low-converting countries on MSL and GBL (D-040; list in `../course_alignment.md`).
 - Never buy followers, likes, comments or views. Any warning, strike or reach restriction: pause product posts on
   that account 7 days and tell David.
 ### 6.5 Originality (D-004)
@@ -159,6 +162,8 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
 - Keyword captions: skill `ck-keyword-captions`. Every caption is new wording. No two near-identical captions on one
   page within 7 days (D-021; qa_check blocks it).
 - Facebook selling posts: "Link's in the caption 👇" with the disclosed affiliate link, not a comment keyword (D-022).
+  14-day test (D-042, from Dec 12): MSL Facebook NAD+ bottom posts may add the free ViralHunter Worldwide NAD link for
+  non-US buyers next to the US link, both disclosed.
 - First comment on every IG/FB post (first_comment.md): structure only, fresh wording; product comments carry #ad;
   Facebook product comments carry the affiliate link "(affiliate link, #ad)".
 - Replies: once per top-level comment within 48 h, max 20 per run per account; short, warm, on-topic, no links, no
@@ -215,6 +220,8 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
   innovation layer (text / see / hear; G5 trios test one layer each); the Monday scorecard adds per-page unit economics
   (views -> keyword comments -> DMs -> clicks -> sales, bottleneck stage named), the conversion check and the page audit.
   Skills `ck-dc-performance-loop`, `ck-dc-unit-economics`, `ck-dc-page-audit`. Volume and the slot grid are unchanged.
+- SRC-007 win line (D-038): within 14 days, keyword comments >= 10 per 1,000 views on bottom posts and the first tracked
+  sales in revenue_log.csv (David shares a ViralHunter sales/clicks read every Monday); stop if engagement falls below 2%.
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
   format refresh, Monday scorecard.
 
@@ -251,7 +258,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -262,7 +269,7 @@ skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-caption
 `ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIRLINE and NAILPEN offered only once
 live) · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
 `ck-dc-reel-production`, `ck-dc-hooks-captions-aida`, `ck-dc-carousel-factory` (G5 carousels only), `ck-dc-stories-nurture`
-(inactive until P-017), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
+(inactive; Stories declined while volume is frozen, D-041), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
 `known_index.py` ·
 bots `.claude/agents/ck-*.md`.
 
@@ -294,3 +301,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.11 | 2026-12-09 | Part 10: approval card dropped; the Brain approves generations and postings within the D-033 budgets and logs each in the ledger | David, Dec 9 8:25 PM (D-034) |
 | 1.12 | 2026-12-12 | Part 10: Higgsfield-out fallback to Google Flow (2-3 videos a day, 300-credit Flow reserve, 27 posts kept); Part 15: improvement shift once a day at 3:13 AM ET | David, Dec 12 9:35 AM (D-035) and 9:40 AM (D-036) |
 | 1.13 | 2026-12-12 | SRC-007 (DC Group onboarding hub, fully unlocked): 11 ck-dc-* skills (Part 16); Part 12 adds the click signal, per-page unit economics, conversion check and page audit; Part 13 SRC-007 note; proposals P-015 to P-018; no change to volume, grid or schedule | David, Dec 12 10:35 AM (D-037) |
+| 1.14 | 2026-12-12 | David's SRC-007 answers and proposals: D-038 (tracking first, Monday ViralHunter read, 14-day win line), D-039 DM disclosure, D-040 IG minimum age 25+, D-041 no Stories for now, D-042 Worldwide NAD link test on MSL FB | David, Dec 12 10:44 AM |

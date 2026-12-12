@@ -12,11 +12,11 @@ For each live keyword (WINDDOWN, ENERGY, BROWS, RADIANT; HAIRLINE/NAILPEN only o
 - **Tappable button** ("Open the checklist" / "See it on Amazon") with **the same link** as the DM text.
 - **Agent profile:** persona = the page's labeled AI cast; tone friendly; audience pain points; **never-claim list** (treats, cures, reverses, prevents, guarantees, prices, doses, "instead of Botox", medical advice); support contact.
 - Reply speed: instant or human. Check the **"Needs you" inbox daily** (evening review).
-- Known gap: the BROWS opening DM lacked "#ad" (Dec 9 note). Verify, and fix the wording if it's still missing.
+- D-039: every opening DM must carry "#ad" (+ doctor line for supplements). The BROWS DM lacked "#ad" on Dec 9; verify and fix.
 
 ## 2. Link-routing facts (for proposals, not action)
 - ViralHunter tracks **US Amazon sales only**. The free "Worldwide NAD" link (ViralHunter dashboard) ships to 36 countries (US, CA, most EU/EEA + UK, NO, IS, LI, MC, ID, MO, NZ, PH, KR, TH, VN). Viewers elsewhere see "sold out".
-- Geo-routing (LinkTwin) is paid. It stays off unless David approves (no new spend). Proposal P-018 covers the free Worldwide link where the platform allows a second link (e.g. FB caption link for non-US-heavy posts).
+- Geo-routing (LinkTwin) is paid. It stays off unless David approves (no new spend). D-042: 14-day test of the free Worldwide link on MSL Facebook NAD+ bottom posts, next to the US link, both disclosed.
 
 ## 3. Reconciliation (evening review / Monday)
 - Clicks vs sales gap: check audience countries first. Non-US clicks never show in ViralHunter.

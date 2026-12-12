@@ -11,7 +11,7 @@ Bound by COMPENDIUM Parts 0.3 and 1. The pages are live and established. This sk
 - [ ] **Profile converts.** Photo = the cast in an on-brand scene. Bio follows "Helping [audience] [outcome] · daily [tips] · [CTA] 👇" with approved wording.
 - [ ] **AI labels.** The profile shows "AI-generated / AI creator" and every post is labeled (Part 6.3).
 - [ ] **Link tap test on a phone:** the bio link opens the right disclosed product page. Do it from a phone, not desktop (DC Week 4 conversion check).
-- [ ] **Audience geography.** Check the top countries in IG insights. If low-converting countries dominate and the minimum-age (25+) restriction from `course_alignment.md` isn't set on @mindandsleep.lab and @glowandbrowlab, flag it to David (proposal P-016).
+- [ ] **Audience geography.** Check the top countries in IG insights. If low-converting countries dominate and the minimum-age (25+) restriction from `course_alignment.md` isn't set on @mindandsleep.lab and @glowandbrowlab, confirm David has set it (D-040).
 - [ ] **Facebook reach.** FB reels at <1/10 of IG reach (knowledge.md, Dec 10–11) → note it in the scorecard as the Constraint candidate.
 
 ## Output
