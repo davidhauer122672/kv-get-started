@@ -2,3 +2,4 @@ week_start,page,stage,views_7d,follows_per_1k,engagement_pct,keyword_dms,keyword
 2026-12-07,GBL,0,6800,n/a,0.8,0,0,n/a,n/a,0,n/a,n/a,n/a,baseline; sales need dashboard export
 2026-12-07,MSL,0,800,n/a,0.9,0,0,n/a,n/a,0,n/a,n/a,n/a,baseline
 2026-12-07,CEC,0,n/a,n/a,n/a,0,0,n/a,n/a,0,n/a,n/a,n/a,baseline (Buffer metrics pending)
+2026-12-12,MSL+GBL (health dashboard),0,n/a,n/a,n/a,n/a,n/a,0,n/a,0,0,0.00,n/a,"ViralHunter health dashboard read by Brain 2026-12-12 10:55 ET (SRC-007/D-038): Amazon US NAD+ (maas 7D097...) and Magnesium (maas 247256...) links 0 clicks 0 sales all time; Worldwide NAD 0 clicks since Dec 7. 72 h data lag applies (Dec 10-12 may still update)."
