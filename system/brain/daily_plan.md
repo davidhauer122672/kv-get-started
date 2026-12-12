@@ -36,6 +36,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-11 (morning plan 07:44) | 27 of 27 queued and Brain-approved (15 top / 10 middle / 2 bottom); 2 posted at 07:22 (MSL_RM_A02c IG, MSL_K03 FB) | 0 since the Dec 10 close (Higgsfield balance 2,427.5 ultra, read 12:44 UTC); Flow not readable from the cloud run (last 980) | Higgsfield **572.5 of 3,000** | month under pace (572.5 vs ~1,065 for Dec 1-11); Dec 12-31 has room for ~121/day | tonight's 19:41 production makes Dec 12 (incl. GBL_X07 ~15 credits) |
 | 2026-12-11 (Flow morning videos, lane B) | 2 videos for Dec 12 queued + approved: MSL_F03 (IG 19:20 bottom, M14, WINDDOWN #ad), CEC_F01 (FB 09:20 top, T04, J5 transplant arm) | **Flow 70** (7 Veo 3.1 Lite shots kept x 10, incl. 1 retake; 2 'audio generation failed' outputs refunded); Nano Banana 3 images 0 (24 frames + 1 Character portrait); Higgsfield 0 | Flow balance 980 -> **970** read 13:3x UTC (includes the day's +50 unlock; refunds may still be landing) | under the 80/day Flow cap by 10 | Flow Character "Evelyn CEC" created; Dec 12 now has 25 open slots for the 19:41 production |
 | 2026-12-12 (made Dec 11 19:41) | 27 of 27 queued (25 made tonight + MSL_F03, CEC_F01): 15 top / 9 middle / 3 bottom, 3 per channel, grid slots exactly | **Higgsfield 121** (8 gpt_image_2_6 stills x 0.75 = 6; 11 grok_video_v15_lite clips = 115 s x 1 credit); Flow 0 (browser-only, not reachable from the cloud run) | Higgsfield balance 2,427.5 -> **2,306.5** (read 01:4x UTC Dec 12); **693.5 of 3,000** month to date | day at the ~121/day room; month under pace (693.5 vs ~1,161 for Dec 1-12); Dec 13-31 leaves ~121/day | 5 generated videos (J5 x2, CEC x2, GBL BROWS bottom); 20 re-cuts at 0 credits from the raw Higgsfield clip library (49 clips downloaded, no burned text) |
+| 2026-12-11 CLOSED (evening review 21:13) | 24 of 27 Dec 11 grid posts out by 21:16, 3 at 21:22 (GBL_K05 FB, GBL_R14 YT, MSL_R07 YT) = 27 of 27 expected; 3 per channel, one channel per post, 0 failed posts (FB-reel first comments refused on GBL_R10, MSL_F01, CEC_X04, known) | Day total: Flow 70 (Dec 12 F03/F01, morning) + Higgsfield 121 (Dec 12 production) | Higgsfield **693.5 of 3,000** (balance 2,306.5 ultra, read 02:2x UTC Dec 12); Flow 140 this cycle (balance ~970) | month under pace (693.5 vs ~1,065 for Dec 1-11); Dec 12-31 leaves ~115/day Higgsfield | 0 RISING today; J3 pivot brief for the Dec 12 19:41 production below |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -943,3 +944,53 @@ Every video 23.0 s, 1080x1920, cover 1000 ms, hook on screen from frame 1 (frame
 10 carousel slots of the D-033 lane split went to 0-credit 23 s re-cuts. That is a deviation from the D-033 lane table; P-014 asks David to rule.
 **Watch (Better):** the Dec 11 23 s A01 remakes stalled at 44-47% watch. Tonight's re-cuts use the same pair clips in new orders and hooks;
 if the Dec 12 reads repeat the pattern, the evening review should treat A01 re-cuts as a fading topic (2 fails) and move More to new formats.
+
+## Evening review 2026-12-11 (21:13 ET; ck-ana-lead + ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> Brain)
+Sources: Windsor IG (cache, no age reported) + FB organic read 02:15 UTC Dec 12; Windsor TikTok (likes, avg watch; no per-video
+views); Buffer includeMetrics for TikTok/YouTube/CEC = at-send snapshot (no read yet). Higgsfield balance 2,306.5 (read-only).
+**Volume (D-017):** 24 of 27 out by 21:16, 21:20 slot (GBL_K05 FB, GBL_R14 YT, MSL_R07 YT) firing 21:22. Per channel: MSL IG 3,
+MSL FB 3, MSL TT 3, MSL YT 2+1, GBL IG 3, GBL FB 2+1, GBL TT 3, GBL YT 2+1, CEC FB 3. Every post on one channel, no 4th post.
+| post | ch | funnel | format_id | result (age) | read |
+|---|---|---|---|---|---|
+| GBL_RM_A02c | IG | top | A01 (G5) | 1,676 views, reach 1,351, 8 likes, 2 shares, 10.7 s avg (47%), skip 31.1% (~13 h) | best today; FAIL track (watch, skip) |
+| MSL_RM_A02c | IG | top | A01 (G5) | 1,343 views, 11 likes (0.82%), 10.2 s (44%), skip 28.8% (~14 h) | FAIL track; flat since 12 ET |
+| GBL_R10 | FB | top | A01 re-cut | 204 impressions, 0 reactions | best FB |
+| MSL_F01 | FB | top | M12 (Flow) | 96 impressions (~3 h) | Flow video, 2nd best FB |
+| GBL_R13 / GBL_R11 | TT | top / mid | A01 re-cut | 6 / 3 likes, 7.1 / 6.2 s avg of 23 s | best TT (views not readable) |
+| MSL_R05 / MSL_R08 | TT | top / mid | A01 re-cut | 1 / 2 likes, 7.1 / 6.9 s | |
+| GBL_X05 / MSL_X10 | TT | top | T04 / T14 (J5) | 2 / 0 likes, 2.7 / 4.3 s | J5 arm weakest on watch |
+| GBL_X06 | IG | bottom | S3-DgGAHO (RADIANT) | 22 views, skip 23.5% (~1 h) | too early; 0 organic comments |
+| MSL_X09 | IG | bottom | N605 (WINDDOWN) | 13 views, skip 53.8% (~2 h) | too early; skip high |
+| GBL_K04 / MSL_K05 | IG | middle | carousels | 21 / 1 views | worst (lane A) |
+| MSL_K03 / MSL_K04 / GBL_K03 | FB | top / mid / top | carousels | 11 / 7 / 0 impressions | |
+| CEC_K01, CEC_K02, CEC_X04, MSL_F02, GBL_R09, GBL_R12, MSL_R06 | FB / YT | | | no read (CEC not in Windsor; YT Buffer snapshot) | |
+By stage (readable): top 3,397 views+impr, middle 29, bottom 35 (0 keyword comments yet). By channel: IG 3,076, FB 318, TT/YT not
+readable. By format: A01 23 s G5 reels 1,343-1,676 IG; A01 re-cut FB 204; M12 Flow FB 96; carousels 0-21. Engagement on every
+post < 2% (best MSL_RM_A02c 0.82% likes once our own first comment is removed).
+**24 h check** (Dec 10 posts, done at 19:41 and unchanged tonight): FAIL MSL_X01, GBL_R03, GBL_K02, MSL_K01, MSL_K02, GBL_A01_RP1
+(like rate); no RISING. **72 h review** (Dec 8 posts): GBL_A02 WINNER 38,475; MSL_A02 WINNER 1,947 (page); MSL_T01 328 FAIL, GBL_T01
+1,206 skip 32% FAIL, MSL_B01 50 FAIL. Nothing new to retire: T01-T03 hooks and M05 already retired.
+**G5 remakes:** no new WIN/RISING today, so no new brief. The 72 h G5 windows of GBL_A01/GBL_A02/MSL_A02 have closed; the Dec 12
+queue still carries 20 A01 lane E re-cuts (proof-valid as remakes of our own WINNERS, Part 3.1). Nothing else to line up.
+**J3 pivot brief for the Dec 12 19:41 production (Dec 13 grid; Brain authority: grid and format choice, Part 11):** J3 is met: 0
+RISING in ~65 posts since GBL_A02/MSL_A02 (Dec 8 ET), and every A01 re-cut/remake since Dec 9 sits at 28-63% skip and under 50%
+watch. More -> Better -> New: there is no fresh riser to do More with, so
+1. **Cap A01 re-cuts at 1 per channel** on Dec 13 (max 9 of 27; IG gets the strongest pair order), unless the Dec 12 24 h reads
+   show a RISING A01 post, in which case its G5 set (3 remakes + next-day post) comes first.
+2. **New:** fill the freed slots with usable non-cold TOP formats not yet run on that page in 7 days (formats_check --date
+   2026-12-13: beauty 18, health_msl 14, health_cec 4 + D-027 borrows, animated 4, nad_dfy 10), lanes C (0-credit local motion)
+   and D inside the ~115/day Higgsfield pace; prefer formats ViralHunter confirms (D-026). One test per format per page per day
+   so the 7-day verdicts (Part 12) stay readable.
+3. **Better:** the weakest craft step is the first 3 s (skip 28-31% on 23 s remakes vs 18-24% on the originals): open on the
+   duel already in motion, no title beat, hook line on frame 1 (Part 4.2-4.4).
+4. Carousels stay off unless David declines P-014; bottom slots unchanged (Dec 13 odd: MSL IG WINDDOWN, GBL IG RADIANT, CEC
+   middle). Long form: still blocked (P-013).
+**Bot lessons (D-029):** promoted 5: ck-ana-analyst (carousel vs reel scoring), ck-pro-asset-lib (pin jsdelivr alt on in-place
+replacement), ck-pro-video-mgr (raw clips from Higgsfield history for re-cuts), ck-qac-mgr (frame 0.1 s hook check), ck-str-plan-mgr
+(grid from the slot table). Rejected 10 (below the 3-item bar or duplicate): ana-analyst 23 s stall, ana-mgr TT views, caption-writer
+x2, copy-mgr (duplicate of its active lesson), hook-writer, ops-sysadmin, plan-mgr mix count, post-mgr x2, prompt-eng split-screen.
+Incidents (all minor, caught before posting, counted Monday): ck-pro-post-mgr (3 hookless re-cuts Dec 10; MSL_X15 truncated copy),
+ck-qac-mgr (missed the 3 hookless re-cuts at 19:41 Dec 10), ck-cre-caption-writer (MSL_R14 'treats' BLOCK), ck-cre-hook-writer (T10
+hook repeat). 0 compliance incidents: no bot paused, no SOP replaced.
+**Governance:** no new proposal tonight; the data adds evidence to P-014 (12 of 12 carousels <= 51 views) and P-011 (RP1 24 h FAIL).
+

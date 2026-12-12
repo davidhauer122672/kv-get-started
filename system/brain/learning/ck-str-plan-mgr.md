@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-11) Build the night's grid from the slot table at the top of daily_plan.md (channel/slot/funnel), not from a shift draft: the Dec 12 12 ET draft had 6 rows off-grid.
 
 ## Improvement Policies
 (none)
@@ -25,3 +25,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 12 ET): Dec 12 27-slot grid draft in daily_plan.md (15 / 9 / 3, 3 per channel, >= 2 h spacing checked, 5 fixed items placed, ~73 Higgsfield credits planned); lane split A 4 / E 12 offered with the D-033 fallback swap listed slot by slot. Candidate lesson: none new.
 
 - 2026-12-11 (production 19:41, Dec 12 items): Dec 12 grid 27/27 on the canonical slot grid (the 12 ET draft had drifted, e.g. MSL IG middle at 13:20 instead of 12:20); 3 per channel, 15/9/3. Candidate lesson: build the night's grid by reading channel/slot/funnel straight from the daily_plan.md slot table, not from a shift draft; evidence: 6 draft rows off-grid Dec 12.
+- PROMOTED (2026-12-11 evening review): see Active lessons.
+- REJECTED (2026-12-11 evening review): 'count the mix from queue funnel tags' - 1 item, below the bar.

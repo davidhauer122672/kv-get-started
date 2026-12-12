@@ -20,3 +20,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 18 ET): Fixed the Dec 12 GBL TT T10 hook (repeated GBL_R05 within 7 days) and wrote a lane E hook bank: 6 MSL + 8 GBL hooks, each <= 0.67 similar to any same-page first line since Dec 5; 2 drafts dropped at 0.61-0.62. Candidate lesson: check a new hook against the same channel's last 7 days of first lines before handing it off (evidence: 06 ET T10 hook "harsh by lunchtime" vs GBL_R05 "harsh by lunch"; 1 item).
 
 - 2026-12-11 (production 19:41, Dec 12 items): 25 pain-point-first hooks; used 8 of the 18 ET lane E bank. No candidate lesson.
+- REJECTED (2026-12-11 evening review): 'check the same channel's last 7 days of first lines' - 1 item, below the bar.
+- INCIDENT 2026-12-11 (rework, minor, caught before production): 06 ET GBL TT T10 hook 'Brows look harsh by lunchtime?' repeated GBL_R05 inside 7 days; fixed at 18 ET. Counted at Monday grading.

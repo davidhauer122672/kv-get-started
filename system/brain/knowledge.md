@@ -73,3 +73,21 @@ REJECTED
   if it holds, carousels move to the "Better" list (cover slide = the A01 riser frame).
 - 2026-12-10 · Buffer post metrics are not a fresh source: 22 of 23 Buffer posts today show metricsUpdatedAt = the
   minute they were sent (all zeros). Use Windsor for IG and FB; TikTok/YouTube reads need a later Buffer refresh.
+
+## Evening review 2026-12-11 (21:13 ET; Windsor IG + FB read 02:15 UTC Dec 12, Windsor TikTok likes/watch, Buffer for TT/YT/CEC = at-send snapshot)
+PROVEN
+- 2026-12-11 · Videos out-reach carousels on every channel we can read, now 12 carousels: IG carousels MSL_K05 1, GBL_K04 21,
+  MSL_K02 4, MSL_K01 5, GBL_K02 51 views; FB carousels MSL_K03 11, MSL_K04 7, GBL_K03 0, GBL_K01 2 impressions (all <= 51 at
+  9-48 h). Same days, 23 s reels: IG MSL_RM_A02c 1,343, GBL_RM_A02c 1,676; FB GBL_R10 204, MSL_F01 96 impressions. A carousel
+  slot gets < 1/20 of a reel slot on these accounts (P-014 asks David to pause lane A).
+- 2026-12-11 · Instagram is still the only channel with readable reach: Dec 11 IG 3,076 views of ~3,400 readable
+  (FB 318 impressions, TT/YT views not readable; TT avg watch 2.7-7.1 s of 23 s, likes 0-6).
+REJECTED
+- 2026-12-11 · The A01 riser line has stopped producing risers: 0 RISING in ~65 posts since GBL_A02/MSL_A02 (Dec 8 ET),
+  incl. every A01 re-cut and remake: GBL_R01 1,807 (skip 31.5%), GBL_R02 1,684 (32.7%), GBL_R03 182 (62.7%), MSL_R01 159,
+  GBL_A01_RP1 2,654 (like rate 0.30%, 24 h FAIL), and today's 23 s G5 remakes MSL_RM_A02c 1,343 (skip 28.8%, 10.2 s = 44%
+  watch, flat since 12 ET) and GBL_RM_A02c 1,676 (skip 31.1%, 10.7 s = 47%). Their G5 72 h windows have closed. J3 (pivot
+  after 10 posts with no riser) is met: the Dec 13 grid moves More from A01 re-cuts to untested usable TOP formats
+  (brief in daily_plan.md). The two 23 s remakes' formal 24 h reads land Dec 12 07-08 ET.
+- 2026-12-11 · J5 transplant arm on TikTok, early: GBL_X05 (T04) 2.7 s avg watch of 23 s, MSL_X10 (T14) 4.3 s; A01 re-cuts on
+  TikTok the same day 6.2-7.1 s (GBL_R11, GBL_R13, MSL_R05, MSL_R08). Below the 50% line either way; verdict stays Dec 21.

@@ -28,3 +28,6 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 18 ET): Captions for 3 Dec 12 packets (MSL TT T10, GBL TT T10, CEC FB 14:20 S3C-Df_Uxz) + CEC first comment. Result: qa_check PASS as scratch items; caption_scan 2 lines caught on the first pass (GBL follow line 0.87 vs GBL_X05, CEC safety line 1.00 vs CEC_X04), both reworded, final 0 collisions. Candidate lesson: none new (repeats the 06 ET read-the-last-caption lesson).
 
 - 2026-12-11 (production 19:41, Dec 12 items): captions to Part 9 shape; qa_check caught 'treats' (noun) as a banned word on MSL_R14, reworded. Candidate lesson: avoid the noun 'treats' in health captions (qa_check regex cannot tell noun from verb); evidence: MSL_R14 BLOCK Dec 12.
+- REJECTED (2026-12-11 evening review): 'read the page's last caption on the same format first' - 1 item, below the 3-item bar; covered in practice by caption_scan + ck-cre-copy-mgr's active lesson.
+- REJECTED (2026-12-11 evening review): 'avoid the noun treats' - 1 item (MSL_R14); re-propose if qa_check blocks it again.
+- INCIDENT 2026-12-11 (QA bounce, minor, caught before queueing): MSL_R14 caption blocked by qa_check on 'treats'; reworded. Counted at Monday grading.

@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-10) Check the on-screen AI label at a mid-video frame (~8 s and ~15 s), not only frame 1: 16 of 17 Dec 11 videos had it only under the 3 s hook until the 8 s frame check.
+- (2026-12-11) After a batch of re-cuts, check frame 0.1 s of every video for hook text; qa_check cannot see it (GBL_R09, GBL_R11, MSL_R06 shipped to the queue with no hook on Dec 10 and were caught only at 00 ET Dec 11).
 
 ## Improvement Policies
 (none)
@@ -21,3 +22,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 12 ET): frame + caption QA of the 2 queued Dec 12 items (MSL_F03, CEC_F01): 8 frames each, 23.01 s, hook centered from frame 1, AI label throughout, Read-caption cue on MSL_F03; 2/2 pass first time, 0 edits. Candidate lesson: none new.
 
 - 2026-12-11 (production 19:41, Dec 12 items): qa_check 25/25 PASS, queue-wide Dec 12 0 ERROR (pre-existing Dec 7/10 errors unchanged). No candidate lesson.
+- PROMOTED (2026-12-11 evening review): see Active lessons.
+- INCIDENT 2026-12-11 (QA miss, minor, caught before posting): the Dec 10 19:41 QA passed GBL_R09, GBL_R11, MSL_R06 with no hook text; caught by this bot's 00 ET frame check and fixed before their slots. Counted at Monday grading.

@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-09) A01 posts win on watch time, not engagement: like rate 0.2-0.65% on 6 A01 posts incl. a 37.7k-view riser (GBL_A01, GBL_A02, MSL_A02, GBL_R01, GBL_R02, MSL_R01). Score A01 risers on views/watch, and report the like-rate gap as the 'Better' item.
 - (2026-12-10) Score re-cuts on skip rate against the riser's own length: 6-10 s re-cuts of A01 sit at 31-63% skip (GBL_R01 31%, GBL_R02 33%, MSL_R01 39%, GBL_R03 63%) while the 20 s files hold 18.5-23.7% (GBL_A01, GBL_A02, GBL_A01_RP1). Flag any cut under 23 s as the likely cause before blaming the format.
+- (2026-12-11) Score a carousel against the reels in the same slot and day: on these accounts 12 of 12 carousels read 0-51 views/impressions at 9-48 h (MSL_K01-K05, GBL_K01-K04, IG + FB) while same-day 23 s reels read 96-1,676. Report carousel slots as lost reach; the lane change itself is David's (P-014).
 
 ## Improvement Policies
 (none)
@@ -25,3 +26,6 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 18 ET): 24 h verdict GBL_A01_RP1 = FAIL (like rate 0.30% with 2,641 views; skip 23.8% passed); early read MSL/GBL_RM_A02c avg watch 44% / 47% of 23 s (FAIL track), like rate 0.82% / 0.48%. Candidate lesson: on these accounts a 23 s re-cut of a riser stalls within ~5 h with avg watch under 50% while the originals held 15.0-17.6 s avg watch (evidence: 2 remakes vs GBL_A01/A02; below the 3-post bar, recheck at their 24 h reads Dec 12).
 
 - 2026-12-11 (production 19:41, Dec 12 items): scored Dec 11 posts: 0 RISING, both 23 s A01 remakes on 24 h FAIL track (watch 44-47%, skip 29-31%); carousels 0-51 views at 24 h (7 of 7). No candidate lesson beyond the open 23 s watch question (David's D-032).
+- PROMOTED (2026-12-11 evening review): see Active lessons.
+- REJECTED (2026-12-11 evening review): '23 s re-cut of a riser stalls within ~5 h' - 2 posts (MSL/GBL_RM_A02c), below the 3-post bar; re-propose after their 24 h reads Dec 12 if a third 23 s remake repeats it. Any change to the 23 s length is David's (D-032).
+- 2026-12-11 (evening review 21:13 ET): scored Dec 11: best GBL_RM_A02c IG 1,676 (skip 31.1%, 47% watch), worst MSL_K05 IG carousel 1 view / GBL_K03 FB 0; top 3,397 / middle 29 / bottom 35 (MSL_X09 13 at ~2 h, GBL_X06 22 at ~1 h) readable views+impr; 0 RISING; J3 met (0 risers in ~65 posts since Dec 8). Candidate lesson: none new.

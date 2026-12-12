@@ -24,3 +24,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 00 ET): caption_scan.py --from 2026-12-11 on all 27 Dec 11 items. Result: 1 hit, MSL_X09 = MSL_K02 on the Part 6.2 NAD+ fact line, which must be quoted word for word (not a collision); after the scan fix 0 collisions; no caption changed. No candidate lesson.
 
 - 2026-12-11 (production 19:41, Dec 12 items): 25 captions; caption_scan 30 line hits -> 1 (required D-022 link line). Candidate lesson: follow/subscribe lines are where batch captions collide (24 of 30 hits Dec 12); write each follow line last, against the 7-day list; evidence: caption_scan Dec 12.
+- REJECTED (2026-12-11 evening review): 'follow lines collide in batches' - duplicate of the active Dec 10 lesson (per-page follow-line bank); tonight's 24 of 30 follow-line hits show the bank step was skipped, not that a new lesson is needed. Apply the active lesson.
