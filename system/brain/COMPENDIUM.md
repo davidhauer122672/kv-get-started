@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.17, 2026-12-12) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.18, 2026-12-12) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -122,7 +122,8 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 ### 6.5 Originality (D-004)
 - Our own cast, our own words, own or licensed-stock motion only. Never another creator's footage, voice, music
   stems, characters or motion drivers. Never reuse a competitor's or example's text word for word or near it, and
-  never reuse our own caption twice. Sources give structure only.
+  never reuse our own caption twice. Close modeling (D-048): a proven video's format may be recreated one-to-one (hook structure,
+  pacing, shot order, text placement, length) with our own niche angle, cast, renders, wording and platform audio.
 - No real person's likeness; no retailer or brand names in hooks other than our own product's.
 ### 6.6 Consent and decency
 - Scenes show consent before anyone touches anyone (store-approach styles: she agrees on camera first). No anger,
@@ -263,7 +264,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026) · D-043 Worldwide NAD test moved into the NAD DMs · D-044 GBL bio link = Solae stamp affiliate link (Dec 12 2026) · D-045 SRC-008 answers: weekly long form = tier-list architecture (MSL first), ArtNaturals kept, nightly IG account-status check (Dec 12 2026) · D-046 no more Higgsfield vs Flow test videos (Dec 12 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026) · D-043 Worldwide NAD test moved into the NAD DMs · D-044 GBL bio link = Solae stamp affiliate link (Dec 12 2026) · D-045 SRC-008 answers: weekly long form = tier-list architecture (MSL first), ArtNaturals kept, nightly IG account-status check (Dec 12 2026) · D-046 no more Higgsfield vs Flow test videos · D-047 SRC-009 skills + own product ladder · D-048 close modeling and AICA approved (Dec 12 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -272,7 +273,8 @@ principles inside current rules (Dec 9 2026) · D-032 every short-form video is 
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
 `ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIRLINE and NAILPEN offered only once
-live) · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
+live) · skills from SRC-009 (D-047): `ck-dcb-avatar-authority`, `ck-dcb-retention-editing`, `ck-dcb-hook-variants`, `ck-dcb-research-swipe`,
+`ck-dcb-product-ladder` · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
 `ck-dc-reel-production`, `ck-dc-hooks-captions-aida`, `ck-dc-carousel-factory` (G5 carousels only), `ck-dc-stories-nurture`
 (inactive; Stories declined while volume is frozen, D-041), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
 `known_index.py` ·
@@ -310,3 +312,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.15 | 2026-12-12 | D-043 Worldwide NAD link test rerouted into the NAD DMs (live in EverSell); D-044 GBL bio link = disclosed Solae stamp link (David sets it on the phone) | David, Dec 12 |
 | 1.16 | 2026-12-12 | SRC-008 (community posts after SRC-003): D-045 resolves P-013 with the tier-list long form, keeps ArtNaturals, holds the liposomal claim, adds habit-list captions and a nightly IG account-status check; volume and schedule unchanged | David, Dec 12 1:04 PM |
 | 1.17 | 2026-12-12 | D-046: Higgsfield vs Flow testing closed (4-shot comparison delivered); D-031 checklist names applied to all 6 checklist images and keyword DMs | David, Dec 12 1:29 PM |
+| 1.18 | 2026-12-12 | SRC-009 (Digital Creator Bundle, lessons 0-51): D-047 five ck-dcb skills incl. own product ladder; D-048 close modeling (6.5) and AICA offer approved; fabricated comments, fake scarcity and watermark-stripped motion copying not run | David, Dec 12 4:12 PM |
