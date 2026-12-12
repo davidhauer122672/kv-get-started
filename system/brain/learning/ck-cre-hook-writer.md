@@ -22,3 +22,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): 25 pain-point-first hooks; used 8 of the 18 ET lane E bank. No candidate lesson.
 - REJECTED (2026-12-11 evening review): 'check the same channel's last 7 days of first lines' - 1 item, below the bar.
 - INCIDENT 2026-12-11 (rework, minor, caught before production): 06 ET GBL TT T10 hook 'Brows look harsh by lunchtime?' repeated GBL_R05 inside 7 days; fixed at 18 ET. Counted at Monday grading.
+- 2026-12-12 (improvement shift 00 ET): Dec 13 bottom on-screen hooks, pain point first then keyword (D-020). Result: 2 hooks, not yet rendered. Candidate lesson: none.

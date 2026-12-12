@@ -27,3 +27,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): Dec 12 grid 27/27 on the canonical slot grid (the 12 ET draft had drifted, e.g. MSL IG middle at 13:20 instead of 12:20); 3 per channel, 15/9/3. Candidate lesson: build the night's grid by reading channel/slot/funnel straight from the daily_plan.md slot table, not from a shift draft; evidence: 6 draft rows off-grid Dec 12.
 - PROMOTED (2026-12-11 evening review): see Active lessons.
 - REJECTED (2026-12-11 evening review): 'count the mix from queue funnel tags' - 1 item, below the bar.
+- 2026-12-12 (improvement shift 00 ET): Dec 13 new-format suggestion per channel for the J3 pivot (daily_plan.md). Result: 9 of 9 channels have at least one unused usable TOP format; N504 excluded on its source angle. Candidate lesson: none.

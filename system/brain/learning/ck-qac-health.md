@@ -23,3 +23,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 18 ET): Health check of the 3 Dec 12 drafts: no outcome claims, CEC chair move carries a doctor-first line, education footers on MSL/CEC, TikTok items carry no product. Result: 0 issues. Candidate lesson: none.
 
 - 2026-12-11 (production 19:41, Dec 12 items): CEC_X06 magnesium line Part 6.2 word for word; mobility posts carry the doctor-check line. No candidate lesson.
+- 2026-12-12 (improvement shift 00 ET): health check of the 2 Dec 13 bottom pre-packets. Result: approved facts verbatim, #ad first, doctor and education lines, no product credit on the then/now halves. Candidate lesson: none.

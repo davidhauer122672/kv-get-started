@@ -24,3 +24,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): qa_check 25/25 PASS, queue-wide Dec 12 0 ERROR (pre-existing Dec 7/10 errors unchanged). No candidate lesson.
 - PROMOTED (2026-12-11 evening review): see Active lessons.
 - INCIDENT 2026-12-11 (QA miss, minor, caught before posting): the Dec 10 19:41 QA passed GBL_R09, GBL_R11, MSL_R06 with no hook text; caught by this bot's 00 ET frame check and fixed before their slots. Counted at Monday grading.
+- 2026-12-12 (improvement shift 00 ET): frame 0.1 s + spec sweep of all 27 Dec 12 renders. Result: 27/27 at 1080x1920, 23.0 s, audio, hook and AI label visible at 0.1 s; 0 fixes. Candidate lesson: none; observation for review: hook block at ~22-35% height vs D-023 'dead center'.

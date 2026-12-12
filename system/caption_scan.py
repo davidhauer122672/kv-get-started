@@ -40,6 +40,9 @@ def is_tags(ln):
 
 
 def norm(ln):
+    # The disclosed affiliate URL is the same for every post of one product (D-022), so it repeats by rule: compare
+    # only the words around it (shift 2026-12-12 00 ET; a 120-char URL alone pushed two different CTAs to 0.94).
+    ln = re.sub(r'https?://\S+', '', ln)
     return re.sub(r'[^\w# ]', '', ln.lower()).strip()
 
 

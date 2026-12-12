@@ -994,3 +994,62 @@ ck-qac-mgr (missed the 3 hookless re-cuts at 19:41 Dec 10), ck-cre-caption-write
 hook repeat). 0 compliance incidents: no bot paused, no SOP replaced.
 **Governance:** no new proposal tonight; the data adds evidence to P-014 (12 of 12 carousels <= 51 views) and P-011 (RP1 24 h FAIL).
 
+
+## Improvement shift 2026-12-12 00 ET (Brain; 0 credits)
+Last commit 21:24 ET Dec 11 (post results, ~3 h old): no collision; posting resumes 07:22. qa_check before: 27/27 Dec 12 PASS, 0
+BLOCK; after: 27/27 PASS, 0 BLOCK.
+
+### 1. Fix: CEC_X06 CTA line repeats CEC_X03 (ck-cre-copy-mgr + ck-ops-sysadmin)
+caption_scan flagged CEC_X06 (FB 18:20 bottom) at 1.00 vs CEC_X03 (Dec 10): "Link's in the caption 👇 Our magnesium pick (affiliate
+link, #ad): <url>". The D-022 opener and the disclosure stay; the words between are now new: "Link's in the caption 👇 The magnesium
+we point people to (affiliate link, #ad): <url>". caption_scan now drops URLs before comparing (the disclosed link is the same for
+every post of one product; a 120-character URL alone put two different CTAs at 0.94). Advisory script only, no gate changed.
+Result: caption_scan on Dec 12: 1 hit -> 0; CEC_X06 qa_check PASS.
+
+### 2. QA: Dec 12 render sweep, frame 0.1 s (ck-qac-mgr, approved frame check)
+All 27 Dec 12 files (v/*_d12_up.mp4): 1080x1920, 23.01-23.03 s, AAC audio, hook text on screen at 0.1 s on 27/27, AI label
+visible on 27/27, keyword on screen only on the 2 IG bottom posts (MSL_F03 WINDDOWN, GBL_X07 BROWS), no product, keyword or #ad
+on screen on any TikTok/YouTube item. 0 fixes needed. Observation for the evening review (no change made): on the A01 re-cuts and
+most X items the hook block sits at about 22-35% of frame height, the same placement QA has passed since D-023; if D-023's "dead
+center" is meant literally, the Dec 13 render templates move it down to ~40-50%.
+
+### 3. Research: Dec 13 J3 new-format map (ck-int-comp-mgr + ck-str-plan-mgr; formats_check --write, --date 2026-12-13)
+formats_check --write refreshed 6 statuses (S3-DgGAHO-family expiry flags); Dec 13 usable: beauty 18, health_msl 14, health_cec 4,
+animated 4, transplant 11, nad_dfy 10. Usable non-cold TOP formats **not run on that page since Dec 6** (queue + posts_log), ranked by
+proof, ViralHunter-sourced or vh-confirmed (D-026), for the freed slots in the evening review's J3 brief (A01 capped at 1 per channel):
+| channel | suggested new format (proof) | why it fits |
+|---|---|---|
+| MSL IG | M10 family age-label lineup (1,482x, 2.90M) | Joan + Ray lineup; top |
+| MSL IG bottom | **M11 age ledger** (1,316x, 1.12M, CTA WINDDOWN in source) | pre-packet below |
+| MSL FB | M13 birthday-cake strength stunt (631x, 1.49M) | Ray (61) label, no product |
+| MSL TT | T13 couple purchase joke, silent (10,741x, 7.17M) | J5 arm; no keyword on TikTok (6.4) |
+| MSL YT | S3-Df2ych one move, many muscles (2.0M, vh confirmed) | middle; no product |
+| GBL IG | B22 drugstore-aisle store surprise (4,928x, 26.5M) | Christmas window; consent first (4.8, 6.6) |
+| GBL IG bottom | **S3-DfHl5m then/now skin close-ups** (1.0M, 15.3K comments, vh confirmed) | RADIANT; pre-packet below |
+| GBL FB | B21 gift-for-mom store surprise (208x, 3.21M) or B25 named audience (208x, 1.11M) | product demo OK on FB |
+| GBL TT / YT | T14 "the best X doesn't exist" (J5) on TT; A03 organ duel (412x, 20.5M) on YT | no product on TT/YT |
+| CEC FB | M11 age ledger, Evelyn (D-027 borrow), T13 couple joke Evelyn & Walt (J5), S3-DfP0gH evening habits (middle) | CEC pool is 4, all used since Dec 10 |
+Not suggested: N504 (its source hook is the banned "instead of Botox" angle), T01-T03 hooks (P-009), B* brow demos on TT/YT (6.4).
+Expiring: S3-DgGAHO / S3-DgGYaX / N502 / N506 Dec 14, B26 Dec 19, N507 Dec 18.
+
+### 4. Asset: Dec 13 bottom pre-packets (ck-cre-hook-writer + ck-cre-caption-writer + ck-qac-health)
+Both passed qa_check as scratch items (PASS; warnings only: no FB first comment, test_arm) and a line scan against every same-page
+item dated Dec 6-13: highest line 0.78 (MSL) / 0.80 (GBL), whole caption 0.57 / 0.67, all under 0.85. Not queued; the 19:41
+production renders, queues and re-scans them. Approved facts quoted word for word; no outcome credited to a product.
+- **MSL IG 19:20 bottom, M11 (HEALTH R4), Joan, WINDDOWN.** On screen, centered from frame 1: "Wide awake at 11 PM again? / Comment
+  WINDDOWN" then the ledger block: "on paper 58 / at 9 PM with tea: 80 / at 11 PM scrolling: 19 / up at 6 AM: 95 / after a
+  10-minute walk: 45"; Joan sways at a dusk window under string lights, soft confetti so it never freezes; extend to 23 s with
+  one swap per ~3 s; "Read caption 👇" in the last 2-3 s; AI label throughout.
+  Caption: `#ad Wide awake at 11 PM when you were yawning at 9? 🌙` / `One swap worth trying when the second wind hits: lamps dimmed and the phone parked on the kitchen counter by 9:30.` / `Comment WINDDOWN and we'll DM you The 7-Night Wind-Down Checklist for Women Over 50, with our NAD+ pick inside (affiliate link). Follow us first so the DM can reach you.` / `About NAD+: a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.` / `Talk to your doctor before starting a supplement.` / `Your age on paper vs your age at 11 PM: what are the numbers?` / `AI-generated video. Joan is an AI character.` / `#over50women #nightowl #winddownroutine #latenights` / `General education, not medical advice.`
+  First comment: `#ad WINDDOWN below and the 7-night checklist heads to your DMs (NAD+ pick inside, affiliate link) 🌙 Night 1 is just the phone on the counter. Talk to your doctor before starting a supplement.`
+- **GBL IG 20:20 bottom, S3-DfHl5m, Marisol, RADIANT.** On screen, centered from frame 1: "Skin looking tired by mid-afternoon? /
+  Comment RADIANT"; two close-ups of the same face, same spot and framing, hard cut, 3-5 s per half (4.9): "rushed evening" vs
+  "slow evening", label "AI-generated demo. Results vary." on both halves; no product on screen, no day counts, framed as feeling
+  rested; then 3 habit beats (gentle cleanse, damp-skin moisturizer, SPF in the morning) to 23 s; "Read caption 👇" at the end.
+  Caption: `#ad Skin looking tired by mid-afternoon? ✨` / `Same face, two kinds of evening: one rushed, makeup left on and no SPF the next morning; one slow, a gentle cleanse at night and moisturizer on still-damp skin.` / `Comment RADIANT for The 7-Day Glow Checklist for Skin Over 50 by DM, with our NAD+ pick inside (affiliate link) 💌 Tap follow first so it reaches you.` / `About NAD+: skin cells use NAD+ for energy and everyday repair work, like every cell; levels tend to decline with age; research on NAD+ supplements and skin is still early.` / `Talk to your doctor before starting a supplement.` / `Which habit slips first on your busiest days?` / `AI-generated demo. Marisol is an AI character. Results vary.` / `#skinover50 #eveningskincare #matureskin #selfcarehabits` / `General education, not medical advice.`
+  First comment: `#ad RADIANT below sends the 7-Day Glow Checklist to your DMs (NAD+ pick inside, affiliate link) ✨ Easiest first step: take your makeup off before the sofa. Talk to your doctor before starting a supplement.`
+  ck-qac-health note: the then/now halves must credit the habits only; any render that reads as a product result is held.
+
+### 5. Carried for the evening review
+(1) Hook height vs D-023 (item 2). (2) The 23 s remakes' formal 24 h reads land 07-08 ET; they decide whether the Dec 13 A01 cap
+holds. (3) Open: P-011 to P-014. Credits: 0 used by this shift.

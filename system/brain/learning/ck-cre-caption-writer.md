@@ -31,3 +31,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-11 evening review): 'read the page's last caption on the same format first' - 1 item, below the 3-item bar; covered in practice by caption_scan + ck-cre-copy-mgr's active lesson.
 - REJECTED (2026-12-11 evening review): 'avoid the noun treats' - 1 item (MSL_R14); re-propose if qa_check blocks it again.
 - INCIDENT 2026-12-11 (QA bounce, minor, caught before queueing): MSL_R14 caption blocked by qa_check on 'treats'; reworded. Counted at Monday grading.
+- 2026-12-12 (improvement shift 00 ET): Dec 13 bottom pre-packet captions (MSL M11 WINDDOWN, GBL S3-DfHl5m RADIANT). Result: qa_check PASS, max line 0.80, whole caption <= 0.67 vs the 7-day page set. Candidate lesson: none.
