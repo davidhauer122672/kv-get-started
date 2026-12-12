@@ -1648,7 +1648,7 @@
     "account": "diet.xperts",
     "age": "3d",
     "outlier": "412.4x",
-    "views": "20.49M",
+    "views": "25.1M",
     "likes": "",
     "comments": "133",
     "url": "https://www.instagram.com/p/DgkUKtYNX0x/",
@@ -1671,7 +1671,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+"
    },
    {
     "id": "A04",
@@ -1701,6 +1702,37 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true
+   },
+   {
+    "id": "A05",
+    "account": "diet.xperts",
+    "age": "5d",
+    "outlier": "99x+",
+    "views": "7.0M",
+    "likes": "",
+    "comments": "133",
+    "url": "https://www.instagram.com/p/(diet.xperts leg-swelling reel, ViralHunter MSL bucket)",
+    "source_url": "ViralHunter MSL bucket 7-day feed, @diet.xperts",
+    "hook": "(structure only; write our own lines)",
+    "cta": "Follow",
+    "category": "health+beauty",
+    "page": "MSL, GBL, CEC",
+    "format": "animated two-character body-part comparison + 'N foods' list (3D cartoon): puffy sad legs vs happy slim legs",
+    "recipe": "analytics_playbook.md format A",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-12",
+    "date_seen": "2026-12-12",
+    "posted": "2026-12-07",
+    "structure": "3D cartoon pair (swollen, worried leg vs light, happy leg) on a home floor; bold title card '<CONDITION> Superfoods'; numbered food list revealed one item at a time; general-education disclaimer in caption. Same family as A03/A04 (diet.xperts).",
+    "source_tool": "ViralHunter (David's request Dec 12)",
+    "length_s": 44,
+    "est_posted": "2026-12-07",
+    "expires": "2027-02-05",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true,
+    "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+"
    }
   ],
   "transplant": [
@@ -3284,7 +3316,7 @@
   "beauty": 18,
   "health_msl": 15,
   "health_cec": 5,
-  "animated_comparison": 4,
+  "animated_comparison": 5,
   "transplant": 11,
   "nad_dfy": 10
  },
