@@ -14,3 +14,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (production 19:41, Dec 12 items): every segment is moving footage; no stills zoomed. No candidate lesson.

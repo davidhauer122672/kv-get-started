@@ -19,3 +19,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (production 19:41, Dec 12 items): wrote beats for J5 T10 (MSL, GBL), CEC walk-then-add x2, BROWS habit list. No candidate lesson.

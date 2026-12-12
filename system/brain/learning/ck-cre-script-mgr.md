@@ -14,3 +14,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (production 19:41, Dec 12 items): 25 beat sheets (20 re-cut, 5 new) at 23.0 s. No candidate lesson.

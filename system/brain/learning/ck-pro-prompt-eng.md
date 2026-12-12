@@ -20,3 +20,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROMOTED (2026-12-10 evening review): see Active lessons.
 - 2026-12-11 (improvement shift 06 ET): built system/brain/prompt_library.md from the full Dec 10-11 still prompts (Higgsfield history, read-only): cast descriptors, 8 one-shots, 6 split/problem-solution halves, A01 cartoon template. Result: 0 -> 20 reusable first-try-usable prompts on file. No candidate lesson.
+
+- 2026-12-11 (production 19:41, Dec 12 items): 8 gpt_image_2_6 stills + 11 grok clips, first-try usable 19/19 (two split-screen T10 stills held their divider for 15 + 8 s). Candidate lesson: a split-screen still animates cleanly for both a 15 s and an 8 s grok clip from the same frame (MSL_X11, GBL_X08), so T10 costs 23.75 credits per 23 s; evidence: 2 items Dec 12, 4 clips usable.

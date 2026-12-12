@@ -17,3 +17,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+
+- 2026-12-11 (production 19:41, Dec 12 items): no new WIN/RISING, so no new G5 brief; the A01/A02 line continued as 13 lane E re-cuts. Candidate lesson: none (no riser).

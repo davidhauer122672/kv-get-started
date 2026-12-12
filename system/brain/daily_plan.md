@@ -35,6 +35,17 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-10 CLOSED (evening review 21:13) | 24 of 27 grid posts out by 21:16 + David's repost GBL_A01_RP1; 21:20 slot (GBL_R08, GBL_X04, MSL_X07) firing at 21:22 = 26 of 27 expected; GBL_X03 held (GBL IG cap) | Day total: Flow 70 (Dec 11 F01/F02) + Higgsfield 173.5 (Dec 11 production) | Higgsfield **572.5 of 3,000** (balance 2,427.5 ultra, read 02:16 UTC Dec 11); Flow 70 this cycle (balance 980) | month under pace (572.5 vs ~968 for Dec 1-10); Dec 11-31 leaves ~116/day Higgsfield | 1 channel per post held; GBL IG 4th post = David's repost |
 | 2026-12-11 (morning plan 07:44) | 27 of 27 queued and Brain-approved (15 top / 10 middle / 2 bottom); 2 posted at 07:22 (MSL_RM_A02c IG, MSL_K03 FB) | 0 since the Dec 10 close (Higgsfield balance 2,427.5 ultra, read 12:44 UTC); Flow not readable from the cloud run (last 980) | Higgsfield **572.5 of 3,000** | month under pace (572.5 vs ~1,065 for Dec 1-11); Dec 12-31 has room for ~121/day | tonight's 19:41 production makes Dec 12 (incl. GBL_X07 ~15 credits) |
 | 2026-12-11 (Flow morning videos, lane B) | 2 videos for Dec 12 queued + approved: MSL_F03 (IG 19:20 bottom, M14, WINDDOWN #ad), CEC_F01 (FB 09:20 top, T04, J5 transplant arm) | **Flow 70** (7 Veo 3.1 Lite shots kept x 10, incl. 1 retake; 2 'audio generation failed' outputs refunded); Nano Banana 3 images 0 (24 frames + 1 Character portrait); Higgsfield 0 | Flow balance 980 -> **970** read 13:3x UTC (includes the day's +50 unlock; refunds may still be landing) | under the 80/day Flow cap by 10 | Flow Character "Evelyn CEC" created; Dec 12 now has 25 open slots for the 19:41 production |
+| 2026-12-12 (made Dec 11 19:41) | 27 of 27 queued (25 made tonight + MSL_F03, CEC_F01): 15 top / 9 middle / 3 bottom, 3 per channel, grid slots exactly | **Higgsfield 121** (8 gpt_image_2_6 stills x 0.75 = 6; 11 grok_video_v15_lite clips = 115 s x 1 credit); Flow 0 (browser-only, not reachable from the cloud run) | Higgsfield balance 2,427.5 -> **2,306.5** (read 01:4x UTC Dec 12); **693.5 of 3,000** month to date | day at the ~121/day room; month under pace (693.5 vs ~1,161 for Dec 1-12); Dec 13-31 leaves ~121/day | 5 generated videos (J5 x2, CEC x2, GBL BROWS bottom); 20 re-cuts at 0 credits from the raw Higgsfield clip library (49 clips downloaded, no burned text) |
+
+### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
+| item | model | prompt (short) | outputs | credits |
+|---|---|---|---|---|
+| MSL_X11 (T10, J5) | gpt_image_2_6 x1 + grok 15 + 8 s | Ray split screen: snoozing in bed under the duvet / curtains open, water by the window, thumbs up | 1 + 2, used | 0.75 + 23 |
+| GBL_X08 (T10, J5) | gpt_image_2_6 x1 + grok 15 + 8 s | Marisol split screen at the vanity: rushed flat brush + clock / calm spoolie up and out | 1 + 2, used | 0.75 + 23 |
+| GBL_X07 (S3-DgGYaX, BROWS) | gpt_image_2_6 x1 + grok 15 + 8 s | Marisol at a daylight vanity with holly + small gift box: spoolie up, one stray, smile; points down, waves | 1 + 2, used | 0.75 + 23 |
+| CEC_X05 (S3C-Df_Uxz) | gpt_image_2_6 x2 + grok 8 + 15 s | Evelyn: garden path at dusk walk; 5 slow sit-to-stands from a sturdy chair | 2 + 2, used | 1.5 + 23 |
+| CEC_X06 (S3C-DezQMY, #ad) | gpt_image_2_6 x3 + grok 8 + 8 + 7 s | Evelyn: hallway stroll; armchair shoulder rolls + ankle circles; slow wall push | 3 + 3, used | 2.25 + 23 |
+First-try usable 19 of 19. Total 121; balance after 2,306.5. The 20 lane E re-cuts used raw clips re-downloaded from Higgsfield history (0 credits).
 
 ### Higgsfield generation log 2026-12-11 (production Dec 10 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -873,3 +884,62 @@ line until the Sunday Dec 13 refresh.
 their 24 h reads; any change to the 23 s length is David's (D-032). (2) P-011: RP1 24 h FAIL (like rate). (3) Lane A
 carousels still 0-21 views. (4) Open: P-012, P-013, Part 16 listing for prompt_library.md, caption_scan.py,
 hook_reoverlay.py. Credits: 0 used by this shift.
+
+## Production 2026-12-11 19:41 ET for Dec 12 (ck-ana-* -> ck-pro-asset-lib -> Brain)
+Run started 19:41 ET, unattended, cloud (no browser: Flow lane B not reachable; lane B items MSL_F03 and CEC_F01 came from this morning's Flow run).
+**Analytics** (system/metrics/2026-12-12.json; Windsor IG + FB fresh, no cache age; Windsor TikTok likes/watch/follows; TT views, YT and CEC from
+Buffer, whose Dec 11 reads are still the at-send snapshot = "no read yet"). posts_log.csv gained column `metrics_2026-12-12T00:45Z` + eng/sends+saves/follows per 1k.
+| Dec 11 post | ch | funnel | format_id | read (age) |
+|---|---|---|---|---|
+| GBL_RM_A02c | IG | top | A01 | 1,670 views, 8 likes, 2 shares, avg 10.7 s (47%), skip 31.2% (~16 h): 24 h FAIL track (watch < 50%, skip > 25%) |
+| MSL_RM_A02c | IG | top | A01 | 1,342 views, 11 likes, avg 10.2 s (44%), skip 28.8% (~17 h): FAIL track (watch, skip) |
+| GBL_R10 | FB | top | A01 | 204 impressions, 0 reactions |
+| MSL_F01 / MSL_K03 / MSL_K04 | FB | top/top/mid | M12 / A01 / S3-DfP0gH | 35 / 10 / 7 impressions |
+| GBL_K04 / MSL_K05 | IG | middle | A01 / M03 carousels | 21 / 1 views |
+| GBL_K03, CEC_K01, CEC_K02, CEC_X04 | FB | top/top/mid/mid | carousels + S3C-DgNlYH | 0 read |
+| GBL_R11 / GBL_X05 / MSL_R05 / MSL_R08 / GBL_R13 | TT | mid/top/top/mid/top | A01 / T04 / A01 / A01 / A01 | 3 / 2 / 1 / 2 / 1 likes, avg watch 6.2 / 2.7 / 6.8 / 6.9 / 4.3 s; views not read |
+By stage (readable Dec 11): top 3,265 views+impr, middle 29, bottom 0 (MSL_X09 IG 0 views at ~1 h, GBL_X06 20:20). By channel: IG 3,034 (eng 0.7%
+incl. our own first comment), FB 256 impr (0 reactions), TT/YT not read. Every post is under the 2% engagement target; organic comments ~0.
+**24 h check (Dec 10 posts):** FAIL: MSL_X01 276 IG skip 39.6%, GBL_R03 182 skip 62.7%, GBL_K02 51, MSL_K01 5, MSL_K02 4 (carousels), GBL_A01_RP1
+2,652 like rate 0.30%; TT Dec 10 all < 250 views (MSL_R03 509 but 6 s of 23 s watch). No RISING post. **72 h review:** GBL_A01 WINNER 186,759;
+GBL_A02 WINNER 38,468; MSL_A02 WINNER (page) 1,946; GBL_R01 1,807 / GBL_R02 1,684 FAIL (skip 31-33%); MSL_T02 27 FAIL. No new G5 brief (no new
+riser); the existing A01/A02 G5 line continues. Topics: no topic reached 2 fails inside 30 days beyond those already retired (T01-T03 hooks, M05).
+**Dec 12 grid** (even date; bottom = MSL IG WINDDOWN [F03], GBL IG BROWS, CEC FB magnesium). Built on the canonical grid at the top of this file
+(the 12 ET draft had moved several channels off their grid slots; this run used the grid exactly). 27/27, 3 per channel, >= 2 h apart, 15/9/3.
+| slot | id | page | channel | funnel | format_id | lane | note |
+|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_R09 | MSL | instagram | top | A01 | E | 4 drink duels |
+| 07:20 | MSL_R10 | MSL | facebook | top | A01 | E | 4 snack duels |
+| 08:20 | GBL_R15 | GBL | instagram | top | A01 | E | tweezers / wax / pencil / light |
+| 08:20 | GBL_R17 | GBL | facebook | top | A01 | E | car mirror first |
+| 09:20 | CEC_F01 | CEC | facebook | top | T04 | B | queued this morning (J5) |
+| 09:20 | MSL_X11 | MSL | tiktok | top | T10 | D | J5 arm, MORNING A / B |
+| 10:20 | GBL_R20 | GBL | tiktok | top | A01 | E | daylight first |
+| 10:20 | MSL_R11 | MSL | youtube | top | A01 | E | dessert duels |
+| 11:20 | MSL_X14 | MSL | facebook | middle | S3-DfP0gH | E | Joan 3 evening habits, Read caption |
+| 11:20 | GBL_R22 | GBL | youtube | top | A01 | E | |
+| 12:20 | MSL_X13 | MSL | instagram | middle | S3-DgNlYH | E | Ray 3 moves, Read caption |
+| 12:20 | GBL_R18 | GBL | facebook | top | A01 | E | after-shower duels |
+| 13:20 | GBL_R16 | GBL | instagram | middle | A01 | E | swap list, Read caption |
+| 13:20 | MSL_R12 | MSL | tiktok | middle | A03 | E | stomach + brain, Read caption |
+| 14:20 | CEC_X05 | CEC | facebook | middle | S3C-Df_Uxz | D | last usable day, Read caption |
+| 14:20 | GBL_R21 | GBL | tiktok | middle | A01 | E | Read caption |
+| 14:20 | GBL_R23 | GBL | youtube | middle | A01 | E | Read caption |
+| 18:20 | CEC_X06 | CEC | facebook | bottom | S3C-DezQMY | D | magnesium #ad, link in caption (D-022) |
+| 18:20 | MSL_R14 | MSL | facebook | top | A01 | E | |
+| 18:20 | MSL_R13 | MSL | youtube | middle | A01 | E | Read caption |
+| 19:20 | MSL_F03 | MSL | instagram | bottom | M14 | B | queued this morning (WINDDOWN #ad) |
+| 19:20 | GBL_X08 | GBL | tiktok | top | T10 | D | J5 arm, RUSHED / 2 MINUTES |
+| 20:20 | GBL_X07 | GBL | instagram | bottom | S3-DgGYaX | D | BROWS #ad, remake_of GBL_X03 (held) |
+| 20:20 | MSL_X12 | MSL | tiktok | top | M15 | E | Joan & Ray aging moments |
+| 21:20 | GBL_R19 | GBL | facebook | middle | A01 | E | night list, Read caption |
+| 21:20 | MSL_X15 | MSL | youtube | top | S3-DfxEL_ | E | Ray "act your age? nah" |
+| 21:20 | GBL_R24 | GBL | youtube | top | A01 | E | holiday photos |
+Lanes: A 0 / B 2 / C 0 / D 5 / E 20. #ad: MSL 1, GBL 1, CEC 1. J5 arm: MSL_X11, GBL_X08, CEC_F01 (one per page). All brow posts carry the new
+Christmas bell bed (`beats_render.py` option `bed: "christmas"`, public-domain carol line, Part 4.8) and holiday wording in the caption; no prices.
+qa_check 25/25 PASS, queue-wide Dec 12 0 ERROR; caption_scan: 30 line hits found, reworded to 1 left (the required D-022 magnesium link line).
+Every video 23.0 s, 1080x1920, cover 1000 ms, hook on screen from frame 1 (frame check at 0.1 / 9 / 21.6 s). Long form (D-024): not made (P-013).
+**Lane A note (for David, P-014):** no carousels tonight. 24 h reads for all 7 carousels since Dec 10 are 0-51 views (videos 39-2,652), so the
+10 carousel slots of the D-033 lane split went to 0-credit 23 s re-cuts. That is a deviation from the D-033 lane table; P-014 asks David to rule.
+**Watch (Better):** the Dec 11 23 s A01 remakes stalled at 44-47% watch. Tonight's re-cuts use the same pair clips in new orders and hooks;
+if the Dec 12 reads repeat the pattern, the evening review should treat A01 re-cuts as a fading topic (2 fails) and move More to new formats.

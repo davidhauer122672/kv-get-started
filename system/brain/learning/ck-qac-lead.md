@@ -21,3 +21,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - 2026-12-11 (morning plan 07:44 ET): qa_check --queue on Dec 11: 27/27 PASS, 0 BLOCK; warnings = channel-blind first-comment noise (P-010). Candidate lesson: none.
+
+- 2026-12-11 (production 19:41, Dec 12 items): approved 25; flagged lane A deviation as P-014. No candidate lesson.

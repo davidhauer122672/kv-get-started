@@ -21,3 +21,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 06 ET): checked the Dec 12 bottom packets against Part 6: 6.2 facts word for word, #ad first, doctor line, education footer, no outcome claims; removed a 'zoom on the still' extension option for GBL_X03's 23 s remake (Part 4.4). Result: 0 claim issues in 3 packets. No candidate lesson.
 - 2026-12-11 (improvement shift 12 ET): Dec 12 caption check MSL_F03 / CEC_F01: #ad first, Part 6.2 NAD+ line word for word, doctor line, education footer; 0 claim issues. Candidate lesson: none new.
 - 2026-12-11 (improvement shift 18 ET): Health check of the 3 Dec 12 drafts: no outcome claims, CEC chair move carries a doctor-first line, education footers on MSL/CEC, TikTok items carry no product. Result: 0 issues. Candidate lesson: none.
+
+- 2026-12-11 (production 19:41, Dec 12 items): CEC_X06 magnesium line Part 6.2 word for word; mobility posts carry the doctor-check line. No candidate lesson.
