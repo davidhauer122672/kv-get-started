@@ -3278,7 +3278,8 @@
   "date": "2026-12-12",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18022363472960522",
+   "first_comment": "ok:ig"
   },
   "credits": 0,
   "lane": "E",
@@ -3316,7 +3317,8 @@
   "date": "2026-12-12",
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1d3c9df30f22d706c4fda1",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 0,
   "lane": "E",
