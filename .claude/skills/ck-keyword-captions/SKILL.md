@@ -19,6 +19,12 @@ US geo pair (#usa, #unitedstatesofamerica). We keep the SHAPE, not the words.
    link; health/NAD+ captions end "General education, not medical advice." and supplement ads carry
    "Talk to your doctor before starting a supplement."
 
+## Habit-list caption (D-045, SRC-008; health pages)
+On screen: "(age) · N things that keep me (energized / glowing)" + "Read caption 👇". The caption numbers 5-10
+everyday habits (sleep, protein, walking, SPF, water). One item is the featured product, written as the page:
+"#ad The NAD+ we feature (affiliate link)" + one approved fact, never "I use". Then the keyword ask, the follow-first
+line, "Talk to your doctor before starting a supplement." and "General education, not medical advice."
+
 ## Banned (from the source or our rules)
 - "where I got mine", "what I use", "I tried", any first-person product use by an AI character (G2).
 - Keywords not live in qa_check KEYWORDS_LIVE (BROW and GLOW are NOT live; BROWS and RADIANT are).

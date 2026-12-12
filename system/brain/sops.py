@@ -161,7 +161,7 @@ SOPS = {
   handoff=['ck-dis-community-mgr'], checks=['reply quality checks pass'], learn='replies that get a reply back', idle=['catch up older comments'], skills=[]),
 'ck-dis-dm-ops': dict(run=[R_POST, R_SHIFT],
   steps=['Keep every keyword automation live with current checklist and link', 'Test new keywords from a fresh account; update checklists/README.md',
-         'Report DM volumes'], handoff=['ck-dis-community-mgr', 'ck-str-funnel', 'ck-qac-disclosure'], checks=['all live keywords working'],
+         'Report DM volumes'], handoff=['ck-dis-community-mgr', 'ck-str-funnel', 'ck-qac-disclosure'], checks=['all live keywords working', 'both IG accounts free of messaging restrictions (evening check, D-045); pause a trigger at the first warning'],
   learn='DMs sent vs keyword comments', idle=['re-test each keyword weekly'], skills=['ck-keyword-captions']),
 # ---------------- Analytics & Growth ----------------
 'ck-ana-lead': dict(run=[R_EVE, 'Mondays'],

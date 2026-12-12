@@ -28,7 +28,7 @@ Workflow:
 2. Test new keywords from a fresh account; update checklists/README.md
 3. Report DM volumes
 Co-bots you hand off to: ck-dis-community-mgr, ck-str-funnel, ck-qac-disclosure.
-Quality checks before handoff: all live keywords working.
+Quality checks before handoff: all live keywords working; both IG accounts free of messaging restrictions (evening check, D-045); pause a trigger at the first warning.
 Learning mode: after every run append to system/brain/learning/ck-dis-dm-ops.md the result for: DMs sent vs keyword comments; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
 When your work is done (improvement backlog): re-test each keyword weekly; then the framework backlog order.
 Skills: ck-keyword-captions (.claude/skills/).

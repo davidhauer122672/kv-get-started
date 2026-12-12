@@ -21,6 +21,11 @@ Facebook only, measured on keyword DMs per 1,000 views against short-form.
   product facts → CTA.
 - "Rated" list: authority line (age, tried them) → item + rating + why ×4 → bridge ("saved my favourite for last") →
   product reveal with approved facts → CTA.
+- Tier list (D-045, SRC-008; weekly long form, MSL first): "Ranking (supplements/habits) for (audience), top tier to skip"
+  → item + tier + one fact-checked reason ×6-8, nothing above A → bridge ("none of these do much if your cells run
+  low on energy") → the featured NAD+ alone in the top tier with approved facts only → "the one we feature" + #ad +
+  doctor line → CTA ENERGY. Tier board fills a third of the frame; the top row stays empty until the reveal. Generic
+  aisle or plain room only: no store names, no real labels, no doses, no prices. "Liposomal" claim held (D-045).
 - "Never ever" ×3-4 → promise → credibility → step + why ×3 → the inside step → CTA.
 - "This is my skin / energy at (age)" → 5 rituals, the product as ritual 4 → CTA.
 - Movement routine: why it matters → 4-5 moves with easier/harder levels → how she feels → product as one habit.
