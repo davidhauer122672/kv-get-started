@@ -1241,3 +1241,7 @@ So these are NEW renders of our own WINNER's format (Part 3.1 remake of a riser,
   EverSell (WINDDOWN, BROWS, HAIRLINE, NAILPEN, RADIANT) and Meta (UNWIND); every checklist now ends "Follow ... for week 2".
 - Brow Habit Choices part 3/4 brief written above for the 19:41 production.
 - Windsor GBL Instagram reconnect (Instagram Login for comments): started, waiting on David's Google passkey.
+- 13:40 ET: Windsor reconnected. GBL Instagram (17841438457565143) now uses Instagram Login with "manage comments" granted, so
+  Windsor first comments on GBL IG work again (runner may use Windsor create_comment on GBL). **CEC Facebook Page added to
+  Windsor facebook_organic as account 1513627585163365** (Calm Evening Club): analytics/evening review read CEC metrics there
+  instead of "no read".
