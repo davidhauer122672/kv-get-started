@@ -91,3 +91,13 @@ REJECTED
   (brief in daily_plan.md). The two 23 s remakes' formal 24 h reads land Dec 12 07-08 ET.
 - 2026-12-11 · J5 transplant arm on TikTok, early: GBL_X05 (T04) 2.7 s avg watch of 23 s, MSL_X10 (T14) 4.3 s; A01 re-cuts on
   TikTok the same day 6.2-7.1 s (GBL_R11, GBL_R13, MSL_R05, MSL_R08). Below the 50% line either way; verdict stays Dec 21.
+
+## SRC-007 intake 2026-12-12 (DC Group onboarding hub)
+PROMISING (course-reported, D-027; judge on our data)
+- 2026-12-12 · DC planning ratios: ~1% of viewers comment on a keyword CTA, ~30 keyword comments -> 1-2 sales. Our first
+  read is due once revenue_log.csv has a ViralHunter dashboard export (no tracked sales yet).
+- 2026-12-12 · DC Week 3: link-tap spikes identify the selling format better than views. Evening review now tags click_spike.
+- 2026-12-12 · DC Week 2: the 10% innovation rule (text / see / hear) is how students got first-mover risers (banana-peel trend).
+REJECTED
+- 2026-12-12 · DC's core production move (Genjutsu motion swap of downloaded competitor reels) breaks D-004; invented life
+  stories and first-person product DMs break Part 5.

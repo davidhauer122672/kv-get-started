@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.12, 2026-12-12) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.13, 2026-12-12) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -210,6 +210,11 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
   at 10x the volume?" and names one fix.
 - SRC-006 tests: checklist changes judged on keyword DMs per 1,000 views and checklist reply rate over 14 days; callout
   hooks on skip rate < 25% and 2% engagement over 7 days.
+- SRC-007 additions (D-037): the evening review reads link taps and keyword DMs per page and tags click-spike posts
+  (clicks outrank views in "More"); every brief names audience + one specific problem, passes an AIDA check and logs one
+  innovation layer (text / see / hear; G5 trios test one layer each); the Monday scorecard adds per-page unit economics
+  (views -> keyword comments -> DMs -> clicks -> sales, bottleneck stage named), the conversion check and the page audit.
+  Skills `ck-dc-performance-loop`, `ck-dc-unit-economics`, `ck-dc-page-audit`. Volume and the slot grid are unchanged.
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
   format refresh, Monday scorecard.
 
@@ -221,6 +226,9 @@ measurement, alignment) for EVERY upload, single or group, before anything chang
 numbered 1-10 list in the SRC file and sent to David in the same session; `compendium_check.py` fails without them. PROVEN items inside these rules go to production; anything that
 changes a rule becomes a proposal. Format scouting and sub-niche research follow skill `ck-viral-idea-research`. New skills built from a source live in `.claude/skills/` and are bound by this
 Compendium.
+Course sources that duplicate the Brain are logged as duplicates only. SRC-007 (DC Group onboarding hub, D-037) is used
+to improve what already runs, never to restart onboarding or change volume or schedule; its skills are `ck-dc-*`, led by
+`ck-dc-method-master`.
 Business-reference sources (e.g. SRC-006, Hormozi's rules) are principles used inside these rules, never rules on their own;
 their quoted lines are not used on pages until checked against the original. New pages, channels or products follow
 "focus": one at a time, proven before the next (D-031). Revenue prefers higher-commission products when choosing what to
@@ -243,7 +251,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -252,7 +260,10 @@ principles inside current rules (Dec 9 2026) · D-032 every short-form video is 
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
 `ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIRLINE and NAILPEN offered only once
-live) · `known_index.py` ·
+live) · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
+`ck-dc-reel-production`, `ck-dc-hooks-captions-aida`, `ck-dc-carousel-factory` (G5 carousels only), `ck-dc-stories-nurture`
+(inactive until P-017), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
+`known_index.py` ·
 bots `.claude/agents/ck-*.md`.
 
 ## Part 18. The bots (D-029, D-030)
@@ -282,3 +293,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.10 | 2026-12-09 | Part 10: Google Flow added as the second production budget; Production Model v1 (`production_model.md`) adopted | David, Dec 9 8:23 PM (D-033) |
 | 1.11 | 2026-12-09 | Part 10: approval card dropped; the Brain approves generations and postings within the D-033 budgets and logs each in the ledger | David, Dec 9 8:25 PM (D-034) |
 | 1.12 | 2026-12-12 | Part 10: Higgsfield-out fallback to Google Flow (2-3 videos a day, 300-credit Flow reserve, 27 posts kept); Part 15: improvement shift once a day at 3:13 AM ET | David, Dec 12 9:35 AM (D-035) and 9:40 AM (D-036) |
+| 1.13 | 2026-12-12 | SRC-007 (DC Group onboarding hub, fully unlocked): 11 ck-dc-* skills (Part 16); Part 12 adds the click signal, per-page unit economics, conversion check and page audit; Part 13 SRC-007 note; proposals P-015 to P-018; no change to volume, grid or schedule | David, Dec 12 10:35 AM (D-037) |
