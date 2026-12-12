@@ -2711,7 +2711,8 @@
   "date": "2026-12-12",
   "slot": "09:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1d58daeb81417f37138357",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 0,
   "lane": "B",
@@ -3508,7 +3509,8 @@
   "date": "2026-12-12",
   "slot": "09:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1d58c9f30f22d706ceec75",
+   "first_comment": "skip:tiktok"
   },
   "credits": 23.75,
   "lane": "D",
