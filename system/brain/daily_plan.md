@@ -1187,12 +1187,13 @@ P-011 to P-014. Credits: 0 used by this shift.
 ## David's directive 2026-12-12 09:12 ET: top 3 ViralHunter posts, same format and subject (P-015 context)
 David asked for the top 3 viral beauty + health posts recreated. Copying captions, on-screen words or footage stays
 banned (D-004, Part 6); these three copy FORMAT, SUBJECT, LENGTH, SHOT ORDER and CTA TYPE exactly, in our own words and
-our own renders. They take priority over the J3 pivot list for tonight's 19:41 production (Dec 13), Instagram only.
+our own renders. UPDATE 09:16: David wants these made and posted NOW as EXTRA Instagram posts (Dec 12), outside the grid. The normal
+grid and tonight's 19:41 production stay exactly as planned; the slots below are NOT replaced.
 | # | source (ViralHunter, 7-day, 99x+) | our post | slot | engine |
 |---|---|---|---|---|
 | 1 | @diet.xperts "7 Dietary Essentials for Lung Health", 25.1M (library A03) | MSL IG top: 3D cartoon sad grey lung vs happy pink lung, title "7 Foods to Keep on Your Plate for Your Lungs", 7 foods revealed one by one (general nutrition only: no detox, healing, quit-vaping or repair claims), 23 s, AI label, "General education, not medical advice." | Dec 13 MSL IG 07:20 | Higgsfield gpt_image_2_6 character stills + grok_video_v15_lite motion (or Flow if the 8:07 run has room) |
 | 2 | @diet.xperts "12 Foods That May Help Reduce Leg Swelling", 7.0M (library A05, added today) | MSL IG middle: 3D cartoon puffy worried legs vs light happy legs, title "Puffy Ankles? 10 Foods to Stock", potassium- and water-rich foods + less salt (approved general facts only), on-screen + caption line "Sudden or one-sided swelling? Call your doctor.", 23 s, "Read caption 👇" | Dec 13 MSL IG 12:20 | same |
 | 3 | @thebrowshortcut "THIN BROWS? WATCH THIS!", 2.2M (library B20) | GBL IG: R1 store-surprise brow stamp per ck-brow-stamp-videos, 2-word pain-point hook in our own words (e.g. "SPARSE BROWS? LOOK."), fixed AI cast, 23 s; BROWS keyword only in a bottom slot (Dec 14 even date) — on Dec 13 it runs as a middle post without the product CTA | Dec 13 GBL IG 13:20 | Higgsfield (proven B20 recipe) |
-Each replaces the queued plan for its slot; everything else in the Dec 13 grid stays. Judge at 24 h on Instagram views
+Posted as extras on Dec 12 (ids MSL_V01, MSL_V02, GBL_V01); they do not count against or replace any grid slot (David). Judge at 24 h on Instagram views
 vs the 1,000-2,000 GBL/MSL IG baseline and watch %; a 24 h read above 5,000 earns 3 G5 remakes with NEW items (new food
 list / new shoppers), never re-cuts of the same file (the A01 re-cuts drew ~1,700; the new-matchup sequel drew 38K).
