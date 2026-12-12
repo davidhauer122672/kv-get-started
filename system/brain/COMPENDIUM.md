@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.11, 2026-12-09) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.12, 2026-12-12) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -174,6 +174,12 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
   no approval card from David (D-034). Each generation is logged in the `daily_plan.md` ledger (prompt, model, outputs,
   credits, balance after). Beyond-budget spend or new paid spend still needs David. No paid spend of any amount
   without David's approval (rulebook stages and kill rules apply).
+- Higgsfield-out fallback (D-036): when the Higgsfield balance cannot cover the day's lane D, the production run makes
+  2-3 of those videos in Google Flow instead (Veo 3.1 Lite, 3 shots x 10 = 30 credits each, so 60-90 Flow credits on
+  top of lane B) and fills every other open video slot with lane E re-cuts and lane C local renders at 0 credits; the
+  27 posts a day never drop. Flow keeps a reserve of 300 credits until the Flow cycle reset (the 9th, 7:01 AM): no
+  fallback generation may take the Flow balance below 300, and the reserve funds lane B after Higgsfield refills.
+  No credit purchase or upgrade; each fallback generation is logged in the ledger with the note "D-036 fallback".
 - Cost reference (SRC-003): Genjutsu motion transfer is about 30 credits per 8 s clip at 480p, so most of the 27
   daily posts must come from cheaper paths. Long form (if D-024 is approved) is budgeted inside the same 3,000.
 - Cheapest proven path first: local renders and carousels, gpt_image_2_6 stills, grok_video_v15_lite 5 s clips,
@@ -236,8 +242,8 @@ daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 
 one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
-answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (every 6 hours) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026).
+answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -256,7 +262,7 @@ bots `.claude/agents/ck-*.md`.
    Brain approves are applied; a lesson that touches a rule becomes a proposal for David.
 3. Weekly grading (A/B/C/F, `bot_eval.py` → `bot_scorecard.md`). C → Improvement Policy; F or a serious compliance
    incident → the bot's SOP version is replaced; role, mission, reporting line and these rules never change that way.
-4. Around the clock: scheduled runs plus the improvement shift every 6 hours (David, Dec 9); finished work is followed by polishing,
+4. Around the clock: scheduled runs plus the improvement shift once a day at 3:13 AM ET (David, Dec 12, D-035); finished work is followed by polishing,
    research and asset building. Only proven methods, checked and approved by the Brain.
 
 ## Part 17. Changelog
@@ -275,3 +281,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.9 | 2026-12-09 | Video length set to 23 s (Part 4.1) after a ViralHunter cross-check of measured winner lengths; BRAIN.md, recipes, bot SOPs and skills ck-brow-stamp-videos, ck-health-shortform-formats updated | David, Dec 9 8:20 PM (D-032) |
 | 1.10 | 2026-12-09 | Part 10: Google Flow added as the second production budget; Production Model v1 (`production_model.md`) adopted | David, Dec 9 8:23 PM (D-033) |
 | 1.11 | 2026-12-09 | Part 10: approval card dropped; the Brain approves generations and postings within the D-033 budgets and logs each in the ledger | David, Dec 9 8:25 PM (D-034) |
+| 1.12 | 2026-12-12 | Part 10: Higgsfield-out fallback to Google Flow (2-3 videos a day, 300-credit Flow reserve, 27 posts kept); Part 15: improvement shift once a day at 3:13 AM ET | David, Dec 12 9:35 AM (D-035) and 9:40 AM (D-036) |

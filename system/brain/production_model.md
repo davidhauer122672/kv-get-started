@@ -50,6 +50,8 @@ Flow pace: 80/day x 30 = 2,400 of ~2,500; the first shot each morning unlocks th
 2.3: never the same file twice). If a riser appears, its remakes take lane E first; Omni 1.2 Flash hero shots (24 per
 8 s) replace one lane B Veo shot when the reference needs it. Last 3 days of the Flow cycle (6th-8th): leftover
 credits become extra lane B videos.
+Higgsfield out of credits (D-036): lane D moves to Flow at 2-3 videos a day (60-90 Flow credits), the rest of lane D's
+slots become lane C/E posts at 0 credits; never take the Flow balance below 300 before the Flow reset.
 
 ## 4. One video, start to finish (lane B)
 1. Brain picks a usable TOP `format_id`; hook writer writes the frame-1 line (J1), the 23 s beat sheet (3 shots) and cover moment.
