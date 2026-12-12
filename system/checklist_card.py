@@ -11,7 +11,9 @@ F = lambda n, s: ImageFont.truetype(GF + n, s)
 col = {k: tuple(int(v[i:i + 2], 16) for i in (1, 3, 5)) for k, v in C['colors'].items()}
 im = Image.new('RGB', (W, H), col['bg']); d = ImageDraw.Draw(im)
 d.rounded_rectangle((50, 50, W - 50, H - 50), 40, fill=col['card'], outline=col['border'], width=6)
-d.text((W // 2, 110), C['title'], font=F('Poppins-Bold.ttf', 60), fill=col['accent'], anchor='mt')
+ts = 60
+while ts > 40 and d.textlength(C['title'], font=F('Poppins-Bold.ttf', ts)) > W - 170: ts -= 2
+d.text((W // 2, 110), C['title'], font=F('Poppins-Bold.ttf', ts), fill=col['accent'], anchor='mt')
 d.text((W // 2, 192), C['subtitle'], font=F('Poppins-Medium.ttf', 32), fill=col['quiet'], anchor='mt')
 y = 275; f = F('Poppins-Medium.ttf', 34); fb = F('Poppins-Bold.ttf', 34)
 for lab, txt in C['items']:

@@ -1,39 +1,45 @@
 {
  "GBL_BROWS": {
-  "name": "7-day soft brow checklist",
+  "name": "The 7-Day Soft-Brow Checklist for Women Over 50",
   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_BROWS_7day.jpg",
-  "dm_live": "BROWS DM live on Instagram but still sends the Solae link; David to add checklist",
-  "made": "2026-12-07"
+  "dm_live": "LIVE EverSell Instagram: checklist first, then the disclosed Solae link (D-039, Dec 12)",
+  "made": "2026-12-07",
+  "rebuilt": "2026-12-12"
  },
  "MSL_WINDDOWN": {
-  "name": "7-night wind-down list",
+  "name": "The 7-Night Wind-Down Checklist for Women Over 50",
   "url": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_checklist_SLEEP_7night.jpg",
   "dm_live": "LIVE EverSell Instagram, public reply \"Sent! Check your DMs for the wind-down list\"",
-  "made": "2026-12-07"
+  "made": "2026-12-07",
+  "rebuilt": "2026-12-12"
  },
  "CEC_UNWIND": {
-  "name": "Calm evening checklist",
+  "name": "The 7-Night Calm Evening Checklist",
   "url": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_checklist_CALM_evening.jpg",
   "dm_live": "LIVE Meta Business Suite Comment to message (Messenger), public reply \"Sent! Check your messages...\"",
-  "made": "2026-12-07"
+  "made": "2026-12-07",
+  "rebuilt": "2026-12-12"
  },
  "MSL_SLEEP": {
-  "name": "7-night wind-down list",
+  "name": "The 7-Night Wind-Down Checklist for Women Over 50",
   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_checklist_SLEEP_7night.jpg",
   "dm_live": "NOT LIVE: David sets up EverSell keyword SLEEP (checklist first, then the NAD+ affiliate line)",
-  "made": "2026-12-07"
+  "made": "2026-12-07",
+  "rebuilt": "2026-12-12"
  },
  "CEC_CALM": {
-  "name": "Calm evening checklist",
+  "name": "The 7-Night Calm Evening Checklist",
   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_checklist_CALM_evening.jpg",
   "dm_live": "NOT LIVE: Facebook-only page; needs a Messenger keyword reply (EverSell or Meta Business Suite automated response)",
-  "made": "2026-12-07"
+  "made": "2026-12-07",
+  "rebuilt": "2026-12-12"
  },
  "GBL_GLOW": {
-  "name": "7-day glow checklist",
+  "name": "The 7-Day Glow Checklist for Skin Over 50",
   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_GLOW_7day.jpg",
   "dm_live": "LIVE: EverSell keyword RADIANT on @glowandbrowlab (Dec 8; renamed from GLOW by David)",
   "made": "2026-12-08",
-  "keyword": "RADIANT"
+  "keyword": "RADIANT",
+  "rebuilt": "2026-12-12"
  }
 }
