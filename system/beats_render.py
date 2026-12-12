@@ -14,6 +14,7 @@ Config:
   team_line      text shown in the last 3 s (G3 "Team 1 or Team 2? Comment 1 or 2")
   read_caption   true = "Read caption" cue in the last 2.5 s (middle and bottom posts, Part 4.4)
   ai_label       on-screen AI label (default "AI-generated"), drawn small inside the safe zone
+  bed            "christmas" = soft bell carol line + sleigh shaker under the pad (brow posts, Christmas window Part 4.8)
 No emoji on screen (Part 9). Every source clip moves; nothing here freezes a frame.
 First used: Dec 10 production (19:41 run, Dec 9).
 """
@@ -124,6 +125,19 @@ else:
     sr = 44100; n = int(sr * T); t = np.arange(n) / sr
     pad = sum(np.sin(2 * np.pi * f * t) * a for f, a in [(220, .05), (277.2, .035), (329.6, .035), (440, .02)])
     pad *= (0.6 + 0.4 * np.sin(2 * np.pi * 0.25 * t)) * np.minimum(1, t / 0.4) * np.minimum(1, (T - t) / 0.6)
+    if C.get('bed') == 'christmas':  # Part 4.8 Christmas window (to Dec 25): soft bells on a public-domain carol line (Jingle Bells, 1857) + sleigh shaker
+        notes = [659, 659, 659, 0, 659, 659, 659, 0, 659, 784, 523, 587, 659, 0, 0, 0, 698, 698, 698, 698, 698, 659, 659, 659, 659, 587, 587, 659, 587, 0, 784, 0]
+        beat = 0.32; bell = np.zeros(n)
+        for k in range(int(T / beat)):
+            f0 = notes[k % len(notes)]
+            if not f0: continue
+            i0 = int(k * beat * sr); L = min(int(0.9 * sr), n - i0)
+            if L <= 0: break
+            tt = np.arange(L) / sr; env = np.exp(-tt * 5)
+            bell[i0:i0 + L] += (np.sin(2 * np.pi * f0 * tt) + 0.4 * np.sin(2 * np.pi * f0 * 2.76 * tt)) * env * 0.06
+        rng = np.random.default_rng(7); shak = rng.standard_normal(n) * 0.012
+        shak *= (np.mod(t, beat / 2) < 0.04)
+        pad = pad * 0.6 + bell + shak
     pcm = (np.clip(pad, -1, 1) * 32767).astype(np.int16)
     wf = os.path.join(tmp, 'bed.wav')
     with wave.open(wf, 'w') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
