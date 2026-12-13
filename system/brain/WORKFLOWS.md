@@ -39,3 +39,6 @@ no governance changes, no credits beyond the day's pace, proven methods only.
 
 ## Daily Spy (D-065, 6:41 AM ET, before the morning plan)
 ck-int-trend-scout + ck-int-comp-mgr run skill ck-spy: Meta Ad Library + organic outliers per bucket -> system/spy/<date>.md and spy_library.json -> briefs into formats_library.json (source "spy"), Story briefs into system/story/PROGRAM.md, offer intel to ck-rev-lead, brand-pitch drafts to ck-rev-partnerships (D-066: Brain approves; deals stay with David).
+
+## Growth Council (D-067, 4:17 PM ET daily)
+Implement David-approved items (system/growth/approved.md) -> 9 channel agents (cg-*) 15-min sprints -> ck-brain review (BRAIN-OK/CHANGE/REJECT) -> DIGEST to David for approval. See system/growth/GROWTH_COUNCIL.md.
