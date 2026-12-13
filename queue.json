@@ -3835,7 +3835,8 @@
   "date": "2026-12-13",
   "slot": "14:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1ef0ad576400542897625a",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 0,
   "lane": "B",
@@ -4108,7 +4109,7 @@
   "date": "2026-12-13",
   "slot": "14:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1ef09fcc218f1d97c3a309"
   },
   "credits": 0,
   "lane": "E",
@@ -4145,7 +4146,7 @@
   "date": "2026-12-13",
   "slot": "14:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1ef0c5409ff957988b91f1"
   },
   "credits": 0,
   "lane": "E",
