@@ -12,5 +12,15 @@ What stays constant per page (identity = who and what, not how it looks):
 | Keywords | ENERGY (NAD+), WINDDOWN (checklist) | BROWS (Solae/checklist), RADIANT (NAD+ GLOW angle, D-016; renamed from GLOW Dec 8) | UNWIND (magnesium checklist) |
 | Labels | AI label in caption + platform; health footer | AI label; "AI-generated demo. Results vary." | AI label; health footer |
 | Funnel/day | 5 top · 4 middle · 1 bottom (+1 middle until Dec 28) | 5 top · 4 middle · 1 bottom (+1 top +1 bottom until Dec 28) | 2 top · 1 middle · 1 bottom (1/day until Dec 28) |
-Brand colours are used only on our own graphics (checklists, carousel covers, end frames): MSL navy #1F2A44 / gold
-#F2B05E, GBL blush #F4C7C3 / gold #C9A227, CEC amber #D9822B / sage #8FA98A.
+Brand colours are used only on our own graphics (checklists, carousel covers, end frames, profile art).
+Brand system v2 "Luxe" (David, Dec 13 2026, replaces the old colours; live on all page accounts):
+| | Mind & Sleep Lab | Glow & Brow Lab | Calm Evening Club |
+|---|---|---|---|
+| Mark | gold crescent moon + star | rose-gold brow arch + sparkle | gold half-sun over horizon lines |
+| Field | midnight #0B1626 -> #162A45 | noir #151012 -> #2E1F22 | evergreen #13241E -> #22392F |
+| Metal | champagne gold #CFB07A | rose gold #D8A48F | amber gold #E0AA63 |
+| Ink | ivory #F3EDE2 | blush ivory #F6E9E3 | cream #F4EEDF |
+| Tagline | Better evenings. Deeper sleep. Research first. | Effortless beauty that works with your age. | Slow evenings. Soft light. Good company. |
+Type: wordmarks Italiana (spaced caps), taglines Cormorant Garamond Italic, small text Montserrat Light.
+Assets and generator: system/brand/ (render_brand.py; avatars 1080, FB covers 1640x624, YT banners 2560x1440).
+The Coastalkey studio logo is NOT part of this system: keep the current Coastalkey logo unchanged (David, Dec 13).
