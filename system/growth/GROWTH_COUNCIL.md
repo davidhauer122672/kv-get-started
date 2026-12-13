@@ -41,5 +41,5 @@ proposal rate (last 7 days), measured lift of implemented items (metric before v
 on-time reports. C = written improvement note at the top of the agent's learning log; F twice in a row = the agent's
 instructions are rewritten in build_growth.py (Brain drafts, David approves) and rebuilt.
 ## Dashboard
-Live channel numbers + proposal status: see the "Coastalkey Growth dashboard" artifact; proposals source of truth stays
+Live channel numbers + proposal status: see the "Coastalkey Growth dashboard" artifact (https://claude.ai/artifact/7VarPsgq3tY3TBwdQGeTPR, live Windsor queries for Instagram + Facebook); proposals source of truth stays
 system/growth/reports/ and approved.md.
