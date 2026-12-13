@@ -113,8 +113,8 @@ low-ticket guides on Beacons (e.g. "Renovation Budget Checklist", "Permit-to-CO 
 paid consults / owner's-rep help (David sets price) -> real estate referrals (David's licence) -> brand deals with
 tools/materials makers via the branded content tag -> Content Monetization payouts once invited.
 
-Compliance (hard rules): any frame that talks about buying/selling/listing property names David's brokerage (name to be
-confirmed by David; placeholder until then = no listing talk); no guaranteed returns, prices or "you'll make $X"; general
+Compliance (hard rules): any frame that talks about buying/selling/listing property names David's brokerage: RT Commercial Real Estate LLC
+(confirmed by David Dec 13 11:21 ET); no guaranteed returns, prices or "you'll make $X"; general
 education only, not legal, tax or investment advice ("talk to your attorney/CPA" when it comes up); no client names or
 addresses without permission; construction tips stay general (follow local code and a licensed contractor where required).
 
@@ -134,6 +134,9 @@ How it shows up:
 - Comment and DM handling: anyone who replies "let's work together" or similar gets a warm drafted reply ("Thanks! Send
   me a quick note about the project and I'll reach out") sent to David for OK, and every such lead is listed at the top of
   the daily report (name, what they said, link) so David can follow up himself.
-- Real estate brokerage work (buying/selling/listing for others) is only offered once David's brokerage name is in this
-  file, and then named on that frame.
+- Real estate brokerage work (buying/selling/listing for others) may be offered; every such frame names the brokerage:
+  "RT Commercial Real Estate LLC" (confirmed Dec 13).
 - Off switch: David says he has landed what he's looking for -> remove this section and the matching task step.
+
+- Dec 13 11:21 ET: David confirmed his brokerage = RT Commercial Real Estate LLC. Listing/buying/selling talk and
+  real estate "let's work together" lines are now allowed, with the brokerage name on that frame.
