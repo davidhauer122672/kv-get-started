@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.28, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.29, 2026-12-13) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -328,3 +328,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.26 | 2026-12-13 | D-069 CEO "Digital David" (system/ceo/): directs the Brain; David on the loop for money, credentials, executive calls; every task needs David's clearance | David, Dec 13 1:08 PM |
 | 1.27 | 2026-12-13 | D-070: payouts under Coastal Key Property Management LLC; enroll every monetization tool as it unlocks; Threads + LinkedIn channels | David, Dec 13 1:42 PM |
 | 1.28 | 2026-12-13 | D-071 CRE Leads division (system/cre/): lead funnel, intake, routing, referral administration; legal structure through R.T Commercial | David, Dec 13 2:01 PM |
+| 1.29 | 2026-12-13 | Weekly ViralHunter refresh: 18 new library entries (B27-B31, M16-M18, C06-C08, A06, T15-T20), new recipes BEAUTY R2 (self-stamp montage) and HEALTH R5 (breathing box) in format_recipes.md, 46 entries marked stale, D-026 marks on 71 non-ViralHunter entries (40 confirmed, 31 cold); no rule changed | Sunday format refresh task (Part 3.5, D-026) |

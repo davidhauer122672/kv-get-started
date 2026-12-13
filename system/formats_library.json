@@ -294,7 +294,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "quick brow-stamp demos: beutybliss_babe 228x 1.02M, browlyn_co 215x 1.26M"
    },
    {
@@ -318,7 +318,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no car-POV brow outliers in Beauty/General (21 d)"
    },
    {
@@ -344,7 +344,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "store-run brow family: bella_browsbeauty 4928x, thebrowshortcut 385x",
     "stale": true
    },
@@ -371,7 +371,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "store brow family: bella_browsbeauty 4928x, browfi_co 208x",
     "stale": true
    },
@@ -399,7 +399,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no face-massage outliers in Beauty (only CEC 24x / MSL 12x)"
    },
    {
@@ -425,8 +425,8 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "\"N things to stop/start after 40\" text lists: lashtruth.nora 19x"
    },
    {
@@ -452,8 +452,8 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "habit text lists: lashtruth.nora 19x, 6x"
    },
    {
@@ -480,8 +480,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
-    "vh_evidence": "no 30-day challenge outliers in Beauty"
+    "vh_check": "2026-12-13 cold",
+    "vh_evidence": "no 30-day challenge outliers in Beauty",
+    "stale": true
    },
    {
     "id": "S3-Df8Yo9",
@@ -507,8 +508,9 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
-    "vh_evidence": "no bedtime/wake-up skin outliers in Beauty"
+    "vh_check": "2026-12-13 cold",
+    "vh_evidence": "no bedtime/wake-up skin outliers in Beauty",
+    "stale": true
    },
    {
     "id": "S3-DfHl5m",
@@ -533,8 +535,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "close-up then/now problem framing: thisuseris2pretty 522x, 7825x",
     "stale": true
    },
@@ -559,7 +561,7 @@
     "bottom_only": false,
     "usable": true,
     "approved_until": "2027-01-18",
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "Christmas store approach: bella_browsbeauty 4928x, thebrowshortcut DgjAAb0CYFk 385x"
    },
    {
@@ -583,7 +585,7 @@
     "bottom_only": false,
     "usable": true,
     "approved_until": "2027-01-18",
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "demo + product: thebrowshortcut 208x, browlyn_co 215x"
    },
    {
@@ -607,7 +609,7 @@
     "bottom_only": false,
     "usable": true,
     "approved_until": "2027-01-18",
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "store hook: thebrowshortcut 1356x, browfi_co 208x"
    },
    {
@@ -667,7 +669,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "stale": true
    },
    {
     "id": "B22",
@@ -697,7 +700,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "stale": true
    },
    {
     "id": "B23",
@@ -726,7 +730,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "stale": true
    },
    {
     "id": "B24",
@@ -814,6 +819,147 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true
+   },
+   {
+    "id": "B27",
+    "account": "browlyn_co",
+    "age": "3d",
+    "outlier": "98.7x",
+    "views": "586.1K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Dgx-qmXt3qy/",
+    "source_url": "https://www.instagram.com/p/Dgx-qmXt3qy/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "brow-stamp self-application montage: several women self-stamp to a mirror camera under one fixed gift line",
+    "recipe": "format_recipes.md BEAUTY R2",
+    "bucket": "Beauty",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Silent, trending audio. 3-4 different women (60s, 50s, redhead 50s), each filmed front-on as if into a mirror, presses the clear stamp on her own brow; hard cut to the next woman every ~2-3 s. One white sentence-case line fixed at the top third for the whole video (gift-for-mom angle); caption carries the comment keyword. Ours: Marisol, Dee and Kayla as the women, our own gift line (Christmas window only, no prices), 'AI-generated demo' label, BROWS keyword. No touching by others, so no consent beat needed.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-10",
+    "expires": "2026-12-31",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B28",
+    "account": "thebrowshortcut",
+    "age": "1w",
+    "outlier": "99x+",
+    "views": "932.3K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgYugcDJccL/",
+    "source_url": "https://www.instagram.com/p/DgYugcDJccL/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "R1 store-surprise brow stamp: two shoppers from behind + 'every <named audience> needs this for the holidays' line",
+    "recipe": "format_recipes.md BEAUTY R1",
+    "bucket": "Beauty",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "R1 family, fresh proof. Opens on two women seen from behind in a bright beauty aisle, a hand holding the clear stamp enters frame; named-audience holiday line at the top from frame 1; then press, smile and friend reaction as in R1. Also confirms B20/B25 (DggiZ2uJlNO 73.9x 426K 'thin brows? watch this' variant, 1w). Consent beat first (Compendium 6.6).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-06",
+    "expires": "2026-12-27",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B29",
+    "account": "diaryofdarlene",
+    "age": "1w",
+    "outlier": "99x+",
+    "views": "1.6M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Dgl14c8Ay_E/",
+    "source_url": "https://www.instagram.com/p/Dgl14c8Ay_E/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment keyword",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "long form: reaction-stitch hook + N-item routine walkthrough + 'saved the best for last' product pivot (~3 min)",
+    "recipe": "skill ck-longform-scripts (D-024 weekly long form)",
+    "bucket": "Beauty",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Hook 0-4 s: a second person in a small corner inset points at the main AI host and says she would do anything for her because of her advice; bold 2-word caption on the inset. Then the host (60s, festive coat, outside a store at night) walks through a 4-step routine in order of application, one item per beat with why-it-goes-here lines, then 'I saved the best for last' pivot to the featured product, then comment keyword + follow-first + send-to-a-friend line. ~518 spoken words, so trim to our 1:00-2:40 cap. Same family: DgooQMjg694 (40x, 557.6K, 6d), DgtIHT2hsGm (36.5x, 508.7K, 4d). Ours: NO prices, NO store or brand names, NO 'I'm a specialist' claim, cast never says she uses it (Compendium 5.3, 6.1, 6.5); the pivot lands on the brow stamp or the RADIANT checklist.",
+    "source_tool": "ViralHunter weekly refresh",
+    "length_s": 180,
+    "est_posted": "2026-12-06",
+    "expires": "2027-02-04",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B30",
+    "account": "beutybliss_babe",
+    "age": "2w",
+    "outlier": "61.8x",
+    "views": "312.3K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgFdrMLoBGU/",
+    "source_url": "https://www.instagram.com/p/DgFdrMLoBGU/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "brow-stamp quick demo: 'why make your brow routine harder' question hook",
+    "recipe": "format_recipes.md BEAUTY R1 (quick demo variant)",
+    "bucket": "Beauty",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "B23 family, fresh proof. Bold question line at the top about the effort of pencilling brows, a close single-person demo of the stamp press, reveal, keyword CTA in caption. Sister post DgCvhJGoWny (46.6x, 235.7K, 3w).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2026-12-20",
+    "status": "expiring",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "B31",
+    "account": "thebrowshortcut",
+    "age": "1w",
+    "outlier": "3.5x",
+    "views": "20.1K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DghZaNTJ_Y1/",
+    "source_url": "https://www.instagram.com/p/DghZaNTJ_Y1/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "Comment NAILPEN",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "nail pen: 'out with the old polish basket, in with the pen' swap demo",
+    "recipe": "skill ck-beauty-product-styles (NAILPEN)",
+    "bucket": "Beauty",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Only nail-pen post in the Beauty bucket in 21 days (search 'nail'); below TOP tier (3.5x, 20.1K), so PROMISING only, not usable alone. Structure: old polish basket tossed, then a few clean pen swipes on nails in close-up, colour reveal, keyword CTA. Hairline/hair powder search: 0 posts in 21 days.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-06",
+    "expires": "2026-12-27",
+    "status": "fresh",
+    "tier": "standard",
+    "bottom_only": false,
+    "usable": false
    }
   ],
   "health_msl": [
@@ -1031,7 +1177,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "mobility: thrivingwithdiane 771x, ageless_with_ava 105x",
     "stale": true
    },
@@ -1060,7 +1206,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "walk + add moves: ageless_with_ava DgGxkXuTM4y 105x",
     "stale": true
    },
@@ -1087,9 +1233,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
-    "vh_evidence": "one-move core: lena.livewell.longevity 34x 1.43M"
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
+    "vh_evidence": "one-move core: lena.livewell.longevity 34x 1.43M",
+    "stale": true
    },
    {
     "id": "S3-DgNlYH",
@@ -1115,7 +1262,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x"
    },
    {
@@ -1142,7 +1289,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "habit lists: wellness.deborah.hayes 228x, wellnesswithyoli 79x",
     "stale": true
    },
@@ -1170,8 +1317,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
-    "vh_evidence": "walk + add: ageless_with_ava 105x"
+    "vh_check": "2026-12-13 cold",
+    "vh_evidence": "walk + add: ageless_with_ava 105x",
+    "stale": true
    },
    {
     "id": "S3-DfxEL_",
@@ -1197,7 +1345,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "\"act your age\" pushback: wellnesswithyoli 47x, katie_wellness_tips 40x",
     "stale": true
    },
@@ -1232,7 +1380,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "stale": true
    },
    {
     "id": "M11",
@@ -1300,7 +1449,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "stale": true
    },
    {
     "id": "M13",
@@ -1392,6 +1542,90 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true
+   },
+   {
+    "id": "M16",
+    "account": "agelessella.nad",
+    "age": "1w",
+    "outlier": "99x+",
+    "views": "94.8K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgX8QjMRq-u/",
+    "source_url": "https://www.instagram.com/p/DgX8QjMRq-u/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "guided box-breathing overlay: host talking head + animated breathing box over lungs (save-this hook)",
+    "recipe": "format_recipes.md HEALTH R5",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "One shot: AI host (40s-60s) at a big city window, waist-up, calm gestures; the top third carries an animated square with 'Inhale / Hold / Exhale / Hold' on its four sides and a soft lung outline in the middle, a dot travelling the square at breathing pace. Hook is a save-this line for an afternoon slump; caption tells a short story then the keyword. Ours: Joan at home, our own wording, no claims beyond 'a calm breathing pause' (no treats/cures), AI label, WINDDOWN keyword for MSL; CEC variant at bedtime with UNWIND.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-06",
+    "expires": "2026-12-27",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M17",
+    "account": "vivianzhoulongevity",
+    "age": "5d",
+    "outlier": "87.0x",
+    "views": "198.9K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Dgs3diYBhsC/",
+    "source_url": "https://www.instagram.com/p/Dgs3diYBhsC/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "couple numbered playful gags: 'N ways to steal a kiss', age labels on top, one cut per gag",
+    "recipe": "format_recipes.md HEALTH R1 (couple humor variant)",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Age labels for both at the top from frame 1 + a numbered title ('4 ways to ...'); each number is its own short cut/location (poolside, sofa, kitchen) with the gag line under the number, a one-line reaction caption mid-frame; last gag ends with the comment-keyword line. Ours: Joan & Ray at their on-screen ages, our own 4 gags, keyword WINDDOWN or a question CTA, no product claims.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-08",
+    "expires": "2026-12-29",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "M18",
+    "account": "wellnesswithyoli",
+    "age": "1w",
+    "outlier": "99x+",
+    "views": "222.9K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgayNGJTjTA/",
+    "source_url": "https://www.instagram.com/p/DgayNGJTjTA/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "big age label + 'save this' morning mobility routine, one shot in a living room",
+    "recipe": "format_recipes.md (S3 mobility one shot)",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Fresh proof for the S3-DgNlYH / S3-DeXfCO mobility family: large 'I'm <age>' label at the top, small save-this line under it, one continuous shot of the host doing 4-5 gentle moves in a bright living room. Sister post DgJjRBVv_RV 'I'm 56, here are 6 ...' (78.7x, 154.1K).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-06",
+    "expires": "2026-12-27",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
    }
   ],
   "health_cec": [
@@ -1479,7 +1713,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "gentle movement: susan.radcliffe.health 73x, miajoneswellness 67x",
     "stale": true
    },
@@ -1507,8 +1741,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
-    "vh_evidence": "gentle movement / walking: miajoneswellness 67x, robynparker 9x"
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "gentle movement / walking: miajoneswellness 67x, robynparker 9x",
+    "stale": true
    },
    {
     "id": "C04",
@@ -1538,7 +1773,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "stale": true
    },
    {
     "id": "C05",
@@ -1594,10 +1830,94 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-09 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x; gentle movement: susan.radcliffe.health 73x, miajoneswellness 67x",
     "note": "Mirror of S3-DgNlYH for CEC under D-027 (MSL walking/mobility formats in calm-evening framing): slow evening stretch at the kitchen counter, Evelyn or Evelyn & Walt, calm pacing; structure only.",
     "added": "2026-12-09"
+   },
+   {
+    "id": "C06",
+    "account": "jennifer.smith.wellness",
+    "age": "2w",
+    "outlier": "99x+",
+    "views": "767.7K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgFUJXzhQFD/",
+    "source_url": "https://www.instagram.com/p/DgFUJXzhQFD/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "CEC",
+    "format": "kitchen ritual: hands-only prep close-up (plant leaves into an ice-water tub) then host at the cutting board + 'follow this' line + Read caption",
+    "recipe": "format_recipes.md HEALTH R2 (B-roll + text)",
+    "bucket": "Calm Evening Club",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Shot 1: overhead hands drop long green leaves into a clear tub of ice water; shot 2: the host (long hair, cream knit) at a wooden board in a warm kitchen; two-line white hook bottom-centre from frame 1 + 'Read caption' cue. CEC: Evelyn's evening kitchen wind-down (herbal tea prep), no skin/hair or health outcome claims; magnesium facts only in the caption (6.2).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2026-12-20",
+    "status": "expiring",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "C07",
+    "account": "miajoneswellness",
+    "age": "2w",
+    "outlier": "35.2x",
+    "views": "317.1K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgVIaNPxO0R/",
+    "source_url": "https://www.instagram.com/p/DgVIaNPxO0R/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "CEC",
+    "format": "car text block: 'you can't scare a woman born in <year>' generational list while driving",
+    "recipe": "format_recipes.md HEALTH R4 (age ledger family)",
+    "bucket": "Calm Evening Club",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "One shot, camera from the passenger seat: host driving in sunglasses; a big white-box text block mid-frame stacks 6-7 short lines about what her generation lived through, ending on her age and 'not done yet'; '(Read caption)' appears in the last seconds. 35.2x and 317K = PROMISING (below TOP). Ours: Evelyn, our own lines, no health claims; also confirms the car text-block family (S3-DgGAHO).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2026-12-20",
+    "status": "expiring",
+    "tier": "standard",
+    "bottom_only": false,
+    "usable": false
+   },
+   {
+    "id": "C08",
+    "account": "margaretwellness",
+    "age": "2w",
+    "outlier": "37.0x",
+    "views": "166.7K",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgJPx2DI6YC/",
+    "source_url": "https://www.instagram.com/p/DgJPx2DI6YC/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "CEC",
+    "format": "sisters age labels + 'next 8 weeks, N boring habits' challenge + Read caption",
+    "recipe": "format_recipes.md (habit list)",
+    "bucket": "Calm Evening Club",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Two women side by side in a bright hallway, age labels over each ('Sis: 63' / 'I'm 59' style), centred challenge line about becoming obsessed with N boring habits for 8 weeks, '(Read caption)'; caption holds the list. PROMISING (below TOP).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2026-12-20",
+    "status": "expiring",
+    "tier": "standard",
+    "bottom_only": false,
+    "usable": false
    }
   ],
   "animated_comparison": [
@@ -1733,6 +2053,34 @@
     "bottom_only": false,
     "usable": true,
     "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+"
+   },
+   {
+    "id": "A06",
+    "account": "diet.xperts",
+    "age": "6d",
+    "outlier": "99x+",
+    "views": "7.0M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgpfOfpN9vV/",
+    "source_url": "https://www.instagram.com/p/DgpfOfpN9vV/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "health",
+    "page": "MSL",
+    "format": "animated 'N foods that may help <body issue>' list (3D cartoon)",
+    "recipe": "format_recipes.md (animated renderer)",
+    "bucket": "Mind & Sleep Lab",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Fresh proof for A04 (diet.xperts also DgeoKfwNg-u 6.3M, DgkUKtYNX0x 25.1M already held). 3D-cartoon close-up of the body area, then one food per beat with a number and label. Ours: 'may support' wording only from the approved facts list, no 'reduce/cure' claims.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-07",
+    "expires": "2027-02-05",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
    }
   ],
   "transplant": [
@@ -1828,7 +2176,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "problem -> solution reveals dominate General: blindhavenco 9503x, merquin_co 1642x"
    },
    {
@@ -1853,8 +2201,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "source reel still current: amavellebeauty DgNhr4lR0Yu 1177x"
    },
    {
@@ -1879,8 +2227,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "usable": true,
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "no prototype-vs-final outliers in General/MMO"
    },
    {
@@ -1905,8 +2253,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "usable": true,
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "no \"don't let <audience> see this\" outliers in General/MMO"
    },
    {
@@ -1931,8 +2279,8 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "source reel still current: fuzzyfreaksusa 6345x"
    },
    {
@@ -1958,7 +2306,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "source reel current (merquin_co 1947x) + DgLLsoAtVFW 6625x 16.6M"
    },
    {
@@ -2022,7 +2370,8 @@
     "status": "expired",
     "tier": "top",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "stale": true
    },
    {
     "id": "T12",
@@ -2111,6 +2460,174 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true
+   },
+   {
+    "id": "T15",
+    "account": "amavellebeauty",
+    "age": "2w",
+    "outlier": "99x+",
+    "views": "71.9M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgNRUHDxprF/",
+    "source_url": "https://www.instagram.com/p/DgNRUHDxprF/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "GBL",
+    "format": "public-aisle demo: strangers gather round a shopper, product demo on her, shocked onlookers",
+    "recipe": "format_recipes.md BEAUTY R1",
+    "bucket": "General",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Grocery aisle, handheld at chest height; 2 onlookers lean in while a product is shown working on the shopper, wipe/reveal close-up, onlooker shock faces; no on-screen text, caption 'link in bio'. Confirms the R1 store-approach family across buckets. GBL: brow stamp or hairline demo, SHE agrees on camera first (6.6), never body-hair/removal claims.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2027-01-28",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T16",
+    "account": "theheeleraser",
+    "age": "2w",
+    "outlier": "99x+",
+    "views": "22.5M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgLxNK3xrOq/",
+    "source_url": "https://www.instagram.com/p/DgLxNK3xrOq/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "GBL",
+    "format": "salon demo with waiting-room onlooker reactions",
+    "recipe": "skill ck-beauty-product-styles",
+    "bucket": "General",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Salon chair, close on the customer's foot while a worker applies and wipes the product; people in the next chairs lean in and react; no text, comment keyword in caption. GBL NAILPEN: Dee gets a nail-pen swipe in a salon waiting area with Kayla and another shopper reacting; consent first; no 'permanent' claims.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2027-01-28",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T17",
+    "account": "noctishield",
+    "age": "2w",
+    "outlier": "99x+",
+    "views": "78.4M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgKBb5GRs7P/",
+    "source_url": "https://www.instagram.com/p/DgKBb5GRs7P/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "MSL",
+    "format": "one-word 'Problem' hook on a pained face -> POV fix -> relief",
+    "recipe": "skill ck-vs-hooks (T04 problem/solution)",
+    "bucket": "General",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Fresh proof for T04: 'Problem' + emoji top-centre over a squinting close-up (sun glare), cut to POV of the fix being used, relief. MSL: 'Problem' over Ray rubbing his eyes at 9 pm, fix = the wind-down checklist habit (no product claim).",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2027-01-28",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T18",
+    "account": "upsidedownsips",
+    "age": "2w",
+    "outlier": "99x+",
+    "views": "5.9M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/DgJhpW9R0L7/",
+    "source_url": "https://www.instagram.com/p/DgJhpW9R0L7/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "GBL",
+    "format": "'DON'T send this to a <named fan>' warning hook + product reveal",
+    "recipe": "skill ck-vs-hooks (T07 don't let them see this)",
+    "bucket": "General",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Fresh proof for T07 (also 'DO NOT show this to a first-time mom' in the same bucket this week). Warning line top-centre from frame 1, then the reveal. GBL: 'Don't show this to your sister who pencils her brows every morning' + stamp reveal; G2 send line.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-11-29",
+    "expires": "2027-01-28",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T19",
+    "account": "elara___quinn",
+    "age": "1w",
+    "outlier": "99x+",
+    "views": "54.8M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Dgf3_CLzUK2/",
+    "source_url": "https://www.instagram.com/p/Dgf3_CLzUK2/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "CEC",
+    "format": "3D-animated metaphor short: object close-up, then reveal the character's face; no on-screen text",
+    "recipe": "format_recipes.md (animated renderer)",
+    "bucket": "Make Money Online",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Opens on an extreme close-up metaphor (pins stuck in a knit sweater), slow pull back to a stylised 3D character's tearful face; music only, one-line caption gives the meaning. CEC: Evelyn in our 3D style setting the day's worries down at the door at dusk; calm resolution; caption question CTA. Our cast and renders only.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-06",
+    "expires": "2027-02-04",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
+   },
+   {
+    "id": "T20",
+    "account": "alice_gurtova",
+    "age": "1w",
+    "outlier": "99x+",
+    "views": "6.0M",
+    "likes": "",
+    "comments": "",
+    "url": "https://www.instagram.com/p/Dgk2chrIvgm/",
+    "source_url": "https://www.instagram.com/p/Dgk2chrIvgm/",
+    "hook": "(structure only; see structure notes; write our own lines)",
+    "cta": "page keyword",
+    "category": "transplant",
+    "page": "CEC",
+    "format": "cinematic couple micro-drama, no on-screen text, caption carries the story",
+    "recipe": "format_recipes.md HEALTH R3 (doorway family)",
+    "bucket": "Make Money Online",
+    "captured": "2026-12-13",
+    "date_seen": "2026-12-13",
+    "structure": "Warm hallway at Christmas, wide shot from behind as the partner walks to the door, cut to a tight emotional close-up of her face; slow pacing, no text; caption is a short reflection. CEC: Evelyn & Walt evening moment (he comes home, small kind gesture), Read-caption cue in the last 2-3 s, our own words.",
+    "source_tool": "ViralHunter weekly refresh",
+    "est_posted": "2026-12-06",
+    "expires": "2027-02-04",
+    "status": "fresh",
+    "tier": "top",
+    "bottom_only": false,
+    "usable": true
    }
   ],
   "nad_dfy": [
@@ -2139,7 +2656,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
     "stale": true
    },
@@ -2168,7 +2685,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
     "stale": true
    },
@@ -2197,7 +2714,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no daughter-styles-mom outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)",
     "stale": true
    },
@@ -2226,7 +2743,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
     "stale": true
    },
@@ -2255,7 +2772,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
     "stale": true
    },
@@ -2284,7 +2801,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
     "stale": true
    },
@@ -2313,7 +2830,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "dancing at home: katie_wellness_tips 1316x, wellnesswithyoli 47x",
     "stale": true
    },
@@ -2341,8 +2858,8 @@
     "status": "fresh",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x"
    },
    {
@@ -2370,7 +2887,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no event-backdrop close-up outliers in MSL"
    },
    {
@@ -2398,7 +2915,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "coffee one-shot relatable: wellnesswithyoli 79x, katie_wellness_tips 75x"
    },
    {
@@ -2426,7 +2943,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "labelled move lists: ageless_with_ava 105x"
    },
    {
@@ -2454,7 +2971,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "age-ledger relatable text: katie_wellness_tips 1316x"
    },
    {
@@ -2482,7 +2999,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "husband-at-door couple: ageless_with_ava 713x 2.17M, agelessella.nad 690x",
     "stale": true
    },
@@ -2511,7 +3028,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "husband-at-door couple: ageless_with_ava 713x",
     "stale": true
    },
@@ -2540,7 +3057,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "husband-at-door couple: ageless_with_ava 713x",
     "stale": true
    },
@@ -2569,7 +3086,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "food lists: diet.xperts 412x 20.5M",
     "stale": true
    },
@@ -2598,7 +3115,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no group-class Q&A outliers in MSL",
     "stale": true
    },
@@ -2627,7 +3144,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "labelled move lists: ageless_with_ava 105x"
    },
    {
@@ -2655,7 +3172,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "walk + add: ageless_with_ava 105x",
     "stale": true
    },
@@ -2684,8 +3201,9 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
-    "vh_evidence": "habit lists: wellnesswithyoli 79x"
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "habit lists: wellnesswithyoli 79x",
+    "stale": true
    },
    {
     "id": "N501",
@@ -2712,7 +3230,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no night-walk no-makeup outliers in Beauty"
    },
    {
@@ -2740,7 +3258,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "selfie skincare-routine creators: sophiaskintips 87x, elenaskintips 115x",
     "stale": true
    },
@@ -2770,7 +3288,7 @@
     "bottom_only": false,
     "usable": false,
     "stale": true,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no mom-filmed-by-daughter outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)"
    },
    {
@@ -2798,7 +3316,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "\"skip the needles\" angle: justin.gwang 71x 1.18M (our wording never says instead of Botox)"
    },
    {
@@ -2826,7 +3344,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "before/after close-up framing: thisuseris2pretty 522x"
    },
    {
@@ -2854,7 +3372,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "selfie routine lists: elenaskintips 115x, jae.kim.skin 14x"
    },
    {
@@ -2882,7 +3400,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x"
    },
    {
@@ -2909,8 +3427,8 @@
     "status": "expiring",
     "tier": "top_bottom_only",
     "bottom_only": true,
-    "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "usable": false,
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "recipe/routine keyword posts: ken.remedie 11x 1.6M"
    },
    {
@@ -2938,7 +3456,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "no ice-water face outliers in Beauty"
    },
    {
@@ -2966,7 +3484,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "recipe/smoothie posts: ken.remedie 11x 1.6M",
     "stale": true
    },
@@ -2995,7 +3513,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no multi-clip before-story outliers in Beauty"
    },
    {
@@ -3023,7 +3541,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no photo before/after outliers in Beauty (and \"aging backwards\" is banned wording)",
     "stale": true
    },
@@ -3052,7 +3570,7 @@
     "tier": "top_bottom_only",
     "bottom_only": true,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no photo-carousel outliers in Beauty"
    },
    {
@@ -3080,7 +3598,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "no guess-my-age outliers in Beauty (MSL only: ageless_with_ava 203x)"
    },
    {
@@ -3108,7 +3626,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "aging-frustrations list: agelessnora 605x",
     "stale": true
    },
@@ -3137,7 +3655,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 cold",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "no street-walk age outliers in Beauty"
    },
    {
@@ -3165,7 +3683,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 cold",
     "vh_evidence": "\"nobody told us to slow down\" couple: ageless_with_ava 713x, agelessella.nad 690x",
     "stale": true
    },
@@ -3194,7 +3712,7 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "80s-song nostalgia: ageless_with_ava 302x 1.07M"
    },
    {
@@ -3222,8 +3740,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "vh_check": "2026-12-08 confirmed",
-    "vh_evidence": "relatable 50s humor one shot: katie_wellness_tips 1316x"
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "relatable 50s humor one shot: katie_wellness_tips 1316x",
+    "stale": true
    },
    {
     "id": "N607",
@@ -3250,7 +3769,7 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "dancing at home: katie_wellness_tips 1316x"
    },
    {
@@ -3278,8 +3797,9 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
-    "vh_evidence": "dancing / act your age: wellnesswithyoli 47x"
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "dancing / act your age: wellnesswithyoli 47x",
+    "stale": true
    },
    {
     "id": "N609",
@@ -3306,33 +3826,42 @@
     "tier": "standard",
     "bottom_only": false,
     "usable": false,
-    "vh_check": "2026-12-08 confirmed",
+    "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "parent-with-adult-kids age labels: wellnesswithyoli 1482x"
    }
   ]
  },
  "checked": "2026-12-13",
  "usable_counts": {
-  "beauty": 18,
-  "health_msl": 14,
-  "health_cec": 4,
-  "animated_comparison": 5,
-  "transplant": 11,
-  "nad_dfy": 10
+  "beauty": 19,
+  "health_msl": 16,
+  "health_cec": 5,
+  "animated_comparison": 6,
+  "transplant": 17,
+  "nad_dfy": 8
  },
  "vh_refresh": {
-  "date": "2026-12-08",
+  "date": "2026-12-13",
   "added": {
-   "beauty": 7,
-   "health_msl": 6,
-   "health_cec": 2,
-   "animated_comparison": 2,
-   "transplant": 5
+   "beauty": 5,
+   "health_msl": 3,
+   "health_cec": 3,
+   "animated_comparison": 1,
+   "transplant": 6
   },
   "vh_check": {
-   "confirmed": 48,
-   "cold": 22
+   "confirmed": 40,
+   "cold": 31
   },
-  "searched": "Beauty: hairline/hair powder 0 posts (90 d), nail pen 1 post at 4x (thebrowshortcut DghZaNTJ_Y1), brow stamp 10 (21 d)"
+  "searched": "Beauty (21 d): hairline 0, hair powder 0, nail 4 posts (1 nail pen: thebrowshortcut DghZaNTJ_Y1 3.5x 20.1K), stamp 106 posts (20 of the top 20 at >= 3x)",
+  "buckets": {
+   "Beauty": "1,541 videos in 21 d; 36 read",
+   "Mind & Sleep Lab": "696; 44 read",
+   "Calm Evening Club": "444; 30 read",
+   "General": "2,330; 31 read",
+   "Make Money Online": "4,036; 14 read"
+  },
+  "not_adopted": "patricia_morgan52 Dg1gOW5xorw (pregnancy-at-52 shock hook), justin.gwang DgOR7XENZbR (real celebrities + 'never Botox' hook, 6.1/6.5), sophiaskintips DgY7gBFhjcn (price comparison, 6.1), facelesswithly/bia.digitalmom MMO income claims",
+  "stale_marked": 46
  }
 }

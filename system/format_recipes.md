@@ -73,6 +73,28 @@ agelessnora https://www.instagram.com/p/Dgd6QqhJXUE/ (605x). Library M11, M15, T
 - Audio: trending song, no voice. Length 8-11 s. CTA in caption (keyword checklist) + "Read caption 👇" in the last 2 s.
 - Cast: MSL Joan (58) or Ray (61); CEC Evelyn (66). Middle-funnel; no product on screen.
 
+## BEAUTY R2 — "Self-stamp montage" (weekly refresh Dec 13; browlyn_co 98.7x / 586K in 3 days)
+Source: browlyn_co https://www.instagram.com/p/Dgx-qmXt3qy/ (98.7x, 586.1K, 3d). Library B27; same account B24, B09.
+Why it beats R1 for some slots: no stranger, no store and no touching by anyone else, so it is cheaper to render (one
+locked framing per woman) and needs no consent beat, while scoring close to R1 in the same week.
+- Setting: plain soft-lit home wall or bathroom, camera at eye level as if it were the mirror.
+- Shots: 3-4 women, one after another, ~2-3 s each, hard cuts. Each presses the clear stamp on her own brow, lifts it,
+  and the fuller-looking brow is visible as she looks back at the camera. Every clip moves (hand, head turn, smile).
+- On-screen text: one white sentence-case line, top third inside the safe zone, the whole video; a named-audience or gift
+  angle written fresh each time (gift wording only inside the Christmas window, never prices). "AI-generated demo" label.
+- Audio: platform trending sound, no voice. Length: the source's measured length (D-051), else 7-10 s.
+- Caption: keyword CTA (BROWS) + follow-first line + #ad + AI label. Cast: Marisol, Dee, Kayla (labeled AI).
+
+## HEALTH R5 — "Breathing box" talking head (weekly refresh Dec 13; agelessella.nad 99x+ / 94.8K)
+Source: agelessella.nad https://www.instagram.com/p/DgX8QjMRq-u/ (99x+, 94.8K, 1w). Library M16.
+- Shot: one continuous waist-up shot of the host by a big window, slow hand gestures, speaking or lip-synced to our VO.
+- Graphic: the top third holds a dark translucent card with a square path labelled "Inhale / Hold / Exhale / Hold" and a
+  soft line drawing in the middle; a dot travels the square at an even 4-count pace for the whole clip (so it never freezes).
+- Hook line: a save-this line naming the moment (MSL: the afternoon slump or 9 PM wired-tired; CEC: lights-out). Our own words.
+- Claims: a calm breathing pause only; never "treats", "cures" or sleep/anxiety outcomes (Compendium 6.1).
+- CTA: caption keyword (MSL WINDDOWN, CEC UNWIND on Facebook via the caption link rule) + "Read caption 👇" in the last 2-3 s.
+- Cast: MSL Joan; CEC Evelyn. Middle-funnel.
+
 ## JAKE TRAN RULES (approved by David, Dec 7) — apply to EVERY recipe
 J1 PACKAGING FIRST: before any generation, write (a) the on-screen hook line for 0-2 s, (b) the cover frame: pick the
    most striking moment and store "cover_offset_ms" in the queue item (posting sets it as the Reel/Short cover).
