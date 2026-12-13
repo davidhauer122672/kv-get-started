@@ -29,3 +29,10 @@ Sun next week's goal. Content source: evening review, knowledge.md, new SRCs; 60
 Real numbers only (no income claims David hasn't earned), #ad on any affiliate frame, no health claims, no engagement
 bait ("share to win"), no mass tagging, Meta's own scheduler only (Meta Business Suite), no third-party automation.
 Results reviewed every Sunday in the evening review (story views, replies, STUDIO DMs).
+
+## Wins bank (real numbers only; refresh from Windsor/evening review before each use)
+- GBL "Brow Habit Choices" (tweezers vs spoolie) reel, posted Dec 7: 199,454 views, 598 likes, 54 saves, 16 shares
+  (Windsor read Dec 13 10:20 ET) - https://www.instagram.com/reel/DgqIz0fRJA1/ - the headline win (David, Dec 13).
+- GBL follow-up reel, posted Dec 9: 38,551 views, 192 likes - https://www.instagram.com/reel/DgtSQqVh3VW/
+Rule: the biggest current win leads the "Win of the Day" drop and every weekly recap; the number shown is the live count
+on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
