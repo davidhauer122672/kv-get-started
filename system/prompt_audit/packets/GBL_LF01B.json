@@ -17,7 +17,7 @@
    "duration_s": 8,
    "line": "I'm sixty-two, and my skin looked tired and dull every afternoon. Here's what changed that.",
    "on_screen": "",
-   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, black tee, bright white kitchen with marble counter, 9:16 vertical, low close camera, a plain glass jar of white cream in front of her. She says: \"I'm sixty-two, and my skin looked tired and dull every afternoon. Here's what changed that.\" While she says it: she touches her cheek on 'tired' and lifts the jar on 'changed'. No text, no logos, no labels anywhere in frame."
+   "prompt": "Start from the existing image of Dee leaning on the white marble kitchen counter (same kitchen, same black tee). Veo 3.1 Lite, 8 seconds, 9:16. Native audio: only Dee's warm, confident voice speaking the exact line, no music, no on-screen text, no subtitles, no brand labels on anything. Keep Dee's face, grey curls, bold lip and black tee exactly. One continuous shot with no cuts, no transitions and no ghosting. The camera slowly pushes in while she says: \"I'm sixty-two, and my skin looked tired and dull every afternoon. Here's what changed that.\" While she says it: she looks into the camera, touches her cheek on 'tired', then lifts a plain glass jar of white cream on 'changed'."
   },
   {
    "n": 2,
@@ -25,7 +25,7 @@
    "duration_s": 8,
    "line": "No fancy jar, no big spend. Today you're making your own cream at home.",
    "on_screen": "",
-   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, black tee, bright white kitchen with marble counter, 9:16 vertical, same kitchen. She says: \"No fancy jar, no big spend. Today you're making your own cream at home.\" While she says it: she slides a plain unlabeled jar aside on 'fancy jar' and smiles. No text, no logos, no labels anywhere in frame."
+   "prompt": "Start from the existing image of Dee leaning on the white marble kitchen counter (same kitchen, same black tee). Veo 3.1 Lite, 8 seconds, 9:16. Native audio: only Dee's warm, confident voice speaking the exact line, no music, no on-screen text, no subtitles, no brand labels on anything. Keep Dee's face, grey curls, bold lip and black tee exactly. One continuous shot with no cuts, no transitions and no ghosting. The camera slowly pushes in while she says: \"No fancy jar, no big spend. Today you're making your own cream at home.\" While she says it: she slides a plain unlabeled jar aside on 'fancy jar', then smiles and leans in on 'at home'."
   },
   {
    "n": 3,
