@@ -113,7 +113,7 @@ low-ticket guides on Beacons (e.g. "Renovation Budget Checklist", "Permit-to-CO 
 paid consults / owner's-rep help (David sets price) -> real estate referrals (David's licence) -> brand deals with
 tools/materials makers via the branded content tag -> Content Monetization payouts once invited.
 
-Compliance (hard rules): any frame that talks about buying/selling/listing property names David's brokerage: RT Commercial Real Estate LLC
+Compliance (hard rules): any frame that talks about buying/selling/listing property names David's brokerage: R.T Commercial Real Estate, LLC
 (confirmed by David Dec 13 11:21 ET); no guaranteed returns, prices or "you'll make $X"; general
 education only, not legal, tax or investment advice ("talk to your attorney/CPA" when it comes up); no client names or
 addresses without permission; construction tips stay general (follow local code and a licensed contractor where required).
@@ -135,8 +135,26 @@ How it shows up:
   me a quick note about the project and I'll reach out") sent to David for OK, and every such lead is listed at the top of
   the daily report (name, what they said, link) so David can follow up himself.
 - Real estate brokerage work (buying/selling/listing for others) may be offered; every such frame names the brokerage:
-  "RT Commercial Real Estate LLC" (confirmed Dec 13).
+  "R.T Commercial Real Estate, LLC" (confirmed Dec 13); David's title "FL Real Estate Sales Associate", never "Realtor".
 - Off switch: David says he has landed what he's looking for -> remove this section and the matching task step.
 
 - Dec 13 11:21 ET: David confirmed his brokerage = RT Commercial Real Estate LLC. Listing/buying/selling talk and
   real estate "let's work together" lines are now allowed, with the brokerage name on that frame.
+
+## RT Commercial brand kit (researched Dec 13 11:25 ET: rt-cre.com, LoopNet/Crexi/BizQuest listings, RT emails in david.rtcommercial@gmail.com)
+- Legal name on frames: "R.T Commercial Real Estate, LLC" (spoken/short: "RT Commercial Real Estate"). Required on every
+  frame about buying, selling, leasing or listing property.
+- David's title: "Florida Real Estate Sales Associate" with R.T Commercial Real Estate, LLC. NEVER "Realtor" / "REALTOR(R)"
+  (David is not an association member, Dec 13). No "broker" title either (the broker is Alex Rodriguez-Torres, P.A.).
+- Office: 1847 SE Port St Lucie Blvd, Port St. Lucie, FL 34952 · office phone (772) 333-2358 · www.rt-cre.com.
+- What the firm does (OK to reference): commercial sales and leasing, property management, construction and development
+  (R.T Construction & Development); retail plazas, QSR pads, office/medical, industrial, self-storage, hotels, land;
+  1031 exchanges and off-market deals. Areas: Port St. Lucie, Fort Pierce, St. Lucie West, Tradition, Hutchinson Island,
+  Stuart/Martin County, Vero Beach/Sebastian, Okeechobee. Bilingual team (Spanish, French, Arabic).
+- Look: tagline "INVEST - LEASE - DEVELOP"; black/deep-green background, bright lime-green accents, white serif caps,
+  green script accent for headline words, gold confetti only for celebrations. Use these colours/fonts on RE frames.
+- Logo (green building bars + "R.T COMMERCIAL REAL ESTATE, LLC"): use only after Alex (broker) OKs it for David's personal
+  posts; until then the name in text is the branding.
+- Truth rules: team sales/listings are the team's (Juan, Jorge, Alex...), never shown as David's own deals; a listing is
+  featured only with the listing agent's and broker's OK; the firm's "$195M+ closed" figure is the broker's, quote it as
+  his if used. David's own wins come from his resume (renos, STR, construction projects).
