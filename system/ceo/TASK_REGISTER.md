@@ -1,0 +1,23 @@
+# CEO task clearance register (D-069)
+Every task starts **NOT CLEARED**. David clears tasks one by one (in chat: "clear T-03" or via the clearance card).
+The CEO may only perform CLEARED tasks, inside the scope/limits shown. Status values: NOT CLEARED, CLEARED <date> (David),
+PAUSED <date> <reason>, REVOKED <date>.
+
+| ID | Task | Scope and limits | David involved for | Status |
+|---|---|---|---|---|
+| T-01 | Daily executive brief | Read every run report, metrics and logs; KPIs vs goals; top 3 risks and wins; read-only | nothing (reads it) | NOT CLEARED |
+| T-02 | Operations watch & repair | Check every scheduled run fired and succeeded; re-run a failed run once; fix repo/queue errors | credentials if a login expired | NOT CLEARED |
+| T-03 | Approve Growth Council proposals | Approve BRAIN-OK proposals that need no money/credentials, on David's behalf; reject weak ones with reason | money items | NOT CLEARED |
+| T-04 | Approve Brain governance proposals | Approve rule/SOP proposals that need no money and change no page, product or channel | executive items | NOT CLEARED |
+| T-05 | Weekly goals & credit allocation | Set weekly per-channel targets; move Flow/Higgsfield credits between pages inside the approved monthly budget | any budget increase | NOT CLEARED |
+| T-06 | Content strategy & calendar | Weekly themes, seasonal pushes, format mix, remake priorities, within Compendium | none | NOT CLEARED |
+| T-07 | Compliance enforcement | Pause any post, bot or automation that breaks the Compendium; report why | none | NOT CLEARED |
+| T-08 | Comment & DM replies on the pages | Post friendly, compliant replies on MSL/GBL/CEC page comments (not David's personal profile) | none | NOT CLEARED |
+| T-09 | Brand partnership outreach | Vet brands, send first-touch pitches with the media kit from David's email | rates, contracts, deals | NOT CLEARED |
+| T-10 | Digital product build | Write and design guides/checklists for the product ladder; prepare store listings as drafts | store setup, pricing, payouts | NOT CLEARED |
+| T-11 | Story program oversight | Direct the daily Story run, pick hooks, review leads; reply drafts stay drafts | personal replies | NOT CLEARED |
+| T-12 | Real estate & construction leads | Triage leads from Stories/comments, draft follow-ups to David's RT inbox | sending, deals | NOT CLEARED |
+| T-13 | Revenue & P&L report | Weekly/monthly revenue by line from revenue_log.csv, Windsor, affiliate dashboards (read-only) | none | NOT CLEARED |
+| T-14 | Trend & economy memo | Friday memo: platform changes, algorithm shifts, new money avenues, recommended adaptations | all decisions | NOT CLEARED |
+| T-15 | Org management | Grade and retune agents/bots, propose new agents or retire weak ones | creating/removing programs | NOT CLEARED |
+| T-16 | Account housekeeping | Update bios, pinned posts, covers, links, playlists on the pages per approved plans | logins, new accounts | NOT CLEARED |
