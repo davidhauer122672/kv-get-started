@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.19, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.20, 2026-12-13) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -63,7 +63,8 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 ## Part 4. Craft standards (every post)
 1. Length **23 s** for every short-form video (D-032, David Dec 9; ViralHunter cross-check: winners in our buckets run
    6-44 s, median 19 s, 8 of 12 between 15 and 30 s). Shorter references are extended with more beats of the same
-   format, longer ones cut to their best 23 s. Long form (D-024) is separate. Carousels: 5 slides, 1080x1350.
+   format, longer ones cut to their best 23 s. Long form (D-024, D-050) is separate: 1:00-2:40 min, built from 8 s clips at 1.15x
+   (skill `ck-longform-scripts`). Carousels: 5 slides, 1080x1350.
 2. Packaging first (J1): write the frame-1 hook line and pick the cover frame (`cover_offset_ms`) before generating.
 3. Arc (J2): hook (0-2 s, pattern break + named audience) -> tension -> payoff -> CTA.
 4. Hook on screen from frame 1, dead center in the safe zone (D-023): face inside the center zone, captions at the
@@ -188,7 +189,7 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
   fallback generation may take the Flow balance below 300, and the reserve funds lane B after Higgsfield refills.
   No credit purchase or upgrade; each fallback generation is logged in the ledger with the note "D-036 fallback".
 - Cost reference (SRC-003): Genjutsu motion transfer is about 30 credits per 8 s clip at 480p, so most of the 27
-  daily posts must come from cheaper paths. Long form (if D-024 is approved) is budgeted inside the same 3,000.
+  daily posts must come from cheaper paths. Long form (D-024, D-050): Flow lane F, Veo 3.1 Lite, about 20 clips x 10 credits + 30% redo (~260) per video, taken from lane B on long-form days.
 - Cheapest proven path first: local renders and carousels, gpt_image_2_6 stills, grok_video_v15_lite 5 s clips,
   reuse of winner clips and cast reference images. Every day's spend goes in the `daily_plan.md` ledger.
 - Every item is hosted, then queued with `pipeline.py queue add`, with: id, page, channel, category, funnel, format,
@@ -264,7 +265,7 @@ one channel per post, 27/day · D-018 this Compendium is the single content crit
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
-principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026) · D-043 Worldwide NAD test moved into the NAD DMs · D-044 GBL bio link = Solae stamp affiliate link (Dec 12 2026) · D-045 SRC-008 answers: weekly long form = tier-list architecture (MSL first), ArtNaturals kept, nightly IG account-status check (Dec 12 2026) · D-046 no more Higgsfield vs Flow test videos · D-047 SRC-009 skills + own product ladder · D-048 close modeling and AICA approved (Dec 12 2026) · D-049 SRC-009 answers: $9 MSL wind-down guide first, Valentine's push Jan 15-Feb 14, trending sounds, rate card at 10k followers (Dec 13 2026).
+principles inside current rules (Dec 9 2026) · D-032 every short-form video is 23 s · D-033 Production Model v1 with Google Flow · D-034 Brain approves generations and postings within budget, no approval card (Dec 9 2026) · D-035 improvement shift once a day (Dec 12 2026) · D-036 Higgsfield-out fallback to Google Flow with a 300-credit Flow reserve (Dec 12 2026) · D-037 SRC-007 skills uploaded inside current rules; no restart, volume and schedule unchanged (Dec 12 2026) · D-038 SRC-007 answers (tracking first, Monday ViralHunter read, 14-day win line) · D-039 disclosure in every keyword DM · D-040 IG minimum age 25+ in low-converting countries · D-041 no Stories while volume is frozen · D-042 14-day Worldwide NAD link test on MSL Facebook (Dec 12 2026) · D-043 Worldwide NAD test moved into the NAD DMs · D-044 GBL bio link = Solae stamp affiliate link (Dec 12 2026) · D-045 SRC-008 answers: weekly long form = tier-list architecture (MSL first), ArtNaturals kept, nightly IG account-status check (Dec 12 2026) · D-046 no more Higgsfield vs Flow test videos · D-047 SRC-009 skills + own product ladder · D-048 close modeling and AICA approved (Dec 12 2026) · D-050 SRC-005 long-form banks implemented (Dec 13 2026) · D-049 SRC-009 answers: $9 MSL wind-down guide first, Valentine's push Jan 15-Feb 14, trending sounds, rate card at 10k followers (Dec 13 2026).
 
 ## Part 16. Detail files (bound by this Compendium)
 `BRAIN.md` (loop, rhythm) · `governance.md` (ledger) · `daily_plan.md` (grid, credit ledger) · `production_model.md` (tools, lanes, D-033) · `intake_protocol.md` ·
@@ -272,7 +273,7 @@ principles inside current rules (Dec 9 2026) · D-032 every short-form video is 
 · `../format_recipes.md` · `../guidelines/health.md`, `../guidelines/beauty.md` · `../first_comment.md` ·
 `../checklists/README.md` · `../monetization_rulebook.md` · `../analytics_playbook.md` · `../qa_check.py` ·
 skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-captions`, `ck-health-shortform-formats`,
-`ck-viral-idea-research`, `ck-longform-scripts` (D-024 approved), `ck-beauty-product-styles` (D-025 approved; HAIRLINE and NAILPEN offered only once
+`ck-viral-idea-research`, `ck-longform-scripts` (D-024, D-050: SRC-005 banks), `ck-beauty-product-styles` (D-025 approved; HAIRLINE and NAILPEN offered only once
 live) · skills from SRC-009 (D-047): `ck-dcb-avatar-authority`, `ck-dcb-retention-editing`, `ck-dcb-hook-variants`, `ck-dcb-research-swipe`,
 `ck-dcb-product-ladder` · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
 `ck-dc-reel-production`, `ck-dc-hooks-captions-aida`, `ck-dc-carousel-factory` (G5 carousels only), `ck-dc-stories-nurture`
@@ -314,3 +315,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.17 | 2026-12-12 | D-046: Higgsfield vs Flow testing closed (4-shot comparison delivered); D-031 checklist names applied to all 6 checklist images and keyword DMs | David, Dec 12 1:29 PM |
 | 1.18 | 2026-12-12 | SRC-009 (Digital Creator Bundle, lessons 0-51): D-047 five ck-dcb skills incl. own product ladder; D-048 close modeling (6.5) and AICA offer approved; fabricated comments, fake scarcity and watermark-stripped motion copying not run | David, Dec 12 4:12 PM |
 | 1.19 | 2026-12-13 | D-049 SRC-009 answers: first own product ($9 MSL 30-Night Wind-Down Plan), Valentine's brow-stamp push Jan 15-Feb 14, platform trending sounds, rate card at 10k followers, 30-day verdict; no volume/schedule/credit change | David, Dec 13 8:50 AM |
+| 1.20 | 2026-12-13 | D-050 SRC-005 read and implemented: long-form spine, recipe/reaction/store types, clip-row production, 1.15x edit, caption rules; weekly long form MSL -> GBL -> CEC from Flow lane B | David, Dec 13 9:04 AM |

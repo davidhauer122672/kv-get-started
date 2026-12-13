@@ -1506,3 +1506,10 @@ the 19:41 run should paste prompts into the library at generation time. (3) Open
 - Valentine's gifting push on GBL (brow stamp) Jan 15 - Feb 14: gifting angle ("a little self-care gift"), real date only, BROWS keyword.
 - Rate card: ck-rev-partnerships drafts one when any page passes 10k followers; David signs.
 - Own product: MSL "30-Night Wind-Down Plan" ($9) built by the Brain; sold from Beacons once David opens Beacons + Stripe.
+
+## Long form from D-050 (SRC-005), Dec 13
+- Week of Dec 14: MSL long form #1, Mobility & Energy spine ("If your knees crack like this on the stairs..." structure,
+  bank S3/S9), our words, cast Joan, keyword ENERGY, approved NAD+ facts only, FDA line + #ad + doctor line, IG + FB
+  (two separate items per D-017 one channel each). Lane F, ~260 Flow credits, Dec 16 production run.
+- Week of Dec 21: GBL long form, Store CTA ("cheap finds that work as well as the luxury ones" -> saved the best for last:
+  the brow stamp), keyword BROWS. Week of Dec 28: CEC recipe long form (calm-evening drink), keyword UNWIND.

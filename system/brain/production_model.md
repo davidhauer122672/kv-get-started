@@ -72,3 +72,10 @@ slots become lane C/E posts at 0 credits; never take the Flow balance below 300 
 Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split (23 s videos, D-032); Nano Banana 3 becomes
 the default for all stills, carousels and start frames; Veo 3.1 Lite x1 the default scene-video engine; Higgsfield
 focuses on lipsync, motion transfer and T1; Brain approves generations within both budgets (D-034, no approval card).
+
+## Lane F: weekly long form (D-024, D-050, from Dec 13)
+One long-form video per page per week (MSL first this week, GBL next, then CEC), skill `ck-longform-scripts` (SRC-005).
+Clip rows: one sentence (<= 18 words) per 8 s clip; start stills in Nano Banana 3 (0 credits), one empty-room still per
+location; clips in Flow Veo 3.1 Lite, Frames mode, 9:16, x1 (10 credits each); ~20 clips + 30% redo = ~260 credits.
+On a long-form day lane B makes one fewer 23 s video (frees ~80). Edit: whole cut 1.15x, 1080x1920, no music, punch-ins,
+word check against the script; delivery gate: no known defect is posted. Logged in the ledger with "lane F".
