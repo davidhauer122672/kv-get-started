@@ -33,7 +33,7 @@ leads, run like a top-tier brokerage referral desk. Supervised by the CEO (Digit
    a. David's cherry-pick queue: leads David chooses to work himself (Treasure Coast, his specialties).
    b. **RT Commercial share**: R.T Commercial gets first right on the agreed % of incoming leads (David to set %).
    c. Referral desk: remaining WARM/HOT go to licensed brokers/agents by market + asset type under a signed
-      Broker-to-Broker Referral Agreement (10% of the receiving broker's gross commission, paid to R.T Commercial).
+      Broker-to-Broker Referral Agreement (25% of the receiving broker's gross commission, 35% for HOT leads, paid to R.T Commercial).
    d. COLD bulk: packaged by county/asset type for licensed buyers (referral basis) or, after attorney approval,
       investors (flat-fee marketing data).
 5. **Transfer**: each transfer = Referral Agreement (or Data License) + standardized Lead Transfer Cover Letter +
@@ -43,7 +43,7 @@ leads, run like a top-tier brokerage referral desk. Supervised by the CEO (Digit
 7. **Report**: daily CEO brief section "CRE Leads": new leads, score mix, transfers, pipeline value, fees expected.
 
 ## Pricing (executive decisions for David; placeholders until set)
-- Referral (warm/hot, licensed): 10% of receiving broker's gross commission, paid to R.T Commercial at closing.
+- Referral (warm/hot, licensed): 25% (WARM) / 35% (HOT) of receiving broker's gross commission, paid to R.T Commercial at closing.
 - Per-lead warm/hot price: $____ per lead (if sold as referral pre-payment: attorney + Alex to approve the form).
 - Cold bulk packages (licensed buyers / investors after attorney approval): $____ per pack of ___ records.
 
