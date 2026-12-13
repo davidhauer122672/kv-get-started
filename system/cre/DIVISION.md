@@ -46,3 +46,10 @@ leads, run like a top-tier brokerage referral desk. Supervised by the CEO (Digit
 - Referral (warm/hot, licensed): 10% of receiving broker's gross commission, paid to R.T Commercial at closing.
 - Per-lead warm/hot price: $____ per lead (if sold as referral pre-payment: attorney + Alex to approve the form).
 - Cold bulk packages (licensed buyers / investors after attorney approval): $____ per pack of ___ records.
+
+## Branding and advertising rule (David, 2026-12-13)
+- The lead-gen business is never presented as a brokerage. David Hauer is the owner, a Florida Real Estate Sales Associate, and the lead generation manager, working for R.T Commercial Real Estate, LLC.
+- Public brand: "The Coastal Key Group" (team-style name; Rule 61J2-10.026 bars "LLC", "Company", "Realty", "Real Estate", "Brokerage" in a team name, so the LLC name "Coastal Key Property Management LLC" is not used in real-estate ads). The team name must be registered with Alex (broker) before launch.
+- Every ad, page, letter and form carries: "David Hauer, Florida Real Estate Sales Associate · R.T Commercial Real Estate, LLC, Licensed Real Estate Brokerage".
+- Size and placement: the brokerage name may NOT be smaller than the team name (61J2-10.026), and online it sits next to every point of contact (61J2-10.025(3)(a)). This is the smallest allowed size; shrinking it further is a violation.
+- Lead capture page: https://claude.ai/artifact/N9d2HCTax8Hw7mfnPCu9Cq (private until Alex approves and David shares it).
