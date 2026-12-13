@@ -54,3 +54,11 @@ recording of the reel and its view count with David's voiceover · F3 10 s "3 pa
 Money paths: (1) Facebook Content Monetization (invite-only; David submits the interest form in the Facebook mobile app:
 Professional dashboard > Monetization > Content Monetization); (2) traffic to the three pages (keyword DMs, affiliate links);
 (3) the $9 guide via Beacons; (4) STUDIO DMs for the build-it-for-you offer later.
+
+## Log
+- Dec 13 10:45 ET: Day 1 posted (4 frames, Public, AI label on, David's ElevenLabs voice): F1 16 s avatar "199,454 views in
+  6 days" · F2 11 s the reel + stat card · F3 12 s "My 3 AI pages" card · F4 10 s "Reply SHOW ME". Flow 20 credits.
+  Profile social links added (public): IG @glowandbrowlab, IG @mindandsleep.lab, TikTok @glowandbrowlab, TikTok
+  @mindandsleep.lab, YouTube @glowandbrowlab. Followers 769 at posting (722 at pro-mode switch).
+- Web composer limits (facebook.com/stories/create): video/photo + AI label only; no poll, mention or link stickers.
+  Interaction = "reply SHOW ME" until stickers are added from the phone app. Banners must sit below y=330 (FB header).
