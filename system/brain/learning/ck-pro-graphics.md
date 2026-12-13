@@ -18,3 +18,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - 2026-12-11 (production 19:41, Dec 12 items): no carousels made (lane A paused pending P-014). No candidate lesson.
+
+- 2026-12-12 (production 19:41, Dec 13 items): GBL_K06 5-slide carousel (1080x1350, AI label slide 1); slide 2 softened from an outcome-sounding line. Candidate lesson: none.

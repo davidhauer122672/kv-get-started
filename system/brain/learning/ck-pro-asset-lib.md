@@ -18,3 +18,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-11 (production 19:41, Dec 12 items): hosted 25 upload copies (all < 3.8 MB, 200 on raw), queued 25, one channel each. No candidate lesson.
 - PROMOTED (2026-12-11 evening review): see Active lessons.
+
+- 2026-12-12 (production 19:41, Dec 13 items): Hosted 24 upload copies + 5 carousel slides in one host call; queued 25 items in one queue commit after qa_check. Candidate lesson: one batched queue commit instead of 25 queue-add pushes (evidence: tonight 1 push vs 25).

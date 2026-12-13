@@ -33,3 +33,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - INCIDENT 2026-12-11 (QA bounce, minor, caught before queueing): MSL_R14 caption blocked by qa_check on 'treats'; reworded. Counted at Monday grading.
 - 2026-12-12 (improvement shift 00 ET): Dec 13 bottom pre-packet captions (MSL M11 WINDDOWN, GBL S3-DfHl5m RADIANT). Result: qa_check PASS, max line 0.80, whole caption <= 0.67 vs the 7-day page set. Candidate lesson: none.
 - 2026-12-12 (improvement shift 06 ET): Dec 13 top/middle pre-packet captions + first comments (5). Result: qa_check 5/5 PASS; first-pass line scan caught 2 follow lines (0.85 vs GBL_X02, 0.79 vs MSL_X03), reworded to max 0.76; whole caption <= 0.30. Candidate lesson: follow-first lines are the line most likely to collide (2 of 2 hits this shift, CEC_X06-type CTA hit at 00 ET); evidence: PP_GBL_M10, PP_MSL_Df2ych, CEC_X06 (3 items).
+
+- 2026-12-12 (production 19:41, Dec 13 items): Captions for 25 items incl. 2 bottoms from the 00 ET packets (WINDDOWN, RADIANT). Candidate lesson: re-cut captions must not reuse the source post's first line (MSL_R16 vs MSL_X10, GBL_R28 vs GBL_X05 hit 1.00).

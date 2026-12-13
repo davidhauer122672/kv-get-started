@@ -16,3 +16,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - 2026-12-11 (production 19:41, Dec 12 items): signed off 25 items. No candidate lesson.
+
+- 2026-12-12 (production 19:41, Dec 13 items): Signed off 25 items. Candidate lesson: none.

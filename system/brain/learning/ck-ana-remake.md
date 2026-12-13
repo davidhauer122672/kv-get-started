@@ -19,3 +19,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 - 2026-12-11 (production 19:41, Dec 12 items): no new WIN/RISING, so no new G5 brief; the A01/A02 line continued as 13 lane E re-cuts. Candidate lesson: none (no riser).
+
+- 2026-12-12 (production 19:41, Dec 13 items): G5 set for GBL_R15 queued for Dec 13: GBL_X10 (IG, part 3 new matchups), GBL_R26 (TT), GBL_R27 (YT) re-cuts of the new footage, carousel GBL_K06 (FB). Candidate lesson: none yet (judge at 24 h).

@@ -17,3 +17,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-11 (production 19:41, Dec 12 items): re-downloaded 49 raw clips from Higgsfield history (CDN allowed) as a clean re-cut library. Candidate lesson: raw clips from Higgsfield history avoid blur_bands over burned-in text in lane E re-cuts; evidence: 20 re-cuts Dec 12, 0 blur bands.
 - PROMOTED (2026-12-11 evening review): see Active lessons.
+
+- 2026-12-12 (production 19:41, Dec 13 items): Raw clip library rebuilt from Higgsfield history (54 clips, 0 credits). Candidate lesson: none.

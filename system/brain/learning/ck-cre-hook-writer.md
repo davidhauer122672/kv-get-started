@@ -24,3 +24,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - INCIDENT 2026-12-11 (rework, minor, caught before production): 06 ET GBL TT T10 hook 'Brows look harsh by lunchtime?' repeated GBL_R05 inside 7 days; fixed at 18 ET. Counted at Monday grading.
 - 2026-12-12 (improvement shift 00 ET): Dec 13 bottom on-screen hooks, pain point first then keyword (D-020). Result: 2 hooks, not yet rendered. Candidate lesson: none.
 - 2026-12-12 (improvement shift 06 ET): Dec 13 J3 hooks for 5 IG/FB packets (M13, M10 x2, S3-Df2ych, M11 CEC), pain point first + comment reason, no on-screen emoji. Result: 5/5 hooks distinct from every same-page hook Dec 6-13. Candidate lesson: none (no post data yet).
+
+- 2026-12-12 (production 19:41, Dec 13 items): 25 hooks, pain point first + comment reason line, centered. Candidate lesson: none (no read yet).

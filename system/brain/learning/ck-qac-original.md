@@ -23,3 +23,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 18 ET): Line-level scan of the 3 Dec 12 drafts + same-day CEC format overlap check (two walk-then-add formats on CEC FB Dec 12). Result: 2 line collisions reworded; the two CEC posts kept to different moves (chair sit-to-stands vs rolls/circles/wall push). Candidate lesson: none.
 
 - 2026-12-11 (production 19:41, Dec 12 items): reworded 11 follow/subscribe lines after caption_scan. No candidate lesson (see copy-mgr).
+
+- 2026-12-12 (production 19:41, Dec 13 items): caption_scan 27 -> 0 hits after 2 reword passes. Candidate lesson: same as ck-cre-copy-mgr (scan before queueing).
