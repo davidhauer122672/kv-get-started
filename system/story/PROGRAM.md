@@ -17,7 +17,8 @@ Sun next week's goal. Content source: evening review, knowledge.md, new SRCs; 60
 ## Talking-head avatar ("AI David")
 - Built from David's own profile photos (headshot Dec 13) -> Nano Banana 3 start stills in Flow project
   "Dec 13 - 09:37" (story project) -> 8 s talking clips (Veo 3.1 Lite, 10 credits) for one Story frame each.
-- Every avatar clip carries "AI avatar of David" on screen (Meta AI label rules + honesty with friends).
+- No on-screen "AI avatar" text (David, Dec 13 9:48); every avatar clip is posted with Meta's own AI label ("AI info") switched on, as Meta requires for realistic AI video.
+- Look: neat, short, combed professional haircut (David, Dec 13 9:46); start still "Editing man haircut" in the story Flow project.
 - Voice: AI voice until David records a 60-90 s voice sample (then the voice is matched to his).
 - Budget: at most 3 avatar clips a day (30 Flow credits) out of lane B's daily 80; everything else 0 credits.
 
