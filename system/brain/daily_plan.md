@@ -1561,3 +1561,7 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
 - Posted Instagram reel 18122602100167084 (Windsor), 2:03, AI label on, #ad, RADIANT first comment 18120760189832679.
 - Spend: Google Flow (David's AI Pro account, not Higgsfield): ~200 Flow credits, 18 Veo 3.1 Lite clips + 2 defect redos (v11 ghosting, v14 stray text). Higgsfield: 0.
 - File: v/GBL_LF01_web.mp4 (media branch). Plan: glow/GBL_LF01_plan.md.
+
+## Long-form queue (D-073, D-024 cap 1/page/week)
+- GBL wk Dec 14-20: GBL_LF02 (LF-F drugstore swaps), packet PASS, est 169 Flow credits (David's AI Pro).
+- GBL wk Dec 21-27: GBL_LF03 (LF-B fancy vs simple podcast), packet PASS, est 156 Flow credits.
