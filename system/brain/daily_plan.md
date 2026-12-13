@@ -1366,3 +1366,83 @@ clip names, GBL_X11 rendered 18.7 s). ck-qac-mgr observation: hooks sit at ~21-3
 **Governance:** P-019 added (D-023 hook height); evidence added to P-011 (David's 3 IG extras put MSL IG at 5 and GBL IG at 4 posts).
 **Compendium:** v1.18, compendium_check in sync; nothing recorded tonight.
 **21:24 confirmation:** GBL_R19 (FB), GBL_R24 (YT) and MSL_X15 (YT) posted ok via Buffer at 21:22: 27 of 27 grid posts out, 3 per channel.
+
+## Improvement shift 2026-12-13 03 ET (Brain; 0 credits)
+Last commit 21:24 ET Dec 12 (~6 h old): no collision; Dec 13 posting starts 07:22. qa_check before: 27/27 Dec 13 PASS, 0 BLOCK;
+after: 27/27 PASS, 0 BLOCK. caption_scan Dec 13: 0 hits before and after. Every IG item has `first_comment` and every FB item
+`first_comment_fb` (the remaining warnings are the channel-blind noise in P-010). compendium_check: in sync.
+
+### 1. QA: Dec 13 render, frame and link sweep (ck-qac-mgr + ck-pro-asset-lib, approved frame check)
+26 videos (v/*_d13_up.mp4): 1080x1920, 23.01-23.03 s, audio on 26/26; GBL_K06 5 slides at 1080x1350. Frames at 0.1 s and 21.6 s:
+hook on screen at 0.1 s 26/26, AI label 26/26, "Read caption" cue on 12/12 middle and bottom items, keyword on screen only on the
+2 IG bottoms (MSL_X18 WINDDOWN, GBL_X11 RADIANT), no keyword, #ad or product on any TikTok/YouTube frame. Hosted URLs: 30/30
+raw.githubusercontent.com links return 200; the jsdelivr alt links can't be reached from the cloud run (proxy refuses the host),
+which is a sandbox limit, not a broken link. 0 fixes needed. MSL_F04 and CEC_F02 (Flow, lane B) carry the hook lower (~55-60% of
+height) than the beats_render items (~22-35%); both are inside the safe zone; added to the P-019 evidence for David, nothing changed.
+
+### 2. Polish: MSL_R19 caption (TikTok 13:20; ck-cre-caption-writer + ck-qac-health)
+"Going lighter on salty snacks helps too." under the "Ankles puffy by dinnertime?" hook read as an implied outcome (less swelling),
+which Compendium 6.1 forbids and which is not on the approved-facts list (P-004 open). Now: "Salty snacks? Keep those for once in a
+while." Food list, doctor line and footer unchanged. Result: qa_check PASS, caption_scan 0 hits. GBL_R31 (FB 21:20, B20) was also
+read: generic "a brow stamp" as one habit in a middle caption, no link or brand; inside Part 7, left as approved.
+
+### 3. Research: format freshness (ck-int-comp-mgr; formats_check --write, and a read-only --date 2026-12-14 view)
+--write changed 5 entries: S3-Df_Uxz and S3C-Df_Uxz expired (not in any queued item); N508, N513, N602 now expiring. Dec 14 usable:
+beauty 18, health_msl 14, health_cec 4, animated 5, transplant 11, nad_dfy 10. Last day Dec 14: S3-DgGAHO, S3-DgGYaX, N502, N506
+(and B05, M05-M07, M09, N204 standard tier). Expiring by Dec 21: B26 (Dec 19), S3-DezQMY and S3C-DezQMY (Dec 21), N507, N508.
+CEC pool stays 4 (S3C-DezQMY, S3C-DgNlYH, C04, C05) plus M11 via HEALTH R4; after Dec 21 it falls to 3, so the Sunday refresh
+should look for CEC formats first.
+
+### 4. Asset: Dec 14 bottom pre-packets (ck-cre-hook-writer + ck-cre-caption-writer + ck-qac-health)
+Even date: bottoms on MSL IG, GBL IG and CEC FB (Part 2.3). All 3 passed qa_check as scratch items (PASS; warnings only: the
+other channel's first comment) and a line scan against every same-page item dated Dec 7-14: highest line 0.72 (MSL) / 0.73 (GBL)
+/ 0.76 (CEC), whole caption <= 0.67 (two CTA lines hit 0.87 and 0.82 vs MSL_X18 and GBL_X07 on the first pass and were reworded).
+Not queued; the 19:41 production renders, queues and re-scans them. Approved facts quoted word for word; no outcome credited to a
+product; hooks pain point first, then the keyword (D-020), centered from frame 1 (D-023), 23 s (D-032).
+- **MSL IG 19:20 bottom, A03 (organ duel + numbered list, 25.1M, fresh to Feb 3), WINDDOWN.** Follows the evening review's Better
+  note (duels 1,239-4,428 IG views vs one-shots 86-138) and keeps MSL IG's one A01 slot free. Two 3D cartoon brain characters at a
+  lamp-lit bedside table: tired "11 PM brain" and calm "9:30 PM brain"; title card centered "4 swaps your brain votes for"; each
+  beat the calm one picks the better item while the other reacts: big overhead light vs lamps / late coffee vs caffeine-free tea /
+  news feed vs paper book / phone on the pillow vs phone charging in the kitchen. On screen from frame 1: "Brain still buzzing at
+  midnight? / Comment WINDDOWN"; "Read caption" in the last 2-3 s; AI label throughout.
+  Caption: `#ad Brain still buzzing at midnight? 🧠` / `Four swaps the 9:30 PM brain makes: lamps instead of the big overhead light, caffeine-free tea instead of a late coffee, a paper book instead of the news feed, and the phone charging in the kitchen.` / `Want the full list? Type WINDDOWN below and we message you The 7-Night Wind-Down Checklist for Women Over 50, a NAD+ link we picked inside (affiliate link). Hit follow first so it doesn't get lost in requests.` / `About NAD+: a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.` / `Talk to your doctor before starting a supplement.` / `Team 1 or Team 2? Comment 1 or 2 👇` / `AI-generated video.` / `#sleephabits #over50women #bedtimeroutine #eveningswaps` / `General education, not medical advice.`
+  First comment: `#ad WINDDOWN below sends the 7-night checklist to your DMs (NAD+ pick inside, affiliate link) 🌙 Start with swap 1 tonight: lamps on, big light off. Talk to your doctor before starting a supplement.`
+- **GBL IG 20:20 bottom, B22 (drugstore-aisle store surprise, 26.5M, fresh to Jan 20), BROWS, Dee + Kayla.** The 06 ET Dec 12 map
+  parked B22 for this slot (BROWS CTA in source; Christmas brow styles first, D-028). Generic aisle, no store name or real labels
+  (D-045 5), Christmas bell bed, no prices (4.8). Beats to 23 s: 0-3 s Kayla's hand holds a clear unbranded stamp in frame, Dee
+  smiles; 3-6 s Dee nods yes on camera (text "She said yes first", 6.6); 6-10 s press on one brow; 10-15 s reveal, Kayla's
+  surprised face; 15-19 s second brow, check in a hand mirror; 19-23 s stamp print on the back of a hand + "Read caption". On screen
+  from frame 1: "Brows that vanish in photos? / Comment BROWS"; "AI-generated demo. Results vary." throughout. Neither character
+  claims to use or own the product (5.3).
+  Caption: `#ad Brows that seem to vanish in every holiday photo? 🎄` / `Dee said yes to a quick aisle test first: spoolie up, one press of the stamp on each side, then a look at both brows in the mirror.` / `About the Solae brow stamp: stamp, press, done; fuller-looking brows in seconds; no steady hand needed.` / `Type BROWS below and we'll message you The 7-Day Soft-Brow Checklist for Women Over 50, with the brow-stamp link we picked inside (affiliate link) 💌 Hit follow first so it doesn't sit in requests.` / `Got a mom, aunt or best friend whose brows disappear by lunch? Send her this one 🎁` / `Would you say yes to an aisle test?` / `AI-generated demo video. Dee and Kayla are AI characters. Results vary.` / `#browstamp #over60beauty #thinbrows #christmasgiftideas`
+  First comment: `#ad BROWS below and the soft-brow checklist comes straight to your DMs (brow-stamp pick inside, affiliate link) 🎄 Day 1 is only a spoolie. AI-generated demo. Results vary.`
+- **CEC FB 18:20 bottom, C05 (extreme close-up + curiosity object, 1.08M, fresh to Jan 25), magnesium, "Link's in the caption"
+  (D-022).** Library note for C05 (CEC): Evelyn with a tea cup, list in the caption. 6 s source extended to 23 s with more beats of
+  the same close-up style: steam over her mug, her face lit by one lamp, the big light clicking off, snow at the window, the armchair
+  stretch; centered text "Restless after 7 PM? / Evelyn's 7 things after 7 (and 3 she skips)" then "Read caption". No supplement on
+  screen; magnesium lives in the caption only.
+  Caption: `#ad Restless once the dishes are done? 🍵` / `Evelyn's after-7 list: big light off and one warm lamp on, a caffeine-free tea, a slow stretch in the armchair, and the TV off by 9. What she skips: news in bed, a heavy late dessert, rushing the evening.` / `About magnesium: a mineral used in hundreds of body processes, including muscle and nerve function; many adults don't get enough from food; research on magnesium and sleep is limited and mixed. Ask a doctor first if you're on medication or have kidney problems.` / `Link's in the caption 👇 Curious about magnesium? Here's the one we link to (affiliate link, #ad): <magnesium link as in CEC_X06>` / `Talk to your doctor before starting a supplement.` / `Which of the seven would you keep?` / `Tap follow and sit with us again tomorrow evening` / `AI-generated video. Evelyn is an AI character.` / `#calmevenings #over60women #eveningritual #slowevening` / `General education, not medical advice.`
+  First comment (FB): `Seven small things, no rush 🍵 The magnesium we link to: <magnesium link> (affiliate link, #ad). Talk to your doctor before starting a supplement.`
+  Note for the 19:41 run: the on-screen line says "7 things ... (and 3 she skips)" while the caption counts 4 + 3 = 7; keep the on-screen
+  line to "Evelyn's after-7 list" if the render needs to be shorter.
+Lane estimate: A03 4 stills + 23 s grok (~26), B22 2 stills + 23 s (~25), C05 1 still + 23 s (~24) = ~75 Higgsfield credits if all go
+to lane D (balance 2,054.25 after Dec 13). Nothing generated.
+
+### 5. Plan: Dec 14 slot map draft (ck-str-plan-mgr), inside the evening review's Better note and the J3 A01 cap
+Formats used Dec 11-13 per channel were read from the queue; each suggestion is a usable non-cold TOP format not run on that channel
+in the last 2 days. IG items outside the fixed bottoms lean to duels and food lists (A01 new matchups, A03, A04, A05).
+| channel | 1st | 2nd | 3rd |
+|---|---|---|---|
+| MSL IG | 07:20 top A05 (new body part + food list, no outcome words) | 12:20 middle A01 (the 1 A01) | 19:20 bottom A03 WINDDOWN (packet) |
+| MSL FB | 07:20 top M12 husband at the door (last Dec 11) | 11:20 middle A05 re-cut of MSL_R19 footage (lane E) | 18:20 top A01 |
+| GBL IG | 08:20 top A04 'N foods for skin' list (not run on GBL since Dec 10) | 13:20 middle A01 Brow Habit Choices part 4 (19:41 brief) | 20:20 bottom B22 BROWS (packet) |
+| GBL FB | 08:20 top A01 (the 1) | 12:20 top A04 re-cut (lane E) | 21:20 middle B23 demo, product as one habit in caption |
+| CEC FB | 09:20 top C04 Evelyn & Walt at the door (last Dec 10) | 14:20 middle S3C-DgNlYH (last Dec 11) | 18:20 bottom C05 UNWIND (packet) |
+TikTok/YouTube: J5 arm on TT (MSL T13, GBL T09 or T10); the rest lane E re-cuts of Dec 13 footage (M10 sweaters/pajamas, A03 lungs,
+brow-character part 3); no keyword, #ad, product or AI host (6.4). One-shot IG items from Dec 13 (MSL_F04, GBL_X09, MSL_X18, GBL_X11)
+are judged at 24 h before more one-shots are made, per the evening review.
+
+### 6. Carried for the evening review
+(1) P-019 evidence: the Flow lane B renders place the hook lower than beats_render. (2) Prompt-library update for the 28 first-try
+usable Dec 13 stills was attempted: the read-only Higgsfield history lists image URLs but not prompt text, so nothing was copied;
+the 19:41 run should paste prompts into the library at generation time. (3) Open: P-001 to P-019. Credits: 0 used by this shift.

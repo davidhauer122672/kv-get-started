@@ -32,3 +32,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (morning plan 07:4x ET): Dec 12 grid confirmed 27/27 on the canonical slot table (15/9/3, 3 per channel, >= 2 h apart); long form not made (P-013). Candidate lesson: none.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Dec 13 grid 27/27 on the canonical slot table; J3 cap held (1 plain A01 on MSL IG/FB/YT, GBL FB), G5 set on the other GBL channels; J5 one per page. Candidate lesson: none new.
+- 2026-12-13 (improvement shift 03 ET): Dec 14 slot map draft for IG/FB/CEC from Dec 11-13 format use, leaning to duels and food lists on IG per the Dec 12 evening Better note. Result: 15 IG/FB slots mapped, 3 bottoms packeted. Candidate lesson: none.

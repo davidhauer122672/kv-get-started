@@ -4544,7 +4544,7 @@
   "test_arm": "copy",
   "remake_of": "MSL_V02",
   "cover_offset_ms": 1000,
-  "caption": "Ankles puffy by dinnertime? 🦵\nFoods worth keeping in the kitchen: bananas and potatoes for potassium, spinach, avocado and beans, and water-rich cucumber and watermelon. Going lighter on salty snacks helps too.\nSudden, painful or one-sided swelling? Call your doctor.\nWhich of these is already on your shopping list? 👇\nFollow for simple food ideas after 50\nAI-generated video.\n#over50health #nutritiontips #potassium #healthyeating\nGeneral education, not medical advice.",
+  "caption": "Ankles puffy by dinnertime? 🦵\nFoods worth keeping in the kitchen: bananas and potatoes for potassium, spinach, avocado and beans, and water-rich cucumber and watermelon. Salty snacks? Keep those for once in a while.\nSudden, painful or one-sided swelling? Call your doctor.\nWhich of these is already on your shopping list? 👇\nFollow for simple food ideas after 50\nAI-generated video.\n#over50health #nutritiontips #potassium #healthyeating\nGeneral education, not medical advice.",
   "is_ai_generated": true,
   "ai_host": false,
   "ad": false,
@@ -4560,7 +4560,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R19_d13_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R19_d13_up.mp4",
   "history": [
-   "2026-12-12 production 19:41 (Dec 13 grid): re-cut of our own clips (Higgsfield history, no burned text), beats_render, 0 credits; 23 s (D-032); hook on screen from frame 1, pain point first + comment reason (D-020/D-023); \"Read caption\" cue; one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+   "2026-12-12 production 19:41 (Dec 13 grid): re-cut of our own clips (Higgsfield history, no burned text), beats_render, 0 credits; 23 s (D-032); hook on screen from frame 1, pain point first + comment reason (D-020/D-023); \"Read caption\" cue; one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)",
+   "2026-12-13 improvement shift 03 ET (ck-cre-caption-writer + ck-qac-health): 'Going lighter on salty snacks helps too.' -> 'Salty snacks? Keep those for once in a while.' (drops the implied swelling outcome, Compendium 6.1); qa_check PASS"
   ],
   "brain": "approved 2026-12-13"
  },

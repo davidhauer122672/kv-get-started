@@ -28,3 +28,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-12 (production 19:41, Dec 13 items): Frame check 0.1 / 12 / 21.5 s on all 24 videos; qa_check 27/27 Dec 13 PASS. Candidate lesson: none.
 - NOTE (2026-12-12 evening review): the hook-height observation (block at ~21-35% of frame height, beats_render hook_y 400, vs D-023 'dead center') went to David as P-019; no change until he decides. Not counted as an incident.
+- 2026-12-13 (improvement shift 03 ET): frame 0.1 / 21.6 s + spec sweep of all 26 Dec 13 videos and the 5 GBL_K06 slides. Result: 26/26 at 1080x1920, 23.01-23.03 s, audio, hook and AI label at 0.1 s; Read-caption cue 12/12 middle+bottom; keyword on screen only on the 2 IG bottoms; 0 fixes. Candidate lesson: none (Flow lane B hook height added to P-019 evidence).
