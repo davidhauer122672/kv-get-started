@@ -82,3 +82,38 @@ followers; Content Monetization: invite-only, "Notify me" registered Dec 13).
   Stars (500 followers x 30 days -> ~Jan 12 if >500 holds), Subscriptions (5,000). GBL Page (Business Suite): no
   monetization violations; Stars/Subscriptions need 500/5,000 Page followers.
 - Standing (David Dec 13): every report ends with next steps to grow Coastalkey Digital Studio revenue and automation.
+- Dec 13 11:20 ET: pinned post published Public (default audience unchanged) and PINNED to the top of David's profile.
+
+## v3: Expert pillars (David Dec 13 11:07 ET: "use my real estate + commercial construction background as leverage")
+Why: friends already know David builds and sells property, so expert lessons from real jobs are original content no AI page
+can copy, they earn trust (and follows) faster than studio talk, and they open bigger money paths than $9 guides.
+Credentials to cite (from David's resume, real only): Florida Real Estate Sales Associate; Florida Community Association
+Manager (CAM); EPA stormwater inspector; OSHA 30; tradesman since 1985; PM at Proctor Construction 2019-22; superintendent on
+Wawa ground-ups 2016-19; projects ~$1.2M-2.5M (Jackie Robinson Training Complex, Quail Valley River Club, The Moorings,
+Hawks Nest, Crossover training facility); since 2022 RT Commercial Real Estate / Coastal Key Property Management: beach-condo
+gut renos ($55-75k), single-family renos ($25-35k), a restaurant remodel, an oceanfront STR bought-renovated-run-sold, a
+soft-wash business built and sold.
+
+Pillars:
+1. "Build Smart" (construction): permits and inspections, owner/architect/contractor meetings, subs coordination, how a
+   reno budget really breaks down (his real ranges), change orders, punch lists, safety, lessons from $1M+ jobs.
+2. "Florida Property Playbook" (real estate, education only): renovate-before-you-sell, condo/HOA (CAM) basics, the STR
+   buy-renovate-run-sell story, what inspectors flag, hurricane-season prep, picking a contractor.
+3. "Building Coastalkey" (the AI studio, as before).
+
+Weekly rotation (4 frames/day stays): Mon Build Smart · Tue Property Playbook · Wed Coastalkey win · Thu Build Smart ·
+Fri Property Playbook · Sat "ask me anything" (reply with your project question) · Sun week recap + one soft offer.
+Every lesson = one real tip in 10-15 s, avatar in the matching set: jobsite still (hard hat + vest, Flow "Man talking on
+construct..." Dec 13) for Build Smart; renovated beach-condo still (Flow, Dec 13) for Property Playbook; home office for
+Coastalkey. Voice: David's ElevenLabs clone. AI label on. Public.
+
+Money ladder (soft, one line max per day, per David's rule):
+free Story tips -> free Facebook Group "Florida Build & Property Smarts" (David creates/approves; learning community) ->
+low-ticket guides on Beacons (e.g. "Renovation Budget Checklist", "Permit-to-CO Roadmap"; David approves each) ->
+paid consults / owner's-rep help (David sets price) -> real estate referrals (David's licence) -> brand deals with
+tools/materials makers via the branded content tag -> Content Monetization payouts once invited.
+
+Compliance (hard rules): any frame that talks about buying/selling/listing property names David's brokerage (name to be
+confirmed by David; placeholder until then = no listing talk); no guaranteed returns, prices or "you'll make $X"; general
+education only, not legal, tax or investment advice ("talk to your attorney/CPA" when it comes up); no client names or
+addresses without permission; construction tips stay general (follow local code and a licensed contractor where required).
