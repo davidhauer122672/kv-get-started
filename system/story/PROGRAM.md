@@ -1,0 +1,27 @@
+# "Building Coastalkey in Public" - David's personal Facebook Stories program (approved Dec 13 2026, 9:30 AM)
+
+David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
+David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.
+
+## Defaults taken (David can change in one word)
+- Promote "Coastalkey Studio" as the business; the three faceless pages are NOT named or tagged (keeps them faceless).
+- CTA: "DM me STUDIO" -> a chat with David (no automation on his personal inbox).
+
+## Daily drops (America/New_York), 4-6 frames a day, every day
+- 07:30 The Build: behind the scenes (Flow render, Brain plan, new cast, the dashboard) - 1-2 frames.
+- 12:30 Win of the Day: one REAL number from last night's evening review (views, follows, DMs) - 1-2 frames.
+- 20:30 Lesson + Ask: one lesson + poll / question sticker; "DM me STUDIO" - 1-2 frames.
+Weekly themes: Mon numbers · Tue how it's made · Wed course lesson · Thu before/after edit · Fri best post · Sat AMA ·
+Sun next week's goal. Content source: evening review, knowledge.md, new SRCs; 60-frame evergreen bank for slow days.
+
+## Talking-head avatar ("AI David")
+- Built from David's own profile photos (headshot Dec 13) -> Nano Banana 3 start stills in Flow project
+  "Dec 13 - 09:37" (story project) -> 8 s talking clips (Veo 3.1 Lite, 10 credits) for one Story frame each.
+- Every avatar clip carries "AI avatar of David" on screen (Meta AI label rules + honesty with friends).
+- Voice: AI voice until David records a 60-90 s voice sample (then the voice is matched to his).
+- Budget: at most 3 avatar clips a day (30 Flow credits) out of lane B's daily 80; everything else 0 credits.
+
+## Rules
+Real numbers only (no income claims David hasn't earned), #ad on any affiliate frame, no health claims, no engagement
+bait ("share to win"), no mass tagging, Meta's own scheduler only (Meta Business Suite), no third-party automation.
+Results reviewed every Sunday in the evening review (story views, replies, STUDIO DMs).
