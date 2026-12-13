@@ -3949,7 +3949,8 @@
   "date": "2026-12-13",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1ed48274fb13340965acf2",
+   "first_comment": "ok:fb"
   },
   "credits": 0,
   "lane": "A",
@@ -4521,7 +4522,8 @@
   "date": "2026-12-13",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18154850821539703 (windsor)",
+   "first_comment": "ok:ig"
   },
   "credits": 0,
   "lane": "E",
