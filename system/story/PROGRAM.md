@@ -117,3 +117,23 @@ Compliance (hard rules): any frame that talks about buying/selling/listing prope
 confirmed by David; placeholder until then = no listing talk); no guaranteed returns, prices or "you'll make $X"; general
 education only, not legal, tax or investment advice ("talk to your attorney/CPA" when it comes up); no client names or
 addresses without permission; construction tips stay general (follow local code and a licensed contractor where required).
+
+## Standing rule: "Open to work together" (David Dec 13 11:17 ET; stays ON until David says he has landed the opportunity)
+Goal: quietly show employers, collaborators, investors and property-management firms that David is available for real
+work (construction PM / superintendent, owner's rep, renovation and STR projects, property and condo-association
+management, AI content studio builds).
+How it shows up:
+- At most one short opportunity line per day, on the frame where it fits the media (a jobsite lesson -> construction work;
+  a condo/STR story -> property management or investor projects; a Coastalkey win -> studio builds). Never on a frame
+  where it doesn't fit; never on top of a hard sell.
+- Rotate the wording so it never repeats word for word, e.g.: "If you've got a project like this, comment 'let's work
+  together'." · "Investors and PM companies: always happy to talk about how we can work together." · "Building
+  something in Florida? Reach out and let's see how we can work together." · "Open to the right project; my DMs are open."
+- Always backed by supporting commentary that is real: the lesson or result in the frame, his licences, years in the
+  trades, project sizes from PROGRAM.md v3. No inflated titles, no invented clients, results or availability claims.
+- Comment and DM handling: anyone who replies "let's work together" or similar gets a warm drafted reply ("Thanks! Send
+  me a quick note about the project and I'll reach out") sent to David for OK, and every such lead is listed at the top of
+  the daily report (name, what they said, link) so David can follow up himself.
+- Real estate brokerage work (buying/selling/listing for others) is only offered once David's brokerage name is in this
+  file, and then named on that frame.
+- Off switch: David says he has landed what he's looking for -> remove this section and the matching task step.
