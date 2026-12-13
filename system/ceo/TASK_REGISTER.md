@@ -21,3 +21,5 @@ PAUSED <date> <reason>, REVOKED <date>.
 | T-14 | Trend & economy memo | Friday memo: platform changes, algorithm shifts, new money avenues, recommended adaptations | all decisions | CLEARED 2026-12-13 (David) |
 | T-15 | Org management | Grade and retune agents/bots, propose new agents or retire weak ones | creating/removing programs | CLEARED 2026-12-13 (David) |
 | T-16 | Account housekeeping | Update bios, pinned posts, covers, links, playlists on the pages per approved plans | logins, new accounts | CLEARED 2026-12-13 (David) |
+| T-17 | Monetization enrollment | The day any tool unlocks on any active platform (YouTube, Instagram, Facebook pages + profile, TikTok, Threads, LinkedIn, future ones): apply/enroll, accept its standard creator terms, set the payout to Coastal Key Property Management LLC; David types bank, tax and password fields | bank/tax entry, any fee | CLEARED 2026-12-13 (David) |
+| T-18 | Threads + LinkedIn operations | Daily posting and replies per system/channels/THREADS_LINKEDIN.md via Windsor | OAuth connect, LinkedIn page creation | CLEARED 2026-12-13 (David) |
