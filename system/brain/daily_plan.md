@@ -1498,3 +1498,11 @@ are judged at 24 h before more one-shots are made, per the evening review.
 (1) P-019 evidence: the Flow lane B renders place the hook lower than beats_render. (2) Prompt-library update for the 28 first-try
 usable Dec 13 stills was attempted: the read-only Higgsfield history lists image URLs but not prompt text, so nothing was copied;
 the 19:41 run should paste prompts into the library at generation time. (3) Open: P-001 to P-019. Credits: 0 used by this shift.
+
+## Standing briefs from D-049 (SRC-009, David Dec 13)
+- Close modeling (D-048) first on: GBL "Brow Habit Choices" part 3/4 (Dec 13-14 briefs above) and the MSL lung (A03) and legs (A05)
+  formats: format one-to-one, our own cast, renders, wording.
+- Every new format is paired with a trending sound from the platform's own library (ck-dcb-research-swipe); log it in the swipe file.
+- Valentine's gifting push on GBL (brow stamp) Jan 15 - Feb 14: gifting angle ("a little self-care gift"), real date only, BROWS keyword.
+- Rate card: ck-rev-partnerships drafts one when any page passes 10k followers; David signs.
+- Own product: MSL "30-Night Wind-Down Plan" ($9) built by the Brain; sold from Beacons once David opens Beacons + Stripe.
