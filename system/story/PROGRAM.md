@@ -19,7 +19,10 @@ Sun next week's goal. Content source: evening review, knowledge.md, new SRCs; 60
   "Dec 13 - 09:37" (story project) -> 8 s talking clips (Veo 3.1 Lite, 10 credits) for one Story frame each.
 - No on-screen "AI avatar" text (David, Dec 13 9:48); every avatar clip is posted with Meta's own AI label ("AI info") switched on, as Meta requires for realistic AI video.
 - Look: neat, short, combed professional haircut (David, Dec 13 9:46); start still "Editing man haircut" in the story Flow project.
-- Voice: AI voice until David records a 60-90 s voice sample (then the voice is matched to his).
+- Voice (David, Dec 13 9:52): EVERY Story clip uses David's own ElevenLabs clone "David Hauer". ElevenLabs Starter plan
+  (David subscribed Dec 13, $1 first month then $6/mo). Method: render the clip in Flow, then ElevenLabs Voice Changer v2
+  (voice "David Hauer") on the clip's audio, laid back onto the video (same timing, lips stay in sync). Check: speaker
+  match vs the clone's sample >= 0.55 (Story #1: 0.62).
 - Budget: at most 3 avatar clips a day (30 Flow credits) out of lane B's daily 80; everything else 0 credits.
 
 ## Rules
