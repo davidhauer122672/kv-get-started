@@ -1,0 +1,158 @@
+{
+ "id": "TEST_LF01_fixed",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.15,
+ "keyword": "RADIANT",
+ "ad": true,
+ "budget_credits": 260,
+ "pain_point": "skin looks tired and dull by the afternoon",
+ "solution": "kitchen rice cream routine, plus NAD+ as one inside habit",
+ "clips": [
+  {
+   "n": 1,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "I'm sixty-two, but my daughter here just turned thirty-four.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"I'm sixty-two, but my daughter here just turned thirty-four.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 2,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "Sixty-two? No way. Calm down. I make my own skincare at home.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Sixty-two? No way. Calm down. I make my own skincare at home.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 3,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "Okay, what's your secret? Cheap stuff from my kitchen. Let me show you.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Okay, what's your secret? Cheap stuff from my kitchen. Let me show you.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 4,
+   "role": "pain",
+   "duration_s": 8,
+   "line": "Skin looking tired and dull by the afternoon? Mine did too. Here's what fixed the look.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Skin looking tired and dull by the afternoon? Mine did too. Here's what fixed the look.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 5,
+   "role": "other",
+   "duration_s": 8,
+   "line": "Never ever forget your neck. And never ever skip what happens on the inside.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Never ever forget your neck. And never ever skip what happens on the inside.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 6,
+   "role": "other",
+   "duration_s": 8,
+   "line": "Put down the fancy jar. Today you're making your own cream at home.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Put down the fancy jar. Today you're making your own cream at home.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 7,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Cook half a cup of rice in two cups of water until it's really soft.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Cook half a cup of rice in two cups of water until it's really soft.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 8,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Then boil two tablespoons of flaxseed in a cup of water. See how it stretches?",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Then boil two tablespoons of flaxseed in a cup of water. See how it stretches?\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 9,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "That gel is the secret. Rice, two spoons of gel, honey and almond oil go in.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"That gel is the secret. Rice, two spoons of gel, honey and almond oil go in.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 10,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Blend until creamy, then strain it. Look at that texture. Thick, white, made by you.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Blend until creamy, then strain it. Look at that texture. Thick, white, made by you.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 11,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Smooth it on your face for twenty minutes. And your neck, always upward.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Smooth it on your face for twenty minutes. And your neck, always upward.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 12,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Rinse, and feel how soft your skin feels.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Rinse, and feel how soft your skin feels.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 13,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "That's the outside. Tired-looking skin also starts on the inside.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"That's the outside. Tired-looking skin also starts on the inside.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 14,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Your skin cells use something called NAD+ for energy and everyday repair, like every cell.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Your skin cells use something called NAD+ for energy and everyday repair, like every cell.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 15,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Levels tend to drop as we age, and research on NAD+ and skin is still early.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Levels tend to drop as we age, and research on NAD+ and skin is still early.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 16,
+   "role": "product",
+   "duration_s": 8,
+   "line": "That's why we feature an NAD+ supplement. Talk to your doctor before starting one.",
+   "on_screen": "#ad",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"That's why we feature an NAD+ supplement. Talk to your doctor before starting one.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 17,
+   "role": "cta",
+   "duration_s": 8,
+   "line": "Comment RADIANT and I'll send you my seven-day glow checklist.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Comment RADIANT and I'll send you my seven-day glow checklist.\" While she says it: she gestures on the key words."
+  },
+  {
+   "n": 18,
+   "role": "other",
+   "duration_s": 8,
+   "line": "Follow for more kitchen glow tips.",
+   "on_screen": "",
+   "prompt": "Dee, 62, short grey curls, black tee, bright white kitchen, 9:16. She says: \"Follow for more kitchen glow tips.\" While she says it: she gestures on the key words."
+  }
+ ]
+}

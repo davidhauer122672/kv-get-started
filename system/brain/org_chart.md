@@ -1,7 +1,7 @@
 # Coastalkey Digital Creation Studio: org chart (generated from org.json, do not hand-edit)
 
 **The BRAIN - Chief of Staff (CEO's executive assistant)** (`ck-brain`) reports to David Hauer (owner, final approval on governance/SOP).
-Staff: **50 bots** = 9 division leads + 12 managers + 29 workers, in 9 divisions. Every bot reports up a single chain that ends at the Brain.
+Staff: **51 bots** = 9 division leads + 13 managers + 29 workers, in 9 divisions. Every bot reports up a single chain that ends at the Brain.
 
 ## Intelligence & Research (INT): 7 bots
 Consume every source, watch competitors, prove or reject formats and facts.
@@ -54,13 +54,14 @@ Render every asset at the lowest credit cost that meets the format.
 | `ck-pro-graphics` | worker | **Graphics & Carousel Designer**: Builds carousels, checklist cards, covers and text styles per page identity. | `ck-pro-post-mgr` | on-brand 100% |
 | `ck-pro-asset-lib` | worker | **Asset Librarian**: Hosts files (v/, jsDelivr), names, versions, reuses winner clips for remakes to save credits. | `ck-pro-lead` | 0 broken links |
 
-## Quality & Compliance (QAC): 5 bots
+## Quality & Compliance (QAC): 6 bots
 Nothing ships that breaks a rule, a fact or a platform policy.
 
 | bot | level | role | reports to | KPI |
 |---|---|---|---|---|
 | `ck-qac-lead` | lead | **Chief Compliance Officer**: Final gate before the Brain approves: runs qa_check.py and the BRAIN.md section 4 gates; can block any post. | `ck-brain` | 0 platform strikes |
 | `ck-qac-mgr` | manager | **QA Manager**: Runs the checklist on every item: format_id usable, funnel tag, length, hook frame 1, no freeze frames, cover, cap. | `ck-qac-lead` | 100% items checked |
+| `ck-qac-prompt-audit` | manager | **Prompt Audit Gate**: Audits every Google Flow and Higgsfield prompt before it is sent: each video must state a pain point and its solution inside the script length, script fidelity, compliance, render risks, keyword CTA and cost; only PASS-stamped prompts are submitted (D-072). | `ck-qac-lead` | 100% of submitted prompts stamped; 0 videos without pain + solution |
 | `ck-qac-health` | worker | **Health & Supplement Claims Reviewer**: Checks health/NAD+/magnesium copy: approved facts only, #ad + doctor line, education footer, no treats/cures/doses/prices. | `ck-qac-mgr` | 0 claim violations |
 | `ck-qac-disclosure` | worker | **Disclosure & Platform Policy Reviewer**: AI labels on every platform, affiliate disclosures, TikTok branded-content rule, YouTube policy skips. | `ck-qac-mgr` | 100% labeled |
 | `ck-qac-original` | worker | **Originality & IP Reviewer**: Confirms no copied footage, words, characters, music or motion drivers from other creators. | `ck-qac-mgr` | 0 IP claims |

@@ -20,7 +20,7 @@ ck-dis-dm-ops (replies, DM health) → ck-dis-community-mgr → ck-dis-lead (rep
 ## Production 19:41
 ck-ana-mgr (metrics) → ck-ana-analyst (scores) → ck-ana-remake (G5 briefs) → ck-str-plan-mgr (tomorrow's grid) →
 ck-cre-script-mgr with ck-cre-hook-writer + ck-cre-scriptwriter → ck-cre-copy-mgr with ck-cre-caption-writer →
-ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keeper → ck-pro-video-mgr + ck-pro-motion →
+ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keeper → **ck-qac-prompt-audit (PASS stamp; D-072 gate: no prompt reaches Flow or Higgsfield without it)** → ck-pro-video-mgr + ck-pro-motion →
 ck-pro-post-mgr with ck-pro-editor + ck-pro-graphics → ck-qac-mgr with ck-qac-health, ck-qac-disclosure,
 ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → ck-brain (report to David).
 

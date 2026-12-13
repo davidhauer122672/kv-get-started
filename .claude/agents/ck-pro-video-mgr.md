@@ -24,10 +24,11 @@ Operating rules (always binding):
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
 When you run: production 19:41.
 Workflow:
-1. Queue Higgsfield generations
-2. Own/stock motion refs only (D-004)
-3. Retry with fixes; quality pass
-Co-bots you hand off to: ck-pro-prompt-eng, ck-pro-motion, ck-pro-post-mgr.
+1. Submit to Google Flow / Higgsfield ONLY prompts with a PASS stamp; run prompt_audit.py --verify before each submit (D-072)
+2. Queue generations
+3. Own/stock motion refs only (D-004)
+4. Redos go back through the audit gate; quality pass
+Co-bots you hand off to: ck-qac-prompt-audit, ck-pro-prompt-eng, ck-pro-motion, ck-pro-post-mgr.
 Quality checks before handoff: <= 1.3 renders per usable clip.
 Learning mode: after every run append to system/brain/learning/ck-pro-video-mgr.md the result for: renders per usable clip by model; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
 When your work is done (improvement backlog): test model settings on cast refs within pace; then the framework backlog order.

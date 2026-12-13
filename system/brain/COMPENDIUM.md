@@ -64,6 +64,9 @@ Spy proof (D-065): an ad in our niche running >= 30 days (or one creative in 2+ 
 structure or offer; TOP still needs the views/outlier bar above. Structure only, never words or footage (Part 6.5).
 
 ## Part 4. Craft standards (every post)
+- Pain point + solution (**D-072**, David Dec 13): every video names one everyday pain point (feeling words, no disease) and gives
+  its solution inside the total script length: pain stated by 3 s in short form (the hook) or in the first 25% of long form;
+  solution fully delivered before the CTA; the solution answers that exact pain; recipe/TOF videos included (no product).
 1. Length follows the sources (**D-051**, David Dec 13; D-032's fixed 23 s is aborted): a video that models a measured
    winner (`length_s` in formats_library, ViralHunter or course reference) runs that winner's length (+/- 1 s, D-048);
    with no measured reference, **7-10 s** (facelessaipages: 7 s clips + long caption; Digital Creator Bundle: ~10 s, text
@@ -194,6 +197,9 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
   No credit purchase or upgrade; each fallback generation is logged in the ledger with the note "D-036 fallback".
 - Cost reference (SRC-003): Genjutsu motion transfer is about 30 credits per 8 s clip at 480p, so most of the 27
   daily posts must come from cheaper paths. Long form (D-024, D-050): Flow lane F, Veo 3.1 Lite, about 20 clips x 10 credits + 30% redo (~260) per video, taken from lane B on long-form days.
+- Prompt Audit Gate (D-072): ck-pro-prompt-eng saves each prompt set as a packet (`system/prompt_audit/packets/`);
+  ck-qac-prompt-audit audits it; ck-pro-video-mgr sends only PASS-stamped text (`prompt_audit.py --verify`) to Flow or
+  Higgsfield. Redos and Flow Agent messages pass the gate too.
 - Cheapest proven path first: local renders and carousels, gpt_image_2_6 stills, grok_video_v15_lite 5 s clips,
   reuse of winner clips and cast reference images. Every day's spend goes in the `daily_plan.md` ledger.
 - Every item is hosted, then queued with `pipeline.py queue add`, with: id, page, channel, category, funnel, format,
@@ -204,7 +210,8 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
 ## Part 11. Approval gates and authority (D-007)
 A post is approved by the Brain only when ALL pass: (1) usable TOP format or own riser; (2) funnel tag matches the
 grid; (3) approved facts only; (4) labels and required lines; (5) craft standards; (6) cast rules; (7) originality;
-(8) one channel and the cap; (9) `qa_check.py` passes. Compliance can block any item.
+(8) one channel and the cap; (9) `qa_check.py` passes; (10) every Flow/Higgsfield prompt carried a PASS stamp from
+ck-qac-prompt-audit (`system/prompt_audit.py`, D-072) before it was sent. Compliance can block any item.
 Brain authority: approve passing posts, plan the grid, pick usable formats, assign bots, spend inside budget, write
 captions/comments/replies inside the rules, make G5 remakes. Everything else is David's (Part 0.3).
 
@@ -329,3 +336,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.27 | 2026-12-13 | D-070: payouts under Coastal Key Property Management LLC; enroll every monetization tool as it unlocks; Threads + LinkedIn channels | David, Dec 13 1:42 PM |
 | 1.28 | 2026-12-13 | D-071 CRE Leads division (system/cre/): lead funnel, intake, routing, referral administration; legal structure through R.T Commercial | David, Dec 13 2:01 PM |
 | 1.29 | 2026-12-13 | Weekly ViralHunter refresh: 18 new library entries (B27-B31, M16-M18, C06-C08, A06, T15-T20), new recipes BEAUTY R2 (self-stamp montage) and HEALTH R5 (breathing box) in format_recipes.md, 46 entries marked stale, D-026 marks on 71 non-ViralHunter entries (40 confirmed, 31 cold); no rule changed | Sunday format refresh task (Part 3.5, D-026) |
+| 1.30 | 2026-12-13 | D-072 Prompt Audit Gate: agent ck-qac-prompt-audit + prompt_audit.py between prompt writing and Flow/Higgsfield submission; every video must state a pain point and its solution inside the script length (Part 4, Part 10, Part 11 gate 10); staff 51 | David, Dec 13 6:04 PM |

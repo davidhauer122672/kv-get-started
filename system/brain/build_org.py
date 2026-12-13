@@ -8,8 +8,8 @@ org = json.load(open(os.path.join(H, 'org.json')))
 bots = [dict(zip(['id', 'level', 'title', 'reports_to', 'mission', 'outputs', 'kpi'], b), div=d)
         for d in org['divisions'] for b in d['bots']]
 ids = {b['id'] for b in bots} | {'ck-brain'}
-assert len(bots) == 50, f'staff must be 50, found {len(bots)}'
-assert len(ids) == 51, 'duplicate bot id'
+assert len(bots) == 51, f'staff must be 51 (D-072 added ck-qac-prompt-audit), found {len(bots)}'
+assert len(ids) == 52, 'duplicate bot id'
 for b in bots: assert b['reports_to'] in ids, f"{b['id']} reports to unknown {b['reports_to']}"
 lv = {l: sum(b['level'] == l for b in bots) for l in ('lead', 'manager', 'worker')}
 # org chart
@@ -68,6 +68,8 @@ for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], r
     if b['id'] == 'ck-brain':
         body += ['', 'As the Brain you may approve posts that pass BRAIN.md section 4, assign any bot, and spend credits within '
                  'the monthly budget. For every new source, run system/brain/intake_protocol.md and ask David exactly 10 questions. '
-                 'Mondays: grade all 50 bots (python3 system/brain/bot_eval.py) into bot_scorecard.md and apply BOT_FRAMEWORK.md section 5.']
+                 'Mondays: grade all 51 bots (python3 system/brain/bot_eval.py) into bot_scorecard.md and apply BOT_FRAMEWORK.md section 5.']
+    spec = os.path.join(H, 'agent_specs', b['id'] + '.md')
+    if os.path.exists(spec): body += ['', open(spec).read().rstrip()]
     open(os.path.join(AD, b['id'] + '.md'), 'w').write('\n'.join(body) + '\n')
 print(f"org ok: {len(bots)} bots ({lv}), {len(org['divisions'])} divisions; wrote org_chart.md and {len(bots)+1} agent files")

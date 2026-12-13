@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""prompt_audit.py - the Prompt Audit Gate (D-072) between written prompts and Google Flow / Higgsfield.
+
+Usage
+  python3 system/prompt_audit.py PACKET.json            audit; writes system/prompt_audit/stamps/<id>.json; exit 0 PASS, 1 FIX, 2 BLOCK
+  python3 system/prompt_audit.py --verify ID "PROMPT"   exit 0 only if PROMPT is a stamped PASS prompt of ID (run before every submit)
+
+PACKET format (written by ck-pro-prompt-eng into system/prompt_audit/packets/<ID>.json):
+{ "id": "GBL_LF02", "page": "GBL", "platform": "flow"|"higgsfield", "model": "veo-3.1-lite", "speed": 1.15,
+  "keyword": "RADIANT", "ad": true, "budget_credits": 260,
+  "pain_point": "skin looks dull and tired by the afternoon",
+  "solution": "a 3-step kitchen rice mask routine, plus NAD+ as one habit",
+  "clips": [ {"n": 1, "role": "pain|solution|hook|bridge|fact|product|cta|other", "duration_s": 8,
+              "line": "spoken words or empty", "on_screen": "edit text or empty", "prompt": "full prompt text"} ],
+  "stills": [ {"n": 1, "prompt": "start-frame prompt"} ] }
+"""
+import json, os, re, sys, hashlib, datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STAMPS = os.path.join(HERE, 'prompt_audit', 'stamps')
+LIVE_KEYWORDS = {'BROWS', 'RADIANT', 'HAIRLINE', 'NAILPEN', 'ENERGY', 'WINDDOWN', 'UNWIND'}
+COST = {'veo-3.1-lite': 10, 'omni-1.2-flash': 24, 'nano-banana-3': 0, 'grok_video_v15_lite': 5, 'genjutsu': 30,
+        'wan-2.5-speak': 9, 'gpt_image_2_6': 0.75}
+WPS, MAX_WORDS = 2.6, 18
+BLOCK_TERMS = [  # (regex, reason) - Compendium Part 6 / 14
+    (r'\b(cures?|cured|treats?|treatment|heals?|healing|reverses?|reversing|prevents?)\b', 'treat/cure/heal/reverse/prevent claim'),
+    (r'\b(botox|fillers?|facelift|korean lift|injectables?|needles?)\b', 'cosmetic-procedure comparison'),
+    (r'\$\s?\d|\b\d+\s?(dollars|bucks)\b', 'price'),
+    (r'\b\d+\s?(mg|mcg|iu)\b|\b(capsules?|pills?|dose|dosage)\b', 'dose'),
+    (r'\bI (take|use|swear by)\b|\bmy (supplement|pills?|capsules?)\b|\bthe only one I use\b', 'AI cast first-person product use'),
+    (r'\bclinically proven\b|\bdoctor recommended\b|\bdermatologist\b|\bspecialist\b', 'credential / proof claim'),
+    (r'\b(target|walmart|costco|trader joe\'?s|dollar tree|amazon|sephora|ulta|thinbi)\b', 'store or brand name'),
+    (r'\b(diabetes|cancer|arthritis|alzheimer|dementia|insomnia|depression|eczema|psoriasis|rosacea)\b', 'disease name'),
+    (r'\bin the style of\b|\blooks? like (a )?(famous|celebrity)\b|\bcelebrity\b', 'real person likeness'),
+    (r'\bcomment glow\b', 'keyword GLOW is retired (use RADIANT)'),
+]
+RISK_TERMS = [  # render risks -> FIX
+    (r'\b(label|logo|written|text that reads|caption reads|sign reads|words? on)\b', 'asks the model to render text; add text in the edit (v14 defect)'),
+    (r'\b(dissolves?|morphs?|transforms? into|fades? into)\b', 'dissolve/morph inside one take (v11 ghosting defect)'),
+]
+SUPP = re.compile(r'\b(nad\+?|magnesium|supplement)\b', re.I)
+DOCTOR = re.compile(r'talk to your doctor', re.I)
+
+def words(s): return len(re.findall(r"[A-Za-z0-9+']+", s or ''))
+def sha(s): return hashlib.sha256((s or '').strip().encode()).hexdigest()
+
+def audit(p):
+    block, fix, info = [], [], []
+    clips, speed = p.get('clips', []), float(p.get('speed') or 1.0)
+    if not clips: block.append('no clips in packet')
+    pain, sol = (p.get('pain_point') or '').strip(), (p.get('solution') or '').strip()
+    if not pain: block.append('pain_point missing: every video must name one pain point')
+    if not sol: block.append('solution missing: every video must give the solution to the pain point')
+    # timeline after edit speed
+    t, marks = 0.0, []
+    for c in clips:
+        d = float(c.get('duration_s') or 8) / speed
+        marks.append((t, t + d, c)); t += d
+    runtime = t
+    pains = [m for m in marks if m[2].get('role') == 'pain']
+    sols = [m for m in marks if m[2].get('role') == 'solution']
+    ctas = [m for m in marks if m[2].get('role') == 'cta']
+    if not pains: block.append('no clip tagged role "pain": the pain point is never stated')
+    if not sols: block.append('no clip tagged role "solution": the pain point is never solved')
+    if pains:
+        limit = 3.0 if runtime <= 24 else runtime * 0.25
+        if pains[0][0] > limit:
+            block.append(f'pain first stated at {pains[0][0]:.1f}s; must start by {limit:.1f}s ({"hook, 3 s" if runtime <= 24 else "first 25%"})')
+    if pains and sols:
+        if sols[0][0] < pains[0][0]: fix.append('solution starts before the pain is named; reorder so the pain comes first')
+        sol_end = sols[-1][1]
+        if ctas and sol_end > ctas[0][0] + 0.01: block.append('solution is not finished before the CTA starts')
+        if sol_end > runtime + 0.01: block.append('solution runs past the end of the video')
+        info.append(f'pain at {pains[0][0]:.1f}s; solution {sols[0][0]:.1f}-{sol_end:.1f}s of {runtime:.1f}s')
+    # per clip: script fidelity, speech fit, terms
+    all_text = ' '.join([pain, sol] + [f"{c.get('line','')} {c.get('on_screen','')}" for c in clips])
+    for st, en, c in marks:
+        n, line, prompt = c.get('n'), (c.get('line') or '').strip(), (c.get('prompt') or '').strip()
+        if not prompt: block.append(f'clip {n}: empty prompt'); continue
+        if line:
+            w, dur = words(line), float(c.get('duration_s') or 8)
+            if w > MAX_WORDS: fix.append(f'clip {n}: {w} spoken words (max {MAX_WORDS} per take); split the line')
+            if w / WPS > dur - 0.5: fix.append(f'clip {n}: speech needs ~{w / WPS:.1f}s but clip is {dur:.0f}s; shorten')
+            if re.sub(r'\W+', ' ', line).lower().strip() not in re.sub(r'\W+', ' ', prompt).lower():
+                fix.append(f'clip {n}: prompt does not hold the scripted line word for word (put it in quotes: She says: "...")')
+        for rx, why in BLOCK_TERMS:
+            for field, txt in (('line', line), ('on_screen', c.get('on_screen', '')), ('prompt', prompt)):
+                if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')
+        for rx, why in RISK_TERMS:
+            if re.search(rx, prompt, re.I): fix.append(f'clip {n}: {why}')
+        if SUPP.search(line + ' ' + (c.get('on_screen') or '')) and '#ad' not in (c.get('on_screen') or '').lower() and c.get('role') == 'product':
+            fix.append(f'clip {n}: supplement line without #ad on screen')
+    for s in p.get('stills', []):
+        for rx, why in BLOCK_TERMS + RISK_TERMS:
+            if re.search(rx, s.get('prompt', ''), re.I): fix.append(f'still {s.get("n")}: {why}')
+    if SUPP.search(all_text) and not DOCTOR.search(all_text): block.append('supplement mentioned but no "Talk to your doctor" line')
+    # keyword CTA
+    kw = (p.get('keyword') or '').upper()
+    speaking = [c for c in clips if (c.get('line') or '').strip()]
+    if kw:
+        if kw not in LIVE_KEYWORDS: block.append(f'keyword {kw} is not live')
+        else:
+            cta_lines = [c for c in clips if c.get('role') == 'cta' and (c.get('line') or '').strip()] or speaking[-1:]
+            if not cta_lines or not any(f'comment {kw.lower()}' in c['line'].lower() for c in cta_lines):
+                fix.append(f'the CTA clip must say "Comment {kw}"')
+    # cost
+    model = (p.get('model') or '').lower()
+    est = len(clips) * COST.get(model, 10) * 1.3
+    info.append(f'est {est:.0f} credits ({len(clips)} x {COST.get(model, 10)} + 30% redo)')
+    if p.get('budget_credits') and est > float(p['budget_credits']): fix.append(f'estimated {est:.0f} credits over budget {p["budget_credits"]}')
+    verdict = 'BLOCK' if block else ('FIX' if fix else 'PASS')
+    return verdict, block, fix, info, runtime
+
+def main():
+    if len(sys.argv) >= 4 and sys.argv[1] == '--verify':
+        f = os.path.join(STAMPS, sys.argv[2] + '.json')
+        if not os.path.exists(f): print('NO STAMP: audit first'); sys.exit(2)
+        st = json.load(open(f))
+        ok = st['verdict'] == 'PASS' and sha(sys.argv[3]) in st['prompt_sha256']
+        print('VERIFIED: send' if ok else 'NOT VERIFIED: prompt differs from the audited text or stamp is not PASS; do not send')
+        sys.exit(0 if ok else 1)
+    p = json.load(open(sys.argv[1]))
+    verdict, block, fix, info, runtime = audit(p)
+    os.makedirs(STAMPS, exist_ok=True)
+    stamp = dict(id=p.get('id'), verdict=verdict, audited_at=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
+                 runtime_s=round(runtime, 2), pain_point=p.get('pain_point'), solution=p.get('solution'),
+                 block=block, fix=fix, info=info,
+                 prompt_sha256=[sha(c.get('prompt')) for c in p.get('clips', [])] + [sha(s.get('prompt')) for s in p.get('stills', [])])
+    json.dump(stamp, open(os.path.join(STAMPS, f"{p.get('id')}.json"), 'w'), indent=1)
+    print(f"{p.get('id')}: {verdict} · {'; '.join(info)}")
+    for i, b in enumerate(block, 1): print(f'  BLOCK {i}. {b}')
+    for i, x in enumerate(fix, 1): print(f'  FIX {i}. {x}')
+    sys.exit({'PASS': 0, 'FIX': 1, 'BLOCK': 2}[verdict])
+
+if __name__ == '__main__':
+    main()
