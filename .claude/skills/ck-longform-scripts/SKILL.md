@@ -5,6 +5,8 @@ description: Coastalkey long-form (1-2:40 min) script architectures and clip-by-
 # Long-form script architectures (SRC-003, gated by D-024)
 Status: **approved (D-024, Dec 8)**: 1 long-form post per page per week, Instagram or Facebook only.
 
+> SRC-010 (D-073): the six current NAD+ long-form architectures live in skill `ck-longform-nad-formats`; every packet passes the D-072 Prompt Audit Gate.
+
 ## Why the source pushes long form
 The course claims long form (1-2:40 min, short caption) gets fewer views but higher buying intent than 7-10 s clips,
 and costs more credits and time. Our test plan (D-024 proposal): 1 long-form post per page per week on Instagram and

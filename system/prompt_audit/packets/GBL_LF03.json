@@ -1,0 +1,117 @@
+{
+ "id": "GBL_LF03",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.15,
+ "keyword": "RADIANT",
+ "ad": true,
+ "budget_credits": 170,
+ "format": "LF-B fancy vs simple podcast (SRC-010 V5)",
+ "pain_point": "skin looks flat and tired at 54 no matter what she buys",
+ "solution": "four fancy-vs-simple swaps that keep the simple product, plus NAD+ as one inside habit",
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 8,
+   "line": "I'm fifty-four, and my skin started looking flat and tired, no matter what I bought.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"I'm fifty-four, and my skin started looking flat and tired, no matter what I bought.\" While she says it: leans into the mic on 'tired'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 2,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "So let's do fancy jar versus simple jar. Which one actually earns its spot?",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"So let's do fancy jar versus simple jar. Which one actually earns its spot?\" While she says it: points left then right on 'fancy' and 'simple'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Fancy night cream versus a plain thick moisturizer. On damp skin, the simple one does the job.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Fancy night cream versus a plain thick moisturizer. On damp skin, the simple one does the job.\" While she says it: holds up a plain white tub on 'simple'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Fancy serum versus a basic hydrating gel. Hydration is hydration. Keep the simple one.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Fancy serum versus a basic hydrating gel. Hydration is hydration. Keep the simple one.\" While she says it: nods on 'Keep'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 5,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Fancy eye cream versus your regular moisturizer, patted gently with your ring finger.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Fancy eye cream versus your regular moisturizer, patted gently with your ring finger.\" While she says it: pats under her eye on 'gently'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 6,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Fancy sunscreen versus any broad spectrum you'll actually wear every day. Wear it daily.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Fancy sunscreen versus any broad spectrum you'll actually wear every day. Wear it daily.\" While she says it: taps the table on 'daily'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 7,
+   "role": "bridge",
+   "duration_s": 8,
+   "line": "Here's what nobody told me. The outside only does so much after fifty.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Here's what nobody told me. The outside only does so much after fifty.\" While she says it: pauses, looks into camera on 'nobody'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 8,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Every cell runs on NAD+ for energy and everyday repair, your skin included.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Every cell runs on NAD+ for energy and everyday repair, your skin included.\" While she says it: opens her hands on 'every cell'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 9,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Levels tend to drop as we age, and research on NAD+ and skin is still early.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Levels tend to drop as we age, and research on NAD+ and skin is still early.\" While she says it: small shrug on 'still early'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 10,
+   "role": "product",
+   "duration_s": 8,
+   "line": "That's why we feature an NAD+ supplement. Talk to your doctor before starting one.",
+   "on_screen": "#ad",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"That's why we feature an NAD+ supplement. Talk to your doctor before starting one.\" While she says it: holds a plain unlabeled white bottle low. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 11,
+   "role": "cta",
+   "duration_s": 8,
+   "line": "Comment RADIANT and I'll send you my seven-day glow checklist.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Comment RADIANT and I'll send you my seven-day glow checklist.\" While she says it: smiles, bottle lowered. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 12,
+   "role": "other",
+   "duration_s": 8,
+   "line": "Make sure you're following me, so my message can reach you.",
+   "on_screen": "",
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Make sure you're following me, so my message can reach you.\" While she says it: small wave. No text, no logos, no labels anywhere in frame."
+  }
+ ],
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Marisol, a 54-year-old woman with dark wavy hair and one grey streak, gold hoops, blush-tone knit, seated at a small round table with a black podcast microphone, soft-lit beauty store shelves blurred behind, 9:16 vertical, photoreal. No text, no logos, no labels anywhere."
+  }
+ ]
+}

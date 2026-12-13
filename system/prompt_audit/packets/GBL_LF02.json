@@ -1,0 +1,125 @@
+{
+ "id": "GBL_LF02",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.15,
+ "keyword": "RADIANT",
+ "ad": true,
+ "budget_credits": 180,
+ "format": "LF-F drugstore walk-and-talk (SRC-010 V3/V4)",
+ "pain_point": "skin looks tired and dull by noon at 62",
+ "solution": "four simple drugstore swaps (damp-skin moisturizer, daily SPF, gentle night cleanse, no scrubbing) plus NAD+ as one inside habit",
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 8,
+   "line": "I'm sixty-two, and my skin looked tired and dull by noon. Every single day.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"I'm sixty-two, and my skin looked tired and dull by noon. Every single day.\" While she says it: looks at camera, touches her cheek on 'tired'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 2,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "I tried the fancy creams. Then I found simple swaps that actually helped it look rested.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"I tried the fancy creams. Then I found simple swaps that actually helped it look rested.\" While she says it: lifts a plain white jar on 'simple swaps'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap one: a plain, thick moisturizer on damp skin, morning and night.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Swap one: a plain, thick moisturizer on damp skin, morning and night.\" While she says it: takes a plain white tub off the shelf, opens it on 'damp skin'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Damp skin holds onto moisture longer, so you look less dry by lunch.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Damp skin holds onto moisture longer, so you look less dry by lunch.\" While she says it: pats cream onto her cheek on 'longer'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 5,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap two: sunscreen every morning, even in winter, even indoors by a window.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Swap two: sunscreen every morning, even in winter, even indoors by a window.\" While she says it: holds a plain white tube up on 'every morning'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 6,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap three: a gentle cleanser at night. Never sleep in your makeup.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Swap three: a gentle cleanser at night. Never sleep in your makeup.\" While she says it: picks a plain pump bottle on 'gentle'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 7,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap four: a soft washcloth instead of scrubbing. Your face is not a pan.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Swap four: a soft washcloth instead of scrubbing. Your face is not a pan.\" While she says it: laughs on 'pan', mimes gentle patting. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 8,
+   "role": "bridge",
+   "duration_s": 8,
+   "line": "But I saved the most important one for last, and it works from the inside.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"But I saved the most important one for last, and it works from the inside.\" While she says it: walks to the vitamin shelf on 'inside'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 9,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Your skin cells use something called NAD+ for energy and everyday repair, like every cell.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Your skin cells use something called NAD+ for energy and everyday repair, like every cell.\" While she says it: taps her cheek on 'energy'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 10,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Levels tend to drop as we age, and research on NAD+ and skin is still early.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Levels tend to drop as we age, and research on NAD+ and skin is still early.\" While she says it: small shrug on 'still early'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 11,
+   "role": "product",
+   "duration_s": 8,
+   "line": "That's why we feature an NAD+ supplement. Talk to your doctor before starting one.",
+   "on_screen": "#ad",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"That's why we feature an NAD+ supplement. Talk to your doctor before starting one.\" While she says it: holds a plain unlabeled white bottle low at chest height. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 12,
+   "role": "cta",
+   "duration_s": 8,
+   "line": "Comment RADIANT and I'll send you my seven-day glow checklist.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Comment RADIANT and I'll send you my seven-day glow checklist.\" While she says it: smiles warmly to camera, bottle lowered. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 13,
+   "role": "other",
+   "duration_s": 8,
+   "line": "Make sure you're following me, so my message can reach you.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, eye-level handheld, soft natural light. She says: \"Make sure you're following me, so my message can reach you.\" While she says it: waves on 'following'. No text, no logos, no labels anywhere in frame."
+  }
+ ],
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, denim jacket over a white tee, standing in a bright generic pharmacy skincare aisle, shelves of plain unbranded white jars and tubes, no readable signs, 9:16 vertical, photoreal, soft light. No text, no logos, no labels anywhere."
+  }
+ ]
+}
