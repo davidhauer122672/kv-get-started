@@ -15,6 +15,7 @@ AGENTS = [
  ('cg-gbl-fb', 'GRACE', 'GBL', 'Facebook Page', 'Glow & Brow Lab (Page id 1448097148395695)', 'Glow & Brow Lab'),
  ('cg-gbl-yt', 'PRISM', 'GBL', 'YouTube', '@glowandbrowlab (channel UCeiqvfMd9CC57sWjc-DbAzQ)', 'Glow & Brow Lab'),
  ('cg-cec-fb', 'EMBER', 'CEC', 'Facebook Page', 'Calm Evening Club (Page id 61597163047539)', 'Calm Evening Club'),
+ ('cg-david-fb', 'COMPASS', 'STORY', 'Facebook Profile & Stories', 'David Hauer personal profile facebook.com/david.hauer.311 (Professional Mode; program system/story/PROGRAM.md)', 'David Hauer (personal brand)'),
 ]
 LEVERS = {
  'Instagram': 'Reels hooks/covers, trending audio (licensed), carousels, Stories + Highlights, collabs (Collab post invites), '
@@ -23,6 +24,10 @@ LEVERS = {
            'posting times, pinned videos, bio link eligibility, TikTok Shop affiliate when eligible, comment-reply videos',
  'Facebook Page': 'Reels, photo/text posts for shares, Page bio/CTA button, cover, pinned post, Facebook groups (own group), '
                   'comment-to-message keywords, Content Monetization/Stars eligibility, cross-post from IG, Page invites',
+ 'Facebook Profile & Stories': 'daily Story frames (hooks from system/spy Story briefs), pinned post, bio/intro, Featured, Work section, '
+           'friend growth, comment replies (drafts), "let\'s work together" lead pipeline (construction PM, owner\'s rep, property '
+           'management, RT Commercial referrals), Stars/Subscriptions/Content Monetization eligibility, branded-content deals. '
+           'Data: PROGRAM.md log, leads in daily Story reports, Professional dashboard (read-only, only if Chrome is free)',
  'YouTube': 'Shorts hooks, titles/thumbnails, playlists, channel trailer, sections, weekly long form (lane F), community posts, '
             'description links + chapters, end screens, Shorts->long-form funnel, YPP thresholds',
 }
