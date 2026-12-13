@@ -62,3 +62,18 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   @mindandsleep.lab, YouTube @glowandbrowlab. Followers 769 at posting (722 at pro-mode switch).
 - Web composer limits (facebook.com/stories/create): video/photo + AI label only; no poll, mention or link stickers.
   Interaction = "reply SHOW ME" until stickers are added from the phone app. Banners must sit below y=330 (FB header).
+
+## David's standing rule (Dec 13 10:45 ET)
+"Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
+in a humble subtle fashion." Applied as: each frame/comment first gives something (a smile, a tip, a real win, an
+answer); the money path is one soft line at most (follow the pages, "reply SHOW ME", the free checklist via the pages'
+keywords, later the $9 guide) - never a hard sell, never a fake claim, never engagement bait.
+
+## Daily automation (scheduled task "David's Facebook Story: daily build + post", 6:23 PM ET, on David's Mac)
+Builds 4 frames (10-15 s, David's avatar + David's ElevenLabs voice "David Hauer" for every spoken line), posts them
+Public with the AI label on, refreshes the wins bank from Windsor, follows the 30-day arc, logs here.
+Comments on David's own posts/Stories: the run reads new comments and replies, then drafts friendly replies and sends
+them to David for a one-word OK (it does not post replies as David to friends unattended). Friend requests: the run
+confirms requests that have 1+ mutual friends; requests with 0 mutual friends are listed for David (scam screen).
+Monetization status checked weekly in Professional dashboard (Stars: 500 followers for 30 days; Subscriptions: 5,000
+followers; Content Monetization: invite-only, "Notify me" registered Dec 13).
