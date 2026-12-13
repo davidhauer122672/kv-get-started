@@ -1556,3 +1556,8 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
   Dec 16 under D-061.
 - Brand deals (branded content tag now on David's profile): ck-rev-partnerships drafts a GBL media kit and a 10-brand
   beauty pitch list; every pitch goes to David for approval before it is sent.
+
+## 2026-12-13 GBL_LF01 long form (D-024 weekly long form, GBL)
+- Posted Instagram reel 18122602100167084 (Windsor), 2:03, AI label on, #ad, RADIANT first comment 18120760189832679.
+- Spend: Google Flow (David's AI Pro account, not Higgsfield): ~200 Flow credits, 18 Veo 3.1 Lite clips + 2 defect redos (v11 ghosting, v14 stray text). Higgsfield: 0.
+- File: v/GBL_LF01_web.mp4 (media branch). Plan: glow/GBL_LF01_plan.md.
