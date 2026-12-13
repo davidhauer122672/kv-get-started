@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-11) When a hosted file is replaced under the same name, pin its video_url_alt to the fixing commit (jsdelivr @commit) in the same run; the @branch CDN can keep serving the old cut (GBL_R09, GBL_R11, MSL_R06, Dec 11).
+- (2026-12-12) Host every upload copy in one host call and queue the night's items in one queue commit after qa_check (Dec 12: 24 videos + 5 slides, 25 items, 1 push instead of 25), still through pipeline.py queue add.
 
 ## Improvement Policies
 (none)
@@ -20,3 +21,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-11 evening review): see Active lessons.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Hosted 24 upload copies + 5 carousel slides in one host call; queued 25 items in one queue commit after qa_check. Candidate lesson: one batched queue commit instead of 25 queue-add pushes (evidence: tonight 1 push vs 25).
+- PROMOTED (2026-12-12 evening review): see Active lessons.

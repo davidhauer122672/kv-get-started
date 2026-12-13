@@ -27,3 +27,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (improvement shift 00 ET): frame 0.1 s + spec sweep of all 27 Dec 12 renders. Result: 27/27 at 1080x1920, 23.0 s, audio, hook and AI label visible at 0.1 s; 0 fixes. Candidate lesson: none; observation for review: hook block at ~22-35% height vs D-023 'dead center'.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Frame check 0.1 / 12 / 21.5 s on all 24 videos; qa_check 27/27 Dec 13 PASS. Candidate lesson: none.
+- NOTE (2026-12-12 evening review): the hook-height observation (block at ~21-35% of frame height, beats_render hook_y 400, vs D-023 'dead center') went to David as P-019; no change until he decides. Not counted as an incident.

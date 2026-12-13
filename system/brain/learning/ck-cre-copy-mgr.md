@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-10) Before drafting a batch, pick each item's follow/subscribe line and hashtag set from a per-page bank and tick what was used in the last 7 days; 7 of 9 collisions at 00 ET and 8 of 21 on the Dec 11 first draft were follow lines or hashtag sets.
+- (2026-12-12) Run caption_scan.py on the scratch items before queueing, not after: first-pass hits were 30 on Dec 11 and 27 on Dec 12 (follow lines, first-line echoes), each costing a reword commit after queueing.
 
 ## Improvement Policies
 (none)
@@ -28,3 +29,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (improvement shift 00 ET): CEC_X06 Dec 12 CTA line reworded (was 1.00 vs CEC_X03). Result: caption_scan Dec 12 hits 1 -> 0; qa_check PASS. Candidate lesson: none (1 item).
 
 - 2026-12-12 (production 19:41, Dec 13 items): 25 captions; caption_scan flagged 27 lines >= 0.85 on first pass (follow lines and first-line echoes of yesterday's hooks), reworded to 0. Candidate lesson: run caption_scan on scratch items before queueing (evidence: 27 hits tonight, 30 on Dec 11).
+- PROMOTED (2026-12-12 evening review): see Active lessons.

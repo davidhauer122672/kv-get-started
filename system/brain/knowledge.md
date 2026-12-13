@@ -108,3 +108,17 @@ REJECTED
 - The course moved its NAD scripts to Thinbi Liposomal NAD+. Ours stays ArtNaturals pending David.
 - Risk: a student page got a 30-day Instagram message ban after DMs (Dec 12).
 - ViralHunter Dec 12: US 0 clicks / $0 all time (Dec 8-11 still in the 72 h lag); Worldwide 0 clicks since Dec 7.
+
+## Evening review 2026-12-12 (21:13 ET; Windsor IG 02:1x UTC Dec 13, Buffer includeMetrics, FB from the 19:41 Windsor snapshot)
+PROVEN
+- 2026-12-12 · Buffer includeMetrics returns the same Instagram reel metrics as Windsor for every IG post on the connected
+  channels, including reels posted through Windsor: GBL_R15 4,284 vs 4,428 (Windsor read later), GBL_R16 1,301 vs 1,473, MSL_R09
+  1,409 vs 1,410, MSL_V01 1,337 vs 1,348, MSL_V02 1,286 vs 1,288, GBL_V01 1,231 vs 1,239, MSL_X13 102 vs 102 (7 posts; refreshed
+  ~20:10 UTC). Narrows the Dec 10 line: Buffer is a usable IG fallback; FB/TikTok/YouTube there are still at-send zeros.
+- 2026-12-12 · On Instagram the cartoon duel / food-list reels out-reach one-shot cast scene reels by about 10x: A01/A03/A05 Dec 12
+  read 1,239-4,428 views at 27-44% skip (GBL_R15, GBL_R16, MSL_R09, MSL_V01, MSL_V02, GBL_V01); one-character 15 + 8 s scene reels
+  read 86-138 at 69-75% skip (MSL_X09 N605, GBL_X06 S3-DgGAHO, MSL_X13 S3-DgNlYH). 6 vs 3 posts, same pages and week.
+REJECTED
+- 2026-12-12 · Our keyword bottom posts are not yet converting: 0 organic keyword comments on MSL_X09, GBL_X06 (Dec 11) and the
+  Dec 12 bottoms so far; each shows only our own first comment. The D-038 line (10 keyword comments per 1,000 views) is at 0.
+- 2026-12-12 · Facebook reels still draw no interaction: 8 Dec 12 FB reels, 2-202 impressions, 0 reactions (CEC_F01 2 at ~12 h).

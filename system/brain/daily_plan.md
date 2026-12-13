@@ -40,6 +40,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-12 (morning plan 07:4x) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); 2 posted at 07:22 (MSL_R09 IG, MSL_R10 FB) | 0 since the Dec 11 close (Higgsfield balance 2,306.5 ultra, read this run); Flow not readable from the cloud run (last ~970) | Higgsfield **693.5 of 3,000** | month under pace (693.5 vs ~1,161 for Dec 1-12); Dec 12-31 has room for ~115/day | tonight's 19:41 production makes Dec 13 under the J3 pivot brief (A01 max 1 per channel) |
 | 2026-12-12 (Flow morning videos, lane B) | 2 videos for Dec 13 queued + approved: MSL_F04 (IG 07:20 top, M13), CEC_F02 (FB 14:20 middle, M11 via HEALTH R4) | **Flow 60** (6 Veo 3.1 Lite shots kept x 10, incl. 2 retakes; 2 'audio generation failed' outputs refunded); Nano Banana 3 images 0 (24 frames); Higgsfield 0 | Flow balance 1,000 -> **940** (read 14:24 UTC; cycle resets Jan 9) | under the 80/day Flow cap by 20 | Dec 13 queue was empty; these are its first 2 items |
 | 2026-12-13 (made Dec 12 19:41) | 27 of 27 queued (25 made tonight + MSL_F04, CEC_F02): 15 top / 10 middle / 2 bottom, 3 per channel, grid slots exactly | **Higgsfield 177.25** (11 gpt_image_2_6 stills x 0.75 = 8.25; 17 grok_video_v15_lite clips = 169 s x 1 credit); Flow 0 (browser-only, not reachable from the cloud run). Dec 12 day total incl. the 3 extras made 09:16-14:20 (MSL_V01, MSL_V02, GBL_V01, 75): **252.25** | Higgsfield balance 2,231.5 (read 00:4x UTC, after the extras) -> **2,054.25** (read 01:2x UTC Dec 13); **945.75 of 3,000** month to date | day over the ~115/day room (extras 75 + G5 riser set); month still under pace (945.75 vs ~1,258 for Dec 1-13); Dec 13-31 leaves ~108/day | 8 generated videos (G5 part 3, 2 bottoms, M10 x2, S3-Df2ych, J5 T13 CEC, 1 extra habit clip); 16 re-cuts + 1 carousel at 0 credits |
+| 2026-12-12 CLOSED (evening review 21:13) | 24 of 27 Dec 12 grid posts out by 21:16, 3 at 21:22 (GBL_R19 FB, GBL_R24 YT, MSL_X15 YT) = 27 of 27 expected, 3 per channel, one channel per post; + David's 3 IG extras (MSL_V01, MSL_V02, GBL_V01) outside the grid; 0 failed posts (FB-reel first comments refused by Buffer, known) | Day total: Higgsfield 252.25 (extras 75 + Dec 13 production 177.25); Flow 60 (Dec 13 F04/F02, morning) | Higgsfield **945.75 of 3,000** (balance 2,054.25 ultra, read 01:2x UTC Dec 13); Flow 200 this cycle (balance ~940) | day over the ~115/day room by ~137 (extras + G5 set); month under pace (945.75 vs ~1,161 for Dec 1-12); Dec 13-31 leaves ~108/day Higgsfield | GBL_R15 RISING track (4,428 IG), G5 set queued Dec 13; one-shot cast reels on IG flagged (knowledge.md) |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -1322,3 +1323,45 @@ Long form (D-024): not made (no browser-free tier-list path tonight; P-013/D-045
 First-try usable 28 of 28. Total 177.25; balance after 2,054.25. The 16 lane E re-cuts used raw clips re-downloaded from Higgsfield history (0 credits).
 Incident (fixed in-run): the first render pass referenced raw clips p0-p9 without zero-padding (3 renders failed) and GBL_X11 came out 18.7 s
 from a clip still downloading; all 4 re-rendered to 23.0 s before hosting.
+
+## Evening review 2026-12-12 (21:13 ET; ck-ana-lead + ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> Brain)
+Sources: Windsor IG read 02:1x UTC Dec 13 (cache; refresh not in the plan); Buffer includeMetrics (IG figures refreshed 20:10 UTC
+and match Windsor within 1-3%; FB/TT/YT still at-send zeros except MSL_R10 192, GBL_R17 13); FB impressions from the 19:41 Windsor
+snapshot (system/metrics/2026-12-13.json). TikTok and YouTube Dec 12: not readable tonight.
+**Volume (D-017):** 24 of 27 grid posts out by 21:16; 21:20 slot (GBL_R19 FB, GBL_R24 YT, MSL_X15 YT) firing 21:22 = 27 of 27 expected.
+Per channel (grid): MSL IG 3, MSL FB 3, MSL TT 3, MSL YT 2+1, GBL IG 3, GBL FB 2+1, GBL TT 3, GBL YT 2+1, CEC FB 3; each post on one
+channel. Outside the grid by David's 09:16 instruction: MSL IG +2 (MSL_V01, MSL_V02), GBL IG +1 (GBL_V01), so MSL IG carried 5 and
+GBL IG 4 posts (evidence added to P-011: whether David's extras count toward the Part 2 cap).
+| post | ch | funnel | format_id | result (age) | read |
+|---|---|---|---|---|---|
+| **GBL_R15** | IG | top | A01 re-cut | **4,428 views, reach 3,507, 31 likes, 8 shares, 13.4 s avg (58%), skip 27.3% (~13 h)** | best today; RISING track (~3x page median; formal RISING line 4x / 1.8% likes not met) |
+| GBL_R16 | IG | middle | A01 | 1,473 views, 4 likes, 12.3 s (54%), skip 30.2% (~8 h) | |
+| MSL_R09 | IG | top | A01 | 1,410 views, 5 likes, 9.9 s (43%), skip 38.1% (~14 h) | 24 h FAIL track (watch, skip) |
+| MSL_V01 / MSL_V02 / GBL_V01 | IG | top / mid / top | A03 / A05 / B20 (extras) | 1,348 (3 shares, 5 saves, skip 43.8%) / 1,288 (4 saves, skip 27.1%) / 1,239 (skip 37.4%) (~12 h) | below the 5,000 G5 line; MSL_V02 best skip of the day |
+| MSL_X13 | IG | middle | S3-DgNlYH | 102 views, 0 likes, 3.4 s avg, skip 74.5% (~9 h) | **worst IG**; FAIL track |
+| MSL_F03 / GBL_X07 | IG | bottom | M14 WINDDOWN / S3-DgGYaX BROWS | 1 view (~1 h) / 73 views, skip 41.5% (~1 h) | too early; 0 organic keyword comments |
+| MSL_R10 / GBL_R17 / CEC_X05 / MSL_X14 / GBL_R18 | FB | top/top/mid/mid/top | A01 / A01 / S3C-Df_Uxz / S3-DfP0gH / A01 | 202 / 163 / 170 / 92 / 84 impressions, 0 reactions | |
+| CEC_X06 / MSL_R14 / CEC_F01 | FB | bottom / top / top | S3C-DezQMY / A01 / T04 (J5) | 40 / 5 / **2** impressions | **worst overall: CEC_F01 2 impressions at ~12 h** |
+| 6 TT + 4 YT (+3 at 21:22) | TT/YT | | T10, A01, A03, M15, S3-DfxEL_ | Buffer at-send zeros | not readable |
+By stage (readable): top 8,881 (IG 8,425 + FB 456), middle 3,125 (IG 2,863 + FB 262), bottom 114 (all < 3 h old). By channel: IG 11,362 on 9
+posts, FB 758 impressions on 8 posts with 0 reactions. By format: A01 IG 1,410-4,428, A01 FB 5-202; A03/A05/B20 extras 1,239-1,348;
+one-shot cast scene S3-DgNlYH 102. Engagement under 2% on every post (best MSL_V01 1.58% incl. shares/saves per Buffer; GBL_R15 0.93%).
+Clicks / keyword DMs: 0 organic keyword comments on any bottom post since Dec 11 (each shows only our own first comment); no click_spike.
+**24 h check (Dec 11 posts, done at 19:41, unchanged):** FAIL GBL_RM_A02c, MSL_RM_A02c (skip 29-31%), MSL_X09 86 (skip 69%), GBL_X06 138 (skip 73%),
+carousels GBL_K04 50, MSL_K05 3, MSL_K03 11, MSL_K04 11. No RISING. **72 h review (Dec 9 posts):** GBL_A02 WINNER 38,544, MSL_A02 WINNER (page)
+1,947; nothing new to retire (no topic or hook id has a second fail inside its window).
+**G5:** GBL_R15's set is in the Dec 13 queue and Brain-approved: GBL_X10 IG 13:20 (Brow Habit Choices part 3, new renders), GBL_R26 TT 10:20,
+GBL_R27 YT 11:20, carousel GBL_K06 FB 12:20 (3 remakes within 72 h + next-day carousel). No other riser, so no new remake brief.
+**Better (for the Dec 13 19:41 production, Brain authority, format choice):** one-shot cast scene reels (one character, 15 + 8 s grok) read
+86-138 IG views at 69-75% skip on 3 of 3 posts (MSL_X09, GBL_X06, MSL_X13), while cartoon duel / food-list reels read 1,239-4,428 at 27-44%.
+For Dec 14 IG slots outside the fixed bottoms, prefer the duel and food-list formats (A01 new matchups, A03, A05) and judge tomorrow's one-shot
+IG items (GBL_X09, MSL_X18, GBL_X11, MSL_F04) at 24 h before making more of them. Bottom slots stay as the grid says.
+**Bot lessons (D-029):** promoted 6: ck-ana-mgr (Buffer IG metrics = Windsor), ck-cre-caption-writer (follow-first lines collide most),
+ck-cre-copy-mgr (caption_scan on scratch items before queueing), ck-pro-asset-lib (one host call + one queue commit), ck-pro-post-mgr (23.0 s
+duration check before upload copies), ck-pro-prompt-eng (no sound words in Veo 3.1 Lite prompts). Rejected 5: ana-analyst specific-mistake hook
+(1 riser, slot confound), caption-writer re-cut first line (2 items), cast-keeper Dee & Kayla lock (no result yet), prompt-eng new-cast pattern
+(2 items), qac-original (duplicate of copy-mgr). Incidents (minor, fixed in-run, counted Monday): ck-pro-post-mgr (3 renders failed on unpadded
+clip names, GBL_X11 rendered 18.7 s). ck-qac-mgr observation: hooks sit at ~21-35% of frame height (beats_render hook_y 400) vs D-023
+"dead center"; sent to David as P-019, nothing changed. 0 compliance incidents: no bot paused, no SOP replaced.
+**Governance:** P-019 added (D-023 hook height); evidence added to P-011 (David's 3 IG extras put MSL IG at 5 and GBL IG at 4 posts).
+**Compendium:** v1.18, compendium_check in sync; nothing recorded tonight.

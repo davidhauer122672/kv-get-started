@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-12) Check every render's duration == 23.0 s (D-032) and that every raw clip it names exists before making upload copies (Dec 12: 3 renders failed on unpadded clip names p0-p9, GBL_X11 came out 18.7 s from a clip still downloading; all caught only at re-render).
 
 ## Improvement Policies
 (none)
@@ -23,3 +23,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - INCIDENT 2026-12-11 (QA bounces, minor, caught before posting): GBL_R09, GBL_R11, MSL_R06 rendered with no hook (Dec 10 production, fixed 00 ET); MSL_X15 upload copy truncated to 22.0 s (Dec 11 production, caught by probe). 2 first-pass misses this week: watch at Monday grading (C if KPI also missed).
 
 - 2026-12-12 (production 19:41, Dec 13 items): 24 beats_render videos at 23.0 s. Incident: 3 renders failed on unpadded raw clip names and GBL_X11 rendered 18.7 s; all re-rendered before hosting. Candidate lesson: check every render's duration == 23 s before upload copies (evidence: GBL_X11 18.7 s tonight).
+- PROMOTED (2026-12-12 evening review): see Active lessons.
+- INCIDENT (2026-12-12 evening review, minor, fixed in-run): 3 renders failed on unpadded raw clip names and GBL_X11 rendered 18.7 s; all re-rendered to 23.0 s before hosting. Counted in Monday's first-pass rate.

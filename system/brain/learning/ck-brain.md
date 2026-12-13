@@ -46,3 +46,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (morning plan 07:4x ET): morning plan: 27/27 approved (re-confirmed), 0 held, compendium v1.11 in sync, no new source, ledger row added (693.5 of 3,000, ~115/day room); not Monday, no grading. Candidate lesson: none.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Approved 25 items (Part 11 gates 1-9). Day spend 252.25 Higgsfield incl. David's 3 extras (75); MTD 945.75 of 3,000. Candidate lesson: none.
+- 2026-12-12 (evening review 21:13 ET): scored Dec 12 (best GBL_R15 4,428 IG, worst CEC_F01 2 FB impr), 27/27 grid + 3 David extras, G5 set for GBL_R15 confirmed in the Dec 13 queue, 6 lessons promoted / 5 rejected, ledger closed (945.75 of 3,000), P-019 added, compendium v1.18 in sync. Candidate lesson: none.

@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-10) Subtract our own first comment before scoring comment rate: almost every IG/FB post shows 1 comment that is ours (MSL_K01 4v 1c, GBL_K02 37v 1c, MSL_K02 0v 1c, MSL_X01, GBL_R03).
+- (2026-12-12) Buffer includeMetrics returns the same IG reel metrics as Windsor for every IG post (incl. Windsor-posted reels), within 1-3%: use it as the IG fallback when Windsor fails; FB/TT/YT there are still at-send zeros (evidence: GBL_R15, GBL_R16, MSL_R09, MSL_V01, MSL_V02, GBL_V01, MSL_X13).
 
 ## Improvement Policies
 (none)
@@ -27,3 +28,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-11 evening review): 'Windsor tiktok_organic has no per-video views' is a tool fact, not a method lesson; recorded in the evening review notes instead. Keep using Buffer for TT views (still at-send snapshot tonight).
 
 - 2026-12-12 (production 19:41, Dec 13 items): Windsor IG + FB (incl. CEC page) read from cache (force_refresh not in plan, cache_age empty); TT/YT Dec 12 = Buffer at-send zeros. Snapshot system/metrics/2026-12-13.json (74 rows), posts_log column metrics_2026-12-13T00:50Z. Candidate lesson: Buffer includeMetrics already returns IG views/likes/shares for Buffer-posted IG reels, so when Windsor IG fails Buffer covers IG too (evidence: GBL_R15 4,284 Buffer vs 4,407 Windsor, GBL_R16 1,301 vs 1,473).
+- PROMOTED (2026-12-12 evening review): see Active lessons.

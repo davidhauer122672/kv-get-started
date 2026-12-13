@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-09) grok_video_v15_lite costs 1 credit per second at 480p and 720p alike: render at 720p (estimate_video_cost Dec 9; 14 clips at 8 credits, 1 at 6).
 - (2026-12-10) grok_video_v15_lite bills 1 credit per second (5-15 s), so a 23 s one-shot post = one 15 s + one 8 s clip from the same start frame for 23 credits with one join (MSL_X09, GBL_X06, CEC_X04; 36/36 first-try usable).
+- (2026-12-12) Leave sound words (e.g. 'soft room tone') out of Veo 3.1 Lite prompts in Flow: 5 'audio generation failed' outputs in 3 runs (Dec 10, 11, 12), all on prompts with a sound line; the retakes without it rendered (MSL_F04 S1 retake, CEC/MSL walk retakes).
 
 ## Improvement Policies
 (none)
@@ -26,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (improvement shift 06 ET): 5 draft start-frame prompts for Dec 13 packets (shared pattern + locked descriptors; first Dee/Kayla descriptor drafted). Result: drafts in daily_plan, untested, 0 credits; lane estimate ~119 credits if all lane D. Candidate lesson: none.
 
 - 2026-12-12 (production 19:41, Dec 13 items): 11 stills + 17 clips first-try usable 28/28 (gpt_image_2_6 + grok_video_v15_lite). Candidate lesson: the shared pattern also held for new casts (Dee & Kayla, Evelyn & Walt) on first try (evidence: GBL_X09, CEC_X07 frames).
+- PROMOTED (2026-12-12 evening review): see Active lessons.
+- REJECTED (2026-12-12 evening review): 'shared pattern held for new casts on first try' - 2 new-cast items (GBL_X09, CEC_X07), below the 3-item bar. Also not promoted: 'check every Veo shot to the last frame' (1 item, MSL_F04 S1).

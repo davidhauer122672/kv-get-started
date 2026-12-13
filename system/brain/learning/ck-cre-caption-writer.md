@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-09) When a fact is pulled from one item, grep the whole queue (captions, caption_tiktok, first comments, carousel configs) for the same idea the same run (GBL_R01, GBL_K01, GBL_R02).
 - (2026-12-09) Remake captions open with a new pain-point line, never the source winner's hook echo; batch remakes share no sentence (GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03, GBL_R01/R02/R03 shared lines).
+- (2026-12-12) Follow-first lines are the caption line most likely to collide (D-021): write each one fresh and scan it first against the page's 7-day set (evidence: PP_GBL_M10 0.85, PP_MSL_Df2ych 0.79, CEC_X06 1.00; most of the 27 production hits Dec 12).
 
 ## Improvement Policies
 (none)
@@ -35,3 +36,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (improvement shift 06 ET): Dec 13 top/middle pre-packet captions + first comments (5). Result: qa_check 5/5 PASS; first-pass line scan caught 2 follow lines (0.85 vs GBL_X02, 0.79 vs MSL_X03), reworded to max 0.76; whole caption <= 0.30. Candidate lesson: follow-first lines are the line most likely to collide (2 of 2 hits this shift, CEC_X06-type CTA hit at 00 ET); evidence: PP_GBL_M10, PP_MSL_Df2ych, CEC_X06 (3 items).
 
 - 2026-12-12 (production 19:41, Dec 13 items): Captions for 25 items incl. 2 bottoms from the 00 ET packets (WINDDOWN, RADIANT). Candidate lesson: re-cut captions must not reuse the source post's first line (MSL_R16 vs MSL_X10, GBL_R28 vs GBL_X05 hit 1.00).
+- PROMOTED (2026-12-12 evening review): see Active lessons.
+- REJECTED (2026-12-12 evening review): 're-cut captions must not reuse the source post's first line' - 2 items (MSL_R16, GBL_R28), below the 3-item bar; covered for now by ck-cre-copy-mgr's scan-before-queue lesson.

@@ -19,3 +19,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (improvement shift 06 ET): Dee/Kayla had no locked prompt descriptor; drafted one from cast.md for first use Dec 13 (GBL M10). Result: to lock after first-try use. Candidate lesson: none.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Dee & Kayla first generated per the 06 ET descriptor; Dee shown with grey curls and red lip, Kayla dark bun. Candidate lesson: lock the Dee & Kayla descriptor in prompt_library after the 24 h read.
+- REJECTED (2026-12-12 evening review): 'lock the Dee & Kayla descriptor' is a pending task, not a lesson; lock it after GBL_X09's 24 h read if the frames held.
