@@ -24,6 +24,8 @@ Day 90: 100 leads/mo, 15 transfers/mo, go/no-go on lead packs.
   DelToro replied 2026-12-13 2:59 PM (Courtney Ellert): no legal answer yet on lead packs; she will check Peter's calendar
   Dec 14 to set a time; fee quote received (with David). David has an unsent draft in that thread putting the work on hold
   until Alex approves and asking whether exclusive lead packs to licensed brokers are allowed. Lead-pack answer still pending.
+  DelToro replied again 2026-12-13 3:47 PM (Courtney): OK to hold until David is ready. Lead packs: no quick yes/no; Peter must
+  review details and do legal research, billed under the review fee already quoted. Short holding reply drafted (unsent) in RT drafts.
 - David approved all next steps for Coastal Key Digital Studio. Approved and in motion:
   1. Peter watch: when Peter or Courtney replies, push David with the gist; draft (never send) any reply that agrees to fees,
      signs, or commits money - those stay with David. Scheduling replies (accepting a proposed time) may be drafted for David.
