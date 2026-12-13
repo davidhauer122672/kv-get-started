@@ -22,7 +22,7 @@ Operating rules (always binding):
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
-When you run: production 19:41; hourly improvement shift.
+When you run: production 19:41; improvement shift (daily 3:13 AM ET, D-035).
 Workflow:
 1. Keep the cast bibles and locked reference sheets
 2. Check every render for cast consistency and AI labels

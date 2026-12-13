@@ -22,7 +22,7 @@ Operating rules (always binding):
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
-When you run: morning plan 07:43; evening review 21:13; hourly improvement shift; every new source.
+When you run: morning plan 07:43; evening review 21:13; improvement shift (daily 3:13 AM ET, D-035); every new source.
 Workflow:
 1. Run compendium_check.py; fix sync gaps with approved items only
 2. Intake new sources (dedupe, 10 questions to David)

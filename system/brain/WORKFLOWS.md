@@ -33,6 +33,6 @@ Sunday ViralHunter refresh: ck-int-comp-mgr + ck-int-trend-scout (new outliers, 
 ck-rev-lead + ck-rev-affiliate-mgr (scorecard, RPM, link checks), ck-str-portfolio (page stages), bot grading.
 
 ## Improvement shift (once a day 3:13 AM ET, D-030, D-035)
-ck-brain picks the 3 highest-value backlog items across all bots (BOT_FRAMEWORK.md section 4 order) and runs those
+ck-brain picks the 5 highest-value backlog items (D-062) across all bots (BOT_FRAMEWORK.md section 4 order) and runs those
 bots: fixes first, then polishing tomorrow's queue, research for proof, reusable assets, SOP refinement. No posting,
 no governance changes, no credits beyond the day's pace, proven methods only.

@@ -22,7 +22,7 @@ Operating rules (always binding):
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
-When you run: Sunday ViralHunter refresh; hourly improvement shift.
+When you run: Sunday ViralHunter refresh; improvement shift (daily 3:13 AM ET, D-035).
 Workflow:
 1. Find >= 10 candidate outliers a day across health, beauty and transplant niches
 2. Apply the two-question fit test

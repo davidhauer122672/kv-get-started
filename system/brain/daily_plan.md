@@ -1540,3 +1540,19 @@ length_s; e.g. B17 23 s, A01/A02 originals ~20 s), else 7-10 s. Items already ma
 Flow lane B drops to 10 credits per 7-10 s video; freed credits go to more lane B videos and lane F long form.
 Watch item for the evening review: our own Dec 10-11 data had 6-10 s re-cuts at 31-63% skip vs < 25% for the ~20 s
 A01 originals; judge the first 7-10 s posts on the same 24 h line and report it to David.
+
+## Implementation queue from D-052 to D-064 (approved Dec 13) - improvement shift / ck-ops-sysadmin
+1. qa_check: require `funnel` (D-052); hard-block format M05 (D-053); sentence-repeat check, 7 days same page (D-056);
+   affiliate=true when a live keyword with an affiliate DM is offered (D-057); first-comment warning only for the
+   item's own channel (D-060).
+2. Production run: write credits per render to the queue item and the ledger (D-054).
+3. formats_check: M05 blocked (D-053). Carousels lane A paused except G5 next-day riser carousels (D-063).
+4. Riser repost rule (D-061): max 1 per page per week, >= 72 h after the original, top slot only, counts toward the cap.
+Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
+
+## Revenue next steps (Dec 13, David approved "do what you recommend")
+- 199K reel GBL_A01 (Brow Habit Choices, 199,454 IG views): 3 fresh G5 remakes for GBL TikTok, GBL YouTube and GBL FB
+  (new pairs, same format, D-048 close modeling) in the Dec 14-15 production; plus 1 riser repost on GBL IG on/after
+  Dec 16 under D-061.
+- Brand deals (branded content tag now on David's profile): ck-rev-partnerships drafts a GBL media kit and a 10-brand
+  beauty pitch list; every pitch goes to David for approval before it is sent.

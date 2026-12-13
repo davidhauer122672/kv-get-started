@@ -22,7 +22,7 @@ Operating rules (always binding):
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
-When you run: posting slots :22; hourly improvement shift.
+When you run: posting slots :22; improvement shift (daily 3:13 AM ET, D-035).
 Workflow:
 1. Keep every keyword automation live with current checklist and link
 2. Test new keywords from a fresh account; update checklists/README.md

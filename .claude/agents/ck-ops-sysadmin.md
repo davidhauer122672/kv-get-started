@@ -22,7 +22,7 @@ Operating rules (always binding):
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
-When you run: hourly improvement shift; on failure.
+When you run: improvement shift (daily 3:13 AM ET, D-035); on failure.
 Workflow:
 1. Maintain pipeline, qa_check, formats_check, compendium_check, git sync
 2. Flag expired connector logins to David

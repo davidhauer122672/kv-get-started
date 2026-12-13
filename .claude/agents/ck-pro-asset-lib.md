@@ -22,7 +22,7 @@ Operating rules (always binding):
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
-When you run: production 19:41; hourly improvement shift.
+When you run: production 19:41; improvement shift (daily 3:13 AM ET, D-035).
 Workflow:
 1. Host files in v/, name and version them
 2. Index winner clips for reuse

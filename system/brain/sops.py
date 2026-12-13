@@ -2,7 +2,7 @@
 Fields: run (when it works), steps (workflow), handoff (co-bots), checks (quality gates), learn (signal it tracks in
 learning mode), idle (improvement backlog when work is done), skills. Framework: system/brain/BOT_FRAMEWORK.md."""
 R_MORN, R_EVE, R_PROD, R_POST, R_VH, R_SHIFT = ('morning plan 07:43', 'evening review 21:13', 'production 19:41',
-    'posting slots :22', 'Sunday ViralHunter refresh', 'hourly improvement shift')
+    'posting slots :22', 'Sunday ViralHunter refresh', 'improvement shift (daily 3:13 AM ET, D-035)')
 
 SOPS = {
 # ---------------- Brain ----------------
