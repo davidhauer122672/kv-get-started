@@ -4,7 +4,8 @@ the AI label throughout and a closing question / CTA card. Production Model sect
 Usage: python3 flow23.py config.json   (or via pipeline.py render, kind "flow23")
 Config: {"clips": [s1, s2, s3], "durs": [8, 8, 7], "out": "...mp4",
          "texts": [{"t0": 0, "t1": 3.5, "lines": ["..."], "card": false}, ...],
-         "ai_label": "AI-generated video", "handle": "@...", "y": 0.60, "keep_audio": true}
+         "ai_label": "AI-generated video", "handle": "@...", "y": 0.60, "keep_audio": true, "page": "MSL|GBL|CEC"}
+"page" adds the brand-system page mark above the closing card (system/brand/, Dec 13).
 Text sits dead center in the safe zone (captions at the bottom of the center zone, nothing on the edges).
 A "card": true text gets a soft dark panel behind it (closing question card).
 """
@@ -35,6 +36,12 @@ def overlay(i, spec):
     lh = 84; block = lh * len(lines); y0 = int(H * C.get('y', 0.60)) - block // 2
     if spec.get('card'):
         d.rounded_rectangle([70, y0 - 40, W - 70, y0 + block + 30], radius=36, fill=(15, 20, 35, 185))
+        # brand system v2: page mark (round avatar art) sits above the closing card; no extra video length
+        mk = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'brand', f"{C.get('page', '')}_avatar.png")
+        if C.get('page') and os.path.exists(mk):
+            m = Image.open(mk).convert('RGBA').resize((150, 150))
+            mask = Image.new('L', (150, 150), 0); ImageDraw.Draw(mask).ellipse([0, 0, 149, 149], fill=255)
+            img.paste(m, (W // 2 - 75, max(40, y0 - 40 - 170)), mask)
     for k, l in enumerate(lines):
         d.text((W // 2, y0 + k * lh), l, font=FB, fill=(255, 255, 255), anchor='mt', stroke_width=6, stroke_fill=(20, 16, 30))
     # AI label + handle: small, inside the safe zone, below the text block

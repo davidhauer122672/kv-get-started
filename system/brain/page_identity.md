@@ -23,4 +23,7 @@ Brand system v2 "Luxe" (David, Dec 13 2026, replaces the old colours; live on al
 | Tagline | Better evenings. Deeper sleep. Research first. | Effortless beauty that works with your age. | Slow evenings. Soft light. Good company. |
 Type: wordmarks Italiana (spaced caps), taglines Cormorant Garamond Italic, small text Montserrat Light.
 Assets and generator: system/brand/ (render_brand.py; avatars 1080, FB covers 1640x624, YT banners 2560x1440).
+Video closing cards: set "page": "MSL|GBL|CEC" in flow23 configs to place the page mark above the closing card (no added length).
+Checklists (system/checklists/configs) and carousel themes MSL/GBL/CEC use these colours (rebuilt Dec 13 at the same URLs).
+GBL media kit: system/brand/GBL_media_kit.pdf (real Windsor numbers; refresh monthly).
 The Coastalkey studio logo is NOT part of this system: keep the current Coastalkey logo unchanged (David, Dec 13).

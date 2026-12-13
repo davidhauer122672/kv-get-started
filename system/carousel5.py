@@ -14,7 +14,7 @@ C = json.load(open(sys.argv[1]))
 W, H = 1080, 1350
 GF = '/usr/share/fonts/truetype/google-fonts/'
 EMO = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
-ACC = {'blush': (255, 170, 200), 'night': (255, 206, 84)}[C.get('theme', 'blush')]
+ACC = {'blush': (255, 170, 200), 'night': (255, 206, 84), 'MSL': (207, 176, 122), 'GBL': (216, 164, 143), 'CEC': (224, 170, 99)}[C.get('theme', 'blush')]  # MSL/GBL/CEC = brand system v2 metals
 def F(n, s): return ImageFont.truetype(GF + n, s)
 def is_emoji(ch): return ord(ch) > 0x2100 and unicodedata.category(ch) in ('So', 'Sk')
 def emoji_img(ch, size):
