@@ -54,5 +54,14 @@ Use these with `ck-longform-scripts` (beat spine, clip rows, 1.15x edit). Every 
    - Flow's monthly reset plus the daily 50 bonus.
    - Higgsfield for cutaways.
 
+## Hook-swap testing (Loom 633f81c2, AJ)
+- When a body proves itself (it beats page median views or keyword DMs), test 2-3 new hooks on the SAME body.
+  Re-render only the hook clips and mark the body clips `REUSE vNN` in the packet. That costs ~20-30 credits instead of
+  ~170.
+- Every hook still states the pain in clip 1 (D-072) and passes the gate. "Korean lift", "needles", "$300 cream" and
+  "Target" lines never pass.
+- Interview hooks: use a family pair (mother/daughter, father/daughter) so the line "how long have you been dating?"
+  lands as a joke. Never imply a partner the page doesn't have.
+
 ## Prompt template (one clip)
 `<Cast description from cast.md>, <set>, 9:16, eye-level, soft natural light. She says: "<line, <=18 words>" While she says it: <action landing on named words>. No text, no logos, no labels anywhere in frame.`

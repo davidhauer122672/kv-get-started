@@ -105,8 +105,9 @@ def audit(p):
                 fix.append(f'the CTA clip must say "Comment {kw}"')
     # cost
     model = (p.get('model') or '').lower()
-    est = len(clips) * COST.get(model, 10) * 1.3
-    info.append(f'est {est:.0f} credits ({len(clips)} x {COST.get(model, 10)} + 30% redo)')
+    new = [c for c in clips if not (c.get('prompt') or '').startswith('REUSE')]
+    est = len(new) * COST.get(model, 10) * 1.3
+    info.append(f'est {est:.0f} credits ({len(new)} new clips x {COST.get(model, 10)} + 30% redo; {len(clips) - len(new)} reused)')
     if p.get('budget_credits') and est > float(p['budget_credits']): fix.append(f'estimated {est:.0f} credits over budget {p["budget_credits"]}')
     verdict = 'BLOCK' if block else ('FIX' if fix else 'PASS')
     return verdict, block, fix, info, runtime

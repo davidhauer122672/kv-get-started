@@ -1,7 +1,7 @@
 {
  "id": "GBL_LF03",
  "verdict": "PASS",
- "audited_at": "2026-12-13T23:26Z",
+ "audited_at": "2026-12-13T23:33Z",
  "runtime_s": 83.48,
  "pain_point": "skin looks flat and tired at 54 no matter what she buys",
  "solution": "four fancy-vs-simple swaps that keep the simple product, plus NAD+ as one inside habit",
@@ -9,7 +9,7 @@
  "fix": [],
  "info": [
   "pain at 0.0s; solution 13.9-41.7s of 83.5s",
-  "est 156 credits (12 x 10 + 30% redo)"
+  "est 156 credits (12 new clips x 10 + 30% redo; 0 reused)"
  ],
  "prompt_sha256": [
   "3b7e9d242c372db016bf349b247a2f5db5a4881deec97e000844b6385b3804da",

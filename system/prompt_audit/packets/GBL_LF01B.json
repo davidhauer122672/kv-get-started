@@ -1,0 +1,119 @@
+{
+ "id": "GBL_LF01B",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.15,
+ "keyword": "RADIANT",
+ "ad": true,
+ "budget_credits": 40,
+ "format": "LF-D hook swap on proven body (Loom 633f81c2: test both hooks)",
+ "pain_point": "skin looks tired and dull every afternoon at 62",
+ "solution": "kitchen rice and flaxseed cream routine, plus NAD+ as one inside habit",
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 8,
+   "line": "I'm sixty-two, and my skin looked tired and dull every afternoon. Here's what changed that.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, black tee, bright white kitchen with marble counter, 9:16 vertical, low close camera, a plain glass jar of white cream in front of her. She says: \"I'm sixty-two, and my skin looked tired and dull every afternoon. Here's what changed that.\" While she says it: she touches her cheek on 'tired' and lifts the jar on 'changed'. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 2,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "No fancy jar, no big spend. Today you're making your own cream at home.",
+   "on_screen": "",
+   "prompt": "Dee, a 62-year-old woman with short natural grey curls, bold berry lip, black tee, bright white kitchen with marble counter, 9:16 vertical, same kitchen. She says: \"No fancy jar, no big spend. Today you're making your own cream at home.\" While she says it: she slides a plain unlabeled jar aside on 'fancy jar' and smiles. No text, no logos, no labels anywhere in frame."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Cook half a cup of rice in two cups of water until it's really soft.",
+   "on_screen": "",
+   "prompt": "REUSE v07 (already rendered, PASS-era clip). She says: \"Cook half a cup of rice in two cups of water until it's really soft.\""
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Then boil two tablespoons of flaxseed in a cup of water. See how it stretches?",
+   "on_screen": "",
+   "prompt": "REUSE v08 (already rendered, PASS-era clip). She says: \"Then boil two tablespoons of flaxseed in a cup of water. See how it stretches?\""
+  },
+  {
+   "n": 5,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "That gel is the secret. Rice, two spoons of gel, honey and almond oil go in.",
+   "on_screen": "",
+   "prompt": "REUSE v09 (already rendered, PASS-era clip). She says: \"That gel is the secret. Rice, two spoons of gel, honey and almond oil go in.\""
+  },
+  {
+   "n": 6,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Blend until creamy, then strain it. Look at that texture. Thick, white, made by you.",
+   "on_screen": "",
+   "prompt": "REUSE v10 (already rendered, PASS-era clip). She says: \"Blend until creamy, then strain it. Look at that texture. Thick, white, made by you.\""
+  },
+  {
+   "n": 7,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Smooth it on your face for twenty minutes. And your neck, always upward.",
+   "on_screen": "",
+   "prompt": "REUSE v11 (already rendered, PASS-era clip). She says: \"Smooth it on your face for twenty minutes. And your neck, always upward.\""
+  },
+  {
+   "n": 8,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Rinse, and feel how soft your skin feels.",
+   "on_screen": "",
+   "prompt": "REUSE v12 (already rendered, PASS-era clip). She says: \"Rinse, and feel how soft your skin feels.\""
+  },
+  {
+   "n": 9,
+   "role": "bridge",
+   "duration_s": 8,
+   "line": "Everything I just showed you works on the outside. But tired-looking skin starts on the inside.",
+   "on_screen": "",
+   "prompt": "REUSE v13 (already rendered, PASS-era clip). She says: \"Everything I just showed you works on the outside. But tired-looking skin starts on the inside.\""
+  },
+  {
+   "n": 10,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Your skin cells use something called NAD+ for energy and everyday repair, like every cell.",
+   "on_screen": "",
+   "prompt": "REUSE v14 (already rendered, PASS-era clip). She says: \"Your skin cells use something called NAD+ for energy and everyday repair, like every cell.\""
+  },
+  {
+   "n": 11,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Levels tend to drop as we age, and research on NAD+ and skin is still early.",
+   "on_screen": "",
+   "prompt": "REUSE v15 (already rendered, PASS-era clip). She says: \"Levels tend to drop as we age, and research on NAD+ and skin is still early.\""
+  },
+  {
+   "n": 12,
+   "role": "product",
+   "duration_s": 8,
+   "line": "That's why we feature an NAD+ supplement. Talk to your doctor before starting one.",
+   "on_screen": "#ad",
+   "prompt": "REUSE v16 (already rendered, PASS-era clip). She says: \"That's why we feature an NAD+ supplement. Talk to your doctor before starting one.\""
+  },
+  {
+   "n": 13,
+   "role": "cta",
+   "duration_s": 8,
+   "line": "Comment RADIANT and I'll send you my seven-day glow checklist.",
+   "on_screen": "",
+   "prompt": "REUSE v17 (already rendered, PASS-era clip). She says: \"Comment RADIANT and I'll send you my seven-day glow checklist.\""
+  }
+ ]
+}
