@@ -11,6 +11,7 @@ LIB = json.load(open(os.path.join(ROOT, 'system', 'formats_library.json')))
 USABLE = {e['id']: e for sec in LIB['sections'].values() for e in sec if e.get('usable')}
 BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversing|prevent(s|ed|ing)?|heal(s|ed)?|guarantee[sd]?)\b', re.I)
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
+FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
 
@@ -26,7 +27,8 @@ def check(it):
     if cat and page == 'GBL' and cat != 'beauty': E.append('GBL must be category beauty')
     if 'AI-generated' not in cap and 'AI-generated' not in cap.replace('AI-generated', 'AI-generated'): E.append('caption lacks "AI-generated" label')
     if not it.get('is_ai_generated', True): E.append('is_ai_generated must be true')
-    if BANNED.search(txt): E.append(f'banned claim word: {BANNED.search(txt).group(0)}')
+    claim_txt = FDA_LINE.sub('', txt)
+    if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
     if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')
     if PRICE.search(txt): E.append('price in text')
     if cat == 'health' and not cap.rstrip().endswith('General education, not medical advice.'): E.append('health caption must end "General education, not medical advice."')
