@@ -4826,13 +4826,14 @@
    "facebook": "pending"
   },
   "flow_credits": 40,
-  "caption": "Every evening feeling like a rerun? \ud83c\udf84\nJoan and Ray's house rule: whoever gets home first gets a proper welcome at the door, even if it's just a silly little shimmy in the hallway.\nWho's the goof at your door? Comment 1 for him, 2 for you \ud83d\udc47\nFollow Mind & Sleep Lab for more small evening moments after 50\nAI-generated video. Joan and Ray are AI characters.\n#over50 #longmarriage #hallwaydance #holidayevenings\nGeneral education, not medical advice.",
+  "caption": "Every evening feeling like a rerun? \ud83c\udf84\nJoan and Ray's house rule: whoever gets home first gets a proper welcome at the door, even if it's just a silly little shimmy in the hallway.\nWho's the goof at your door? Comment 1 for him, 2 for you \ud83d\udc47\nHit follow to catch Joan and Ray's next hallway entrance\nAI-generated video. Joan and Ray are AI characters.\n#over50 #longmarriage #hallwaydance #holidayevenings\nGeneral education, not medical advice.",
   "first_comment_fb": "1 or 2? \ud83d\ude04 And who still fixes a tie or a scarf at the door in your house?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F05_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F05_d14_up.mp4",
   "history": [
    "2026-12-13 Flow morning videos (lane B, D-033): 4 x Veo 3.1 Lite 8 s Frames shots (Ray arrives with snow on his coat, hallway shimmy, Joan fixes his tie, slow dance) from Nano Banana 3 start frames with Flow Characters Joan MSL + Ray MSL; tie shot failed once on 'audio generation failed' (refunded) and was retaken once; free 1080p upscale; joined 8 + 8 + 7 + 7 s = 30 s (D-051: M12 measured length 30 s) with system/flow23.py; one channel (D-017)",
-   "2026-12-13 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; D-051 length; centered pain-point hook + comment-reason card, D-020/D-023)"
+   "2026-12-13 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; D-051 length; centered pain-point hook + comment-reason card, D-020/D-023)",
+   "2026-12-13 Flow morning run: follow line reworded (0.88 similar to MSL_K04 Dec 11, D-021 caption_scan)"
   ],
   "brain": "approved 2026-12-14"
  },
