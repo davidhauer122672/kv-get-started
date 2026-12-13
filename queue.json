@@ -3794,7 +3794,8 @@
   "date": "2026-12-13",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18121337066099307 (windsor)",
+   "first_comment": "ok:ig"
   },
   "credits": 0,
   "lane": "B",
@@ -4403,7 +4404,8 @@
   "date": "2026-12-13",
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1e8e624e5641fbccbea29e",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 0,
   "lane": "E",
