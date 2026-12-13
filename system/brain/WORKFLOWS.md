@@ -36,3 +36,6 @@ ck-rev-lead + ck-rev-affiliate-mgr (scorecard, RPM, link checks), ck-str-portfol
 ck-brain picks the 5 highest-value backlog items (D-062) across all bots (BOT_FRAMEWORK.md section 4 order) and runs those
 bots: fixes first, then polishing tomorrow's queue, research for proof, reusable assets, SOP refinement. No posting,
 no governance changes, no credits beyond the day's pace, proven methods only.
+
+## Daily Spy (D-065, 6:41 AM ET, before the morning plan)
+ck-int-trend-scout + ck-int-comp-mgr run skill ck-spy: Meta Ad Library + organic outliers per bucket -> system/spy/<date>.md and spy_library.json -> briefs into formats_library.json (source "spy"), Story briefs into system/story/PROGRAM.md, offer intel to ck-rev-lead, brand-pitch drafts to ck-rev-partnerships (D-066: Brain approves; deals stay with David).
