@@ -15,3 +15,19 @@ Monday: scorecard + the source to cut + one recommendation for David.
 ## 90-day targets
 Day 30: 30 leads, 25 verified brokers, Alex + attorney approvals. Day 60: 60 leads/mo, 10 transfers.
 Day 90: 100 leads/mo, 15 transfers/mo, go/no-go on lead packs.
+
+## Standing rules and approvals (David, 2026-12-13)
+- EMAIL STYLE: every business email is short, gets to the point, professional, 7th-grade reading level.
+- Attorney: DelToro Law (Peter Del Toro). Review request sent 2026-12-13 2:54 PM from david.rtcommercial@gmail.com to Peter
+  (cc Courtney) with the forms PDF: asks (1) review of referral agreement/transfer letter/forms, (2) whether exclusive lead
+  packs sold to licensed brokers for a flat fee paid to R.T Commercial are allowed, (3) his fee. Awaiting reply.
+- David approved all next steps for Coastal Key Digital Studio. Approved and in motion:
+  1. Peter watch: when Peter or Courtney replies, push David with the gist; draft (never send) any reply that agrees to fees,
+     signs, or commits money - those stay with David. Scheduling replies (accepting a proposed time) may be drafted for David.
+  2. Closing automation: when a lead's Stage becomes "Under contract", draft E20 to closings@deltoro.law in RT Gmail drafts.
+  3. Broker recruiting (BROKERNET): starts ONLY after Alex's written approval is recorded here. Then verify each broker's
+     license on DBPR (or their state board) and send at most 10 short first-touch emails a day from david.rtcommercial@gmail.com
+     to brokers' published business addresses; target 25 verified brokers in 30 days.
+  4. Lead packs: decided by Peter's answer; nothing sold before his written OK and Alex's.
+  5. Weekly Treasure Coast market note (RADAR) inside the CEO's Friday memo; reused as nurture content (E04/E06 market_note).
+- Still David-only: money, contracts/signatures, prices, anything Alex or Peter must approve.
