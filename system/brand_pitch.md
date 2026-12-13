@@ -45,3 +45,11 @@ this month. Idea: one disclosed reel showing the stamp kit step by step for matu
 days. Media kit attached; can we send a concept?
 David Hauer, Glow & Brow Lab
 Rules for all: no claims that a real person uses the product; no before/after promises; #ad / Paid partnership on.
+
+### Vetting (Dec 13, before any send)
+- Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
+- BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.
+- Madluvv: TOP PICK. Established (sold at Urban Outfitters, 9k+ product reviews). No partnerships email found yet;
+  only customer care (orders@madluvv.com). Find the creator/partnerships form or IG DM route first.
+- Doresty: HOLD until a real company contact and reviews are found.
+- Rule added: vet every brand (reviews, billing complaints, real contact) before a pitch goes out.
