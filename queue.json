@@ -4069,14 +4069,15 @@
   "date": "2026-12-13",
   "slot": "11:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1ec66e4e5641fbccd22c28"
   },
   "credits": 0,
   "lane": "E",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R27_d13_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R27_d13_up.mp4",
   "history": [
-   "2026-12-12 production 19:41 (Dec 13 grid): re-cut of our own clips (Higgsfield history, no burned text), beats_render, 0 credits; 23 s (D-032); hook on screen from frame 1, pain point first + comment reason (D-020/D-023); Christmas bell bed (Part 4.8); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+   "2026-12-12 production 19:41 (Dec 13 grid): re-cut of our own clips (Higgsfield history, no burned text), beats_render, 0 credits; 23 s (D-032); hook on screen from frame 1, pain point first + comment reason (D-020/D-023); Christmas bell bed (Part 4.8); one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)",
+   "2026-12-13 11:23 posting: Windsor YouTube daily limit (1/day) reached -> Buffer YouTube Short ok"
   ],
   "brain": "approved 2026-12-13"
  },
@@ -4707,14 +4708,16 @@
   "date": "2026-12-13",
   "slot": "11:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1ec6794e5641fbccd231ee",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 23.75,
   "lane": "D",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_X16_d13_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X16_d13_up.mp4",
   "history": [
-   "2026-12-12 production 19:41 (Dec 13 grid): new Higgsfield gpt_image_2_6 still(s) + grok_video_v15_lite clips, 23.75 credits; 23 s (D-032); hook on screen from frame 1, pain point first + comment reason (D-020/D-023); \"Read caption\" cue; one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)"
+   "2026-12-12 production 19:41 (Dec 13 grid): new Higgsfield gpt_image_2_6 still(s) + grok_video_v15_lite clips, 23.75 credits; 23 s (D-032); hook on screen from frame 1, pain point first + comment reason (D-020/D-023); \"Read caption\" cue; one channel (D-017); Brain approved (Part 11 gates 1-9, qa_check PASS)",
+   "2026-12-13 11:23 posting: Buffer FB reel ok (first comment refused by Buffer for reels)"
   ],
   "brain": "approved 2026-12-13",
   "first_comment_fb": "Chair tip: pick a sturdy one with no wheels and push it back against a wall 👍 Hands-free or hands-on today?"
