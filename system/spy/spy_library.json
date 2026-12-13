@@ -1,0 +1,85 @@
+{
+ "rule": "ck-spy SKILL.md (D-065). Structure only, never copy words/footage. Mark stale after 21 days.",
+ "entries": [
+  {
+   "id": "SPY-20261213-1",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-1 | BrowPro (browpro.co) | 6+ creatives live, oldest started Mar 3 2026 (~285 days), 33-62 s | hook: \"flawless brows every time\" promise | offer: standing 50% semi-annual sale, Shop now | PROVEN offer -> GBL: stencil-kit demo + sale-style urgency only if a real affiliate sale exists. Brand-pitch lead (David approves).",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-2",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-2 | Madluvv | started Oct 12 (62 days), 2 ads share the creative, 15 s | hook type: \"3 simple steps\" | structure: place stencil -> stamp -> brush | PROVEN -> GBL 3-step stamp reel (fits D-051 7-15 s). Brand-pitch lead.",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-3",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-3 | Doresty | Nov 4 (39 days), 14 s | hook type: age-callout + insecurity confession (\"finally fixed it at 45+\") | PROVEN -> GBL age-callout hook (matches existing ck-vs-hooks age pattern).",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-4",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-4 | Mazenzo | Nov 3 (40 days), 13 s | hook type: warning + \"did you know\" time-waste stat | -> GBL hook variant (no invented stats; use our own wording).",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-5",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-5 | Hiya (with a doctor creator) | Nov 23 (20 days), 29-32 s | hook type: \"if your [routine] needs help, try this\" | creator-led -> MSL: routine-fix framing for adults (no kids, no medical claims, doctor line per Part 6).",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-6",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-6 | Jacob Nash | Mar 30 (~258 days), 3:36 | hook type: myth-bust \"stop blaming X, it's Y\" | PROVEN long form -> MSL lane F long-form hook (general, hedged facts only, D-055).",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-7",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-7 | Custom Pools by Design | Apr 25 2024 (~600+ days), 28 s | hook type: POV \"you hired us to build your dream...\" | PROVEN -> Story Build Smart: \"POV: you hired me to run your build\" with real project types.",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-8",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-8 | Brevard Tile | Feb 19 (~297 days), 27 s | hook type: \"Thinking about X? Read this first\" | PROVEN -> Story tip frame: \"Thinking about gutting your condo? Watch this first.\"",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-9",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-9 | Pillar Perfect Construction | Aug 1 (134 days), 1:30 | hook type: local alert (\"Flood zone alert!\") | -> Property Playbook: hurricane/flood-zone prep tip (general, no legal advice).",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261213-10",
+   "captured": "2026-12-13",
+   "source": "meta_ad_library",
+   "line": "SPY-20261213-10 | Cooney Homes FL | Aug 1 (134 days), 60 s | hook type: relatable tension (\"outgrown the house, love the neighborhood\") | -> Property Playbook: renovate-vs-move story; \"let's work together\" line fits here.",
+   "status": "fresh",
+   "stale": false
+  }
+ ]
+}

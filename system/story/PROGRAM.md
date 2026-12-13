@@ -161,3 +161,8 @@ How it shows up:
 - Dec 13 11:47 ET (David "yes"): Facebook bio (Public) changed to "Construction PM · FL RE Sales Associate, R.T Commercial Real
   Estate, LLC · CAM · Open to projects" (old: "Restoration and healing of myself and for others is becoming of me. Calling
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
+
+## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
+- Dec 13: open Build Smart lessons with POV ("POV: you hired me to run your build") or "Thinking about X? Watch this
+  first"; Property Playbook with a local alert (flood zone / hurricane prep) or relatable tension ("outgrown the house,
+  love the neighborhood"). These hook types run 4-20 months in Florida contractor ads (Meta Ad Library, Dec 13).
