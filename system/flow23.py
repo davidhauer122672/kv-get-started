@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""flow23.py - lane B (Flow) 23 s video: join 3 Veo shots (8 + 8 + 7 s) and add timed centered text (D-023),
+"""flow23.py - lane B (Flow) video at the D-051 length: join 1-N Veo shots (e.g. one 8 s shot for 7-10 s, 8 + 8 + 7 s for 23 s) and add timed centered text (D-023),
 the AI label throughout and a closing question / CTA card. Production Model section 4, step 6.
 Usage: python3 flow23.py config.json   (or via pipeline.py render, kind "flow23")
 Config: {"clips": [s1, s2, s3], "durs": [8, 8, 7], "out": "...mp4",

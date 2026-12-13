@@ -35,15 +35,16 @@ video (it multiplies the cost); images may use x2-x4 because they are free.
 | Pre-post QA | `qa_check.py` + Brain gates | Part 11 | none |
 | Publish / measure / DMs | Windsor, Buffer, EverSell, Meta | unchanged | Windsor ⇄ Buffer |
 
-## 3. The daily 27 (one channel per post, Part 2; every video 23 s, D-032)
-A 23 s video needs 3 generated shots (8 + 8 + 7 s), so a Flow video costs 30 credits and a Higgsfield one ~29.
+## 3. The daily 27 (one channel per post, Part 2; length per D-051)
+Length per D-051: 7-10 s (no measured reference) = one 8 s shot (Flow 10 credits); a modeled winner's length = 1 shot up to
+8 s, 2 shots up to 16 s, 3 up to 24 s, and so on. (Under D-032 every video was 23 s = 3 shots = 30 Flow credits.)
 | lane | posts/day | engine | credits/day |
 |---|---|---|---|
 | A. Carousels + stills (IG, FB; TikTok photo mode) | 10 | Nano Banana 3 + pipeline + Canva | 0 |
-| B. Scene videos, 23 s (3 x Veo 3.1 Lite 8 s, x1) | 2 | Flow | 60 + 20 retake reserve = 80 Flow |
-| C. Local motion renders, 23 s (animated comparisons, text-motion on Nano Banana art) | 6 | pipeline | 0 |
-| D. AI-host lipsync, motion transfer, transplant T1, 23 s | 3 | Higgsfield (+ ElevenLabs) | ~90 Higgsfield |
-| E. G5 remakes + re-cuts of our own clips, 23 s (new hook, text, cut) | 6 | pipeline on existing footage | 0-10 |
+| B. Scene videos, D-051 length (1-3 x Veo 3.1 Lite 8 s, x1) | 2 | Flow | 60 + 20 retake reserve = 80 Flow |
+| C. Local motion renders, D-051 length (animated comparisons, text-motion on Nano Banana art) | 6 | pipeline | 0 |
+| D. AI-host lipsync, motion transfer, transplant T1, D-051 length | 3 | Higgsfield (+ ElevenLabs) | ~90 Higgsfield |
+| E. G5 remakes + re-cuts of our own clips, D-051 length (new hook, text, cut) | 6 | pipeline on existing footage | 0-10 |
 | **Total** | **27** | | **~80 Flow + ~95 Higgsfield** |
 Flow pace: 80/day x 30 = 2,400 of ~2,500; the first shot each morning unlocks the next day's 50. Higgsfield stays at
 ~100/day. Every new Flow or Higgsfield shot is banked in the asset library so lanes C and E can re-cut it later (Part
@@ -54,11 +55,11 @@ Higgsfield out of credits (D-036): lane D moves to Flow at 2-3 videos a day (60-
 slots become lane C/E posts at 0 credits; never take the Flow balance below 300 before the Flow reset.
 
 ## 4. One video, start to finish (lane B)
-1. Brain picks a usable TOP `format_id`; hook writer writes the frame-1 line (J1), the 23 s beat sheet (3 shots) and cover moment.
+1. Brain picks a usable TOP `format_id`; hook writer writes the frame-1 line (J1), the beat sheet at the D-051 length and cover moment.
 2. Prompt engineer writes 3 start-frame prompts from the reference post's look (D-014) and the cast bible.
 3. Nano Banana 3, 9:16, 2K, x4 (free) per shot -> pick the best frames; save new faces as Flow Characters.
 4. Brain approves inside the lane and credit pace (D-034); the prompts, model, outputs, credits (30) and balance after go in the ledger.
-5. Veo 3.1 Lite, Frames mode, 9:16, x1, three shots (8 + 8 + 8 s, trimmed to 23). One retake max per video.
+5. Veo 3.1 Lite, Frames mode, 9:16, x1, as many 8 s shots as the D-051 length needs, trimmed to it. One retake max per video.
 6. Free upscale to 1080p, download, host, `pipeline.py render` joins the shots and adds hook text, labels, CTA cue, cover.
 7. `qa_check.py` + Brain gates; queue on exactly one channel; Windsor/Buffer post; metrics feed the evening review.
 
@@ -69,7 +70,7 @@ slots become lane C/E posts at 0 credits; never take the Flow balance below 300 
 - Never the same file on two channels; re-cuts follow Part 2.3.
 
 ## 6. What David approved (D-033)
-Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split (23 s videos, D-032); Nano Banana 3 becomes
+Flow joins Part 10 as the second production budget (~2,500 credits/cycle) with this lane split (D-051 lengths); Nano Banana 3 becomes
 the default for all stills, carousels and start frames; Veo 3.1 Lite x1 the default scene-video engine; Higgsfield
 focuses on lipsync, motion transfer and T1; Brain approves generations within both budgets (D-034, no approval card).
 
@@ -77,5 +78,5 @@ focuses on lipsync, motion transfer and T1; Brain approves generations within bo
 One long-form video per page per week (MSL first this week, GBL next, then CEC), skill `ck-longform-scripts` (SRC-005).
 Clip rows: one sentence (<= 18 words) per 8 s clip; start stills in Nano Banana 3 (0 credits), one empty-room still per
 location; clips in Flow Veo 3.1 Lite, Frames mode, 9:16, x1 (10 credits each); ~20 clips + 30% redo = ~260 credits.
-On a long-form day lane B makes one fewer 23 s video (frees ~80). Edit: whole cut 1.15x, 1080x1920, no music, punch-ins,
+On a long-form day lane B makes one fewer short video (frees ~80). Edit: whole cut 1.15x, 1080x1920, no music, punch-ins,
 word check against the script; delivery gate: no known defect is posted. Logged in the ledger with "lane F".

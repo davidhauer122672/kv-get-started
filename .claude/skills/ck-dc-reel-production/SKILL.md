@@ -1,9 +1,9 @@
 ---
 name: ck-dc-reel-production
-description: SRC-007 render craft and credit discipline for Coastalkey's 23-second videos already in the grid - motion-transfer settings, on-screen text finishing, desktop-upload checks. Use in the production run for lane D (Higgsfield) and when finishing any video's text layer.
+description: SRC-007 render craft and credit discipline for Coastalkey's short videos (length per D-051) already in the grid - motion-transfer settings, on-screen text finishing, desktop-upload checks. Use in the production run for lane D (Higgsfield) and when finishing any video's text layer.
 ---
 # Reel production craft (SRC-007)
-Bound by COMPENDIUM Parts 4 (craft, 23 s, D-032), 6.5 (originality, D-004) and 10 (budgets, D-033/D-036). The lanes and slot count come from `production_model.md` and `daily_plan.md`. This skill changes neither.
+Bound by COMPENDIUM Parts 4 (craft, length D-051), 6.5 (originality, D-004) and 10 (budgets, D-033/D-036). The lanes and slot count come from `production_model.md` and `daily_plan.md`. This skill changes neither.
 
 ## 1. Motion transfer (Higgsfield Genjutsu, lane D only)
 - **Motion driver:** our own footage, licensed stock, or our own riser. **Never a competitor clip (D-004).** DC's "replace her in @video" on downloaded reels is REJECTED.
@@ -11,7 +11,7 @@ Bound by COMPENDIUM Parts 4 (craft, 23 s, D-032), 6.5 (originality, D-004) and 1
   - Default: Genjutsu **Lite @ 720p**.
   - If Lite glitches: standard Genjutsu @ **480p**.
   - **Never standard @ 720p.**
-  - Trim the driver to the beats actually needed before upload (cost scales with length). Extend to 23 s with more beats of the same format (D-032), not with a longer transfer.
+  - Trim the driver to the beats actually needed before upload (cost scales with length). Match the D-051 length (the winner's own, else 7-10 s), not with a longer transfer.
 - **Prompt hygiene:**
   - Reference images are @-tagged in a fixed order: @image1 = cast reference, @image2 = product or prop.
   - Always end with "remove any on-screen text and unwanted elements".

@@ -29,7 +29,7 @@ Bound by `system/brain/COMPENDIUM.md` (it wins over this skill) and `governance.
 - **Rejected (Compendium wins):**
   - Competitor clips as motion drivers, i.e. Genjutsu "replace her in @video" (D-004).
   - Invented life stories and first-person product use ("I take", "my secret weapon", "everything I use") (Part 5).
-  - The 7–13 s length (D-032 = 23 s).
+  - The 7–13 s length (D-051: measured winner length, else 7-10 s).
   - Same post on IG + FB (D-017).
   - Preserving competitor carousel text word for word (Part 6.5).
   - "Reversal" tie-ins in the avatar catalogue (Part 6.1).

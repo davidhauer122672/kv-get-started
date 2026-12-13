@@ -24,7 +24,7 @@ All rules in `system/brain/COMPENDIUM.md` win over this skill (claims, labels, c
 | S3-DgGAHO | 1.2K comments | bottom only | car selfie, text block "5 things to start now" | GBL seasonal: "5 things to start before Christmas" |
 
 ## Rules carried from the source that already match our Compendium
-- 23 s (Compendium 4.1, D-032); crop long references to their best 23 s, extend short ones with more beats.
+- Length (Compendium 4.1, D-051): the reference reel's own measured length; 7-10 s when none is measured.
 - No freeze frames; every clip moves.
 - Transformations: same spot, same framing, hard cut, each half 3-5 s, the AI age label on both halves. Frame as
   strength or feeling good. Never weight, scale numbers or "Day 1 / Day 31" results, and never credit a product.

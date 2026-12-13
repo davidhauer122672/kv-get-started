@@ -1513,3 +1513,10 @@ the 19:41 run should paste prompts into the library at generation time. (3) Open
   (two separate items per D-017 one channel each). Lane F, ~260 Flow credits, Dec 16 production run.
 - Week of Dec 21: GBL long form, Store CTA ("cheap finds that work as well as the luxury ones" -> saved the best for last:
   the brow stamp), keyword BROWS. Week of Dec 28: CEC recipe long form (calm-evening drink), keyword UNWIND.
+
+## D-051 (Dec 13 9:15 AM): length follows the sources, D-032 aborted
+Every brief above that says "23 s" now means the D-051 length: the modeled winner's measured length (formats_library
+length_s; e.g. B17 23 s, A01/A02 originals ~20 s), else 7-10 s. Items already made at 23 s (today's queue) post as made.
+Flow lane B drops to 10 credits per 7-10 s video; freed credits go to more lane B videos and lane F long form.
+Watch item for the evening review: our own Dec 10-11 data had 6-10 s re-cuts at 31-63% skip vs < 25% for the ~20 s
+A01 originals; judge the first 7-10 s posts on the same 24 h line and report it to David.
