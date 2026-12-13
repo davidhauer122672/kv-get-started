@@ -36,3 +36,21 @@ Results reviewed every Sunday in the evening review (story views, replies, STUDI
 - GBL follow-up reel, posted Dec 9: 38,551 views, 192 likes - https://www.instagram.com/reel/DgtSQqVh3VW/
 Rule: the biggest current win leads the "Win of the Day" drop and every weekly recap; the number shown is the live count
 on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
+
+## v2 rebuild (Dec 13 10:30, from research: Meta Content Monetization rules, Stories benchmarks, SRC-009 L10/L43)
+Rules that change production:
+- Every video frame is 10-15 s (Meta: content under 10 s and views under 5 s do not count as qualified views). Story #1 (8 s) is extended before posting.
+- Audience Public on every Story (non-public content earns nothing); AI label switched on (realistic AI video + cloned voice).
+- 4 frames a day (SRC-009 L10 "2-4 method": 4 stories/day), all original: David's avatar in his voice, screen recordings of his own dashboards/pages, his own page posts with his commentary on top (no plain reshares, no other creators' clips).
+- Frame 1 always carries the strongest real number (live count, never rounded up).
+- Every day ends on an interaction sticker (poll / question / slider); replies get answered the same day.
+- No engagement bait ("watch till the end", "share to win").
+30-day arc (SRC-009 L43): days 1-10 introduce David + the studio and the wins; days 11-20 value (how it works, lessons, mistakes;
+"comment/DM part 2"); days 21-30 soft sell ("DM STUDIO" -> free MSL checklist, the $9 guide once Beacons is live, and the
+studio offer); after day 30: value / value / soft sell rotation.
+Day 1 (rebuilt): F1 12 s avatar "One of my AI pages hit 199,454 views in 6 days. Here's how I built it." · F2 12 s screen
+recording of the reel and its view count with David's voiceover · F3 10 s "3 pages, 27 posts a day, zero cameras" + page tags
+"Tap to follow" · F4 poll "Want me to show you how it works?" (Show me / Just watching).
+Money paths: (1) Facebook Content Monetization (invite-only; David submits the interest form in the Facebook mobile app:
+Professional dashboard > Monetization > Content Monetization); (2) traffic to the three pages (keyword DMs, affiliate links);
+(3) the $9 guide via Beacons; (4) STUDIO DMs for the build-it-for-you offer later.
