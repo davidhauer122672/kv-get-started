@@ -1563,6 +1563,8 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
 - File: v/GBL_LF01_web.mp4 (media branch). Plan: glow/GBL_LF01_plan.md.
 
 ## Long-form queue (D-073, D-024 cap 1/page/week)
+- MSL wk Dec 14-20: MSL_LF01 (LF-C pain-hook, Joan, ENERGY), packet PASS, est 169 Flow credits.
+- GBL hook bank (reuse LF01 body, ~26 credits each, PASS): GBL_LF01C, GBL_LF01D, GBL_LF01E - next after the LF01 vs LF01B verdict.
 - GBL wk Dec 14-20: GBL_LF01B hook swap on the LF01 body (Loom 633f81c2 method), packet PASS, est 26 Flow credits.
 - GBL wk Dec 21-27: GBL_LF02 (LF-F drugstore swaps), packet PASS, est 169 Flow credits (David's AI Pro).
 - GBL wk Dec 28-Jan 3: GBL_LF03 (LF-B fancy vs simple podcast), packet PASS, est 156 Flow credits.

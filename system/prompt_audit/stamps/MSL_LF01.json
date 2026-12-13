@@ -1,0 +1,30 @@
+{
+ "id": "MSL_LF01",
+ "verdict": "PASS",
+ "audited_at": "2026-12-13T23:39Z",
+ "runtime_s": 90.43,
+ "pain_point": "hitting a wall of tired by 2 pm after 50",
+ "solution": "four daily habits (morning light, protein breakfast, walk after lunch, water before coffee) plus NAD+ as one inside habit",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 13.9-48.7s of 90.4s",
+  "est 169 credits (13 new clips x 10 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "aa3257cc54bbdd6e3204ae45efb2e9572b5045e0ee6af5f6a8d924e62ad61688",
+  "34644a50384c6002b1df91339adf8f10f5edd03b711484cbe8f06af513621a9a",
+  "e0674395c2d535a6a7a2e4940aa966ed19d439b9f7bcd16c840cac85f0ab1311",
+  "b5b7648dacbe8e5ef129d958b85dd4f2c42ef39f270a4809076d5626b1362d8a",
+  "48e84f699dcde50a60c4ca9f880277357d7888c035978628d34d311580588b0e",
+  "0f333bf6e6f7cff3063911b1153017366343a1ab34db7ef0c7ca94e39f817817",
+  "0b3c9f3ac44cc8033aa4fb573aabed24e38671fcc37c78f17ef9021ef7b47be5",
+  "a2081c3e582feb66041c3ebc70750441709b1ff380c00e9fb925448594bf0e24",
+  "195b66671f04710e4e86ee13214517617496b24129922fdc6375698bfe41fd92",
+  "5426b0a32aa2e05ed95b6f0e29cee2fcf7f9f6cef11029ed7ca46e748e7dd85a",
+  "22890ec633db9434543c36ef03de54084efb6ea68cd7776dfb7db51af8daccba",
+  "fdc8befd49a5aa1bdb39e8022a011d89a5c5ebad17073c524242aaad798357f5",
+  "401c9287c71f063c6f749e5df304ae1cf849cd5a02e3bade8082ab0f7200ce35",
+  "b286a68d8a79a97dfd247a762b275a1aa887e10d7e38c795f983006fd402cf13"
+ ]
+}

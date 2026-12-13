@@ -1,0 +1,29 @@
+{
+ "id": "GBL_LF01D",
+ "verdict": "PASS",
+ "audited_at": "2026-12-13T23:39Z",
+ "runtime_s": 90.43,
+ "pain_point": "face looks more tired than she feels at 62",
+ "solution": "kitchen rice and flaxseed cream routine, plus NAD+ as one inside habit",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 13.9-55.7s of 90.4s",
+  "est 26 credits (2 new clips x 10 + 30% redo; 11 reused)"
+ ],
+ "prompt_sha256": [
+  "aeef6c1dbe353d6319a6f766731b1aca661df6d8a8a805256b0d6d39390cf6fb",
+  "d9f35f5e6ae3e25c69cdc775e28e17796a6c4dae7e670fb9e2feb870f5a53895",
+  "e831b8a9d919ef66372306d4f11aaf3c2552d455e6a9bba3d3b606d25aa512f2",
+  "f48ccf8cfbed19d5bdd7608b557cd28ff0b9bc08a91bb79113b26f389b75653d",
+  "0550cf70cc681ce5fba90f2905023ce0375b33836a7b65f2e82be5e5654e87b2",
+  "e2fb308a5065fa41623524dc407d3c7fc882b5225c700a40d1a8419427ee96ae",
+  "1678ba05dd0c6ecac5ca903cda89a0cfbb1c50f18140730c547863ac9c2d9563",
+  "6283f723d163e5f46171cf387554ae7dc7996fd03974788421d3678daf5ced0d",
+  "08d5bef36dca3e0b71b669af9ec5aa1a450f92d096d8e44cf50e1c1616d09b0b",
+  "7c6a7e173292884908e50c87d24da421ad64478b301776d8b45f2c58481f6ce4",
+  "f59faa4c78285005bbb233eaf74cb554b6f8bf86e12a2d6cae189d89ace7298a",
+  "66c7d741911db6a9ee02b8a94fbbfa7fae132eb86db5f5f2b09793d07ddf10d1",
+  "d64bdbf1b8dc2f86d1b14dc73a31e937de335590840582a6c75ef9799615d9ef"
+ ]
+}
