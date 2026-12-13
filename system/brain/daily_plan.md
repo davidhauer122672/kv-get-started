@@ -1365,3 +1365,4 @@ clip names, GBL_X11 rendered 18.7 s). ck-qac-mgr observation: hooks sit at ~21-3
 "dead center"; sent to David as P-019, nothing changed. 0 compliance incidents: no bot paused, no SOP replaced.
 **Governance:** P-019 added (D-023 hook height); evidence added to P-011 (David's 3 IG extras put MSL IG at 5 and GBL IG at 4 posts).
 **Compendium:** v1.18, compendium_check in sync; nothing recorded tonight.
+**21:24 confirmation:** GBL_R19 (FB), GBL_R24 (YT) and MSL_X15 (YT) posted ok via Buffer at 21:22: 27 of 27 grid posts out, 3 per channel.
