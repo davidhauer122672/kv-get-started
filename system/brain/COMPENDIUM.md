@@ -1,5 +1,5 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.29, 2026-12-13) — LIVING DOCUMENT
-Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 50-bot staff.
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.31, 2026-12-13) — LIVING DOCUMENT
+Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
 working detail; **where any file, skill, prompt or habit disagrees with this Compendium, this Compendium wins.**
