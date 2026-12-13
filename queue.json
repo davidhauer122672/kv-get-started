@@ -4835,5 +4835,46 @@
    "2026-12-13 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; D-051 length; centered pain-point hook + comment-reason card, D-020/D-023)"
   ],
   "brain": "approved 2026-12-14"
+ },
+ {
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "test_arm": "copy",
+  "remake_of": null,
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "credits": 0,
+  "lane": "B",
+  "id": "CEC_F03",
+  "page": "CEC",
+  "channel": "facebook",
+  "format_id": "C04",
+  "format_source": {
+   "account": "miajoneswellness",
+   "library_id": "C04",
+   "outlier": "495.0x, 4.46M views (formats_check Dec 13: USE, fresh to Jan 20)",
+   "recipe": "format_recipes.md HEALTH R3 (calm-evening framing, Evelyn & Walt); 03 ET Dec 13 slot map (CEC FB 09:20 top)",
+   "length_s": 27
+  },
+  "cover_offset_ms": 10000,
+  "slot": "09:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "flow_credits": 40,
+  "caption": "Evenings a little too quiet once it's dark by five? \u2744\ufe0f\nEvelyn waits by the door with her tea, and Walt never just walks in: there's always a little shuffle first.\nWhat does yours do at the door? Tell us below \ud83d\udc47\nTap follow and spend a slow evening with us again tomorrow\nAI-generated video. Evelyn and Walt are AI characters.\n#calmevenings #over60couples #winterevenings #slowliving\nGeneral education, not medical advice.",
+  "first_comment_fb": "Walt's oranges are for tomorrow's breakfast \ud83c\udf4a Who's the dancer in your house?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_F03_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_F03_d14_up.mp4",
+  "history": [
+   "2026-12-13 Flow morning videos (lane B, D-033): 4 x Veo 3.1 Lite 8 s Frames shots (Walt arrives with oranges, doorway shuffle, scarf tug laugh, slow dance under the lantern) from Nano Banana 3 start frames with Flow Character Evelyn CEC and new Flow Character Walt CEC (saved this run); all first-try; free 1080p upscale; joined 7 + 7 + 6.5 + 6.5 s = 27 s (D-051: C04 measured length 27 s) with system/flow23.py; one channel (D-017)",
+   "2026-12-13 Flow morning run: Brain approved (Part 11 gates 1-9; qa_check PASS; D-051 length; centered pain-point hook + comment-reason card, D-020/D-023)"
+  ],
+  "brain": "approved 2026-12-14"
  }
 ]
