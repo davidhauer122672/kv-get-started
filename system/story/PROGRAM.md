@@ -62,6 +62,10 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   @mindandsleep.lab, YouTube @glowandbrowlab. Followers 769 at posting (722 at pro-mode switch).
 - Web composer limits (facebook.com/stories/create): video/photo + AI label only; no poll, mention or link stickers.
   Interaction = "reply SHOW ME" until stickers are added from the phone app. Banners must sit below y=330 (FB header).
+- Dec 13 18:30 ET (daily task run): Day 1 already posted today -> no new Story, 0 Flow credits, no opportunity line.
+  Friend requests: none pending. Notifications: likes only (Day 1 Story, pinned post), no comments to answer.
+  Messenger locked behind the chat-restore PIN (not entered) -> unread Story replies/DMs could not be read; preview only:
+  Brian Moran "Quick question so I can send y..." (12m). Followers 770.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
