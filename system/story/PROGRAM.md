@@ -158,3 +158,6 @@ How it shows up:
 - Truth rules: team sales/listings are the team's (Juan, Jorge, Alex...), never shown as David's own deals; a listing is
   featured only with the listing agent's and broker's OK; the firm's "$195M+ closed" figure is the broker's, quote it as
   his if used. David's own wins come from his resume (renos, STR, construction projects).
+- Dec 13 11:47 ET (David "yes"): Facebook bio (Public) changed to "Construction PM · FL RE Sales Associate, R.T Commercial Real
+  Estate, LLC · CAM · Open to projects" (old: "Restoration and healing of myself and for others is becoming of me. Calling
+  out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
