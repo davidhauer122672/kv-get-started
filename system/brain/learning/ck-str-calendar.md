@@ -16,3 +16,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-11 (morning plan 07:44 ET): slot check: every account 3 posts >= 2 h apart, one channel per item, CEC 18:20 middle on the odd date. Result: 0 conflicts. Candidate lesson: none.
 - 2026-12-12 (morning plan 07:4x ET): even-date rotation checked: CEC 18:20 bottom (magnesium), GBL IG BROWS after Dec 11 RADIANT; Dec 13 odd = RADIANT, CEC middle. Candidate lesson: none.
+- 2026-12-13 (morning plan 07:44 ET): slot check: every account 3 posts >= 2 h apart, one channel per item, odd date so CEC 18:20 middle; Dec 14 even = BROWS, CEC bottom. Result: 0 conflicts. Candidate lesson: none.

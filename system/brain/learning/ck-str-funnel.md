@@ -19,3 +19,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-11 (morning plan 07:44 ET): bottom slots: MSL_X09 WINDDOWN, GBL_X06 RADIANT (rotation after BROWS Dec 10), both in KEYWORDS_LIVE; HAIRLINE/NAILPEN not offered. #ad today MSL 1 / GBL 1 / CEC 0. Candidate lesson: none.
 - 2026-12-12 (morning plan 07:4x ET): funnel tags present on all 27 and match the grid; keywords offered only WINDDOWN, BROWS (live); CEC link-in-caption D-022; #ad 1 per page. Candidate lesson: none.
+- 2026-12-13 (morning plan 07:44 ET): funnel tags on all 27 match the grid; keywords offered only WINDDOWN (MSL_X18) and RADIANT (GBL_X11), both live; #ad MSL 1 / GBL 1 / CEC 0. Candidate lesson: none.
