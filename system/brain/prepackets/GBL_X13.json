@@ -1,0 +1,37 @@
+{
+ "id": "GBL_X13",
+ "page": "GBL",
+ "channel": "instagram",
+ "category": "beauty",
+ "funnel": "bottom",
+ "format": "video",
+ "format_id": "B30",
+ "format_source": {
+  "account": "beutybliss_babe",
+  "library_id": "B30",
+  "outlier": "61.8x, 312.3K views, 2,623 likes, 394 comments (formats_check Dec 14: USE to Dec 20, D-076 qualified)",
+  "recipe": "format_recipes.md BEAUTY R1 (quick demo variant); skill ck-brow-stamp-videos"
+ },
+ "test_arm": "copy",
+ "remake_of": "GBL_V01",
+ "cover_offset_ms": 1000,
+ "caption": "#ad Brows taking forever on rushed mornings? 🎄\nStamp, press, done: the Solae brow stamp gives fuller-looking brows in seconds, no steady hand needed.\nBefore the first press, tap the stamp once on the back of your hand so the print starts soft.\nComment BROWS and The 7-Day Soft-Brow Checklist for Women Over 50 lands in your DMs, our brow-stamp pick inside (affiliate link) 💌 Follow us first so the DM can reach you.\nShopping for a mom who has given up on pencils? Share this with her 🎁\nPencil or stamp on your busiest mornings?\nAI-generated demo video. Dee is an AI character. Results vary.\n#browstamp #easymakeup #over50beauty #thinbrows",
+ "first_comment": "#ad BROWS below sends the soft-brow checklist to your DMs (brow-stamp pick inside, affiliate link) 🤎 Small tip: one light press beats two heavy ones. AI-generated demo. Results vary.",
+ "is_ai_generated": true,
+ "ai_host": false,
+ "ad": true,
+ "affiliate": true,
+ "keyword": "BROWS",
+ "date": "2026-12-14",
+ "slot": "20:20",
+ "platforms": {
+  "instagram": "pending"
+ },
+ "credits": 0,
+ "lane": "E",
+ "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X13_d14_up.mp4",
+ "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X13_d14_up.mp4",
+ "history": [
+  "2026-12-14 improvement shift 03 ET: PRE-PACKET for the morning plan (evening review Dec 13 brief: refill GBL IG 20:20 bottom after GBL_LF01B hold). Re-cut of our own GBL_V01 footage (different cut from GBL_R41: car press -> aisle press -> car reveal), old text bands blurred, beats_render, 8.5 s (D-051 7-10 s, B30 has no measured length), Christmas bell bed (Part 4.8), pain first + keyword on frame 1 (D-020/D-023/D-072), Read caption cue, 0 credits. NOT queued: the morning plan queues it with pipeline.py and the Brain approves it."
+ ]
+}

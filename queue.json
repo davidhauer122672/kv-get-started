@@ -5174,7 +5174,7 @@
   "test_arm": "copy",
   "remake_of": "GBL_X09",
   "cover_offset_ms": 1000,
-  "caption": "Think you're too old for matching holiday sweaters? \u2764\ufe0f\nDee's style rule at 62: one bold colour near the face, like a red knit or a berry lip, and everything else kept simple.\nRed knit on Dee or on Kayla: your vote? \ud83d\udc47\nFollow Glow & Brow Lab for style ideas that never ask your age\nAI-generated video. Dee and Kayla are AI characters.\n#over60fashion #christmasjumper #motherdaughter #boldcolour",
+  "caption": "Think you're too old for matching holiday sweaters? \u2764\ufe0f\nDee's style rule: one bold colour near the face, like a red knit or a berry lip, and everything else kept simple.\nRed knit on Dee or on Kayla: your vote? \ud83d\udc47\nFollow Glow & Brow Lab for style ideas that never ask your age\nAI-generated video. Dee and Kayla are AI characters.\n#over60fashion #christmasjumper #motherdaughter #boldcolour",
   "is_ai_generated": true,
   "ai_host": false,
   "ad": false,
@@ -5188,7 +5188,8 @@
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)",
+   "2026-12-14 improvement shift 03 ET: caption age reference removed ('at 62'); ages appear only as on-screen labels (Compendium 5.2); ck-cre-caption-writer + ck-qac-health; qa_check PASS"
   ],
   "brain": "approved 2026-12-14",
   "first_comment_fb": "Dee's berry lip wins it for us \ud83d\udc84 Who's your pick?",

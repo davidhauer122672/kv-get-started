@@ -1,0 +1,19 @@
+{
+ "out": "v/GBL_X13_d14_up.mp4",
+ "segments": [
+  {"file": "v/GBL_V01_sparse_brows_look.mp4", "start": 15.5, "end": 18.5},
+  {"file": "v/GBL_V01_sparse_brows_look.mp4", "start": 10.0, "end": 12.5},
+  {"file": "v/GBL_V01_sparse_brows_look.mp4", "start": 20.0, "end": 23.0}
+ ],
+ "blur_bands": [[30, 385], [1440, 450]],
+ "keep_audio": false,
+ "bed": "christmas",
+ "hook": ["Brows take forever every morning?", "Comment BROWS for the 7-day checklist"],
+ "beats": [
+  {"t0": 0.0, "t1": 3.0, "text": "Press the stamp to the brow"},
+  {"t0": 3.0, "t1": 5.5, "text": "No steady hand needed"},
+  {"t0": 5.5, "t1": 9.0, "text": "Fuller-looking brows in seconds"}
+ ],
+ "read_caption": true,
+ "ai_label": "AI-generated demo. Results vary."
+}

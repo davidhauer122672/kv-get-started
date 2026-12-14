@@ -1723,3 +1723,30 @@ Remake priorities (G5): MSL_V01, MSL_V02, GBL_A01/R15 series (GBL_X10 at 24 h), 
 Bottom slots: MSL IG WINDDOWN duel, GBL IG BROWS/RADIANT rotation, CEC even dates (Dec 14, 16, 18, 20) mobility #ad.
 Long form: lane PAUSED until every packet's spoken-age line is rewritten and re-audited (MSL_LF01 held, packets/held/).
 Week target to watch (Part 12): >= 2% engagement on 1 post per page; first keyword comments on bottom posts (0 so far).
+
+## Improvement shift 2026-12-14 03 ET (Brain; 0 credits)
+Last commit 21:42 ET Dec 13 (CEO evening), no collision. Queue before: 27 Dec 14 items, 26 live + GBL_LF01B held; `qa_check --queue` 27/27 PASS.
+### 1. Fix: GBL IG 20:20 bottom refill after the GBL_LF01B hold (evening review brief; ck-pro-editor + ck-cre-caption-writer + ck-qac-health)
+LF01B re-edit not used (the long-form lane is paused until re-audit, and the voice track was not re-checked from this run). Built the brief's
+second choice as a **pre-packet, not queued**: `system/brain/prepackets/GBL_X13.json` + render `v/GBL_X13_d14_up.mp4` (config `GBL_X13_render.json`).
+GBL IG bottom, **BROWS** (rotation X06 RADIANT, X07 BROWS, X11 RADIANT -> BROWS; HAIRLINE/NAILPEN not live), format **B30** (USE to Dec 20,
+D-076 qualified: 394 comments, IS 4,593; S3-DfHl5m behind GBL_X11 is no longer USE). 0-credit lane E re-cut of our own GBL_V01 footage in a
+different order from GBL_R41 (car press -> aisle press -> car reveal), V01's burned text blurred, 8.5 s (D-051), Christmas bed, hook pain first +
+keyword from frame 1, beats carry the approved Solae fact, Read caption cue. Frame check 0.1/1.5/3.5/5/7.5/8.4 s: hook centered, AI label, no old
+text visible, every clip moves. Standalone `qa_check` PASS; 0 caption collisions with GBL captions since Dec 7 (D-021/D-056).
+**For the 07:43 morning plan:** to queue it, first take GBL_LF01B off Dec 14 (daily_caps counts held items: with X13 added GBL IG = 4 and GBL
+page 13 -> BLOCK), then `pipeline.py queue add` from the packet, re-run `qa_check --queue`, Brain approval (Part 11). If not approved, GBL IG runs 2 of 3.
+### 2. Polish/QA: Dec 14 captions scanned for spoken/stated ages and first-person product use (ck-qac-health)
+1 hit: **GBL_R37** (GBL FB 12:20) caption "Dee's style rule at 62" = age outside an on-screen label (Part 5.2). Reworded to "Dee's style rule:"
+in the queue; qa_check PASS. 0 first-person product lines.
+### 3. Research: formats_check --write; Dec 15 view (ck-int-comp-mgr)
+Dec 15 USE pool: beauty 10, health_msl 6, nad_dfy 6 (N502 and N506 expire after Dec 14), transplant 7, longform 3, health_cec 2, animated_comparison 2.
+Bottom-only usable: B12 (to Dec 24), N504, N507 (both ruled out under 6.1 on Dec 10). CEC still 2 formats (P-021 evidence, unchanged).
+### 4. Plan: Dec 15 bottom map for the 19:41 production (ck-str-plan-mgr)
+Odd date: bottoms MSL IG (WINDDOWN) and GBL IG only. GBL IG rotates to **RADIANT**; S3-DfHl5m is no longer USE, so the candidate is **B12**
+(elenaskintips "no.1 essential" + comment keyword, 14K likes / 7,942 comments) framed as the no.1 evening *habit* (pain first: skin looking tired
+by afternoon), NAD+ only as the featured pick in the caption with the GLOW fact, #ad, doctor line and "General education, not medical advice";
+never "the no.1 product" or an outcome claim. MSL IG WINDDOWN: own-riser A01 family (MSL_V01/V02 G5) as on Dec 14.
+### 5. Carried for the evening review
+GBL_X13 decision (if the morning plan did not queue it); qa_check counts held items in daily caps (tooling note for ck-ops-sysadmin, a qa_check
+change is a proposal); P-020 to P-023 still with David.
