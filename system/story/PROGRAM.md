@@ -193,3 +193,18 @@ How it shows up:
 - Next Property Playbook: self-reveal pattern interrupt "Wait. I've built inside half these buildings and never told you
   what's behind the walls." or before-you-buy "Buying a Florida condo? Check this before you sign." (34-46 d ads,
   SPY-20261214-10). Team listings stay the team's; no legal advice.
+
+## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
+- Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
+  Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends
+  with "Send David Hauer a message on Facebook"). Same PDF: v/diy/Remodel_Build_Order_Checklist.pdf.
+- Web Story composer has no link sticker, so the ask is a reply keyword: last frame of every Build Smart day (Mon, Thu)
+  and today's 6:23 PM run: "Doing a remodel? I made a free checklist: the 12 steps in the order the pros do them.
+  Reply CHECKLIST and I'll send it." This frame counts as the day's interaction ask; the "let's work together" line
+  stays max one per day on another frame (or folded in: "...and if you want a hand with the build, let's talk").
+- Replies "CHECKLIST" (any case/spelling close to it): answer the same run in Messenger with exactly:
+  "Here you go! Free Remodel Build Order: https://coastal-key-property-management-llc.kit.com/a4a162d98e  Enter your
+  email and it lands in your inbox. Any questions about your project, just message me. - David"
+  (wording approved by David's Dec 14 request; nothing else sent; log name + date in the daily report).
+- Count signups from Kit (Subscribers) in the evening review; target: first 10 signups by Dec 28 freeze.
+- When David is on the phone app: a link sticker to the same URL can replace the reply ask.
