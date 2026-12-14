@@ -13,6 +13,8 @@ BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversin
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
+D086 = '2026-12-15'  # D-086 hook/emotion/interaction/perfection fields required on new items
+EMOTIONS = {'curiosity', 'surprise', 'relief', 'humor', 'nostalgia', 'belonging', 'pride', 'hope', 'satisfaction'}  # positive pulls only; no fear-mongering or shame
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'STRONG'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
 
 def check(it):
@@ -27,6 +29,14 @@ def check(it):
     if cat and page == 'GBL' and cat != 'beauty': E.append('GBL must be category beauty')
     if 'AI-generated' not in cap and 'AI-generated' not in cap.replace('AI-generated', 'AI-generated'): E.append('caption lacks "AI-generated" label')
     if not it.get('is_ai_generated', True): E.append('is_ai_generated must be true')
+    # D-086 (David Dec 14 4:35 PM): every new post names its proven hook, the emotion it pulls and the interaction it asks for
+    if str(it.get('date') or '') >= D086 and not str(it.get('brain') or '').startswith('approved'):
+        if not it.get('hook_id'): E.append('D-086: missing hook_id (the proven hook structure: format_id, hook library id or own riser id)')
+        if (it.get('emotion') or '').lower() not in EMOTIONS: E.append(f'D-086: emotion must be one of {sorted(EMOTIONS)}')
+        ask = (it.get('interaction_ask') or '').lower()
+        if ask.split(':')[0].strip() not in ('comment', 'follow', 'save', 'share'): E.append('D-086: interaction_ask must start with comment/follow/save/share + the reason')
+        elif not re.search(r'comment|follow|save|share|\?', cap, re.I): E.append('D-086: caption does not carry the interaction ask')
+        if not it.get('perfection_check'): E.append('D-086: missing perfection_check (3 stills checked: hook frame 1, safe zone, captions, AI label, cover)')
     claim_txt = FDA_LINE.sub('', txt)
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
     if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')
