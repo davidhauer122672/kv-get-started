@@ -5341,5 +5341,42 @@
   "first_comment_fb": "Back-of-hand test first, always \ud83e\udeae Yes or no on the stamp?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R41_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R41_d14_up.mp4"
+ },
+ {
+  "id": "GBL_R42",
+  "page": "GBL",
+  "channel": "youtube",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "M10",
+  "format_source": {
+   "account": "wellnesswithyoli",
+   "library_id": "M10",
+   "outlier": "2.90M views, 36K likes, 598 comments (formats_check Dec 14: USE)",
+   "recipe": "format_recipes.md HEALTH R1 (age-label lineup)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_X09",
+  "cover_offset_ms": 1000,
+  "caption": "Too old for a holiday sweater? Dee doesn't think so \ud83c\udf84\nHer easy rule: one bold colour near the face, like a red knit or a berry lip.\nWho wore it better? \ud83d\udc47\nSubscribe for style ideas at any age\nAI-generated video. Dee and Kayla are AI characters.\n#shorts #over60style #holidaysweater #momanddaughter",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "21:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R42_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R42_d14_up.mp4"
  }
 ]
