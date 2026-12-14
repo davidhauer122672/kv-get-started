@@ -42,7 +42,8 @@ and every other product are paused.
   claim results without training, never promise muscle, weight, memory or energy outcomes, never give a dose.
 - Every product post and DM: "#ad", "(affiliate link)", "Talk to your doctor before starting a supplement.", the FDA
   line, "AI-generated", and "General education, not medical advice."
-- Before scaling either product: attorney review of this wording (DelToro Law), drafted for David's approval.
+- Wording review: no outside attorney (David, Dec 14). Every product post and DM passes the in-house claims check
+  (ck-qac-health + qa_check.py) against this approved-wording list; anything new goes to David first.
 
 ## 5. Three posts a day (Instagram only)
 | Slot (ET) | Funnel | What it is |
