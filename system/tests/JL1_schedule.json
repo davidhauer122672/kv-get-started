@@ -1,0 +1,94 @@
+{
+ "test": "JL1",
+ "page": "MSL",
+ "window": [
+  "2026-12-15",
+  "2026-12-21"
+ ],
+ "report_due": "2026-12-22",
+ "linda_slots_per_channel": {
+  "instagram": 3,
+  "facebook": 4,
+  "tiktok": 4,
+  "youtube": 3
+ },
+ "schedule": {
+  "2026-12-15": {
+   "creatine_post": "CEC facebook (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Linda",
+    "facebook": "Joan"
+   },
+   "pair_B_audience": {
+    "tiktok": "Linda",
+    "youtube": "Joan"
+   }
+  },
+  "2026-12-16": {
+   "creatine_post": "MSL instagram (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Joan",
+    "facebook": "Linda"
+   },
+   "pair_B_audience": {
+    "tiktok": "Joan",
+    "youtube": "Linda"
+   }
+  },
+  "2026-12-17": {
+   "creatine_post": "MSL instagram (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Joan",
+    "facebook": "Linda"
+   },
+   "pair_B_audience": {
+    "tiktok": "Linda",
+    "youtube": "Joan"
+   }
+  },
+  "2026-12-18": {
+   "creatine_post": "MSL facebook (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Linda",
+    "facebook": "Joan"
+   },
+   "pair_B_audience": {
+    "tiktok": "Joan",
+    "youtube": "Linda"
+   }
+  },
+  "2026-12-19": {
+   "creatine_post": "MSL instagram (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Joan",
+    "facebook": "Linda"
+   },
+   "pair_B_audience": {
+    "tiktok": "Linda",
+    "youtube": "Joan"
+   }
+  },
+  "2026-12-20": {
+   "creatine_post": "MSL facebook (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Linda",
+    "facebook": "Joan"
+   },
+   "pair_B_audience": {
+    "tiktok": "Joan",
+    "youtube": "Linda"
+   }
+  },
+  "2026-12-21": {
+   "creatine_post": "MSL instagram (Linda, excluded from the test)",
+   "pair_A_selling": {
+    "instagram": "Joan",
+    "facebook": "Linda"
+   },
+   "pair_B_audience": {
+    "tiktok": "Linda",
+    "youtube": "Joan"
+   }
+  }
+ }
+}

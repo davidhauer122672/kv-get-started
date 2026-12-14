@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.39, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.40, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -115,7 +115,8 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
 ## Part 5. Cast (D-003, D-013)
 1. Locked roster: MSL Joan (58), Ray (61), Joan & Ray; GBL Marisol (54), Dee (62), Dee & Kayla (34); CEC Evelyn
    (66), Evelyn & Walt (69); shared host Linda (60), usable on any page and channel, at most 1 of a channel's 3
-   daily posts (D-084). Bibles and reference sheets in `cast.md`; one locked reference sheet per character.
+   daily posts (D-084). Test JL1 (D-087, Dec 15-21): Joan vs Linda matched pairs on MSL, report Dec 22
+   (`../tests/JL1_test_plan.md`). Bibles and reference sheets in `cast.md`; one locked reference sheet per character.
 2. Every character is fictional, AI-generated and labeled AI. Ages appear only as on-screen labels, never in dialogue
    as a personal claim. No invented life stories presented as real.
 3. Characters never claim to use, take, buy or own a product, never give medical advice, never present as doctors
@@ -317,7 +318,7 @@ GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D
 plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
 bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
-one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-084 Linda shared host on any channel · D-085 1 random Linda creatine post a day on health channels · D-086 perfection + proven hook + emotion + interaction on every post · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
+one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-084 Linda shared host on any channel · D-085 1 random Linda creatine post a day on health channels · D-086 perfection + proven hook + emotion + interaction on every post · D-087 Joan vs Linda test JL1 · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
@@ -391,3 +392,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.37 | 2026-12-14 | D-084 Linda (60) joins the locked cast as a shared host for any page and channel, max 1 of a channel's 3 daily posts; exception to the D-083 cast freeze by David | David, Dec 14 4:25 PM |
 | 1.38 | 2026-12-14 | D-085 creatine back as 1 random Linda post a day on a health channel (MSL IG, MSL FB, CEC FB odd dates) inside the 27-post grid; keyword STRONG live on MSL IG; creatine wording rules; qa_check supplement lines cover creatine | David, Dec 14 4:28 PM |
 | 1.39 | 2026-12-14 | D-086 standing top priority: format perfection, proven hook, emotional pull and interaction ask on every post (qa_check fields hook_id, emotion, interaction_ask, perfection_check); daily Spy ranks viral references by interaction | David, Dec 14 4:35 PM |
+| 1.40 | 2026-12-14 | D-087 JL1 host test: Joan vs Linda, 2 matched pairs a day on MSL (selling pair IG/FB, audience pair TT/YT) Dec 15-21 inside the grid, decision rule fixed in advance, report Dec 22 | David, Dec 14 5:10 PM |
