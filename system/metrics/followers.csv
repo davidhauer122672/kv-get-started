@@ -1,0 +1,19 @@
+date,page,channel,followers,net_change,follows_per_1k_views,dms_or_clicks_per_1k_views,note
+2026-12-13,MSL,instagram,90,,,,Growth digest baseline
+2026-12-13,GBL,instagram,38,,,,Growth digest baseline
+2026-12-13,MSL,facebook,65,,,,Growth digest baseline
+2026-12-13,CEC,facebook,1,,,,Growth digest baseline
+2026-12-13,GBL,facebook,0,,,,Growth digest baseline
+2026-12-13,MSL,tiktok,2,,,,Growth digest baseline
+2026-12-13,GBL,tiktok,0,,,,Growth digest baseline
+2026-12-13,MSL,youtube,2,,,,Growth digest baseline
+2026-12-13,GBL,youtube,0,,,,Growth digest baseline
+2026-12-14,MSL,instagram,91,1,,,Windsor 16:10 ET
+2026-12-14,GBL,instagram,37,-1,,,Windsor 16:10 ET; drop during the name change and rollback
+2026-12-14,MSL,facebook,65,0,,,Windsor; 0 unfollows in 14 days
+2026-12-14,CEC,facebook,1,0,,,Windsor
+2026-12-14,GBL,facebook,0,0,,,Windsor
+2026-12-14,MSL,tiktok,2,0,,,Windsor; Dec 13 zero was a data gap
+2026-12-14,GBL,tiktok,0,0,,,Windsor
+2026-12-14,MSL,youtube,2,0,,,Windsor
+2026-12-14,GBL,youtube,0,0,,,Windsor

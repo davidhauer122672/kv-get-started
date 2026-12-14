@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.35, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.36, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -45,6 +45,12 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 5. Caps are hard: `qa_check.py` blocks any item that names more than one channel or a 4th post on a channel that day.
 6. When budget or time can't cover 27: fill bottom slots, then one top post per channel, then the rest; report the
    shortfall. Never pad with a post that fails Part 3 or Part 6.
+7. **Channel tiers steer credits, never slots (D-083).** Every Monday the scorecard ranks the 9 channels by follows and
+   keyword DMs per 1,000 views (last 7 days). Tier A (top 2): new renders and G5 remakes first. Tier B: mixed. Tier C
+   (bottom 3): its 3 daily posts are zero- or low-credit but still completely different (re-cuts of our own winners,
+   carousels, text builds). Start (Dec 14): A GBL IG, MSL IG; B MSL YT, GBL TT, MSL FB, MSL TT; C CEC FB, GBL FB,
+   GBL YT. From Jan 13, 2027 a channel under 1 follow per 1,000 views gets zero-credit re-cuts only. The grid, caps and
+   hours above never change because of a tier.
 
 ## Part 3. Proof rule: nothing is made without proof
 1. Every post names a `format_id` from `formats_library.json` that `formats_check.py` marks **usable TOP tier**, or is
@@ -154,6 +160,14 @@ GBL's daily selling slot rotates BROWS, RADIANT, HAIRLINE and NAILPEN (D-028; a 
 Direct #ad posts: max 1 in 5 per page (G4). Urgency only from true dates (e.g. the Christmas window); never invented
 scarcity, countdowns or guarantees (D-031). Sell in the DM, not the feed: the keyword DM sends the free checklist
 first, then the disclosed affiliate line.
+D-083 follow engine and money path: every top and middle post ends on the page's follow reason, on screen and in the
+caption (MSL "a new bedtime swap every night", GBL "one 30-second brow fix a day", CEC "a calm evening idea every
+night"); each Instagram page keeps 3 pinned start-here posts (its best by follows, checked Monday). Every Sunday each live
+keyword's money path is tested and logged in `../metrics/money_path.csv`: the Sunday ViralHunter run (David's Chrome)
+checks the trigger is on and sent at least one DM in 7 days (EverSell, Meta); the evening review opens every link the
+DM sends and checks the product page loads and the affiliate tag is present. A failed test pauses that keyword's
+bottom posts until fixed. MSL bottom posts lead with the
+WINDDOWN habit checklist; NAD+ comes second, in the DM, approved facts only, never in the hook.
 
 ## Part 8. Keywords and DM automation
 | page | keyword | sends | status |
@@ -247,6 +261,11 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
   (MSL first; only the featured NAD+ in the top tier; every other tier line fact-checked; no doses, prices, store names
   or real labels). The evening review also checks both IG accounts for messaging restrictions and pauses a keyword
   trigger at the first warning.
+- D-083 three numbers: the evening review logs per channel in `../metrics/followers.csv` the follower count and net
+  change, follows per 1,000 views and keyword DMs or link clicks per 1,000 views, and flags any follower drop the same
+  night. The Monday scorecard adds revenue and credits per new follower. Rule freeze to Dec 28, 2026: no new keywords,
+  cast, page names, agents or decisions except compliance fixes; save the old text of any bio, DM or scheduled-task
+  prompt in the repo before editing it. Full reasoning: `redteam_D083.md`.
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
   format refresh, Monday scorecard.
 
@@ -279,7 +298,7 @@ GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D
 plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
 bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
-one channel per post, 27/day · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
+one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
@@ -349,3 +368,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.33 | 2026-12-13 | D-075 SRC-012: skill ck-health-niche-training (course 4 steps + Monday audit) | David, Dec 13 7:15 PM |
 | 1.34 | 2026-12-13 | D-076 interaction-first proof rule (Part 3.2): references qualify on comments/likes/shares/saves/follows, ranked by interaction score, never views alone; formats_check.py gate; 53 references backfilled from Instagram | David, Dec 13 7:28 PM |
 | 1.35 | 2026-12-13 | D-077 TikTok follower program: caption_tiktok rules (search-first, no off-platform redirect, follow line) enforced in qa_check; profile/pins/engagement/tracker run; no paid Promote | David, Dec 13 7:54 PM |
+| 1.36 | 2026-12-14 | D-083 red team integration on the unchanged 27/9 grid: channel tiers steer credits (Part 2.7), follow reason + pinned start-here posts and weekly money-path test (Part 7), three numbers nightly + rule freeze to Dec 28 (Part 12); D-078 to D-082 rolled back and retired | David, Dec 14 4:18 PM |
