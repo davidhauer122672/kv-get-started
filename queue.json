@@ -5001,5 +5001,43 @@
   "first_comment_fb": "Stroll first, then the counter \ud83c\udf75 The magnesium we link to: https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas (affiliate link, #ad). Talk to your doctor before starting a supplement.",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_R03_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_R03_d14_up.mp4"
+ },
+ {
+  "id": "GBL_R33",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own winner GBL_A02 (38,544 IG views)",
+   "library_id": "A01",
+   "outlier": "own WINNER remake (A01 family)",
+   "recipe": "animated two-character comparison re-cut, new matchup order"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A02",
+  "cover_offset_ms": 1000,
+  "caption": "Brows looking thinner in every photo? \ud83c\udf84\nFour gentle swaps from our brow duel: pat dry instead of rubbing with the towel, do your brows by window daylight instead of the ceiling light, clear gel instead of a heavy powder dusting, and let strays grow in instead of picking.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nSend this to the friend who picks at her brows in traffic \ud83d\ude05\nFollow Glow & Brow Lab for easy brows after 50\nAI-generated video.\n#browtips #over50beauty #holidaybrows #browhabits",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "08:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): own WINNER remake (A01, the 1 plain A01 on GBL IG), re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "first_comment": "Team 2 all the way here \ud83e\udeae Which swap are you starting with?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R33_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R33_d14_up.mp4"
  }
 ]
