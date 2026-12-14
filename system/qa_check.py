@@ -17,6 +17,7 @@ KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'HAIRLINE',
 
 D078 = '2026-12-15'  # D-078: single channel (MSL Instagram), Joan only, NAD+ and creatine only
 D080 = '2026-12-15'  # D-080: 6 posts a day on MSL Instagram, 3 creatine + 3 NAD+ (David, Dec 14 2:24 PM)
+D082 = '2026-12-15'  # D-082: two channels: MSL Instagram = NAD+ (Joan, 3/day); SA50 Instagram (@strongerafter50.club, ex-GBL) = creatine (Linda, 3/day)
 
 def check(it):
     E, W = [], []
@@ -25,14 +26,21 @@ def check(it):
     page, cat = it.get('page'), it.get('category')
     for k in ('id', 'page', 'category', 'date', 'slot', 'caption', 'platforms'):
         if not it.get(k): E.append(f'missing {k}')
-    if page not in ('MSL', 'GBL', 'CEC', 'sleep', 'glow'): E.append(f'unknown page {page}')
-    if cat and page in ('MSL', 'CEC') and cat != 'health': E.append('MSL/CEC must be category health')
+    if page not in ('MSL', 'GBL', 'CEC', 'SA50', 'sleep', 'glow'): E.append(f'unknown page {page}')
+    if cat and page in ('MSL', 'CEC', 'SA50') and cat != 'health': E.append('MSL/CEC must be category health')
     if cat and page == 'GBL' and cat != 'beauty': E.append('GBL must be category beauty')
     if 'AI-generated' not in cap and 'AI-generated' not in cap.replace('AI-generated', 'AI-generated'): E.append('caption lacks "AI-generated" label')
     if not it.get('is_ai_generated', True): E.append('is_ai_generated must be true')
     if (it.get('date') or '') >= D078:  # D-078 single-channel playbook (David, Dec 14 2026)
-        if page not in ('MSL', 'sleep') or channels(it) != ['instagram']: E.append('D-078: only Mind & Sleep Lab Instagram posts are allowed')
-        if (it.get('cast') or 'Joan') != 'Joan': E.append('D-078: Joan is the only host')
+        if channels(it) != ['instagram'] or page not in ('MSL', 'sleep', 'SA50'): E.append('D-082: only Mind & Sleep Lab (NAD+) and Stronger After 50 (creatine) Instagram posts are allowed')
+        elif page == 'SA50':
+            if (it.get('cast') or '') != 'Linda': E.append('D-082: Linda is the only host on Stronger After 50')
+            if it.get('product', 'creatine') != 'creatine' or re.search(r'NAD\+', txt): E.append('D-082: Stronger After 50 sells creatine only')
+            if it.get('keyword') and it.get('keyword') not in ('STRONG',): E.append('D-082: Stronger After 50 keyword is STRONG')
+        else:
+            if (it.get('cast') or 'Joan') != 'Joan': E.append('D-082: Joan is the only host on Mind & Sleep Lab')
+            if it.get('product', 'nad') != 'nad' or re.search(r'creatine', txt, re.I): E.append('D-082: Mind & Sleep Lab sells NAD+ only')
+            if it.get('keyword') and it.get('keyword') not in ('ENERGY', 'WINDDOWN'): E.append('D-082: Mind & Sleep Lab keyword is ENERGY or WINDDOWN')
         if re.search(r'magnesium|solae|brow stamp|hairline|nail pen|berberine|colon cleanse|shilajit', txt, re.I): E.append('D-078: only NAD+ and creatine may be sold')
         if it.get('keyword') and it.get('keyword') not in ('ENERGY', 'STRONG', 'WINDDOWN'): E.append('D-078: keyword must be ENERGY (NAD+), STRONG (creatine) or WINDDOWN (free checklist)')
     claim_txt = FDA_LINE.sub('', txt)
@@ -76,12 +84,13 @@ def check(it):
     E += channel_errors(it)
     return E, W
 
-CHANNELS = {'MSL': ('instagram', 'facebook', 'tiktok', 'youtube'), 'GBL': ('instagram', 'facebook', 'tiktok', 'youtube'),
+CHANNELS = {'SA50': ('instagram',), 'MSL': ('instagram', 'facebook', 'tiktok', 'youtube'), 'GBL': ('instagram', 'facebook', 'tiktok', 'youtube'),
             'CEC': ('facebook',)}
 D017 = '2026-12-10'   # D-017 (David, Dec 8): 3 posts per day per channel, each post on ONE channel only (9 channels = 27/day)
 
 def PAGE_CAP(p, d):
     """Before D-017: D-005/D-006/D-015 page caps. From D-017: 3 per channel per day (MSL 12, GBL 12, CEC 3)."""
+    if d >= D082 and p in ('MSL', 'SA50'): return 3  # D-082: 3 a day on each channel
     if d >= D080 and p == 'MSL': return 6  # D-080: MSL Instagram 6 a day (3 creatine + 3 NAD+)
     if d >= D017: return 3 * len(CHANNELS.get(p, ()))
     early = d < '2026-12-28'
@@ -121,12 +130,12 @@ def daily_caps(items):
             if difflib.SequenceMatcher(None, a['caption'], b['caption']).ratio() >= 0.85:
                 E.append(f"D-021 {a.get('id')} and {b.get('id')}: near-identical captions within 7 days")
     for (p, c, d), n in chc.items():
-        lim = 6 if (d >= D080 and p == 'MSL' and c == 'instagram') else 3
+        lim = 3 if d >= D082 else (6 if (d >= D080 and p == 'MSL' and c == 'instagram') else 3)
         if n > lim: E.append(f'D-017/D-080 {p} {c} {d}: {n} items > {lim} per channel')
     prod = {}
     for i in items:
         d = i.get('date') or ''
-        if d >= D080 and i.get('page') in ('MSL', 'sleep'):
+        if d >= D080 and i.get('page') in ('MSL', 'sleep', 'SA50'):
             pr = i.get('product')
             if pr not in ('nad', 'creatine'): E.append(f"D-080 {i.get('id')}: product must be 'nad' or 'creatine'"); continue
             prod[(d, pr)] = prod.get((d, pr), 0) + 1

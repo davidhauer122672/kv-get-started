@@ -45,27 +45,27 @@ and every other product are paused.
 - Wording review: no outside attorney (David, Dec 14). Every product post and DM passes the in-house claims check
   (ck-qac-health + qa_check.py) against this approved-wording list; anything new goes to David first.
 
-## 5. Six posts a day, 3 creatine + 3 NAD+ (D-080, David Dec 14 2:24 PM; replaces the 3-a-day grid)
-One channel (MSL Instagram), one host (Joan). Each product gets its own top, middle and bottom post every day, 2 h apart.
-| Slot (ET) | Product | Funnel | What it is |
-|---|---|---|---|
-| 7:20 AM | Creatine | Top | Strength-after-50 truth or one move. No product. Follow promise on screen. |
-| 9:20 AM | NAD+ | Top | Energy-after-50 truth or one habit. No product. Follow promise on screen. |
-| 11:20 AM | Creatine | Middle | Why strength changes after 50 + one fix. Soft STRONG: "free 5-minute strength routine". |
-| 1:20 PM | NAD+ | Middle | Why energy changes after 50 + one fix. Soft ENERGY: "free 5-minute energy routine". |
-| 6:20 PM | Creatine | Bottom | Offer: free strength routine + the creatine gummies we feature (STRONG). |
-| 8:20 PM | NAD+ | Bottom | Offer: free energy routine + the NAD+ we feature (ENERGY). |
-WINDDOWN (free checklist) may replace either middle keyword. One long form a week takes a bottom slot, alternating products.
-Every queue item carries `product: nad` or `product: creatine`; qa_check blocks a 4th post of one product in a day.
+## 5. Two channels, 3 posts a day each (D-082, David Dec 14 3:36 PM; replaces D-080's 6-a-day single grid)
+| Channel | Product | Host | Keyword | Slots (ET) |
+|---|---|---|---|---|
+| Instagram @mindandsleep.lab (Mind & Sleep Lab, page code MSL, account 17841446128423229) | NAD+ only | Joan, 58 | ENERGY (WINDDOWN on middle posts allowed) | 9:20 top, 1:20 middle, 8:20 bottom |
+| Instagram @strongerafter50.club (Stronger After 50, ex-Glow & Brow Lab, page code SA50, account 17841438457565143) | Creatine only | Linda, 60 (cast.md) | STRONG | 7:20 top, 11:20 middle, 6:20 bottom |
+Top: one habit, no product, follow promise. Middle: why it changes after 50 + one fix, soft keyword (free 5-minute routine).
+Bottom: free routine + the product we feature. One long form a week per channel takes its bottom slot.
+Every queue item carries page (MSL or SA50), cast, `product: nad` or `product: creatine`; qa_check blocks the wrong
+product, host or keyword on a channel and a 4th post on either channel.
+The old Glow & Brow Lab beauty posts stay up (25 posts); its BROWS/RADIANT/HAIRLINE/NAILPEN DMs keep running for them.
 
 ### Parity rule (David, Dec 14 2:27 PM): whatever is done for one product is done for the other
-Same number of posts, slots, formats, credits, hook variants, A/B tests, remakes, DM setup, lead magnet, research and
-reporting for creatine and NAD+. A format used for one product is used for the other within 2 days (twin formats are
-linked in formats_library.json by `twin`). Winners get 3 remakes for their own product AND 1 adapted remake for the other.
-Reports always show both products side by side. Known gap: creatine has no international link yet (NAD+ does).
+Same number of posts, formats, credits, hook variants, A/B tests, remakes, DM setup, lead magnet, research and
+reporting for creatine (Stronger After 50) and NAD+ (Mind & Sleep Lab). A format used on one channel is used on the
+other within 2 days (twin formats linked by `twin` in formats_library.json). Winners get 3 remakes on their own channel
+AND 1 adapted remake on the other. Reports show both channels side by side.
+Known gaps: Stronger After 50's bio link still points to the old Solae stamp link until David changes it in the phone app
+(Edit profile > Links) to the creatine link; creatine has no international link yet.
 
-Series ("start here"): pin 3 posts that state Joan's promise: "Small daily habits to feel stronger and more rested
-after 50. Follow for one a day." Pin at least one creatine and one NAD+ post.
+Series ("start here"): each channel pins 3 posts stating its promise (Joan: "Small daily habits for more energy after 50";
+Linda: "5-minute strength habits for women 50+"), follow for one a day.
 
 ## 6. Quality standard and daily credit limits (David, Dec 14 2026: use the credits in full for maximum quality)
 Balances Dec 14: Higgsfield 1,960.25 (Ultra, 3,000 a month, resets Jan 1); Google Flow 640 (+50 unlocked each day by the
@@ -75,7 +75,7 @@ day's first generation, 1,000 monthly refill, resets Jan 9 7:01 AM). Credits lef
 |---|---|---|---|
 | Higgsfield | **105 a day** (Dec 14-31) | 60 | (1,960 - 60) / 18 days |
 | Google Flow | **70 a day** (Dec 14-Jan 8) | 100 | (640 - 100) / 26 days + the 50 daily unlock |
-| Total | **about 175 a day = about 29 per post (6 posts, D-080)** | | same budget for each product: about 87 a day |
+| Total | **about 175 a day = about 29 per post (6 posts on 2 channels, D-082)** | | same budget per channel: about 87 a day |
 
 Recalculate both limits every Monday and after each reset: (balance - reserve) / days to reset (+50 for Flow).
 On Jan 1 Higgsfield refills to 3,000 = **about 95 a day** (3,000 - 60) / 31.

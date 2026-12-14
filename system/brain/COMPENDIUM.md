@@ -1,13 +1,14 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.39, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.40, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
 working detail; **where any file, skill, prompt or habit disagrees with this Compendium, this Compendium wins.**
 
 ## Part 0.5. ACTIVE OPERATING MODE: Playbook v2 (D-078, Dec 14 2026)
-`PLAYBOOK_D078.md` is in force and wins over every Part below where they disagree: one channel (Mind & Sleep Lab
-Instagram), one character (Joan), 6 posts a day (D-080: 3 creatine + 3 NAD+, equal work for both), Health and Wellness
-50+, only NAD+ (ENERGY) and ArtNaturals Creatine Gummies (STRONG) are sold. The 9-channel program (D-017 and the rules built on it) is paused, not deleted.
+`PLAYBOOK_D078.md` is in force and wins over every Part below where they disagree: two channels, Mind & Sleep Lab
+Instagram for NAD+ with Joan and Stronger After 50 Instagram (ex-Glow & Brow Lab) for creatine with Linda, 3 posts a
+day each (D-082, equal work for both), Health and Wellness 50+, only NAD+ (ENERGY) and ArtNaturals Creatine Gummies
+(STRONG) are sold. The 9-channel program (D-017 and the rules built on it) is paused, not deleted.
 
 ## Part 0. Precedence and change control
 1. Order of authority: (a) law and platform policy -> (b) this Compendium -> (c) approved decisions in
@@ -104,7 +105,7 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    strength or feeling good; never weight numbers, "Day 1 / Day 31" results or product credit.
 
 ## Part 5. Cast (D-003, D-013)
-1. Locked roster: MSL Joan (58), Ray (61), Joan & Ray; GBL Marisol (54), Dee (62), Dee & Kayla (34); CEC Evelyn
+1. Locked roster: SA50 Linda (60, D-082); MSL Joan (58), Ray (61), Joan & Ray; GBL Marisol (54), Dee (62), Dee & Kayla (34); CEC Evelyn
    (66), Evelyn & Walt (69). Bibles and reference sheets in `cast.md`; one locked reference sheet per character.
 2. Every character is fictional, AI-generated and labeled AI. Ages appear only as on-screen labels, never in dialogue
    as a personal claim. No invented life stories presented as real.
@@ -360,3 +361,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.37 | 2026-12-14 | D-079: real store names allowed; same-day verified comparison prices only (never the affiliate product); creatine formats section (SRC-013, 6 rows); weekly ViralHunter refresh back on for MSL health only; qa_check supplement lines now cover creatine | David, Dec 14 2:04 PM |
 | 1.38 | 2026-12-14 | D-080: MSL Instagram 6 posts a day (creatine 7:20/11:20/18:20, NAD+ 9:20/13:20/20:20), parity rule (same work for both products), qa_check cap 6 + 3-per-product; creatine formats linked to NAD+ twins | David, Dec 14 2:24 PM + 2:27 PM |
 | 1.39 | 2026-12-14 | D-081: Build Smart DIY renovation PDF channel started (plan system/diy/PLAN.md, free checklist built); runs beside D-080, rename pending David | David, Dec 14 3:31 PM |
+| 1.40 | 2026-12-14 | D-082: two channels: MSL Instagram = NAD+ (Joan), Stronger After 50 Instagram (ex-GBL) = creatine (new host Linda), 3 a day each; qa_check D-082 gate; cast Linda added | David, Dec 14 3:36 PM |
