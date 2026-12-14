@@ -1,0 +1,65 @@
+{
+ "id": "MSL_X19",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": "WINDDOWN",
+ "ad": true,
+ "budget_credits": 28,
+ "format": "A03 structure as G5 remake of own riser MSL_V01 (organ duel + numbered list), 23 s like MSL_V01",
+ "pain_point": "brain still buzzing at midnight",
+ "solution": "four evening swaps: lamps not the big light, caffeine-free tea, a paper book, the phone charging in the kitchen",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute pink brain characters with big eyes and tiny arms sitting on a cozy bedside table in a dim bedroom at night with warm string lights. LEFT frazzled tired brain squinting under a harsh bright ceiling light, eyes wide and twitchy. RIGHT calm brain sitting beside a small warm table lamp glowing softly, relaxed sleepy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names, no supplements or bottles."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute pink brain characters with big eyes and tiny arms sitting on a cozy bedside table in a dim bedroom at night with warm string lights. LEFT frazzled tired brain holding a big cup of black coffee, jittery eyes. RIGHT calm brain holding a small steaming mug of caffeine-free herbal tea, content smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names, no supplements or bottles."
+  },
+  {
+   "n": 3,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute pink brain characters with big eyes and tiny arms sitting on a cozy bedside table in a dim bedroom at night with warm string lights. LEFT frazzled tired brain staring at a glowing phone full of news, frowning. RIGHT calm brain holding a small open paper book, cozy face. Characters in the middle third, empty space above and below. No text, no logos, no brand names, no supplements or bottles."
+  },
+  {
+   "n": 4,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute pink brain characters with big eyes and tiny arms sitting on a cozy bedside table in a dim bedroom at night with warm string lights. LEFT frazzled tired brain lying next to a buzzing glowing phone on the pillow, eyes wide open. RIGHT calm brain tucked under a tiny blanket, a phone charging far away on a kitchen counter in the background, eyes closing. Characters in the middle third, empty space above and below. No text, no logos, no brand names, no supplements or bottles."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brain still buzzing at midnight?",
+   "prompt": "Pixar-style 3D animation, static camera. The bright ceiling light flickers over the left brain and it rubs its eyes and twitches; the right brain clicks the lamp a little dimmer, yawns and stretches happily. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain gulps the coffee and its eyes go wide and jittery, it bounces in its seat; the right brain sips the warm tea, steam rising, and sways calmly. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain keeps scrolling the glowing phone and frowns more and more; the right brain turns a page of the small book and smiles sleepily. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 4,
+   "role": "cta",
+   "duration_s": 8,
+   "line": "",
+   "on_screen": "Comment WINDDOWN (added in the edit)",
+   "prompt": "Pixar-style 3D animation, static camera. The phone on the pillow keeps buzzing and the left brain tosses and turns; the right brain snuggles under the blanket, sighs and drifts off with a tiny smile, then both brains turn and wave goodnight to the camera. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}

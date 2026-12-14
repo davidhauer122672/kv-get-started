@@ -1,0 +1,24 @@
+{
+ "id": "MSL_X19",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T00:46Z",
+ "runtime_s": 23.0,
+ "pain_point": "brain still buzzing at midnight",
+ "solution": "four evening swaps: lamps not the big light, caffeine-free tea, a paper book, the phone charging in the kitchen",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-15.0s of 23.0s",
+  "est 26 credits (4 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "4d0872fb7ceb5c93e57f152f0b94d2a98739c23fe4b70767593a1b2b1e417ec4",
+  "4c8037c2fddb1e11e20eb468ac8e5af105389be465789a53c9abe6a74a3ae3b6",
+  "2279e40594743a3f32b3f8edfc226e95142d700862a77f220e103e4e3e87458e",
+  "f7636895885b347df47b8535339de100cbcb0b76812c47212006044d4edba8fd",
+  "69b26be80ee906f952ba8c952bf5b8661d4eb1b59ffd3a42148dd9f3d7c0e997",
+  "76d2a9b1722f1311053971feccbcbd13fa2a8a81c0c573ba6852b59b39943306",
+  "a9fa88d7b3177f2302b5f55d745677e42fd6c49990a08454b28e5548f881f121",
+  "1c8e9279ae5daf683150f37d88d83e0d1046ec15f46987e0ad4a9d51d1d54451"
+ ]
+}

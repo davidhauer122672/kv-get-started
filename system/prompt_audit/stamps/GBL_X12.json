@@ -1,0 +1,24 @@
+{
+ "id": "GBL_X12",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T00:46Z",
+ "runtime_s": 20.0,
+ "pain_point": "brows looking harsh and drawn-on in holiday photos",
+ "solution": "four gentle brow swaps: soft brown pencil, blended front, lukewarm water, a dab of sunscreen on winter walks",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-15.0s of 20.0s",
+  "est 26 credits (4 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "ae5e37350e97c10c80466683bd926bbf2d00f57c460fb6e457c1f35bb5da74e2",
+  "0dad9496dbffa1bf4dbc1a89a4a5b8105558fb349073598d7fcad47c735db199",
+  "98bdd380cbc5f46411893c34b6b34b5ecef803e5f048a3b48fe9af2d71165a96",
+  "446cf2cb53adedba50835488b8c90e78ef05c209bd17243daf5acde899d7bdb7",
+  "f23ac60df523adce3ff49e5f1768ccee48c7b0676eb677e729d167a8c9438d5d",
+  "edbd1e3e33f705f48a021ce57e1e0a89eaad6a155f5e76be106c99fd66e1b2b7",
+  "3e23db101e44e251476620485ec3f797eaba19aabeb2b3b3e3d61d4fc5850457",
+  "6cb6dd3f09d1f2a33e3ba97553cd3c79551b775cb49b97051fdc5d9c46ea0ecb"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "GBL_X12",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "f23ac60df523adce3ff49e5f1768ccee48c7b0676eb677e729d167a8c9438d5d",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "still2",
+   "sha": "edbd1e3e33f705f48a021ce57e1e0a89eaad6a155f5e76be106c99fd66e1b2b7",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "still3",
+   "sha": "3e23db101e44e251476620485ec3f797eaba19aabeb2b3b3e3d61d4fc5850457",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "still4",
+   "sha": "6cb6dd3f09d1f2a33e3ba97553cd3c79551b775cb49b97051fdc5d9c46ea0ecb",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "ae5e37350e97c10c80466683bd926bbf2d00f57c460fb6e457c1f35bb5da74e2",
+   "at": "2026-12-14T00:48Z"
+  },
+  {
+   "shot": "clip2",
+   "sha": "0dad9496dbffa1bf4dbc1a89a4a5b8105558fb349073598d7fcad47c735db199",
+   "at": "2026-12-14T00:48Z"
+  },
+  {
+   "shot": "clip3",
+   "sha": "98bdd380cbc5f46411893c34b6b34b5ecef803e5f048a3b48fe9af2d71165a96",
+   "at": "2026-12-14T00:48Z"
+  },
+  {
+   "shot": "clip4",
+   "sha": "446cf2cb53adedba50835488b8c90e78ef05c209bd17243daf5acde899d7bdb7",
+   "at": "2026-12-14T00:48Z"
+  }
+ ]
+}

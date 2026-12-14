@@ -1,0 +1,65 @@
+{
+ "id": "GBL_X12",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 26,
+ "format": "A01 G5 remake of own winner GBL_A01 (Brow Habit Choices part 4), 20 s like GBL_A01",
+ "pain_point": "brows looking harsh and drawn-on in holiday photos",
+ "solution": "four gentle brow swaps: soft brown pencil, blended front, lukewarm water, a dab of sunscreen on winter walks",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with bokeh Hollywood mirror lights, a tiny sprig of holly at the edge of the counter. LEFT sparse eyebrow character scribbling itself with a thick jet-black pencil, its fur looking harsh and too dark, worried comic face. RIGHT fluffy eyebrow character holding a soft light-brown pencil, making tiny feathery strokes, gentle smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with bokeh Hollywood mirror lights, a tiny sprig of holly at the edge of the counter. LEFT sparse eyebrow character with a hard blocky square front edge, stiff and surprised face. RIGHT fluffy eyebrow character blending its own front edge softly upward with a clean spoolie, airy natural shape, proud face. Characters in the middle third, empty space above and below. No text, no logos, no brand names."
+  },
+  {
+   "n": 3,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with bokeh Hollywood mirror lights, a tiny sprig of holly at the edge of the counter. LEFT sparse eyebrow character under a blast of very hot steamy shower water, fur frizzing, comic flustered face. RIGHT fluffy eyebrow character splashing itself gently with lukewarm water from a small bowl, calm happy face. Characters in the middle third, empty space above and below. No text, no logos, no brand names."
+  },
+  {
+   "n": 4,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with bokeh Hollywood mirror lights, a tiny sprig of holly at the edge of the counter. LEFT sparse eyebrow character in a tiny scarf squinting under bright winter sun with nothing on, comic squint. RIGHT fluffy eyebrow character in a tiny scarf dabbing a little white sunscreen on its forehead area with one finger, cheerful face. Characters in the middle third, empty space above and below. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character keeps scribbling with the black pencil, its fur gets darker and stiffer and it looks at itself in alarm; the right character makes small feathery strokes with the soft brown pencil and fluffs up softly, giving a little nod. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character tries to smooth its hard square front edge and it stays stiff, it shrugs comically; the right character brushes its front edge upward with the spoolie and it turns soft and airy, it does a happy little bounce. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Pixar-style 3D animation, static camera. Steam billows over the left eyebrow character and its fur frizzes out in all directions, it blinks in comic shock; the right character pats itself with lukewarm water, its fur stays smooth and glossy, it smiles. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 4,
+   "role": "cta",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character keeps squinting in the bright sun and shields its eyes; the right character finishes dabbing sunscreen, rubs it in, and then both characters turn to the camera and wave together. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}

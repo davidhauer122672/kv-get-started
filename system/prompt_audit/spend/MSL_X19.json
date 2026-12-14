@@ -1,0 +1,45 @@
+{
+ "id": "MSL_X19",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "69b26be80ee906f952ba8c952bf5b8661d4eb1b59ffd3a42148dd9f3d7c0e997",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "still2",
+   "sha": "76d2a9b1722f1311053971feccbcbd13fa2a8a81c0c573ba6852b59b39943306",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "still3",
+   "sha": "a9fa88d7b3177f2302b5f55d745677e42fd6c49990a08454b28e5548f881f121",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "still4",
+   "sha": "1c8e9279ae5daf683150f37d88d83e0d1046ec15f46987e0ad4a9d51d1d54451",
+   "at": "2026-12-14T00:47Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "4d0872fb7ceb5c93e57f152f0b94d2a98739c23fe4b70767593a1b2b1e417ec4",
+   "at": "2026-12-14T00:48Z"
+  },
+  {
+   "shot": "clip2",
+   "sha": "4c8037c2fddb1e11e20eb468ac8e5af105389be465789a53c9abe6a74a3ae3b6",
+   "at": "2026-12-14T00:48Z"
+  },
+  {
+   "shot": "clip3",
+   "sha": "2279e40594743a3f32b3f8edfc226e95142d700862a77f220e103e4e3e87458e",
+   "at": "2026-12-14T00:48Z"
+  },
+  {
+   "shot": "clip4",
+   "sha": "f7636895885b347df47b8535339de100cbcb0b76812c47212006044d4edba8fd",
+   "at": "2026-12-14T00:48Z"
+  }
+ ]
+}
