@@ -6082,5 +6082,48 @@
   "interaction_ask": "comment: which swap 1-4 they try first, or RADIANT for the free checklist",
   "caption": "#ad Skin looking tired and dull by noon? \u2728\nFour simple swaps that help skin look rested after 50, plus the one inside habit we feature.\nComment RADIANT and The 7-Day Glow Checklist for Skin Over 50 lands in your DMs, with the NAD+ we feature inside (affiliate link) \ud83d\udc8c Follow us first so the DM can reach you.\nWhich swap are you trying first? Tell us 1, 2, 3 or 4 \ud83d\udc47\nFollow for one easy fix a day.\nTalk to your doctor before starting a supplement. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nAI-generated video. Linda is an AI character. Results vary.\n#syntheticperformer #syntheticinfluencer #over50skin #skincareover50 #glowingskin",
   "first_comment": "#ad RADIANT below sends the free 7-day glow checklist to your DMs (NAD+ pick inside, affiliate link) \ud83d\udc8c Swap one is the easiest start: moisturizer on damp skin. AI-generated. Results vary."
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "bottom",
+  "format": "video",
+  "format_id": "LF-F",
+  "format_source": {
+   "account": "SRC-010 top student long form V3/V4",
+   "library_id": "LF-F",
+   "outlier": "1.7K likes / 893 comments (SRC-010, D-073)",
+   "recipe": "ck-longform-nad-formats LF-F, close model D-048"
+  },
+  "test_arm": "copy",
+  "cover_offset_ms": 600,
+  "is_ai_generated": true,
+  "ai_host": true,
+  "cast": "Linda",
+  "ad": true,
+  "affiliate": true,
+  "product": "nad",
+  "date": "2026-12-14",
+  "slot": "18:20",
+  "credits": 784,
+  "lane": "H",
+  "hook_id": "LF-F",
+  "emotion": "relief",
+  "perfection_check": "3+ stills checked: hook on frame 1 below the face in the safe zone, captions readable, AI label top, #ad on product/CTA clips, clean cover, wardrobe fixed on clip 4 (redo), voice pitch consistent; spoken words not machine-checked (transcriber blocked)",
+  "long_form": true,
+  "history": [
+   "2026-12-14 17:10 David's request: NAD+ long form, close model of the top LF-F reference (same shots, order, pacing; new wellness-shop set; our words), host Linda (D-084); 13 Seedance 2.5 clips 720p + 1 redo = 784 credits; render_longform 1.15x; prompt audit PASS"
+  ],
+  "id": "GBL_LF04FB",
+  "channel": "facebook",
+  "keyword": null,
+  "platforms": {
+   "facebook": "pending"
+  },
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_LF04FB_web.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_LF04FB_web.mp4",
+  "interaction_ask": "comment: which swap 1-4 they try first",
+  "caption": "#ad Four simple swaps for skin that looks tired by noon \u2728\n1. Moisturizer on damp skin 2. Sunscreen every morning 3. Gentle cleanse at night 4. A soft washcloth, no scrubbing. Plus the one inside habit we feature.\nLink's in the caption: the NAD+ we feature (affiliate link) https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas\nWhich swap are you trying first? Comment 1, 2, 3 or 4 \ud83d\udc47\nFollow for one easy fix a day.\nTalk to your doctor before starting a supplement. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nAI-generated video. Linda is an AI character. Results vary.\n#over50skin #skincareover50 #glowingskin",
+  "first_comment_fb": "Easiest first step: moisturizer on still-damp skin, morning and night. Which swap are you starting with? AI-generated. Results vary."
  }
 ]
