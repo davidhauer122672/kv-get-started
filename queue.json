@@ -5378,5 +5378,43 @@
   "brain": "approved 2026-12-14",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R42_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R42_d14_up.mp4"
+ },
+ {
+  "id": "GBL_X12",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own winner GBL_A01 (199,454 IG views) / GBL_A02 (38,544)",
+   "library_id": "A01",
+   "outlier": "own WINNER remake (A01 family; formats_check Dec 14: A01 USE as own-riser remakes)",
+   "recipe": "G5: Brow Habit Choices part 4, new matchups (D-048 close modeling)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "cover_offset_ms": 1000,
+  "caption": "Brow Habit Choices, part 4: brows looking harsh in holiday photos? \ud83c\udf84\nThe soft list: a light-brown pencil with tiny feathery strokes instead of jet black, a spoolie to blend the front edge up instead of a blocky start, lukewarm water instead of a steamy blast, and a dab of sunscreen before a sunny winter walk.\nScreenshot the list before your next mirror session \ud83d\udccc\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nParts 1-3 are on our page: follow so part 5 finds you\nAI-generated video.\n#browhabitchoices #over50beauty #softbrows #holidaybrows",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "13:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 23.0,
+  "lane": "D",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 remake of own WINNER GBL_A01, new Higgsfield gpt_image_2_6 x4 + grok_video_v15_lite 4 x 5 s (prompt packet GBL_X12 PASS); D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "first_comment": "Part 5 is in the works \ud83e\udeae Which of the four do you already do?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X12_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X12_d14_up.mp4"
  }
 ]
