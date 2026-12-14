@@ -1819,11 +1819,6 @@ never "the no.1 product" or an outcome claim. MSL IG WINDDOWN: own-riser A01 fam
 GBL_X13 decision (if the morning plan did not queue it); qa_check counts held items in daily caps (tooling note for ck-ops-sysadmin, a qa_check
 change is a proposal); P-020 to P-023 still with David.
 
-## Dec 14 2026 midday (chat)
-- GBL TikTok business verification SUBMITTED by David (under the LLC); status "Under Review". Watch for TikTok's result.
-- GBL TikTok display name change to "Glow & Brow Lab · Brows 50+" saved but not showing; TikTok locks the name until Dec 21.
-  If still unchanged on Dec 21, the TikTok growth run tries a plain version ("Glow & Brow Lab Brows 50 Plus").
-- Nightly lead desk task created (8:51 PM ET). HAIRLINE + NAILPEN live. CEC UNWIND ask-first + YES offer live.
 
 ## D-078 ledger
 ### 2026-12-14 one-time run (David 1:31 PM ET: 3 Joan posts for today, cloud, unattended)

@@ -14,16 +14,3 @@ every render. The Cast & Persona Keeper bot (`ck-cre-cast-keeper`) owns these bi
 | GBL | **Dee & Kayla** | mom + adult daughter (30s) | 62 / 34 | doorway, closet | daughter-styles-mom format (N103) |
 | CEC | **Evelyn** | white braid, soft knit, tea mug | 66 | armchair by window, evening kitchen | calm evening routines |
 | CEC | **Evelyn & Walt** | couple, Walt in cardigan and slippers | 66 / 69 | living room, porch at dusk | evening couple humor, slow dances |
-
-## Linda (60) — Stronger After 50 Instagram (@strongerafter50.club), creatine only (D-082, David Dec 14 2026)
-Fictional, AI-generated, labeled AI everywhere. A friendly at-home strength habit host, never a coach with credentials,
-never a doctor or trainer, no medical clothing. Never claims to take, use or own a product.
-- Locked look: short silver-gray pixie cut, warm tan skin with natural fine lines, hazel eyes, small silver hoop earrings,
-  no glasses; fitted heather-gray quarter-zip athletic top, black leggings, white sneakers.
-- Reference sheet: v/cast/linda_ref.png (Higgsfield job 9fb015bf-5cf6-46ee-91c6-241958bc564c). Profile crop:
-  v/cast/linda_profile.jpg. Every render starts from this reference; any frame that drifts is redone.
-- Settings: bright garage home gym (light wood wall, low bench, 10 lb dumbbells, purple yoga mat), kitchen counter,
-  stairs at home, neighborhood sidewalk.
-- Voice: "Her voice is the real voice of a sixty-year-old American woman: upbeat, clear and encouraging, a little
-  breathy after effort, with a light casual American accent." Ages only as on-screen labels, never spoken.
-- Creatine props: the gummies jar on a bench or counter, untouched by Linda, never a powder scoop.
