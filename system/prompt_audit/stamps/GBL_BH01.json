@@ -1,0 +1,20 @@
+{
+ "id": "GBL_BH01",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T00:20Z",
+ "runtime_s": 13.0,
+ "pain_point": "eyebrows sparse and faded at the tails after 50",
+ "solution": "one press of the brow stamp gives a soft, fuller-looking brow in seconds",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-11.0s of 13.0s",
+  "est 46 credits (35 base: 2 clips x 3/s + stills; +30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "5cb65f2dce409656f982cfb07401b4129795069bd0a6775d0ab52d01e504f5dd",
+  "f0ae96e4a9486bbb9e9c891e35449abdcff32c4b93581216b62edefe9a95f0df",
+  "70472de3cd94a5781287fe515b9dc1594d6088e217880b61e1647a6bc0727baa",
+  "ad9c531a64196ca1a9d6c3ddd872fa8b988e49bf80b40a805247f6b8e9991e2d"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "GBL_BH01",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "seedance_2_5",
+ "speed": 1.0,
+ "keyword": "BROWS",
+ "ad": true,
+ "budget_credits": 60,
+ "format": "ck-beauty-hook on B03 (thebrowshortcut 2.6M, 99x) store-surprise reveal",
+ "pain_point": "eyebrows sparse and faded at the tails after 50",
+ "solution": "one press of the brow stamp gives a soft, fuller-looking brow in seconds",
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brows fading after 50?",
+   "prompt": "Authentic, unpolished iPhone footage, handheld phone at chest height by the person filming, natural uneven store lighting with ceiling spotlights and a slightly brighter window end of the aisle, true-to-life colour, slight sensor grain. Everything in sharp focus from the hand in the foreground to the far end of the aisle: deep focus, no background blur, no bokeh, no cinematic look, real-time speed, tiny organic handheld wobble. Setting: the skincare aisle of a busy neighbourhood beauty shop mid-afternoon: tall white shelves crammed with plain unbranded jars and tubes with no readable writing, a half-empty restock cart parked at an angle, a wire shopping basket on the floor, a small step stool, a scuffed pale tile floor with a wet-floor sign far down the aisle, two other shoppers mid-step in the distance, a hanging string of red and gold holiday tinsel. One continuous take, no cuts. The filmer's own right hand and forearm in a cream knit sleeve, medium skin tone, short natural nails, enter from the bottom right edge of frame, holding a round black brow-stamp compact with a clear dome stamp on its lid, exactly as in the product reference image, no label or writing on it at waist height between thumb and fingers. Immediately, in the first second, the filmer walks up behind Dee, a 62-year-old Black woman with short natural grey curls and a bold berry lip, wearing a denim jacket over a white tee, her eyebrows sparse and faded at the tails and Marisol, a 54-year-old woman with dark wavy hair with one grey streak and gold hoops, blush-tone knit, who stroll side by side away from camera browsing the shelf. After about a second and a half the hand reaches forward and taps Dee lightly on the shoulder twice, a quick playful double tap. Dee turns round toward the camera in one easy motion, eyebrows lifting in surprise, then breaks into a wide delighted smile; Marisol turns too and leans in to look over Dee's shoulder. As Dee faces the camera the hand lifts the compact up close to the lens beside Dee's face, at brow height, then holds it there with small natural movement for the last second: the thumb shifts, the compact tilts a few degrees and settles. The compact is only presented: it does not touch her face and nothing is applied. Natural ease-in and ease-out, each movement a little uneven, the knit sleeve creases as the arm lifts. Audio: busy shop room tone, footsteps on tile, a soft surprised laugh from Dee, distant store chatter. No music, no soundtrack, no voiceover. No on-screen text, captions, subtitles, emoji or logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 6,
+   "line": "",
+   "on_screen": "one press",
+   "prompt": "Authentic, unpolished iPhone footage, handheld phone at chest height by the person filming, natural uneven store lighting with ceiling spotlights and a slightly brighter window end of the aisle, true-to-life colour, slight sensor grain. Everything in sharp focus from the hand in the foreground to the far end of the aisle: deep focus, no background blur, no bokeh, no cinematic look, real-time speed, tiny organic handheld wobble. Setting: the skincare aisle of a busy neighbourhood beauty shop mid-afternoon: tall white shelves crammed with plain unbranded jars and tubes with no readable writing, a half-empty restock cart parked at an angle, a wire shopping basket on the floor, a small step stool, a scuffed pale tile floor with a wet-floor sign far down the aisle, two other shoppers mid-step in the distance, a hanging string of red and gold holiday tinsel. One continuous take, no cuts, close on Dee's face from the same handheld angle, Marisol just behind her shoulder. The filmer's own right hand and forearm in a cream knit sleeve, medium skin tone, short natural nails, enter from the bottom right edge of frame, holding the same a round black brow-stamp compact with a clear dome stamp on its lid, exactly as in the product reference image, no label or writing on it. Immediately, in the first second, the hand presses the clear dome stamp gently onto Dee's left eyebrow for about a second and lifts it straight away, leaving a soft natural-looking powder brow shape in a light brown shade where the sparse brow was. Dee blinks, raises her brows and grins at the camera; Marisol's mouth falls open in a happy shocked gasp and she points at the brow. The hand then brings the compact back up beside Dee's face and holds it steady with small natural movement for the final second and a half. The powder sits softly on the skin, matte, slightly feathered at the edges, never a sharp painted line; the other eyebrow stays sparse for comparison. Both of Dee's hands stay down at her sides out of frame. Audio: shop room tone, a soft tap, Dee laughing, Marisol saying 'oh!' quietly. No music, no soundtrack, no voiceover. No on-screen text, captions, subtitles, emoji or logos."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Comment BROWS",
+   "prompt": "REUSE last 2 s of clip 2 (product hold) with the Comment BROWS text added in the edit"
+  }
+ ],
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Authentic, unpolished iPhone footage, handheld phone at chest height by the person filming, natural uneven store lighting with ceiling spotlights and a slightly brighter window end of the aisle, true-to-life colour, slight sensor grain. Everything in sharp focus from the hand in the foreground to the far end of the aisle: deep focus, no background blur, no bokeh, no cinematic look, real-time speed, tiny organic handheld wobble. Setting: the skincare aisle of a busy neighbourhood beauty shop mid-afternoon: tall white shelves crammed with plain unbranded jars and tubes with no readable writing, a half-empty restock cart parked at an angle, a wire shopping basket on the floor, a small step stool, a scuffed pale tile floor with a wet-floor sign far down the aisle, two other shoppers mid-step in the distance, a hanging string of red and gold holiday tinsel. First-person view from behind two women walking away down the aisle: Dee, a 62-year-old Black woman with short natural grey curls and a bold berry lip, wearing a denim jacket over a white tee, her eyebrows sparse and faded at the tails on the left and Marisol, a 54-year-old woman with dark wavy hair with one grey streak and gold hoops, blush-tone knit on the right, both seen from behind, browsing the shelves. The filmer's own right hand and forearm in a cream knit sleeve, medium skin tone, short natural nails, enter from the bottom right edge of frame, holding a round black brow-stamp compact with a clear dome stamp on its lid, exactly as in the product reference image, no label or writing on it at waist height in the foreground. No text, captions, timestamps or logos anywhere."
+  }
+ ]
+}

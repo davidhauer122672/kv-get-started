@@ -22,6 +22,7 @@ import json, os, re, sys, hashlib, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 STAMPS = os.path.join(HERE, 'prompt_audit', 'stamps')
 LIVE_KEYWORDS = {'BROWS', 'RADIANT', 'HAIRLINE', 'NAILPEN', 'ENERGY', 'WINDDOWN', 'UNWIND'}
+PER_SECOND = {'seedance_2_5': 3}
 COST = {'veo-3.1-lite': 10, 'omni-1.2-flash': 24, 'nano-banana-3': 0, 'grok_video_v15_lite': 5, 'genjutsu': 30,
         'wan-2.5-speak': 9, 'gpt_image_2_6': 0.75}
 WPS, MAX_WORDS = 2.6, 18
@@ -43,6 +44,13 @@ RISK_TERMS = [  # render risks -> FIX
 ]
 SUPP = re.compile(r'\b(nad\+?|magnesium|supplement)\b', re.I)
 DOCTOR = re.compile(r'talk to your doctor', re.I)
+
+def risky(rx, text):
+    """A render-risk word counts only when the prompt asks FOR it, not when it forbids it ("no label or writing")."""
+    for m in re.finditer(rx, text or '', re.I):
+        before = (text[max(0, m.start() - 40):m.start()]).lower()
+        if not re.search(r'\b(no|not|without|never|nothing|free of)\b[^.]*$', before): return True
+    return False
 
 def words(s): return len(re.findall(r"[A-Za-z0-9+']+", s or ''))
 def sha(s): return hashlib.sha256((s or '').strip().encode()).hexdigest()
@@ -90,12 +98,14 @@ def audit(p):
             for field, txt in (('line', line), ('on_screen', c.get('on_screen', '')), ('prompt', prompt)):
                 if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')
         for rx, why in RISK_TERMS:
-            if re.search(rx, prompt, re.I): fix.append(f'clip {n}: {why}')
+            if risky(rx, prompt): fix.append(f'clip {n}: {why}')
         if SUPP.search(line + ' ' + (c.get('on_screen') or '')) and '#ad' not in (c.get('on_screen') or '').lower() and c.get('role') == 'product':
             fix.append(f'clip {n}: supplement line without #ad on screen')
     for s in p.get('stills', []):
-        for rx, why in BLOCK_TERMS + RISK_TERMS:
+        for rx, why in BLOCK_TERMS:
             if re.search(rx, s.get('prompt', ''), re.I): fix.append(f'still {s.get("n")}: {why}')
+        for rx, why in RISK_TERMS:
+            if risky(rx, s.get('prompt', '')): fix.append(f'still {s.get("n")}: {why}')
     if SUPP.search(all_text) and not DOCTOR.search(all_text): block.append('supplement mentioned but no "Talk to your doctor" line')
     # keyword CTA
     kw = (p.get('keyword') or '').upper()
@@ -103,14 +113,19 @@ def audit(p):
     if kw:
         if kw not in LIVE_KEYWORDS: block.append(f'keyword {kw} is not live')
         else:
-            cta_lines = [c for c in clips if c.get('role') == 'cta' and (c.get('line') or '').strip()] or speaking[-1:]
-            if not cta_lines or not any(f'comment {kw.lower()}' in c['line'].lower() for c in cta_lines):
+            cta_lines = [c for c in clips if c.get('role') == 'cta'] or speaking[-1:]
+            if not cta_lines or not any(f'comment {kw.lower()}' in ((c.get('line') or '') + ' ' + (c.get('on_screen') or '')).lower() for c in cta_lines):
                 fix.append(f'the CTA clip must say "Comment {kw}"')
     # cost
     model = (p.get('model') or '').lower()
     new = [c for c in clips if not (c.get('prompt') or '').startswith('REUSE')]
-    est = len(new) * COST.get(model, 10) * 1.3
-    info.append(f'est {est:.0f} credits ({len(new)} new clips x {COST.get(model, 10)} + 30% redo; {len(clips) - len(new)} reused)')
+    if model in PER_SECOND:
+        base = sum(float(c.get('duration_s') or 8) for c in new) * PER_SECOND[model] + 2 * len(p.get('stills', []))
+        est = base * 1.3
+        info.append(f'est {est:.0f} credits ({base:.0f} base: {len(new)} clips x {PER_SECOND[model]}/s + stills; +30% redo; {len(clips) - len(new)} reused)')
+    else:
+        est = len(new) * COST.get(model, 10) * 1.3
+        info.append(f'est {est:.0f} credits ({len(new)} new clips x {COST.get(model, 10)} + 30% redo; {len(clips) - len(new)} reused)')
     if p.get('budget_credits') and est > float(p['budget_credits']): fix.append(f'estimated {est:.0f} credits over budget {p["budget_credits"]}')
     verdict = 'BLOCK' if block else ('FIX' if fix else 'PASS')
     return verdict, block, fix, info, runtime
