@@ -1576,3 +1576,7 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
 - Verdict at day 7 (ck-ana-experiments): 3-second hold rate and keyword comments per 1,000 views. Serif wins if either is
   higher by 15%+ with no drop in the other; then serif becomes the default for talking shorts (Compendium Part 4 change
   logged as a Brain decision under D-074). Text-led silent shorts (beats_render, R1) keep their overlay style.
+
+## 2026-12-13 GBL_BH01 Beauty Hook test (ck-beauty-hook, D-074) on B03 (thebrowshortcut 2.6M, 17K likes, 1,328 comments: D-076-qualified)
+- Higgsfield: anchor still (nano banana) + clip 1 Seedance 2.5 5 s (paid by 15 Seedance cashback credits) + clip 2 take 1 (failed QA: stamp over the eye) + end still x2 (take 1 brow change too faint) + clip 2 take 2 (pinned end frame; first 1.0 s trimmed, clean stretch rule) + Topaz 1080p upscale. Balance 2,054.25 -> 2,009.25 = 45 credits (estimate 46-48).
+- Output v/GBL_BH01_hook_1080p.mp4 (9.9 s, text + AI label + #ad in the edit). Not queued: D-051 length rule needs the reference's 20 s; next step adds the second-shopper beat (~18 credits) to make the full R1 post.
