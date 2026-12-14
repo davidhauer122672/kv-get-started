@@ -105,6 +105,12 @@ A slot type that misses all three for 2 weeks changes format.
 - EverSell (MSL): ENERGY -> NAD+, new STRONG trigger -> creatine, WINDDOWN -> checklist then NAD+ on YES; CALM's
   magnesium offer switched to NAD+.
 
+## 8b. Proof for creatine (SRC-013, D-079)
+Course Creatine DFY library (Dec 7): 48 references read; 6 pass D-076 + TOP + fresh (formats_library section `creatine`).
+Joan-only fits: C101 (expires Dec 14), C102 shake recipe STRONG (to Dec 23), C103 and C104 growth posts (to Jan 27 / Jan 18).
+C105 (daughter) and C106 (couple) need a second character: held while D-078 is Joan only. The Sunday refresh must find
+more creatine formats before Dec 23. Joan keeps the AI label and no credentials (lab coats and doctor styling not used).
+
 ## 9. Open questions for David
 - GBL and CEC DM automations still send Solae and magnesium links on old posts. Switch those to NAD+/creatine, or let
   them run as they are?

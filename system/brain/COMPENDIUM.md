@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.36, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.37, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -115,7 +115,9 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
 ## Part 6. Compliance (never waived)
 ### 6.1 Claims
 - Never say or imply that anything treats, cures, heals, reverses, prevents or guarantees. No before/after results
-  credited to a product. No prices. No doses. No "instead of Botox/fillers", "aging backwards", "fixes your skin".
+  credited to a product. No doses. Prices (D-079): only on a comparison item, checked the same day
+  (`price_verified` = post date), never on the affiliate product (Amazon rule). Real store names allowed as plain
+  facts (no logos, no implied partnership). No "instead of Botox/fillers", "aging backwards", "fixes your skin".
 - Beauty wording: "fuller-looking brows"; never permanent or medical. Beauty demos labeled "AI-generated demo".
 ### 6.2 Approved facts (the only product statements allowed)
 - NAD+ ENERGY (MSL): a molecule every cell uses to turn food into energy; levels tend to decline with age; research
@@ -249,8 +251,8 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
 - SRC-007 win line (D-038): within 14 days, keyword comments >= 10 per 1,000 views on bottom posts and the first tracked
   sales in revenue_log.csv (David shares a ViralHunter sales/clicks read every Monday); stop if engagement falls below 2%.
 - SRC-008 (D-045): the weekly long form (D-024) uses the supplement tier-list architecture in `ck-longform-scripts`
-  (MSL first; only the featured NAD+ in the top tier; every other tier line fact-checked; no doses, prices, store names
-  or real labels). The evening review also checks both IG accounts for messaging restrictions and pauses a keyword
+  (MSL first; only the featured NAD+ in the top tier; every other tier line fact-checked; no doses or real labels; store names and
+  prices per D-079). The evening review also checks both IG accounts for messaging restrictions and pauses a keyword
   trigger at the first warning.
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
   format refresh, Monday scorecard.
@@ -272,7 +274,7 @@ their quoted lines are not used on pages until checked against the original. New
 sell, with no new spend.
 
 ## Part 14. Prohibited, at a glance
-First-person product use by AI cast · medical or permanent claims · prices or doses · unlabeled AI · missing #ad ·
+First-person product use by AI cast · medical or permanent claims · doses · unverified or affiliate-product prices (D-079) · unlabeled AI · missing #ad ·
 TikTok/YouTube product posts · copied footage, words or motion · invented personal ages or life stories · unconsented
 touching · buying engagement · cross-posting one post to several channels (from Dec 10) · offering a keyword that
 isn't live · invented scarcity, countdowns or guarantees · unsolicited cold DMs · typing passwords · any change to these rules without David.
@@ -355,3 +357,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.34 | 2026-12-13 | D-076 interaction-first proof rule (Part 3.2): references qualify on comments/likes/shares/saves/follows, ranked by interaction score, never views alone; formats_check.py gate; 53 references backfilled from Instagram | David, Dec 13 7:28 PM |
 | 1.35 | 2026-12-13 | D-077 TikTok follower program: caption_tiktok rules (search-first, no off-platform redirect, follow line) enforced in qa_check; profile/pins/engagement/tracker run; no paid Promote | David, Dec 13 7:54 PM |
 | 1.36 | 2026-12-14 | D-078 Playbook v2: one channel (MSL Instagram), one character (Joan), 3 posts/day, NAD+ and creatine only, all other content paused (files kept); qa_check D-078 gate | David, Dec 14 1:23 PM |
+| 1.37 | 2026-12-14 | D-079: real store names allowed; same-day verified comparison prices only (never the affiliate product); creatine formats section (SRC-013, 6 rows); weekly ViralHunter refresh back on for MSL health only; qa_check supplement lines now cover creatine | David, Dec 14 2:04 PM |

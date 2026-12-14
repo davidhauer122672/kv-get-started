@@ -37,9 +37,10 @@ def check(it):
     claim_txt = FDA_LINE.sub('', txt)
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
     if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')
-    if PRICE.search(txt): E.append('price in text')
+    if PRICE.search(txt) and not (it.get('price_verified') == it.get('date') and not it.get('price_on_affiliate')):  # D-079: verified same-day comparison price only
+        E.append('price in text (D-079: only a comparison-item price checked the same day, never the affiliate product)')
     if cat == 'health' and not cap.rstrip().endswith('General education, not medical advice.'): E.append('health caption must end "General education, not medical advice."')
-    supp = re.search(r'NAD\+|magnesium', cap, re.I) and it.get('ad')
+    supp = re.search(r'NAD\+|magnesium|creatine', cap, re.I) and it.get('ad')
     if supp and not cap.lstrip().startswith('#ad'): E.append('supplement ad caption must start with #ad')
     if supp and 'Talk to your doctor before starting a supplement' not in cap: E.append('supplement ad needs the doctor line')
     if it.get('ad') and '#ad' not in cap: E.append('ad item without #ad')
