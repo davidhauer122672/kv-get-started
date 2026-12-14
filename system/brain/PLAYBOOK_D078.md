@@ -108,3 +108,16 @@ A slot type that misses all three for 2 weeks changes format.
 ## 9. Open questions for David
 - GBL and CEC DM automations still send Solae and magnesium links on old posts. Switch those to NAD+/creatine, or let
   them run as they are?
+
+## 10. Email engine (added Dec 14 2026, Red Team gap 6)
+- Kit sequence "Joan welcome 5" (5 emails: day 0 checklist, day 1 NAD+, day 3 creatine + sit-to-stand, day 5 sleep
+  swaps, day 7 recap + both offers), text in system/email/joan_welcome_series.md. Kit automation: any form ->
+  Joan welcome 5, ACTIVE. Sequences are a paid Kit feature: they run during the free trial (ends about Dec 28 2026);
+  keeping them after that needs David's decision on a Kit plan.
+- Weekly "Joan's Sunday note" broadcast every Sunday 8:47 AM ET (scheduled task, David's Chrome; broadcasts are free).
+- Instagram bio updated Dec 14: "Joan's daily habits to feel stronger & more rested after 50 / AI-generated host ·
+  Not medical advice / Comment ENERGY or STRONG for free tips". Bio link = NAD+ (bio links can only be changed in
+  the phone app).
+- Money check: the Story run reads the ViralHunter health dashboard on Tuesdays and Fridays into revenue_log.csv;
+  the evening review writes system/metrics/d078_scoreboard.csv daily. Amazon pages can't be opened by Claude's
+  browsers, so David taps each product link once on his phone to confirm it opens.
