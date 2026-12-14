@@ -15,6 +15,8 @@ FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? 
 PRICE = re.compile(r'[$€£]\s?\d')
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'HAIRLINE', 'NAILPEN'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; HAIRLINE + NAILPEN (GBL) LIVE Dec 14 after DM test; GLOW itself is never offered
 
+D078 = '2026-12-15'  # D-078: single channel (MSL Instagram), Joan only, NAD+ and creatine only
+
 def check(it):
     E, W = [], []
     cap = it.get('caption', '') or ''
@@ -27,6 +29,11 @@ def check(it):
     if cat and page == 'GBL' and cat != 'beauty': E.append('GBL must be category beauty')
     if 'AI-generated' not in cap and 'AI-generated' not in cap.replace('AI-generated', 'AI-generated'): E.append('caption lacks "AI-generated" label')
     if not it.get('is_ai_generated', True): E.append('is_ai_generated must be true')
+    if (it.get('date') or '') >= D078:  # D-078 single-channel playbook (David, Dec 14 2026)
+        if page not in ('MSL', 'sleep') or channels(it) != ['instagram']: E.append('D-078: only Mind & Sleep Lab Instagram posts are allowed')
+        if (it.get('cast') or 'Joan') != 'Joan': E.append('D-078: Joan is the only host')
+        if re.search(r'magnesium|solae|brow stamp|hairline|nail pen|berberine|colon cleanse|shilajit', txt, re.I): E.append('D-078: only NAD+ and creatine may be sold')
+        if it.get('keyword') and it.get('keyword') not in ('ENERGY', 'STRONG', 'WINDDOWN'): E.append('D-078: keyword must be ENERGY (NAD+), STRONG (creatine) or WINDDOWN (free checklist)')
     claim_txt = FDA_LINE.sub('', txt)
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
     if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')

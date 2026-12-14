@@ -1,8 +1,13 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.35, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.36, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
 working detail; **where any file, skill, prompt or habit disagrees with this Compendium, this Compendium wins.**
+
+## Part 0.5. ACTIVE OPERATING MODE: Playbook v2 (D-078, Dec 14 2026)
+`PLAYBOOK_D078.md` is in force and wins over every Part below where they disagree: one channel (Mind & Sleep Lab
+Instagram), one character (Joan), 3 posts a day, Health and Wellness 50+, only NAD+ (ENERGY) and ArtNaturals Creatine
+Gummies (STRONG) are sold. The 9-channel program (D-017 and the rules built on it) is paused, not deleted.
 
 ## Part 0. Precedence and change control
 1. Order of authority: (a) law and platform policy -> (b) this Compendium -> (c) approved decisions in
@@ -349,3 +354,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.33 | 2026-12-13 | D-075 SRC-012: skill ck-health-niche-training (course 4 steps + Monday audit) | David, Dec 13 7:15 PM |
 | 1.34 | 2026-12-13 | D-076 interaction-first proof rule (Part 3.2): references qualify on comments/likes/shares/saves/follows, ranked by interaction score, never views alone; formats_check.py gate; 53 references backfilled from Instagram | David, Dec 13 7:28 PM |
 | 1.35 | 2026-12-13 | D-077 TikTok follower program: caption_tiktok rules (search-first, no off-platform redirect, follow line) enforced in qa_check; profile/pins/engagement/tracker run; no paid Promote | David, Dec 13 7:54 PM |
+| 1.36 | 2026-12-14 | D-078 Playbook v2: one channel (MSL Instagram), one character (Joan), 3 posts/day, NAD+ and creatine only, all other content paused (files kept); qa_check D-078 gate | David, Dec 14 1:23 PM |
