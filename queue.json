@@ -5859,5 +5859,44 @@
    "2026-12-14 morning plan 07:43: queued with pipeline.py (qa_check PASS) after GBL_LF01B was archived; Brain-approved, all Part 11 gates (B30 usable non-cold TOP to Dec 20, bottom slot, approved Solae fact, #ad + AI labels, frame check 0.1/4/8.2 s, Dee, own footage re-cut, GBL IG 3 of 3, 0 credits so no Flow/Higgsfield prompt)."
   ],
   "brain": "approved 2026-12-14"
+ },
+ {
+  "format": "video",
+  "test_arm": "copy",
+  "remake_of": null,
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-15",
+  "credits": 0,
+  "lane": "B",
+  "id": "MSL_F06",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "top",
+  "format_id": "N207",
+  "format_source": {
+   "account": "asadanielheedman",
+   "library_id": "N207",
+   "outlier": "formats_check Dec 15: USE (top tier, D-076 qualified), fresh to Jan 10",
+   "recipe": "DFY one shot: couple dancing in the kitchen; Dec 15 MSL FB 07:20 top",
+   "length_s": null
+  },
+  "cover_offset_ms": 4500,
+  "slot": "07:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "flow_credits": 10,
+  "caption": "Evenings feeling flat after a long day? \ud83c\udfb6\nJoan and Ray keep one December kitchen rule: one song on, one slow dance by the stove, and the dishes can wait three minutes.\nWhat song would you put on tonight? Tell us below \ud83d\udc47\nFollow for more cozy evenings with Joan and Ray\nAI-generated video. Joan and Ray are AI characters.\n#over50 #kitchendance #cozyevenings #longmarriage\nGeneral education, not medical advice.",
+  "first_comment_fb": "Our pick for tonight is something slow from the 70s \ud83d\udc83 What's yours?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F06_d15_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F06_d15_up.mp4",
+  "history": [
+   "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Joan and Ray kitchen dance, spin, cheek-to-cheek sway) from a Nano Banana 3 start frame with Flow Characters Joan MSL + Ray MSL; first try; prompt PASS-stamped (D-072); 720p download (Flow UI no longer shows a separate upscale), rendered to 1080x1920 with beats_render via pipeline.py render; 8 s (D-051: no measured length -> 7-10 s); pain hook from frame 1 + comment reason; one channel (D-017)"
+  ]
  }
 ]
