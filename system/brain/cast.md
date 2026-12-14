@@ -32,4 +32,4 @@ reason (D-083). Rotation: at most 1 of a channel's 3 daily posts, so each page k
 - Voice: "Her voice is the real voice of a sixty-year-old American woman: upbeat, clear and encouraging, a little
   breathy after effort, with a light casual American accent." Ages only as on-screen labels, never spoken.
 - Products: only each page's own live offers (Part 8), shown untouched on a counter or bench; product lines follow the
-  page's disclosure rules. No creatine (D-082 retired).
+  page's disclosure rules. Creatine only in the one daily D-085 health post (MSL or CEC), never on GBL.

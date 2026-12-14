@@ -13,7 +13,7 @@ BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversin
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
-KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
+KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'STRONG'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
 
 def check(it):
     E, W = [], []
@@ -32,7 +32,7 @@ def check(it):
     if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')
     if PRICE.search(txt): E.append('price in text')
     if cat == 'health' and not cap.rstrip().endswith('General education, not medical advice.'): E.append('health caption must end "General education, not medical advice."')
-    supp = re.search(r'NAD\+|magnesium', cap, re.I) and it.get('ad')
+    supp = re.search(r'NAD\+|magnesium|creatine', cap, re.I) and it.get('ad')
     if supp and not cap.lstrip().startswith('#ad'): E.append('supplement ad caption must start with #ad')
     if supp and 'Talk to your doctor before starting a supplement' not in cap: E.append('supplement ad needs the doctor line')
     if it.get('ad') and '#ad' not in cap: E.append('ad item without #ad')

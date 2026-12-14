@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.37, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.38, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -169,6 +169,15 @@ checks the trigger is on and sent at least one DM in 7 days (EverSell, Meta); th
 DM sends and checks the product page loads and the affiliate tag is present. A failed test pauses that keyword's
 bottom posts until fixed. MSL bottom posts lead with the
 WINDDOWN habit checklist; NAD+ comes second, in the DM, approved facts only, never in the hook.
+D-085 creatine (Linda only, health only): exactly 1 post a day, on a health channel picked at random per date by
+`python3 system/creatine_pick.py <date>` (MSL Instagram, MSL Facebook or CEC Facebook; CEC only on odd dates). It
+replaces one of that channel's 3 top/middle posts, so the grid stays 27. Shape: Linda's free 5-minute strength routine
+first, creatine as one habit next to training. Instagram: keyword STRONG (EverSell sends the routine, then the
+product on YES). Facebook: #ad link in the caption (D-022). Never on GBL, TikTok or YouTube. Approved wording only:
+"Creatine is one of the most studied supplements." / "In studies of adults over 50, creatine taken alongside strength
+training helped strength more than training alone." Never results without training, never muscle, weight, memory or
+energy promises, never a dose or price, never aimed at under-25s; gummies shown untouched, never a powder scoop. Caption
+starts #ad, carries the doctor line and the FDA line, ends with the education line.
 
 ## Part 8. Keywords and DM automation
 | page | keyword | sends | status |
@@ -180,6 +189,7 @@ WINDDOWN habit checklist; NAD+ comes second, in the DM, approved facts only, nev
 | GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | CEC | UNWIND | calm evening checklist + disclosed magnesium link | live (Meta, Messenger) |
+| MSL | STRONG | free 5-Minute Strength Routine, then (on YES) the disclosed ArtNaturals Creatine Gummies link | live (EverSell, Instagram; D-085) |
 Checklist standard (D-031, SRC-006): every keyword checklist is named in the MAGIC shape (number + interval + goal + who,
 e.g. "The 7-Night Wind-Down Checklist for Women Over 50") and ends with an easy way to ask for more ("week 2"), sent
 only through a trigger that has passed a DM test; until then the ending is a follow line. Each step leads naturally to
@@ -299,7 +309,7 @@ GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D
 plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
 bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
-one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-084 Linda shared host on any channel · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
+one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-084 Linda shared host on any channel · D-085 1 random Linda creatine post a day on health channels · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
@@ -371,3 +381,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.35 | 2026-12-13 | D-077 TikTok follower program: caption_tiktok rules (search-first, no off-platform redirect, follow line) enforced in qa_check; profile/pins/engagement/tracker run; no paid Promote | David, Dec 13 7:54 PM |
 | 1.36 | 2026-12-14 | D-083 red team integration on the unchanged 27/9 grid: channel tiers steer credits (Part 2.7), follow reason + pinned start-here posts and weekly money-path test (Part 7), three numbers nightly + rule freeze to Dec 28 (Part 12); D-078 to D-082 rolled back and retired | David, Dec 14 4:18 PM |
 | 1.37 | 2026-12-14 | D-084 Linda (60) joins the locked cast as a shared host for any page and channel, max 1 of a channel's 3 daily posts; exception to the D-083 cast freeze by David | David, Dec 14 4:25 PM |
+| 1.38 | 2026-12-14 | D-085 creatine back as 1 random Linda post a day on a health channel (MSL IG, MSL FB, CEC FB odd dates) inside the 27-post grid; keyword STRONG live on MSL IG; creatine wording rules; qa_check supplement lines cover creatine | David, Dec 14 4:28 PM |

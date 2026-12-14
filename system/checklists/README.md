@@ -38,3 +38,8 @@ Health checklists end "General education, not medical advice." Never claim treat
 - GBL NAILPEN (Nail Pen Bundle, D-025): EverSell trigger ON Dec 8 (public reply "Sent! Check your DMs 💅"); NOT LIVE in qa_check until a DM test passes. Checklist:
   https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_PEN_7day.jpg
   Link: https://solaecosmetics.com/products/pen?sca_ref=12913817.EbBSHOpNql
+
+## Dec 14 2026 4:28 PM: STRONG back on Mind & Sleep Lab (D-085)
+- STRONG (creatine, Linda posts only): ask-first opener with the free 5-Minute Strength Routine (5 moves, no link) +
+  approved creatine wording + "Want to see the creatine we feature? (#ad, affiliate link) Reply YES" + AI/education line.
+  Reply step sends ArtNaturals Creatine Gummies (Amazon) with #ad + FDA + doctor lines.
