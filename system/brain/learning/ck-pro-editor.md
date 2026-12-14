@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (Dec 13, Brain, D-074) Talking long form and the 3 serif-test talking shorts: edit with system/longform/render_longform.py --plan, caption_style serif; per-beat loudness + 10 ms fades are automatic; run voice_check.py on all talking clips before the edit.
 
 ## Improvement Policies
 (none)

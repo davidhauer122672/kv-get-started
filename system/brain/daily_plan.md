@@ -1568,3 +1568,11 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
 - GBL wk Dec 14-20: GBL_LF01B hook swap on the LF01 body (Loom 633f81c2 method), packet PASS, est 26 Flow credits.
 - GBL wk Dec 21-27: GBL_LF02 (LF-F drugstore swaps), packet PASS, est 169 Flow credits (David's AI Pro).
 - GBL wk Dec 28-Jan 3: GBL_LF03 (LF-B fancy vs simple podcast), packet PASS, est 156 Flow credits.
+
+## Serif caption test (D-074 Q5, set Dec 13 7:30 PM, Brain)
+- The next 3 TALKING short posts on selling slots (one each on BROWS, RADIANT and ENERGY) are edited with
+  `system/longform/render_longform.py --plan <plan.json>` (caption_style "serif", emph words per ck-longform-production §5),
+  then queued with `"caption_test": "serif"` in the queue item. Their control is the same-week all-caps talking shorts.
+- Verdict at day 7 (ck-ana-experiments): 3-second hold rate and keyword comments per 1,000 views. Serif wins if either is
+  higher by 15%+ with no drop in the other; then serif becomes the default for talking shorts (Compendium Part 4 change
+  logged as a Brain decision under D-074). Text-led silent shorts (beats_render, R1) keep their overlay style.
