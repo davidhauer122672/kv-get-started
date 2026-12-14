@@ -53,3 +53,9 @@ Rules for all: no claims that a real person uses the product; no before/after pr
   only customer care (orders@madluvv.com). Find the creator/partnerships form or IG DM route first.
 - Doresty: HOLD until a real company contact and reviews are found.
 - Rule added: vet every brand (reviews, billing complaints, real contact) before a pitch goes out.
+
+### Send log (T-09, CEO; max 2 first-touch pitches/day, vetted brands only)
+- 2026-12-13: 0 sent. Only Madluvv is cleared to pitch (BrowPro, Doresty HOLD; Brow Charm DROPPED). madluvv.com shows no
+  partnerships or creator email: footer has Help Center (support widget), "Become An Affiliate" (partner.madluvv.com/register,
+  an account sign-up = David's call) and Madluvv Professional. Skipped per rule (no real contact). Also: the Gmail connector in
+  the CEO run is a different inbox, not davidhauer122672@gmail.com, so no send could go from the right address yet.

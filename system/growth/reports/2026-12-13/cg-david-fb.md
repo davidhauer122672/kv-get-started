@@ -12,3 +12,5 @@ G-20261213-DAVID-FB-4 | DEVELOPMENT (BOLD) | Launch the Facebook Group "Florida 
 G-20261213-DAVID-FB-5 | DEVELOPMENT | Add a nightly read-only snapshot of David's Professional dashboard (followers, net follows, Story views per frame, profile visits) to system/metrics/<date>.json under "david_fb", taken by the 6:23 PM Story run | This sprint had no prior-7-day baseline and Windsor/Buffer do not carry the personal profile; without it no proposal's lift can be graded (Monday scorecard) | 7 consecutive daily rows by Dec 20; week-over-week scoreboard from Dec 21 | low | low (read-only, no settings touched) | Part 12 (measurement), Part 14 (no passwords) | daily Story task (Chrome, read-only) | STATUS: BRAIN-OK
 
 Ask of David: approve FB-4 (Group) and say yes or no to creating it yourself this week; FB-1/2/3/5 can go via the Brain + CEO path.
+
+CEO T-03 (2026-12-13 evening): G-20261213-DAVID-FB-3 REJECTED as written: this repo is public, so no lead names or handles go in system/story/leads.csv. Story leads are logged in the CRM on David's Mac (CRE) or listed only in David's private report; the repo keeps counts. Resubmit as a counts-only log if useful.

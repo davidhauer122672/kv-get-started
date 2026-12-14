@@ -1705,3 +1705,21 @@ row. No production bot paused: the shipped item came from the interactive Brain 
 until re-audit, and the Brain's own rule change is David's (P-022, P-023). No SOP replaced (SOP changes on a Brain incident are David's).
 **Governance:** P-022 (spoken-age gate in prompt_audit + qa_check), P-023 (David's call on the live GBL_LF01 post and on long form outside the grid).
 **Compendium:** v1.35, compendium_check in sync; nothing recorded tonight.
+
+## Week of Dec 14-20: themes, format mix, remake priorities (CEO T-06, set Sun Dec 13 21:4x ET; inside the Compendium)
+Volume, grid, slots and credit lanes unchanged (D-017, D-033). Order of work: More -> Better -> New (D-031).
+| day | MSL | GBL | CEC | David Story (v3 rotation) |
+|---|---|---|---|---|
+| Mon 14 | bedtime brain duels (pain-first frame 1) | Brow Habit Choices part 5 (A01 series) | Gentle Evening Moves (Hips stiff G5) | Build Smart: "POV: you hired me to run your build" |
+| Tue 15 | food duels + "keep stocked" save test #1 | brow habits; Christmas gift-for-mom stamp (B21, gift wording, no sale prices) | calm-evening mobility | Property Playbook: flood-zone / hurricane prep (local alert hook) |
+| Wed 16 | Ray "one move a day" style movement Shorts only if David confirms (MSL-YT-1); otherwise duels | glow/RADIANT routine (pain-first, no spoken age) | magnesium habit list (approved facts) | Coastalkey win (real numbers only) |
+| Thu 17 | duels + save test #2 | brow series + 5-easy-swaps remake only if RISING | mobility G5 | Build Smart: "Thinking about gutting your condo? Watch this first." |
+| Fri 18 | sleep-food duels | last full Christmas gift week push (true date, no countdowns) | evening routine | Property Playbook: renovate vs move |
+| Sat 19 | best-of remakes (G5) | best-of remakes (G5) | best-of remakes | AMA |
+| Sun 20 | save test #3 | brow habits | calm evening | week recap + one soft offer |
+Format mix: comparisons/duels and the A01 series carry IG/TT/YT; reels and video re-cuts replace carousels on FB (D-063,
+GBL-FB-1, MSL-FB-2); one-shot cast IG reels stay off (5 of 5 failed). Length = modeled winner or 7-10 s (D-051).
+Remake priorities (G5): MSL_V01, MSL_V02, GBL_A01/R15 series (GBL_X10 at 24 h), GBL_R26 (TikTok), CEC "Hips stiff".
+Bottom slots: MSL IG WINDDOWN duel, GBL IG BROWS/RADIANT rotation, CEC even dates (Dec 14, 16, 18, 20) mobility #ad.
+Long form: lane PAUSED until every packet's spoken-age line is rewritten and re-audited (MSL_LF01 held, packets/held/).
+Week target to watch (Part 12): >= 2% engagement on 1 post per page; first keyword comments on bottom posts (0 so far).

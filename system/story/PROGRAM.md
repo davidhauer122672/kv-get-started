@@ -170,3 +170,9 @@ How it shows up:
 - Dec 13: open Build Smart lessons with POV ("POV: you hired me to run your build") or "Thinking about X? Watch this
   first"; Property Playbook with a local alert (flood zone / hurricane prep) or relatable tension ("outgrown the house,
   love the neighborhood"). These hook types run 4-20 months in Florida contractor ads (Meta Ad Library, Dec 13).
+- Dec 14 (Mon, Build Smart; CEO T-11): open frame 1 with "POV: you hired me to run your build." then ONE real tip from a real
+  project type (e.g. a Wawa ground-up or a beach-condo gut reno: "the permit set and the inspection order are agreed before
+  demo day"). Frame 2 the why in one line; frame 3 David's real credentials card (Construction PM since 2019, OSHA 30, CAM);
+  frame 4 soft line, max one: "Building something on the Treasure Coast? Let's see how we can work together." General
+  education, no prices, follow local code and a licensed contractor where required. Hook type ran 600+ days in FL contractor
+  ads (SPY-20261213-7, structure only).

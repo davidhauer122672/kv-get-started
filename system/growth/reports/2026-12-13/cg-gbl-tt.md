@@ -18,3 +18,5 @@ G-20261213-GBL-TT-5 | BRAND & IMAGE | Pin the top 3 (R26, tweezers vs spoolie, s
 Revenue lane: no TikTok revenue action today (Part 6.4 bans affiliate/#ad/keyword offers on TikTok; Creator Rewards needs 10k followers, account has 0). Revenue work this week goes through reach that feeds IG keyword posts.
 
 Ask of David: approve GBL-TT-3 (set the Dec 7 #ad/affiliate TikTok video to private); it is a live Part 6.4 breach.
+
+CEO T-03 (2026-12-13 evening): G-20261213-GBL-TT-4 REJECTED for now: its only proof is Spy ads (PROMISING, D-065); no usable TOP-tier format_id or own riser backs the 3-step structure (Part 3.1). Resubmit when formats_check shows a D-076-qualified TOP match.

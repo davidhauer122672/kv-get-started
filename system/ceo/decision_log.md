@@ -3,3 +3,15 @@
 |---|---|---|---|---|
 | 2026-12-13 | SETUP | CEO created; all 16 tasks NOT CLEARED | clear T-01, T-02, T-07 first (low risk, high value) | David cleared 15 of 16 tasks (all but T-04) on Dec 13 1:10 PM |
 | 2026-12-13 | CLEARANCE | T-01,02,03,05,06,07,08,09,10,11,12,13,14,15,16 CLEARED; T-04 (approve Brain rule changes) stays NOT CLEARED | - | David |
+| 2026-12-13 | T-07 | GBL YouTube #ad Short VmK9iIqtq0E set private (Part 6.4: no #ad/affiliate on YouTube) | done via Windsor youtube update_video_details | CEO (cleared task) |
+| 2026-12-13 | T-07 | MSL_LF01 packet moved to packets/held/ (spoken age "I'm fifty-eight..." Part 5.2) so the Dec 15 Flow run stops; disabling that scheduled task needs David | evening review Dec 13; packet text | CEO; David to disable/re-time the task |
+| 2026-12-13 | T-07 | GBL_LF01 live reel: not deleted/archived (Instagram API offers delete only; deletion is David's, P-023a) | escalated | David |
+| 2026-12-13 | T-07 | TikTok #ad videos 7716598617456250126, 7716560381799451918 -> private: BLOCKED, TikTok signed out | CREDENTIAL escalation | David |
+| 2026-12-13 | T-03 | 40 Growth Council proposals approved (approved.md); DAVID-FB-3 rejected (lead names in public repo); GBL-TT-4 rejected (no TOP proof) | DIGEST 2026-12-13 | CEO |
+| 2026-12-13 | T-08 | no replies: 0 organic comments on IG (17) / FB (2), all our own | Windsor last 3 days | CEO |
+| 2026-12-13 | T-09 | 0 pitches: Madluvv has no partnerships contact on its site | madluvv.com footer | CEO |
+| 2026-12-13 | T-11 | Dec 14 Story hook = POV Build Smart (SPY-20261213-7) in PROGRAM.md | spy report | CEO |
+| 2026-12-13 | T-17/T-18 | nothing unlocked; Threads/LinkedIn not connected; TikTok signed out | Windsor connectors, Chrome | escalated |
+| 2026-12-13 | T-19 | CRE KPI line appended (0 real leads); blocker = Alex's approval | lead desk last run SUCCEEDED | CEO |
+| 2026-12-13 | T-06 | week Dec 14-20 themes/format mix/remakes in daily_plan.md | evening review | CEO |
+| 2026-12-13 | T-10 | $9 plan launch kit; flagged price-in-DM vs Part 6.1 | Compendium 6.1 | David to rule |
