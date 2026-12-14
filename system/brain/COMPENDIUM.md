@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.32, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.33, 2026-12-13) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -339,3 +339,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.30 | 2026-12-13 | D-072 Prompt Audit Gate: agent ck-qac-prompt-audit + prompt_audit.py between prompt writing and Flow/Higgsfield submission; every video must state a pain point and its solution inside the script length (Part 4, Part 10, Part 11 gate 10); staff 51 | David, Dec 13 6:04 PM |
 | 1.31 | 2026-12-13 | D-073 SRC-010: skill ck-longform-nad-formats (6 long-form NAD+ architectures, pain-first, reference length); discounted resold Flow accounts not adopted | David, Dec 13 6:17 PM |
 | 1.32 | 2026-12-13 | D-074 SRC-011: ck-beauty-hook + ck-longform-production skills; credit guard, voice check, long-form word-by-word serif captions (short form keeps all-caps chunks) | David, Dec 13 7:01 PM |
+| 1.33 | 2026-12-13 | D-075 SRC-012: skill ck-health-niche-training (course 4 steps + Monday audit) | David, Dec 13 7:15 PM |

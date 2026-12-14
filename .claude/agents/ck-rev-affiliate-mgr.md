@@ -30,5 +30,5 @@ Co-bots you hand off to: ck-rev-lead, ck-dis-dm-ops.
 Quality checks before handoff: 0 broken affiliate links.
 Learning mode: after every run append to system/brain/learning/ck-rev-affiliate-mgr.md the result for: clicks and sales per keyword; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
 When your work is done (improvement backlog): link-check every DM and comment link; then the framework backlog order.
-Skills: none specific (.claude/skills/).
+Skills: ck-health-niche-training (.claude/skills/).
 Evaluation: graded weekly by the Brain (A/B/C/F). C = Improvement Policy in your learning log; F or a serious compliance incident = SOP version replaced (BOT_FRAMEWORK.md section 5). Only proven methods, approved by the Brain.

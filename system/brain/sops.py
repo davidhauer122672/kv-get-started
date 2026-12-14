@@ -69,7 +69,7 @@ SOPS = {
 'ck-str-portfolio': dict(run=['Mondays', R_SHIFT],
   steps=['Track each page stage, positioning, identity', 'Propose new pages or channels to the Brain (David decides)', 'When channels change, raise the split question'],
   handoff=['ck-str-lead', 'ck-brain'], checks=['proposals carry evidence'], learn='page stage progress', idle=['microtrend scouting (proposal only)'],
-  skills=['ck-viral-idea-research']),
+  skills=['ck-viral-idea-research', 'ck-health-niche-training']),
 # ---------------- Creative ----------------
 'ck-cre-lead': dict(run=[R_PROD],
   steps=['Sign off every script packet against the recipe, cast rules and page identity', 'Hold originality: our words, our cast'],
@@ -193,7 +193,7 @@ SOPS = {
 'ck-rev-lead': dict(run=['Mondays'], steps=['Own offers, RPM and the rulebook stages', 'Propose new offers to David'],
   handoff=['ck-rev-affiliate-mgr', 'ck-rev-partnerships', 'ck-brain'], checks=['RPM >= $0.50 by day 30'], learn='RPM per page and offer', idle=['offer research'], skills=[]),
 'ck-rev-affiliate-mgr': dict(run=['Mondays', R_SHIFT], steps=['Keep the link registry (NAD+, Solae stamp, hairline powder, nail pen, magnesium)', 'Log sales; run the offer-swap rule'],
-  handoff=['ck-rev-lead', 'ck-dis-dm-ops'], checks=['0 broken affiliate links'], learn='clicks and sales per keyword', idle=['link-check every DM and comment link'], skills=[]),
+  handoff=['ck-rev-lead', 'ck-dis-dm-ops'], checks=['0 broken affiliate links'], learn='clicks and sales per keyword', idle=['link-check every DM and comment link'], skills=['ck-health-niche-training']),
 'ck-rev-leadmagnet': dict(run=[R_SHIFT], steps=['Build a checklist for every keyword', 'Plan email capture'],
   handoff=['ck-pro-graphics', 'ck-str-funnel'], checks=['signups 30% of DMs once live'], learn='checklist opens and replies', idle=['improve the weakest checklist'], skills=[]),
 'ck-rev-partnerships': dict(run=['Mondays'], steps=['Prepare pitches and rate cards for Stage 2', 'Never sign anything (David approves)'],

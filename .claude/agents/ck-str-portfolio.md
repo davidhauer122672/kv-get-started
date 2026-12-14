@@ -31,5 +31,5 @@ Co-bots you hand off to: ck-str-lead, ck-brain.
 Quality checks before handoff: proposals carry evidence.
 Learning mode: after every run append to system/brain/learning/ck-str-portfolio.md the result for: page stage progress; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
 When your work is done (improvement backlog): microtrend scouting (proposal only); then the framework backlog order.
-Skills: ck-viral-idea-research (.claude/skills/).
+Skills: ck-viral-idea-research, ck-health-niche-training (.claude/skills/).
 Evaluation: graded weekly by the Brain (A/B/C/F). C = Improvement Policy in your learning log; F or a serious compliance incident = SOP version replaced (BOT_FRAMEWORK.md section 5). Only proven methods, approved by the Brain.
