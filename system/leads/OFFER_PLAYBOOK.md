@@ -76,3 +76,13 @@ revenue_log.csv, and alerts David only when a trigger failed or a page passes 10
 ## 5. Scorecard (Monday)
 keyword comments -> DMs sent -> YES replies -> link clicks -> sales -> commission, per page and keyword.
 Starting guesses to beat (replace with our own numbers after 100 DMs): 30% YES rate, 40% click rate on M3, 3% purchase rate on clicks.
+
+## 1c. Dec 14 (11:40) additions
+- GBL RADIANT is now ask-first too; the GBL agent has a "Liposomal NAD+ supplement (Amazon)" offer (disclosure + approved
+  facts only) and a rule with the allowed NAD+ facts, "never say it changes skin", and the worldwide link.
+- Email capture LIVE: Kit (account: Coastal Key Property Management LLC, free plan after a 14-day trial; no payment set up).
+  Form "MSL Week 2 Wind-Down": https://coastal-key-property-management-llc.kit.com/36244db535 - double opt-in; after
+  confirming, the subscriber lands on the Week 2 checklist (v/MSL_checklist_SLEEP_week2.jpg, config in
+  system/checklists/configs/). The MSL EverSell agent offers it once per conversation after a link or a "no".
+- Not used: Kit landing-page templates (they ship with invented reader testimonials - never publish those).
+- Pending: GBL Week 2 forms (BROWS, RADIANT), CEC Messenger flow in Meta Business Suite, $9 guide Stripe link.
