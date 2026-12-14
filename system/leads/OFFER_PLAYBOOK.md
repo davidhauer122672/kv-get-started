@@ -58,4 +58,4 @@ revenue_log.csv, and alerts David only when a trigger failed or a page passes 10
 
 ## 5. Scorecard (Monday)
 keyword comments -> DMs sent -> YES replies -> link clicks -> sales -> commission, per page and keyword.
-Targets for week 1 of real traffic: 30% YES rate, 40% click rate on M3, 3% purchase rate on clicks.
+Starting guesses to beat (replace with our own numbers after 100 DMs): 30% YES rate, 40% click rate on M3, 3% purchase rate on clicks.
