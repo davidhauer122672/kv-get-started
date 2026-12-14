@@ -44,6 +44,10 @@ def check(it):
     m = re.search(r'[Cc]omment ([A-Z]{3,})', cap)
     if m and m.group(1) not in KEYWORDS_LIVE: E.append(f'keyword {m.group(1)} offered but its DM automation is not live')
     if m and not it.get('affiliate') and 'tiktok' in pl and not it.get('caption_tiktok'): E.append('comment-keyword caption needs caption_tiktok')
+    if 'tiktok' in pl and not str(pl['tiktok']).startswith('skip'):  # D-077 TikTok follower program
+        ttcap = it.get('caption_tiktok') or cap
+        if re.search(r'instagram|\bIG\b|facebook|on our (ig|insta)', ttcap, re.I): E.append('D-077: TikTok caption sends viewers off TikTok')
+        if not re.search(r'follow', ttcap, re.I): E.append('D-077: TikTok caption needs a follow line')
     if not it.get('first_comment') and page != 'CEC': W.append('no first_comment (posting run will write one)')
     if not it.get('first_comment_fb'): W.append('no first_comment_fb')
     if it.get('format') != 'carousel' and not it.get('video_url'): E.append('missing video_url')

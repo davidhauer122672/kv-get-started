@@ -1580,3 +1580,8 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
 ## 2026-12-13 GBL_BH01 Beauty Hook test (ck-beauty-hook, D-074) on B03 (thebrowshortcut 2.6M, 17K likes, 1,328 comments: D-076-qualified)
 - Higgsfield: anchor still (nano banana) + clip 1 Seedance 2.5 5 s (paid by 15 Seedance cashback credits) + clip 2 take 1 (failed QA: stamp over the eye) + end still x2 (take 1 brow change too faint) + clip 2 take 2 (pinned end frame; first 1.0 s trimmed, clean stretch rule) + Topaz 1080p upscale. Balance 2,054.25 -> 2,009.25 = 45 credits (estimate 46-48).
 - Output v/GBL_BH01_hook_1080p.mp4 (9.9 s, text + AI label + #ad in the edit). Not queued: D-051 length rule needs the reference's 20 s; next step adds the second-shopper beat (~18 credits) to make the full R1 post.
+
+## 2026-12-13 D-077 TikTok follower program (no spend)
+- Baseline (30 d): GBL 18 videos / 2,457 views / 0 followers; MSL 19 / 3,368 / 2 followers; 0 comments on 37 videos.
+- Done: GBL bio rewritten (follow promise + AI label); 3 pins (bathroom light 195 v / 6 likes, dark pencil 29% full watch, plucking 303 v / 9 likes); qa_check D-077 caption gate; MSL_R21 caption_tiktok search-first; FB posts on GBL + MSL pages pointing to TikTok; tracker + daily 1:37 PM scheduled run (trig_01Bkmqhrn73T5o5nEAGWzXrZ); 1 engagement comment posted.
+- Blocked: GBL display name locked until Dec 14 (run renames); MSL TikTok not signed in on web; Business switch needs David (terms + LLC documents); Dec 7 #ad Solae TikTok caption cannot be edited in Studio; IG bio links phone-only.

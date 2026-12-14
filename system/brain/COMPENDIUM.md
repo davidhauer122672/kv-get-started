@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.34, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.35, 2026-12-13) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -348,3 +348,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.32 | 2026-12-13 | D-074 SRC-011: ck-beauty-hook + ck-longform-production skills; credit guard, voice check, long-form word-by-word serif captions (short form keeps all-caps chunks) | David, Dec 13 7:01 PM |
 | 1.33 | 2026-12-13 | D-075 SRC-012: skill ck-health-niche-training (course 4 steps + Monday audit) | David, Dec 13 7:15 PM |
 | 1.34 | 2026-12-13 | D-076 interaction-first proof rule (Part 3.2): references qualify on comments/likes/shares/saves/follows, ranked by interaction score, never views alone; formats_check.py gate; 53 references backfilled from Instagram | David, Dec 13 7:28 PM |
+| 1.35 | 2026-12-13 | D-077 TikTok follower program: caption_tiktok rules (search-first, no off-platform redirect, follow line) enforced in qa_check; profile/pins/engagement/tracker run; no paid Promote | David, Dec 13 7:54 PM |
