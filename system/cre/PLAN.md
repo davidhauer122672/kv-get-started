@@ -35,4 +35,11 @@ Day 90: 100 leads/mo, 15 transfers/mo, go/no-go on lead packs.
      to brokers' published business addresses; target 25 verified brokers in 30 days.
   4. Lead packs: decided by Peter's answer; nothing sold before his written OK and Alex's.
   5. Weekly Treasure Coast market note (RADAR) inside the CEO's Friday memo; reused as nurture content (E04/E06 market_note).
+- Alex replied 2026-12-14 11:12 AM; package drafted. Reply + E18 approval package (Correspondence Library attached) is an
+  unsent draft in RT Gmail drafts for David. Alex said David is still listed on the RT website and asked what David needs from him
+  to move forward; he expects steady time, effort and consistency.
+  Alex approved in writing (2026-12-14, answers to the branding questions): (1) RT logo and colors on David's personal posts: Yes.
+  (2) Feature one RT listing a week, with the listing agent's OK: Yes. (3) When mentioning RT: no residential. (4) Social post
+  rules: none. NOT yet approved: team name, lead page, referral flow/fees, lead share/split (all in the E18 package).
+  BROKERNET stays off until those are approved. CRM Settings approvals unchanged (David flips them).
 - Still David-only: money, contracts/signatures, prices, anything Alex or Peter must approve.
