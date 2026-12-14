@@ -7,7 +7,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-12) Leave sound words (e.g. 'soft room tone') out of Veo 3.1 Lite prompts in Flow: 5 'audio generation failed' outputs in 3 runs (Dec 10, 11, 12), all on prompts with a sound line; the retakes without it rendered (MSL_F04 S1 retake, CEC/MSL walk retakes).
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: first-try usable >= 70% met, but 1 minor incident (MSL_X19 packet bounced at the D-072 audit)). IP: self-run prompt_audit.py on every packet before handoff, checking the CTA clip carries the live keyword on screen. Target: 0 audit bounces. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): 15 stills (gpt_image_2_6, 0.75 each) + 14 clips (grok_video_v15_lite 720p, 8 s = 8 credits, one 6 s = 6): all usable first time, 0 rerolls. Candidate lesson: grok lite clips cost 1 credit per second at 480p and 720p alike, so use 720p (evidence: estimate_video_cost Dec 9).
@@ -33,3 +33,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): Packets GBL_X12, MSL_X19 (8 stills + 8 clips); MSL_X19 first audit FIX (CTA clip lacked 'Comment WINDDOWN' on_screen), fixed and PASS. Candidate lesson: on bottom packets, fill the CTA clip's on_screen with the keyword line before the first audit (1 FIX tonight).
 - REJECTED (2026-12-13 evening review): 'fill the CTA clip on_screen with the keyword line before the first audit' - 1 item (MSL_X19), below the bar.
 - INCIDENT (2026-12-13 evening review, minor, first-pass quality): MSL_X19 packet bounced once at ck-qac-prompt-audit (CTA clip lacked 'Comment WINDDOWN' on_screen); fixed and PASS before any submit. Counted in Monday's first-pass rate.
+- 2026-12-14 (Monday grading, morning plan): grade C. first-try usable >= 70% met, but 1 minor incident (MSL_X19 packet bounced at the D-072 audit).

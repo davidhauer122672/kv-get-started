@@ -6,7 +6,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-11) After a batch of re-cuts, check frame 0.1 s of every video for hook text; qa_check cannot see it (GBL_R09, GBL_R11, MSL_R06 shipped to the queue with no hook on Dec 10 and were caught only at 00 ET Dec 11).
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: QA miss Dec 11: passed 3 renders with no hook text (self-caught before posting)). IP: frame check at 0.1 s on every video before the production QA pass, not only in the 00 ET sweep. Target: 0 render defects past production QA. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): qa_check 25/25 PASS; queue check from Dec 10: 0 errors; caps 3 per channel x 9; 2 h spacing OK.
@@ -31,3 +31,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (improvement shift 03 ET): frame 0.1 / 21.6 s + spec sweep of all 26 Dec 13 videos and the 5 GBL_K06 slides. Result: 26/26 at 1080x1920, 23.01-23.03 s, audio, hook and AI label at 0.1 s; Read-caption cue 12/12 middle+bottom; keyword on screen only on the 2 IG bottoms; 0 fixes. Candidate lesson: none (Flow lane B hook height added to P-019 evidence).
 
 - 2026-12-13 (production 19:41, Dec 14 items): Frame sheet of 22 videos at 0.1 s / mid / end: hook on frame 1 22/22, AI label 22/22, Read caption on 11/11 middle+bottom videos. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade C. QA miss Dec 11: passed 3 renders with no hook text (self-caught before posting).

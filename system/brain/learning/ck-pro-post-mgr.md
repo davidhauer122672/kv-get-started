@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-12) Check every render's duration == 23.0 s (D-032) and that every raw clip it names exists before making upload copies (Dec 12: 3 renders failed on unpadded clip names p0-p9, GBL_X11 came out 18.7 s from a clip still downloading; all caught only at re-render).
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: 100% spec pass missed: 3 first-pass misses (AI label Dec 10, no-hook renders Dec 11, failed/short renders Dec 12)). IP: after every render, ffprobe duration vs target and a 0.1 s + mid + last frame check for hook, AI label and Read caption cue before upload copies. Target: 100% first-pass spec. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): New renderer system/beats_render.py (segments, blur bands, centered hook, beats, team line, Read caption, AI label). 22 videos rendered, upload copies 3.54-3.65 MB, all 1080x1920.
@@ -27,3 +27,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - INCIDENT (2026-12-12 evening review, minor, fixed in-run): 3 renders failed on unpadded raw clip names and GBL_X11 rendered 18.7 s; all re-rendered to 23.0 s before hosting. Counted in Monday's first-pass rate.
 
 - 2026-12-13 (production 19:41, Dec 14 items): 22 beats_render videos (9.0-23.0 s) + upload copies; GBL_R36 19.86 s (5.04 s clip trimmed from 0.2 s), inside D-051 +/- 1 s. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade C. 100% spec pass missed: 3 first-pass misses (AI label Dec 10, no-hook renders Dec 11, failed/short renders Dec 12).

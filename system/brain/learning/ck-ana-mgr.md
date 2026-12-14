@@ -6,7 +6,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-12) Buffer includeMetrics returns the same IG reel metrics as Windsor for every IG post (incl. Windsor-posted reels), within 1-3%: use it as the IG fallback when Windsor fails; FB/TT/YT there are still at-send zeros (evidence: GBL_R15, GBL_R16, MSL_R09, MSL_V01, MSL_V02, GBL_V01, MSL_X13).
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: snapshot daily met; 1 minor incident (Dec 13 LF01/LF01B mislabel)). IP: match every IG media id to queue.json/posts_log before labelling a snapshot row. Target: 0 mislabels. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): Dec 10 snapshot system/metrics/2026-12-10.json (55 rows, Buffer per-post metrics; Windsor IG cache cross-checked: GBL_A02 37.5k, MSL_A02 1,936 IG views). posts_log.csv got metrics_2026-12-10, channel/funnel/format_id columns, eng %, sends+saves/1k. Follows per reel not reported by either source. Candidate lesson: when Windsor says 'cache only', Buffer includeMetrics covers all 9 channels in one call; use it as the primary pull (evidence: 55 rows, IG values within 3% of Windsor).
@@ -32,3 +32,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-13 (production 19:41, Dec 14 items): 97-row snapshot (metrics/2026-12-14.json) from Buffer includeMetrics, Windsor IG matched; TT/FB/YT Dec 13 rows still at-send zeros. Candidate lesson: none new (Buffer = Windsor on IG already active).
 - INCIDENT (2026-12-13 evening review, minor, data): system/metrics/2026-12-14.json labelled IG media 18122602100167084 (posted 22:26 UTC Dec 13) as GBL_LF01B; it is GBL_LF01 (GBL_LF01B is unposted, queued Dec 14 20:22). Corrected in the snapshot by the evening review. Check the IG media id against queue.json/posts_log before labelling.
+- 2026-12-14 (Monday grading, morning plan): grade C. snapshot daily met; 1 minor incident (Dec 13 LF01/LF01B mislabel).

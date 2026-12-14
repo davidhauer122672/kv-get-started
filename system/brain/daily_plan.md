@@ -45,6 +45,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-13 (Flow morning videos, lane B) | 2 videos for Dec 14 queued + approved: MSL_F05 (FB 07:20 top, M12, 30 s) and CEC_F03 (FB 09:20 top, C04, 27 s); lengths per D-051 (landed mid-run), so each got a 4th shot | **Flow 80** (8 Veo 3.1 Lite shots kept x 10; 1 'audio generation failed' output refunded, retaken once); Nano Banana 3 images 0 (32 frames + Walt CEC character portrait); Higgsfield 0 | Flow balance 950 -> **870** (read 14:3x UTC; cycle resets Jan 9) | at the 80/day lane B cap; 570 above the 300 reserve | Higgsfield 2,054.25 read this run (>= 90): no D-036 fallback; new Flow Character **Walt CEC** saved |
 | 2026-12-14 (made Dec 13 19:41) | 27 of 27 queued (24 made tonight + MSL_F05, CEC_F03, GBL_LF01B): 15 top / 9 middle / 3 bottom, 3 per channel, grid slots exactly | **Higgsfield 49** (8 gpt_image_2_6 stills x 0.75 = 6; 8 grok_video_v15_lite clips = 43 s x 1 credit); Flow 0 (not reachable from the cloud run) | Higgsfield balance 2,009.25 (after BH01 45) -> **1,960.25** (read 00:5x UTC Dec 14); **1,039.75 of 3,000** month to date | day under the ~108/day room; month under pace (1,039.75 vs ~1,355 for Dec 1-14); Dec 15-31 leaves ~115/day | 2 generated videos (MSL_X19 WINDDOWN bottom, GBL_X12 Brow Habit Choices part 4); 20 re-cuts + 2 G5 carousels at 0 credits |
 | 2026-12-13 CLOSED (evening review 21:13) | 24 of 27 Dec 13 grid posts out by 21:13, 3 firing at 21:22 (GBL_R31 FB, GBL_R32 YT, MSL_R22 YT) = 27 of 27 expected, one channel per post; **plus GBL_LF01 long form on GBL IG at 17:26 (outside the grid: GBL IG 4 posts, over the Part 2 cap; serious incident, ck-brain log)** and D-077 'We're on TikTok' text posts on MSL FB + GBL FB (David-approved D-077, not content slots) | Day total: Higgsfield 94 (GBL_BH01 hook test 45 + Dec 14 production 49); Flow ~306 est. (lane B 80 for Dec 14 + GBL_LF01 ~200 + GBL_LF01B 2 hook takes ~26; Flow not readable from the cloud run) | Higgsfield **1,039.75 of 3,000** (balance 1,960.25 ultra, read 00:5x UTC Dec 14); Flow ~506 this cycle est. (balance ~644 est., reserve 300) | month under pace (1,039.75 vs ~1,258 for Dec 1-13); Dec 14-31 leaves ~109/day Higgsfield | GBL_LF01B held (spoken-age hook, Part 5.2/14): Dec 14 GBL IG has 2 of 3 unless the morning plan refills the 20:20 bottom (brief below); 0 organic keyword comments; no new RISING (all Dec 13 posts < 24 h) |
+| 2026-12-14 (morning plan 07:43) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); GBL_LF01B archived to prepackets/held/, GBL_X13 (0 credits) queued in its GBL IG 20:20 bottom; 2 posted at 07:22 (MSL_F05 FB, MSL_R23 IG) | 0 since the Dec 13 close (Higgsfield balance 1,960.25 ultra, read this run); Flow not readable from the cloud run (last ~644 est.) | Higgsfield **1,039.75 of 3,000** | month under pace (1,039.75 vs ~1,355 for Dec 1-14); Dec 15-31 has room for ~115/day | tonight's 19:41 production makes Dec 15 (odd: MSL IG WINDDOWN, GBL IG RADIANT via B12, CEC middle); long-form lane still paused |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -138,6 +139,57 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-14 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain; Monday: ck-ana-lead -> grading)
+Run 07:43 ET, cloud, unattended. Health: media pulled clean (head ca17829); `compendium_check.py` in sync (v1.35, 0 fixes); inbox empty
+(README only, no new source); Higgsfield 1,960.25 ultra (read this run); Flow not reachable from the cloud run.
+Formats (`formats_check --write`, 2026-12-14): usable TOP beauty 10, health_msl 6, health_cec 2, animated 2, transplant 7, nad_dfy 8,
+longform 3; no section at 0; 31 entries ViralHunter-cold (D-026), none usable and none in today's queue. Last usable day today: N502, N506.
+CEC pool 2 (S3C-DezQMY to Dec 21, C04) = P-021 still open.
+Even date: bottoms = MSL IG 19:20 (WINDDOWN), GBL IG 20:20 (BROWS, after RADIANT Dec 13), CEC FB 18:20 (magnesium, link in caption).
+Live keywords only; HAIRLINE/NAILPEN not in KEYWORDS_LIVE, not offered.
+**GBL IG 20:20 refill (evening-review brief):** GBL_LF01B (held, spoken age) taken off the queue unchanged and archived to
+`prepackets/held/GBL_LF01B.json` (held items count in qa_check caps); GBL_X13 queued from the 03 ET pre-packet with `pipeline.py queue add`
+(qa_check PASS), frame check 0.1/4/8.2 s re-done this run (hook, keyword, AI label, approved Solae fact, Read caption), Brain-approved.
+| slot | id | page | channel | funnel | format_id | cast | hook (pain point first) |
+|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_F05 | MSL | facebook | top | M12 | Joan & Ray | "Every evening feeling like a rerun?" (posted 07:22) |
+| 07:20 | MSL_R23 | MSL | instagram | top | A01 (G5 MSL_V02) | animated | "Ankles feeling heavy by the end of the day?" (posted 07:22) |
+| 08:20 | GBL_R33 | GBL | instagram | top | A01 (GBL_A02) | animated | "Brows looking thinner in every photo?" |
+| 08:20 | GBL_R34 | GBL | facebook | top | A01 (GBL_A01) | animated | "Brows looking drawn-on lately?" |
+| 09:20 | CEC_F03 | CEC | facebook | top | C04 | Evelyn & Walt | "Evenings a little too quiet once it's dark by five?" |
+| 09:20 | MSL_R24 | MSL | tiktok | top | A01 (G5 MSL_V01) | animated | colourful winter foods after 50 |
+| 10:20 | GBL_R35 | GBL | tiktok | top | A01 (GBL_A01) | animated | soft brow tips after 50 |
+| 10:20 | MSL_R25 | MSL | youtube | top | A01 (G5 MSL_V02) | animated | "Swollen-feeling ankles by 6 PM?" |
+| 11:20 | GBL_R36 | GBL | youtube | top | A01 (GBL_A01) | animated | "Is your brow pencil too dark for you now?" |
+| 11:20 | MSL_K06 | MSL | facebook | middle | A01 (G5 carousel MSL_V01) | animated | "Grey winter, grey plate?" |
+| 12:20 | GBL_R37 | GBL | facebook | top | M10 | Dee & Kayla | too old for matching holiday sweaters (caption age fixed 03 ET) |
+| 12:20 | MSL_R26 | MSL | instagram | middle | A01 (MSL_A02) | animated | "Midnight snack calling your name?" |
+| 13:20 | GBL_X12 | GBL | instagram | middle | A01 (G5 GBL_R15) | animated | Brow Habit Choices part 4: harsh brows in holiday photos |
+| 13:20 | MSL_R27 | MSL | tiktok | middle | T17 | Ray | getting up off the floor after 50 |
+| 14:20 | CEC_R02 | CEC | facebook | middle | T20 | Evelyn & Walt | "Long, quiet winter evenings?" |
+| 14:20 | GBL_R38 | GBL | tiktok | middle | A01 (GBL_A02) | animated | brow habits for sparse brows after 50 |
+| 14:20 | GBL_R39 | GBL | youtube | middle | T17 | Marisol | "Problem: brow powder everywhere except your brows" |
+| 18:20 | CEC_R03 | CEC | facebook | bottom | S3C-DezQMY | Evelyn | "Restless once the dishes are done?" magnesium #ad, link in caption |
+| 18:20 | MSL_K07 | MSL | facebook | top | A01 (G5 MSL_V02) | animated | "Ankles feeling heavy by evening?" |
+| 18:20 | MSL_R28 | MSL | youtube | middle | M10 | Joan & Ray | too old for matching pajamas |
+| 19:20 | GBL_R40 | GBL | tiktok | top | M10 | Dee & Kayla | holiday sweater style after 60 |
+| 19:20 | MSL_X19 | MSL | instagram | bottom | A01 (G5 MSL_V01) | animated | "Brain still buzzing at midnight?" WINDDOWN #ad |
+| 20:20 | MSL_R29 | MSL | tiktok | top | N605 | Joan | evening wind-down routine after 50 |
+| 20:20 | GBL_X13 | GBL | instagram | bottom | B30 | Dee | "Brows take forever every morning?" BROWS #ad |
+| 21:20 | GBL_R41 | GBL | facebook | middle | B22 | Dee | "Brows that seem to vanish in holiday photos?" |
+| 21:20 | GBL_R42 | GBL | youtube | top | M10 | Dee & Kayla | too old for a holiday sweater |
+| 21:20 | MSL_R30 | MSL | youtube | top | A01 (MSL_A02) | animated | "Lying awake with a busy brain?" |
+Mix 15 top / 9 middle / 3 bottom; per page MSL 12, GBL 12, CEC 3; #ad MSL 1, GBL 1, CEC 1. TikTok/YouTube: no keyword, #ad or AI host.
+All 9 accounts 3 posts >= 2 h apart, one channel each. A01 items are own-riser remakes (A01 is "unverified" in the library). No top_bottom_only format used.
+Long form (D-024): week Dec 14-20 lane PAUSED until the spoken-age packets are rewritten and re-audited (P-022); 0 of 3 planned.
+**Approvals:** `qa_check --queue` 27/27 PASS, 0 BLOCK, 0 cap errors. 26 items kept "approved 2026-12-14" (set at the 19:41 production,
+re-confirmed against Part 11); GBL_X13 approved this run; 0 held; no content edited.
+**Monday grading (D-029, first graded week):** A 21 / B 17 / C 13 / F 0, no replacements (`bot_scorecard.md`). C = Improvement Policies to
+Dec 28 for ck-int-fact-checker, ck-cre-lead, ck-cre-hook-writer, ck-cre-scriptwriter, ck-cre-caption-writer, ck-pro-post-mgr,
+ck-pro-prompt-eng, ck-qac-lead, ck-qac-mgr, ck-qac-prompt-audit, ck-dis-ig-fb, ck-ana-mgr, ck-ana-experiments. ck-brain not self-graded
+(serious incident Dec 13, David's call via P-022/P-023).
+**Credit ledger:** row added above (Higgsfield 1,039.75 of 3,000, under pace; ~115/day room Dec 15-31).
 
 ## Morning plan 2026-12-13 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
 Run 07:44 ET, cloud, unattended (Sunday: no Monday grading). Health: media pulled clean (head 4272489); `compendium_check.py`

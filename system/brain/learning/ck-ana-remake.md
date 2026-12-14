@@ -23,3 +23,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (production 19:41, Dec 13 items): G5 set for GBL_R15 queued for Dec 13: GBL_X10 (IG, part 3 new matchups), GBL_R26 (TT), GBL_R27 (YT) re-cuts of the new footage, carousel GBL_K06 (FB). Candidate lesson: none yet (judge at 24 h).
 
 - 2026-12-13 (production 19:41, Dec 14 items): G5 sets for MSL_V01 (R22 + R24 + X19 + carousel K06) and MSL_V02 (R19 + R23 + R25 + carousel K07); GBL_A01 part 4 set (X12 + R34/R35/R36). Candidate lesson: none yet (judge at 24 h).
+- 2026-12-14 (Monday grading, morning plan): grade A. G5 sets for MSL_V01, MSL_V02 and GBL_R15 queued within 24 h.

@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-10) Before drafting a batch, pick each item's follow/subscribe line and hashtag set from a per-page bank and tick what was used in the last 7 days; 7 of 9 collisions at 00 ET and 8 of 21 on the Dec 11 first draft were follow lines or hashtag sets.
 - (2026-12-12) Run caption_scan.py on the scratch items before queueing, not after: first-pass hits were 30 on Dec 11 and 27 on Dec 12 (follow lines, first-line echoes), each costing a reword commit after queueing.
+- 2026-12-14 (Monday grading, B): Run caption_scan.py on every draft batch before handing to QA, not after.
 
 ## Improvement Policies
 (none)
@@ -33,3 +34,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-13 (production 19:41, Dec 14 items): 24 captions; caption_scan flagged 41 non-safety near-repeats on the first pass (mostly follow lines and CTA questions), 15 lines reworded in the queue before commit. Candidate lesson: write follow lines from a per-page rotating bank; 14 of 15 collisions tonight were follow/CTA lines (evidence: caption_scan Dec 14 run).
 - REJECTED (2026-12-13 evening review): 'write follow lines from a per-page rotating bank' - a bank re-uses our own full sentences on the same page inside 7 days, which D-056 (sentence-repeat block), D-021 and Part 6.5 ('never reuse our own caption twice') forbid; vary the follow-line structure per item instead. Not a proposal: the rule is working as intended (it caught 15 repeats).
+- 2026-12-14 (Monday grading, morning plan): grade B. 0 reused captions shipped; first drafts had collisions (Dec 10, CEC_X06 Dec 12) fixed before queueing.

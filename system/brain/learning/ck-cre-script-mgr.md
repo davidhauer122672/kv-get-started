@@ -18,3 +18,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): 25 beat sheets (20 re-cut, 5 new) at 23.0 s. No candidate lesson.
 
 - 2026-12-13 (production 19:41, Dec 14 items): 20 re-cut beat sheets + 2 new (X12, X19) at D-051 lengths (9-23 s). Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade A. packets 1 day ahead all week, hooks inside the D-064 zone.

@@ -5,9 +5,10 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: 1 decisive test/week missed: 0 tests decided, 0 run-log entries). IP: name one test per week in daily_plan.md with arms, metric and decision date (J5 verdict Dec 21 counts) and log it here. Target: 1 decided test this window. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 
 ## Retired versions
 (none)
+- 2026-12-14 (Monday grading, morning plan): grade C. 1 decisive test/week missed: 0 tests decided, 0 run-log entries.

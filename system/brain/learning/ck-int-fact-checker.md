@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-09) A fact audit covers every queued item due before the next check, not only the items named in the hold (GBL_R02 posted 12:24 ET with the held plucking-thins clause after the 12 ET audit scanned R03/MSL_R01 only).
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: 1 minor incident: the held GBL_R02 tweezers clause shipped Dec 9). IP: before the 07:43 approval, diff every queued caption against the held-clause list in knowledge.md and the P-004/D-055 facts; any held clause = hold the item. Target: 0 held or unsupported clauses shipped. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (improvement shift 00 ET): checked MSL_R01 (Dec 9 19:20) kiwi line against Lin et al. 2011, Asia Pac J Clin Nutr 20(2):169-74, PMID 21669584 (24 adults 20-55 with sleep problems, 2 kiwifruit 1 h before bed for 4 weeks, uncontrolled, sleep onset latency down about 35%). Result: caption wording 'one small study linked kiwi before bed to falling asleep a little faster' is supported and suitably hedged; 0 changes. Open question for the evening review: Compendium 6.2 lists product statements only; confirm whether non-product food facts like this need David's approval under Part 3.4. Candidate lesson: none.
@@ -19,3 +19,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Retired versions
 (none)
 - 2026-12-12 (improvement shift 06 ET): checked sit-to-stand muscle labels (PMC8276699; Bournemouth EMG study) and isometric plank precautions (Mayo Clinic, BHF) for Dec 13 packets. Result: 2/2 PASS, descriptive only, no 6.2 change needed. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade C. 1 minor incident: the held GBL_R02 tweezers clause shipped Dec 9.

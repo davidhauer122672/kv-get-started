@@ -11,3 +11,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-14 (Monday grading, morning plan): grade A. 0 policy errors on TikTok/YouTube (no #ad, keyword or AI host).

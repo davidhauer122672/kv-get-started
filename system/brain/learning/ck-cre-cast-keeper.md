@@ -22,3 +22,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-12 evening review): 'lock the Dee & Kayla descriptor' is a pending task, not a lesson; lock it after GBL_X09's 24 h read if the frames held.
 
 - 2026-12-13 (production 19:41, Dec 14 items): No human cast generated tonight (cartoon characters only); re-cuts reused locked Joan, Ray, Marisol, Dee, Kayla, Evelyn, Walt footage. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade A. cast consistent across renders, Walt CEC reference added, 0 cast bounces.

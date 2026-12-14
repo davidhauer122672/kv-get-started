@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: spoken personal ages written into 6 long-form packets (Part 5.2/14); one such line shipped via GBL_LF01). IP: no spoken line may state an AI character's own age or a personal before/after story; ages only as on-screen labels; self-check every voice line before handoff, ck-cre-script-mgr co-reviews long form. Target: 0 spoken-age lines. Window 2026-12-14 to 2026-12-28. (Gate change itself = P-022, David.)
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): Beats for 8 list posts (3 beats in ~5 s, Read caption in the last 2.5 s). Candidate lesson: 3 beats of about 1.5 s each fit an 8 s clip with room for the Read caption cue (evidence: MSL_X02, MSL_X03, GBL_X02, GBL_X03 frame checks).
@@ -25,3 +25,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (production 19:41, Dec 13 items): Beat sheets for 8 new videos + 16 re-cuts at 23 s. Candidate lesson: none.
 
 - 2026-12-13 (production 19:41, Dec 14 items): Beat lists for 22 videos, team line on duels, Read caption on middle/bottom. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade C. spoken personal ages written into 6 long-form packets (Part 5.2/14); one such line shipped via GBL_LF01.

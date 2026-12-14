@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- 2026-12-14 (Monday grading, B): Run the 2 h / 3-per-channel check on queue.json plus posts published outside it (posts_log) at the morning plan and evening review.
 
 ## Improvement Policies
 (none)
@@ -17,3 +17,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (morning plan 07:44 ET): slot check: every account 3 posts >= 2 h apart, one channel per item, CEC 18:20 middle on the odd date. Result: 0 conflicts. Candidate lesson: none.
 - 2026-12-12 (morning plan 07:4x ET): even-date rotation checked: CEC 18:20 bottom (magnesium), GBL IG BROWS after Dec 11 RADIANT; Dec 13 odd = RADIANT, CEC middle. Candidate lesson: none.
 - 2026-12-13 (morning plan 07:44 ET): slot check: every account 3 posts >= 2 h apart, one channel per item, odd date so CEC 18:20 middle; Dec 14 even = BROWS, CEC bottom. Result: 0 conflicts. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade B. grid spacing 100% in queue.json; the Dec 13 GBL IG 4th post was outside the queue and not caught by the calendar check.
+- 2026-12-14 (morning plan 07:43 ET): slot check Dec 14: all 9 accounts 3 posts >= 2 h apart, one channel per item, even date so CEC 18:20 bottom. Result: 0 conflicts. Candidate lesson: none.

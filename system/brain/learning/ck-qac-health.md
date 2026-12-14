@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- 2026-12-14 (Monday grading, B): Add a stated-age scan (digits or words next to a cast name) to the first caption review, not only the rescan.
 
 ## Improvement Policies
 (none)
@@ -32,3 +32,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): Health captions: approved NAD+ and magnesium facts word for word on MSL_X19 / CEC_R03, doctor lines, footer; food lists carry no outcome words. Candidate lesson: none.
 - REJECTED (2026-12-13 evening review): 'check food-list captions under a symptom hook for helps/for-X outcome words' - 1 item (MSL_R19), below the bar; keep doing it as part of the existing 6.1 read.
 - 2026-12-14 (improvement shift 03 ET): scanned all 27 Dec 14 captions/first comments for stated ages and first-person product use: 1 hit (GBL_R37 'Dee's style rule at 62', reworded). Candidate lesson: add 'at <age>' in captions to the pre-queue scan, not only spoken lines (evidence: GBL_R37 passed qa_check and production QA; 1 item, below the 3-item bar).
+- 2026-12-14 (Monday grading, morning plan): grade B. 0 banned claims shipped; GBL_R37 "at 62" caption only caught on the Dec 14 rescan.

@@ -5853,7 +5853,9 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X13_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X13_d14_up.mp4",
   "history": [
-   "2026-12-14 improvement shift 03 ET: PRE-PACKET for the morning plan (evening review Dec 13 brief: refill GBL IG 20:20 bottom after GBL_LF01B hold). Re-cut of our own GBL_V01 footage (different cut from GBL_R41: car press -> aisle press -> car reveal), old text bands blurred, beats_render, 8.5 s (D-051 7-10 s, B30 has no measured length), Christmas bell bed (Part 4.8), pain first + keyword on frame 1 (D-020/D-023/D-072), Read caption cue, 0 credits. NOT queued: the morning plan queues it with pipeline.py and the Brain approves it."
-  ]
+   "2026-12-14 improvement shift 03 ET: PRE-PACKET for the morning plan (evening review Dec 13 brief: refill GBL IG 20:20 bottom after GBL_LF01B hold). Re-cut of our own GBL_V01 footage (different cut from GBL_R41: car press -> aisle press -> car reveal), old text bands blurred, beats_render, 8.5 s (D-051 7-10 s, B30 has no measured length), Christmas bell bed (Part 4.8), pain first + keyword on frame 1 (D-020/D-023/D-072), Read caption cue, 0 credits. NOT queued: the morning plan queues it with pipeline.py and the Brain approves it.",
+   "2026-12-14 morning plan 07:43: queued with pipeline.py (qa_check PASS) after GBL_LF01B was archived; Brain-approved, all Part 11 gates (B30 usable non-cold TOP to Dec 20, bottom slot, approved Solae fact, #ad + AI labels, frame check 0.1/4/8.2 s, Dee, own footage re-cut, GBL IG 3 of 3, 0 credits so no Flow/Higgsfield prompt)."
+  ],
+  "brain": "approved 2026-12-14"
  }
 ]

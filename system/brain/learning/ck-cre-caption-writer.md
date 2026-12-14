@@ -7,7 +7,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-12) Follow-first lines are the caption line most likely to collide (D-021): write each one fresh and scan it first against the page's 7-day set (evidence: PP_GBL_M10 0.85, PP_MSL_Df2ych 0.79, CEC_X06 1.00; most of the 27 production hits Dec 12).
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: 3 minor incidents (Dec 9 held clause, Dec 10 21 collisions, Dec 11 "treats" block)). IP: run qa_check + caption_scan on own drafts before handoff and check the held-clause list; ck-cre-copy-mgr spot-checks 5 captions a day. Target: 0 compliance bounces. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (improvement shift 06 ET): follow-first line added to keyword captions MSL_T02 and CEC_T01 (Part 8); GBL_K01 caption rewritten (opening line matched GBL_R03, send line matched GBL_R01, no follow line); GBL_R03 opening rewritten pain-point-first (it repeated GBL_A01 of Dec 7 word for word). Result: shared-sentence scan over all same-page captions since Dec 3 finds 0 shared lines among queued items (only posted A01/A02 pairs remain); qa_check PASS. Candidate lesson: a hook-echo first line copied from the source winner collides with that winner's caption inside 7 days (evidence: GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03); write remake captions with a new pain-point opening by default.
@@ -43,3 +43,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): Captions + 6 TikTok search-first openers (D-077 gate). Candidate lesson: none.
 - REJECTED (2026-12-13 evening review): 'open MAGIC-name CTA lines with a different verb pattern each day' - 2 items (MSL_X18, GBL_X07 collisions), below the 3-item bar; re-propose with a third collision.
 - 2026-12-14 (improvement shift 03 ET): wrote GBL_X13 caption + first comment (BROWS, #ad, approved Solae fact, gift line, follow-first); fixed GBL_R37 'at 62'. Result: qa_check PASS, 0 collisions vs GBL captions since Dec 7. Candidate lesson: none new.
+- 2026-12-14 (Monday grading, morning plan): grade C. 3 minor incidents (Dec 9 held clause, Dec 10 21 collisions, Dec 11 "treats" block).

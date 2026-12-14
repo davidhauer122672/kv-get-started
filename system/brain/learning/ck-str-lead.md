@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- 2026-12-14 (Monday grading, B): Daily cap check reads posts actually published (posts_log / platform results), not only queue.json, and flags any outside-grid post to the Brain the same day.
 
 ## Improvement Policies
 (none)
@@ -11,3 +11,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Retired versions
 (none)
+- 2026-12-14 (Monday grading, morning plan): grade B. mix 15/9-10/2-3 held every day; cap adherence missed once (GBL IG 4 on Dec 13 via the out-of-grid long form).

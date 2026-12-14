@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: avg watch >= 50% missed by more than 20%: best IG posts 44-46% (GBL_X10, MSL_R18), one-shot cast reels skip 50-60%, GBL_LF01 4%). IP: sign off a packet only when the frame-1 hook is pain-first, readable in < 2 s and the length matches the modeled winner (D-051); no one-shot cast IG reels until one passes 24 h. Target: median avg watch >= 50% on new IG reels. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): Signed off 25 packets; held nothing.
@@ -20,3 +20,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (production 19:41, Dec 13 items): Signed off 25 items. Candidate lesson: none.
 
 - 2026-12-13 (production 19:41, Dec 14 items): Signed off 24 scripts/captions. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade C. avg watch >= 50% missed by more than 20%: best IG posts 44-46% (GBL_X10, MSL_R18), one-shot cast reels skip 50-60%, GBL_LF01 4%.

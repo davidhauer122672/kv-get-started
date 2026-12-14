@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: 0 platform strikes met; 1 minor incident (CEC_T01 shipped with the wrong FB CTA Dec 9)). IP: any QA flag raised after approval must be fixed or the item held before its slot; recheck flagged items at 13:00 and 17:30. Target: 0 flagged items shipping unchanged. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (morning plan 07:43 ET): qa_check --queue: 7/7 PASS, 0 BLOCK (funnel warnings cleared). Frame check of all 5 Dec 9 videos: hooks are top-third (rendered Dec 7-8, before D-020/D-023, grandfathered). Brain: 4 approved (GBL_R01, GBL_R02, MSL_T02 IG only, CEC_T01), 1 held (MSL_R01, kiwi fact, P-004). Candidate lesson: none.
@@ -29,3 +29,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (morning plan 07:44 ET): qa_check --queue: 27/27 Dec 13 PASS, 0 BLOCK; warnings only P-010 noise; bottom captions re-read clean. Candidate lesson: none.
 
 - 2026-12-13 (production 19:41, Dec 14 items): qa_check 27/27 Dec 14 PASS, 0 BLOCK, no --force. Note: qa_check blocked A03/A05 riser remakes (no own-riser exception) -> P-020. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade C. 0 platform strikes met; 1 minor incident (CEC_T01 shipped with the wrong FB CTA Dec 9).
+- 2026-12-14 (morning plan 07:43 ET): qa_check --queue Dec 14: 27/27 PASS, 0 cap errors (after LF01B archived); GBL_X13 PASS standalone and in-queue. Result: 0 blocks. Candidate lesson: none.

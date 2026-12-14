@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: gate miss: 6 long-form packets PASSed with spoken personal ages (minor, nothing shipped from a PASS)). IP: read every spoken line for a stated own age or personal result story before stamping; any hit = FAIL; ck-qac-health co-reviews long-form packets. Target: 0 rule misses on PASS stamps. Window 2026-12-14 to 2026-12-28. (Tool check = P-022, David.)
 
 ## Run log and candidate lessons
 
@@ -14,3 +14,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-13 (production 19:41, Dec 14 items): 2 packets audited: 1 FIX -> PASS, 1 PASS; 16 --submit guards OK. Candidate lesson: none.
 - INCIDENT (2026-12-13 evening review, gate miss, not shipped): 6 long-form packets were stamped PASS while a spoken line states the AI character's age as a personal claim, which Compendium Part 5.2 and Part 14 forbid ('ages appear only as on-screen labels, never in dialogue'): GBL_LF01B 'I'm sixty-two, and my skin looked tired... Here's what changed that.', GBL_LF02 'I'm sixty-two...', GBL_LF03 'I'm fifty-four...', GBL_LF01C '...at sixty-two', GBL_LF01D 'At sixty-two...', MSL_LF01 'I'm fifty-eight... Here's what I changed.' GBL_LF01B (queued Dec 14 20:22 GBL IG) was held by the Brain before posting; the other 5 are packets only. Their PASS stamps do not stand until the hook lines are rewritten and re-audited. Minor (nothing shipped from a PASS); counted Monday. A gate check for spoken ages is proposal P-022 (SOP/gate changes are David's).
+- 2026-12-14 (Monday grading, morning plan): grade C. gate miss: 6 long-form packets PASSed with spoken personal ages (minor, nothing shipped from a PASS).

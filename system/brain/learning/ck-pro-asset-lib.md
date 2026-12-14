@@ -25,3 +25,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (improvement shift 03 ET): link check of all 30 Dec 13 hosted files. Result: 30/30 raw.githubusercontent.com URLs return 200; jsdelivr alts unreachable from the cloud proxy (sandbox limit, not a broken link). Candidate lesson: none.
 
 - 2026-12-13 (production 19:41, Dec 14 items): One host call (32 files, commit 964600d), 24 queue adds; raw URLs 200. Candidate lesson: none.
+- 2026-12-14 (Monday grading, morning plan): grade A. 0 broken links; 154/154 published from hosted URLs.

@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-14 (Monday grading, C: skip < 25% missed by more than 20% (readable IG skip 31-79%) + 1 minor rework (Dec 11 hook repeat)). IP: every hook names one pain point in <= 7 words, pain first then keyword (D-020), checked against the last 7 days of hooks on the page before handoff; ck-cre-script-mgr reviews each hook set. Target: IG skip < 25% on >= 3 posts. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): 25 hooks pain point first (D-020), 2 lines max, centered (D-023); comment reasons: Team 1/2 on comparisons, 'Comment 1 if' on relatable posts. No uppercase word after 'Comment' unless it is a live keyword.
@@ -29,3 +29,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (improvement shift 03 ET): 3 Dec 14 bottom hooks (A03 WINDDOWN, B22 BROWS, C05 UNWIND), pain point first then keyword, centered. Result: drafted, not yet rendered. Candidate lesson: none.
 
 - 2026-12-13 (production 19:41, Dec 14 items): 24 frame-1 hooks, pain point first; J5 T17 hooks open on the single word 'Problem:'. Candidate lesson: none (no result yet).
+- 2026-12-14 (Monday grading, morning plan): grade C. skip < 25% missed by more than 20% (readable IG skip 31-79%) + 1 minor rework (Dec 11 hook repeat).
