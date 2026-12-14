@@ -5460,5 +5460,49 @@
    "2026-12-13 production 19:41 (Dec 14 grid): G5 next-day carousel of riser MSL_V01 (A03); carousel5.py on our own riser clips, 0 credits; centered text (D-023); AI label slide 1; one channel (D-017); D-063 allows G5 riser carousels; Brain approved (Part 11 gates 1-10, qa_check PASS)"
   ],
   "brain": "approved 2026-12-14"
+ },
+ {
+  "id": "MSL_K07",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "top",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_V02 (1,291 IG views, 4 saves, D-076 RISING)",
+   "library_id": "A01",
+   "outlier": "G5 remake of own D-076 RISING post MSL_V02 (animated two-character comparison = A01 family; the A05 library entry is not D-076-qualified, so proof = own riser, Compendium 3.1)",
+   "recipe": "G5 5-slide carousel (ck-dc-carousel-factory)",
+   "modeled_on": "A05"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_V02",
+  "cover_offset_ms": 0,
+  "caption": "Ankles feeling heavy by evening? \ud83c\udf4c\nSwipe for 7 foods worth keeping in the kitchen: banana and baked potato, spinach, avocado and beans, cucumber and watermelon, and a lighter hand with the salt.\nSudden, painful or one-sided swelling? Call your doctor.\nWhich one is already on your shopping list?\nFollow Mind & Sleep Lab for easy food lists after 50\nAI-generated images.\n#over50health #potassiumfoods #kitchenlist #healthyeating\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "18:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "first_comment_fb": "Baked potato night, anyone? \ud83e\udd54 Which one's on your list?",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K07_d14_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K07_d14_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K07_d14_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K07_d14_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K07_d14_5.jpg"
+  ],
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 next-day carousel of riser MSL_V02 (A05); carousel5.py on our own riser clips, 0 credits; centered text (D-023); AI label slide 1; one channel (D-017); D-063 allows G5 riser carousels; Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14"
  }
 ]
