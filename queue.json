@@ -5582,5 +5582,43 @@
   "caption_tiktok": "Colourful winter foods after 50:\nWinter plate looking all beige? \ud83e\udec1\nTomatoes and carrots, apples and blueberries, broccoli and kale, and a big glass of water: six colourful foods for an easy winter grocery list.\nShort of breath, chest pain or a cough that won't clear? Talk to your doctor.\nWhich colour is missing from your plate this week? \ud83d\udc47\nFollow for more simple food lists after 50\nAI-generated video.\n#healthyeating #over50health #wintergroceries #colourfulplate\nGeneral education, not medical advice.",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R24_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R24_d14_up.mp4"
+ },
+ {
+  "id": "MSL_R25",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_V02 (1,291 IG views, 4 saves = 3.1 per 1k, D-076 RISING)",
+   "library_id": "A01",
+   "outlier": "G5 remake of own D-076 RISING post MSL_V02 (animated two-character comparison = A01 family; the A05 library entry is not D-076-qualified, so proof = own riser, Compendium 3.1)",
+   "recipe": "animated body-part duel + N foods list",
+   "modeled_on": "A05"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_V02",
+  "cover_offset_ms": 1000,
+  "caption": "Swollen-feeling ankles by 6 PM? \ud83c\udf4c\nA simple grocery list: bananas and potatoes, spinach and beans, avocado, cucumber and watermelon, plus less salt on the side.\nSudden, painful or one-sided swelling? Call your doctor.\nWhich food would you add to the list? \ud83d\udc47\nSubscribe for more 20-second food lists\nAI-generated video.\n#shorts #over50health #grocerylist #healthyeating\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "10:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 remake 3 of riser MSL_V02 (A05), re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R25_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R25_d14_up.mp4"
  }
 ]
