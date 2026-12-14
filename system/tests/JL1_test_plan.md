@@ -26,7 +26,7 @@ length, funnel stage, keyword or link and slot hour**. Only the host changes. Ea
 | comments, shares, saves per 1k | how strongly people connect |
 | keyword comments + DMs + link clicks per 1k (pair A) | ability to sell |
 | watch share (avg watch / length) | how well she holds attention |
-| sales | only if David creates per-host Amazon tracking IDs; otherwise clicks stand in for sales |
+| sales | ViralHunter total only (links are ViralHunter/Amazon Attribution, not Associates); per-host selling is read from keyword comments, DMs and Facebook post link clicks. A second ViralHunter link per host is requested only once the pages show steady clicks (David, Dec 14 5:39 PM) |
 
 ## Decision rule (set before any data, so the result can't be argued afterwards)
 A host wins a measure only if she wins **at least 9 of the 14 pairs** and the average paired difference has a 90%
