@@ -1,4 +1,5 @@
 # Build Smart DIY: $37 renovation PDF channel (D-081, David Dec 14 2026 3:31 PM)
+**CANCELLED by David, Dec 14 2026 3:34 PM. Do not act on this plan.**
 David: "Use one of my unused channels and start the process of building it to support this PDF revenue strategy. Do
 everything the top tier PDF guide sellers are doing and put it in motion." Separate from Joan / D-080 (health stays as is).
 
