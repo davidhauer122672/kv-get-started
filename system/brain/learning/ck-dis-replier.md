@@ -13,3 +13,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Retired versions
 (none)
 - 2026-12-14 (Monday grading, morning plan): grade B. no bad reply found, 0 run-log entries.
+- 2026-12-14 18:22 ET run: IG MSL + GBL, TikTok, YouTube (last 48 h): 0 replies sent; only the pages' own first comments and already-answered keyword tests. Facebook: no comment read route in Windsor.

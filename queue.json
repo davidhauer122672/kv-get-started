@@ -4962,12 +4962,14 @@
   "date": "2026-12-14",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1513627585163365_122108315277572101",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; even-date CEC bottom, link in caption (D-022); D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; even-date CEC bottom, link in caption (D-022); D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)",
+   "2026-12-14 18:24 ET posting run: facebook posted 2026-12-14 23:24 UTC (Windsor reel 1513627585163365_122108315277572101); first comment err: no FB comment route"
   ],
   "brain": "approved 2026-12-14",
   "first_comment_fb": "Stroll first, then the counter 🍵 The magnesium we link to: https://www.amazon.com/dp/B0F1ZFFQC3?maas=maas_adg_247256F4B89FCE06D2F7F1B920B9AE97_afap_abs&ref_=aa_maas&tag=maas (affiliate link, #ad). Talk to your doctor before starting a supplement.",
@@ -5474,7 +5476,8 @@
   "date": "2026-12-14",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1157401773871424",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "credits": 0,
   "lane": "A",
@@ -5487,7 +5490,8 @@
    "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K07_d14_5.jpg"
   ],
   "history": [
-   "2026-12-13 production 19:41 (Dec 14 grid): G5 next-day carousel of riser MSL_V02 (A05); carousel5.py on our own riser clips, 0 credits; centered text (D-023); AI label slide 1; one channel (D-017); D-063 allows G5 riser carousels; Brain approved (Part 11 gates 1-10, qa_check PASS)"
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 next-day carousel of riser MSL_V02 (A05); carousel5.py on our own riser clips, 0 credits; centered text (D-023); AI label slide 1; one channel (D-017); D-063 allows G5 riser carousels; Brain approved (Part 11 gates 1-10, qa_check PASS)",
+   "2026-12-14 18:24 ET posting run: facebook 5-photo post 2026-12-14 23:24 UTC (Windsor 102648042679059_1157401773871424); first comment err: no FB comment route"
   ],
   "brain": "approved 2026-12-14"
  },
@@ -5714,12 +5718,14 @@
   "date": "2026-12-14",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b207ab3de170f7913b86b4b",
+   "first_comment": "skip:youtube"
   },
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)",
+   "2026-12-14 18:24 ET posting run: youtube Short posted 2026-12-14 23:24 UTC (Buffer 6b207ab3de170f7913b86b4b, AI label on; Windsor daily YouTube upload limit hit)"
   ],
   "brain": "approved 2026-12-14",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R28_d14_up.mp4",
@@ -6069,13 +6075,14 @@
   "perfection_check": "3+ stills checked: hook on frame 1 below the face in the safe zone, captions readable, AI label top, #ad on product/CTA clips, clean cover, wardrobe fixed on clip 4 (redo), voice pitch consistent; spoken words not machine-checked (transcriber blocked)",
   "long_form": true,
   "history": [
-   "2026-12-14 17:10 David's request: NAD+ long form, close model of the top LF-F reference (same shots, order, pacing; new wellness-shop set; our words), host Linda (D-084); 13 Seedance 2.5 clips 720p + 1 redo = 784 credits; render_longform 1.15x; prompt audit PASS"
+   "2026-12-14 17:10 David's request: NAD+ long form, close model of the top LF-F reference (same shots, order, pacing; new wellness-shop set; our words), host Linda (D-084); 13 Seedance 2.5 clips 720p + 1 redo = 784 credits; render_longform 1.15x; prompt audit PASS",
+   "2026-12-14 18:24 ET posting run: NOT posted, err:compliance - NAD+ caption does not end \"General education, not medical advice.\" (Compendium 6.3; qa_check only enforces it on category health)"
   ],
   "id": "GBL_LF04",
   "channel": "instagram",
   "keyword": "RADIANT",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "err:compliance"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_LF04_web.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_LF04_web.mp4",
@@ -6113,13 +6120,14 @@
   "perfection_check": "3+ stills checked: hook on frame 1 below the face in the safe zone, captions readable, AI label top, #ad on product/CTA clips, clean cover, wardrobe fixed on clip 4 (redo), voice pitch consistent; spoken words not machine-checked (transcriber blocked)",
   "long_form": true,
   "history": [
-   "2026-12-14 17:10 David's request: NAD+ long form, close model of the top LF-F reference (same shots, order, pacing; new wellness-shop set; our words), host Linda (D-084); 13 Seedance 2.5 clips 720p + 1 redo = 784 credits; render_longform 1.15x; prompt audit PASS"
+   "2026-12-14 17:10 David's request: NAD+ long form, close model of the top LF-F reference (same shots, order, pacing; new wellness-shop set; our words), host Linda (D-084); 13 Seedance 2.5 clips 720p + 1 redo = 784 credits; render_longform 1.15x; prompt audit PASS",
+   "2026-12-14 18:24 ET posting run: NOT posted, err:compliance - NAD+ caption does not end \"General education, not medical advice.\" (Compendium 6.3)"
   ],
   "id": "GBL_LF04FB",
   "channel": "facebook",
   "keyword": null,
   "platforms": {
-   "facebook": "pending"
+   "facebook": "err:compliance"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_LF04FB_web.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_LF04FB_web.mp4",
