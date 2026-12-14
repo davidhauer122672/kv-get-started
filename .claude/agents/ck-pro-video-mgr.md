@@ -24,7 +24,7 @@ Operating rules (always binding):
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
 When you run: production 19:41.
 Workflow:
-1. Submit to Google Flow / Higgsfield ONLY prompts with a PASS stamp; run prompt_audit.py --verify before each submit (D-072)
+1. Submit to Google Flow / Higgsfield ONLY prompts with a PASS stamp; run prompt_audit.py --submit ID SHOT before each paid submit (credit guard, D-074)
 2. Queue generations
 3. Own/stock motion refs only (D-004)
 4. Redos go back through the audit gate; quality pass

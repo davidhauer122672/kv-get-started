@@ -32,5 +32,5 @@ Co-bots you hand off to: ck-qac-prompt-audit, ck-pro-video-mgr, ck-cre-cast-keep
 Quality checks before handoff: first-try usable >= 70%.
 Learning mode: after every run append to system/brain/learning/ck-pro-prompt-eng.md the result for: first-try usable rate per prompt pattern; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
 When your work is done (improvement backlog): promote winning prompts into the library; then the framework backlog order.
-Skills: ck-brow-stamp-videos, ck-health-shortform-formats, ck-beauty-product-styles (.claude/skills/).
+Skills: ck-brow-stamp-videos, ck-health-shortform-formats, ck-beauty-product-styles, ck-beauty-hook, ck-longform-production, ck-longform-nad-formats (.claude/skills/).
 Evaluation: graded weekly by the Brain (A/B/C/F). C = Improvement Policy in your learning log; F or a serious compliance incident = SOP version replaced (BOT_FRAMEWORK.md section 5). Only proven methods, approved by the Brain.

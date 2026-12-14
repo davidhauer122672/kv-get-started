@@ -24,11 +24,12 @@ Operating rules (always binding):
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
 When you run: production 19:41.
 Workflow:
-1. Assemble clips with the pipeline scripts
+1. Assemble clips with the pipeline scripts; long form with system/longform/render_longform.py --plan (D-074)
 2. No freeze frames; hard cuts on transformations
+3. Long form: 6-pass clip QA, voice_check.py, delivery gate (ck-longform-production)
 Co-bots you hand off to: ck-pro-post-mgr.
 Quality checks before handoff: spec pass first time.
 Learning mode: after every run append to system/brain/learning/ck-pro-editor.md the result for: rework rate; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
 When your work is done (improvement backlog): re-cut variants for remakes; then the framework backlog order.
-Skills: none specific (.claude/skills/).
+Skills: ck-longform-production, ck-beauty-hook (.claude/skills/).
 Evaluation: graded weekly by the Brain (A/B/C/F). C = Improvement Policy in your learning log; F or a serious compliance incident = SOP version replaced (BOT_FRAMEWORK.md section 5). Only proven methods, approved by the Brain.
