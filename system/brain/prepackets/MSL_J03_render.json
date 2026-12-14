@@ -1,0 +1,41 @@
+{
+ "out": "/tmp/claude-0/-home-claude/e519088b-efea-59f2-b379-9f448dac4ee0/scratchpad/MSL_J03_d14.mp4",
+ "segments": [
+  {
+   "file": "/tmp/claude-0/-home-claude/e519088b-efea-59f2-b379-9f448dac4ee0/scratchpad/src/MSL_J03_s1.mp4",
+   "start": 0.0,
+   "end": 4.8
+  },
+  {
+   "file": "/tmp/claude-0/-home-claude/e519088b-efea-59f2-b379-9f448dac4ee0/scratchpad/src/MSL_J03_s2.mp4",
+   "start": 0.0,
+   "end": 5.0
+  }
+ ],
+ "keep_audio": false,
+ "hook": [
+  "Out of ENERGY by 6 PM?"
+ ],
+ "hook_y": 230,
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 2.4,
+   "text": "Ever wonder why?"
+  },
+  {
+   "t0": 2.4,
+   "t1": 4.8,
+   "text": "Every cell uses NAD+ to turn food into energy"
+  },
+  {
+   "t0": 4.8,
+   "t1": 6.8,
+   "text": "NAD+ levels tend to decline with age"
+  }
+ ],
+ "beat_y": 1250,
+ "team_line": "#ad Comment ENERGY for the link",
+ "read_caption": true,
+ "ai_label": "AI-generated"
+}

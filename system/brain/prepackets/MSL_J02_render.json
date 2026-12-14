@@ -1,0 +1,8 @@
+{"out": "/tmp/claude-0/-home-claude/e519088b-efea-59f2-b379-9f448dac4ee0/scratchpad/MSL_J02_d14.mp4",
+ "segments": [{"file": "/tmp/claude-0/-home-claude/e519088b-efea-59f2-b379-9f448dac4ee0/scratchpad/src/MSL_J02_s1.mp4", "start": 0.0, "end": 4.8}, {"file": "/tmp/claude-0/-home-claude/e519088b-efea-59f2-b379-9f448dac4ee0/scratchpad/src/MSL_J02_s2.mp4", "start": 0.0, "end": 5.0}],
+ "keep_audio": false,
+ "hook": ["3 PM and your ENERGY is gone?"], "hook_y": 230,
+ "beats": [{"t0": 0.0, "t1": 2.4, "text": "After 50, sleep often gets lighter"},
+           {"t0": 2.4, "t1": 4.8, "text": "So afternoons can drag"},
+           {"t0": 4.8, "t1": 6.8, "text": "Fix: last coffee before noon + a 10-min walk after lunch"}],
+ "beat_y": 1250, "team_line": "Comment WINDDOWN for the free checklist", "read_caption": true, "ai_label": "AI-generated"}
