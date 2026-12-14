@@ -26,3 +26,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-12 (production 19:41, Dec 13 items): caption_scan 27 -> 0 hits after 2 reword passes. Candidate lesson: same as ck-cre-copy-mgr (scan before queueing).
 - REJECTED (2026-12-12 evening review): duplicate of ck-cre-copy-mgr's lesson (scan before queueing), promoted there.
+
+- 2026-12-13 (production 19:41, Dec 14 items): New wording on all 24; 15 near-repeat lines fixed; no competitor words. Candidate lesson: none (copy-mgr holds the follow-line lesson).

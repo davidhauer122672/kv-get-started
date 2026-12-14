@@ -29,3 +29,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (production 19:41, Dec 13 items): 11 stills + 17 clips first-try usable 28/28 (gpt_image_2_6 + grok_video_v15_lite). Candidate lesson: the shared pattern also held for new casts (Dee & Kayla, Evelyn & Walt) on first try (evidence: GBL_X09, CEC_X07 frames).
 - PROMOTED (2026-12-12 evening review): see Active lessons.
 - REJECTED (2026-12-12 evening review): 'shared pattern held for new casts on first try' - 2 new-cast items (GBL_X09, CEC_X07), below the 3-item bar. Also not promoted: 'check every Veo shot to the last frame' (1 item, MSL_F04 S1).
+
+- 2026-12-13 (production 19:41, Dec 14 items): Packets GBL_X12, MSL_X19 (8 stills + 8 clips); MSL_X19 first audit FIX (CTA clip lacked 'Comment WINDDOWN' on_screen), fixed and PASS. Candidate lesson: on bottom packets, fill the CTA clip's on_screen with the keyword line before the first audit (1 FIX tonight).

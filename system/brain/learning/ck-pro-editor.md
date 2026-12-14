@@ -22,3 +22,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): frame-checked 25 videos at 0.1 / 9 / 21.6 s. No candidate lesson.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Christmas bed on brow + Dee & Kayla posts; 'Read caption' on middles/bottoms. Candidate lesson: none.
+
+- 2026-12-13 (production 19:41, Dec 14 items): Beat and end-cue heights moved off the characters (beat_y 880 / end_y 1560 on brain clips, 1380 / 1560 on brow clips). Candidate lesson: on cartoon duel clips, set beat_y per footage from a frame check (default 1180 sits on the characters).

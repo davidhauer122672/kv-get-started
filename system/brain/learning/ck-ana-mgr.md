@@ -29,3 +29,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-12 (production 19:41, Dec 13 items): Windsor IG + FB (incl. CEC page) read from cache (force_refresh not in plan, cache_age empty); TT/YT Dec 12 = Buffer at-send zeros. Snapshot system/metrics/2026-12-13.json (74 rows), posts_log column metrics_2026-12-13T00:50Z. Candidate lesson: Buffer includeMetrics already returns IG views/likes/shares for Buffer-posted IG reels, so when Windsor IG fails Buffer covers IG too (evidence: GBL_R15 4,284 Buffer vs 4,407 Windsor, GBL_R16 1,301 vs 1,473).
 - PROMOTED (2026-12-12 evening review): see Active lessons.
+
+- 2026-12-13 (production 19:41, Dec 14 items): 97-row snapshot (metrics/2026-12-14.json) from Buffer includeMetrics, Windsor IG matched; TT/FB/YT Dec 13 rows still at-send zeros. Candidate lesson: none new (Buffer = Windsor on IG already active).

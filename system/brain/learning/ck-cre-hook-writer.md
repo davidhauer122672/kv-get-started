@@ -27,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-12 (production 19:41, Dec 13 items): 25 hooks, pain point first + comment reason line, centered. Candidate lesson: none (no read yet).
 - 2026-12-13 (improvement shift 03 ET): 3 Dec 14 bottom hooks (A03 WINDDOWN, B22 BROWS, C05 UNWIND), pain point first then keyword, centered. Result: drafted, not yet rendered. Candidate lesson: none.
+
+- 2026-12-13 (production 19:41, Dec 14 items): 24 frame-1 hooks, pain point first; J5 T17 hooks open on the single word 'Problem:'. Candidate lesson: none (no result yet).

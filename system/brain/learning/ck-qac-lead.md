@@ -27,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-12 (production 19:41, Dec 13 items): Dec 13 queue 27/27 PASS, 0 BLOCK. Candidate lesson: none.
 - 2026-12-13 (morning plan 07:44 ET): qa_check --queue: 27/27 Dec 13 PASS, 0 BLOCK; warnings only P-010 noise; bottom captions re-read clean. Candidate lesson: none.
+
+- 2026-12-13 (production 19:41, Dec 14 items): qa_check 27/27 Dec 14 PASS, 0 BLOCK, no --force. Note: qa_check blocked A03/A05 riser remakes (no own-riser exception) -> P-020. Candidate lesson: none.

@@ -18,3 +18,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): every segment is moving footage; no stills zoomed. No candidate lesson.
 
 - 2026-12-12 (production 19:41, Dec 13 items): 8 grok clip sets, no freeze frames. Candidate lesson: none.
+
+- 2026-12-13 (production 19:41, Dec 14 items): No motion transfer tonight. Candidate lesson: none.

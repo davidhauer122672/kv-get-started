@@ -30,3 +30,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-12 (production 19:41, Dec 13 items): 25 captions; caption_scan flagged 27 lines >= 0.85 on first pass (follow lines and first-line echoes of yesterday's hooks), reworded to 0. Candidate lesson: run caption_scan on scratch items before queueing (evidence: 27 hits tonight, 30 on Dec 11).
 - PROMOTED (2026-12-12 evening review): see Active lessons.
+
+- 2026-12-13 (production 19:41, Dec 14 items): 24 captions; caption_scan flagged 41 non-safety near-repeats on the first pass (mostly follow lines and CTA questions), 15 lines reworded in the queue before commit. Candidate lesson: write follow lines from a per-page rotating bank; 14 of 15 collisions tonight were follow/CTA lines (evidence: caption_scan Dec 14 run).

@@ -23,3 +23,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (production 19:41, Dec 12 items): wrote beats for J5 T10 (MSL, GBL), CEC walk-then-add x2, BROWS habit list. No candidate lesson.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Beat sheets for 8 new videos + 16 re-cuts at 23 s. Candidate lesson: none.
+
+- 2026-12-13 (production 19:41, Dec 14 items): Beat lists for 22 videos, team line on duels, Read caption on middle/bottom. Candidate lesson: none.

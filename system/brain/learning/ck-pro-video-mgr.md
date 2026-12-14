@@ -19,3 +19,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-11 evening review): see Active lessons.
 
 - 2026-12-12 (production 19:41, Dec 13 items): Raw clip library rebuilt from Higgsfield history (54 clips, 0 credits). Candidate lesson: none.
+
+- 2026-12-13 (production 19:41, Dec 14 items): 16 Higgsfield jobs (8 gpt_image_2_6, 8 grok_video_v15_lite), all PASS-stamped, 16/16 usable, 49 credits. Candidate lesson: none.

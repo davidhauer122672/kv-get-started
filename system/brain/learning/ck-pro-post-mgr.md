@@ -25,3 +25,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (production 19:41, Dec 13 items): 24 beats_render videos at 23.0 s. Incident: 3 renders failed on unpadded raw clip names and GBL_X11 rendered 18.7 s; all re-rendered before hosting. Candidate lesson: check every render's duration == 23 s before upload copies (evidence: GBL_X11 18.7 s tonight).
 - PROMOTED (2026-12-12 evening review): see Active lessons.
 - INCIDENT (2026-12-12 evening review, minor, fixed in-run): 3 renders failed on unpadded raw clip names and GBL_X11 rendered 18.7 s; all re-rendered to 23.0 s before hosting. Counted in Monday's first-pass rate.
+
+- 2026-12-13 (production 19:41, Dec 14 items): 22 beats_render videos (9.0-23.0 s) + upload copies; GBL_R36 19.86 s (5.04 s clip trimmed from 0.2 s), inside D-051 +/- 1 s. Candidate lesson: none.
