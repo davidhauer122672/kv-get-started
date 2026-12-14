@@ -5416,5 +5416,49 @@
   "first_comment": "Part 5 is in the works \ud83e\udeae Which of the four do you already do?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X12_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X12_d14_up.mp4"
+ },
+ {
+  "id": "MSL_K06",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "carousel",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_V01 (1,374 IG views, 3 shares + 5 saves, D-076 RISING)",
+   "library_id": "A01",
+   "outlier": "G5 remake of own D-076 RISING post MSL_V01 (animated two-character comparison = A01 family; the A03 library entry is not D-076-qualified, so proof = own riser, Compendium 3.1)",
+   "recipe": "G5 5-slide carousel (ck-dc-carousel-factory)",
+   "modeled_on": "A03"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_V01",
+  "cover_offset_ms": 0,
+  "caption": "Is your winter plate looking all beige? \ud83c\udf4e\nSwipe for the colourful list from our two cartoon lungs: apples and blueberries, broccoli and kale, tomatoes and carrots, and plenty of water.\nSave it for your next grocery run \ud83d\udccc\nShort of breath, chest pain or a cough that won't clear? Talk to your doctor.\nWhich colour is missing from your plate this week?\nLike simple food lists? Follow Mind & Sleep Lab\nAI-generated images.\n#healthyeating #over50health #grocerylist #wintermeals\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "11:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "credits": 0,
+  "lane": "A",
+  "first_comment_fb": "Slide 5 is the one to screenshot \ud83e\udd66 Which colour are you adding?",
+  "images": [
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K06_d14_1.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K06_d14_2.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K06_d14_3.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K06_d14_4.jpg",
+   "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_K06_d14_5.jpg"
+  ],
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 next-day carousel of riser MSL_V01 (A03); carousel5.py on our own riser clips, 0 credits; centered text (D-023); AI label slide 1; one channel (D-017); D-063 allows G5 riser carousels; Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14"
  }
 ]
