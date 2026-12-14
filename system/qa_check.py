@@ -104,6 +104,8 @@ def channel_errors(it):
 def daily_caps(items):
     E = []; cnt = {}; chc = {}
     for i in items:
+        if str(i.get('brain') or '').startswith('hold') or all(str(v).startswith('skip') for k_, v in (i.get('platforms') or {}).items() if k_ != 'first_comment'):
+            continue  # held or skipped items never post, so they don't use a slot
         k = (i.get('page'), i.get('date')); cnt[k] = cnt.get(k, 0) + 1
         if (i.get('date') or '') >= D017:
             for c in channels(i): kk = (i.get('page'), c, i.get('date')); chc[kk] = chc.get(kk, 0) + 1
