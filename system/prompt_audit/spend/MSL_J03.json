@@ -1,0 +1,15 @@
+{
+ "id": "MSL_J03",
+ "takes": [
+  {
+   "shot": "1",
+   "sha": "79b1fca32f6a3d9e17eeb07a96492fe9ba538f19f18bff48244bcaecc4d17378",
+   "at": "2026-12-14T18:39Z"
+  },
+  {
+   "shot": "2",
+   "sha": "3bcd9bcae5a5639667cb7ee3e81eb90960df8f9010763249b8916a85094bed4e",
+   "at": "2026-12-14T18:39Z"
+  }
+ ]
+}

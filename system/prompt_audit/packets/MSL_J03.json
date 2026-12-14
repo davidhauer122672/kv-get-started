@@ -1,0 +1,48 @@
+{
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": "ENERGY",
+ "ad": true,
+ "budget_credits": 30,
+ "pain_point": "running out of energy by evening",
+ "solution": "NAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early. Talk to your doctor before starting a supplement.",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "job 011af8ce (Joan tired on sofa, lamp-lit)"
+  },
+  {
+   "n": 2,
+   "prompt": "job e0c35a1c (Joan in evening kitchen with a glass of water)"
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Out of energy by 6 PM?",
+   "prompt": "Static phone camera at chest height. In a lamp-lit living room at dusk, Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and an oatmeal cardigan over a navy top, sinks back into a sofa with a knit throw, lifts her glasses and rubs her eyes, then lets out a tired comic sigh. Natural real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Every cell uses NAD+ to turn food into energy. Levels tend to decline with age.",
+   "prompt": "Static phone camera at chest height. In a warm lamp-lit kitchen in the evening, Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and an oatmeal cardigan over a navy top, takes a sip from a plain glass of water, sets it on the counter, then looks at the camera with a knowing friendly smile and points down toward the bottom of the frame. Natural real-time motion. No speech. No on-screen writing. No product packaging anywhere."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "#ad Comment ENERGY for the link",
+   "prompt": "REUSE tail of clip 2 (no new render)"
+  }
+ ],
+ "id": "MSL_J03"
+}

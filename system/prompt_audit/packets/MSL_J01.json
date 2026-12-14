@@ -1,0 +1,40 @@
+{
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 30,
+ "pain_point": "over 50 and dinner plates keep coming out beige and samey",
+ "solution": "one habit: put 7 colorful foods in the cart every week (berries, spinach, carrots, tomatoes, beans, oranges, salmon)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "job 88cd1f20 (Joan unpacking groceries, kitchen, afternoon light, no text)"
+  },
+  {
+   "n": 2,
+   "prompt": "job 19dac32f (Joan holding berry bowl, no text)"
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Over 50 and every plate looks beige?",
+   "prompt": "Static phone camera at chest height in a sunny home kitchen. Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and an oatmeal cardigan over a navy top, pulls a bunch of fresh spinach out of a brown paper grocery bag and sets it on the wooden counter beside carrots, red tomatoes, oranges and a punnet of blueberries, then glances at the camera with a small amused smile. Natural gentle real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "7 colors in the cart every week. Follow for one small habit a day",
+   "prompt": "Static phone camera at chest height in the same sunny kitchen. Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and an oatmeal cardigan over a navy top, lifts a white bowl of mixed berries toward the camera with a warm proud smile, then lowers it to the counter among carrots, spinach, tomatoes and oranges and gives a small nod. Natural gentle real-time motion. No speech. No on-screen writing."
+  }
+ ],
+ "id": "MSL_J01"
+}

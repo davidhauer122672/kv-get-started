@@ -1,0 +1,21 @@
+{
+ "id": "MSL_J02",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T18:39Z",
+ "runtime_s": 12.0,
+ "pain_point": "energy drops hard in the mid-afternoon after 50",
+ "solution": "sleep often gets lighter with age, so afternoons drag; one simple fix: last coffee before noon and a 10-minute walk after lunch",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 12.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "812bb0ea2cd0e57ab7beb8be0e6712c1b756ffcd07d221d7a2afebc283e57f0c",
+  "0c2e945b69ca6c84c125e2e70a4548da7c027a022167560adfcaa4673d3c8cf1",
+  "9200f2f0fa0a890ee48390aafebc9c3f32ad185bf829572675396f43c1777d1a",
+  "3d4249ff422fb70d50d19e9e365c936905d061244cd673ebbe3176a5aa253484",
+  "54971faba0aa089d369905270b8de2be896bdc37fc8ad20893d3b1d5e8b36823"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "MSL_J01",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T18:39Z",
+ "runtime_s": 10.0,
+ "pain_point": "over 50 and dinner plates keep coming out beige and samey",
+ "solution": "one habit: put 7 colorful foods in the cart every week (berries, spinach, carrots, tomatoes, beans, oranges, salmon)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 10.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "9ec82021e4191cc9687c6d9bd69d871e4e9f6b0070d62a83ada4a8db1653f762",
+  "bd3d852a433073843fa1b08ea39a71668c9d4dff2cfa0a98f5e33f43b4e8e795",
+  "3c9f25f72eebf9ec9c4cb3612354acf7bb898693fde9a0c4edd4c0e1a196659a",
+  "f94d5fa2f8323e5af400dda52d96b55b9ef98bb0240938e8f3e34ad0cbb5a35e"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "MSL_J03",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T18:39Z",
+ "runtime_s": 12.0,
+ "pain_point": "running out of energy by evening",
+ "solution": "NAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early. Talk to your doctor before starting a supplement.",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 12.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "79b1fca32f6a3d9e17eeb07a96492fe9ba538f19f18bff48244bcaecc4d17378",
+  "3bcd9bcae5a5639667cb7ee3e81eb90960df8f9010763249b8916a85094bed4e",
+  "9200f2f0fa0a890ee48390aafebc9c3f32ad185bf829572675396f43c1777d1a",
+  "484332cbfa38646d1d91329ead854775c0541e5dbe82a8ecb54eeb50ed5dd1e1",
+  "4f64429b50f30729a220a78cce874fa8fdb74645316c51320fb6734570f0e37a"
+ ]
+}

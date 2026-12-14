@@ -1,0 +1,48 @@
+{
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": "WINDDOWN",
+ "ad": false,
+ "budget_credits": 30,
+ "pain_point": "energy drops hard in the mid-afternoon after 50",
+ "solution": "sleep often gets lighter with age, so afternoons drag; one simple fix: last coffee before noon and a 10-minute walk after lunch",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "job 4b27f5a0 (Joan yawning at kitchen table, coffee mug)"
+  },
+  {
+   "n": 2,
+   "prompt": "job cc3992b9 (Joan walking on winter sidewalk)"
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "3 PM and your energy is gone?",
+   "prompt": "Static phone camera at chest height. Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and a navy cardigan, sits at a cozy kitchen table in warm low afternoon sunlight, chin resting in one hand beside a plain white coffee mug; she gives a big slow yawn, her eyelids droop, then she blinks and shakes her head with a comic sigh. Natural real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Last coffee before noon + a 10-minute walk after lunch",
+   "prompt": "Phone camera walking backwards in front of her at chest height. Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, a navy cardigan and a soft knit scarf, walks briskly toward the camera on a quiet tree-lined neighborhood sidewalk on a bright winter afternoon, arms swinging, breathing easily, with a bright energetic smile. Natural real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Comment WINDDOWN for the free checklist",
+   "prompt": "REUSE tail of clip 2 (no new render)"
+  }
+ ],
+ "id": "MSL_J02"
+}
