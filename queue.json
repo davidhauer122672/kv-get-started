@@ -5504,5 +5504,44 @@
    "2026-12-13 production 19:41 (Dec 14 grid): G5 next-day carousel of riser MSL_V02 (A05); carousel5.py on our own riser clips, 0 credits; centered text (D-023); AI label slide 1; one channel (D-017); D-063 allows G5 riser carousels; Brain approved (Part 11 gates 1-10, qa_check PASS)"
   ],
   "brain": "approved 2026-12-14"
+ },
+ {
+  "id": "MSL_R23",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_V02 (1,291 IG views, 4 saves = 3.1 per 1k, D-076 RISING)",
+   "library_id": "A01",
+   "outlier": "G5 remake of own D-076 RISING post MSL_V02 (animated two-character comparison = A01 family; the A05 library entry is not D-076-qualified, so proof = own riser, Compendium 3.1)",
+   "recipe": "animated body-part duel + N foods list",
+   "modeled_on": "A05"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_V02",
+  "cover_offset_ms": 1000,
+  "caption": "Ankles feeling heavy by the end of the day? \ud83e\uddb5\nThe kitchen list from our two cartoon legs: spinach, avocado and beans, a banana and a baked potato, cucumber and watermelon, and a light hand with the salt shaker.\nSudden, painful or one-sided swelling? Call your doctor.\nWhich of the seven did you have for dinner tonight? Comment it \ud83d\udc47\nNew here? Follow for easy food lists after 50\nAI-generated video.\n#over50health #kitchenlist #potassiumfoods #eatwellover50\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "07:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 remake 2 of riser MSL_V02 (A05), re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "first_comment": "Our pick for tomorrow: a baked potato with spinach \ud83e\udd54 Which one is yours?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R23_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R23_d14_up.mp4"
  }
 ]
