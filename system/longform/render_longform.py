@@ -1,5 +1,12 @@
-"""GBL_LF01 long-form edit: trim dead air, 1.15x, 1080x1920, captions + labels (ASS), loudness evened."""
-import json, re, subprocess, sys
+"""Coastalkey long-form edit (D-074, ck-longform-production): trim dead air, 1.15x, 1080x1920, per-beat loudness
+(hook may sit up to 7 dB hotter, only ever turned down), 10 ms fades on every join, labels, and word-by-word captions:
+words appear as spoken, 1-2 emphasis words per phrase in Instrument Serif Italic, fixed position (line 1 at y~1165).
+Usage: python3 render_longform.py --plan plan.json   (plan: {"out": "X.mp4", "caption_style": "serif"|"caps"|"none",
+        "clips": [{"key": n, "src": "clip.mp4", "line": "spoken words", "emph": ["word", ...]}, ...]})"""
+import json, os, re, subprocess, sys
+FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
+FILLER = set('the a an and or but so to of in on at for with from this that these those it its is are was were be been you your i me my we our they them he she her his just like gonna really very then than there here what when how who which as by if not no do does did have has had can will would could should'.split())
+KEYWORDS = {'RADIANT', 'ENERGY', 'BROWS', 'WINDDOWN', 'UNWIND', 'HAIRLINE', 'NAILPEN'}
 
 SPEED = 1.15
 LINES = {
@@ -56,15 +63,66 @@ def chunks(text):
     return out
 
 
+def phrases(line):
+    words = line.split(); out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) >= 6 or (w[-1] in '.,?!;:' and len(cur) >= 2):
+            out.append(cur); cur = []
+    if cur:
+        if out and len(cur) < 2: out[-1] += cur
+        else: out.append(cur)
+    return out
+
+
+def pick_emph(ph, given, last):
+    clean = lambda w: re.sub(r"[^\w+'-]", '', w)
+    if given:
+        hit = [i for i, w in enumerate(ph) if clean(w).lower() in {g.lower() for g in given}]
+        return set(hit[:1])
+    for i, w in enumerate(ph):
+        if clean(w).upper() in KEYWORDS or clean(w).upper().startswith('NAD'): return {i}
+    if len(ph) < 4: return set()
+    cand = [(len(clean(w)), i) for i, w in enumerate(ph) if clean(w).lower() not in FILLER and len(clean(w)) >= 5 and clean(w).lower() != last]
+    return {max(cand)[1]} if cand else set()
+
+
+def serif_events(line, s0, s1, given=None):
+    """Word-by-word captions: each word appears as spoken; unspoken words of the phrase are drawn transparent so the
+    layout never moves; emphasis words larger in Instrument Serif Italic; fixed top anchor at y 1110 (line 1 ~1165)."""
+    ev, phs = [], phrases(line)
+    total = sum(len(w) + 1 for p in phs for w in p) or 1
+    cur, last = s0, ''
+    for ph in phs:
+        em = pick_emph(ph, given, last)
+        if em: last = re.sub(r"[^\w+'-]", '', ph[min(em)]).lower()
+        brk = len(ph) // 2 if len(ph) > 3 else None
+        starts = []
+        for w in ph:
+            starts.append(cur); cur += (s1 - s0) * (len(w) + 1) / total
+        end = cur
+        for k in range(len(ph)):
+            parts = []
+            for i, w in enumerate(ph):
+                tag = r'\fnInstrument Serif\i1\fs96' if i in em else r'\fnMLF Caption Sans\i0\fs64'
+                alpha = r'\alpha&H00&' if i <= k else r'\alpha&HFF&'
+                sep = r'\N' if brk is not None and i == brk else (' ' if i else '')
+                parts.append(sep + '{' + tag + alpha + r'\blur4' + '}' + w)
+            b = starts[k + 1] if k + 1 < len(ph) else end
+            ev.append(('Word', starts[k], b, r'{\an8\pos(540,1110)}' + ''.join(parts)))
+    return ev
+
+
 def ts(t):
     h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def main(overrides, plan=None, outname='GBL_LF01.mp4'):
+def main(overrides, plan=None, outname='GBL_LF01.mp4', plan_meta=None):
     # plan: list of {"key": original clip number (for trims/labels), "src": file, "line": spoken line}
     clips, t = [], 0.0
     events = []
+    style = (plan_meta or {}).get('caption_style', 'serif' if plan else 'caps')
     seq = plan or [dict(key=i, src=overrides.get(i, f'v{i:02d}.mp4'), line=LINES[i]) for i in range(1, 19)]
     for n_, item in enumerate(seq, 1):
         i, src, line = item['key'], item['src'], item['line']
@@ -78,13 +136,25 @@ def main(overrides, plan=None, outname='GBL_LF01.mp4'):
         r = run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf', vf, '-af', af, '-c:v', 'libx264', '-preset', 'veryfast',
                  '-crf', '18', '-c:a', 'aac', '-b:a', '192k', out])
         if r.returncode: sys.exit(r.stderr)
+        li = re.findall(r'I:\s+(-?[\d.]+) LUFS', run(['ffmpeg', '-i', out, '-af', 'ebur128', '-f', 'null', '-']).stderr)
+        lufs = float(li[-1]) if li else -16.0
+        gain = max(-6.0, min(6.0, -16.0 - lufs)) if n_ > 2 else min(0.0, -9.0 - lufs)
+        dur = (b - a) / SPEED
+        tmp = out.replace('.mp4', '_l.mp4')
+        r = run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-c:v', 'copy', '-af',
+                 f'volume={gain:.2f}dB,afade=t=in:d=0.01,afade=t=out:st={max(0, dur - 0.01):.3f}:d=0.01', '-c:a', 'aac', '-b:a', '192k', tmp])
+        if r.returncode: sys.exit(r.stderr)
+        os.replace(tmp, out)
         seg = (b - a) / SPEED
         sp0, sp1 = (max(s0, a) - a) / SPEED, (e1 - a) / SPEED
-        cs = chunks(line); n = sum(len(c) for c in cs)
-        cur = t + sp0
-        for c in cs:
-            d = (sp1 - sp0) * len(c) / n
-            events.append(('Cap', cur, cur + d, c)); cur += d
+        if style == 'caps':
+            cs = chunks(line); n = sum(len(c) for c in cs)
+            cur = t + sp0
+            for c in cs:
+                d = (sp1 - sp0) * len(c) / n
+                events.append(('Cap', cur, cur + d, c)); cur += d
+        elif style == 'serif':
+            events.extend(serif_events(line, t + sp0, t + sp1, item.get('emph')))
         if i in DEMO: events.append(('Note', t, t + seg, 'AI-GENERATED DEMO · RESULTS VARY · PATCH TEST FIRST'))
         if i in AD: events.append(('Ad', t, t + seg, '#ad'))
         clips.append((out, seg)); t += seg
@@ -96,15 +166,16 @@ def main(overrides, plan=None, outname='GBL_LF01.mp4'):
            "Style: Cap,Poppins,78,&H00FFFFFF,&H00FFFFFF,&H00140F1E,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,560,1",
            "Style: Note,Poppins,30,&H00FFFFFF,&H00FFFFFF,&H00140F1E,&H64000000,-1,0,0,0,100,100,0,0,1,3,0,2,90,90,500,1",
            "Style: Ad,Poppins,40,&H00FFFFFF,&H00FFFFFF,&H00140F1E,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,8,90,90,330,1",
+           "Style: Word,MLF Caption Sans,64,&H00FFFFFF,&H00FFFFFF,&H90000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,60,60,0,1",
            "Style: Ai,Poppins,30,&H00FFFFFF,&H00FFFFFF,&H00140F1E,&H64000000,-1,0,0,0,100,100,0,0,1,3,0,8,90,90,280,1",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for st, a, b, txt in events:
-        ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},{st},,0,0,0,,{txt}")
+        ass.append(f"Dialogue: {1 if st == 'Word' else 0},{ts(a)},{ts(b)},{st},,0,0,0,,{txt}")
     open('caps.ass', 'w').write('\n'.join(ass) + '\n')
     open('list.txt', 'w').write(''.join(f"file '{c}'\n" for c, _ in clips))
     r = run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', 'joined.mp4'])
     if r.returncode: sys.exit(r.stderr)
-    r = run(['ffmpeg', '-y', '-v', 'error', '-i', 'joined.mp4', '-vf', "ass=caps.ass:fontsdir=/usr/share/fonts/truetype/google-fonts",
+    r = run(['ffmpeg', '-y', '-v', 'error', '-i', 'joined.mp4', '-vf', f"ass=caps.ass:fontsdir={FONTS}",
              '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
              '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outname])
     if r.returncode: sys.exit(r.stderr)
@@ -113,7 +184,7 @@ def main(overrides, plan=None, outname='GBL_LF01.mp4'):
 
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == '--plan':
-        p = json.load(open(sys.argv[2])); main({}, p['clips'], p['out'])
+        p = json.load(open(sys.argv[2])); main({}, p['clips'], p['out'], p)
     else:
         ov = {}
         for a in sys.argv[1:]:

@@ -3,7 +3,10 @@
 
 Usage
   python3 system/prompt_audit.py PACKET.json            audit; writes system/prompt_audit/stamps/<id>.json; exit 0 PASS, 1 FIX, 2 BLOCK
-  python3 system/prompt_audit.py --verify ID "PROMPT"   exit 0 only if PROMPT is a stamped PASS prompt of ID (run before every submit)
+  python3 system/prompt_audit.py --verify ID "PROMPT"   exit 0 only if PROMPT is a stamped PASS prompt of ID
+  python3 system/prompt_audit.py --submit ID SHOT "PROMPT"   credit guard (D-074): run before EVERY paid submit; OK TO SUBMIT or STOP
+      refuses an unstamped prompt, the identical prompt again for the same shot, and a 4th take of one shot; logs takes
+  python3 system/prompt_audit.py --refused ID SHOT      the last submit of SHOT was refused/lost by the platform (not charged)
 
 PACKET format (written by ck-pro-prompt-eng into system/prompt_audit/packets/<ID>.json):
 { "id": "GBL_LF02", "page": "GBL", "platform": "flow"|"higgsfield", "model": "veo-3.1-lite", "speed": 1.15,
@@ -112,7 +115,35 @@ def audit(p):
     verdict = 'BLOCK' if block else ('FIX' if fix else 'PASS')
     return verdict, block, fix, info, runtime
 
+SPEND = os.path.join(HERE, 'prompt_audit', 'spend')
+MAX_TAKES = 3
+
+def guard(argv):
+    pid, shot = argv[0], argv[1]
+    os.makedirs(SPEND, exist_ok=True); f = os.path.join(SPEND, pid + '.json')
+    log = json.load(open(f)) if os.path.exists(f) else {'id': pid, 'takes': []}
+    if argv[2:] and argv[2:][0] == '__refused__':
+        for t in reversed(log['takes']):
+            if t['shot'] == shot and not t.get('refused'): t['refused'] = True; break
+        json.dump(log, open(f, 'w'), indent=1); print(f'marked last take of {shot} as refused (not charged)'); return 0
+    prompt = argv[2]; h = sha(prompt)
+    st = os.path.join(STAMPS, pid + '.json')
+    if not os.path.exists(st): print('STOP: no audit stamp for ' + pid + '; run the audit first'); return 2
+    stamp = json.load(open(st))
+    if stamp['verdict'] != 'PASS' or h not in stamp['prompt_sha256']:
+        print('STOP: this exact prompt is not PASS-stamped (edited after audit?); re-audit the packet'); return 2
+    mine = [t for t in log['takes'] if t['shot'] == shot and not t.get('refused')]
+    if any(t['sha'] == h for t in mine):
+        print(f'STOP: identical prompt already paid for shot {shot}; a redo needs a changed prompt that names the cause'); return 1
+    if len(mine) >= MAX_TAKES:
+        print(f'STOP: shot {shot} already has {len(mine)} paid takes; simplify the shot (one action, new framing) and re-audit'); return 1
+    log['takes'].append(dict(shot=shot, sha=h, at=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')))
+    json.dump(log, open(f, 'w'), indent=1)
+    print(f'OK TO SUBMIT: {pid} shot {shot} take {len(mine) + 1} of {MAX_TAKES}'); return 0
+
 def main():
+    if len(sys.argv) >= 5 and sys.argv[1] == '--submit': sys.exit(guard(sys.argv[2:5]))
+    if len(sys.argv) >= 4 and sys.argv[1] == '--refused': sys.exit(guard([sys.argv[2], sys.argv[3], '__refused__']))
     if len(sys.argv) >= 4 and sys.argv[1] == '--verify':
         f = os.path.join(STAMPS, sys.argv[2] + '.json')
         if not os.path.exists(f): print('NO STAMP: audit first'); sys.exit(2)
