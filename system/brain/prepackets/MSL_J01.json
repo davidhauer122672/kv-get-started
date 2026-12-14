@@ -1,0 +1,38 @@
+{
+ "id": "MSL_J01",
+ "page": "MSL",
+ "channel": "instagram",
+ "category": "health",
+ "funnel": "top",
+ "format": "video",
+ "format_id": "S3-DfP0gH",
+ "format_source": {
+  "account": "own top post 'happy lungs' 7-food list (Dg2gYBCieQ_, 1,377 views, 17 interactions = 12.3 per 1k, best of last 14 days)",
+  "library_id": "S3-DfP0gH",
+  "outlier": "own best recent post by interactions per 1k views (Windsor Dec 14) + S3-DfP0gH 35x list shape",
+  "recipe": "Joan one-habit list, 2 Higgsfield shots, beats_render"
+ },
+ "test_arm": "copy",
+ "remake_of": "Dg2gYBCieQ_ (7 foods for happy lungs)",
+ "cover_offset_ms": 1000,
+ "cast": "Joan",
+ "caption": "Over 50 and every dinner plate looks beige? 🥕\nOne small habit: put 7 colors in the cart each week. Joan's list: blueberries, spinach, carrots, tomatoes, beans, oranges and salmon.\nWhich color is missing from your fridge right now? 👇\nSave this for your next grocery run 🛒\nFollow for one small habit a day after 50\nAI-generated video. Joan is an AI character.\n#over50health #eattherainbow #groceryhaul #healthyaging\nGeneral education, not medical advice.",
+ "is_ai_generated": true,
+ "ai_host": true,
+ "ad": false,
+ "affiliate": false,
+ "keyword": null,
+ "date": "2026-12-14",
+ "slot": "15:20",
+ "platforms": {
+  "instagram": "pending"
+ },
+ "credits": 11.5,
+ "lane": "D",
+ "history": [
+  "2026-12-14 D-078 one-time run (David 1:31 PM ET): Joan top post, remake of the best recent post shape (7-item food list), gpt_image_2_6 x2 (Joan ref job 57f4f4f8) + grok_video_v15_lite 5+5 s 720p (packet MSL_J01 PASS), beats_render 1080x1920 10 s, hook centered, AI label, follow promise on screen; frame check 0.3/4/8.5 s clean"
+ ],
+ "first_comment": "Seven colors, one cart 🍊 Frozen berries and canned beans count too. Which one are you adding this week? Follow so tomorrow's small habit finds you #over50health #healthyaging #eattherainbow",
+ "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_J01_d14_up.mp4",
+ "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_J01_d14_up.mp4"
+}

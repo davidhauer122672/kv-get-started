@@ -1824,3 +1824,15 @@ change is a proposal); P-020 to P-023 still with David.
 - GBL TikTok display name change to "Glow & Brow Lab · Brows 50+" saved but not showing; TikTok locks the name until Dec 21.
   If still unchanged on Dec 21, the TikTok growth run tries a plain version ("Glow & Brow Lab Brows 50 Plus").
 - Nightly lead desk task created (8:51 PM ET). HAIRLINE + NAILPEN live. CEC UNWIND ask-first + YES offer live.
+
+## D-078 ledger
+### 2026-12-14 one-time run (David 1:31 PM ET: 3 Joan posts for today, cloud, unattended)
+Quick learn (Windsor IG, last 14 d, interactions per 1k views, >=250 views): 1) "7 foods for happy lungs" 12.3/1k (1,377 views, 5 saves, 3 shares);
+2) "Bedtime old way vs 2026 way" 9.1/1k; 3) "Kitchen raid" cake vs berries duel 8.9/1k. Shapes modeled: 7-item list, problem -> simple fix, duel.
+Joan locked look from ref job 57f4f4f8 (Dec 13 Joan still); 6 new stills consistent (gpt_image_2_6), 6 shots grok_video_v15_lite 5 s 720p, 0 retakes.
+| id | slot | funnel | hook | keyword | credits | status |
+|---|---|---|---|---|---|---|
+| MSL_J01 | 15:20 | top | Over 50 and every plate looks BEIGE? | - (follow) | 12 | rendered + hosted; HELD: qa_check blocks 15:20 (3-6 PM dead zone); packet prepackets/MSL_J01.json |
+| MSL_J02 | 17:20 | middle | 3 PM and your ENERGY is gone? | WINDDOWN | 12 | rendered + hosted; HELD: same dead-zone block; packet prepackets/MSL_J02.json |
+| MSL_J03 | 19:20 | bottom | Out of ENERGY by 6 PM? | ENERGY (#ad) | 12 | queued (item qa PASS, D-078 rules PASS); brain approval NOT set: `qa_check --queue` fails on D-017 caps (held MSL_X19 counted) + 3 paused Dec 15 items |
+Higgsfield: 1,960.25 -> 1,924.25 (36 used of the 90 budget). Flow: 0.

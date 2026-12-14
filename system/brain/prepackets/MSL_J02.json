@@ -1,0 +1,38 @@
+{
+ "id": "MSL_J02",
+ "page": "MSL",
+ "channel": "instagram",
+ "category": "health",
+ "funnel": "middle",
+ "format": "video",
+ "format_id": "S3-DezQMY",
+ "format_source": {
+  "account": "own 'old way vs 2026 way' bedtime post (DgsiCiXRv9c, 9.1 interactions per 1k) + S3-DezQMY walk-then-add shape",
+  "library_id": "S3-DezQMY",
+  "outlier": "213K likes (formats_check: USE to Dec 21)",
+  "recipe": "Joan pain shot -> walk fix, 2 Higgsfield shots, beats_render"
+ },
+ "test_arm": "copy",
+ "remake_of": "DgsiCiXRv9c (old way vs 2026 way)",
+ "cover_offset_ms": 1000,
+ "cast": "Joan",
+ "caption": "3 PM and your energy just checks out? ☕\nAfter 50, sleep often gets lighter, so afternoons can drag. One simple fix to try: keep your last coffee before noon and take a 10-minute walk after lunch.\nComment WINDDOWN and we'll DM you our free 7-night wind-down checklist 📋 Follow first so the DM reaches you.\nCoffee cutoff or the walk: which is harder for you?\nAI-generated video. Joan is an AI character.\n#over50women #afternoonslump #walkingforhealth #healthyhabits\nGeneral education, not medical advice.",
+ "is_ai_generated": true,
+ "ai_host": true,
+ "ad": false,
+ "affiliate": false,
+ "keyword": "WINDDOWN",
+ "date": "2026-12-14",
+ "slot": "17:20",
+ "platforms": {
+  "instagram": "pending"
+ },
+ "credits": 11.5,
+ "lane": "D",
+ "history": [
+  "2026-12-14 D-078 one-time run: Joan middle post, gpt_image_2_6 x2 + grok_video_v15_lite 5+5 s 720p (packet MSL_J02 PASS), beats_render 1080x1920 9.8 s; frame check 0.3/5.5/9 s clean; NOT QUEUED: qa_check blocks the 17:20 slot (3-6 PM dead zone) and --force needs David's OK"
+ ],
+ "first_comment": "Afternoon slump club, checking in 🙋‍♀️ Try the coffee-before-noon rule for 3 days and tell us how 3 PM feels. Comment WINDDOWN for the free checklist, and hit follow so our DM can reach you #afternoonslump #over50women #healthyhabits",
+ "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_J02_d14_up.mp4",
+ "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_J02_d14_up.mp4"
+}
