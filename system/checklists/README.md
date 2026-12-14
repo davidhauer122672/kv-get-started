@@ -50,3 +50,9 @@ image link + "#ad" Solae affiliate link + "Results vary"). Both keywords are now
 Found during the test: MSL's EverSell AI Agent auto-replied to GBL's DM (page-to-page). The agent is paused on that one
 chat in BOTH workspaces. Never test with one of our pages on another without pausing those chats after.
 Note: HAIRLINE and NAILPEN still send the link in the first DM (not ask-first yet).
+
+## Dec 14 2026 CEC UNWIND switched to ask-first (Meta Business Suite)
+"Comment to message - UNWIND checklist DM" now sends: checklist link + Night 1 step + "Reply YES and I'll send it" +
+AI/education line (no product link). New Custom keywords automation "UNWIND YES - magnesium offer" (keyword YES, ON)
+sends "#ad" + magnesium glycinate affiliate link + doctor line + AI/education line. Meta note: keyword replies fire only
+when the chat has been inactive 15+ minutes, so a very fast YES may need a manual reply.
