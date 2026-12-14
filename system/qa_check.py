@@ -13,7 +13,7 @@ BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversin
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
-KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
+KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'HAIRLINE', 'NAILPEN'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; HAIRLINE + NAILPEN (GBL) LIVE Dec 14 after DM test; GLOW itself is never offered
 
 def check(it):
     E, W = [], []
