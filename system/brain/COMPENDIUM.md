@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.37, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.38, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -6,8 +6,8 @@ working detail; **where any file, skill, prompt or habit disagrees with this Com
 
 ## Part 0.5. ACTIVE OPERATING MODE: Playbook v2 (D-078, Dec 14 2026)
 `PLAYBOOK_D078.md` is in force and wins over every Part below where they disagree: one channel (Mind & Sleep Lab
-Instagram), one character (Joan), 3 posts a day, Health and Wellness 50+, only NAD+ (ENERGY) and ArtNaturals Creatine
-Gummies (STRONG) are sold. The 9-channel program (D-017 and the rules built on it) is paused, not deleted.
+Instagram), one character (Joan), 6 posts a day (D-080: 3 creatine + 3 NAD+, equal work for both), Health and Wellness
+50+, only NAD+ (ENERGY) and ArtNaturals Creatine Gummies (STRONG) are sold. The 9-channel program (D-017 and the rules built on it) is paused, not deleted.
 
 ## Part 0. Precedence and change control
 1. Order of authority: (a) law and platform policy -> (b) this Compendium -> (c) approved decisions in
@@ -358,3 +358,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.35 | 2026-12-13 | D-077 TikTok follower program: caption_tiktok rules (search-first, no off-platform redirect, follow line) enforced in qa_check; profile/pins/engagement/tracker run; no paid Promote | David, Dec 13 7:54 PM |
 | 1.36 | 2026-12-14 | D-078 Playbook v2: one channel (MSL Instagram), one character (Joan), 3 posts/day, NAD+ and creatine only, all other content paused (files kept); qa_check D-078 gate | David, Dec 14 1:23 PM |
 | 1.37 | 2026-12-14 | D-079: real store names allowed; same-day verified comparison prices only (never the affiliate product); creatine formats section (SRC-013, 6 rows); weekly ViralHunter refresh back on for MSL health only; qa_check supplement lines now cover creatine | David, Dec 14 2:04 PM |
+| 1.38 | 2026-12-14 | D-080: MSL Instagram 6 posts a day (creatine 7:20/11:20/18:20, NAD+ 9:20/13:20/20:20), parity rule (same work for both products), qa_check cap 6 + 3-per-product; creatine formats linked to NAD+ twins | David, Dec 14 2:24 PM + 2:27 PM |

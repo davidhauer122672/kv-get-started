@@ -16,6 +16,7 @@ PRICE = re.compile(r'[$€£]\s?\d')
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'HAIRLINE', 'NAILPEN', 'STRONG'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; HAIRLINE + NAILPEN (GBL) LIVE Dec 14 after DM test; GLOW itself is never offered
 
 D078 = '2026-12-15'  # D-078: single channel (MSL Instagram), Joan only, NAD+ and creatine only
+D080 = '2026-12-15'  # D-080: 6 posts a day on MSL Instagram, 3 creatine + 3 NAD+ (David, Dec 14 2:24 PM)
 
 def check(it):
     E, W = [], []
@@ -81,6 +82,7 @@ D017 = '2026-12-10'   # D-017 (David, Dec 8): 3 posts per day per channel, each 
 
 def PAGE_CAP(p, d):
     """Before D-017: D-005/D-006/D-015 page caps. From D-017: 3 per channel per day (MSL 12, GBL 12, CEC 3)."""
+    if d >= D080 and p == 'MSL': return 6  # D-080: MSL Instagram 6 a day (3 creatine + 3 NAD+)
     if d >= D017: return 3 * len(CHANNELS.get(p, ()))
     early = d < '2026-12-28'
     return {'MSL': 11 if early else 10, 'GBL': 12 if early else 10, 'CEC': 1 if early else 4}.get(p, 3)
@@ -119,7 +121,17 @@ def daily_caps(items):
             if difflib.SequenceMatcher(None, a['caption'], b['caption']).ratio() >= 0.85:
                 E.append(f"D-021 {a.get('id')} and {b.get('id')}: near-identical captions within 7 days")
     for (p, c, d), n in chc.items():
-        if n > 3: E.append(f'D-017 {p} {c} {d}: {n} items > 3 per channel')
+        lim = 6 if (d >= D080 and p == 'MSL' and c == 'instagram') else 3
+        if n > lim: E.append(f'D-017/D-080 {p} {c} {d}: {n} items > {lim} per channel')
+    prod = {}
+    for i in items:
+        d = i.get('date') or ''
+        if d >= D080 and i.get('page') in ('MSL', 'sleep'):
+            pr = i.get('product')
+            if pr not in ('nad', 'creatine'): E.append(f"D-080 {i.get('id')}: product must be 'nad' or 'creatine'"); continue
+            prod[(d, pr)] = prod.get((d, pr), 0) + 1
+    for (d, pr), n in prod.items():
+        if n > 3: E.append(f'D-080 {d}: {n} {pr} posts > 3 a day')
     return E
 
 if __name__ == '__main__':

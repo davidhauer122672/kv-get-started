@@ -4826,7 +4826,11 @@
     "bottom_only": false,
     "usable": true,
     "interaction_score": 145935,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "interaction qualified",
+    "twin": "N502",
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "selfie skincare-routine creators: sophiaskintips 87x, elenaskintips 115x",
+    "stale": true
    },
    {
     "id": "C102",
@@ -4856,7 +4860,11 @@
     "bottom_only": false,
     "usable": true,
     "interaction_score": 273900,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "interaction qualified",
+    "twin": "N510",
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "recipe/smoothie posts: ken.remedie 11x 1.6M",
+    "stale": true
    },
    {
     "id": "C103",
@@ -4886,7 +4894,10 @@
     "bottom_only": false,
     "usable": true,
     "interaction_score": 174600,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "interaction qualified",
+    "twin": "N604",
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "80s-song nostalgia: ageless_with_ava 302x 1.07M"
    },
    {
     "id": "C104",
@@ -4916,7 +4927,11 @@
     "bottom_only": false,
     "usable": true,
     "interaction_score": 148800,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "interaction qualified",
+    "twin": "N605",
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "relatable 50s humor one shot: katie_wellness_tips 1316x",
+    "stale": true
    },
    {
     "id": "C105",
@@ -4944,9 +4959,13 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "interaction_score": 470500,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "interaction qualified",
+    "twin": "N103",
+    "vh_check": "2026-12-13 cold",
+    "vh_evidence": "no daughter-styles-mom outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)",
+    "stale": true
    },
    {
     "id": "C106",
@@ -4975,7 +4994,11 @@
     "bottom_only": false,
     "usable": true,
     "interaction_score": 186500,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "interaction qualified",
+    "twin": "N207",
+    "vh_check": "2026-12-13 confirmed",
+    "vh_evidence": "husband-at-door couple: ageless_with_ava 713x 2.17M, agelessella.nad 690x",
+    "stale": true
    }
   ]
  },
@@ -4988,7 +5011,7 @@
   "transplant": 7,
   "nad_dfy": 8,
   "longform": 3,
-  "creatine": 6
+  "creatine": 5
  },
  "vh_refresh": {
   "date": "2026-12-13",

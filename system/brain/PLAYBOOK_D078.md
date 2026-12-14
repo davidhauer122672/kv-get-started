@@ -45,15 +45,27 @@ and every other product are paused.
 - Wording review: no outside attorney (David, Dec 14). Every product post and DM passes the in-house claims check
   (ck-qac-health + qa_check.py) against this approved-wording list; anything new goes to David first.
 
-## 5. Three posts a day (Instagram only)
-| Slot (ET) | Funnel | What it is |
-|---|---|---|
-| 8:20 AM | Top | Relatable 50+ truth or a quick habit with Joan. No product. Ends with a follow promise on screen. |
-| 12:20 PM | Middle | Education: why energy or strength changes after 50, one simple fix. Soft keyword (WINDDOWN checklist or ENERGY/STRONG "want the guide?"). |
-| 7:20 PM | Bottom | Offer post, alternating NAD+ (ENERGY) and creatine (STRONG) days. One long form a week takes this slot. |
+## 5. Six posts a day, 3 creatine + 3 NAD+ (D-080, David Dec 14 2:24 PM; replaces the 3-a-day grid)
+One channel (MSL Instagram), one host (Joan). Each product gets its own top, middle and bottom post every day, 2 h apart.
+| Slot (ET) | Product | Funnel | What it is |
+|---|---|---|---|
+| 7:20 AM | Creatine | Top | Strength-after-50 truth or one move. No product. Follow promise on screen. |
+| 9:20 AM | NAD+ | Top | Energy-after-50 truth or one habit. No product. Follow promise on screen. |
+| 11:20 AM | Creatine | Middle | Why strength changes after 50 + one fix. Soft STRONG: "free 5-minute strength routine". |
+| 1:20 PM | NAD+ | Middle | Why energy changes after 50 + one fix. Soft ENERGY: "free 5-minute energy routine". |
+| 6:20 PM | Creatine | Bottom | Offer: free strength routine + the creatine gummies we feature (STRONG). |
+| 8:20 PM | NAD+ | Bottom | Offer: free energy routine + the NAD+ we feature (ENERGY). |
+WINDDOWN (free checklist) may replace either middle keyword. One long form a week takes a bottom slot, alternating products.
+Every queue item carries `product: nad` or `product: creatine`; qa_check blocks a 4th post of one product in a day.
+
+### Parity rule (David, Dec 14 2:27 PM): whatever is done for one product is done for the other
+Same number of posts, slots, formats, credits, hook variants, A/B tests, remakes, DM setup, lead magnet, research and
+reporting for creatine and NAD+. A format used for one product is used for the other within 2 days (twin formats are
+linked in formats_library.json by `twin`). Winners get 3 remakes for their own product AND 1 adapted remake for the other.
+Reports always show both products side by side. Known gap: creatine has no international link yet (NAD+ does).
 
 Series ("start here"): pin 3 posts that state Joan's promise: "Small daily habits to feel stronger and more rested
-after 50. Follow for one a day."
+after 50. Follow for one a day." Pin at least one creatine and one NAD+ post.
 
 ## 6. Quality standard and daily credit limits (David, Dec 14 2026: use the credits in full for maximum quality)
 Balances Dec 14: Higgsfield 1,960.25 (Ultra, 3,000 a month, resets Jan 1); Google Flow 640 (+50 unlocked each day by the
@@ -63,26 +75,26 @@ day's first generation, 1,000 monthly refill, resets Jan 9 7:01 AM). Credits lef
 |---|---|---|---|
 | Higgsfield | **105 a day** (Dec 14-31) | 60 | (1,960 - 60) / 18 days |
 | Google Flow | **70 a day** (Dec 14-Jan 8) | 100 | (640 - 100) / 26 days + the 50 daily unlock |
-| Total | **about 175 a day = about 58 per post** | | was about 4 per post on the 27-post plan |
+| Total | **about 175 a day = about 29 per post (6 posts, D-080)** | | same budget for each product: about 87 a day |
 
 Recalculate both limits every Monday and after each reset: (balance - reserve) / days to reset (+50 for Flow).
 On Jan 1 Higgsfield refills to 3,000 = **about 95 a day** (3,000 - 60) / 31.
 
-### Where the credits go (per post, in this order)
+### Where the credits go (per post, in this order; D-080: equal spend per product, ~29 per post)
 1. **Hook shot (first 2-3 s), premium:** best-quality Higgsfield video model the shot needs (models_explore; Kling,
    Seedance or Veo tier), Joan's locked start frame, about 20-30 credits. The hook decides reach, so it gets the most.
 2. **Body shots:** 2-3 Veo 3.1 shots in Google Flow (Lite 10 each; Fast where lip sync or hands matter), start frames
    made free with Nano Banana.
 3. **Retake budget:** one retake for any shot that fails the look check (face drift, hands, text, lip sync).
 4. **Finish:** Topaz/Higgsfield upscale to 1080p on every post (no longer only winners); clean voice on spoken lines.
-5. **Hook variants:** the bottom (offer) post gets a second hook version so the evening review can A/B it.
+5. **Hook variants:** BOTH bottom (offer) posts get a second hook version so the evening review can A/B each product.
 Stills, scripts, captions and edits stay free. Never spend on a post that failed the script check.
 
 ### Daily use check (so nothing is left on the table)
-- Flow morning run (8:07 AM, David's Mac) spends up to 70 Flow credits on the NEXT day's 3 posts: body shots + one
+- Flow morning run (8:07 AM, David's Mac) spends up to 70 Flow credits on the NEXT day's 6 posts (35 per product): body shots + one
   hook variant, saved to v/flow/<date>/ with a manifest; it must make at least one generation daily to unlock the +50.
 - Evening production (7:41 PM, cloud) spends up to 105 Higgsfield credits: premium hook shots, retakes, upscales, and
-  builds the 3 posts with the Flow shots.
+  builds the 6 posts with the Flow shots (about 52 per product).
 - If a day ends under 80% of either limit, the next run spends the difference on remakes of the best post or extra
   hook variants. Never above the limit, never below a reserve.
 
@@ -98,7 +110,7 @@ average interactions) get 3 remakes within 72 h.
 A slot type that misses all three for 2 weeks changes format.
 
 ## 8. Systems
-- Running: posting runner (MSL Instagram only), production (3 posts a day), evening review, CEO runs, lead desk,
+- Running: posting runner (MSL Instagram only, 6 slots), production (6 posts a day, 3 per product), evening review, CEO runs, lead desk,
   CRE desk, David's Facebook Story, DM auto-replies.
 - Paused (files kept): Flow morning videos, morning plan, improvement shift, Growth Council, Spy, ViralHunter weekly
   refresh, TikTok growth run, MSL_LF01 long form.
