@@ -5077,5 +5077,43 @@
   "first_comment_fb": "Blended front edge: the 5-second fix \ud83e\udeae Team 1 or Team 2?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R34_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R34_d14_up.mp4"
+ },
+ {
+  "id": "GBL_R35",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own winner GBL_A01 (199,454 IG views) / GBL_A02 (38,544)",
+   "library_id": "A01",
+   "outlier": "own WINNER remake (A01 family; formats_check Dec 14: A01 USE as own-riser remakes)",
+   "recipe": "G5: Brow Habit Choices part 4, new matchups (D-048 close modeling)"
+  },
+  "test_arm": "copy",
+  "remake_of": "GBL_A01",
+  "cover_offset_ms": 1000,
+  "caption": "Soft brow tips after 50:\nHoliday photos making your brows look harsh? \ud83c\udf84\nSoft-brow swaps: lukewarm water instead of a steamy blast, a soft brown pencil instead of jet black, a spoolie-blended front instead of a blocky edge, and sunscreen on winter walks.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for more brow duels\nAI-generated video.\n#browtips #over50beauty #brows #beautytok",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "10:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 remake of own WINNER GBL_A01 (part 4 footage, TikTok cut); D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "caption_tiktok": "Soft brow tips after 50:\nHoliday photos making your brows look harsh? \ud83c\udf84\nSoft-brow swaps: lukewarm water instead of a steamy blast, a soft brown pencil instead of jet black, a spoolie-blended front instead of a blocky edge, and sunscreen on winter walks.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for more brow duels\nAI-generated video.\n#browtips #over50beauty #brows #beautytok",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R35_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R35_d14_up.mp4"
  }
 ]
