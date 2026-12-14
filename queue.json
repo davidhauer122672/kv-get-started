@@ -5937,5 +5937,44 @@
   "history": [
    "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Evelyn's hallway walk, sit-to-stand) from a Nano Banana 3 start frame with Flow Character Evelyn CEC; first try; prompt PASS-stamped (D-072); 8 s + 2 s moving punch-in cut-in from the same take (no freeze) = 10 s (D-051 7-10 s); beats_render 1080x1920; Read caption cue; one channel (D-017)"
   ]
+ },
+ {
+  "format": "video",
+  "test_arm": "copy",
+  "remake_of": null,
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-15",
+  "credits": 0,
+  "lane": "B",
+  "id": "GBL_F01",
+  "page": "GBL",
+  "channel": "facebook",
+  "category": "beauty",
+  "funnel": "middle",
+  "format_id": "B22",
+  "format_source": {
+   "account": "bella_browsbeauty",
+   "library_id": "B22",
+   "outlier": "26.54M views, 161K likes, 24K comments (formats_check Dec 15: USE, fresh to Jan 20)",
+   "recipe": "format_recipes.md BEAUTY R1 (store-surprise brow stamp), consent beat first (6.6); Dec 15 GBL FB 21:20 middle",
+   "length_s": 21
+  },
+  "cover_offset_ms": 15000,
+  "slot": "21:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "flow_credits": 30,
+  "caption": "Brows vanish in every holiday photo? \ud83c\udf84\nKayla asked her mom first, then showed her the trick right there in the aisle: press, lift, done. A brow stamp gives fuller-looking brows in seconds, no steady hand needed, and it's a sweet little self-care gift idea for mom this Christmas.\nStamp or pencil? Comment 1 for stamp, 2 for pencil \ud83d\udc47\nFollow for brow ideas that fit real mornings\nAI-generated demo video. Dee and Kayla are AI characters. Results vary.\n#browstamp #over50beauty #holidaybrows #giftsformom",
+  "first_comment_fb": "Team 1 or team 2? \ud83d\udc40 And who else gets their brow tips from their daughter?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_F01_d15_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_F01_d15_up.mp4",
+  "history": [
+   "2026-12-14 Flow morning videos (lane B, D-033): 3 x Veo 3.1 Lite 8 s Frames shots (consent: Kayla offers the stamp and Dee nods; stamp press with an onlooker; hand-mirror reveal and hug) from Nano Banana 3 start frames (shots 2-3 referenced on the chosen shot-1 frame); shot 1 failed once with Flow 'audio generation failed' (refunded) and was retaken once with a shorter prompt; all prompts PASS-stamped (D-072); cut 5.5 + 8 + 7.5 = 21 s (D-051: B22 length_s 21); Christmas bed (4.8), centered pain hook + comment reason, AI demo label; beats_render 1080x1920; one channel (D-017)"
+  ]
  }
 ]
