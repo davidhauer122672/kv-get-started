@@ -46,6 +46,27 @@ days. Media kit attached; can we send a concept?
 David Hauer, Glow & Brow Lab
 Rules for all: no claims that a real person uses the product; no before/after promises; #ad / Paid partnership on.
 
+## Pitch drafts - Dec 14 2026 (ck-spy, brands with ads >= 60 days)
+D-066 Brain drafts; ALL HOLD until vetted per the Dec 13 rule (reviews, billing complaints, real partnerships contact).
+David sends; rates, deals and contracts stay with David.
+### Micro Ingredients (NAD+/NMN, MSL) - pharmacist creator ad running 304 d, creative in 3 ads
+Why: long-running creator-whitelisted NAD ad = they pay creators. Angle: MSL "energy at the cell level" explainer for
+adults 50+, approved NAD+ facts only, #ad / Paid partnership + doctor line. Page: Mind & Sleep Lab (IG/FB).
+Proof to use: MSL 30-day views from Windsor (fill at send). Status: HOLD (vet reviews + find partnerships contact).
+### WinksBeaute (hairline powder, GBL) - ad running 564 d
+Why: 1.5 years on one hairline offer = steady seller in our HAIRLINE lane. Angle: one disclosed "cover the part line in
+seconds" demo for women 50+, AI host labeled, no before/after promises. Page: Glow & Brow Lab. Proof: brow stamp demo
+199K views (Dec). Status: HOLD (vet).
+### Viqzes (brow stencil, GBL) - 12 s ad running 89 d
+Why: short time-stamp stencil ad still live after 3 months. Angle: 12 s "7:42 AM brows" stencil reel, disclosed.
+Page: Glow & Brow Lab. Status: HOLD (vet; unknown store, check reviews first).
+### Loose Leaf Tea Market (evening tea, CEC) - ad running 229 d, 3 ads
+Why: evening-ritual product with long paid run; fits Calm Evening Club's slow-evening promise. Angle: "10-minute evening
+ritual" reel with a cup of tea, no health claims, paid-partnership label. Page: Calm Evening Club (FB). Status: HOLD (vet).
+### Rho Nutrition (liposomal supplements, MSL) - 4+ creator ads, oldest 75 d
+Why: brand runs several creators at once = active creator budget. Angle: MSL evening-routine explainer, general facts only,
+#ad + doctor line. Status: HOLD (vet; supplement claims in their ads are NOT reused).
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

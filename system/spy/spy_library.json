@@ -80,6 +80,94 @@
    "line": "SPY-20261213-10 | Cooney Homes FL | Aug 1 (134 days), 60 s | hook type: relatable tension (\"outgrown the house, love the neighborhood\") | -> Property Playbook: renovate-vs-move story; \"let's work together\" line fits here.",
    "status": "fresh",
    "stale": false
+  },
+  {
+   "id": "SPY-20261214-1",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-1 | MSL health | Meta Ad Library \"NAD+\": Micro Ingredients x pharmacist creator (whitelisted ad) | 304 d, x3 | hook TYPE: expert one-liner reframe \"want more energy? it starts at the cell level\" | structure: creator to camera, 1 claim line, 3 explainer beats, product | CTA: Shop now | our version: Joan or Ray, \"Tired by 3 PM? Here's what every cell uses to make energy\" -> approved NAD+ ENERGY fact only (no NMN, no \"aging cliffs\", no absorption claims), doctor line, keyword ENERGY/WINDDOWN | MSL IG/FB | PROMISING (ad proof; no interaction data)",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-2",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-2 | GBL beauty | Meta \"hairline powder\": Simply Beautiful Hair (salon) | 58 d, ONE creative in 11 ads, 2:15 | hook TYPE: age-callout reaction (\"can't believe what my 68-year-old client said\") | structure: stylist reaction story -> reveal -> look in mirror | CTA: Send message | our version: long form (D-024) \"Dee (62) sees her hairline in the mirror\" reaction, AI labels, framed as feeling good, no product credit for results; keyword HAIRLINE | GBL IG long form | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-3",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-3 | CEC calm | Meta \"evening routine\": Pulse of Potential | 488 d, 3 ads, 37 s | hook TYPE: pain question + \"meet your new night-time ___\" | structure: question card -> cozy evening scene -> calm payoff | CTA: shop | our version: \"Can't switch off at night? Meet your new 10-minute evening ritual\" (Evelyn, no product, ritual steps), keyword UNWIND | CEC FB | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-4",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-4 | STORY build | Meta \"general contractor florida\": Improvement Value Group 334 d (\"Planning a home addition in South Florida? Before you...\") + Coastal Impact Windows 83 d, 2 ads (\"Palm Beach County & Treasure Coast homeowners:\") | hook TYPE: local call-out + \"before you start\" | structure: named place/audience -> one mistake -> one fix -> soft CTA | our version: \"Treasure Coast homeowners: before you add on, check this one thing\" + one real tip | David's FB Story (Build Smart) | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-5",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-5 | GBL beauty | Meta \"hairline powder\": Prime Prometics | 173 d, x3 | hook TYPE: objection-first (\"yes it costs more, and yes...\") | structure: objection card -> demo -> reassurance | our version: \"Yes, it's just a stamp. And yes, it's really that fast.\" -> Solae approved fact (stamp, press, done), keyword BROWS | GBL IG/FB | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-6",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-6 | CEC calm (MSL alt) | Meta \"sleep supplement\": Coco Larkin Cooks (creator recipe partnership) | 95 d, x6, 51 s | hook TYPE: conditional call-out (\"if you have trouble sleeping or feel stressed...\") + recipe | structure: call-out -> 3-ingredient evening recipe -> sip/settle | our version: \"If your evenings feel wired, try this calm-evening drink\" (recipe/TOF, no product, magnesium-food fact only: many adults don't get enough from food) | CEC FB, MSL FB | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-7",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-7 | GBL beauty | Meta \"brow stencil\": Viqzes 89 d, 12 s (time-stamp hook \"Brows at 7:42 AM:\") + Nuvriva 58 d, 2 ads (\"what if perfect brows didn't need a steady hand?\") + The Loc God 50 d (\"Comment [WORD] if your [pain]\") | hook TYPE: time-stamp / what-if question / comment-keyword pain | structure: clock time card -> rushed morning -> 3 s stamp -> done, 12 s | our version: \"7:42 AM, late again. Brows in one press?\" then \"Comment BROWS if your brows fade by noon\" (Solae fact: no steady hand needed) | GBL IG/TikTok (TikTok: no keyword CTA) | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-8",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-8 | STORY build + studio | Meta \"general contractor florida\": The Dantzler Group 80 d (\"Anyone can build it. We build it right.\") + Construction Estimating 59 d, 2 ads (\"AI isn't here to replace contractors, but...\") | hook TYPE: contrast credibility / AI myth-bust | our version: Build Smart \"Anyone can pour a slab. Here's what makes it right.\" ; Building Coastalkey \"AI won't replace builders. Builders who use it will...\" | David's FB Story | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-9",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-9 | MSL health | Meta \"sleep supplement\": Avantera | 75 d, x7, 3:07 | hook TYPE: persona-list question (\"how do CEOs, teachers, moms of 4 all ___?\") | structure: question -> 3 personas -> shared habit -> offer | our version: MSL long form \"How do people over 60 who sleep well spend their last hour?\" (general, hedged facts, D-055) | MSL IG/FB long form | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-10",
+   "captured": "2026-12-14",
+   "source": "meta_ad_library",
+   "line": "SPY-20261214-10 | STORY property | Meta \"commercial real estate florida\": Lavish Living in Naples 34 d, 4:16 (\"Wait... did I help build this city and not realise?\") + Team Ocean Area Living 46 d (\"something worth considering before you buy...\") | hook TYPE: self-reveal pattern interrupt / before-you-buy | our version: \"Wait. I've built half of these buildings and never told you what's inside the walls.\" ; \"Buying a Florida condo? Check this before you sign.\" (general, no legal advice, no team deals as David's) | David's FB Story (Property Playbook) | PROMISING",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261214-X1",
+   "captured": "2026-12-14",
+   "source": "youtube_shorts",
+   "line": "Browvana brow stamp Shorts: one creative re-uploaded 4+ times, 830K-2.6M views, 7.4K likes / 10 comments -> paid boost, fails D-076; paid proof only, no brief.",
+   "status": "rejected_d076",
+   "stale": false
   }
  ]
 }

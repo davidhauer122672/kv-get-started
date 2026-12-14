@@ -167,12 +167,17 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Dec 13: open Build Smart lessons with POV ("POV: you hired me to run your build") or "Thinking about X? Watch this
-  first"; Property Playbook with a local alert (flood zone / hurricane prep) or relatable tension ("outgrown the house,
-  love the neighborhood"). These hook types run 4-20 months in Florida contractor ads (Meta Ad Library, Dec 13).
-- Dec 14 (Mon, Build Smart; CEO T-11): open frame 1 with "POV: you hired me to run your build." then ONE real tip from a real
-  project type (e.g. a Wawa ground-up or a beach-condo gut reno: "the permit set and the inspection order are agreed before
-  demo day"). Frame 2 the why in one line; frame 3 David's real credentials card (Construction PM since 2019, OSHA 30, CAM);
-  frame 4 soft line, max one: "Building something on the Treasure Coast? Let's see how we can work together." General
-  education, no prices, follow local code and a licensed contractor where required. Hook type ran 600+ days in FL contractor
-  ads (SPY-20261213-7, structure only).
+- Dec 14 TONIGHT (Mon, Build Smart; keeps CEO T-11's frame plan): frame 1 local call-out + "before you start":
+  "Treasure Coast homeowners: before you add on or gut a condo, lock this in first." then ONE real tip from a real project
+  type (e.g. "the permit set and the inspection order are agreed before demo day"). Frame 2 the why in one line; frame 3
+  David's real credentials card (Construction PM since 2019, OSHA 30, CAM); frame 4 soft line, max one: "Building something
+  on the Treasure Coast? Let's see how we can work together." General education, no prices, follow local code and a
+  licensed contractor where required. Proof: "Planning <project> in South Florida? Before you..." ad 334 d; "Palm Beach
+  County & Treasure Coast homeowners:" ad 83 d, 2 ads (SPY-20261214-4, structure only). Yesterday's POV opener
+  (SPY-20261213-7, 600+ d) stays a valid alternate.
+- Next Build Smart / Building Coastalkey: contrast credibility "Anyone can pour a slab. Here's what makes it right." (80 d
+  ad) and AI myth-bust "AI won't replace builders. Builders who use it will..." for the studio story (59 d, 2 ads)
+  (SPY-20261214-8).
+- Next Property Playbook: self-reveal pattern interrupt "Wait. I've built inside half these buildings and never told you
+  what's behind the walls." or before-you-buy "Buying a Florida condo? Check this before you sign." (34-46 d ads,
+  SPY-20261214-10). Team listings stay the team's; no legal advice.

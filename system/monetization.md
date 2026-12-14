@@ -24,3 +24,12 @@ Tracked weekly by the nightly run (Mondays) and shown on the dashboard "Monetiza
 | 2026-12-13 | TikTok | TikTok Studio in David's Chrome | signed out -> CREDENTIAL escalation (David signs in; also blocks the TikTok growth run and 2 compliance fixes) |
 | 2026-12-13 | Threads, LinkedIn | Windsor connections | not connected -> CREDENTIAL escalation (David's one-time OAuth) |
 | 2026-12-13 | Madluvv affiliate (partner.madluvv.com/register) | found during T-09 | available; sign-up creates an account -> David's call (GBL brow niche fit) |
+
+## Spy offer intel (ck-spy D-065; proven = active Meta ads >= 30 d; offers/angles only, never prices in our posts)
+| date | niche | advertiser (days, re-use) | offer / price angle | what it tells us |
+|---|---|---|---|---|
+| 2026-12-14 | GBL brows | BrowPro (87 d), Brow Charm (41 d), Nuvriva (58 d, "up to 70% off"), Lecdoa (42 d, 4 ads) | standing "50% OFF semi-annual" / BF sale on stencil kits, Shop now | stencil kits sell on permanent-sale framing; our Solae link should ride real sale windows only (Valentine's push Jan 15) |
+| 2026-12-14 | GBL hairline | Simply Beautiful Hair (58 d, 1 creative in 11 ads), WinksBeaute (564 d), Healira (69 d), Boldify creator ad (132 d, x2) | cover-greys/thinning powder, creator-whitelisted ads; salon "message us" lead offer | hairline powder is a long-running seller -> HAIRLINE keyword deserves volume once its DM test passes |
+| 2026-12-14 | MSL NAD+ | Micro Ingredients x pharmacist (304 d, x3); Rho Nutrition with 4+ creators (42-75 d) | expert/creator whitelisted ads, "fix energy at the cell level" angle | NAD+ brands pay creators for long runs -> MSL creator-style pitch once 10k gate is met |
+| 2026-12-14 | MSL/CEC sleep | Coco Larkin Cooks creator ad (95 d, x6); Avantera (75 d, x7); Pulse of Potential (488 d); Loose Leaf Tea Market (229 d) | recipe-led sleep supplement ads; evening-ritual products; tea | the $9 MSL wind-down guide (D-049) and UNWIND checklist can lead with recipe/ritual angles |
+| 2026-12-14 | Story build | Improvement Value Group (334 d), Coastal Impact Windows (83 d), Dantzler (80 d), Able Sterling Roofing (45 d, x3) | free estimate / consult, local call-out | contractor leads sell on "before you start" advice -> David's Story "let's work together" line |
