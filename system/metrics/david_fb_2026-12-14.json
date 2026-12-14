@@ -1,0 +1,35 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "Facebook Professional (Creator) dashboard, read-only, Chrome",
+  "read_at": "2026-12-14 ~16:30 ET",
+  "item": "G-20261213-DAVID-FB-5",
+  "note": "Counts only; no names or handles of other people. Insights window lags: 28-day figures cover Nov 16 - Dec 13.",
+  "followers_total": 771,
+  "window_28d": {
+    "range": "2026-11-16..2026-12-13",
+    "views": 323,
+    "engagement": 13,
+    "follows": 5,
+    "unfollows": 3,
+    "net_follows": 2,
+    "profile_visits": 76,
+    "three_second_views": 1,
+    "one_minute_views": 0,
+    "watch_time_s": 14,
+    "views_from_followers_pct": 94.1,
+    "views_from_non_followers_pct": 5.9
+  },
+  "story_day2_2026-12-14": {
+    "posted_et": "11:51-11:52",
+    "frame_views": [8, 4, 4, 4],
+    "frame_views_total": 20,
+    "engagement": 0,
+    "net_follows": 0
+  },
+  "day1_2026-12-13": {
+    "story_frame_views_listed": [53, 51, 48],
+    "story_frame_views_note": "dashboard lists 3 of the 4 Day 1 frames; PROGRAM.md log says Day 1 expired with 48 views",
+    "post_1109_views": 195
+  },
+  "daily_followers_delta_vs_2026-12-13": 1
+}

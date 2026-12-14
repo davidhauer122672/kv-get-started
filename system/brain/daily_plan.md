@@ -1831,3 +1831,15 @@ Joan locked look from ref job 57f4f4f8 (Dec 13 Joan still); 6 new stills consist
 | MSL_J02 | 17:20 | middle | 3 PM and your ENERGY is gone? | WINDDOWN | 12 | rendered + hosted; HELD: same dead-zone block; packet prepackets/MSL_J02.json |
 | MSL_J03 | 19:20 | bottom | Out of ENERGY by 6 PM? | ENERGY (#ad) | 12 | queued (item qa PASS, D-078 rules PASS); brain approval NOT set: `qa_check --queue` fails on D-017 caps (held MSL_X19 counted) + 3 paused Dec 15 items |
 Higgsfield: 1,960.25 -> 1,924.25 (36 used of the 90 budget). Flow: 0.
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-14 16:17 ET)
+Standing until each item's end date; inside the v1.35 program (27/day, 9 channels) and every Part 3/6/11 gate. Source: system/growth/approved.md.
+- GBL IG: 1 slot/day "Brow Habit Choices" part on the A01 riser to Dec 21 (GBL-IG-1); bottom = tweezers vs spoolie vs stamp A01 remake, BROWS checklist, #ad first (GBL-IG-4); next-part end frame + follow line on every part (GBL-IG-3); frame-1 comment question the winner invites (GBL-IG-5).
+- MSL IG: duels in both non-bottom slots + 3 wings-vs-oatmeal remakes in 72 h (MSL-IG-1); bottom on the duel format with WINDDOWN, #ad first (MSL-IG-2); "foods to keep stocked" middle test Dec 15, 17, 20, hedged facts only (D-055), each on a usable format_id or own riser (MSL-IG-5).
+- MSL TikTok: 9-10 s bedtime brain duel remakes in all 3 slots to Dec 20, each with a usable format_id or own riser (MSL-TT-1); winner length or 7-10 s, no 23 s cuts (MSL-TT-2); frame 1 = pain question + "1 or 2" vote, centered (MSL-TT-5).
+- GBL TikTok: winner length or 7-10 s, re-check length_s (GBL-TT-1); G5 trio of GBL_R26 "Plucking every stray" in 72 h, one layer each (GBL-TT-2).
+- GBL YouTube: G5 trio of the "5 easy swaps" riser in 72 h (GBL-YT-2); winner length or 7-10 s, no 24 s cut (GBL-YT-3); search-phrase-first titles, no emoji (GBL-YT-4).
+- MSL YouTube: A-vs-B duel PAUSED on YouTube only (MSL-YT-2 condition met: Dec 12-13 duels 0-2 views); slots go to movement/list Shorts; every Short ends on a 1-2 s subscribe end frame inside the winner length (MSL-YT-4).
+- MSL Facebook: strongest video in the evening slot, weakest format at 07:20 (MSL-FB-1); no 5-slide carousels, video re-cuts instead (MSL-FB-2, D-063).
+- GBL Facebook: no photo carousels, 0-credit reel re-cuts (GBL-FB-1); selling posts use D-022 "Link's in the caption" with the disclosed link, never a comment keyword (GBL-FB-4). "5 easy swaps" FB trio HELD (not RISING, GBL-FB-2).
+- CEC Facebook: 3 G5 remakes of "Hips stiff after sitting" in 72 h (CEC-FB-2); even-date bottom #ad in the winning mobility format at 18:22, D-022 caption link (CEC-FB-4).

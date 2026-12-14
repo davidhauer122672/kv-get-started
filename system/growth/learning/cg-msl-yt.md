@@ -6,3 +6,4 @@
 
 ## Daily log
 - 2026-12-13 · first sprint. Proposed YT-1..5 (Ray series lead, pause duels on YT, description/playlists fix, subscribe end frame, YT long form ask). Approved: none yet. Last week's measured result: no approved items. Baseline: 3,307 views/7d, +1 sub, 0 comments; winners Ray movement + swap list, losers A-vs-B duels (1-5 views).
+- 2026-12-14 · Proposed YT-1..5 (Ray movement lane re-proposed on S3-Df2ych, G5 trio of "5 Bedtime Swaps", search-first titles, finish the 2 playlists, YPP tracker). Approved from Dec 13: YT-2 (duel pause), YT-3 (description/link only; playlists not done), YT-4 (subscribe end frame brief); YT-1/YT-5 waiting on David. Measured: views 3,786/7 d (Dec 6-12), 2 subs, 0 comments; no post-implementation data yet (items live from Dec 14). Winners: Ray movement, numbered swap list. Losers: A-vs-B duels (1-6 views, paused on YT), NAD+ explainer (4). Note: Windsor MSL YT account id is 166690, not the channel id.

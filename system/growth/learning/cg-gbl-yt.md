@@ -6,3 +6,4 @@
 
 ## Daily log
 - 2026-12-13: first sprint. Proposed G-20261213-GBL-YT-1..5 (#ad Short off YouTube; G5 "easy swaps" remakes of p2yqZqCE5Gs 961 views; 7-10 s length (24 s Shorts: 8 views across 8 non-winners vs 9-10 s avg 16 views, >100% viewed); search titles; playlists/description/subscribe end frame). Approved: none yet. Last week's approved items: none (no prior approvals). Baseline: 1,140 views/7d, 0 subs.
+- 2026-12-14: views 120/7d (Dec 8-12) vs 1,020 prior (-88%, launch spike gone); 0 subs; YT_SEARCH 25% of views. Proposed G-20261214-GBL-YT-1..4 (retitle 7 zero-view emoji-title Shorts to search phrases; G5 trio of 6ngjmzCdKJY 60 views/196% if RISING; no 'part N' series titles on YT; auto playlist add + weekly YPP line). Approved yesterday: YT-1..5 all (CEO, T-03); YT-1 and YT-5 done in account, YT-2..4 briefed for 19:41, unmeasured. Early signal: plain/search titles outperform emoji questions (jkpzd30K4YI 8/11 views from search).
