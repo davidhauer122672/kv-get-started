@@ -29,7 +29,7 @@ footage, audio, captions or on-screen text. We copy the SHAPE (hook type, struct
    Record: advertiser, start date, days running, length, hook line (paraphrase), offer type, CTA, landing domain.
 3. **Trending audio and hashtags** (TikTok Creative Center trends; Reels trending audio): note names only, and only
    commercially-licensed sounds for page posts.
-4. **Our own outliers** (Windsor metrics): any post >= 3x the page's median views is a riser -> G5 remakes (D-061).
+4. **Our own outliers** (Windsor metrics, D-076): a riser is judged on interaction - keyword comments/DMs, link clicks or follows per 1,000 views at 2x+ the page median (analytics_playbook.md); a views-only spike is REACH ONLY and is not remade -> G5 remakes (D-061).
 
 ## 3. Turn findings into work (the remix brief)
 For each winner write one brief line: `SPY-<date>-<n> | bucket | source + link | metric (likes / comments / interaction score per 1k; views secondary; or days running) |

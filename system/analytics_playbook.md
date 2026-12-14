@@ -63,7 +63,7 @@ A post FAILS if any of these is true at 24 hours:
 - Once a page has 10+ posts: views under 25% of that page's median 24-hour views.
 - Instagram skip rate over 25%, or average watch under 50% of the video (under 100% for videos under 10 s).
 - Like rate under 0.8% (bottom-half competitor level) with 500+ views.
-A post is RISING if 24-hour views are 4x+ the page median or the like rate is 1.8%+ with 1,000+ views.
+A post is RISING (D-076, interaction first) if at 24 h, with 300+ views, its comments per 1,000 views (keyword comments count double) are 2x+ the page median, OR its shares + saves + follows per 1,000 views are 2x+ the page median. A views-only spike (4x+ median views with comment rate below the page median) is logged as REACH ONLY: learn from it, never remake it for selling slots.
 Actions:
 - FAIL: do not delete (deleting can hurt the account). Diagnose in this order: hook/first second -> cover/packaging -> topic fit for the avatar -> CTA. Schedule one remake within 7 days with a new hook and cover, same core idea. If the same topic fails twice, retire it for 30 days.
 - RISING: reply to every comment, pin the question comment, and plan 2 follow-ups that keep the reason it worked.
@@ -72,7 +72,7 @@ Actions:
 ## 4. The 3-day review (only posts 72+ hours old)
 Score each post on: views vs page median (outlier multiple), like rate, comment rate, shares, saves, follows gained, keyword DM triggers (EverSell), link clicks and sales (ViralHunter / Solae dashboards; sales lag up to 72 h).
 Classes:
-- WINNER: 3x+ page median views, or like rate 1.77%+ and comment rate 0.04%+.
+- WINNER (D-076): at 72 h, keyword comments/DMs per 1,000 views, OR affiliate link clicks per 1,000 views, OR follows per 1,000 views at 2x+ the page median, with a comment rate at or above the page median. Views alone never make a winner.
 - SOLID: 1-3x median and like rate 1.2%+.
 - WEAK: below median, like rate 0.8-1.2%.
 - FAIL: as in section 3, still true at 72 h.
