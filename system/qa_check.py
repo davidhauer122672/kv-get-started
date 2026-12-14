@@ -24,7 +24,12 @@ def check(it):
     page, cat = it.get('page'), it.get('category')
     for k in ('id', 'page', 'category', 'date', 'slot', 'caption', 'platforms'):
         if not it.get(k): E.append(f'missing {k}')
-    if page not in ('MSL', 'GBL', 'CEC', 'sleep', 'glow'): E.append(f'unknown page {page}')
+    if page not in ('MSL', 'GBL', 'CEC', 'sleep', 'glow', 'NT'): E.append(f'unknown page {page}')
+    if page == 'NT':  # D-088 Nubbin & Tock kids channel (YouTube only, Made for Kids, no selling)
+        if channels(it) != ['youtube'] and not it.get('d090_recut'): E.append('NT: kids episodes post on YouTube only (re-cuts need a D-090 changeover)')
+        if channels(it) == ['youtube'] and it.get('made_for_kids') is not True: E.append('NT: made_for_kids must be true')
+        if it.get('ad') or it.get('affiliate') or it.get('keyword') or re.search(r'https?://|#ad|\bbuy\b', cap, re.I): E.append('NT: no product, link, keyword or #ad in kids posts')
+        if cat != 'kids': E.append('NT must be category kids')
     if cat and page in ('MSL', 'CEC') and cat != 'health': E.append('MSL/CEC must be category health')
     if cat and page == 'GBL' and cat != 'beauty': E.append('GBL must be category beauty')
     if 'AI-generated' not in cap and 'AI-generated' not in cap.replace('AI-generated', 'AI-generated'): E.append('caption lacks "AI-generated" label')
@@ -35,7 +40,7 @@ def check(it):
         if (it.get('emotion') or '').lower() not in EMOTIONS: E.append(f'D-086: emotion must be one of {sorted(EMOTIONS)}')
         ask = (it.get('interaction_ask') or '').lower()
         if ask.split(':')[0].strip() not in ('comment', 'follow', 'save', 'share'): E.append('D-086: interaction_ask must start with comment/follow/save/share + the reason')
-        elif not re.search(r'comment|follow|save|share|\?', cap, re.I): E.append('D-086: caption does not carry the interaction ask')
+        elif not re.search(r'comment|follow|subscribe|save|share|\?', cap, re.I): E.append('D-086: caption does not carry the interaction ask')
         if not it.get('perfection_check'): E.append('D-086: missing perfection_check (3 stills checked: hook frame 1, safe zone, captions, AI label, cover)')
     claim_txt = FDA_LINE.sub('', txt)
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
@@ -70,6 +75,7 @@ def check(it):
     elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate'): W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
+    elif page == 'NT': pass  # D-088: our own original series, judged by its own scoreboard
     elif fid not in USABLE and not it.get('legacy_format'): E.append(f'format_id {fid} is not a usable top-tier format')
     elif it.get('legacy_format'): W.append(f'legacy format {fid} (queued before TOP FORMATS ONLY)')
     elif USABLE[fid].get('bottom_only') and it.get('funnel') != 'bottom': E.append(f'format_id {fid} is a comment-magnet format: bottom-funnel slots only (D-012)')
@@ -78,7 +84,7 @@ def check(it):
     return E, W
 
 CHANNELS = {'MSL': ('instagram', 'facebook', 'tiktok', 'youtube'), 'GBL': ('instagram', 'facebook', 'tiktok', 'youtube'),
-            'CEC': ('facebook',)}
+            'CEC': ('facebook',), 'NT': ('youtube',)}
 D017 = '2026-12-10'   # D-017 (David, Dec 8): 3 posts per day per channel, each post on ONE channel only (9 channels = 27/day)
 
 def PAGE_CAP(p, d):

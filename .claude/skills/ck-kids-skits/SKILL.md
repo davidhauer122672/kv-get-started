@@ -1,0 +1,48 @@
+---
+name: ck-kids-skits
+description: Coastalkey "Nubbin & Tock" kids animated skits for the YouTube channel (ex-Glow & Brow Lab YouTube, D-088). Use when planning, prompting, rendering, uploading or reviewing any Nubbin & Tock Short or compilation.
+---
+
+# Nubbin & Tock kids skits (D-088, from the AIwithalexofficial reel, Dec 14 2026)
+
+## Source method (the reel, 47 s)
+Find a kids animation channel with millions of views, screenshot it as inspiration, connect Higgsfield to Claude
+(higgsfield.ai/mcp), and ask for 3 original animated skits for YouTube Shorts: original characters and stories, no real
+brands, logos or famous characters; cute 3D animated movie style, vertical 9:16, 30-45 s; hook in the first 2 seconds,
+a twist and a funny payoff; pitch the 3 stories first, show the characters, make cheap drafts, give a credit estimate
+before generating. Then post daily. Our version keeps the method and fixes the risks below.
+
+## The series
+- **Nubbin:** small round fluffy baby yeti, soft peach fur, big shiny dark eyes, tiny blue snowflake mittens, rosy cheeks.
+- **Tock:** tiny wind-up robot shaped like a round brass alarm clock, two bells on top, friendly cartoon clock face,
+  springy legs, wind-up key on his back. Says "ding-ding!" when surprised.
+- **World:** a cozy snowy village (kitchen, sled hill, bedroom, market, pond). Seasonal arcs follow the real calendar.
+- **Reference:** v/cast/nubbin_tock_ref.png (Higgsfield job 7a2b6e1a-fa8a-4163-9ec7-5f9d2d240778). Every episode starts
+  from this reference (start_image) or a still made from it, so the characters never drift.
+- **Catchphrase ending:** a short cute line from Nubbin, then both laugh. Never scary, never mean, no danger copied by kids
+  (no fire, knives, climbing heights, choking-size food, real medicine).
+
+## Episode recipe (15 s Short; 1 a day)
+1. 0-2 s hook: a visible "uh-oh" moment (sneeze, slip, pop, splash) + on-screen title card ("Uh oh..." + episode name).
+2. 2-8 s: the chain reaction, physical comedy, character reactions.
+3. 8-12 s: the twist (the mess becomes something good).
+4. 12-15 s: payoff + catchphrase + both laugh.
+- Model: Grok Video 1.5 Lite, 15 s, 720p, start_image = the reference (15 credits). MAGI-2 25 s 1080p (62.5 credits) only for
+  the weekly special or a remake of a riser.
+- Edit: scale 1080x1920, title card in the top third for the first 2.4 s, small "AI-animated" label all video,
+  loudnorm to -14 LUFS. Check 6 stills (characters on-model, no text glitches, no scary frame) before upload.
+
+## Upload rules (COPPA + YouTube)
+- Every video: **Made for Kids = Yes**, AI disclosure "Yes, AI was used", category Film & Animation, no paid promotion.
+- No product links, no "buy", no "comment below" (comments are off on kids videos). Calls to action are only
+  "Subscribe so you never miss an adventure" and "Watch the next one".
+- Title: "<Episode name>! <emoji> Nubbin & Tock #shorts #cartoon". Description (the queue caption): one-line story, the series line, and "AI-generated cartoon: original characters made with AI tools and directed by our studio." Queue fields: page NT, category kids, made_for_kids true, hook_id NT-uhoh, emotion humor/surprise, interaction_ask "follow: subscribe for a new cartoon every day", perfection_check.
+- Route: YouTube Studio upload in David's Chrome (file under 3.8 MB at about 1.65 Mbps) or Windsor youtube upload_video with
+  made_for_kids true (1 upload a day on the free Windsor plan).
+
+## Growth and monetization (YPP from Feb 1 2027: 8,000 watch hours in 365 days or 20M Shorts views in 90 days)
+- Originality is the monetization gate: YouTube removes templated, mass-produced AI channels. Each episode needs a new
+  story, the recurring characters, and a written episode brief (human creative direction) saved in system/kids/episodes/.
+- Weekly long-form compilation (10-20 min) of the week's episodes plus 1 new longer story, for watch hours (kids watch
+  on TV). Playlists per season.
+- Owned product (D-089 plan): Nubbin & Tock coloring books sold to parents, never advertised inside kids videos.

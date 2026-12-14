@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.40, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.41, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -28,7 +28,8 @@ working detail; **where any file, skill, prompt or habit disagrees with this Com
 | Mind & Sleep Lab (MSL) | health | better evenings and energy after 50, research-first | Instagram, Facebook, TikTok, YouTube |
 | Glow & Brow Lab (GBL) | beauty | easy beauty that works with your age | Instagram, Facebook, TikTok, YouTube |
 | Calm Evening Club (CEC) | health | slow, calm evenings, Facebook community | Facebook |
-9 channels in total. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
+| Nubbin & Tock (kids) | family cartoon | a cozy new cartoon every day (D-088) | YouTube (ex-Glow & Brow Lab YouTube); more channels only by D-090 with David's yes |
+9 channels in total; since D-088 the ex-GBL YouTube channel runs Nubbin & Tock kids skits (1 a day, skill `ck-kids-skits`, `../kids/PLAN.md`), so the adult grid is 24 posts + 1 skit. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
 Identity that never changes per page: promise, cast (Part 5), keywords (Part 8), labels. Brand colours only on our
 own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227, CEC amber #D9822B / sage #8FA98A.
 
@@ -318,7 +319,7 @@ GLOW angle (GBL) · D-003 fixed labeled cast · D-004 own/stock motion only · D
 plan + evening review · D-010 3,000 credits/month · D-011 60-day window for >= 1M views · D-012 comment magnets in
 bottom slots only · D-013 cast roster · D-014 style copies the referenced post · D-015 runner/production for the
 daily volume · D-016 NAD+ GLOW facts + keyword DM (keyword RADIANT) · D-017 3 different posts per channel per day,
-one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-084 Linda shared host on any channel · D-085 1 random Linda creatine post a day on health channels · D-086 perfection + proven hook + emotion + interaction on every post · D-087 Joan vs Linda test JL1 · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
+one channel per post, 27/day · D-083 red team integration on the unchanged grid (Dec 14 2026) · D-084 Linda shared host on any channel · D-085 1 random Linda creatine post a day on health channels · D-086 perfection + proven hook + emotion + interaction on every post · D-087 Joan vs Linda test JL1 · D-088 Nubbin & Tock kids channel · D-089 coloring books · D-090 daily changeover proposals · D-018 this Compendium is the single content criteria · D-019 the Compendium is a living document kept in sync with the Brain · D-020 comment-reason hooks · D-021 no
 same-week caption collisions · D-022 Facebook "Link's in the caption" CTA · D-023 centered safe-zone text · D-024
 long-form test · D-025 Hairline Powder + Nail Pen (keywords HAIRLINE, NAILPEN) · D-026 ViralHunter cross-reference · D-027 SRC-003
 answers · D-028 SRC-004 answers · D-029 Bot Operating Framework · D-030 around-the-clock improvement shift (once a day, 3:13 AM ET, since Dec 12; D-035) (Dec 8 2026) · D-031 SRC-006 answers: Hormozi
@@ -393,3 +394,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.38 | 2026-12-14 | D-085 creatine back as 1 random Linda post a day on a health channel (MSL IG, MSL FB, CEC FB odd dates) inside the 27-post grid; keyword STRONG live on MSL IG; creatine wording rules; qa_check supplement lines cover creatine | David, Dec 14 4:28 PM |
 | 1.39 | 2026-12-14 | D-086 standing top priority: format perfection, proven hook, emotional pull and interaction ask on every post (qa_check fields hook_id, emotion, interaction_ask, perfection_check); daily Spy ranks viral references by interaction | David, Dec 14 4:35 PM |
 | 1.40 | 2026-12-14 | D-087 JL1 host test: Joan vs Linda, 2 matched pairs a day on MSL (selling pair IG/FB, audience pair TT/YT) Dec 15-21 inside the grid, decision rule fixed in advance, report Dec 22 | David, Dec 14 5:10 PM |
+| 1.41 | 2026-12-14 | D-088 GBL YouTube -> Nubbin & Tock kids skits (skill ck-kids-skits, 1 a day, Made for Kids); D-089 coloring-book product ladder; D-090 daily weakest-channel changeover proposal, David approves each | David, Dec 14 6:11-6:21 PM |

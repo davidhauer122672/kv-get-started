@@ -5353,14 +5353,14 @@
   "date": "2026-12-14",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "skip: channel converted to Nubbin & Tock kids skits (D-088)"
   },
   "credits": 0,
   "lane": "E",
   "history": [
    "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
   ],
-  "brain": "approved 2026-12-14",
+  "brain": "hold: D-088 GBL YouTube is now the kids channel",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R42_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R42_d14_up.mp4"
  },
