@@ -1,0 +1,37 @@
+{
+ "id": "MSL_F06",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 20,
+ "format": "N207 (asadanielheedman, couple dancing in the kitchen), MSL FB 07:20 top, Dec 15; no measured length -> 8 s (D-051)",
+ "pain_point": "evenings feeling flat and heavy after a long day",
+ "solution": "put one favourite song on and dance in the kitchen together for the length of that song",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A warm lamp-lit home kitchen at evening, a small Christmas garland over the window, a pot on the stove. Joan, a woman in her late fifties with a silver bob, reading glasses on a gold chain and an oatmeal cardigan over a navy top, and Ray, a man in his early sixties with a salt-and-pepper beard, tortoiseshell glasses and a plaid flannel shirt over a grey henley, stand face to face in the middle of the kitchen holding hands, just starting to dance, both smiling. Phone at chest height, medium-wide shot, both people in the middle third of the frame, empty space above and below. Soft natural home light. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Evenings feeling flat after a long day?",
+   "prompt": "Static camera at chest height. In the warm kitchen, Ray pulls Joan into a playful dance; they sway, she spins once under his arm, then they rock side to side cheek to cheek, both grinning. Easy natural motion, no speech, no text."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "One song. Kitchen dance. Every night.",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 3-8)"
+  }
+ ]
+}

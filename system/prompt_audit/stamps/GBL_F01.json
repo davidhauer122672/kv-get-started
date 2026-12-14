@@ -1,0 +1,22 @@
+{
+ "id": "GBL_F01",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T13:20Z",
+ "runtime_s": 21.0,
+ "pain_point": "brows that seem to disappear in holiday photos",
+ "solution": "a brow stamp: press, lift, done, for fuller-looking brows in seconds, no steady hand needed",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 8.0-16.0s of 21.0s",
+  "est 39 credits (3 new clips x 10 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "385bd8a1edc1792ae162295a6868293c034df2c0081b045140279fc44a158c57",
+  "456b9b1988f03cd1e408404e86f4a4bbc92a9a51e9c147397fc8e2fc8fd37391",
+  "54d99588bf496f335f788bb5fee43a085a02c72914c1f68eea4bd95ddf56c6bf",
+  "5942754e9d906e131aacd74f02a57ec5b811a98194fa9999b2a7eb6bd34e37de",
+  "00eead075bcdf7835894298a5a959a78df75ae4a59bc9981838013b5a8e00e78",
+  "1a53dfff69257da5913e43ce2b4e8bb0174a39c7eed9960a41dac7a23ff8511c"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "MSL_F06",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T13:13Z",
+ "runtime_s": 8.0,
+ "pain_point": "evenings feeling flat and heavy after a long day",
+ "solution": "put one favourite song on and dance in the kitchen together for the length of that song",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-8.0s of 8.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "e3674d4e098b5cbf32959d47ec25d5b5e663c78ecdf396ac42f27fbf6afb04b3",
+  "f1181aa61133f678611e57aea1bb17a7a911178f3c312979eb6fb4a810546448",
+  "a111d30e51b5e3432c7b1e9449193ff8183a757bd2b71eb8e5d65d33b707e917"
+ ]
+}

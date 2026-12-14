@@ -1,0 +1,45 @@
+{
+ "id": "CEC_F04",
+ "page": "CEC",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 20,
+ "format": "S3C-DezQMY (yourcoachsusie walk-then-add strength moves), CEC FB 14:20 middle, Dec 15; no measured length -> 10 s = 8 s shot + 2 s re-crop cut-in (D-051)",
+ "pain_point": "legs feeling stiff after sitting all evening",
+ "solution": "a slow lap of the hallway, then five slow sit-to-stands from a sturdy chair",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A warm lamp-lit hallway at dusk with a runner rug, a window showing light snow, and a sturdy wooden armless chair against the wall. Evelyn, a woman in her late sixties with white hair in a loose braid and a cream cable-knit sweater walks slowly along the hallway toward the camera, relaxed, a small content smile. Phone at chest height, full body in the middle third of the frame, empty space above and below. Soft evening light. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Legs stiff after sitting all evening?",
+   "prompt": "Static camera at chest height. Evelyn walks slowly toward the camera along the warm hallway, turns, sits down on the sturdy wooden chair, then stands up slowly with her arms folded across her chest and sits back down again, a calm steady pace and a small content smile. Natural motion, no speech, no text."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "A slow hallway lap, then 5 slow sit-to-stands",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 3-8)"
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Read caption below",
+   "prompt": "REUSE clip 1 re-crop cut-in (punch-in on the sit-to-stand, seconds 5-7)"
+  }
+ ]
+}

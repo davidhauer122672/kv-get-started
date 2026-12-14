@@ -1,0 +1,26 @@
+{
+ "id": "GBL_F01",
+ "takes": [
+  {
+   "shot": "1",
+   "sha": "52fe4b4c674ac7ce595a2299e7dd89ddb3445dd1d150768821f5eb5881a1d5dd",
+   "at": "2026-12-14T13:17Z",
+   "refused": true
+  },
+  {
+   "shot": "2",
+   "sha": "456b9b1988f03cd1e408404e86f4a4bbc92a9a51e9c147397fc8e2fc8fd37391",
+   "at": "2026-12-14T13:18Z"
+  },
+  {
+   "shot": "3",
+   "sha": "54d99588bf496f335f788bb5fee43a085a02c72914c1f68eea4bd95ddf56c6bf",
+   "at": "2026-12-14T13:19Z"
+  },
+  {
+   "shot": "1",
+   "sha": "385bd8a1edc1792ae162295a6868293c034df2c0081b045140279fc44a158c57",
+   "at": "2026-12-14T13:20Z"
+  }
+ ]
+}

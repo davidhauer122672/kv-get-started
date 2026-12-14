@@ -1,0 +1,20 @@
+{
+ "id": "CEC_F04",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T13:13Z",
+ "runtime_s": 10.0,
+ "pain_point": "legs feeling stiff after sitting all evening",
+ "solution": "a slow lap of the hallway, then five slow sit-to-stands from a sturdy chair",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-8.0s of 10.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 2 reused)"
+ ],
+ "prompt_sha256": [
+  "2426201c783f48fb7c94e446216281f403da15d3c3e59a81154f725f74718f8a",
+  "f1181aa61133f678611e57aea1bb17a7a911178f3c312979eb6fb4a810546448",
+  "1aac3e42bccc7f9a83b9e4f705bcc763b489950234f69c6934add47190651a41",
+  "e78d6b5037ba369f8436ec7be90a90f1da533e3c23a421fab7048e2a034b4585"
+ ]
+}

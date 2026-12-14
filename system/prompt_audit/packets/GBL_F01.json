@@ -1,0 +1,55 @@
+{
+ "id": "GBL_F01",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 40,
+ "format": "B22 (bella_browsbeauty R1 store-surprise brow stamp, 21 s) GBL FB 21:20 middle, Dec 15; 3 shots 8 + 8 + 5 s (D-051)",
+ "pain_point": "brows that seem to disappear in holiday photos",
+ "solution": "a brow stamp: press, lift, done, for fuller-looking brows in seconds, no steady hand needed",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 handheld phone video still. A bright drugstore beauty aisle with fluorescent ceiling lights, blurred shelves of plain unmarked makeup and a small Christmas garland along a shelf edge. Dee, a woman in her early sixties with short natural grey curls, a bold red lip and a denim jacket stands smiling toward the camera; her adult daughter Kayla, a woman in her thirties with long dark hair and a camel coat stands beside her holding up a small clear brow stamp. Both in the middle third of the frame at shoulder height, empty space above and below. No text, no logos, no brand names."
+  },
+  {
+   "n": 2,
+   "prompt": "Photorealistic vertical 9:16 handheld phone video still, close-up. A bright drugstore beauty aisle with fluorescent ceiling lights, blurred shelves of plain unmarked makeup and a small Christmas garland along a shelf edge. Kayla gently holds a small clear brow stamp against Dee's eyebrow while Dee, eyes closed, smiles; behind them a second shopper, a woman in her fifties with a blue shirt and a pearl necklace, leans in curiously. Faces in the middle third of the frame. No text, no logos, no brand names."
+  },
+  {
+   "n": 3,
+   "prompt": "Photorealistic vertical 9:16 handheld phone video still. A bright drugstore beauty aisle with fluorescent ceiling lights, blurred shelves of plain unmarked makeup and a small Christmas garland along a shelf edge. Dee holds a small round hand mirror and grins at her soft, fuller-looking natural brown brows; Kayla and the shopper in the blue shirt with a pearl necklace smile behind her. Faces in the middle third of the frame, empty space above and below. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 8,
+   "line": "",
+   "on_screen": "Brows vanish in every holiday photo?",
+   "prompt": "Static handheld phone camera at shoulder height. Kayla lifts the small clear brow stamp toward Dee with a questioning smile; Dee nods and closes her eyes, smiling. Gentle natural movement, no text.",
+   "retake_of": "Handheld phone camera at shoulder height with a slight natural sway. Kayla holds up the small clear brow stamp and raises her eyebrows at Dee as if asking; Dee smiles, nods yes, turns her face toward Kayla and closes her eyes. Natural motion, no speech, no text.",
+   "retake_note": "take 1 refused by Flow ('audio generation failed', refunded); shorter prompt, no speech/sound words"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "",
+   "on_screen": "Press, lift, done. Fuller-looking brows in seconds",
+   "prompt": "Handheld close-up. Kayla gently presses the clear brow stamp onto Dee's eyebrow and lifts it away, leaving a soft natural brown brow shape, then does the other brow the same way; the shopper behind leans in with a surprised open mouth. Smooth gentle motion, no speech, no text."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Stamp or pencil? Comment 1 or 2",
+   "prompt": "Handheld phone camera. Dee looks into the small hand mirror, her eyes widen and she grins, then she turns and hugs Kayla's shoulder; the shopper in the blue shirt gives a delighted thumbs up. Natural motion, no speech, no text."
+  }
+ ]
+}
