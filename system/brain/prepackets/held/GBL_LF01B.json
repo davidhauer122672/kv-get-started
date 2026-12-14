@@ -1,0 +1,39 @@
+{
+ "id": "GBL_LF01B",
+ "page": "GBL",
+ "channel": "instagram",
+ "category": "beauty",
+ "funnel": "bottom",
+ "format": "video",
+ "format_id": "LF-D",
+ "format_source": {
+  "account": "SRC-010 / Loom 633f81c2",
+  "library_id": "LF-D",
+  "outlier": "kitchen cream body 99K/81K views (AJ), 1,638 likes/789 comments (V2)",
+  "recipe": "skill ck-longform-nad-formats"
+ },
+ "test_arm": "copy",
+ "remake_of": "GBL_LF01",
+ "cover_offset_ms": 1500,
+ "caption": "#ad Comment RADIANT and I'll send you my 7-day glow checklist ✨ Skin looking tired and dull by the afternoon? This kitchen rice cream is a cheap place to start. AI-generated demo, results vary, patch test first. Talk to your doctor before starting a supplement. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease. General education, not medical advice.\n#over50beauty #diyskincare #skincareover50 #glowingskin #agingwell #syntheticperformer #syntheticinfluencer",
+ "first_comment": "Comment RADIANT ✨ and I'll DM you the 7-day glow checklist. Tap follow first so it reaches you.",
+ "is_ai_generated": true,
+ "ai_host": false,
+ "ad": true,
+ "affiliate": true,
+ "keyword": "RADIANT",
+ "date": "2026-12-14",
+ "slot": "20:22",
+ "platforms": {
+  "instagram": "held: evening review 2026-12-13, spoken personal age + result story in the hook ('I'm sixty-two, and my skin looked tired... Here's what changed that.'), Compendium 5.2/14; rewrite hook + re-audit (P-022)"
+ },
+ "credits": 20,
+ "lane": "F",
+ "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_LF01B_web.mp4",
+ "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_LF01B_web.mp4",
+ "first_comment_fb": "Comment RADIANT ✨ and I'll DM you the 7-day glow checklist. Tap follow first so it reaches you.",
+ "brain": "held 2026-12-13 evening review (gate 6 cast rules, Part 5.2/14); not approved",
+ "history": [
+  "2026-12-14 morning plan 07:43: taken off the Dec 14 queue (held item still counted in qa_check daily caps) and archived unchanged here so GBL_X13 can refill the GBL IG 20:20 bottom; returns to a grid slot only after the hook rewrite + D-072 re-audit (P-022)."
+ ]
+}
