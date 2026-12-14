@@ -15,3 +15,9 @@
 | 2026-12-13 | T-19 | CRE KPI line appended (0 real leads); blocker = Alex's approval | lead desk last run SUCCEEDED | CEO |
 | 2026-12-13 | T-06 | week Dec 14-20 themes/format mix/remakes in daily_plan.md | evening review | CEO |
 | 2026-12-13 | T-10 | $9 plan launch kit; flagged price-in-DM vs Part 6.1 | Compendium 6.1 | David to rule |
+| 2026-12-14 | T-02 | morning ops watch: all Coastalkey tasks due in 24 h SUCCEEDED; no re-runs; qa/formats/compendium checks clean | list_triggers 07:57 ET | CEO (cleared task) |
+| 2026-12-14 | T-07 | Dec 14 queue 27/27 PASS + Brain-approved; nothing held | qa_check --queue | CEO (cleared task) |
+| 2026-12-14 | T-16 | DONE: MSL IG bio WINDDOWN; MSL YT description + affiliate channel link -> Instagram (6.4); GBL YT description + 2 playlists (brow-stamp Short left out) | approved.md G-MSL-IG-3, G-MSL-YT-3, G-GBL-YT-5 | CEO (cleared task) |
+| 2026-12-14 | T-16 | BLOCKED: IG pins (no web option) -> David pins in app; FB Page brand v2 setup left for Growth Council 16:17 | IG post menu has no pin | escalated (EXECUTIVE, low) |
+| 2026-12-14 | T-01 | today's priorities: bottom-slot keyword comments; TikTok sign-in; Dec 15 bottoms on winning formats | briefs/2026-12-14.md | CEO |
+| 2026-12-14 | ESCALATION | CREDENTIAL TikTok sign-in (repeat from Dec 13); EXECUTIVE IG pins from phone app | briefs/2026-12-14.md | waiting on David |
