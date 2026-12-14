@@ -14,3 +14,22 @@ every render. The Cast & Persona Keeper bot (`ck-cre-cast-keeper`) owns these bi
 | GBL | **Dee & Kayla** | mom + adult daughter (30s) | 62 / 34 | doorway, closet | daughter-styles-mom format (N103) |
 | CEC | **Evelyn** | white braid, soft knit, tea mug | 66 | armchair by window, evening kitchen | calm evening routines |
 | CEC | **Evelyn & Walt** | couple, Walt in cardigan and slippers | 66 / 69 | living room, porch at dusk | evening couple humor, slow dances |
+| ALL | **Linda** | short silver-gray pixie, hazel eyes, small silver hoops, heather-gray quarter-zip | 60 | garage home gym, kitchen counter, stairs at home, neighborhood sidewalk | any channel: movement and energy habits, how-to routines, relatable truths (D-084) |
+
+
+## Linda (60) — shared host, any page and any channel (D-084, David Dec 14 2026, 4:25 PM)
+Fictional, AI-generated, labeled AI everywhere. A friendly everyday-habits host, never a coach, doctor, trainer or any
+professional; no medical or lab clothing. Never claims to take, use or own a product. On each page she speaks to that
+page's promise (MSL evenings and energy after 50, GBL easy beauty, CEC calm evenings) and ends on that page's follow
+reason (D-083). Rotation: at most 1 of a channel's 3 daily posts, so each page keeps its own recognisable cast.
+- Locked look: short silver-gray pixie cut, warm tan skin with natural fine lines, hazel eyes, small silver hoop
+  earrings, no glasses; fitted heather-gray quarter-zip top, black leggings, white sneakers (for beauty or evening
+  scenes the same top may be swapped for a soft gray or oatmeal knit; hair, face and earrings never change).
+- Reference sheet: v/cast/linda_ref.png (Higgsfield job 9fb015bf-5cf6-46ee-91c6-241958bc564c). Profile crop:
+  v/cast/linda_profile.jpg. Every render starts from this reference; any frame that drifts is redone.
+- Settings: bright garage home gym (light wood wall, low bench, light dumbbells, purple yoga mat), kitchen counter,
+  stairs at home, neighborhood sidewalk; on GBL a bright bathroom vanity; on CEC a lamp-lit living room.
+- Voice: "Her voice is the real voice of a sixty-year-old American woman: upbeat, clear and encouraging, a little
+  breathy after effort, with a light casual American accent." Ages only as on-screen labels, never spoken.
+- Products: only each page's own live offers (Part 8), shown untouched on a counter or bench; product lines follow the
+  page's disclosure rules. No creatine (D-082 retired).
