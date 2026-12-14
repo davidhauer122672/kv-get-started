@@ -56,3 +56,10 @@ Note: HAIRLINE and NAILPEN still send the link in the first DM (not ask-first ye
 AI/education line (no product link). New Custom keywords automation "UNWIND YES - magnesium offer" (keyword YES, ON)
 sends "#ad" + magnesium glycinate affiliate link + doctor line + AI/education line. Meta note: keyword replies fire only
 when the chat has been inactive 15+ minutes, so a very fast YES may need a manual reply.
+
+## Dec 14 2026 D-078 EverSell (MSL)
+- STRONG (new, creatine): ask-first opener (sit-to-stand move + hedged creatine fact + "Reply YES"), public reply
+  "Sent! Check your DMs 💪", reply step sends "ArtNaturals Creatine Gummies (Amazon)" offer (ViralHunter maas link,
+  50% commission) with #ad + FDA + doctor disclosure.
+- CALM: magnesium removed; opener now gives a calm step + NAD+ ask-first; reply step sends NAD+.
+- ENERGY and WINDDOWN unchanged (NAD+). Magnesium offer left in the agent's offer list but no trigger sends it.
