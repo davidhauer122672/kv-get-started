@@ -5733,5 +5733,43 @@
   "brain": "approved 2026-12-14",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R28_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R28_d14_up.mp4"
+ },
+ {
+  "id": "MSL_R29",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "N605",
+  "format_source": {
+   "account": "n/a (DFY pack)",
+   "library_id": "N605",
+   "outlier": "140.8K likes, 1.6K comments (formats_check Dec 14: USE)",
+   "recipe": "DFY one shot: cooking in kitchen"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_X09",
+  "cover_offset_ms": 1000,
+  "caption": "Evening wind-down routine after 50:\nToo wired to wind down after dinner? \u2615\nJoan's kitchen reset: kettle on for a caffeine-free mug, phone face down on the counter, then the big light off and one lamp on.\nWhich step would you try tonight: 1, 2 or 3? \ud83d\udc47\nFollow for calmer evenings after 50\nAI-generated video. Joan is an AI character.\n#eveningroutine #over50women #kitchenreset #calmevenings\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "20:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "caption_tiktok": "Evening wind-down routine after 50:\nToo wired to wind down after dinner? \u2615\nJoan's kitchen reset: kettle on for a caffeine-free mug, phone face down on the counter, then the big light off and one lamp on.\nWhich step would you try tonight: 1, 2 or 3? \ud83d\udc47\nFollow for calmer evenings after 50\nAI-generated video. Joan is an AI character.\n#eveningroutine #over50women #kitchenreset #calmevenings\nGeneral education, not medical advice.",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R29_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R29_d14_up.mp4"
  }
 ]
