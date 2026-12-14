@@ -1,0 +1,30 @@
+{
+ "id": "GBL_LF04",
+ "verdict": "PASS",
+ "audited_at": "2026-12-14T22:16Z",
+ "runtime_s": 90.43,
+ "pain_point": "skin looks tired and dull by noon after 50",
+ "solution": "four simple swaps (damp-skin moisturizer, daily SPF, gentle night cleanse, no scrubbing) plus NAD+ as one inside habit",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 13.9-48.7s of 90.4s",
+  "est 169 credits (13 new clips x 10 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "f3bfcb21b7013f8279e774ae10f4eb2c6c51970d6bba06d430d1c756efa209a1",
+  "5c6b181a1c950ceb0d42b3e85f95ea938d290119769b657116d5d6b6d08ef3c7",
+  "3d729a68583a9841d5f0654e1f6778af284cdc4c87a57811352e989ab92e1a07",
+  "f658a7f0bf1277c25d9883726c03f0a7c33291744ab5b3f154126c9653ba8777",
+  "32b765b9fe226affacb8857469c26588a20cee3f6565747c19c260f229128125",
+  "94a8dc51d1edf0860ca36c1d681c723dd1aa63b37f6d2883380713205508c81a",
+  "108e782932e84989d7eebdc533a1c58ab9e325fea6adeb9eaa80ee96f94fa405",
+  "21d6ea3d2567218f50f81a3600350c67d87e83509b1f207469021a939eef15e7",
+  "a64ae996c3005d8b756bb54b22850d603df1579b132fdfe9d8d7d0511238ece1",
+  "21654c63db744e19d1dc25c3ea5b8cdaa014046e470ccb17795dfc14781a0de5",
+  "118f592810b36d33eefdd0287f69034d5ca3cdea34673a0a74f3d33333520e69",
+  "804fe93b8fb82a2f831f01fa4b1bdc75dcd1fd8a47123edb97c87339e7c64c43",
+  "39c60c2389e3edf4c22cbdfc5e9d40f75af8d4a504e1e4664e17afce78ba553d",
+  "ba0bfcc928c49978257762bd647c5000bceacd1a947c0944734c70d3038e852b"
+ ]
+}

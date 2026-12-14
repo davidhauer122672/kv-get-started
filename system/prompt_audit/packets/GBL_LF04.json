@@ -1,0 +1,125 @@
+{
+ "id": "GBL_LF04",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "seedance_2_5 720p",
+ "speed": 1.15,
+ "keyword": "RADIANT",
+ "ad": true,
+ "budget_credits": 800,
+ "format": "LF-F drugstore walk-and-talk (SRC-010 V3/V4), close model D-048: same shots, order and pacing; new set (wellness shop), new words, host Linda (D-084)",
+ "pain_point": "skin looks tired and dull by noon after 50",
+ "solution": "four simple swaps (damp-skin moisturizer, daily SPF, gentle night cleanse, no scrubbing) plus NAD+ as one inside habit",
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 8,
+   "line": "Does your skin look tired and dull by noon? You are not alone after fifty.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Does your skin look tired and dull by noon? You are not alone after fifty.\" While she says it: looks at camera, touches her cheek on 'tired'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 2,
+   "role": "hook",
+   "duration_s": 8,
+   "line": "Fancy creams are not the only answer. These four simple swaps help skin look rested.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Fancy creams are not the only answer. These four simple swaps help skin look rested.\" While she says it: lifts a plain white jar on 'simple swaps', walking slowly along the shelf. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap one: a plain, thick moisturizer on damp skin, morning and night.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Swap one: a plain, thick moisturizer on damp skin, morning and night.\" While she says it: takes a plain white tub off the shelf, opens it on 'damp skin'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Damp skin holds onto moisture longer, so it looks less dry by lunch.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Damp skin holds onto moisture longer, so it looks less dry by lunch.\" While she says it: pats a little cream onto the back of her hand on 'longer'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 5,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap two: sunscreen every morning, even in winter, even by a sunny window.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Swap two: sunscreen every morning, even in winter, even by a sunny window.\" While she says it: holds a plain white tube up toward the window light on 'every morning'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 6,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap three: a gentle cleanser at night. Never sleep in your makeup.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Swap three: a gentle cleanser at night. Never sleep in your makeup.\" While she says it: picks up a plain pump bottle on 'gentle', shakes her head on 'never'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 7,
+   "role": "solution",
+   "duration_s": 8,
+   "line": "Swap four: a soft washcloth instead of scrubbing. Your face is not a frying pan.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Swap four: a soft washcloth instead of scrubbing. Your face is not a frying pan.\" While she says it: laughs on 'frying pan', mimes gentle patting. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 8,
+   "role": "bridge",
+   "duration_s": 8,
+   "line": "But the most important one is saved for last, and it works from the inside.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"But the most important one is saved for last, and it works from the inside.\" While she says it: walks to a shelf of plain amber bottles on 'inside'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 9,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Your skin cells use something called NAD plus for energy and everyday repair, like every cell.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Your skin cells use something called NAD plus for energy and everyday repair, like every cell.\" While she says it: taps her cheek on 'energy'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 10,
+   "role": "fact",
+   "duration_s": 8,
+   "line": "Levels tend to drop as we age, and research on NAD plus and skin is still early.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Levels tend to drop as we age, and research on NAD plus and skin is still early.\" While she says it: small honest shrug on 'still early'. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 11,
+   "role": "product",
+   "duration_s": 8,
+   "line": "That is why we feature an NAD plus supplement. Talk to your doctor before starting one.",
+   "on_screen": "#ad",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"That is why we feature an NAD plus supplement. Talk to your doctor before starting one.\" While she says it: holds a plain unlabeled white bottle low at chest height, does not open it. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 12,
+   "role": "cta",
+   "duration_s": 8,
+   "line": "Comment RADIANT and I will send you the free seven-day glow checklist.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Comment RADIANT and I will send you the free seven-day glow checklist.\" While she says it: smiles warmly to camera, bottle lowered out of frame. No text, no logos, no labels, no brand names anywhere in frame."
+  },
+  {
+   "n": 13,
+   "role": "other",
+   "duration_s": 8,
+   "line": "Follow for one easy fix a day, so my message can reach you.",
+   "on_screen": "",
+   "prompt": "Linda, the woman in the reference image: a 60-year-old with a short silver-gray pixie cut, hazel eyes, small silver hoop earrings, soft oatmeal knit top; inside a bright neighborhood wellness shop with light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light; 9:16 vertical, eye-level handheld, photoreal. Her voice is the real voice of a sixty-year-old American woman: warm, clear and encouraging, light casual American accent. She says: \"Follow for one easy fix a day, so my message can reach you.\" While she says it: waves on 'follow'. No text, no logos, no labels, no brand names anywhere in frame."
+  }
+ ],
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Empty bright neighborhood wellness shop aisle, light wooden shelves of plain unlabeled white jars and amber bottles, green plants, warm window light, 9:16 vertical, photoreal. No people, no text, no logos, no labels."
+  }
+ ]
+}
