@@ -5543,5 +5543,44 @@
   "first_comment": "Our pick for tomorrow: a baked potato with spinach \ud83e\udd54 Which one is yours?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R23_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R23_d14_up.mp4"
+ },
+ {
+  "id": "MSL_R24",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "A01",
+  "format_source": {
+   "account": "own riser MSL_V01 (1,374 IG views, 3 shares + 5 saves = 5.8 per 1k, D-076 RISING)",
+   "library_id": "A01",
+   "outlier": "G5 remake of own D-076 RISING post MSL_V01 (animated two-character comparison = A01 family; the A03 library entry is not D-076-qualified, so proof = own riser, Compendium 3.1)",
+   "recipe": "animated organ duel + numbered list",
+   "modeled_on": "A03"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_V01",
+  "cover_offset_ms": 1000,
+  "caption": "Colourful winter foods after 50:\nWinter plate looking all beige? \ud83e\udec1\nTomatoes and carrots, apples and blueberries, broccoli and kale, and a big glass of water: six colourful foods for an easy winter grocery list.\nShort of breath, chest pain or a cough that won't clear? Talk to your doctor.\nWhich colour is missing from your plate this week? \ud83d\udc47\nFollow for more simple food lists after 50\nAI-generated video.\n#healthyeating #over50health #wintergroceries #colourfulplate\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "09:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): G5 remake 2 of riser MSL_V01 (A03), re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "caption_tiktok": "Colourful winter foods after 50:\nWinter plate looking all beige? \ud83e\udec1\nTomatoes and carrots, apples and blueberries, broccoli and kale, and a big glass of water: six colourful foods for an easy winter grocery list.\nShort of breath, chest pain or a cough that won't clear? Talk to your doctor.\nWhich colour is missing from your plate this week? \ud83d\udc47\nFollow for more simple food lists after 50\nAI-generated video.\n#healthyeating #over50health #wintergroceries #colourfulplate\nGeneral education, not medical advice.",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R24_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R24_d14_up.mp4"
  }
 ]
