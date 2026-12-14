@@ -66,6 +66,18 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   Friend requests: none pending. Notifications: likes only (Day 1 Story, pinned post), no comments to answer.
   Messenger locked behind the chat-restore PIN (not entered) -> unread Story replies/DMs could not be read; preview only:
   Brian Moran "Quick question so I can send y..." (12m). Followers 770.
+- Dec 14 11:58 ET: Day 2 posted (Mon, Build Smart, arc "introduce"; 4 frames, Public, AI label on, every line in David's
+  ElevenLabs voice): F1 11 s jobsite avatar "Treasure Coast homeowners: before you add on or gut a condo, lock this in
+  first." · F2 11 s jobsite avatar tip "Get your permits and inspection schedule set before demo day. Miss one, and you
+  could be opening up finished walls." + "General info. Follow local code and use a licensed contractor where required." ·
+  F3 15 s credentials card (tradesman since 1985, Construction PM since 2019, OSHA 30, FL CAM, EPA stormwater inspector,
+  beach-condo renos to ~$2.5M builds), TTS Eleven v4 · F4 11 s jobsite avatar, opportunity line + the one soft CTA:
+  "Building something on the Treasure Coast? Reply with your project, and let's see how we can work together."
+  Flow: 3 Veo 3.1 Lite clips x1 = 30 credits (jobsite still); Voice Changer v2 on F1/F2/F4 audio (STT check: all 3 lines
+  word-exact). Veo clips ghost/morph after ~7.5 s -> trim at 7.4 s and hold a clean frame for the tail.
+  Friend requests: Lisa Grant confirmed (0 mutual shown). No new comments; Day 1 Story expired with 48 views.
+  Followers 770. Pipeline note: Chrome downloads land in ~/Downloads (granted to the run); Chrome uploads must come from
+  staged copies (/mnt/user-data/uploads/...), not ~/Downloads paths; ffmpeg runs in the device shell.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
