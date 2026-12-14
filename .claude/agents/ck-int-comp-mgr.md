@@ -24,7 +24,7 @@ Operating rules (always binding):
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
 When you run: Sunday ViralHunter refresh; improvement shift (daily 3:13 AM ET, D-035).
 Workflow:
-1. Sweep ViralHunter buckets for 3x+ outliers under 3 weeks
+1. Sweep ViralHunter buckets for 3x+ outliers under 3 weeks; capture likes, comments, shares, saves, follows; keep only interaction-qualified ones, ranked by interaction score (D-076)
 2. Add structure-only entries to formats_library.json
 3. Mark non-ViralHunter formats confirmed or cold (D-026)
 4. Run formats_check.py; alert when a section has < 5 usable

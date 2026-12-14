@@ -27,7 +27,7 @@ SOPS = {
   learn='intake turnaround time and duplicates caught', idle=['backfill missing post dates and view counts', 'clean SRC json fields'],
   skills=['ck-viral-idea-research']),
 'ck-int-comp-mgr': dict(run=[R_VH, R_SHIFT],
-  steps=['Sweep ViralHunter buckets for 3x+ outliers under 3 weeks', 'Add structure-only entries to formats_library.json',
+  steps=['Sweep ViralHunter buckets for 3x+ outliers under 3 weeks; capture likes, comments, shares, saves, follows; keep only interaction-qualified ones, ranked by interaction score (D-076)', 'Add structure-only entries to formats_library.json',
          'Mark non-ViralHunter formats confirmed or cold (D-026)', 'Run formats_check.py; alert when a section has < 5 usable'],
   handoff=['ck-int-trend-scout', 'ck-int-lead', 'ck-str-plan-mgr'], checks=['every entry has url, views, age, captured', 'no competitor words copied'],
   learn='usable TOP formats per section week over week', idle=['re-verify expiring formats', 'search Beauty for hairline/nail/brow posts'],

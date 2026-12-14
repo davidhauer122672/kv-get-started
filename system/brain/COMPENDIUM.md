@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.33, 2026-12-13) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.34, 2026-12-13) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -49,7 +49,14 @@ own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227,
 ## Part 3. Proof rule: nothing is made without proof
 1. Every post names a `format_id` from `formats_library.json` that `formats_check.py` marks **usable TOP tier**, or is
    a remake of our own RISING/WINNER post. No proof = no production.
-2. TOP tier = >= 50x outlier, or >= 1M views, or our own riser. Freshness: posted within 21 days; >= 1M-view formats
+2. **Interaction first (D-076, David Dec 13): we are in sales, not entertainment.** A reference qualifies for format
+   selection, scripts, hooks or any creation only when its WATCHER INTERACTION qualifies, whatever its views:
+   comments >= 300 and likes >= 500, and for its views >= 0.3 comments per 1,000 views or an interaction score
+   >= 10 per 1,000 views. Interaction score = likes + 5 x comments + 3 x shares + 2 x saves + 10 x follows. Views alone
+   never qualify; a reference with no likes/comments captured is not usable. Candidates are ranked by interaction score
+   (comments weigh most: they are our keyword DMs), never by views. Our own winners are judged on keyword comments/DMs,
+   link clicks and follows per 1,000 views. `formats_check.py` enforces this.
+   TOP tier (on top of the interaction rule) = >= 50x outlier, or >= 1M views, or our own riser. Freshness: posted within 21 days; >= 1M-view formats
    stay usable 60 days (D-011). Comment magnets (>= 1,000 comments and comments >= 50% of likes) are usable in
    bottom slots only (D-012).
 3. Post dates come from the source (Instagram shortcode decoding, ViralHunter age). Unknown age = unverified = not
@@ -340,3 +347,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.31 | 2026-12-13 | D-073 SRC-010: skill ck-longform-nad-formats (6 long-form NAD+ architectures, pain-first, reference length); discounted resold Flow accounts not adopted | David, Dec 13 6:17 PM |
 | 1.32 | 2026-12-13 | D-074 SRC-011: ck-beauty-hook + ck-longform-production skills; credit guard, voice check, long-form word-by-word serif captions (short form keeps all-caps chunks) | David, Dec 13 7:01 PM |
 | 1.33 | 2026-12-13 | D-075 SRC-012: skill ck-health-niche-training (course 4 steps + Monday audit) | David, Dec 13 7:15 PM |
+| 1.34 | 2026-12-13 | D-076 interaction-first proof rule (Part 3.2): references qualify on comments/likes/shares/saves/follows, ranked by interaction score, never views alone; formats_check.py gate; 53 references backfilled from Instagram | David, Dec 13 7:28 PM |

@@ -20,7 +20,10 @@ footage, audio, captions or on-screen text. We copy the SHAPE (hook type, struct
 ## 2. Sources and what counts as a winner
 1. **Organic outliers** (ViralHunter buckets; TikTok search sorted by views; YouTube Shorts search, last 30 days;
    Instagram/Facebook Reels search): >= 3x the creator's usual views AND <= 3 weeks old (TOP still needs Part 3 proof:
-   >= 1M views, >= 50x, or our own riser).
+   >= 1M views, >= 50x, or our own riser). **D-076: capture likes, comments (and shares/saves/follows when shown) for
+   every candidate; it qualifies only on interaction (comments >= 300, likes >= 500, >= 0.3 comments/1k views or IS >= 10/1k)
+   and briefs are ranked by interaction score (likes + 5 comments + 3 shares + 2 saves + 10 follows), never by views.
+   Prefer posts whose comments show buying intent (keyword comments, "link?", "where do I get this").**
 2. **Paid ads** (facebook.com/ads/library, US, Active, Videos, sorted by impressions; TikTok Creative Center Top Ads):
    an ad running >= 30 days, or one creative re-used in 2+ ads, is a PROVEN money-maker (brands don't pay for losers).
    Record: advertiser, start date, days running, length, hook line (paraphrase), offer type, CTA, landing domain.
@@ -29,7 +32,7 @@ footage, audio, captions or on-screen text. We copy the SHAPE (hook type, struct
 4. **Our own outliers** (Windsor metrics): any post >= 3x the page's median views is a riser -> G5 remakes (D-061).
 
 ## 3. Turn findings into work (the remix brief)
-For each winner write one brief line: `SPY-<date>-<n> | bucket | source + link | metric (views/x or days running) |
+For each winner write one brief line: `SPY-<date>-<n> | bucket | source + link | metric (likes / comments / interaction score per 1k; views secondary; or days running) |
 hook TYPE (question / warning / age-callout / POV / myth-bust / 3-step) | structure (shots, text pattern, length) |
 CTA type | our version (new words, our cast or David's avatar, our offer) | target page/channel | tier`.
 - Faceless pages: briefs go to `system/formats_library.json` via ck-int-comp-mgr (same fields, `source: "spy"`),

@@ -25,7 +25,12 @@
     "status": "fresh",
     "tier": "top",
     "usable": true,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 102350,
+    "interaction_check": "interaction qualified",
+    "likes": "73K",
+    "comments": "5,870",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B02",
@@ -48,7 +53,12 @@
     "tier": "top",
     "usable": true,
     "bottom_only": false,
-    "src002": "SRC-002 V2 'Holiday Store Approach' (20 s, 4 scenes); skill ck-brow-stamp-videos"
+    "src002": "SRC-002 V2 'Holiday Store Approach' (20 s, 4 scenes); skill ck-brow-stamp-videos",
+    "interaction_score": 53930,
+    "interaction_check": "interaction qualified",
+    "likes": "39K",
+    "comments": "2,986",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B03",
@@ -70,7 +80,11 @@
     "status": "fresh",
     "tier": "top",
     "usable": true,
-    "bottom_only": false
+    "bottom_only": false,
+    "likes": "17K",
+    "comments": "1,328",
+    "interaction_score": 23640,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "B04",
@@ -92,7 +106,12 @@
     "status": "fresh",
     "tier": "top",
     "usable": true,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 22285,
+    "interaction_check": "interaction qualified",
+    "likes": "18K",
+    "comments": "857",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B05",
@@ -114,7 +133,12 @@
     "status": "expiring",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 1000,
+    "interaction_check": "comments 61 < 300",
+    "likes": "695",
+    "comments": "61",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B06",
@@ -137,7 +161,12 @@
     "tier": "standard",
     "usable": false,
     "bottom_only": false,
-    "stale": true
+    "stale": true,
+    "interaction_score": 3804,
+    "interaction_check": "interaction qualified",
+    "likes": "1,369",
+    "comments": "487",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B07",
@@ -159,7 +188,12 @@
     "status": "fresh",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 1770,
+    "interaction_check": "comments 126 < 300",
+    "likes": "1,140",
+    "comments": "126",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B08",
@@ -182,7 +216,12 @@
     "tier": "standard",
     "usable": false,
     "bottom_only": false,
-    "stale": true
+    "stale": true,
+    "interaction_score": 1111,
+    "interaction_check": "comments 97 < 300",
+    "likes": "626",
+    "comments": "97",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B09",
@@ -204,7 +243,12 @@
     "status": "fresh",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 325,
+    "interaction_check": "comments 15 < 300",
+    "likes": "250",
+    "comments": "15",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B10",
@@ -225,8 +269,13 @@
     "expires": "2027-01-29",
     "status": "fresh",
     "tier": "top",
-    "usable": true,
-    "bottom_only": false
+    "usable": false,
+    "bottom_only": false,
+    "interaction_score": 17495,
+    "interaction_check": "interaction too low for its views (0.27 comments/1k, IS 5.3/1k)",
+    "likes": "13K",
+    "comments": "899",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B11",
@@ -249,7 +298,12 @@
     "tier": "standard",
     "usable": false,
     "bottom_only": false,
-    "stale": true
+    "stale": true,
+    "interaction_score": 3568,
+    "interaction_check": "comments 9 < 300",
+    "likes": "3,523",
+    "comments": "9",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B12",
@@ -269,9 +323,14 @@
     "est_posted": "2026-12-03",
     "expires": "2026-12-24",
     "status": "fresh",
-    "tier": "standard",
-    "usable": false,
-    "bottom_only": false
+    "tier": "top_bottom_only",
+    "usable": true,
+    "bottom_only": true,
+    "interaction_score": 53710,
+    "interaction_check": "interaction qualified",
+    "likes": "14K",
+    "comments": "7,942",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B13",
@@ -295,7 +354,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "quick brow-stamp demos: beutybliss_babe 228x 1.02M, browlyn_co 215x 1.26M"
+    "vh_evidence": "quick brow-stamp demos: beutybliss_babe 228x 1.02M, browlyn_co 215x 1.26M",
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "B14",
@@ -319,7 +380,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no car-POV brow outliers in Beauty/General (21 d)"
+    "vh_evidence": "no car-POV brow outliers in Beauty/General (21 d)",
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "B15",
@@ -341,12 +404,17 @@
     "est_posted": "2026-07-18",
     "expires": "2026-08-08",
     "status": "expired",
-    "tier": "standard",
-    "bottom_only": false,
+    "tier": "top_bottom_only",
+    "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "store-run brow family: bella_browsbeauty 4928x, thebrowshortcut 385x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 13838,
+    "interaction_check": "interaction qualified",
+    "likes": "3,893",
+    "comments": "1,989",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B16",
@@ -373,7 +441,12 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "store brow family: bella_browsbeauty 4928x, browfi_co 208x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 290,
+    "interaction_check": "comments 36 < 300",
+    "likes": "110",
+    "comments": "36",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "S3-DgNzBw",
@@ -400,7 +473,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no face-massage outliers in Beauty (only CEC 24x / MSL 12x)"
+    "vh_evidence": "no face-massage outliers in Beauty (only CEC 24x / MSL 12x)",
+    "interaction_score": 48100,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-DgGAHO",
@@ -427,7 +502,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "\"N things to stop/start after 40\" text lists: lashtruth.nora 19x"
+    "vh_evidence": "\"N things to stop/start after 40\" text lists: lashtruth.nora 19x",
+    "interaction_score": 6314,
+    "interaction_check": "likes 314 < 500"
    },
    {
     "id": "S3-DgGYaX",
@@ -454,7 +531,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "habit text lists: lashtruth.nora 19x, 6x"
+    "vh_evidence": "habit text lists: lashtruth.nora 19x, 6x",
+    "interaction_score": 8200,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-DgAnHG",
@@ -482,7 +561,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no 30-day challenge outliers in Beauty",
-    "stale": true
+    "stale": true,
+    "interaction_score": 69500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-Df8Yo9",
@@ -510,7 +591,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no bedtime/wake-up skin outliers in Beauty",
-    "stale": true
+    "stale": true,
+    "interaction_score": 106400,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-DfHl5m",
@@ -538,7 +621,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "close-up then/now problem framing: thisuseris2pretty 522x, 7825x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 80500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "B17",
@@ -559,10 +644,12 @@
     "status": "unverified",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "approved_until": "2027-01-18",
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "Christmas store approach: bella_browsbeauty 4928x, thebrowshortcut DgjAAb0CYFk 385x"
+    "vh_evidence": "Christmas store approach: bella_browsbeauty 4928x, thebrowshortcut DgjAAb0CYFk 385x",
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "B18",
@@ -583,10 +670,12 @@
     "status": "unverified",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "approved_until": "2027-01-18",
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "demo + product: thebrowshortcut 208x, browlyn_co 215x"
+    "vh_evidence": "demo + product: thebrowshortcut 208x, browlyn_co 215x",
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "B19",
@@ -607,10 +696,12 @@
     "status": "unverified",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "approved_until": "2027-01-18",
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "store hook: thebrowshortcut 1356x, browfi_co 208x"
+    "vh_evidence": "store hook: thebrowshortcut 1356x, browfi_co 208x",
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "B20",
@@ -639,7 +730,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 9615,
+    "interaction_check": "comments 243 < 300"
    },
    {
     "id": "B21",
@@ -669,8 +762,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "stale": true
+    "usable": false,
+    "stale": true,
+    "interaction_score": 1465,
+    "interaction_check": "comments 293 < 300"
    },
    {
     "id": "B22",
@@ -678,8 +773,8 @@
     "age": "17d",
     "outlier": "4928.2x",
     "views": "26.54M",
-    "likes": "",
-    "comments": "",
+    "likes": "161K",
+    "comments": "24K",
     "url": "https://www.instagram.com/p/DgBPwIIhfss/",
     "source_url": "https://www.instagram.com/p/DgBPwIIhfss/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -701,7 +796,10 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "stale": true
+    "stale": true,
+    "interaction_score": 281000,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B23",
@@ -731,7 +829,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "stale": true
+    "stale": true,
+    "interaction_score": 12000,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "B24",
@@ -760,7 +860,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 2425,
+    "interaction_check": "comments 85 < 300"
    },
    {
     "id": "B25",
@@ -789,7 +891,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 560,
+    "interaction_check": "comments 112 < 300"
    },
    {
     "id": "B26",
@@ -818,7 +922,9 @@
     "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 1057,
+    "interaction_check": "comments 19 < 300"
    },
    {
     "id": "B27",
@@ -826,8 +932,8 @@
     "age": "3d",
     "outlier": "98.7x",
     "views": "586.1K",
-    "likes": "",
-    "comments": "",
+    "likes": "1,435",
+    "comments": "43",
     "url": "https://www.instagram.com/p/Dgx-qmXt3qy/",
     "source_url": "https://www.instagram.com/p/Dgx-qmXt3qy/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -846,7 +952,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 1650,
+    "interaction_check": "comments 43 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B28",
@@ -854,8 +963,8 @@
     "age": "1w",
     "outlier": "99x+",
     "views": "932.3K",
-    "likes": "",
-    "comments": "",
+    "likes": "6,890",
+    "comments": "371",
     "url": "https://www.instagram.com/p/DgYugcDJccL/",
     "source_url": "https://www.instagram.com/p/DgYugcDJccL/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -874,7 +983,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 8745,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B29",
@@ -882,8 +994,8 @@
     "age": "1w",
     "outlier": "99x+",
     "views": "1.6M",
-    "likes": "",
-    "comments": "",
+    "likes": "74K",
+    "comments": "25K",
     "url": "https://www.instagram.com/p/Dgl14c8Ay_E/",
     "source_url": "https://www.instagram.com/p/Dgl14c8Ay_E/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -903,7 +1015,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 199000,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B30",
@@ -911,8 +1026,8 @@
     "age": "2w",
     "outlier": "61.8x",
     "views": "312.3K",
-    "likes": "",
-    "comments": "",
+    "likes": "2,623",
+    "comments": "394",
     "url": "https://www.instagram.com/p/DgFdrMLoBGU/",
     "source_url": "https://www.instagram.com/p/DgFdrMLoBGU/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -931,7 +1046,10 @@
     "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 4593,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "B31",
@@ -939,8 +1057,8 @@
     "age": "1w",
     "outlier": "3.5x",
     "views": "20.1K",
-    "likes": "",
-    "comments": "",
+    "likes": "152",
+    "comments": "19",
     "url": "https://www.instagram.com/p/DghZaNTJ_Y1/",
     "source_url": "https://www.instagram.com/p/DghZaNTJ_Y1/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -959,7 +1077,10 @@
     "status": "fresh",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "interaction_score": 247,
+    "interaction_check": "comments 19 < 300",
+    "engagement_captured": "2026-12-13"
    }
   ],
   "health_msl": [
@@ -981,8 +1102,13 @@
     "expires": "2026-12-23",
     "status": "fresh",
     "tier": "top",
-    "usable": true,
-    "bottom_only": false
+    "usable": false,
+    "bottom_only": false,
+    "interaction_score": 1532,
+    "interaction_check": "comments 37 < 300",
+    "likes": "1,347",
+    "comments": "37",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M02",
@@ -1002,8 +1128,13 @@
     "expires": "2026-12-23",
     "status": "fresh",
     "tier": "top",
-    "usable": true,
-    "bottom_only": false
+    "usable": false,
+    "bottom_only": false,
+    "interaction_score": 1359,
+    "interaction_check": "comments 43 < 300",
+    "likes": "1,144",
+    "comments": "43",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M03",
@@ -1023,8 +1154,13 @@
     "expires": "2026-12-27",
     "status": "fresh",
     "tier": "top",
-    "usable": true,
-    "bottom_only": false
+    "usable": false,
+    "bottom_only": false,
+    "interaction_score": 1377,
+    "interaction_check": "comments 12 < 300",
+    "likes": "1,317",
+    "comments": "12",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M04",
@@ -1046,7 +1182,9 @@
     "tier": "top",
     "usable": false,
     "bottom_only": false,
-    "stale": true
+    "stale": true,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "M05",
@@ -1067,7 +1205,12 @@
     "status": "expiring",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 331,
+    "interaction_check": "comments 19 < 300",
+    "likes": "236",
+    "comments": "19",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M06",
@@ -1088,7 +1231,12 @@
     "status": "expiring",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 1848,
+    "interaction_check": "comments 35 < 300",
+    "likes": "1,673",
+    "comments": "35",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M07",
@@ -1109,7 +1257,12 @@
     "status": "expiring",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 545,
+    "interaction_check": "comments 16 < 300",
+    "likes": "465",
+    "comments": "16",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M08",
@@ -1130,7 +1283,12 @@
     "status": "fresh",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 12450,
+    "interaction_check": "comments 290 < 300",
+    "likes": "11K",
+    "comments": "290",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M09",
@@ -1151,7 +1309,12 @@
     "status": "expiring",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 6055,
+    "interaction_check": "comments 128 < 300",
+    "likes": "5,415",
+    "comments": "128",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "S3-DeXfCO",
@@ -1179,7 +1342,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "mobility: thrivingwithdiane 771x, ageless_with_ava 105x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 967500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-DezQMY",
@@ -1208,7 +1373,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "walk + add moves: ageless_with_ava DgGxkXuTM4y 105x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 233100,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-Df2ych",
@@ -1236,7 +1403,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "one-move core: lena.livewell.longevity 34x 1.43M",
-    "stale": true
+    "stale": true,
+    "interaction_score": 48355,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-DgNlYH",
@@ -1261,9 +1430,11 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x"
+    "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x",
+    "interaction_score": 41390,
+    "interaction_check": "comments 218 < 300"
    },
    {
     "id": "S3-DfP0gH",
@@ -1291,7 +1462,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "habit lists: wellness.deborah.hayes 228x, wellnesswithyoli 79x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 42400,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-Df_Uxz",
@@ -1319,7 +1492,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "walk + add: ageless_with_ava 105x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 33000,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3-DfxEL_",
@@ -1347,7 +1522,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "\"act your age\" pushback: wellnesswithyoli 47x, katie_wellness_tips 40x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 75800,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "M10",
@@ -1381,7 +1558,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "stale": true
+    "stale": true,
+    "interaction_score": 38990,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "M11",
@@ -1415,7 +1594,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 1495,
+    "interaction_check": "comments 299 < 300"
    },
    {
     "id": "M12",
@@ -1450,7 +1631,9 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "stale": true
+    "stale": true,
+    "interaction_score": 9000,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "M13",
@@ -1458,8 +1641,8 @@
     "age": "9d",
     "outlier": "631.1x",
     "views": "1.49M",
-    "likes": "",
-    "comments": "",
+    "likes": "45K",
+    "comments": "795",
     "url": "https://www.instagram.com/p/DgV9eGJMc12/",
     "source_url": "https://www.instagram.com/p/DgV9eGJMc12/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1483,7 +1666,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 48975,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M14",
@@ -1512,7 +1698,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 530,
+    "interaction_check": "comments 106 < 300"
    },
    {
     "id": "M15",
@@ -1541,7 +1729,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 1045,
+    "interaction_check": "comments 209 < 300"
    },
    {
     "id": "M16",
@@ -1549,8 +1739,8 @@
     "age": "1w",
     "outlier": "99x+",
     "views": "94.8K",
-    "likes": "",
-    "comments": "",
+    "likes": "6,404",
+    "comments": "67",
     "url": "https://www.instagram.com/p/DgX8QjMRq-u/",
     "source_url": "https://www.instagram.com/p/DgX8QjMRq-u/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1569,7 +1759,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 6739,
+    "interaction_check": "comments 67 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M17",
@@ -1577,8 +1770,8 @@
     "age": "5d",
     "outlier": "87.0x",
     "views": "198.9K",
-    "likes": "",
-    "comments": "",
+    "likes": "2,189",
+    "comments": "5",
     "url": "https://www.instagram.com/p/Dgs3diYBhsC/",
     "source_url": "https://www.instagram.com/p/Dgs3diYBhsC/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1597,7 +1790,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 2214,
+    "interaction_check": "comments 5 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "M18",
@@ -1605,8 +1801,8 @@
     "age": "1w",
     "outlier": "99x+",
     "views": "222.9K",
-    "likes": "",
-    "comments": "",
+    "likes": "8,040",
+    "comments": "205",
     "url": "https://www.instagram.com/p/DgayNGJTjTA/",
     "source_url": "https://www.instagram.com/p/DgayNGJTjTA/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1625,7 +1821,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 9065,
+    "interaction_check": "comments 205 < 300",
+    "engagement_captured": "2026-12-13"
    }
   ],
   "health_cec": [
@@ -1648,7 +1847,9 @@
     "status": "fresh",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "C02",
@@ -1667,7 +1868,9 @@
     "captured": "2026-12-07",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "C03",
@@ -1686,7 +1889,9 @@
     "captured": "2026-12-07",
     "tier": "standard",
     "usable": false,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "S3C-DezQMY",
@@ -1715,7 +1920,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "gentle movement: susan.radcliffe.health 73x, miajoneswellness 67x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 233100,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "S3C-Df_Uxz",
@@ -1743,7 +1950,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "gentle movement / walking: miajoneswellness 67x, robynparker 9x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 33000,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "C04",
@@ -1751,8 +1960,8 @@
     "age": "17d",
     "outlier": "495.0x",
     "views": "4.46M",
-    "likes": "",
-    "comments": "",
+    "likes": "151K",
+    "comments": "7,850",
     "url": "https://www.instagram.com/p/Df_GhqWRtzL/",
     "source_url": "https://www.instagram.com/p/Df_GhqWRtzL/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1774,7 +1983,10 @@
     "tier": "top",
     "bottom_only": false,
     "usable": true,
-    "stale": true
+    "stale": true,
+    "interaction_score": 190250,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "C05",
@@ -1782,8 +1994,8 @@
     "age": "12d",
     "outlier": "2205.2x",
     "views": "1.08M",
-    "likes": "",
-    "comments": "",
+    "likes": "3,135",
+    "comments": "201",
     "url": "https://www.instagram.com/p/DgNzml1hrii/",
     "source_url": "https://www.instagram.com/p/DgNzml1hrii/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1804,7 +2016,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 4140,
+    "interaction_check": "comments 201 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "S3C-DgNlYH",
@@ -1829,11 +2044,13 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "floor mobility: agelessella.nad 73x, thrivingwithdiane 771x; gentle movement: susan.radcliffe.health 73x, miajoneswellness 67x",
     "note": "Mirror of S3-DgNlYH for CEC under D-027 (MSL walking/mobility formats in calm-evening framing): slow evening stretch at the kitchen counter, Evelyn or Evelyn & Walt, calm pacing; structure only.",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "interaction_score": 41390,
+    "interaction_check": "comments 218 < 300"
    },
    {
     "id": "C06",
@@ -1841,8 +2058,8 @@
     "age": "2w",
     "outlier": "99x+",
     "views": "767.7K",
-    "likes": "",
-    "comments": "",
+    "likes": "5,168",
+    "comments": "30",
     "url": "https://www.instagram.com/p/DgFUJXzhQFD/",
     "source_url": "https://www.instagram.com/p/DgFUJXzhQFD/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1861,7 +2078,10 @@
     "status": "expiring",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 5318,
+    "interaction_check": "comments 30 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "C07",
@@ -1869,8 +2089,8 @@
     "age": "2w",
     "outlier": "35.2x",
     "views": "317.1K",
-    "likes": "",
-    "comments": "",
+    "likes": "5,386",
+    "comments": "337",
     "url": "https://www.instagram.com/p/DgVIaNPxO0R/",
     "source_url": "https://www.instagram.com/p/DgVIaNPxO0R/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1889,7 +2109,10 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "interaction_score": 7071,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "C08",
@@ -1897,8 +2120,8 @@
     "age": "2w",
     "outlier": "37.0x",
     "views": "166.7K",
-    "likes": "",
-    "comments": "",
+    "likes": "6,022",
+    "comments": "347",
     "url": "https://www.instagram.com/p/DgJPx2DI6YC/",
     "source_url": "https://www.instagram.com/p/DgJPx2DI6YC/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -1917,7 +2140,10 @@
     "status": "expiring",
     "tier": "standard",
     "bottom_only": false,
-    "usable": false
+    "usable": false,
+    "interaction_score": 7757,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    }
   ],
   "animated_comparison": [
@@ -1940,7 +2166,9 @@
     "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
     "tier": "top",
     "usable": true,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "own riser"
    },
    {
     "id": "A02",
@@ -1961,7 +2189,9 @@
     "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
     "tier": "top",
     "usable": true,
-    "bottom_only": false
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "own riser"
    },
    {
     "id": "A03",
@@ -1991,8 +2221,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+"
+    "usable": false,
+    "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+",
+    "interaction_score": 665,
+    "interaction_check": "comments 133 < 300"
    },
    {
     "id": "A04",
@@ -2021,7 +2253,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 575,
+    "interaction_check": "comments 115 < 300"
    },
    {
     "id": "A05",
@@ -2051,8 +2285,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
-    "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+"
+    "usable": false,
+    "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+",
+    "interaction_score": 665,
+    "interaction_check": "comments 133 < 300"
    },
    {
     "id": "A06",
@@ -2060,8 +2296,8 @@
     "age": "6d",
     "outlier": "99x+",
     "views": "7.0M",
-    "likes": "",
-    "comments": "",
+    "likes": "27K",
+    "comments": "187",
     "url": "https://www.instagram.com/p/DgpfOfpN9vV/",
     "source_url": "https://www.instagram.com/p/DgpfOfpN9vV/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2080,7 +2316,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 27935,
+    "interaction_check": "comments 187 < 300",
+    "engagement_captured": "2026-12-13"
    }
   ],
   "transplant": [
@@ -2103,11 +2342,16 @@
     "tier": "top",
     "approved_until": "2026-12-21",
     "approved_note": "J5 transplant test approved by David Dec 7",
-    "usable": true,
+    "usable": false,
     "bottom_only": false,
     "src002": "SRC-002 H5 confirms (15.4M in 2 days); skill ck-vs-hooks",
     "est_posted": "2026-11-23",
-    "expires": "2027-01-22"
+    "expires": "2027-01-22",
+    "interaction_score": 110345,
+    "interaction_check": "interaction too low for its views (0.13 comments/1k, IS 7.0/1k)",
+    "likes": "100K",
+    "comments": "2,069",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T02",
@@ -2128,8 +2372,10 @@
     "tier": "top",
     "approved_until": "2026-12-21",
     "approved_note": "J5 transplant test approved by David Dec 7",
-    "usable": true,
-    "bottom_only": false
+    "usable": false,
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "T03",
@@ -2150,8 +2396,10 @@
     "tier": "top",
     "approved_until": "2026-12-21",
     "approved_note": "J5 transplant test approved by David Dec 7",
-    "usable": true,
-    "bottom_only": false
+    "usable": false,
+    "bottom_only": false,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "T04",
@@ -2175,9 +2423,14 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "problem -> solution reveals dominate General: blindhavenco 9503x, merquin_co 1642x"
+    "vh_evidence": "problem -> solution reveals dominate General: blindhavenco 9503x, merquin_co 1642x",
+    "interaction_score": 30240,
+    "interaction_check": "comments 248 < 300",
+    "likes": "29K",
+    "comments": "248",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T05",
@@ -2203,7 +2456,12 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "source reel still current: amavellebeauty DgNhr4lR0Yu 1177x"
+    "vh_evidence": "source reel still current: amavellebeauty DgNhr4lR0Yu 1177x",
+    "interaction_score": 18235,
+    "interaction_check": "comments 247 < 300",
+    "likes": "17K",
+    "comments": "247",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T06",
@@ -2229,7 +2487,12 @@
     "bottom_only": false,
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "no prototype-vs-final outliers in General/MMO"
+    "vh_evidence": "no prototype-vs-final outliers in General/MMO",
+    "interaction_score": 183200,
+    "interaction_check": "interaction qualified",
+    "likes": "172K",
+    "comments": "2,240",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T07",
@@ -2253,9 +2516,11 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "no \"don't let <audience> see this\" outliers in General/MMO"
+    "vh_evidence": "no \"don't let <audience> see this\" outliers in General/MMO",
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "T08",
@@ -2281,7 +2546,12 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "source reel still current: fuzzyfreaksusa 6345x"
+    "vh_evidence": "source reel still current: fuzzyfreaksusa 6345x",
+    "interaction_score": 88240,
+    "interaction_check": "interaction qualified",
+    "likes": "80K",
+    "comments": "1,648",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T09",
@@ -2305,9 +2575,14 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "source reel current (merquin_co 1947x) + DgLLsoAtVFW 6625x 16.6M"
+    "vh_evidence": "source reel current (merquin_co 1947x) + DgLLsoAtVFW 6625x 16.6M",
+    "interaction_score": 15990,
+    "interaction_check": "interaction too low for its views (0.09 comments/1k, IS 3.7/1k)",
+    "likes": "14K",
+    "comments": "398",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T10",
@@ -2315,8 +2590,8 @@
     "age": "14d",
     "outlier": "244.2x",
     "views": "2.00M",
-    "likes": "",
-    "comments": "",
+    "likes": "33K",
+    "comments": "83",
     "url": "https://www.instagram.com/p/DgIcSKKBpWO/",
     "source_url": "https://www.instagram.com/p/DgIcSKKBpWO/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2340,7 +2615,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 33415,
+    "interaction_check": "comments 83 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T11",
@@ -2348,8 +2626,8 @@
     "age": "18d",
     "outlier": "652.7x",
     "views": "148.2K",
-    "likes": "",
-    "comments": "",
+    "likes": "4,576",
+    "comments": "16",
     "url": "https://www.instagram.com/p/Df92kndxguv/",
     "source_url": "https://www.instagram.com/p/Df92kndxguv/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2371,7 +2649,10 @@
     "tier": "top",
     "bottom_only": false,
     "usable": false,
-    "stale": true
+    "stale": true,
+    "interaction_score": 4656,
+    "interaction_check": "comments 16 < 300",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T12",
@@ -2379,8 +2660,8 @@
     "age": "15d",
     "outlier": "18534.6x",
     "views": "9.44M",
-    "likes": "",
-    "comments": "",
+    "likes": "135K",
+    "comments": "3,435",
     "url": "https://www.instagram.com/p/DgGE3OzBP4c/",
     "source_url": "https://www.instagram.com/p/DgGE3OzBP4c/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2400,7 +2681,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 152175,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T13",
@@ -2429,7 +2713,9 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 0,
+    "interaction_check": "needs engagement data (likes + comments)"
    },
    {
     "id": "T14",
@@ -2437,8 +2723,8 @@
     "age": "13d",
     "outlier": "6624.8x",
     "views": "16.65M",
-    "likes": "",
-    "comments": "",
+    "likes": "50K",
+    "comments": "1,448",
     "url": "https://www.instagram.com/p/DgLLsoAtVFW/",
     "source_url": "https://www.instagram.com/p/DgLLsoAtVFW/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2459,7 +2745,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 57240,
+    "interaction_check": "interaction too low for its views (0.09 comments/1k, IS 3.4/1k)",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T15",
@@ -2467,8 +2756,8 @@
     "age": "2w",
     "outlier": "99x+",
     "views": "71.9M",
-    "likes": "",
-    "comments": "",
+    "likes": "169K",
+    "comments": "2,592",
     "url": "https://www.instagram.com/p/DgNRUHDxprF/",
     "source_url": "https://www.instagram.com/p/DgNRUHDxprF/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2487,7 +2776,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": false,
+    "interaction_score": 181960,
+    "interaction_check": "interaction too low for its views (0.04 comments/1k, IS 2.5/1k)",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T16",
@@ -2495,8 +2787,8 @@
     "age": "2w",
     "outlier": "99x+",
     "views": "22.5M",
-    "likes": "",
-    "comments": "",
+    "likes": "137K",
+    "comments": "31K",
     "url": "https://www.instagram.com/p/DgLxNK3xrOq/",
     "source_url": "https://www.instagram.com/p/DgLxNK3xrOq/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2515,7 +2807,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 292000,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T17",
@@ -2523,8 +2818,8 @@
     "age": "2w",
     "outlier": "99x+",
     "views": "78.4M",
-    "likes": "",
-    "comments": "",
+    "likes": "2M",
+    "comments": "11K",
     "url": "https://www.instagram.com/p/DgKBb5GRs7P/",
     "source_url": "https://www.instagram.com/p/DgKBb5GRs7P/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2543,7 +2838,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 2055000,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T18",
@@ -2551,8 +2849,8 @@
     "age": "2w",
     "outlier": "99x+",
     "views": "5.9M",
-    "likes": "",
-    "comments": "",
+    "likes": "249K",
+    "comments": "2,344",
     "url": "https://www.instagram.com/p/DgJhpW9R0L7/",
     "source_url": "https://www.instagram.com/p/DgJhpW9R0L7/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2571,7 +2869,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 260720,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T19",
@@ -2579,8 +2880,8 @@
     "age": "1w",
     "outlier": "99x+",
     "views": "54.8M",
-    "likes": "",
-    "comments": "",
+    "likes": "2M",
+    "comments": "6,451",
     "url": "https://www.instagram.com/p/Dgf3_CLzUK2/",
     "source_url": "https://www.instagram.com/p/Dgf3_CLzUK2/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2599,7 +2900,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 2032255,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    },
    {
     "id": "T20",
@@ -2607,8 +2911,8 @@
     "age": "1w",
     "outlier": "99x+",
     "views": "6.0M",
-    "likes": "",
-    "comments": "",
+    "likes": "216K",
+    "comments": "638",
     "url": "https://www.instagram.com/p/Dgk2chrIvgm/",
     "source_url": "https://www.instagram.com/p/Dgk2chrIvgm/",
     "hook": "(structure only; see structure notes; write our own lines)",
@@ -2627,7 +2931,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true
+    "usable": true,
+    "interaction_score": 219190,
+    "interaction_check": "interaction qualified",
+    "engagement_captured": "2026-12-13"
    }
   ],
   "nad_dfy": [
@@ -2658,7 +2965,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
-    "stale": true
+    "stale": true,
+    "interaction_score": 1226500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N102",
@@ -2687,7 +2996,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
-    "stale": true
+    "stale": true,
+    "interaction_score": 36065,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N103",
@@ -2716,7 +3027,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no daughter-styles-mom outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)",
-    "stale": true
+    "stale": true,
+    "interaction_score": 470500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N104",
@@ -2745,7 +3058,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
-    "stale": true
+    "stale": true,
+    "interaction_score": 5390,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N105",
@@ -2774,7 +3089,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
-    "stale": true
+    "stale": true,
+    "interaction_score": 50135,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N106",
@@ -2803,7 +3120,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no gym before/after two-clip outliers in MSL",
-    "stale": true
+    "stale": true,
+    "interaction_score": 40800,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N107",
@@ -2832,7 +3151,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "dancing at home: katie_wellness_tips 1316x, wellnesswithyoli 47x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 51500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N108",
@@ -2860,7 +3181,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x"
+    "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x",
+    "interaction_score": 5256,
+    "interaction_check": "likes 256 < 500"
    },
    {
     "id": "N203",
@@ -2888,7 +3211,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no event-backdrop close-up outliers in MSL"
+    "vh_evidence": "no event-backdrop close-up outliers in MSL",
+    "interaction_score": 4250,
+    "interaction_check": "comments 210 < 300"
    },
    {
     "id": "N204",
@@ -2916,7 +3241,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "coffee one-shot relatable: wellnesswithyoli 79x, katie_wellness_tips 75x"
+    "vh_evidence": "coffee one-shot relatable: wellnesswithyoli 79x, katie_wellness_tips 75x",
+    "interaction_score": 6535,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N205",
@@ -2944,7 +3271,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "labelled move lists: ageless_with_ava 105x"
+    "vh_evidence": "labelled move lists: ageless_with_ava 105x",
+    "interaction_score": 25500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N206",
@@ -2972,7 +3301,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "age-ledger relatable text: katie_wellness_tips 1316x"
+    "vh_evidence": "age-ledger relatable text: katie_wellness_tips 1316x",
+    "interaction_score": 8745,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N207",
@@ -3001,7 +3332,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "husband-at-door couple: ageless_with_ava 713x 2.17M, agelessella.nad 690x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 186500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N208",
@@ -3030,7 +3363,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "husband-at-door couple: ageless_with_ava 713x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 168000,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N209",
@@ -3059,7 +3394,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "husband-at-door couple: ageless_with_ava 713x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 20060,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N301",
@@ -3088,7 +3425,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "food lists: diet.xperts 412x 20.5M",
-    "stale": true
+    "stale": true,
+    "interaction_score": 33000,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N302",
@@ -3117,7 +3456,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no group-class Q&A outliers in MSL",
-    "stale": true
+    "stale": true,
+    "interaction_score": 81600,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N303",
@@ -3145,7 +3486,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "labelled move lists: ageless_with_ava 105x"
+    "vh_evidence": "labelled move lists: ageless_with_ava 105x",
+    "interaction_score": 18660,
+    "interaction_check": "comments 152 < 300"
    },
    {
     "id": "N305",
@@ -3174,7 +3517,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "walk + add: ageless_with_ava 105x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 30420,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N306",
@@ -3203,7 +3548,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "habit lists: wellnesswithyoli 79x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 22020,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N501",
@@ -3231,7 +3578,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no night-walk no-makeup outliers in Beauty"
+    "vh_evidence": "no night-walk no-makeup outliers in Beauty",
+    "interaction_score": 38400,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N502",
@@ -3260,7 +3609,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "selfie skincare-routine creators: sophiaskintips 87x, elenaskintips 115x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 145935,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N503",
@@ -3289,7 +3640,9 @@
     "usable": false,
     "stale": true,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no mom-filmed-by-daughter outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)"
+    "vh_evidence": "no mom-filmed-by-daughter outliers in Beauty (family hot only in MSL: wellnesswithyoli 1482x)",
+    "interaction_score": 83345,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N504",
@@ -3317,7 +3670,9 @@
     "bottom_only": true,
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "\"skip the needles\" angle: justin.gwang 71x 1.18M (our wording never says instead of Botox)"
+    "vh_evidence": "\"skip the needles\" angle: justin.gwang 71x 1.18M (our wording never says instead of Botox)",
+    "interaction_score": 7270,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N505",
@@ -3345,7 +3700,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "before/after close-up framing: thisuseris2pretty 522x"
+    "vh_evidence": "before/after close-up framing: thisuseris2pretty 522x",
+    "interaction_score": 3439,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N506",
@@ -3373,7 +3730,9 @@
     "bottom_only": true,
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "selfie routine lists: elenaskintips 115x, jae.kim.skin 14x"
+    "vh_evidence": "selfie routine lists: elenaskintips 115x, jae.kim.skin 14x",
+    "interaction_score": 58400,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N507",
@@ -3401,7 +3760,9 @@
     "bottom_only": true,
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x"
+    "vh_evidence": "close-up before/after framing: thisuseris2pretty 522x",
+    "interaction_score": 20700,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N508",
@@ -3429,7 +3790,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "recipe/routine keyword posts: ken.remedie 11x 1.6M"
+    "vh_evidence": "recipe/routine keyword posts: ken.remedie 11x 1.6M",
+    "interaction_score": 86800,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N509",
@@ -3457,7 +3820,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "no ice-water face outliers in Beauty"
+    "vh_evidence": "no ice-water face outliers in Beauty",
+    "interaction_score": 9915,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N510",
@@ -3486,7 +3851,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "recipe/smoothie posts: ken.remedie 11x 1.6M",
-    "stale": true
+    "stale": true,
+    "interaction_score": 273900,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N511",
@@ -3514,7 +3881,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no multi-clip before-story outliers in Beauty"
+    "vh_evidence": "no multi-clip before-story outliers in Beauty",
+    "interaction_score": 14700,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N512",
@@ -3543,7 +3912,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "no photo before/after outliers in Beauty (and \"aging backwards\" is banned wording)",
-    "stale": true
+    "stale": true,
+    "interaction_score": 33500,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N513",
@@ -3571,7 +3942,9 @@
     "bottom_only": true,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no photo-carousel outliers in Beauty"
+    "vh_evidence": "no photo-carousel outliers in Beauty",
+    "interaction_score": 22100,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N514",
@@ -3599,7 +3972,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "no guess-my-age outliers in Beauty (MSL only: ageless_with_ava 203x)"
+    "vh_evidence": "no guess-my-age outliers in Beauty (MSL only: ageless_with_ava 203x)",
+    "interaction_score": 14980,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N601",
@@ -3628,7 +4003,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "aging-frustrations list: agelessnora 605x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 32065,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N602",
@@ -3656,7 +4033,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 cold",
-    "vh_evidence": "no street-walk age outliers in Beauty"
+    "vh_evidence": "no street-walk age outliers in Beauty",
+    "interaction_score": 18635,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N603",
@@ -3685,7 +4064,9 @@
     "usable": false,
     "vh_check": "2026-12-13 cold",
     "vh_evidence": "\"nobody told us to slow down\" couple: ageless_with_ava 713x, agelessella.nad 690x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 57270,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N604",
@@ -3713,7 +4094,9 @@
     "bottom_only": false,
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "80s-song nostalgia: ageless_with_ava 302x 1.07M"
+    "vh_evidence": "80s-song nostalgia: ageless_with_ava 302x 1.07M",
+    "interaction_score": 174600,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N605",
@@ -3742,7 +4125,9 @@
     "usable": true,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "relatable 50s humor one shot: katie_wellness_tips 1316x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 148800,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N607",
@@ -3770,7 +4155,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "dancing at home: katie_wellness_tips 1316x"
+    "vh_evidence": "dancing at home: katie_wellness_tips 1316x",
+    "interaction_score": 67630,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N608",
@@ -3799,7 +4186,9 @@
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
     "vh_evidence": "dancing / act your age: wellnesswithyoli 47x",
-    "stale": true
+    "stale": true,
+    "interaction_score": 18680,
+    "interaction_check": "interaction qualified"
    },
    {
     "id": "N609",
@@ -3827,7 +4216,9 @@
     "bottom_only": false,
     "usable": false,
     "vh_check": "2026-12-13 confirmed",
-    "vh_evidence": "parent-with-adult-kids age labels: wellnesswithyoli 1482x"
+    "vh_evidence": "parent-with-adult-kids age labels: wellnesswithyoli 1482x",
+    "interaction_score": 22580,
+    "interaction_check": "interaction qualified"
    }
   ],
   "longform": [
@@ -3853,7 +4244,11 @@
     "usable": true,
     "est_posted": "2026-12-08",
     "tier_override": "top",
-    "override_basis": "D-073: David ordered these long-form videos recreated (Dec 13, 6:17 PM); long form judged on keyword DMs per 1,000 views, not the short-form 50x/1M rule"
+    "override_basis": "D-073: David ordered these long-form videos recreated (Dec 13, 6:17 PM); long form judged on keyword DMs per 1,000 views, not the short-form 50x/1M rule",
+    "likes": 1638,
+    "comments": 789,
+    "interaction_score": 5583,
+    "interaction_check": "interaction qualified"
    },
    {
     "category": "beauty",
@@ -3877,7 +4272,12 @@
     "usable": true,
     "est_posted": "2026-12-08",
     "tier_override": "top",
-    "override_basis": "D-073: David ordered these long-form videos recreated (Dec 13, 6:17 PM); long form judged on keyword DMs per 1,000 views, not the short-form 50x/1M rule"
+    "override_basis": "D-073: David ordered these long-form videos recreated (Dec 13, 6:17 PM); long form judged on keyword DMs per 1,000 views, not the short-form 50x/1M rule",
+    "likes": 1700,
+    "comments": 893,
+    "shares": 620,
+    "interaction_score": 8025,
+    "interaction_check": "interaction qualified"
    },
    {
     "category": "beauty",
@@ -3901,7 +4301,11 @@
     "usable": true,
     "est_posted": "2026-12-08",
     "tier_override": "top",
-    "override_basis": "D-073: David ordered these long-form videos recreated (Dec 13, 6:17 PM); long form judged on keyword DMs per 1,000 views, not the short-form 50x/1M rule"
+    "override_basis": "D-073: David ordered these long-form videos recreated (Dec 13, 6:17 PM); long form judged on keyword DMs per 1,000 views, not the short-form 50x/1M rule",
+    "likes": 886,
+    "comments": 383,
+    "interaction_score": 2801,
+    "interaction_check": "interaction qualified"
    },
    {
     "category": "beauty",
@@ -3923,7 +4327,11 @@
     "format": "long form reveal + store routine",
     "tier": "standard",
     "usable": false,
-    "est_posted": "2026-11-29"
+    "est_posted": "2026-11-29",
+    "likes": 309,
+    "comments": 87,
+    "interaction_score": 744,
+    "interaction_check": "comments 87 < 300"
    },
    {
     "category": "beauty",
@@ -3945,7 +4353,11 @@
     "format": "long form pain-hook selfie",
     "tier": "standard",
     "usable": false,
-    "est_posted": "2026-12-06"
+    "est_posted": "2026-12-06",
+    "likes": 130,
+    "comments": 146,
+    "interaction_score": 860,
+    "interaction_check": "comments 146 < 300"
    },
    {
     "category": "beauty",
@@ -3967,17 +4379,21 @@
     "format": "long form salon two-person demo",
     "tier": "standard",
     "usable": false,
-    "est_posted": "2026-12-03"
+    "est_posted": "2026-12-03",
+    "likes": 338,
+    "comments": 126,
+    "interaction_score": 968,
+    "interaction_check": "comments 126 < 300"
    }
   ]
  },
  "checked": "2026-12-13",
  "usable_counts": {
-  "beauty": 19,
-  "health_msl": 16,
-  "health_cec": 5,
-  "animated_comparison": 6,
-  "transplant": 17,
+  "beauty": 10,
+  "health_msl": 6,
+  "health_cec": 2,
+  "animated_comparison": 2,
+  "transplant": 7,
   "nad_dfy": 8,
   "longform": 3
  },
