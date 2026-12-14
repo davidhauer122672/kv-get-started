@@ -5898,5 +5898,44 @@
   "history": [
    "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Joan and Ray kitchen dance, spin, cheek-to-cheek sway) from a Nano Banana 3 start frame with Flow Characters Joan MSL + Ray MSL; first try; prompt PASS-stamped (D-072); 720p download (Flow UI no longer shows a separate upscale), rendered to 1080x1920 with beats_render via pipeline.py render; 8 s (D-051: no measured length -> 7-10 s); pain hook from frame 1 + comment reason; one channel (D-017)"
   ]
+ },
+ {
+  "format": "video",
+  "test_arm": "copy",
+  "remake_of": null,
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-15",
+  "credits": 0,
+  "lane": "B",
+  "id": "CEC_F04",
+  "page": "CEC",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format_id": "S3C-DezQMY",
+  "format_source": {
+   "account": "yourcoachsusie",
+   "library_id": "S3C-DezQMY",
+   "outlier": "213K likes (formats_check Dec 15: USE, expiring Dec 21)",
+   "recipe": "ck-health-shortform-formats: walk, then add a labelled strength move (CEC evening-walk version); Dec 15 CEC FB 14:20 middle",
+   "length_s": null
+  },
+  "cover_offset_ms": 6000,
+  "slot": "14:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "flow_credits": 10,
+  "caption": "Legs stiff after sitting all evening? \ud83e\udde3\nA gentle after-dinner habit: one slow lap of the hallway, then 5 slow sit-to-stands from a sturdy chair, arms folded, feet flat. Go at your own pace and skip anything that doesn't feel right; check with your doctor first if you have joint or balance concerns.\nDo you have a little after-dinner move? Share it below \ud83d\udc47\nTap follow for more slow, calm evenings with Evelyn\nAI-generated video. Evelyn is an AI character.\n#calmevenings #over60 #gentlemovement #eveningroutine\nGeneral education, not medical advice.",
+  "first_comment_fb": "Evelyn counts them out loud: one, two, three, four, five \ud83e\ude91 How many do you do?",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_F04_d15_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_F04_d15_up.mp4",
+  "history": [
+   "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Evelyn's hallway walk, sit-to-stand) from a Nano Banana 3 start frame with Flow Character Evelyn CEC; first try; prompt PASS-stamped (D-072); 8 s + 2 s moving punch-in cut-in from the same take (no freeze) = 10 s (D-051 7-10 s); beats_render 1080x1920; Read caption cue; one channel (D-017)"
+  ]
  }
 ]
