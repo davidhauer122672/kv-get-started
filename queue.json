@@ -5896,8 +5896,10 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F06_d15_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F06_d15_up.mp4",
   "history": [
-   "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Joan and Ray kitchen dance, spin, cheek-to-cheek sway) from a Nano Banana 3 start frame with Flow Characters Joan MSL + Ray MSL; first try; prompt PASS-stamped (D-072); 720p download (Flow UI no longer shows a separate upscale), rendered to 1080x1920 with beats_render via pipeline.py render; 8 s (D-051: no measured length -> 7-10 s); pain hook from frame 1 + comment reason; one channel (D-017)"
-  ]
+   "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Joan and Ray kitchen dance, spin, cheek-to-cheek sway) from a Nano Banana 3 start frame with Flow Characters Joan MSL + Ray MSL; first try; prompt PASS-stamped (D-072); 720p download (Flow UI no longer shows a separate upscale), rendered to 1080x1920 with beats_render via pipeline.py render; 8 s (D-051: no measured length -> 7-10 s); pain hook from frame 1 + comment reason; one channel (D-017)",
+   "2026-12-14 Flow morning run: Brain approved (Part 11 gates 1-10: usable TOP format, funnel matches the Dec 15 grid slot, approved facts only, labels, craft (pain hook frame 1, D-051 length, no freeze), cast rules (ages not spoken, no product use), originality (caption_scan clean after rewording), one channel + cap, qa_check PASS, every Flow prompt PASS-stamped and credit-guarded)"
+  ],
+  "brain": "approved 2026-12-14"
  },
  {
   "format": "video",
@@ -5930,13 +5932,15 @@
    "facebook": "pending"
   },
   "flow_credits": 10,
-  "caption": "Legs stiff after sitting all evening? \ud83e\udde3\nA gentle after-dinner habit: one slow lap of the hallway, then 5 slow sit-to-stands from a sturdy chair, arms folded, feet flat. Go at your own pace and skip anything that doesn't feel right; check with your doctor first if you have joint or balance concerns.\nDo you have a little after-dinner move? Share it below \ud83d\udc47\nTap follow for more slow, calm evenings with Evelyn\nAI-generated video. Evelyn is an AI character.\n#calmevenings #over60 #gentlemovement #eveningroutine\nGeneral education, not medical advice.",
+  "caption": "Legs feeling heavy after a long sit on the sofa? \ud83e\udde3\nA gentle after-dinner habit: one slow lap of the hallway, then 5 slow sit-to-stands from a sturdy chair, arms folded, feet flat. Go at your own pace and skip anything that doesn't feel right; check with your doctor first if you have joint or balance concerns.\nDo you have a little after-dinner move? Share it below \ud83d\udc47\nTap follow for more slow, calm evenings with Evelyn\nAI-generated video. Evelyn is an AI character.\n#calmevenings #over60 #gentlemovement #eveningroutine\nGeneral education, not medical advice.",
   "first_comment_fb": "Evelyn counts them out loud: one, two, three, four, five \ud83e\ude91 How many do you do?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/CEC_F04_d15_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/CEC_F04_d15_up.mp4",
   "history": [
-   "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Evelyn's hallway walk, sit-to-stand) from a Nano Banana 3 start frame with Flow Character Evelyn CEC; first try; prompt PASS-stamped (D-072); 8 s + 2 s moving punch-in cut-in from the same take (no freeze) = 10 s (D-051 7-10 s); beats_render 1080x1920; Read caption cue; one channel (D-017)"
-  ]
+   "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Evelyn's hallway walk, sit-to-stand) from a Nano Banana 3 start frame with Flow Character Evelyn CEC; first try; prompt PASS-stamped (D-072); 8 s + 2 s moving punch-in cut-in from the same take (no freeze) = 10 s (D-051 7-10 s); beats_render 1080x1920; Read caption cue; one channel (D-017)",
+   "2026-12-14 Flow morning run: Brain approved (Part 11 gates 1-10: usable TOP format, funnel matches the Dec 15 grid slot, approved facts only, labels, craft (pain hook frame 1, D-051 length, no freeze), cast rules (ages not spoken, no product use), originality (caption_scan clean after rewording), one channel + cap, qa_check PASS, every Flow prompt PASS-stamped and credit-guarded)"
+  ],
+  "brain": "approved 2026-12-14"
  },
  {
   "format": "video",
@@ -5969,12 +5973,14 @@
    "facebook": "pending"
   },
   "flow_credits": 30,
-  "caption": "Brows vanish in every holiday photo? \ud83c\udf84\nKayla asked her mom first, then showed her the trick right there in the aisle: press, lift, done. A brow stamp gives fuller-looking brows in seconds, no steady hand needed, and it's a sweet little self-care gift idea for mom this Christmas.\nStamp or pencil? Comment 1 for stamp, 2 for pencil \ud83d\udc47\nFollow for brow ideas that fit real mornings\nAI-generated demo video. Dee and Kayla are AI characters. Results vary.\n#browstamp #over50beauty #holidaybrows #giftsformom",
+  "caption": "Brows vanish in every holiday photo? \ud83c\udf84\nKayla asked her mom first, then showed her the trick right there in the aisle: press, lift, done. A brow stamp gives fuller-looking brows in seconds, no steady hand needed, and it's a sweet little self-care gift idea for mom this Christmas.\nStamp or pencil? Comment 1 for stamp, 2 for pencil \ud83d\udc47\nFollow Dee and Kayla for their next aisle surprise\nAI-generated demo video. Dee and Kayla are AI characters. Results vary.\n#browstamp #over50beauty #holidaybrows #giftsformom",
   "first_comment_fb": "Team 1 or team 2? \ud83d\udc40 And who else gets their brow tips from their daughter?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_F01_d15_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_F01_d15_up.mp4",
   "history": [
-   "2026-12-14 Flow morning videos (lane B, D-033): 3 x Veo 3.1 Lite 8 s Frames shots (consent: Kayla offers the stamp and Dee nods; stamp press with an onlooker; hand-mirror reveal and hug) from Nano Banana 3 start frames (shots 2-3 referenced on the chosen shot-1 frame); shot 1 failed once with Flow 'audio generation failed' (refunded) and was retaken once with a shorter prompt; all prompts PASS-stamped (D-072); cut 5.5 + 8 + 7.5 = 21 s (D-051: B22 length_s 21); Christmas bed (4.8), centered pain hook + comment reason, AI demo label; beats_render 1080x1920; one channel (D-017)"
-  ]
+   "2026-12-14 Flow morning videos (lane B, D-033): 3 x Veo 3.1 Lite 8 s Frames shots (consent: Kayla offers the stamp and Dee nods; stamp press with an onlooker; hand-mirror reveal and hug) from Nano Banana 3 start frames (shots 2-3 referenced on the chosen shot-1 frame); shot 1 failed once with Flow 'audio generation failed' (refunded) and was retaken once with a shorter prompt; all prompts PASS-stamped (D-072); cut 5.5 + 8 + 7.5 = 21 s (D-051: B22 length_s 21); Christmas bed (4.8), centered pain hook + comment reason, AI demo label; beats_render 1080x1920; one channel (D-017)",
+   "2026-12-14 Flow morning run: Brain approved (Part 11 gates 1-10: usable TOP format, funnel matches the Dec 15 grid slot, approved facts only, labels, craft (pain hook frame 1, D-051 length, no freeze), cast rules (ages not spoken, no product use), originality (caption_scan clean after rewording), one channel + cap, qa_check PASS, every Flow prompt PASS-stamped and credit-guarded)"
+  ],
+  "brain": "approved 2026-12-14"
  }
 ]
