@@ -27,7 +27,7 @@ Joan never says she takes or uses a product, never claims credentials, ages only
 on every post, #ad and doctor line on product posts. Competitors' invented life stories ("after raising two kids on my
 own") are not copied.
 
-## Proposal for David (not live until approved)
-P-024: change the ENERGY and STRONG first DMs to lead with a free 1-page routine (5-minute energy routine / 5-minute
+## Approved and live (David, Dec 14 2:13 PM "go forward")
+P-024 (done): changed the ENERGY and STRONG first DMs to lead with a free 1-page routine (5-minute energy routine / 5-minute
 strength routine), then the product as one step with #ad, and add "Follow so I can reach you" to every keyword caption.
 Expected: comments per 1,000 views up from about 0.5 toward 2-5.

@@ -63,3 +63,11 @@ when the chat has been inactive 15+ minutes, so a very fast YES may need a manua
   50% commission) with #ad + FDA + doctor disclosure.
 - CALM: magnesium removed; opener now gives a calm step + NAD+ ask-first; reply step sends NAD+.
 - ENERGY and WINDDOWN unchanged (NAD+). Magnesium offer left in the agent's offer list but no trigger sends it.
+
+## Dec 14 2026 2:20 PM: ENERGY and STRONG lead with a free routine (David approved "go forward", from the viral niche scan)
+- ENERGY opener: free 5-Minute Energy Routine (5 moves, no link) + "Want to see the NAD+ we feature too? (#ad, affiliate
+  link) Reply YES" + AI/education line. Reply step unchanged: ArtNaturals NAD+ (Amazon). The old sleep-checklist link is gone
+  from ENERGY (WINDDOWN still sends the checklist).
+- STRONG opener: free 5-Minute Strength Routine (5 moves) + approved creatine wording + "Reply YES" + AI/education line.
+  Reply step unchanged: ArtNaturals Creatine Gummies (Amazon). Both openers are now link-free (true ask-first).
+- Captions should promise "the free 5-minute routine" first, the product second, plus "Follow so my message reaches you".
