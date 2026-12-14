@@ -41,3 +41,6 @@ Rules:
   consistency and speed, so the name and logo go on every page.
 - Money goes to Coastal Key Property Management LLC's Stripe; David signs in to create the Payment Link (Stripe 2FA should be
   turned back on first).
+
+- Dec 14 18:45 ET (David "yes"): YouTube is the kids cartoon channel. The 20 old Glow & Brow Lab beauty Shorts were set to
+  Private (none deleted; checked in Studio, 21 of 21 rows). Only Nubbin & Tock episodes are public from here on.
