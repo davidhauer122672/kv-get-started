@@ -8,6 +8,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 ## Run log and candidate lessons
+- 2026-12-14 17:22 ET run: IG MSL + IG GBL, TikTok MSL + GBL, YouTube (last 48 h): 0 replies sent; 0 unanswered outside top-level comments (only the pages' own first comments and two already-answered keyword tests). Facebook: no comment read route in Windsor.
 
 ## Retired versions
 (none)
