@@ -4375,7 +4375,8 @@
   "date": "2026-12-13",
   "slot": "20:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:buffer:6b1f44fc4e5641fbccf77bfa",
+   "first_comment": "ok:ig"
   },
   "credits": 32.5,
   "lane": "D",
@@ -4640,7 +4641,8 @@
   "date": "2026-12-13",
   "slot": "20:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b1f4507bee0e9daae14b373",
+   "first_comment": "skip:tiktok"
   },
   "credits": 0,
   "lane": "E",
