@@ -5696,5 +5696,42 @@
   "caption_tiktok": "How to get up off the floor after 50:\nProblem: getting up off the floor feels harder every year \ud83d\ude05\nRay's way up: roll onto your side, come up onto one knee, put a hand on that knee, then stand slowly with something sturdy nearby.\nGo slowly and check with your doctor first if you have joint or balance problems.\nWhich step is the tricky one for you? \ud83d\udc47\nFollow for easy everyday strength after 50\nAI-generated video. Ray is an AI character.\n#over50fitness #mobility #getupoffthefloor #strongafter50\nGeneral education, not medical advice.",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R27_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R27_d14_up.mp4"
+ },
+ {
+  "id": "MSL_R28",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "M10",
+  "format_source": {
+   "account": "wellnesswithyoli",
+   "library_id": "M10",
+   "outlier": "2.90M views, 36K likes, 598 comments (formats_check Dec 14: USE)",
+   "recipe": "format_recipes.md HEALTH R1 (age-label lineup)"
+  },
+  "test_arm": "copy",
+  "remake_of": "MSL_X17",
+  "cover_offset_ms": 1000,
+  "caption": "Ever been told you're too old for matching pajamas? \ud83c\udf84\nJoan and Ray's December rule: one silly tradition a week keeps the evenings light, from matching plaid to a living-room dance before the TV goes off.\nWhat's your family's silliest holiday tradition? \ud83d\udc47\nSubscribe for more evenings after 50\nAI-generated video. Joan and Ray are AI characters.\n#shorts #over50couple #christmaspajamas #holidaytraditions\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "18:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R28_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R28_d14_up.mp4"
  }
 ]
