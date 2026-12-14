@@ -5658,5 +5658,43 @@
   "first_comment": "Popcorn and a warm mug win it for us \ud83c\udf7f Which team are you tonight?",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R26_d14_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R26_d14_up.mp4"
+ },
+ {
+  "id": "MSL_R27",
+  "page": "MSL",
+  "channel": "tiktok",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "T17",
+  "format_source": {
+   "account": "noctishield",
+   "library_id": "T17",
+   "outlier": "78.4M views, 2M likes, 11K comments (formats_check Dec 14: USE, D-076 qualified)",
+   "recipe": "one-word 'Problem' hook on a pained face -> POV fix -> relief (J5 transplant arm)"
+  },
+  "test_arm": "transplant",
+  "remake_of": "MSL_X10",
+  "cover_offset_ms": 1000,
+  "caption": "How to get up off the floor after 50:\nProblem: getting up off the floor feels harder every year \ud83d\ude05\nRay's way up: roll onto your side, come up onto one knee, put a hand on that knee, then stand slowly with something sturdy nearby.\nGo slowly and check with your doctor first if you have joint or balance problems.\nWhich step is the tricky one for you? \ud83d\udc47\nFollow for easy everyday strength after 50\nAI-generated video. Ray is an AI character.\n#over50fitness #mobility #getupoffthefloor #strongafter50\nGeneral education, not medical advice.",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-14",
+  "slot": "13:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "credits": 0,
+  "lane": "E",
+  "history": [
+   "2026-12-13 production 19:41 (Dec 14 grid): J5 transplant arm MSL (T17), re-cut of our own Higgsfield clips (no burned text), beats_render, 0 credits; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+  ],
+  "brain": "approved 2026-12-14",
+  "caption_tiktok": "How to get up off the floor after 50:\nProblem: getting up off the floor feels harder every year \ud83d\ude05\nRay's way up: roll onto your side, come up onto one knee, put a hand on that knee, then stand slowly with something sturdy nearby.\nGo slowly and check with your doctor first if you have joint or balance problems.\nWhich step is the tricky one for you? \ud83d\udc47\nFollow for easy everyday strength after 50\nAI-generated video. Ray is an AI character.\n#over50fitness #mobility #getupoffthefloor #strongafter50\nGeneral education, not medical advice.",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R27_d14_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R27_d14_up.mp4"
  }
 ]
