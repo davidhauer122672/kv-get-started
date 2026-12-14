@@ -4222,7 +4222,8 @@
   "date": "2026-12-13",
   "slot": "21:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:buffer:6b1f530bcc218f1d97e06c7e",
+   "first_comment": "err:buffer refuses firstComment on Facebook reels"
   },
   "credits": 0,
   "lane": "E",
@@ -4260,7 +4261,7 @@
   "date": "2026-12-13",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1f5328409ff95798a77708 (windsor daily limit)"
   },
   "credits": 0,
   "lane": "E",
@@ -4681,7 +4682,7 @@
   "date": "2026-12-13",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b1f53255764005428b48cc5 (windsor daily limit)"
   },
   "credits": 0,
   "lane": "E",
