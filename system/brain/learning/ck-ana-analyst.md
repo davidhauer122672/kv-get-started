@@ -5,6 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-09) A01 posts win on watch time, not engagement: like rate 0.2-0.65% on 6 A01 posts incl. a 37.7k-view riser (GBL_A01, GBL_A02, MSL_A02, GBL_R01, GBL_R02, MSL_R01). Score A01 risers on views/watch, and report the like-rate gap as the 'Better' item.
 - (2026-12-10) Score re-cuts on skip rate against the riser's own length: 6-10 s re-cuts of A01 sit at 31-63% skip (GBL_R01 31%, GBL_R02 33%, MSL_R01 39%, GBL_R03 63%) while the 20 s files hold 18.5-23.7% (GBL_A01, GBL_A02, GBL_A01_RP1). Flag any cut under 23 s as the likely cause before blaming the format.
 - (2026-12-11) Score a carousel against the reels in the same slot and day: on these accounts 12 of 12 carousels read 0-51 views/impressions at 9-48 h (MSL_K01-K05, GBL_K01-K04, IG + FB) while same-day 23 s reels read 96-1,676. Report carousel slots as lost reach; the lane change itself is David's (P-014).
+- (2026-12-13) Score one-shot cast scene reels on Instagram as likely 24 h fails and say so in the Better note: 5 of 5 read 86-189 IG views at 50-75% skip (MSL_X09, GBL_X06, MSL_X13, MSL_F04, GBL_X09) while A01-family duels on the same pages read 1,250-4,570 the same days. Format choice stays the Brain's (Part 11).
 
 ## Improvement Policies
 (none)
@@ -34,3 +35,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-12 evening review): 'specific-mistake hook beats generic hooks on the same footage' - one riser (GBL_R15) vs two comparators in different slots and ages (GBL_R16 ~6 h old); re-propose after the GBL_R15 G5 set's 24 h reads (Dec 14).
 
 - 2026-12-13 (production 19:41, Dec 14 items): Scored Dec 12 at 24 h under D-076: RISING MSL_V01 (5.8 sends+saves/1k), MSL_V02 (3.1/1k); FAIL both bottoms (GBL_X07 skip 79%, MSL_F03 87 views) and all FB posts. Candidate lesson: when a cast one-shot reel goes on IG, it fails the 24 h line (5 of 5: MSL_X09, GBL_X06, MSL_X13, MSL_F04, GBL_X09, 86-188 views, skip 50-75%) while A01-family duels on the same page read 1,250-4,570; evidence ids above.
+- PROMOTED (2026-12-13 evening review): one-shot cast reels on IG (see Active lessons).

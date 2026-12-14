@@ -90,12 +90,12 @@
   "source": "buffer includeMetrics read 00:4x UTC Dec 14 (FB views = impressions; IG cross-checked with Windsor instagram, same figures)"
  },
  {
-  "code": "GBL_LF01B",
+  "code": "GBL_LF01",
   "page": "GBL",
   "platform": "instagram",
   "funnel": "bottom",
-  "format_id": "LF-D",
-  "slot": "20:22",
+  "format_id": "longform-neverever",
+  "slot": "17:26 (outside grid)",
   "posted": "2026-12-13T22:26",
   "views": 0,
   "likes": 0,

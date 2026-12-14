@@ -31,3 +31,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-12 evening review): see Active lessons.
 
 - 2026-12-13 (production 19:41, Dec 14 items): 97-row snapshot (metrics/2026-12-14.json) from Buffer includeMetrics, Windsor IG matched; TT/FB/YT Dec 13 rows still at-send zeros. Candidate lesson: none new (Buffer = Windsor on IG already active).
+- INCIDENT (2026-12-13 evening review, minor, data): system/metrics/2026-12-14.json labelled IG media 18122602100167084 (posted 22:26 UTC Dec 13) as GBL_LF01B; it is GBL_LF01 (GBL_LF01B is unposted, queued Dec 14 20:22). Corrected in the snapshot by the evening review. Check the IG media id against queue.json/posts_log before labelling.

@@ -41,3 +41,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (improvement shift 03 ET): MSL_R19 'helps too' line reworded (implied swelling outcome); 3 Dec 14 bottom captions drafted (WINDDOWN, BROWS, UNWIND). Result: qa_check PASS on all 4; 2 CTA lines collided (0.87 vs MSL_X18, 0.82 vs GBL_X07) on the first pass and were reworded to <= 0.73. Candidate lesson: keyword CTA lines that carry the fixed MAGIC checklist name start near 0.8 similarity, so open them with a different verb pattern ('Type X below and we message you') each day (evidence: 2 of 3 bottom CTAs today; needs 3+ items).
 
 - 2026-12-13 (production 19:41, Dec 14 items): Captions + 6 TikTok search-first openers (D-077 gate). Candidate lesson: none.
+- REJECTED (2026-12-13 evening review): 'open MAGIC-name CTA lines with a different verb pattern each day' - 2 items (MSL_X18, GBL_X07 collisions), below the 3-item bar; re-propose with a third collision.

@@ -31,3 +31,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-12 evening review): 'shared pattern held for new casts on first try' - 2 new-cast items (GBL_X09, CEC_X07), below the 3-item bar. Also not promoted: 'check every Veo shot to the last frame' (1 item, MSL_F04 S1).
 
 - 2026-12-13 (production 19:41, Dec 14 items): Packets GBL_X12, MSL_X19 (8 stills + 8 clips); MSL_X19 first audit FIX (CTA clip lacked 'Comment WINDDOWN' on_screen), fixed and PASS. Candidate lesson: on bottom packets, fill the CTA clip's on_screen with the keyword line before the first audit (1 FIX tonight).
+- REJECTED (2026-12-13 evening review): 'fill the CTA clip on_screen with the keyword line before the first audit' - 1 item (MSL_X19), below the bar.
+- INCIDENT (2026-12-13 evening review, minor, first-pass quality): MSL_X19 packet bounced once at ck-qac-prompt-audit (CTA clip lacked 'Comment WINDDOWN' on_screen); fixed and PASS before any submit. Counted in Monday's first-pass rate.

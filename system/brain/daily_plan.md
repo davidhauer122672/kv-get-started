@@ -44,6 +44,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-13 (morning plan 07:44) | 27 of 27 queued and Brain-approved (15 top / 10 middle / 2 bottom); 2 posted at 07:22 (MSL_F04 IG, MSL_R15 FB) | 0 since the Dec 12 close (Higgsfield balance 2,054.25 ultra, read this run); Flow not readable from the cloud run (last ~940) | Higgsfield **945.75 of 3,000** | month under pace (945.75 vs ~1,258 for Dec 1-13); Dec 13-31 has room for ~108/day | tonight's 19:41 production makes Dec 14 from the 03 ET slot map + bottom packets (~75 credits for the 3 bottoms) |
 | 2026-12-13 (Flow morning videos, lane B) | 2 videos for Dec 14 queued + approved: MSL_F05 (FB 07:20 top, M12, 30 s) and CEC_F03 (FB 09:20 top, C04, 27 s); lengths per D-051 (landed mid-run), so each got a 4th shot | **Flow 80** (8 Veo 3.1 Lite shots kept x 10; 1 'audio generation failed' output refunded, retaken once); Nano Banana 3 images 0 (32 frames + Walt CEC character portrait); Higgsfield 0 | Flow balance 950 -> **870** (read 14:3x UTC; cycle resets Jan 9) | at the 80/day lane B cap; 570 above the 300 reserve | Higgsfield 2,054.25 read this run (>= 90): no D-036 fallback; new Flow Character **Walt CEC** saved |
 | 2026-12-14 (made Dec 13 19:41) | 27 of 27 queued (24 made tonight + MSL_F05, CEC_F03, GBL_LF01B): 15 top / 9 middle / 3 bottom, 3 per channel, grid slots exactly | **Higgsfield 49** (8 gpt_image_2_6 stills x 0.75 = 6; 8 grok_video_v15_lite clips = 43 s x 1 credit); Flow 0 (not reachable from the cloud run) | Higgsfield balance 2,009.25 (after BH01 45) -> **1,960.25** (read 00:5x UTC Dec 14); **1,039.75 of 3,000** month to date | day under the ~108/day room; month under pace (1,039.75 vs ~1,355 for Dec 1-14); Dec 15-31 leaves ~115/day | 2 generated videos (MSL_X19 WINDDOWN bottom, GBL_X12 Brow Habit Choices part 4); 20 re-cuts + 2 G5 carousels at 0 credits |
+| 2026-12-13 CLOSED (evening review 21:13) | 24 of 27 Dec 13 grid posts out by 21:13, 3 firing at 21:22 (GBL_R31 FB, GBL_R32 YT, MSL_R22 YT) = 27 of 27 expected, one channel per post; **plus GBL_LF01 long form on GBL IG at 17:26 (outside the grid: GBL IG 4 posts, over the Part 2 cap; serious incident, ck-brain log)** and D-077 'We're on TikTok' text posts on MSL FB + GBL FB (David-approved D-077, not content slots) | Day total: Higgsfield 94 (GBL_BH01 hook test 45 + Dec 14 production 49); Flow ~306 est. (lane B 80 for Dec 14 + GBL_LF01 ~200 + GBL_LF01B 2 hook takes ~26; Flow not readable from the cloud run) | Higgsfield **1,039.75 of 3,000** (balance 1,960.25 ultra, read 00:5x UTC Dec 14); Flow ~506 this cycle est. (balance ~644 est., reserve 300) | month under pace (1,039.75 vs ~1,258 for Dec 1-13); Dec 14-31 leaves ~109/day Higgsfield | GBL_LF01B held (spoken-age hook, Part 5.2/14): Dec 14 GBL IG has 2 of 3 unless the morning plan refills the 20:20 bottom (brief below); 0 organic keyword comments; no new RISING (all Dec 13 posts < 24 h) |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -1656,3 +1657,51 @@ Done today: sops.py shift label + 50 agents rebuilt; WORKFLOWS shift = 5 items.
 - Done: GBL bio rewritten (follow promise + AI label); 3 pins (bathroom light 195 v / 6 likes, dark pencil 29% full watch, plucking 303 v / 9 likes); qa_check D-077 caption gate; MSL_R21 caption_tiktok search-first; FB posts on GBL + MSL pages pointing to TikTok; tracker + daily 1:37 PM scheduled run (trig_01Bkmqhrn73T5o5nEAGWzXrZ); 1 engagement comment posted.
 - Blocked: GBL display name locked until Dec 14 (run renames); MSL TikTok not signed in on web; Business switch needs David (terms + LLC documents); Dec 7 #ad Solae TikTok caption cannot be edited in Studio; IG bio links phone-only.
 - 20:55 MSL TikTok (signed in by David): name "Mind & Sleep Lab · Sleep 50+", bio "Follow for a bedtime swap every night 🌙 Over 50 · AI host · Not medical advice"; pinned age-joke (8.7 follows/1k), back-tight (5.1/1k), banana duel (25% full watch). 1 comment sent, not shown. Daily run now works on whichever account is signed in. GBL now signed out of Chrome; business verification waits for a GBL sign-in.
+
+## Evening review 2026-12-13 (21:13 ET; ck-ana-lead + ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> Brain)
+Sources: Windsor instagram 02:1x UTC Dec 14 (both IG accounts, cache_age empty; fresher than Buffer's 20:11 UTC IG refresh, e.g. GBL_X10
+1,261 vs 633); Windsor facebook_organic 02:1x UTC (MSL, GBL, CEC pages; impressions, 0 video views reported); TikTok/YouTube Dec 13 = Buffer
+at-send zeros (not readable; Windsor tiktok_organic has no per-video views field). Snapshot label fixed: IG media 18122602100167084 = GBL_LF01.
+**Volume (D-017):** grid 24 of 27 out by 21:13; GBL_R31 (FB), GBL_R32 (YT), MSL_R22 (YT) posted ok at 21:22 = 27 of 27. MSL IG 3, MSL FB 3, MSL TT 3, MSL YT 2+1, GBL IG **3 + GBL_LF01 = 4**,
+GBL FB 2+1, GBL TT 3, GBL YT 2+1, CEC FB 3; every item one channel. GBL_LF01 (long form, made and posted in the interactive session at 17:26,
+outside queue.json and qa_check, in the unused 15-18 window) put GBL IG over the 3-post cap (Part 2.1/2.2: long form counts inside the 3).
+D-077 TikTok-promo text posts on MSL FB and GBL FB (01:00 UTC) are David-approved program posts, not content slots.
+| post | ch | funnel | format_id | result (age) | read |
+|---|---|---|---|---|---|
+| **GBL_X10** | IG | middle | A01 (G5 of GBL_R15, part 3) | **1,261 views, reach 1,038, 5 likes, 2 saves, 10.2 s avg (44% of 23 s), skip 31.4% (~8 h)** | best on interaction (~5.5 likes+saves per 1k) |
+| **MSL_R18** | IG | middle | A01 | **1,445 views, reach 1,074, 4 likes, 1 save, 10.7 s, skip 36.2% (~9 h)** | most views |
+| GBL_X09 / MSL_F04 | IG | top | M10 / M13 (one-shot cast) | 189 (skip 59.8%) / 118 (skip 50%) | 24 h FAIL track (6th and 5th one-shot IG flop) |
+| MSL_X18 / GBL_X11 | IG | bottom | M11 WINDDOWN / S3-DfHl5m RADIANT | 16 / 16 views (~1-2 h) | too early; 0 keyword comments |
+| GBL_LF01 | IG | bottom (outside grid) | long form | 28 views, skip 73.1%, 4.7 s avg of 123 s (~4 h) | early FAIL track; compliance incident |
+| GBL_R25 / MSL_R15 / MSL_X16 | FB | top / top / middle | A01 / A01 / S3-Df2ych | 297 / 256 / 221 impressions, 0 reactions | |
+| CEC_F02 / CEC_R01 / MSL_X17 | FB | middle / middle / top | M11 / S3C-DezQMY / M10 | 163 / 108 / 105 impressions, 0 reactions | |
+| GBL_K06 | FB | top | A01 G5 carousel | 0 impressions (~9 h) | lost slot (carousel pattern, D-063) |
+| **CEC_X07** | FB | top | T13 (J5 arm) | **1 impression (~12 h)** | **worst** |
+| 6 TT + 5 YT | TT/YT | | | Buffer at-send zeros | not readable |
+By stage (readable IG + FB): top 966, middle 3,198, bottom 60 (all bottoms < 5 h). By channel: MSL IG 1,579, GBL IG 1,494 (+28 LF01), MSL FB 582,
+GBL FB 297, CEC FB 272. By format: A01 IG 1,261-1,445 vs one-shot cast IG 118-189; FB 0-297 impressions on every format, 0 reactions on 9 FB
+posts. Engagement under 2% on every post (best GBL_X10 0.6% likes, 0.7% incl. saves). Organic comments 0 on every post (the 1 IG comment is our
+own first comment); keyword comments 0, no click_spike. IG messaging-restriction check (D-045): not possible from this cloud run (no browser); no posting error in today's queue results.
+**24 h check (Dec 12 posts, done at 19:41, Windsor re-read unchanged):** RISING MSL_V01 (5.8 shares+saves/1k), MSL_V02 (3.1/1k); GBL_R15 4,572
+(8 shares) stays on G5. FAIL MSL_X13 102, GBL_X07 184 (skip 79%), MSL_F03 87, every Dec 12 FB post, TT/YT. **72 h review (Dec 10 posts):** no new
+WINNER (0 keyword comments, 0 clicks); GBL_A02 re-cut 2,670 the only post over the IG median; no topic or hook id at a second fail.
+**Remakes (G5):** risers MSL_V01, MSL_V02 and the GBL_A01 part-4 set are in the Dec 14 queue (MSL_R22 tonight; MSL_R23, R24, R25, X19, K06,
+K07; GBL_X12, R34, R35, R36), Brain-approved at 19:41. GBL_X10 is judged at 24 h (Dec 14 13:20). No new remake brief needed.
+**Held tonight (Brain, Part 11 gate 6, compliance):** GBL_LF01B (Dec 14 20:22 GBL IG bottom, not yet Brain-approved) opens with Dee saying
+"I'm sixty-two, and my skin looked tired and dull every afternoon. Here's what changed that." = spoken personal age + personal-result story
+(Part 5.2, Part 14). Platform set to held; it does not post. The long-form packets GBL_LF02, GBL_LF03, GBL_LF01C, GBL_LF01D and MSL_LF01 carry the
+same kind of spoken-age line: their PASS stamps do not stand; no long form goes to Flow until each hook line is rewritten (pain first, age only as an
+on-screen label) and re-audited.
+**Brief for the Dec 14 morning plan (G5/remake authority, D-066):** refill GBL IG 20:20 bottom (RADIANT, #ad) with a compliant item. First choice:
+re-edit GBL_LF01B without clip 1 (open on clip 2 "No fancy jar, no big spend..." with the pain line "Skin looking tired and dull by the afternoon?"
+as frame-1 on-screen text, D-072 pain in the first 25%), only if the LF01 clips are reachable from the run; otherwise a 0-credit lane E re-cut of the
+GBL_X11 RADIANT footage with a new hook, on-screen text, caption and cut. If neither passes qa_check, GBL IG runs 2 of 3 on Dec 14 (report the gap).
+**Bot lessons (D-029):** promoted 3: ck-ana-analyst (one-shot cast IG reels fail, 5 of 5), ck-str-plan-mgr (formats_check --date tomorrow at
+production start), ck-pro-editor (beat_y per footage from a frame check). Rejected 4: ck-cre-copy-mgr follow-line bank (conflicts with D-056 / D-021
+/ 6.5), ck-cre-caption-writer CTA verb pattern (2 items), ck-pro-prompt-eng CTA on_screen (1 item), ck-qac-health outcome-word check (1 item).
+**Incidents:** SERIOUS (ck-brain): GBL_LF01 shipped with a spoken age + invented family line and as GBL IG's 4th post. Minor: ck-qac-prompt-audit
+PASSed 6 spoken-age packets (none shipped from a PASS; LF01B held); ck-pro-prompt-eng MSL_X19 first-pass bounce; ck-ana-mgr mislabelled the LF01 metrics
+row. No production bot paused: the shipped item came from the interactive Brain session, not a bot's SOP run; the long-form lane is paused instead
+until re-audit, and the Brain's own rule change is David's (P-022, P-023). No SOP replaced (SOP changes on a Brain incident are David's).
+**Governance:** P-022 (spoken-age gate in prompt_audit + qa_check), P-023 (David's call on the live GBL_LF01 post and on long form outside the grid).
+**Compendium:** v1.35, compendium_check in sync; nothing recorded tonight.

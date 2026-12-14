@@ -30,3 +30,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (improvement shift 03 ET): read the Dec 13 health captions; flagged MSL_R19 'Going lighter on salty snacks helps too.' as an implied outcome under a swelling hook (6.1); fixed with the caption writer. Result: 1 claim issue caught before posting, 0 shipped. Candidate lesson: food-list captions under a symptom hook (A05) get checked for 'helps'/'for X' outcome words before queueing (evidence: 1 item; below the bar).
 
 - 2026-12-13 (production 19:41, Dec 14 items): Health captions: approved NAD+ and magnesium facts word for word on MSL_X19 / CEC_R03, doctor lines, footer; food lists carry no outcome words. Candidate lesson: none.
+- REJECTED (2026-12-13 evening review): 'check food-list captions under a symptom hook for helps/for-X outcome words' - 1 item (MSL_R19), below the bar; keep doing it as part of the existing 6.1 read.

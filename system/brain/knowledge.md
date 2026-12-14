@@ -122,3 +122,18 @@ REJECTED
 - 2026-12-12 · Our keyword bottom posts are not yet converting: 0 organic keyword comments on MSL_X09, GBL_X06 (Dec 11) and the
   Dec 12 bottoms so far; each shows only our own first comment. The D-038 line (10 keyword comments per 1,000 views) is at 0.
 - 2026-12-12 · Facebook reels still draw no interaction: 8 Dec 12 FB reels, 2-202 impressions, 0 reactions (CEC_F01 2 at ~12 h).
+
+## Evening review 2026-12-13 (21:13 ET; Windsor IG + FB read 02:1x UTC Dec 14; TT/YT not readable)
+PROVEN
+- 2026-12-13 · One-shot cast scene reels fail on Instagram, now 5 of 5 plus today's two early reads: MSL_X09 86, GBL_X06 138, MSL_X13 102,
+  MSL_F04 118 (skip 50%), GBL_X09 189 (skip 59.8%) vs A01-family duels on the same accounts the same days: MSL_R18 1,445 (skip 36%), GBL_X10 1,261
+  (skip 31%, 2 saves), GBL_R15 4,572. Keep IG top/middle slots on the duel and food-list family; one-shots only where the grid needs them off IG.
+- 2026-12-13 · Facebook reels still draw no interaction, 3 days running: 9 Dec 13 FB posts at 0-297 impressions, 0 reactions, 0 video views
+  (GBL_R25 297, MSL_R15 256, MSL_X16 221, CEC_F02 163, CEC_R01 108, MSL_X17 105, CEC_X07 1, GBL_K06 carousel 0).
+REJECTED
+- 2026-12-13 · Spoken-age hooks from the course long-form scripts ("I'm sixty-two...", "I'm fifty-eight... Here's what I changed") break Part 5.2 / 14
+  (ages only as on-screen labels; no invented personal stories). GBL_LF01 shipped with one (28 IG views, skip 73%, 4.7 s avg of 123 s at ~4 h, early);
+  GBL_LF01B held; 5 more packets need new hook lines. Open long form on the viewer's pain instead ("Skin looking tired by the afternoon?").
+- 2026-12-13 · Bottom posts still convert nothing: 0 organic keyword comments on every bottom since Dec 11 (Dec 12 GBL_X07 184 skip 79%, MSL_F03 87;
+  Dec 13 MSL_X18 16, GBL_X11 16, GBL_LF01 28 at < 5 h). D-038 line (10 per 1,000 views) still at 0.
+- 2026-12-13 · J5 arm CEC_X07 (T13 couple joke): 1 FB impression at ~12 h, worst post of the day (T13 no longer qualifies under D-076).

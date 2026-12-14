@@ -32,3 +32,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-12 evening review): see Active lessons.
 
 - 2026-12-13 (production 19:41, Dec 14 items): 24 captions; caption_scan flagged 41 non-safety near-repeats on the first pass (mostly follow lines and CTA questions), 15 lines reworded in the queue before commit. Candidate lesson: write follow lines from a per-page rotating bank; 14 of 15 collisions tonight were follow/CTA lines (evidence: caption_scan Dec 14 run).
+- REJECTED (2026-12-13 evening review): 'write follow lines from a per-page rotating bank' - a bank re-uses our own full sentences on the same page inside 7 days, which D-056 (sentence-repeat block), D-021 and Part 6.5 ('never reuse our own caption twice') forbid; vary the follow-line structure per item instead. Not a proposal: the rule is working as intended (it caught 15 repeats).

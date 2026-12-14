@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (Dec 13, Brain, D-074) Talking long form and the 3 serif-test talking shorts: edit with system/longform/render_longform.py --plan, caption_style serif; per-beat loudness + 10 ms fades are automatic; run voice_check.py on all talking clips before the edit.
+- (2026-12-13) On cartoon duel footage set beat_y / end_y per footage set from a 0.1 s / mid / end frame check before rendering: the default beat_y 1180 sat on the characters on both the brain (MSL_X19 family) and brow (GBL_X12 family) clips; moved to 880 / 1560 and 1380 / 1560, frame check 22/22 clean (D-064 safe zone).
 
 ## Improvement Policies
 (none)
@@ -24,3 +25,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (production 19:41, Dec 13 items): Christmas bed on brow + Dee & Kayla posts; 'Read caption' on middles/bottoms. Candidate lesson: none.
 
 - 2026-12-13 (production 19:41, Dec 14 items): Beat and end-cue heights moved off the characters (beat_y 880 / end_y 1560 on brain clips, 1380 / 1560 on brow clips). Candidate lesson: on cartoon duel clips, set beat_y per footage from a frame check (default 1180 sits on the characters).
+- PROMOTED (2026-12-13 evening review): beat_y per footage from a frame check (see Active lessons).
