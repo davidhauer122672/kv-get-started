@@ -55,17 +55,41 @@ and every other product are paused.
 Series ("start here"): pin 3 posts that state Joan's promise: "Small daily habits to feel stronger and more rested
 after 50. Follow for one a day."
 
-## 6. Quality standard (credits permitting)
-Credits on Dec 14: Higgsfield 1,960 (Ultra plan) + Google AI Pro (Flow, resets on the 9th, keep a 300 reserve).
-Budget: up to 90 credits a day (about 30 per post) instead of spreading ~100 over 27 posts.
-Per post:
-1. Script first: one pain point, one idea, hook in the first second, follow or keyword line at the end; original words
-   (formats modeled for shape only, D-004).
-2. Joan locked start frame (free Nano Banana stills), 2-3 video shots (Veo 3.1 Lite in Flow or Higgsfield), at most one
-   retake per shot, 1080p, on-screen captions, cover frame chosen first.
-3. Prompt audit (prompt_audit.py) before every paid render; qa_check.py (D-078 gate) before queueing.
-4. A post that fails the look check is remade, never posted with a known flaw.
-5. Winners (3x the account's average interactions) get 3 remakes within 72 h; losers' topics retire after 2 fails.
+## 6. Quality standard and daily credit limits (David, Dec 14 2026: use the credits in full for maximum quality)
+Balances Dec 14: Higgsfield 1,960.25 (Ultra, 3,000 a month, resets Jan 1); Google Flow 640 (+50 unlocked each day by the
+day's first generation, 1,000 monthly refill, resets Jan 9 7:01 AM). Credits left at a reset are lost, so they are spent.
+
+| Budget | Daily limit | Reserve kept | Why |
+|---|---|---|---|
+| Higgsfield | **105 a day** (Dec 14-31) | 60 | (1,960 - 60) / 18 days |
+| Google Flow | **70 a day** (Dec 14-Jan 8) | 100 | (640 - 100) / 26 days + the 50 daily unlock |
+| Total | **about 175 a day = about 58 per post** | | was about 4 per post on the 27-post plan |
+
+Recalculate both limits every Monday and after each reset: (balance - reserve) / days to reset (+50 for Flow).
+On Jan 1 Higgsfield refills to 3,000 = **about 95 a day** (3,000 - 60) / 31.
+
+### Where the credits go (per post, in this order)
+1. **Hook shot (first 2-3 s), premium:** best-quality Higgsfield video model the shot needs (models_explore; Kling,
+   Seedance or Veo tier), Joan's locked start frame, about 20-30 credits. The hook decides reach, so it gets the most.
+2. **Body shots:** 2-3 Veo 3.1 shots in Google Flow (Lite 10 each; Fast where lip sync or hands matter), start frames
+   made free with Nano Banana.
+3. **Retake budget:** one retake for any shot that fails the look check (face drift, hands, text, lip sync).
+4. **Finish:** Topaz/Higgsfield upscale to 1080p on every post (no longer only winners); clean voice on spoken lines.
+5. **Hook variants:** the bottom (offer) post gets a second hook version so the evening review can A/B it.
+Stills, scripts, captions and edits stay free. Never spend on a post that failed the script check.
+
+### Daily use check (so nothing is left on the table)
+- Flow morning run (8:07 AM, David's Mac) spends up to 70 Flow credits on the NEXT day's 3 posts: body shots + one
+  hook variant, saved to v/flow/<date>/ with a manifest; it must make at least one generation daily to unlock the +50.
+- Evening production (7:41 PM, cloud) spends up to 105 Higgsfield credits: premium hook shots, retakes, upscales, and
+  builds the 3 posts with the Flow shots.
+- If a day ends under 80% of either limit, the next run spends the difference on remakes of the best post or extra
+  hook variants. Never above the limit, never below a reserve.
+
+### Quality gates (unchanged)
+Script first (one pain point, hook in the first second, end line, original words); prompt_audit.py before paid renders;
+qa_check.py D-078 gate before queueing; 3 stills checked per video; a known flaw = remake. Winners (3x the account's
+average interactions) get 3 remakes within 72 h.
 
 ## 7. The three numbers that matter (weekly)
 1. Follows per 1,000 views (target 3).
