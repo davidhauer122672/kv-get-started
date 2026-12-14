@@ -37,6 +37,23 @@ MSL WINDDOWN
 - M4 (when David's store is live): "Liked the 7 nights? The full 30-Night Wind-Down Plan adds one small step a night, plus a tracker: <store link> General education, not medical advice."
 CEC UNWIND (Messenger, Meta Business Suite): same 4 steps; M3 = "#ad Magnesium glycinate we feature (affiliate link): <link> Talk to your doctor before starting a supplement."
 
+## 1b. What is live in EverSell (set up Dec 14 2026)
+- EverSell already has the sequence built in: an opening DM, "When they reply, send <product>", and an AI Agent that
+  follows up automatically (went quiet: 1 h and 12 h; after the offer: 3 h and 12 h), all inside Meta's 24 h window.
+- MSL: WINDDOWN and ENERGY openers now give the checklist + day-1 step and ask "Reply YES" before any link; on reply the
+  agent sends ArtNaturals NAD+ (Amazon). CALM was already ask-first -> Magnesium Glycinate. Agent rule added: "#ad" on every
+  link message + the worldwide NAD+ link for buyers outside the US. Test drive passed (disclosure + doctor line + Shop now button).
+- GBL: BROWS opener and both versions are ask-first; on reply -> Eyebrow Stamp Kit. The GBL agent had NO safety rules and
+  answered "is this a bot?" with "it's me" - fixed: 4 rules (AI page, no use/result claims; looks-only, no treatment
+  claims, results vary; #ad + affiliate disclosure + doctor line for supplements; no prices/pressure, one follow-up, no
+  medical advice) and "Say it's AI-made". Test drive passed (#ad first). RADIANT still sends the NAD+ link in the first
+  DM (no NAD+ offer exists in the GBL agent yet); HAIRLINE/NAILPEN not live.
+- EverSell stats Dec 14: MSL 17 leads in 7 days, 6 replies, 0 offers - all from people who DM'd the page directly, not
+  from keyword comments (every trigger shows 0 comment DMs in 30 days). The agent now offers when a product fits.
+- Per-keyword tracking: EverSell reports Sent / Opened / Replied / Got a link per trigger; read it weekly into
+  revenue_log.csv (keyword_dms, link_clicks). Amazon links are ViralHunter (maas) links, so per-page Amazon tags are not
+  ours to create; sales stay per ViralHunter dashboard.
+
 ## 2. Affiliate clicks (anonymous until captured)
 A click on an Amazon/Solae link cannot be followed up; we can only (a) measure it and (b) put a capture step before it.
 - Measure: one tracking ID per page + keyword where the program allows (Amazon tracking IDs in Associates/ViralHunter;

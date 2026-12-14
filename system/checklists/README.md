@@ -38,3 +38,8 @@ Health checklists end "General education, not medical advice." Never claim treat
 - GBL NAILPEN (Nail Pen Bundle, D-025): EverSell trigger ON Dec 8 (public reply "Sent! Check your DMs 💅"); NOT LIVE in qa_check until a DM test passes. Checklist:
   https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_PEN_7day.jpg
   Link: https://solaecosmetics.com/products/pen?sca_ref=12913817.EbBSHOpNql
+
+## Dec 14 2026 ask-first update (ck-dis-dm-ops, D-039 kept)
+WINDDOWN, ENERGY (MSL) and BROWS (GBL, all 3 versions) now send the checklist + one step + "Reply YES" first; the EverSell
+"When they reply, send" step sends the product with "#ad" and the affiliate disclosure (agent rules). CALM unchanged
+(already ask-first). RADIANT unchanged (link in first DM). Details: system/leads/OFFER_PLAYBOOK.md section 1b.
