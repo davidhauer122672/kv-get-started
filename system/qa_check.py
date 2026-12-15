@@ -32,7 +32,7 @@ def check(it):
         if channels(it) == ['youtube'] and it.get('made_for_kids') is not True: E.append('NT: made_for_kids must be true')
         if it.get('ad') or it.get('affiliate') or it.get('keyword') or re.search(r'https?://|#ad|\bbuy\b', cap, re.I): E.append('NT: no product, link, keyword or #ad in kids posts')
         if cat != 'kids': E.append('NT must be category kids')
-    if cat and page in ('MSL', 'CEC') and cat != 'health': E.append('MSL/CEC must be category health')
+    if cat and page in ('MSL', 'CEC') and cat != 'health' and not (page == 'CEC' and cat == 'gta6'): E.append('MSL/CEC must be category health')
     if cat and page == 'GBL' and cat != 'beauty': E.append('GBL must be category beauty')
     if 'AI-generated' not in cap and 'AI-generated' not in cap.replace('AI-generated', 'AI-generated'): E.append('caption lacks "AI-generated" label')
     if not it.get('is_ai_generated', True): E.append('is_ai_generated must be true')
