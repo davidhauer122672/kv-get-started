@@ -77,3 +77,8 @@ GBL TT 1,333 / MSL FB 1,286 / MSL TT 1,190 / CEC FB 909 / GBL FB 876 / GBL YT 65
 ## What does not change
 27 posts a day, 3 per channel, one channel per post, the slot hours, the funnel mix, the cast, the keywords, page
 names and the credit budget (D-010).
+
+## D-092 DM engine (Dec 14, 8:05 PM)
+- EverSell triggers "1" and "2" added on Mind & Sleep Lab and Glow & Brow Lab: every duel vote gets a public reply ("Team 1/2 ... Sent you a free gift in your DMs!") and a DM with the free checklist (MSL 7-Night Wind-Down, GBL 7-Day Soft-Brow), a follow ask and "reply ENERGY / BROWS" for the featured product (AI agent then sends the #ad pick). No product link in the opener.
+- WINDDOWN and BROWS DMs now end with a follow ask.
+- Before this, keyword triggers had 0 comments in 30 days; duel reels collect the "1"/"2" comments.
