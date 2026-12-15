@@ -33,3 +33,8 @@
 | 2026-12-14 | T-13 | weekly revenue & P&L: $0 recorded; chain breaks at keyword comments | ceo/reports/2026-12-14.md | CEO |
 | 2026-12-14 | T-10 | NT stage-0 free coloring pages spec + Kit copy | products/nt_coloring_pages_stage0.md | David to say go |
 | 2026-12-14 | ESCALATION | EXECUTIVE P-024 credits; phone pass; E18 to Alex. CREDENTIAL Gmail inboxes, CRM folder grant, Threads/LinkedIn | briefs/2026-12-14.md | waiting on David |
+| 2026-12-15 | T-02 | morning ops watch: all Coastalkey tasks due in 24 h SUCCEEDED; no re-runs; D-077 TikTok run has no run yet (paused/re-enabled Dec 14), MSL_LF01 one-off at 10:37 stops on its held packet (0 credits) | list_triggers 07:57 ET | CEO (cleared task) |
+| 2026-12-15 | T-07 | Dec 15 queue 22 PASS / 1 BLOCK (CEC_F04 already held); JL1 #ad pair kept (D-092 exception); nothing new held; MSL YT AI-host Short d4rf60lwPts flagged (6.4) for the evening run | qa_check --queue, governance D-092, YouTube watch page | CEO (cleared task) |
+| 2026-12-15 | T-16 | DONE: GBL IG bio (G-20261214-GBL-IG-3, old text saved), GBL FB pin wax strip vs gel (GBL-FB-4), MSL FB pin sit-to-stand (MSL-FB-3), MSL YT playlists One Move a Day After 50 + Bedtime Swaps (MSL-YT-4, AI-host Short left out); BLOCKED GBL TT playlist (not signed in) | approved.md | CEO (cleared task) |
+| 2026-12-15 | T-01 | today's priorities: checklist-only bottoms -> first keyword DMs; Dec 16 winner-engine build; TikTok sign-in | briefs/2026-12-15.md | CEO |
+| 2026-12-15 | ESCALATION | CREDENTIAL TikTok sign-in (3rd day, Part 6.4 breach live) | briefs/2026-12-15.md | waiting on David |
