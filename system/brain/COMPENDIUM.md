@@ -287,6 +287,7 @@ captions/comments/replies inside the rules, make G5 remakes. Everything else is 
   night. The Monday scorecard adds revenue and credits per new follower. Rule freeze to Dec 28, 2026: no new keywords,
   cast, page names, agents or decisions except compliance fixes; save the old text of any bio, DM or scheduled-task
   prompt in the repo before editing it. Full reasoning: `redteam_D083.md`.
+- D-092 funnel (nightly, from EverSell Triggers per page): duel votes ("1"/"2" comments), gift DMs sent, replies to ENERGY/BROWS, link clicks (GOT A LINK), new follows; log in `../metrics/money_path.csv` and name the weakest step in the push. The "1"/"2" triggers were added by David's Dec 14 'Do the work' order (exception to the freeze).
 - Daily rhythm: 07:43 morning plan, :22 posting slots, 19:41 analytics + production, 21:13 evening review, Sunday
   format refresh, Monday scorecard.
 
