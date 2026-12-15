@@ -6357,7 +6357,7 @@
   "date": "2026-12-15",
   "slot": "14:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b21939e8d03dfd0b224165d"
   },
   "hook_id": "own post GBL_R26 'Plucking every stray' (GBL-TT-2 trio)",
   "emotion": "relief",
@@ -6372,7 +6372,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R47_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 14:22 ET posting run: qa_check PASS, labels OK (AI-generated line, beauty, no product/#ad/link/keyword offer); tiktok posted 2026-12-15 19:23 UTC (Buffer 6b21939e8d03dfd0b224165d, AI label on, caption_tiktok, not branded, thumb 1000 ms); no comment (tiktok)"
   ],
   "caption_tiktok": "how to stop over plucking eyebrows after 50 \ud83e\udeae\nBrush everything up with a spoolie first; most 'strays' fall back into the shape. Pluck only the hairs that sit well outside the line, once a week.\nHow many weeks could you leave the tweezers alone? Comment a number \ud83d\udc47\nFollow for one 30-second brow fix a day\nAI-generated video.\n#browtips #overplucked #over50beauty #beautytok",
   "brain": "approved 2026-12-14"
