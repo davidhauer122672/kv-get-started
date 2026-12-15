@@ -16,3 +16,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (evening review 21:13 ET): Dec 11 scored by channel/stage/format (daily_plan.md); Windsor IG/FB + TikTok, Buffer TT/YT still snapshot. 0 RISING; carousel evidence to 12 posts. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade A. every review decision cited Windsor/Buffer evidence.
 - 2026-12-14 (morning plan 07:43 ET): Monday KPI data for grading: 154/154 published (Dec 7-14), QA 104 pass / 49 block, IG avg watch best 44-46%, skip 31-79%, 0 keyword comments, engagement < 2% on every readable post. Candidate lesson: none.
+
+- 2026-12-14 (evening review 21:13 ET): Dec 14 scored on Windsor IG/FB/TT (fresh 02:1x UTC) + Buffer; YT Dec 14 not yet readable (Analytics lag). Volume 24 of 27 posted by 21:15 (GBL IG 2, GBL FB 2: GBL_LF04/LF04FB stopped at 'err:compliance' and their replaced items GBL_X13/GBL_R41 skipped; MSL_R30 YT due 21:22; MSL_J03 pending, not posted). D-083 rows written for 9 channels, no follower drop. Candidate lesson: none.

@@ -34,3 +34,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (improvement shift 03 ET): scanned all 27 Dec 14 captions/first comments for stated ages and first-person product use: 1 hit (GBL_R37 'Dee's style rule at 62', reworded). Candidate lesson: add 'at <age>' in captions to the pre-queue scan, not only spoken lines (evidence: GBL_R37 passed qa_check and production QA; 1 item, below the 3-item bar).
 - 2026-12-14 (Monday grading, morning plan): grade B. 0 banned claims shipped; GBL_R37 "at 62" caption only caught on the Dec 14 rescan.
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+
+- 2026-12-14 (evening review, Brain): candidate 'scan captions for at <age>' NOT PROMOTED as a lesson (1 item); the same gap is already in proposal P-022 for David.

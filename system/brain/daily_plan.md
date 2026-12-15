@@ -1893,3 +1893,37 @@ caption only); credit guard OK on 9 submits; first-try usable 11 of 11 generatio
 first line's descenders ("Energy" read "Enerav"; same on past hooks) -> gap 10 -> 30 px, all 19 re-rendered; JL1A beat text ran into the end
 card -> end card moved. `qa_check` 20/20 new items PASS; `qa_check --queue --from 2026-12-15` only error = held CEC_F04 (D-091; qa_check
 checks held items, tooling note). money_path.csv has no failed rows (no Sunday test logged yet), so bottoms run.
+
+## Evening review 2026-12-14 (21:13 ET; ck-ana-lead + ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> Brain)
+Sources: Windsor instagram, facebook_organic, tiktok_organic read 02:1x UTC Dec 15 (cache_age empty); Buffer includeMetrics (IG 20:13 UTC);
+YouTube Dec 14 videos not yet in YouTube Analytics (2-day lag), Buffer YT = at-send 0. Snapshot: system/metrics/2026-12-14.json (merged).
+**Volume (D-017):** 24 of 27 out by 21:15 (MSL_R30 YT due 21:22). Short: **GBL IG 2 of 3 (no bottom)** and **GBL FB 2 of 3**: GBL_X13 and GBL_R41
+were replaced by long form GBL_LF04 / GBL_LF04FB, which stopped at `err:compliance` (long-form lane still paused, P-022). MSL_J03 (D-078
+one-time item) stayed pending: good, it would have been MSL IG's 4th. GBL YT posted GBL_R36 (11:23) and GBL_R39 (16:24) before the 18:11
+Nubbin & Tock change; David's 18:45 private sweep covered 21 rows (not re-checkable from the cloud). E01 posted 18:22.
+| post | ch | funnel | format | result (age) | read |
+|---|---|---|---|---|---|
+| **GBL_R33** | IG | top | A01 | **1,773 views, reach 1,292, 5 likes, 1 save, 11.4 s avg (~8 h)** | best; 3.9 interaction/1k, 0 organic comments |
+| GBL_R34 | FB | top | A01 | 533 impressions, 0 reactions | best FB |
+| GBL_X12 | IG | middle | A01 part 4 | 272 views, 3 likes, 9.6 s (~3 h) | early |
+| GBL_R35 / R38 / R40 | TT | top/mid/top | A01/A01/M10 | 207 (4 likes, 6.9 s) / 119 (7.3 s) / 40 (2.2 s) | |
+| MSL_R23 / R26 / X19 | IG | top/mid/bottom | A01 | 116 / 117 / 141 views, 0 likes | MSL IG reach drop (Dec 11-13 same family 1,295-1,472); X19 0 keyword comments |
+| MSL_R24 / R27 / R29 | TT | top/mid/top | A01/T17/N605 | 89 / 103 / 50; 9 s cuts at 2.2-3.0 s avg | |
+| MSL_F05 / K06 / K07 | FB | top/mid/top | M12/A01/A01 | 153 / 12 / 45 impressions, 0 reactions | |
+| CEC_F03 / R02 / **R03** | FB | top/mid/bottom | C04/T20/S3C | 44 / 1 / **0** impressions | **worst**; page now "GTA 6 Moments" (D-091) |
+| MSL_R25, R28, GBL_R36, R39, NT_E01 | YT | | | not readable yet | |
+By channel (day views): GBL IG 2,045 · GBL FB 552 · MSL IG 374 · GBL TT 366 · MSL TT 242 · MSL FB 210 · CEC FB 45. Engagement under 2% on every
+post. Organic keyword comments 0 (HAIRLINE/NAILPEN comments were our own trigger tests from mindandsleep.lab). FB clicks 0. No click_spike.
+**24 h (Dec 13):** GBL_X10 1,288 (5 likes, 2 saves), MSL_R18 1,472: no riser by interaction; Dec 13 one-shots (GBL 278, MSL plank 132) and bottoms
+(GBL BROWS 186, MSL WINDDOWN 90, GBL_LF01 128) FAIL. **72 h (Dec 11):** no WINNER (0 keyword comments, 0 follows). GBL_R15 stays RISING (4,582).
+**Three numbers (D-083):** no follower drop since 16:10; all 9 channels net 0 tonight; follows/1k 0 and DMs or clicks/1k 0 on every channel.
+**Money path:** not Sunday; no Sunday test row in money_path.csv yet (first Sunday run due Dec 20). D-092 EverSell funnel counts need a browser:
+not read from this cloud run. IG messaging-restriction check (D-045): not possible without a browser.
+**JL1:** starts Dec 15; ab_score.py 0 pairs.
+**Kids (D-088/D-090):** E01 numbers due Dec 16 (YT lag); NT subs 0. First changeover proposal: GBL Facebook (system/kids/changeover_proposals.md),
+recommend convert, waiting on David's yes. Coloring-book stage 1: 0 of 1,000 subs / ~0 of 250,000 weekly views.
+**Remakes:** no new riser; Dec 15 carries GBL_R15 x3 + GBL_R26 x1 (G5).
+**Lessons:** promoted 0; not promoted 2 (ck-pro-editor, ck-qac-health: 1 item each).
+**Credit ledger:** Higgsfield balance read 21:15 ET = **1,063.25** (1,960.25 start of Dec 14; 1,924.25 after D-078) -> ~897 used today vs ~100
+pace; per-item rows missing for the 19:41 production (D-054). By tier: not attributable from the ledger. Flow: not readable (no browser). P-024 filed.
+**Compendium:** v1.44, compendium_check in sync; nothing recorded tonight.
