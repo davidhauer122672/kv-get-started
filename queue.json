@@ -6447,7 +6447,8 @@
   "date": "2026-12-15",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18126135164282608",
+   "first_comment": "ok:17970541029035885"
   },
   "hook_id": "own WINNER GBL_A01 (Brow Habit Choices series)",
   "emotion": "satisfaction",
@@ -6462,7 +6463,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X14_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 13:22 ET posting run: qa_check PASS, labels OK (AI-generated line, AI label, no product); instagram Reel posted 2026-12-15 18:24 UTC (Windsor 18126135164282608, AI label on, shared to feed, thumb_offset 1000); first comment ok (17970541029035885)"
   ],
   "first_comment": "Part 5 favourite: the pat-dry swap, it's free and takes 3 seconds \ud83e\udef6 Which part has been your favourite so far?",
   "brain": "approved 2026-12-14"
@@ -6838,7 +6840,7 @@
   "date": "2026-12-15",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b218616354c4ab91727bc59"
   },
   "hook_id": "own riser family MSL_V01 bedtime brain duel (MSL-TT-1)",
   "emotion": "humor",
@@ -6853,7 +6855,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R33_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 13:22 ET posting run: qa_check PASS, labels OK (AI-generated line, health ending, no product, no #ad/keyword); tiktok posted 2026-12-15 18:25 UTC (Buffer 6b218616354c4ab91727bc59, AI label on, caption_tiktok, not branded, thumb 1000 ms); no comment (tiktok)"
   ],
   "caption_tiktok": "can't fall asleep after 50? two bedtime swaps \ud83e\udde0\nCharge the phone in the kitchen and keep a paper book by the bed instead of the scroll.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video.\n#sleeptips #over50 #bedtimeroutine #sleeptok\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-14"
