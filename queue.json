@@ -6263,7 +6263,7 @@
   "date": "2026-12-15",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b216982063e298edf1b3d4d"
   },
   "hook_id": "own riser GBL_R15",
   "emotion": "humor",
@@ -6279,7 +6279,8 @@
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-15 10:22 ET posting run: qa_check PASS, labels OK; Buffer MCP returned 502 Bad Gateway on every call (4 tries over ~3 min), nothing sent; left pending for the next run (no TikTok/MSL-YouTube backup route)"
+   "2026-12-15 10:22 ET posting run: qa_check PASS, labels OK; Buffer MCP returned 502 Bad Gateway on every call (4 tries over ~3 min), nothing sent; left pending for the next run (no TikTok/MSL-YouTube backup route)",
+   "2026-12-15 11:22 ET posting run: qa_check PASS, labels OK (AI-generated line, health ending where health, no product); Buffer back up; tiktok posted 2026-12-15 16:24 UTC (Buffer 6b216982063e298edf1b3d4d, AI label on, caption_tiktok, not branded, thumb 1000 ms); no comment (tiktok)"
   ],
   "caption_tiktok": "brow tips for women over 50: bathroom habits vs your brows \ud83e\udeae\nSwap the gritty scrub for a soft brush, the steamy blast for lukewarm water, and the tweezers for a few weeks of patience.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day\nAI-generated video.\n#browtips #over50beauty #browhacks #beautytok",
   "brain": "approved 2026-12-14"
@@ -6636,7 +6637,7 @@
   "date": "2026-12-15",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b21698d060ce71071719eb3"
   },
   "hook_id": "T17 (noctishield pained-face 'Problem' hook, 78.4M views, 11K comments)",
   "emotion": "relief",
@@ -6652,7 +6653,8 @@
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): JL1 matched-pair render, Higgsfield grok_video_v15_lite 2 x 5 s from a locked host still, prompt packet MSL_JL1B_Linda PASS; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-15 10:22 ET posting run: qa_check PASS, labels OK; Buffer MCP returned 502 Bad Gateway on every call (4 tries over ~3 min), nothing sent; left pending for the next run (no TikTok/MSL-YouTube backup route)"
+   "2026-12-15 10:22 ET posting run: qa_check PASS, labels OK; Buffer MCP returned 502 Bad Gateway on every call (4 tries over ~3 min), nothing sent; left pending for the next run (no TikTok/MSL-YouTube backup route)",
+   "2026-12-15 11:22 ET posting run: qa_check PASS, labels OK (AI-generated line, health ending where health, no product); Buffer back up; tiktok posted 2026-12-15 16:24 UTC (Buffer 6b21698d060ce71071719eb3, AI label on, caption_tiktok, not branded, thumb 1000 ms); no comment (tiktok)"
   ],
   "caption_tiktok": "can't switch your brain off at bedtime? 3 swaps \ud83c\udf19\nPut the phone in a basket in the kitchen, make a warm caffeine-free mug, and turn the big light off for one lamp.\nWhich would you try tonight? Comment 1, 2 or 3 \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#sleeptips #over50 #bedtimeroutine #sleeptok\nGeneral education, not medical advice.",
   "ab_test": "JL1",
@@ -6687,7 +6689,7 @@
   "date": "2026-12-15",
   "slot": "10:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b216998063e298edf1b3fd9"
   },
   "hook_id": "T17 (noctishield pained-face 'Problem' hook, 78.4M views, 11K comments)",
   "emotion": "relief",
@@ -6703,7 +6705,8 @@
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): JL1 matched-pair render, Higgsfield grok_video_v15_lite 2 x 5 s from a locked host still, prompt packet MSL_JL1B_Joan PASS; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-15 10:22 ET posting run: qa_check PASS, labels OK; Buffer MCP returned 502 Bad Gateway on every call (4 tries over ~3 min), nothing sent; left pending for the next run (no TikTok/MSL-YouTube backup route)"
+   "2026-12-15 10:22 ET posting run: qa_check PASS, labels OK; Buffer MCP returned 502 Bad Gateway on every call (4 tries over ~3 min), nothing sent; left pending for the next run (no TikTok/MSL-YouTube backup route)",
+   "2026-12-15 11:22 ET posting run: qa_check PASS, labels OK (AI-generated line, health ending where health, no product); Buffer back up; youtube posted 2026-12-15 16:23 UTC (Buffer 6b216998063e298edf1b3fd9, AI label on, Short, Howto & Style, not made for kids, thumb 1000 ms); no comment (youtube)"
   ],
   "ab_test": "JL1",
   "ab_pair": "2026-12-15-B",
