@@ -2024,3 +2024,37 @@ ending pending the qa_check proposal. Structure only; every caption still gets n
 ### Carried for the evening review
 qa_check D-077 vs D-093 TikTok pointer (proposal draft); qa_check counts held/skipped items (CEC_F04 still BLOCKs `--queue`); creatine_pick
 picks for Dec 16/17/19/21 = MSL Instagram (no CEC day left in the JL1 window; the CEC branch still exists in the script); P-020 to P-024 with David.
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-15 16:17 ET)
+Approved 2026-12-14 21:3x by the CEO (T-03), after the Dec 15 grid was built, so they start with the **Dec 16 build**; Dec 15 slots stay as queued.
+Inside D-092/D-093 and every Part 3/6/11 gate; where an older directive above conflicts (Dec 14 section: #ad bottoms, GBL YouTube items now kids
+channel D-088, CEC items now GTA 6 D-091) the Compendium wins and the older line is void. Source: system/growth/approved.md.
+- **GBL IG** Dec 16-17: all 3 slots on the A01 cartoon duel look at A01's length, each completely different (hook, on-screen text, caption, cut);
+  bottom remake caption = free BROWS checklist only, no #ad (GBL-IG-1). Bottom hook test layer (a) only: time-stamp hook (SPY-20261214-7
+  structure, own words), checklist-only caption, judged at 7 days (GBL-IG-4).
+- **MSL IG:** 48 h keep/kill gate: if the Dec 15-16 duel bottoms average < 300 views or > 50% skip, the bottom moves to the "kitchen list"
+  chassis (own risers) from Dec 17; the 19:41 run on Dec 16 reads Windsor and records the verdict here (MSL-IG-1). Vote-seed first comment on
+  every duel, fresh wording each time; reply to audience comments inside Part 9 (once per comment, <= 20 per run, no links/product) (MSL-IG-2).
+  Every G5 remake keeps the riser's frame-1 hook structure and cover and changes exactly one layer; the Brain rejects briefs that change hook and
+  look together (MSL-IG-3). Bottom hook test "Tired by 3 PM, wired at 10?" (pain) -> wind-down checklist as the solution; no NAD+ fact or #ad in
+  the reel (MSL-IG-4). Nightly counts-only funnel counter: audience vs own comments, WINDDOWN/ENERGY keyword comments, per 1,000 views, into
+  system/metrics/ (MSL-IG-5).
+- **MSL TikTok:** 2 of 3 daily slots = numbered "Bedtime Snack Duel #N" food-pair duels, one of them the D-093 61+ s duel, each on a usable
+  format_id or own riser (MSL-TT-1); duel covers on brand v2 Luxe colours (midnight field, champagne gold #N) via cover_offset_ms (MSL-TT-3);
+  the 19:41 run executes `python3 system/tiktok_tracker.py <rows.json>` every night and appends to metrics/tiktok_follow_rate.csv (MSL-TT-4).
+- **GBL TikTok:** labelled vote "1 = tweezers · 2 = spoolie" (or the duel's own pair) centered in frame 1 of every duel, caption repeats it
+  (GBL-TT-1); from Dec 16 the 19:20 slot runs an A01/R26 brow-duel remake instead of M10 (GBL-TT-2); follow-first end frame "Part N tomorrow:
+  follow" inside the winner length on every video (GBL-TT-3).
+- **MSL Facebook** 7 days from Dec 16 (J3 pivot): >= 80% duel reels, remaining slot from usable TOP formats (MSL-FB-1); comment reason on screen
+  on every video, frame-1 pain question + one-word/number answer ask (MSL-FB-2); middle captions carry "Free 7-night wind-down list: comment
+  WINDDOWN on our Instagram @mindandsleep.lab" + follow line, no link, no product (MSL-FB-4); one middle post this week = pain-first calm-evening
+  mug recipe, 3 kitchen ingredients, no product, hedged facts (D-055), on a usable format_id (MSL-FB-5).
+- **MSL YouTube:** G5 trio of own riser Q2Dao5nRj4Y "5 Bedtime Swaps" in the 18:20 slot (Dec 15 slot already held MSL_R35, so Dec 16, 17, 18),
+  hedged facts only, riser length (MSL-YT-2); search-phrase-first titles, no emoji (MSL-YT-3); the 21:13 review logs a YPP-path line (subs,
+  subs gained/lost, 90-day Shorts views, subs per 1,000 views; Windsor account 166690, read only) into system/metrics/ (MSL-YT-5).
+- **GBL Facebook:** Dec 16-17 all slots = Team 1/Team 2 brow duel re-cuts at 0 credits, each a new hook, text, caption and cut (GBL-FB-1); one
+  Facebook-native A01 re-cut in the Dec 16 GBL FB top slot (GBL-FB-2); no photo/holiday posts for 7 days, the D-077 "We're on TikTok" text posts
+  stay (GBL-FB-5).
+- **David FB (Story program):** Thu Dec 17 Build Smart frame 1 = contrast-credibility hook in own words + the one real tip; frames 2-4 unchanged
+  (DAVID-FB-2). Nightly snapshot gains counts-only lead tally fields story_replies, lets_work_together_replies, friend_requests_accepted,
+  comments (numbers only; never names, handles, messages or links) (DAVID-FB-3).

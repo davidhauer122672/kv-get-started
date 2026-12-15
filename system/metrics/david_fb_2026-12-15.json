@@ -1,0 +1,42 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "Facebook Professional (Creator) dashboard, read-only, Chrome",
+  "read_at": "2026-12-15 ~16:20 ET",
+  "item": "G-20261213-DAVID-FB-5 + G-20261214-DAVID-FB-3",
+  "note": "Counts only; no names, handles, message text or links. Insights window lags: 28-day figures cover Nov 17 - Dec 14. story_replies and lets_work_together_replies are null because Messenger is behind the chat-restore PIN (never entered). comments = 28-day Comments count on the Interactions page. friend_requests_accepted = 0: no pending or accepted requests seen on the Friend requests page or in the Dec 15 Story run log.",
+  "followers_total": 778,
+  "window_28d": {
+    "range": "2026-11-17..2026-12-14",
+    "views": 278,
+    "views_change_pct_reported": -14,
+    "interactions": 1,
+    "reactions": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 6,
+    "unfollows": 3,
+    "net_follows": 3,
+    "profile_visits": 61,
+    "three_second_views": 1,
+    "one_minute_views": 0,
+    "views_from_followers_pct": 17.6,
+    "views_from_non_followers_pct": 82.4
+  },
+  "story_day3_2026-12-15": {
+    "posted_et": "11:52-11:53",
+    "frame_views": [20, 15, 12, 12],
+    "frame_views_total": 59,
+    "read_age_h": 4.5,
+    "interactions": 0
+  },
+  "story_day2_2026-12-14_final": {
+    "frame_views": [77, 54, 44, 33],
+    "frame_views_total": 208,
+    "interactions": [1, 1, 0, 0]
+  },
+  "story_replies": null,
+  "lets_work_together_replies": null,
+  "friend_requests_accepted": 0,
+  "comments": 0,
+  "daily_followers_delta_vs_2026-12-14": 7
+}
