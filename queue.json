@@ -5919,7 +5919,7 @@
   "slot": "07:20",
   "platforms": {
    "facebook": "ok:102648042679059_1157970293814572",
-  "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "flow_credits": 10,
   "caption": "Evenings feeling flat after a long day? \ud83c\udfb6\nJoan and Ray keep one December kitchen rule: one song on, one slow dance by the stove, and the dishes can wait three minutes.\nWhat song would you put on tonight? Tell us below \ud83d\udc47\nFollow for more cozy evenings with Joan and Ray\nAI-generated video. Joan and Ray are AI characters.\n#over50 #kitchendance #cozyevenings #longmarriage\nGeneral education, not medical advice.",
@@ -6169,7 +6169,8 @@
   "date": "2026-12-15",
   "slot": "08:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18447163039194450",
+   "first_comment": "ok:17975240621960604"
   },
   "hook_id": "own riser GBL_R15 (17.9 interactions/1k, 8 shares)",
   "emotion": "humor",
@@ -6184,7 +6185,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R43_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 08:22 ET posting run: instagram Reel posted 2026-12-15 13:24 UTC (Windsor 18447163039194450, AI label on, shared to feed, thumb_offset 1000); first comment ok (17975240621960604)"
   ],
   "first_comment": "Team 2 every time for us: the arm's-length check saves so many brows \ud83e\ude9e Which match-up got you?",
   "brain": "approved 2026-12-14"
@@ -6214,7 +6216,8 @@
   "date": "2026-12-15",
   "slot": "08:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122100217743583013",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "hook_id": "own riser GBL_R15",
   "emotion": "humor",
@@ -6229,7 +6232,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R44_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 08:22 ET posting run: facebook posted 2026-12-15 13:24 UTC (Windsor reel 1448097148395695_122100217743583013, video 2340772403434353); first comment err: no FB comment route"
   ],
   "first_comment_fb": "Number 2 is ours: daylight by the window shows the real colour \ud83c\udf24\ufe0f What's yours?",
   "brain": "approved 2026-12-14"
@@ -6731,7 +6735,7 @@
   "slot": "07:20",
   "platforms": {
    "instagram": "ok:18135703018850634",
-  "first_comment": "ok:18662321380008779"
+   "first_comment": "ok:18662321380008779"
   },
   "hook_id": "own riser family MSL_V01 (A03 duel, 28.9 interactions/1k)",
   "emotion": "humor",
