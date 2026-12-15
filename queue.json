@@ -6796,7 +6796,8 @@
   "date": "2026-12-15",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1158501650428103",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "hook_id": "S3-DezQMY (yourcoachsusie walk-then-add strength move)",
   "emotion": "pride",
@@ -6811,7 +6812,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R32_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 18:22 ET posting run: qa_check PASS, labels OK (AI-generated line, health ending, no product); facebook Reel posted 2026-12-15 23:23 UTC (Windsor 102648042679059_1158501650428103, video 2263642644536333); first comment err: no FB comment route"
   ],
   "first_comment_fb": "Ray's on 5 now, slow on the way down is the secret \ud83d\udcaa How many for you?",
   "brain": "approved 2026-12-14"
@@ -6932,7 +6934,7 @@
   "date": "2026-12-15",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b21cc1a96e59724dcbae76c"
   },
   "hook_id": "T17 'Problem' hook (78.4M views)",
   "emotion": "relief",
@@ -6947,7 +6949,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R35_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 18:22 ET posting run: qa_check PASS, labels OK (AI-generated line, health ending, no product); youtube posted 2026-12-15 23:24 UTC (Buffer 6b21cc1a96e59724dcbae76c, AI label on, Short, Howto & Style, not made for kids, thumb 1000 ms); no comment (youtube)"
   ],
   "brain": "approved 2026-12-14"
  },
@@ -7065,7 +7068,7 @@
   "date": "2026-12-15",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:138gN7_BSg0"
   },
   "episode": "E02",
   "episode_brief": "system/kids/episodes/E02_snow_day_sled.md",
@@ -7079,7 +7082,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E02_up.mp4",
   "history": [
    "2026-12-14 production 19:41: E02 from the ck-kids-skits recipe; gpt_image_2_6 still b89e8aeb from reference 7a2b6e1a + grok_video_v15_lite 15 s 720p (56dc5f75), prompt packet NT_E02 PASS; 6-still check passed",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call); youtube uploaded 2026-12-15 23:23 UTC (Windsor upload_video 138gN7_BSg0, account 166686, made_for_kids true, public, category 1 Film & Animation). AI-disclosure ('altered or synthetic') toggle is not settable through the API: AI-generated line is in the description and 'AI-animated' label is on screen; confirm the toggle in YouTube Studio"
   ],
   "brain": "approved 2026-12-14"
  }
