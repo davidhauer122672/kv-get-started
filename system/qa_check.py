@@ -25,6 +25,8 @@ def check(it):
     for k in ('id', 'page', 'category', 'date', 'slot', 'caption', 'platforms'):
         if not it.get(k): E.append(f'missing {k}')
     if page not in ('MSL', 'GBL', 'CEC', 'sleep', 'glow', 'NT'): E.append(f'unknown page {page}')
+    if page == 'CEC' and cat != 'gta6' and str(it.get('date', '')) >= '2026-12-15':
+        E.append('D-091: CEC Facebook is now GTA 6 Moments; only category gta6 clips (skill ck-gta6-clipping) may be queued')
     if page == 'NT':  # D-088 Nubbin & Tock kids channel (YouTube only, Made for Kids, no selling)
         if channels(it) != ['youtube'] and not it.get('d090_recut'): E.append('NT: kids episodes post on YouTube only (re-cuts need a D-090 changeover)')
         if channels(it) == ['youtube'] and it.get('made_for_kids') is not True: E.append('NT: made_for_kids must be true')

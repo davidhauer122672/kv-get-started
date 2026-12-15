@@ -19,6 +19,10 @@ campaign whose owner pays clippers and grants the footage:
 - Content Rewards / Whop (contentrewards.com): GTA 6 streamer, marathon, music and logo campaigns; median about
   $1.00 per 1,000 views, $0.18-$2.00, caps per clip (often $35-$200).
 
+## Accounts (Dec 14)
+- Facebook: page "GTA 6 Moments" (ex-Calm Evening Club, renamed Dec 14; locked 60 days), category Gaming video creator; art in system/clipping/avatar.png, cover.png (original, no Rockstar logos).
+- TikTok and Instagram: @thegta6moments (gta6moments, gta6.moments, gta6momentsdaily, gta6momentshq were taken). David creates the accounts.
+
 ## Daily loop
 1. Find: list open GTA 6 campaigns (rate, cap, budget left, platforms, rules). Pick the 2-3 best by rate x budget left.
 2. Source: use only the footage each campaign supplies (stream VOD, edit pack, song). Follow its rules (logo, sound,
