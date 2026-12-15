@@ -5798,12 +5798,14 @@
   "date": "2026-12-14",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b20a493f00666398b9ff8f3",
+   "first_comment": "skip:youtube"
   },
   "credits": 0,
   "lane": "E",
   "history": [
-   "2026-12-13 production 19:41 (Dec 14 grid): own WINNER remake (A01, the 1 A01 on MSL YT), re-cut of tonight's MSL_X19 footage, different order, no product; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)"
+   "2026-12-13 production 19:41 (Dec 14 grid): own WINNER remake (A01, the 1 A01 on MSL YT), re-cut of tonight's MSL_X19 footage, different order, no product; D-051 length; hook on screen from frame 1, pain point first + comment reason (D-020/D-023/D-072); one channel (D-017); Brain approved (Part 11 gates 1-10, qa_check PASS)",
+   "2026-12-14 21:23 ET posting run: youtube Short posted 2026-12-15 02:23 UTC (Buffer 6b20a493f00666398b9ff8f3, AI label on, thumb 1000 ms; qa_check PASS)"
   ],
   "brain": "approved 2026-12-14",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R30_d14_up.mp4",
