@@ -1,0 +1,40 @@
+{
+ "id": "MSL_F08",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 20,
+ "format": "S3-DezQMY (yourcoachsusie, walk-then-add strength moves, labelled), MSL YT 18:20 middle, Dec 16; no measured length -> 8 s (D-051); playlist 'One Move a Day After 50'",
+ "pain_point": "legs feeling stiff and heavy after the evening walk",
+ "solution": "after the walk, add slow knee lifts holding a garden wall",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A quiet neighborhood sidewalk at dusk, houses with warm Christmas lights, a low brick garden wall beside the path. Joan, a woman in her late fifties with a silver bob, reading glasses on a gold chain, a navy cardigan over an oatmeal top, dark trousers and white sneakers walks toward the camera at an easy pace, smiling. Phone at chest height, medium-wide shot, Joan in the middle third of the frame, empty space above and below. Soft natural evening light. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Legs stiff after your walk?",
+   "prompt": "Static camera at chest height. Joan stops beside the low brick garden wall, rests both hands on top of it and does slow calf raises, rising onto her toes and lowering down. Quiet evening street ambience only, no speech, no music, no text.",
+   "prompt_take1_refused": "Static camera at chest height. Joan walks toward the camera along the lit sidewalk, stops beside the low brick garden wall, rests both hands on top of it and does slow calf raises, rising onto her toes and lowering down, calm and steady. Easy natural motion, no speech, no text."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Then add this: slow knee lifts at a wall",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 3-8)"
+  }
+ ],
+ "retake_note": "take 1 refused by Flow ('audio generation failed', refunded); retake shortened to one action and names the audio as quiet ambience",
+ "edit_note": "kept take shows standing knee lifts with hands on the wall (not calf raises): on-screen text and solution changed to match the footage; no new generation"
+}

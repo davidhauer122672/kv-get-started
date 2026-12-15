@@ -1,0 +1,16 @@
+{
+ "id": "MSL_F08",
+ "takes": [
+  {
+   "shot": "S1",
+   "sha": "a1a37c23e5576e9afe60575d59832dcef7af6586cf50dd2dff509f886eb58c8c",
+   "at": "2026-12-15T13:15Z",
+   "refused": true
+  },
+  {
+   "shot": "S1",
+   "sha": "ffab7245275df7c5e93f2e99f515072bb46f901c08c40f3629e9c764c8b3c865",
+   "at": "2026-12-15T13:17Z"
+  }
+ ]
+}

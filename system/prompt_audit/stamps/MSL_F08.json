@@ -1,0 +1,19 @@
+{
+ "id": "MSL_F08",
+ "verdict": "PASS",
+ "audited_at": "2026-12-15T13:19Z",
+ "runtime_s": 8.0,
+ "pain_point": "legs feeling stiff and heavy after the evening walk",
+ "solution": "after the walk, add slow knee lifts holding a garden wall",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-8.0s of 8.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "ffab7245275df7c5e93f2e99f515072bb46f901c08c40f3629e9c764c8b3c865",
+  "f1181aa61133f678611e57aea1bb17a7a911178f3c312979eb6fb4a810546448",
+  "8bb037844e998322e9a197475a10a4598b6ac430cb11191baa309da874d64659"
+ ]
+}

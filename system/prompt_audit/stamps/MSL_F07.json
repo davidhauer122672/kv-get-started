@@ -1,0 +1,19 @@
+{
+ "id": "MSL_F07",
+ "verdict": "PASS",
+ "audited_at": "2026-12-15T13:20Z",
+ "runtime_s": 8.0,
+ "pain_point": "feeling told to slow down and leave the everyday jobs to someone else at holiday time",
+ "solution": "keep doing the everyday lifting jobs yourself, like carrying the Christmas tree in, at your own steady pace",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-8.0s of 8.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "f04ad85700261510bf599a99ccfa19613ab8d746d2f6214d02bf9c80fa5caaf4",
+  "f1181aa61133f678611e57aea1bb17a7a911178f3c312979eb6fb4a810546448",
+  "841d3aadb864a5caefb05a7c32a143fa5b99917f31f99d24061cabc6d94a2069"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MSL_F07",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 20,
+ "format": "S3-DfxEL_ (livinglikerc.fit, 'act your age? nah' male energy), MSL YT 21:20 top, Dec 16; no measured length -> 8 s (D-051); seasonal hook (D-092 5)",
+ "pain_point": "feeling told to slow down and leave the everyday jobs to someone else at holiday time",
+ "solution": "keep doing the everyday lifting jobs yourself, like carrying the Christmas tree in, at your own steady pace",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A front porch of a cozy suburban house at late afternoon, string lights on the railing, a wreath on the door, a little snow on the lawn. Ray, a man in his early sixties with a salt-and-pepper beard, tortoiseshell glasses, a red plaid flannel shirt over a grey henley, jeans and work boots stands at the bottom of the three porch steps with a fresh fir Christmas tree resting on his shoulder, gloves on, looking at the camera with a playful half smile. Phone at chest height, medium-wide shot, Ray in the middle third of the frame, empty space above and below. Soft natural winter light. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Told to let someone else carry the tree?",
+   "prompt": "Static camera at chest height. Ray gives a small shrug to the camera, then turns and carries the fir tree on his shoulder up the three porch steps to the front door at a steady pace, the tree staying the same size on his shoulder. Quiet winter street ambience only, no speech, no music, no text.",
+   "prompt_take1": "Static camera at chest height. Ray gives a small shrug to the camera, adjusts the fir tree on his shoulder and walks steadily up the three porch steps, then sets the tree upright by the door and dusts off his gloves with a satisfied grin. Easy natural motion, no speech, no text.",
+   "prompt_take2_refused": "Static camera at chest height. Ray gives a small shrug to the camera, then turns and carries the fir tree on his shoulder up the three porch steps to the front door at a steady pace, the tree staying the same size on his shoulder. Easy natural motion, no speech, no text."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Nah. Carry it in. Steady pace.",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 3-8)"
+  }
+ ],
+ "retake_note": "take 1 usable fallback but the tree shrank when set down and Ray never climbed the steps; retake = one action, tree stays on the shoulder; take 2 refused by Flow ('audio generation failed', refunded); take 3 names the audio as quiet ambience (worked for MSL_F08)"
+}
