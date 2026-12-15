@@ -78,6 +78,21 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   Friend requests: Lisa Grant confirmed (0 mutual shown). No new comments; Day 1 Story expired with 48 views.
   Followers 770. Pipeline note: Chrome downloads land in ~/Downloads (granted to the run); Chrome uploads must come from
   staged copies (/mnt/user-data/uploads/...), not ~/Downloads paths; ffmpeg runs in the device shell.
+- Dec 15 11:58 ET: Day 3 posted (Tue, Florida Property Playbook, arc "introduce"; spy brief Dec 15 plan; 4 frames, Public,
+  AI label on, every line in David's ElevenLabs voice): F1 11 s condo avatar "Condo boards and building owners on the
+  Treasure Coast: this is the first thing I check." · F2 12 s condo avatar tip "Before you buy or renovate, pull the flood
+  zone and the elevation certificate. It can change what you can build, and what insurance costs." + "General education,
+  not legal or insurance advice. Check with your agent, insurer and building department." + brokerage line (FL Real
+  Estate Sales Associate · R.T Commercial Real Estate, LLC) · F3 15 s credentials card (trades since 1985, Construction PM
+  since 2019, OSHA 30, FL CAM, FL RE Sales Associate with R.T Commercial Real Estate, LLC, beach-condo renos to ~$2.5M
+  builds), TTS Eleven v4 · F4 11 s condo avatar, opportunity line + the one soft CTA: "Own a building, or buying one, on
+  the Treasure Coast? Reply with what you're working on. My door's always open." + brokerage line on frame.
+  Flow: 3 Veo 3.1 Lite clips x1 = 30 credits (renovated beach-condo still "Man talking to camera"); Voice Changer v2 on
+  F1/F2/F4 audio (ElevenLabs STT check: all 3 lines word-exact); trims 7.4/7.5/7.4 s + clean-frame hold.
+  Friend requests: none pending. Comments on David's posts/Stories: none new (notifications: Erik Swope comments on his
+  own post only). Messenger still behind the chat-restore PIN (not entered) -> Story replies unread. Followers 778.
+  Pipeline note: Downloads folder must be re-granted per run (device_request_folder_access); Flow grid download buttons
+  stop after 2 downloads in one tab -> open the clip's edit page in a fresh tab and use Download > 720p.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
