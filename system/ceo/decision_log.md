@@ -21,3 +21,15 @@
 | 2026-12-14 | T-16 | BLOCKED: IG pins (no web option) -> David pins in app; FB Page brand v2 setup left for Growth Council 16:17 | IG post menu has no pin | escalated (EXECUTIVE, low) |
 | 2026-12-14 | T-01 | today's priorities: bottom-slot keyword comments; TikTok sign-in; Dec 15 bottoms on winning formats | briefs/2026-12-14.md | CEO |
 | 2026-12-14 | ESCALATION | CREDENTIAL TikTok sign-in (repeat from Dec 13); EXECUTIVE IG pins from phone app | briefs/2026-12-14.md | waiting on David |
+| 2026-12-14 | T-07 | held MSL_X20 + GBL_X15 (Dec 15 IG bottoms): #ad + NAD+ pick in caption/first comment break D-092 (2); fix note on each item | queue.json, governance D-092 | CEO (cleared task) |
+| 2026-12-14 | T-03 | approved 30 G-20261214 items (6 with D-092 changes); rejected CEC-FB-1..5 (D-091), GBL-YT-1..4 (D-088), GBL-FB-3, MSL-TT-2, GBL-IG-4(b) (D-092) | DIGEST.md, approved.md, agent reports | CEO (cleared task) |
+| 2026-12-14 | T-08 | 0 replies: no audience comments on IG/FB in 3 days | Windsor instagram + facebook_organic comments | CEO |
+| 2026-12-14 | T-09 | 0 pitches: no vetted brand with a contact; Gmail connector is the wrong inbox | brand_pitch.md | escalated (CREDENTIAL) |
+| 2026-12-14 | T-11/T-12 | Dec 15 Property Playbook hook set; 0 real leads, no drafts | PROGRAM.md, cre/log.md | CEO |
+| 2026-12-14 | T-17/T-18 | nothing unlocked; Threads connected = MSL account (0 posts), LinkedIn not connected; nothing posted | Windsor connectors | escalated |
+| 2026-12-14 | T-19 | CRE KPI line + Monday scorecard; lead desk SUCCEEDED; blocker = E18 package to Alex unsent | list_triggers, PLAN.md | CEO |
+| 2026-12-14 | T-05 | week Dec 15-21 per-channel targets; Higgsfield 60/day split NT 15 / A 30 / B 15 / C 0 | daily_plan.md, P-024 | CEO (cleared task) |
+| 2026-12-14 | T-15 | learning notes cg-cec-fb, cg-gbl-yt, cg-msl-tt; re-scope/retire proposal to David | scorecard.md | proposal |
+| 2026-12-14 | T-13 | weekly revenue & P&L: $0 recorded; chain breaks at keyword comments | ceo/reports/2026-12-14.md | CEO |
+| 2026-12-14 | T-10 | NT stage-0 free coloring pages spec + Kit copy | products/nt_coloring_pages_stage0.md | David to say go |
+| 2026-12-14 | ESCALATION | EXECUTIVE P-024 credits; phone pass; E18 to Alex. CREDENTIAL Gmail inboxes, CRM folder grant, Threads/LinkedIn | briefs/2026-12-14.md | waiting on David |

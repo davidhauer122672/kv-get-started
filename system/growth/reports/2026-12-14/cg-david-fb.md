@@ -12,3 +12,6 @@ G-20261214-DAVID-FB-2 | GROWTH | Thu Dec 17 Build Smart: put the hook AND the on
 G-20261214-DAVID-FB-3 | REVENUE | Counts-only lead tally (resubmit of FB-3 per CEO T-03): the nightly snapshot json gains numeric fields only: story_replies, lets_work_together_replies, friend_requests_accepted, comments; never names, handles, messages or links (those stay in David's CRM/private report). Snapshot taken at a fixed time by the 6:23 PM run so day-over-day numbers compare | Today every lead signal is "no data"; the CEO rejected a named log because the repo is public; counts are enough to grade the "Open to work together" rule | 7 days of counts by Dec 21; first measured reply rate per 100 frame views | low (4 extra fields) | low (read-only; Messenger PIN never entered; counts from notifications/Story viewer only) | Part 12 (measurement), Part 14 (no passwords, no third-party data), PROGRAM.md "Open to work together" | daily Story task (Chrome, read-only) | STATUS: BRAIN-OK (counts only; no names, handles, messages or links in the repo)
 
 Ask of David: say yes or no to one public feed post per week on your profile (FB-1); the other two can go via the Brain + CEO path.
+
+## CEO T-03 review (2026-12-14 evening)
+- APPROVED DAVID-FB-2, DAVID-FB-3. DAVID-FB-1 stays DAVID-ONLY (new public feed post type on his profile), escalated.

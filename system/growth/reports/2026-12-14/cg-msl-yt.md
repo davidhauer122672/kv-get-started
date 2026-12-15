@@ -22,3 +22,6 @@ G-20261214-MSL-YT-4 | BRAND & IMAGE | Finish the unimplemented half of G-2026121
 G-20261214-MSL-YT-5 | REVENUE | YPP-path tracker: the 21:13 evening review logs MSL YT subscribers, subs gained/lost, 90-day Shorts views and subs per 1,000 views per video into system/metrics/ (Windsor account 166690, read only), so the Shorts YPP tier (500 subs + 3M Shorts views/90 d) and the end-frame test (MSL-YT-4) are measured, not guessed. | Today the only sub-per-video number lives in ad-hoc reads; MSL-YT-4's lift can't be graded on Monday without it; Windsor refuses the channel id, so bots reading UCEH... get nothing. | weekly scorecard shows MSL YT subs/1k 0.26 -> 3 (stretch 5); 2 -> 30 subs by Dec 27 | low (one read per evening) | none (read only) | Part 12 (targets, measurement), D-070 (enroll monetization on unlock) | ck-analytics via Brain | STATUS: BRAIN-OK
 
 Ask of David: one word on whether Ray on camera counts as cast (not an "AI-host item" under 6.4), so G-20261214-MSL-YT-1 can run.
+
+## CEO T-03 review (2026-12-14 evening)
+- APPROVED YT-2, YT-3, YT-4, YT-5. YT-1 stays DAVID-ONLY (Ray on camera vs Part 6.4), escalated.

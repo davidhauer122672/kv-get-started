@@ -22,3 +22,6 @@ G-20261214-MSL-IG-4 | REVENUE | Bottom-slot hook test using the cell-level refra
 G-20261214-MSL-IG-5 | DEVELOPMENT | Nightly read-only funnel counter: the 19:41 analytics run pulls MSL IG comments via Windsor and logs per post: audience comments (excluding our own), comments containing WINDDOWN/ENERGY, and keyword comments per 1,000 views into system/metrics/ | today this count needs a manual caption-by-caption read; D-038's 14-day win line (10 keyword comments per 1,000 views) has no tracked number yet | metric live by Dec 16 and in the Monday scorecard Dec 21 | S | low (read-only) | Part 12 (D-037, D-038) | ck-analytics bot (cloud, Windsor read) | STATUS: BRAIN-OK
 
 Ask of David: please pin DgtSGBqMMmy, Dg5aChVzdRY and Dg2S33aBBy5 from the Instagram phone app (approved G-20261213-MSL-IG-4, blocked on web).
+
+## CEO T-03 review (2026-12-14 evening)
+- APPROVED IG-1, IG-2, IG-3, IG-5, and IG-4 with the change that the reel carries no NAD+ fact or #ad (D-092: product only in the DM).

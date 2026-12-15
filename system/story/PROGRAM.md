@@ -179,6 +179,14 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
+- Dec 15 TOMORROW (Tue, Property Playbook; set by CEO T-11 Dec 14 evening; the 11:41 run uses this): frame 1 self-reveal
+  pattern interrupt: "Wait. I've worked inside half the buildings on this coast, and most owners skip this one check." ONE
+  real tip: "Before you buy or renovate a building here, pull its flood zone and elevation certificate first. It changes
+  what you can build and what insurance costs." Frame 2 the why in one line (general education, check with your agent,
+  insurer and local building department). Frame 3 credentials card. Frame 4 one soft line: "Own or buying a commercial
+  building on the Treasure Coast? Reply with what you're working on." Commercial framing only (Alex: no residential when
+  RT is named); no prices, no legal or insurance advice. Proof: self-reveal ad 34 d and before-you-buy ad 46 d
+  (SPY-20261214-10, structure only).
 - Dec 14 TONIGHT (Mon, Build Smart; keeps CEO T-11's frame plan): frame 1 local call-out + "before you start":
   "Treasure Coast homeowners: before you add on or gut a condo, lock this in first." then ONE real tip from a real project
   type (e.g. "the permit set and the inspection order are agreed before demo day"). Frame 2 the why in one line; frame 3

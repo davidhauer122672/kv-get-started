@@ -22,3 +22,6 @@ Not proposed: carousels (0 impr each; D-063 pause). No new keyword, no new grid 
 Intel: spy 2026-12-14 has two CEC entries (SPY-3 ritual hook, SPY-6 calm drink recipe), used in FB-3 and FB-4. Competitor move answered: Pulse of Potential's long-running "meet your new night-time ritual" ad.
 
 Ask of David: answer the Dec 13 CEC-FB-1 (move the 09:22 slot to 20:22 ET; the morning slot got 26 impressions in 4 days) and CEC-FB-5 (5-minute friend invite) before they expire Dec 16.
+
+## CEO T-03 review (2026-12-14 evening)
+- REJECTED G-20261214-CEC-FB-1..5: D-091 (David, Dec 14 7:05 PM) turned the Calm Evening Club Page into GTA 6 Moments; qa_check now blocks wind-down items on CEC. None of these can run. Next sprint: wait for David's answers on the GTA 6 setup (spend, platforms, page name); the agent's scope change goes to David under T-15.

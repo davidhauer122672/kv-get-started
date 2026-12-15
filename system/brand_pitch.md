@@ -80,3 +80,7 @@ Why: brand runs several creators at once = active creator budget. Angle: MSL eve
   partnerships or creator email: footer has Help Center (support widget), "Become An Affiliate" (partner.madluvv.com/register,
   an account sign-up = David's call) and Madluvv Professional. Skipped per rule (no real contact). Also: the Gmail connector in
   the CEO run is a different inbox, not davidhauer122672@gmail.com, so no send could go from the right address yet.
+- 2026-12-14: 0 sent. No brand is vetted and cleared: Madluvv still has no partnerships contact on its site; the Dec 14 Spy
+  drafts (Micro Ingredients, WinksBeaute, Viqzes, Loose Leaf Tea Market, Rho Nutrition) are HOLD pending vetting. Second
+  blocker: the Gmail connector in the CEO run is dhauer968@gmail.com, not davidhauer122672@gmail.com, so no pitch can go from
+  the approved address until David connects that inbox. Also: D-091 moved CEC to GTA 6, so the tea pitch (CEC) is moot.

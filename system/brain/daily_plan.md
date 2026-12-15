@@ -1927,3 +1927,25 @@ recommend convert, waiting on David's yes. Coloring-book stage 1: 0 of 1,000 sub
 **Credit ledger:** Higgsfield balance read 21:15 ET = **1,063.25** (1,960.25 start of Dec 14; 1,924.25 after D-078) -> ~897 used today vs ~100
 pace; per-item rows missing for the 19:41 production (D-054). By tier: not attributable from the ledger. Flow: not readable (no browser). P-024 filed.
 **Compendium:** v1.44, compendium_check in sync; nothing recorded tonight.
+
+## Week of Dec 15-21: per-channel targets and credit split (CEO T-05, Mon Dec 14 evening; inside the approved budget)
+Grid, caps and hours unchanged (D-017, Part 2.7 tiers steer credits, never slots). Rules in force: D-092 (>= 80% duel reels on
+IG/FB/TT, no #ad reels on the grid, product only in the DM), D-093 (one 61+ s duel per TikTok page a day), D-088 (GBL YT = Nubbin
+& Tock), D-091 (CEC FB = GTA 6, empty until David answers the setup questions).
+**Credit split (Higgsfield).** Balance 1,063 at 21:15 ET Dec 14 after ~897 used on Dec 14 (P-024). Until David answers P-024 or
+the next refill, the week runs at **60/day, logged per item (D-054)**: Nubbin & Tock 15 · tier A (GBL IG, MSL IG) 30 · tier B
+(MSL TT, GBL TT, MSL FB, MSL YT) 15 · tier C (GBL FB) 0 (re-cuts only). No day may borrow from the next. Flow lane B ~80/day
+unchanged with the 300-credit reserve (D-036); long-form lane stays paused (spoken-age gate P-022 undecided).
+| channel | tier | week target (Dec 15-21) | how it is judged |
+|---|---|---|---|
+| GBL IG | A | >= 15,000 views/day by Dec 17; 1 post >= 20,000 in 72 h; first organic BROWS/RADIANT comments | Windsor, evening review |
+| MSL IG | A | bottom duel >= 800 views; first organic WINDDOWN comment by Dec 20; follows >= 1 per 1,000 views | MSL-IG-1 gate Dec 17 |
+| GBL TT | B | avg >= 300 views per duel; full watch >= 25%; first 10 followers | tiktok_tracker.py |
+| MSL TT | B | avg >= 400 views per duel (stretch 1 at 2,000); comments >= 5 per 1,000 | tiktok_tracker.py |
+| MSL FB | B | first riser in 7 days (J3 pivot) or the slot pivots again; >= 1 reaction per post | evening review |
+| MSL YT | B | 3,786 -> 7,500 views/7 d; 1 Short > 500 views at 48 h; subs 2 -> 10 | YouTube 2-day lag |
+| GBL FB | C | >= 1 reaction or share per post on duel re-cuts; D-090 changeover decision from David | evening review |
+| NT YT | n/a | 7 episodes; first 25 subscribers; avg view >= 70% | kids scoreboard.csv |
+| CEC FB | n/a | 0 posts until David answers D-091 spend/platforms/name | - |
+| David FB Story | n/a | 7 Stories; first 3 CHECKLIST replies; first 10 Kit signups by Dec 28 | Story log, Kit |
+Week money line (D-038): first organic keyword comments on IG bottoms and the first tracked sale in revenue_log.csv.
