@@ -6310,7 +6310,8 @@
   "date": "2026-12-15",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122100396921583013",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "hook_id": "T17 (noctishield 'Problem' hook, 78.4M views, 11K comments)",
   "emotion": "humor",
@@ -6325,7 +6326,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R46_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 12:24 ET posting run: facebook Reel posted (Windsor 1448097148395695_122100396921583013); first comment err: no FB comment route; qa_check PASS"
   ],
   "first_comment_fb": "Yes, more than once \ud83d\ude48 The back-of-the-hand tap changed everything. You?",
   "brain": "approved 2026-12-14"
@@ -6537,7 +6539,8 @@
   "date": "2026-12-15",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1158246893786912",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -6552,7 +6555,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA15F_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): JL1 matched-pair render, Higgsfield grok_video_v15_lite 2 x 5 s from a locked host still, prompt packet MSL_JL1A_Joan PASS; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 12:24 ET posting run: facebook Reel posted (Windsor 102648042679059_1158246893786912); first comment err: no FB comment route; qa_check PASS; JL1 D-092 exception"
   ],
   "first_comment_fb": "Habit 2 is the easiest start: a full glass of water before the second coffee \ud83d\udca7 Which one for you?",
   "ab_test": "JL1",
@@ -6587,7 +6591,8 @@
   "date": "2026-12-15",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18215159254316852",
+   "first_comment": "ok:17920366011563583"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -6602,7 +6607,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA15I_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): JL1 matched-pair render, Higgsfield grok_video_v15_lite 2 x 5 s from a locked host still, prompt packet MSL_JL1A_Linda PASS; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 12:24 ET posting run: instagram Reel posted (Windsor 18215159254316852, AI label on, shared to feed, thumb 1000 ms); first comment ok (17920366011563583); qa_check PASS; JL1 D-092 exception"
   ],
   "first_comment": "#ad ENERGY below sends the habit list to your DMs, NAD+ pick inside (affiliate link) \u2600\ufe0f Habit 1 starts after lunch tomorrow. Talk to your doctor before starting a supplement.",
   "ab_test": "JL1",

@@ -30,6 +30,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-15 10:22 ET posting run: Buffer MCP down (502) so GBL_R45 TT, MSL_JB15T TT, MSL_JB15Y YT left pending. Comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0, MSL FB 0/0, GBL FB 0/0, CEC FB 0/0 (only our own first comments and answered keyword self-tests; FB cache ~4 h old).
 - 2026-12-15 11:22 ET posting run: Buffer back up; GBL_R45 TT, MSL_JB15T TT, MSL_JB15Y YT posted (1 h late). Comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0, MSL FB 0/0, GBL FB 0/0, CEC FB 0/0 (only our own first comments and answered keyword self-tests; IG cache ~1 h, FB cache ~5 h old).
+- 2026-12-15 12:22 ET posting run: MSL_JA15I IG, MSL_JA15F FB, GBL_R46 FB posted (Windsor). Comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0, MSL FB 0/0, GBL FB 0/0 (only our own first comments and answered keyword self-tests; IG cache ~2 h, FB cache ~3 h old).
 
 ## Retired versions
 (none)
