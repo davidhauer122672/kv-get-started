@@ -8,6 +8,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 ## Run log and candidate lessons
+- 2026-12-14 23:22 ET posting run: comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0, MSL FB 0/0, GBL FB 0/0, CEC FB 0/0, MSL YT 0/0, TikTok (both) 0/0 (Windsor returns no comment rows). Only our own first comments and the Dec 14 keyword self-tests (already answered) were present.
 
 ## Retired versions
 (none)
