@@ -48,6 +48,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-14 (morning plan 07:43) | 27 of 27 queued and Brain-approved (15 top / 9 middle / 3 bottom); GBL_LF01B archived to prepackets/held/, GBL_X13 (0 credits) queued in its GBL IG 20:20 bottom; 2 posted at 07:22 (MSL_F05 FB, MSL_R23 IG) | 0 since the Dec 13 close (Higgsfield balance 1,960.25 ultra, read this run); Flow not readable from the cloud run (last ~644 est.) | Higgsfield **1,039.75 of 3,000** | month under pace (1,039.75 vs ~1,355 for Dec 1-14); Dec 15-31 has room for ~115/day | tonight's 19:41 production makes Dec 15 (odd: MSL IG WINDDOWN, GBL IG RADIANT via B12, CEC middle); long-form lane still paused |
 | 2026-12-14 (Flow morning videos, lane B) | 3 videos for Dec 15 queued + approved: MSL_F06 (FB 07:20 top, N207, 8 s), CEC_F04 (FB 14:20 middle, S3C-DezQMY, 10 s), GBL_F01 (FB 21:20 middle, B22, 21 s); lengths per D-051 | **Flow 50** (5 Veo 3.1 Lite shots kept x 10; 1 'audio generation failed' output refunded, retaken once); Nano Banana 3 images 0 (20 frames); Higgsfield 0 | Flow balance 640 at start -> **640** read after the last shot (the 50 spent offset by the day's +50 unlock; cycle resets Jan 9) | under the 80/day lane B cap by 30; 340 above the 300 reserve | Higgsfield 1,960.25 read this run (>= 90): no D-036 fallback; lane F paused (P-022), none made |
 | 2026-12-15 (made Dec 14 19:41) | 22 of 25 queued + Brain-approved: 21 adult (7 channels x 3; incl. MSL_F06, GBL_F01 from this morning) + NT_E02; CEC FB 0 of 3 (D-091 GTA 6 page, setup pending David; CEC_F04 held); mix 12 top / 7 middle / 2 bottom | **Higgsfield 57** (2 gpt_image_2_6 stills = 1.5; grok_video_v15_lite 15 s NT + 8 x 5 s JL1 = 55; rounding 0.5). By tier: A (MSL IG, GBL IG) 20 (JL1 IG arm 10 + 0-credit re-cuts); B (MSL FB/TT/YT, GBL TT) 30 (JL1 FB/TT/YT arms); C (GBL FB) 0; **kids NT_E02 15.75** (own line) | Higgsfield balance 1,120.25 at run start -> **1,063.25**; **1,936.75 of 3,000** month to date. NOTE: ~804 credits left the balance on Dec 14 between 1,924.25 (D-078 run) and 1,120.25 (this run's start) outside the production ledger (long form GBL_LF04, Linda ref/seedance clips, NT E01): not itemised here | over pace: Dec 15-31 now leaves ~62/day (was ~115) | 15 lane E re-cuts at 0 credits from 41 raw Higgsfield clips; 4 JL1 arms; 1 kids episode |
+| 2026-12-15 (morning plan 07:44) | 22 of 25 queued and Brain-approved (21 adult on 7 channels x 3 + NT_E02 kids); CEC FB 0 of 3 (D-091, CEC_F04 held); mix 12 top / 7 middle / 2 bottom (+1 kids); 2 posted at 07:22 (MSL_F06 FB, MSL_R31 IG) | 0 since the Dec 14 close (Higgsfield balance **1,063.25** ultra, read this run = unchanged since 21:15 ET); Flow not readable from the cloud run (last 640) | Higgsfield **1,936.75 of 3,000** | month OVER pace (1,936.75 vs ~1,452 for Dec 1-15); Dec 15-31 leaves ~62/day (P-024 open) | tonight's 19:41 production makes Dec 16 per the 03 ET D-092/D-093 brief at <= ~62 credits (tier A + 0-credit duel re-cuts) |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -156,6 +157,24 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-15 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
+Run 07:44 ET, cloud, unattended (Tuesday: no Monday grading). Health: media pulled clean (head eaf7805); `compendium_check.py` in sync
+(v1.44, 0 fixes); inbox empty (README only, no new source); Higgsfield 1,063.25 ultra (read this run); Flow not reachable from the cloud run.
+Formats (`formats_check --write`, 2026-12-15): usable TOP beauty 10, health_msl 12, health_cec 2, animated 2, transplant 7, nad_dfy 6, longform 3;
+no section at 0; 0 entries flagged ViralHunter-cold this run, none in today's queue. Expiring soon: N507 (bottom-only, Dec 18), B30 (Dec 20),
+S3-DezQMY / S3C-DezQMY (Dec 21). CEC pool 2 = P-021 still open (moot while D-091 holds CEC).
+Odd date: bottoms MSL IG 19:20 (MSL_X20 WINDDOWN) and GBL IG 20:20 (GBL_X15 RADIANT, rotation after BROWS Dec 14); CEC no bottom (and empty, D-091).
+Both bottoms are checklist-only under D-092 (no #ad on the grid; disclosed pick in the keyword DM). Live keywords only; HAIRLINE/NAILPEN not offered.
+Grid: the 19:41 production table above ("Production 2026-12-14 19:41 ET for Dec 15") stands unchanged; JL1 slot shifts (MSL FB 12:20, MSL TT 10:20)
+re-checked: all 7 adult accounts 3 posts >= 2 h apart, one channel per item. GBL YouTube = Nubbin & Tock (NT_E02 18:20, D-088).
+Short of 27: CEC FB 0 of 3 (D-091 GTA 6 Moments, setup waits on David's answers on spend, paid platforms, page name); GBL YT 1 kids skit by design.
+Creatine (D-085): creatine_pick named CEC FB for Dec 15 -> no creatine post (P-026). D-092 duel share 9 of 18 IG/FB/TT and 0 TikTok 61+ s duels
+(built before D-092/D-093 landed; Dec 16 brief fixes it). Long form (D-024): lane paused (P-022), 0 this week.
+**Approvals:** `qa_check --queue` 22 PASS / 1 BLOCK (CEC_F04, already "hold: D-091", runner skipped it). 20 items keep "approved 2026-12-14"
+(19:41 production) and MSL_X20 / GBL_X15 keep "approved 2026-12-15" (03 ET, D-092 fix), re-confirmed against Part 11; 0 newly held; no content edited.
+**Credit ledger:** row added above (Higgsfield 1,936.75 of 3,000, over pace; ~62/day left Dec 15-31; P-024 open).
+**Governance:** P-025 (qa_check D-077 vs the D-093 TikTok pointer) and P-026 (creatine_pick CEC branch vs D-091) added to Waiting on David.
 
 ## Morning plan 2026-12-14 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain; Monday: ck-ana-lead -> grading)
 Run 07:43 ET, cloud, unattended. Health: media pulled clean (head ca17829); `compendium_check.py` in sync (v1.35, 0 fixes); inbox empty

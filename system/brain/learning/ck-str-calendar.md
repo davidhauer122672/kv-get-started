@@ -19,3 +19,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (morning plan 07:44 ET): slot check: every account 3 posts >= 2 h apart, one channel per item, odd date so CEC 18:20 middle; Dec 14 even = BROWS, CEC bottom. Result: 0 conflicts. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade B. grid spacing 100% in queue.json; the Dec 13 GBL IG 4th post was outside the queue and not caught by the calendar check.
 - 2026-12-14 (morning plan 07:43 ET): slot check Dec 14: all 9 accounts 3 posts >= 2 h apart, one channel per item, even date so CEC 18:20 bottom. Result: 0 conflicts. Candidate lesson: none.
+- 2026-12-15 (morning plan 07:44 ET): slot check Dec 15: 7 adult accounts 3 posts >= 2 h apart incl. JL1 shifts (MSL FB 12:20, MSL TT 10:20), one channel per item, odd date so no CEC bottom. Result: 0 conflicts. Candidate lesson: none.

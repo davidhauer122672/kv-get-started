@@ -22,3 +22,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (morning plan 07:44 ET): funnel tags on all 27 match the grid; keywords offered only WINDDOWN (MSL_X18) and RADIANT (GBL_X11), both live; #ad MSL 1 / GBL 1 / CEC 0. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade A. 0 non-live keywords offered (HAIRLINE/NAILPEN kept out).
 - 2026-12-14 (morning plan 07:43 ET): Dec 14 keywords: MSL IG WINDDOWN, GBL IG BROWS (rotation after RADIANT Dec 13), CEC FB link-in-caption magnesium; HAIRLINE/NAILPEN still not live, not offered. Dec 15 odd: GBL IG RADIANT. Candidate lesson: none.
+- 2026-12-15 (morning plan 07:44 ET): Dec 15 keywords: MSL IG WINDDOWN (MSL_X20), GBL IG RADIANT (GBL_X15), both checklist-only under D-092; JL1A IG ENERGY (legacy live); HAIRLINE/NAILPEN not offered. Dec 16 even: GBL IG BROWS. Candidate lesson: none.

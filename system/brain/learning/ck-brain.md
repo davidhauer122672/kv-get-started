@@ -57,3 +57,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 
 - 2026-12-14 (evening review 21:13 ET): scored Dec 14, followers.csv 9 rows (no drop), kids scoreboard + first D-090 proposal (GBL Facebook, recommend convert, waiting on David), candidate lessons: 2 not promoted (ck-pro-editor band position, ck-qac-health 'at <age>' scan: 1 item each, below the 3-item bar), P-024 credit pace breach (balance 1,063.25, ~897 used today), compendium in sync, nothing recorded. Candidate lesson: none.
+- 2026-12-15 (morning plan 07:44 ET): morning plan: 22 of 25 Dec 15 items approved (re-confirmed), 0 newly held, CEC 0 of 3 (D-091); compendium v1.44 in sync; no new source; ledger row added (1,936.75 of 3,000, over pace, ~62/day left); P-025, P-026 added; Tuesday, no grading. Candidate lesson: none.
