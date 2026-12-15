@@ -1,0 +1,41 @@
+---
+name: ck-gta6-clipping
+description: Coastalkey GTA 6 clipping method (Jamie Hudson reel, SRC-013, Dec 14 2026) rebuilt for paid clipping campaigns. Use when finding GTA 6 campaigns, cutting clips in Ssemble, posting them, or reporting clip earnings for the Calm Evening Club changeover.
+---
+# GTA 6 clipping (Jamie Hudson method, paid-campaign version)
+
+## Source (SRC-013)
+Jamie Hudson reel facebook.com/reel/1546172844229425 (59 s, Dec 2026; 208 likes, 110 comments). His 7 steps:
+1 go to YouTube -> 2 search "GTA 6 gameplay" -> 3 copy a video link -> 4 open app.ssemble.com -> 5 paste the link ->
+6 click "Get Shorts" (AI cuts and scores clips, e.g. "#1 Remote Detonation Car Explosion 92/100") -> 7 schedule to
+connected accounts. Ends with a Ssemble discount code (he is an affiliate). His screen also shows Ssemble's
+"Get paid to clip" board.
+
+## Our version (David, Dec 14: GTA 6 clips, footage from PAID CLIPPING CAMPAIGNS only)
+We do NOT clip random creators' YouTube gameplay (step 2-3 as Jamie shows it): that is other people's footage, it draws
+copyright claims, and Rockstar's video policy only covers non-commercial fan use. Instead the source is always a live
+campaign whose owner pays clippers and grants the footage:
+- Ssemble Clip Rewards (ssemble.com/clip-rewards; joined inside the Ssemble app, paid via Ssemble/Stripe or Content Rewards).
+- Content Rewards / Whop (contentrewards.com): GTA 6 streamer, marathon, music and logo campaigns; median about
+  $1.00 per 1,000 views, $0.18-$2.00, caps per clip (often $35-$200).
+
+## Daily loop
+1. Find: list open GTA 6 campaigns (rate, cap, budget left, platforms, rules). Pick the 2-3 best by rate x budget left.
+2. Source: use only the footage each campaign supplies (stream VOD, edit pack, song). Follow its rules (logo, sound,
+   tag, caption, length, countries).
+3. Cut: paste the campaign source into Ssemble AI Clipping -> Get Shorts -> keep clips scoring 85+; 9:16, captions on,
+   hook on screen in the first second, 15-45 s.
+4. Post: on the campaign's allowed platforms (TikTok, Instagram Reels, YouTube Shorts, X). Facebook is NOT a paid
+   platform on these boards; the Calm Evening Club Facebook page carries the same clips for reach and for Facebook's
+   own monetization only.
+5. Submit each posted link to its campaign the same day; log it in system/clipping/clips.csv
+   (date, campaign, platform, url, views, earned).
+6. Report nightly in the evening review: clips posted, views, money earned, budget left per campaign.
+
+## Rules
+- No buying views, no bots, no engagement pods (campaigns reject them and stop payouts).
+- No spoilers (endings, story reveals), no isolated cutscenes, no cheats or mods (Rockstar takedown list).
+- Graphic violence not in the first 7 s on YouTube (ad rules); keep thumbnails clean.
+- Page name and art must not use Rockstar or GTA logos, or the words "Rockstar" or "Official".
+- A clip earns only after 1,000 views (Ssemble); payouts after 5-day review; minimum $10.
+- Spending (Ssemble plan, any paid tool) and new accounts or OAuth connections need David's yes.

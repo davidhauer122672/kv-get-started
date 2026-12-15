@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.41, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.42, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -29,7 +29,7 @@ working detail; **where any file, skill, prompt or habit disagrees with this Com
 | Glow & Brow Lab (GBL) | beauty | easy beauty that works with your age | Instagram, Facebook, TikTok, YouTube |
 | Calm Evening Club (CEC) | health | slow, calm evenings, Facebook community | Facebook |
 | Nubbin & Tock (kids) | family cartoon | a cozy new cartoon every day (D-088) | YouTube (ex-Glow & Brow Lab YouTube); more channels only by D-090 with David's yes |
-9 channels in total; since D-088 the ex-GBL YouTube channel runs Nubbin & Tock kids skits (1 a day, skill `ck-kids-skits`, `../kids/PLAN.md`), so the adult grid is 24 posts + 1 skit. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
+9 channels in total; since D-088 the ex-GBL YouTube channel runs Nubbin & Tock kids skits (1 a day, skill `ck-kids-skits`, `../kids/PLAN.md`), so the adult grid is 24 posts + 1 skit. D-091 (Dec 14, David): the Calm Evening Club Facebook page is changing to GTA 6 clips from paid clipping campaigns (skill `ck-gta6-clipping`, `../clipping/`); setup pending David's answers on spend, paid platforms and page name. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
 Identity that never changes per page: promise, cast (Part 5), keywords (Part 8), labels. Brand colours only on our
 own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227, CEC amber #D9822B / sage #8FA98A.
 
@@ -395,3 +395,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.39 | 2026-12-14 | D-086 standing top priority: format perfection, proven hook, emotional pull and interaction ask on every post (qa_check fields hook_id, emotion, interaction_ask, perfection_check); daily Spy ranks viral references by interaction | David, Dec 14 4:35 PM |
 | 1.40 | 2026-12-14 | D-087 JL1 host test: Joan vs Linda, 2 matched pairs a day on MSL (selling pair IG/FB, audience pair TT/YT) Dec 15-21 inside the grid, decision rule fixed in advance, report Dec 22 | David, Dec 14 5:10 PM |
 | 1.41 | 2026-12-14 | D-088 GBL YouTube -> Nubbin & Tock kids skits (skill ck-kids-skits, 1 a day, Made for Kids); D-089 coloring-book product ladder; D-090 daily weakest-channel changeover proposal, David approves each | David, Dec 14 6:11-6:21 PM |
+| 1.42 | 2026-12-14 | D-091 CEC Facebook -> GTA 6 clipping channel; skill ck-gta6-clipping (Jamie Hudson reel SRC-013, paid campaigns only, no clipping of random creators' footage) | David, Dec 14 7:05-7:11 PM |
