@@ -5918,7 +5918,8 @@
   "cover_offset_ms": 4500,
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1157970293814572",
+  "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "flow_credits": 10,
   "caption": "Evenings feeling flat after a long day? \ud83c\udfb6\nJoan and Ray keep one December kitchen rule: one song on, one slow dance by the stove, and the dishes can wait three minutes.\nWhat song would you put on tonight? Tell us below \ud83d\udc47\nFollow for more cozy evenings with Joan and Ray\nAI-generated video. Joan and Ray are AI characters.\n#over50 #kitchendance #cozyevenings #longmarriage\nGeneral education, not medical advice.",
@@ -5927,7 +5928,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F06_d15_up.mp4",
   "history": [
    "2026-12-14 Flow morning videos (lane B, D-033): 1 x Veo 3.1 Lite 8 s Frames shot (Joan and Ray kitchen dance, spin, cheek-to-cheek sway) from a Nano Banana 3 start frame with Flow Characters Joan MSL + Ray MSL; first try; prompt PASS-stamped (D-072); 720p download (Flow UI no longer shows a separate upscale), rendered to 1080x1920 with beats_render via pipeline.py render; 8 s (D-051: no measured length -> 7-10 s); pain hook from frame 1 + comment reason; one channel (D-017)",
-   "2026-12-14 Flow morning run: Brain approved (Part 11 gates 1-10: usable TOP format, funnel matches the Dec 15 grid slot, approved facts only, labels, craft (pain hook frame 1, D-051 length, no freeze), cast rules (ages not spoken, no product use), originality (caption_scan clean after rewording), one channel + cap, qa_check PASS, every Flow prompt PASS-stamped and credit-guarded)"
+   "2026-12-14 Flow morning run: Brain approved (Part 11 gates 1-10: usable TOP format, funnel matches the Dec 15 grid slot, approved facts only, labels, craft (pain hook frame 1, D-051 length, no freeze), cast rules (ages not spoken, no product use), originality (caption_scan clean after rewording), one channel + cap, qa_check PASS, every Flow prompt PASS-stamped and credit-guarded)",
+   "2026-12-15 07:22 ET posting run: facebook posted 2026-12-15 12:23 UTC (Windsor reel 102648042679059_1157970293814572, video 1550405340386943); first comment err: no FB comment route"
   ],
   "brain": "approved 2026-12-14"
  },
@@ -6728,7 +6730,8 @@
   "date": "2026-12-15",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18135703018850634",
+  "first_comment": "ok:18662321380008779"
   },
   "hook_id": "own riser family MSL_V01 (A03 duel, 28.9 interactions/1k)",
   "emotion": "humor",
@@ -6743,7 +6746,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R31_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 07:22 ET posting run: instagram Reel posted 2026-12-15 12:24 UTC (Windsor 18135703018850634, AI label on, shared to feed, thumb_offset 1000); first comment ok (18662321380008779)"
   ],
   "first_comment": "Team 2 here, the phone lives in the kitchen after 9 now \ud83d\udcf5 What's the hardest swap for you?",
   "brain": "approved 2026-12-14"
