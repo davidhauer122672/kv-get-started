@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.42, 2026-12-14) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.43, 2026-12-14) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -78,7 +78,7 @@ Spy proof (D-065): an ad in our niche running >= 30 days (or one creative in 2+ 
 structure or offer; TOP still needs the views/outlier bar above. Structure only, never words or footage (Part 6.5).
 
 ## Part 4. Craft standards (every post)
-- **Standing top priority (D-086, David Dec 14 4:35 PM), at all times:** (1) perfect formatting on every post: 3 stills
+- **Standing top priority (D-092 WINNER ENGINE (overrides mix choices below where they conflict): cartoon A-vs-B duel reels fill at least 80% of IG/FB/TikTok slots; no #ad or product reels on the grid (product pick only inside the keyword DM, labelled #ad there); carousels paused; top 2 duels remade 3 ways weekly. D-086, David Dec 14 4:35 PM), at all times:** (1) perfect formatting on every post: 3 stills
   checked (hook on frame 1 in the safe zone, captions readable in under 2 s, AI label, clean cover, no typos, no cut-off
   text, no freeze frames, brand colours), any flaw fixed before queueing; (2) a proven hook (`hook_id`: TOP D-076 format,
   hook library or own riser); (3) one positive emotional pull (`emotion`: curiosity, surprise, relief, humor, nostalgia,
@@ -396,3 +396,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.40 | 2026-12-14 | D-087 JL1 host test: Joan vs Linda, 2 matched pairs a day on MSL (selling pair IG/FB, audience pair TT/YT) Dec 15-21 inside the grid, decision rule fixed in advance, report Dec 22 | David, Dec 14 5:10 PM |
 | 1.41 | 2026-12-14 | D-088 GBL YouTube -> Nubbin & Tock kids skits (skill ck-kids-skits, 1 a day, Made for Kids); D-089 coloring-book product ladder; D-090 daily weakest-channel changeover proposal, David approves each | David, Dec 14 6:11-6:21 PM |
 | 1.42 | 2026-12-14 | D-091 CEC Facebook -> GTA 6 clipping channel; skill ck-gta6-clipping (Jamie Hudson reel SRC-013, paid campaigns only, no clipping of random creators' footage) | David, Dec 14 7:05-7:11 PM |
+| 1.43 | 2026-12-14 | D-092 winner engine: 80% duel reels, no #ad reels on the grid (product only inside the DM, #ad there), carousels paused, weekly remakes of top 2, seasonal hooks to Jan 10 | David, Dec 14 7:54 PM |
