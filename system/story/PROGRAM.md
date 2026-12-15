@@ -179,28 +179,23 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Dec 15 TOMORROW (Tue, Property Playbook; set by CEO T-11 Dec 14 evening; the 11:41 run uses this): frame 1 self-reveal
-  pattern interrupt: "Wait. I've worked inside half the buildings on this coast, and most owners skip this one check." ONE
-  real tip: "Before you buy or renovate a building here, pull its flood zone and elevation certificate first. It changes
-  what you can build and what insurance costs." Frame 2 the why in one line (general education, check with your agent,
-  insurer and local building department). Frame 3 credentials card. Frame 4 one soft line: "Own or buying a commercial
-  building on the Treasure Coast? Reply with what you're working on." Commercial framing only (Alex: no residential when
-  RT is named); no prices, no legal or insurance advice. Proof: self-reveal ad 34 d and before-you-buy ad 46 d
-  (SPY-20261214-10, structure only).
-- Dec 14 TONIGHT (Mon, Build Smart; keeps CEO T-11's frame plan): frame 1 local call-out + "before you start":
-  "Treasure Coast homeowners: before you add on or gut a condo, lock this in first." then ONE real tip from a real project
-  type (e.g. "the permit set and the inspection order are agreed before demo day"). Frame 2 the why in one line; frame 3
-  David's real credentials card (Construction PM since 2019, OSHA 30, CAM); frame 4 soft line, max one: "Building something
-  on the Treasure Coast? Let's see how we can work together." General education, no prices, follow local code and a
-  licensed contractor where required. Proof: "Planning <project> in South Florida? Before you..." ad 334 d; "Palm Beach
-  County & Treasure Coast homeowners:" ad 83 d, 2 ads (SPY-20261214-4, structure only). Yesterday's POV opener
-  (SPY-20261213-7, 600+ d) stays a valid alternate.
-- Next Build Smart / Building Coastalkey: contrast credibility "Anyone can pour a slab. Here's what makes it right." (80 d
-  ad) and AI myth-bust "AI won't replace builders. Builders who use it will..." for the studio story (59 d, 2 ads)
-  (SPY-20261214-8).
-- Next Property Playbook: self-reveal pattern interrupt "Wait. I've built inside half these buildings and never told you
-  what's behind the walls." or before-you-buy "Buying a Florida condo? Check this before you sign." (34-46 d ads,
-  SPY-20261214-10). Team listings stay the team's; no legal advice.
+- Dec 15 TONIGHT (Tue, Property Playbook; keeps CEO T-11's frame plan): frame 1 self-reveal pattern interrupt ("Wait.
+  I've worked inside half the buildings on this coast, and most owners skip this one check.") or today's alternate,
+  an audience call-out: "Condo boards and building owners on the Treasure Coast: this is the first thing I check." ONE
+  real tip: pull the flood zone and elevation certificate before you buy or renovate; it changes what you can build and
+  what insurance costs. Frame 2 the why (general education; check with your agent, insurer and building department);
+  frame 3 credentials card (Construction PM since 2019, OSHA 30, CAM); frame 4 one soft line: "Own or buying a
+  commercial building on the Treasure Coast? Reply with what you're working on." Commercial framing only; no prices,
+  legal or insurance advice. Proof: audience call-out to condo boards ad 200 d; "not all ___ are created equal" ad
+  335 d (SPY-20261215-10); self-reveal ad 34 d (SPY-20261214-10). Structure only.
+- Dec 16 (Wed, Coastalkey win / Building Coastalkey): non-negotiables list in David's voice: "3 things I never skip when
+  I build a page with AI" (one real rule per frame, e.g. every post has a proven hook; every video asks for one
+  comment), last frame "Reply AI and I'll show you how the studio runs." Proof: "N non-negotiables I've kept for a
+  decade" post, 39,617 comments on 1.25M views, 93x (SPY-20261215-1); AI renovation assistant ad 112 d. No income claims.
+- Dec 17 (Thu, Build Smart): "Thinking about impact windows (or a tile shower)? Read this first." then ONE real check from
+  a real project (e.g. product approval and the inspection order agreed before install day); frame 2 why; frame 3
+  credentials; last frame the CHECKLIST reply ask. Proof: "Thinking about <upgrade>? Read this first" ad 299 d
+  (SPY-20261215-10). General education; local code and a licensed contractor where required.
 
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e

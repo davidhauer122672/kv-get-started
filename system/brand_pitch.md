@@ -67,6 +67,19 @@ ritual" reel with a cup of tea, no health claims, paid-partnership label. Page: 
 Why: brand runs several creators at once = active creator budget. Angle: MSL evening-routine explainer, general facts only,
 #ad + doctor line. Status: HOLD (vet; supplement claims in their ads are NOT reused).
 
+## Pitch drafts - Dec 15 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts, David sends, rates/deals stay with David)
+### Aeki (getaeki.com, face-sculpting tool, GBL) - one creative in 7 ads, running 265 d; creator version 252 d, x3
+Why: long paid run with creator-whitelisted versions = proven product and an active creator budget; 40+ at-home beauty
+fits Glow & Brow Lab. Angle: "at-home 60-second ritual" reel with our AI-labelled cast, paid-partnership label, no
+sculpting/lifting results claimed. Proof to show: our page's best duel reel numbers. Page: GBL IG/FB. Status: HOLD (vet
+reviews, billing complaints, real partnerships contact).
+### Michael Todd Beauty (facial hair/skin devices, GBL) - confession-hook ad running 106 d, x3
+Why: established device brand, 40+ women audience, confession hooks match our cast. Angle: "nobody told me ___ after
+40" honest-routine reel, #ad, no device-result claims. Page: GBL IG. Status: HOLD (vet).
+### Needed (thisisneeded.com, perimenopause multivitamin, MSL) - practitioner ad running 89 d
+Why: women-40+ wellness brand paying practitioners. Angle: MSL general evening-routine explainer, #ad + doctor line, no
+supplement claims from their ads. Page: MSL IG/FB. Status: HOLD (vet; supplement claims never reused).
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.
