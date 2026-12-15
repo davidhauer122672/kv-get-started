@@ -1,0 +1,19 @@
+{
+ "id": "NT_E02",
+ "verdict": "PASS",
+ "audited_at": "2026-12-15T00:44Z",
+ "runtime_s": 15.0,
+ "pain_point": "Tock is too light, so the sled will not move on snow day",
+ "solution": "Nubbin slips onto his tummy and becomes the sled, giving Tock a gentle ride",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 4.0-15.0s of 15.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "4b0775b27e72b915182846700554729f5c2761b135ef7aa0ce1228691decafed",
+  "446c671ddcf8f9ab493e54e68f24a798ba562d8114b0b4017c281f2b7ba45722",
+  "731d68ce82725ceb21f1c9b6c7b36ffd825d8111a07c065b0af7045439fec1b4"
+ ]
+}

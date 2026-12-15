@@ -41,3 +41,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (improvement shift 03 ET): Dec 15 bottom map (GBL IG RADIANT on B12 habit framing; MSL IG WINDDOWN on own-riser A01 family) in daily_plan.md. Candidate lesson: none new.
 - 2026-12-14 (Monday grading, morning plan): grade A. plan on time every day, 27/27 queued Dec 10-14 on the grid, only usable non-cold formats.
 - 2026-12-14 (morning plan 07:43 ET): Dec 14 grid: 27/27 queued on the canonical grid (15 top / 9 middle / 3 bottom) after GBL_LF01B (held) was archived to prepackets/held/ and GBL_X13 (B30 BROWS, 0 credits) queued in the GBL IG 20:20 bottom. Candidate lesson: none.
+- 2026-12-14 (production 19:41, Dec 15 items): Dec 15 grid: 21 adult posts (7 channels x 3) + NT E02; CEC 0 (D-091 GTA 6 page, setup pending David); JL1 slot shifts: MSL FB middle 11:20->12:20 and MSL TT top 09:20->10:20 so each pair shares a slot hour (account spacing >= 2 h kept).

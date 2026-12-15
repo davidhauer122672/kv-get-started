@@ -1,0 +1,15 @@
+{
+ "id": "MSL_JL1A_Joan",
+ "takes": [
+  {
+   "shot": "1",
+   "sha": "071d56026acc3f1cb67ac1bbffab1778b65f1b85272330e1fed7590ea813007c",
+   "at": "2026-12-15T00:45Z"
+  },
+  {
+   "shot": "2",
+   "sha": "c41d5b3d6aa5dfd96d5dee7686d79f75f5bc980a19fcfc9751fc98e206be03fc",
+   "at": "2026-12-15T00:45Z"
+  }
+ ]
+}

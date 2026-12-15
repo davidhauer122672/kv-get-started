@@ -1,0 +1,15 @@
+{
+ "id": "MSL_JL1B_Linda",
+ "takes": [
+  {
+   "shot": "1",
+   "sha": "7a3beed6022051669bc46abcdc0486eaf37bd69be5505c1c4a853321d446acd3",
+   "at": "2026-12-15T00:45Z"
+  },
+  {
+   "shot": "2",
+   "sha": "fd04abbbefb826738e164fb4d5f55d7c2ce04af863f2b692b4dfd3b992abc4d3",
+   "at": "2026-12-15T00:45Z"
+  }
+ ]
+}

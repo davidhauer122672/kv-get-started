@@ -1,0 +1,44 @@
+{
+ "id": "MSL_JL1A_Joan",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": true,
+ "budget_credits": 14,
+ "pain_point": "energy gone by mid-afternoon",
+ "solution": "three daytime habits: a 10-minute walk after lunch, water before the second coffee, lamps low after 9 (the product habit lives only in the caption)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "job e0c35a1c (Joan, evening kitchen) "
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Energy gone by 3 PM?",
+   "prompt": "Static phone camera at chest height. In a warm lamp-lit kitchen in the late afternoon, Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and an oatmeal cardigan over a navy top leans on the counter, lets out a big comic yawn, then rests her chin on her hand with heavy eyelids. Natural real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Walk 10 min after lunch  2 Water before coffee no.2  3 Lamps low after 9 PM",
+   "prompt": "Static phone camera at chest height. In the same warm lamp-lit kitchen, Joan, a woman in her late fifties with a silver bob, reading glasses on a thin gold chain, and an oatmeal cardigan over a navy top straightens up, fills a plain glass with water from a jug and drinks, then rolls her shoulders back, smiles brightly at the camera and gives a small thumbs up. Natural real-time motion. No speech. No on-screen writing. No product packaging anywhere."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Read caption. Follow: a new bedtime swap every night",
+   "prompt": "REUSE tail of clip 2 (no new render)"
+  }
+ ]
+}

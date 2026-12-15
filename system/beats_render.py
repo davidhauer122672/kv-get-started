@@ -66,7 +66,7 @@ def overlay(name, parts):
         if kind == 'hook':
             y = C.get('hook_y', 400)
             y = block(d, y, '\n'.join(text[:1]), FB(70), pill=(0, 0, 0, 95))
-            if len(text) > 1: y = block(d, y + 10, '\n'.join(text[1:]), FB(54), pill=(0, 0, 0, 95))
+            if len(text) > 1: y = block(d, y + 30, '\n'.join(text[1:]), FB(54), pill=(0, 0, 0, 95))
             ai = C.get('ai_label', 'AI-generated'); f = FM(32)
             d.text(((W - d.textlength(ai, font=f)) / 2, y + 14), ai, font=f, fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
         elif kind == 'beat':

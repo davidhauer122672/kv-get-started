@@ -28,3 +28,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-13 evening review): beat_y per footage from a frame check (see Active lessons).
 - 2026-12-14 (improvement shift 03 ET): GBL_X13 pre-packet render (B30, BROWS bottom refill for the held GBL_LF01B): 0-credit re-cut of GBL_V01, 8.5 s, burned text blurred (bands 30-415 / 1440-1890 px), frame check pass after 1 band widening. Candidate lesson: V01-family footage needs top band to y 415 and bottom band from y 1440 to clear 'Would you try this?' and the Follow row (evidence: first render showed both; 1 item).
 - 2026-12-14 (Monday grading, morning plan): grade A. no spec bounce traced to the edit step; beat_y lesson promoted Dec 13.
+- 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.

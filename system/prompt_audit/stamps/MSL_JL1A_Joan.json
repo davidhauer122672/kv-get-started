@@ -1,0 +1,20 @@
+{
+ "id": "MSL_JL1A_Joan",
+ "verdict": "PASS",
+ "audited_at": "2026-12-15T00:44Z",
+ "runtime_s": 12.0,
+ "pain_point": "energy gone by mid-afternoon",
+ "solution": "three daytime habits: a 10-minute walk after lunch, water before the second coffee, lamps low after 9 (the product habit lives only in the caption)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 12.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "071d56026acc3f1cb67ac1bbffab1778b65f1b85272330e1fed7590ea813007c",
+  "c41d5b3d6aa5dfd96d5dee7686d79f75f5bc980a19fcfc9751fc98e206be03fc",
+  "9200f2f0fa0a890ee48390aafebc9c3f32ad185bf829572675396f43c1777d1a",
+  "f11061c9c9d2e7e12a2e3893661a5c229111fe668daa775e1d54bd5a9f326b47"
+ ]
+}

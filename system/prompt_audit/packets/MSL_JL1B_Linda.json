@@ -1,0 +1,44 @@
+{
+ "id": "MSL_JL1B_Linda",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 14,
+ "pain_point": "brain won't switch off at bedtime",
+ "solution": "phone into a kitchen basket, a caffeine-free mug, big light off",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "job 787b5c8d (Linda in the identical evening kitchen, edit of e0c35a1c)"
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brain won't switch off at bedtime?",
+   "prompt": "Static phone camera at chest height. In a warm lamp-lit kitchen at night, Linda, a woman of about sixty with a short silver-gray pixie cut, small silver hoop earrings, no glasses, and a soft oatmeal knit sweater stands at the counter scrolling her phone with wide tired eyes, then rubs her temple and sighs in comic frustration. Natural real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Phone in the kitchen basket. Warm caffeine-free mug. Big light off.",
+   "prompt": "Static phone camera at chest height. In the same warm lamp-lit kitchen at night, Linda, a woman of about sixty with a short silver-gray pixie cut, small silver hoop earrings, no glasses, and a soft oatmeal knit sweater places her phone face-down into a small wooden basket on the counter, picks up a steaming mug of tea with both hands, breathes in the steam and smiles calmly at the camera. Natural real-time motion. No speech. No on-screen writing. No product packaging anywhere."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Read caption. Follow: a new bedtime swap every night",
+   "prompt": "REUSE tail of clip 2 (no new render)"
+  }
+ ]
+}

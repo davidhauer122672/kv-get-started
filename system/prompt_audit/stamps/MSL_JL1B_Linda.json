@@ -1,0 +1,20 @@
+{
+ "id": "MSL_JL1B_Linda",
+ "verdict": "PASS",
+ "audited_at": "2026-12-15T00:44Z",
+ "runtime_s": 12.0,
+ "pain_point": "brain won't switch off at bedtime",
+ "solution": "phone into a kitchen basket, a caffeine-free mug, big light off",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 12.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "7a3beed6022051669bc46abcdc0486eaf37bd69be5505c1c4a853321d446acd3",
+  "fd04abbbefb826738e164fb4d5f55d7c2ce04af863f2b692b4dfd3b992abc4d3",
+  "9200f2f0fa0a890ee48390aafebc9c3f32ad185bf829572675396f43c1777d1a",
+  "fc68b0e1fc4523f3a69340501a0e470e400a5f6c0ebb6502886c6bdb5b3099d3"
+ ]
+}

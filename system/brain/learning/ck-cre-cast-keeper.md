@@ -23,3 +23,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-13 (production 19:41, Dec 14 items): No human cast generated tonight (cartoon characters only); re-cuts reused locked Joan, Ray, Marisol, Dee, Kayla, Evelyn, Walt footage. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade A. cast consistent across renders, Walt CEC reference added, 0 cast bounces.
+- 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+- 2026-12-14 (production 19:41, Dec 15 items): Linda kitchen still made as an edit of Joan's e0c35a1c still (same room, framing, light) so JL1 pairs differ only by host; Joan from e0c35a1c; both on-model in 4-frame checks.
