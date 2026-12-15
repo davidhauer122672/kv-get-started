@@ -34,3 +34,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (improvement shift 03 ET): formats_check --write; Dec 15 view: N502/N506 expire, health_cec 2, animated 2, bottom-only usable B12/N504/N507. Result: 36 USE entries Dec 15 (38 Dec 14). Candidate lesson: none new.
 - 2026-12-14 (Monday grading, morning plan): grade A. formats_check --write every run (20 entries), D-076 gate applied, 0 cold formats in use.
 - 2026-12-14 (morning plan 07:43 ET): formats_check --write (Dec 14): usable TOP beauty 10, health_msl 6, health_cec 2, animated 2, transplant 7, nad_dfy 8, longform 3; no section at 0; 31 ViralHunter-cold, none usable or queued. N502/N506 last usable day today. Candidate lesson: none.
+- 2026-12-15 (improvement shift 03 ET): formats_check --write: N502, N506 expired (nad_dfy USE 8 -> 6), 8 non-usable entries expiring -> expired; all Dec 15 queued format_ids still USE. Dec 16 pool written to daily_plan. Candidate lesson: none.

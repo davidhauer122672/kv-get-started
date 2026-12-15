@@ -6474,11 +6474,11 @@
   "test_arm": "copy",
   "remake_of": null,
   "cover_offset_ms": 1000,
-  "caption": "#ad Skin looking tired by mid-afternoon? \u2728\nOur no.1 evening habit is the simplest one: phone down, lamp on, and moisturizer pressed into still-damp skin for one slow minute.\nType RADIANT below and we'll DM you The 7-Day Glow Checklist for Skin Over 50, with our NAD+ pick inside (affiliate link) \ud83d\udc8c Follow first so the message lands.\nAbout NAD+: skin cells use NAD+ for energy and everyday repair work, like every cell; levels tend to decline with age; research on NAD+ supplements and skin is still early.\nTalk to your doctor before starting a supplement.\nWhat's the last thing you do before bed? Tell us \ud83d\udc47\nAI-generated demo. Marisol is an AI character. Results vary.\n#skinover50 #eveningroutine #matureskin #glowhabits\nGeneral education, not medical advice.",
+  "caption": "Skin looking tired by mid-afternoon? \u2728\nOur no.1 evening habit is the simplest one: phone down, lamp on, and moisturizer pressed into still-damp skin for one slow minute.\nComment RADIANT for the free list and we'll DM you The 7-Day Glow Checklist for Skin Over 50 \ud83d\udc8c Follow first so the message lands.\nWhat's the last thing you do before bed? Tell us \ud83d\udc47\nAI-generated demo. Marisol is an AI character. Results vary.\n#skinover50 #eveningroutine #matureskin #glowhabits\nGeneral education, not medical advice.",
   "is_ai_generated": true,
   "ai_host": false,
-  "ad": true,
-  "affiliate": true,
+  "ad": false,
+  "affiliate": false,
   "keyword": "RADIANT",
   "date": "2026-12-15",
   "slot": "20:20",
@@ -6487,7 +6487,7 @@
   },
   "hook_id": "B12 (elenaskintips no.1 essential + comment keyword, 7,942 comments)",
   "emotion": "hope",
-  "interaction_ask": "comment: RADIANT for The 7-Day Glow Checklist",
+  "interaction_ask": "comment: RADIANT for the free 7-Day Glow Checklist",
   "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s): pain hook on frame 1 centered in the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible, cover frame (1.0 s) clean, no typos, no cut-off text (hook-pill descender overlap found and fixed in beats_render before queueing), every clip moves (no freeze frames), follow-reason end card present",
   "tier": "A",
   "lane": "E",
@@ -6498,10 +6498,11 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X15_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 improvement shift 03 ET: D-092 (2) fix per CEO T-07 - #ad, NAD+ pick/fact, affiliate mention and doctor line removed from caption and first comment (they stay in the keyword DM, D-039); caption offers only the free checklist + follow line + AI/education lines; on-screen text checked (12 stills): no product, no #ad; ad/affiliate false"
   ],
-  "first_comment": "#ad RADIANT below sends the 7-day glow checklist to your DMs (NAD+ pick inside, affiliate link) \ud83c\udf19 Start tonight with step 1: damp skin, then moisturizer. Talk to your doctor before starting a supplement.",
-  "brain": "hold: CEO T-07 2026-12-14 - D-092 (2) no #ad/product reels on the main grid: caption and first comment carry #ad + NAD+ pick/fact. Fix = caption offers only the free checklist ('Comment RADIANT for the free list') + follow line + AI/education lines; NAD+ fact, #ad and doctor line stay in the DM only (D-039); first comment the same. Re-run qa_check, then the Brain may release"
+  "first_comment": "RADIANT below = the free 7-day glow checklist in your DMs \ud83c\udf19 Step 1 tonight: damp skin, then moisturizer.",
+  "brain": "approved 2026-12-15 (improvement shift 03 ET, Brain; D-092 fix per CEO T-07 applied; qa_check PASS; Part 11 gates 1-10)"
  },
  {
   "id": "MSL_JA15F",
@@ -6986,11 +6987,11 @@
   "test_arm": "copy",
   "remake_of": "MSL_RM_A02c",
   "cover_offset_ms": 1000,
-  "caption": "#ad Kitchen raid at 10 PM again? \ud83c\udf7f\nStep 1 of our wind-down checklist is the late snack: a small bowl of popcorn instead of chips, toast instead of cold pizza, a few berries instead of cake, a warm caffeine-free mug instead of cola.\nComment WINDDOWN and we'll DM you The 7-Night Wind-Down Checklist for Women Over 50, with our NAD+ pick inside (affiliate link). Follow first so the message reaches you.\nAbout NAD+: a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nWhich of the four is in your cupboard right now?\nAI-generated video.\n#latenightsnacks #winddownroutine #over50women #sleepfoodchoices\nGeneral education, not medical advice.",
+  "caption": "Kitchen raid at 10 PM again? \ud83c\udf7f\nStep 1 of our wind-down checklist is the late snack: a small bowl of popcorn instead of chips, toast instead of cold pizza, a few berries instead of cake, a warm caffeine-free mug instead of cola.\nComment WINDDOWN for the free list and we'll DM you The 7-Night Wind-Down Checklist for Women Over 50. Follow first so the message reaches you, and for a new bedtime swap every night.\nWhich of the four is in your cupboard right now?\nAI-generated video.\n#latenightsnacks #winddownroutine #over50women #sleepfoodchoices\nGeneral education, not medical advice.",
   "is_ai_generated": true,
   "ai_host": false,
-  "ad": true,
-  "affiliate": true,
+  "ad": false,
+  "affiliate": false,
   "keyword": "WINDDOWN",
   "date": "2026-12-15",
   "slot": "19:20",
@@ -6999,7 +7000,7 @@
   },
   "hook_id": "own riser MSL_RM_A02c 'Kitchen raid' (10.2 interactions/1k)",
   "emotion": "humor",
-  "interaction_ask": "comment: WINDDOWN for The 7-Night Wind-Down Checklist",
+  "interaction_ask": "comment: WINDDOWN for the free 7-Night Wind-Down Checklist",
   "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s): pain hook on frame 1 centered in the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible, cover frame (1.0 s) clean, no typos, no cut-off text (hook-pill descender overlap found and fixed in beats_render before queueing), every clip moves (no freeze frames), follow-reason end card present",
   "tier": "A",
   "lane": "E",
@@ -7010,10 +7011,11 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_X20_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-15 improvement shift 03 ET: D-092 (2) fix per CEO T-07 - #ad, NAD+ pick/fact, affiliate mention and doctor line removed from caption and first comment (they stay in the keyword DM, D-039); caption offers only the free checklist + follow line + AI/education lines; on-screen text checked (12 stills): no product, no #ad; ad/affiliate false"
   ],
-  "first_comment": "#ad WINDDOWN below sends the 7-night checklist to your DMs (NAD+ pick inside, affiliate link) \ud83c\udf19 Night 1: the snack swap. Talk to your doctor before starting a supplement.",
-  "brain": "hold: CEO T-07 2026-12-14 - D-092 (2) no #ad/product reels on the main grid: caption and first comment carry #ad + NAD+ pick/fact. Fix = caption offers only the free checklist ('Comment WINDDOWN for the free list') + follow line + AI/education lines; NAD+ fact, #ad and doctor line stay in the DM only (D-039); first comment the same. Re-run qa_check, then the Brain may release"
+  "first_comment": "WINDDOWN below = the free 7-night checklist in your DMs \ud83c\udf19 Night 1 is the snack swap. Which one are you starting with?",
+  "brain": "approved 2026-12-15 (improvement shift 03 ET, Brain; D-092 fix per CEO T-07 applied; qa_check PASS; Part 11 gates 1-10)"
  },
  {
   "id": "NT_E02",

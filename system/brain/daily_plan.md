@@ -1949,3 +1949,45 @@ unchanged with the 300-credit reserve (D-036); long-form lane stays paused (spok
 | CEC FB | n/a | 0 posts until David answers D-091 spend/platforms/name | - |
 | David FB Story | n/a | 7 Stories; first 3 CHECKLIST replies; first 10 Kit signups by Dec 28 | Story log, Kit |
 Week money line (D-038): first organic keyword comments on IG bottoms and the first tracked sale in revenue_log.csv.
+
+## Improvement shift 2026-12-15 03 ET (Brain; 0 credits)
+Last commit 02:23 ET (posting runner), no collision. Queue before: 23 Dec 15 items, 2 on CEO T-07 hold (MSL_X20, GBL_X15), CEC_F04 skipped (D-091).
+### 1. Fix: CEO T-07 D-092 (2) on the Dec 15 IG bottoms (ck-cre-caption-writer + ck-qac-disclosure)
+**MSL_X20** (MSL IG 19:20, WINDDOWN) and **GBL_X15** (GBL IG 20:20, RADIANT): #ad, "NAD+ pick inside (affiliate link)", the NAD+ fact and the
+doctor line removed from caption and first comment; each now offers only the free checklist ("Comment WINDDOWN/RADIANT for the free list"),
+the follow line (MSL adds "a new bedtime swap every night", D-083), the question, AI and education lines. ad/affiliate set false; the #ad pick,
+affiliate link and doctor line stay in the keyword DM (D-039, D-092 (6)). On-screen text checked on 12 stills per video: no product, no #ad,
+nothing to re-render. `qa_check --queue` PASS for both (warn only: "bottom item has no offer", expected under D-092); D-021 collisions 0.
+**Released: brain = approved 2026-12-15.**
+### 2. QA audit: Dec 15 queue vs D-092 / D-093 (ck-qac-lead; Dec 15 was built at 19:41, before D-092 7:54 PM and D-093 8:24 PM)
+- Duel share on IG/FB/TT: **9 of 18 slots A01 duels** (9 of 15 outside the JL1 exceptions = 60%) vs D-092's >= 80%. Not changed for Dec 15
+  (no 0-credit duel re-cuts ready, swapping finished items 4 h before the first slot is riskier than the shortfall); the Dec 16 grid fixes it (brief below).
+- D-093: **0 TikTok duels of 61+ s** on Dec 15 (MSL TT and GBL TT each need 1/day) and **no Instagram free-checklist pointer** in any of the 6
+  TikTok captions. **Tooling conflict:** qa_check's D-077 rule blocks any TikTok caption naming Instagram ("TikTok caption sends viewers off
+  TikTok"), so the D-093 pointer cannot be queued without a BLOCK. Not added (no new BLOCK). For the evening review: Brain drafts a qa_check
+  proposal (allow exactly "free checklist: comment BROWS/WINDDOWN on our Instagram" on TikTok from D-093; Part 6.4 "comment WORD" wording also
+  needs David's reading) for David; until then TikTok captions end "Comment 1 or 2" only.
+- Dec 16 G5 "next-day carousel" for GBL_R15 (production brief Dec 14) is **paused by D-092 (3)**: build it as a duel reel instead.
+### 3. Research: formats_check --write (ck-int-comp-mgr)
+N502 and N506 expired (usable 8 -> 6 in nad_dfy); 8 non-usable entries flipped expiring -> expired. Dec 15 queued formats all still USE.
+Dec 16 USE pool: beauty 10 (B30 to Dec 20, B12 bottom-only to Dec 24), health_msl 6, transplant 7, nad_dfy 6 (N507 bottom-only to Dec 18),
+longform 3 (lane paused), health_cec 2, animated_comparison 2 (A01/A02, unverified; own-riser remakes carry them).
+### 4. Brief: Dec 16 grid inside D-092/D-093 (ck-ana-remake + ck-str-plan-mgr, for the 19:41 production)
+Even date: bottoms MSL IG (WINDDOWN) + GBL IG (rotation -> **BROWS**); CEC FB empty (D-091). Creatine (`creatine_pick.py 2026-12-16`) =
+**MSL Instagram** (Linda, D-085 exception). JL1 Dec 16: pair A IG Joan / FB Linda, pair B TT Joan / YT Linda.
+- **Duels:** of the 18 IG/FB/TT slots, 4 are D-092 exceptions (creatine + 3 JL1); make **all 14 others** A01-family duels (14/14 of the
+  rule-bound slots; 14/18 = 78% if exceptions were counted, the most the exceptions allow). MSL IG therefore = creatine + JL1 A + bottom duel.
+- **Bottoms (D-092 2):** MSL IG = duel on own riser MSL_RM_A02c/MSL_V01 family, caption "Comment WINDDOWN for the free list", no #ad; GBL IG =
+  tweezers-vs-spoolie A01 remake (G-GBL-IG-4 without the #ad variant), "Comment BROWS for the free list", no #ad. Patterns:
+  `prepackets/D092_caption_patterns.md`.
+- **D-093 TikTok 61+ s duels:** one per page. A01's measured source ("Bone Food Choices") runs 76 s, so a 61-76 s A01 duel meets D-051 length.
+  0-credit build: 6-7 matchup rounds of 9-10 s from our own A01 raw clips (no burned text), series card "Round 1..7", vote frame "Comment 1 or 2"
+  on frame 1 and at the end. GBL = GBL_R26 G5 2/3 ("Plucking every stray", 39.6/1k) as the long cut; MSL = kitchen-raid / bedtime-brain rounds.
+- **G5:** GBL_R15 next-day piece = duel reel on GBL IG (not a carousel); GBL_R26 3/3 on Dec 17. Series end card "follow for part N+1" (D-092 1).
+- **Seasonal hooks (D-092 5, to Jan 10):** at least 1 per page per day (holiday photos / Christmas / "then vs now" New Year 2027).
+### 5. Asset: `system/brain/prepackets/D092_caption_patterns.md` (ck-cre-caption-writer)
+Checklist-only bottom caption + first comment patterns from today's fix, the DM-side lines that must stay in the DM, and the D-093 TikTok
+ending pending the qa_check proposal. Structure only; every caption still gets new wording (D-021).
+### Carried for the evening review
+qa_check D-077 vs D-093 TikTok pointer (proposal draft); qa_check counts held/skipped items (CEC_F04 still BLOCKs `--queue`); creatine_pick
+picks for Dec 16/17/19/21 = MSL Instagram (no CEC day left in the JL1 window; the CEC branch still exists in the script); P-020 to P-024 with David.
