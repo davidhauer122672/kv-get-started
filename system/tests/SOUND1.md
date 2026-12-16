@@ -1,0 +1,42 @@
+# SOUND1: Instagram original-sound test (D-095, SRC-015 N1)
+
+**Dates:** Dec 16-22 2026. **Verdict:** Dec 23 2026.
+
+## Why
+Our reels go out through Buffer/Windsor, which cannot attach an in-app sound. The course posts in the Instagram app with
+the reference reel's sound ("Use audio"). This test checks whether that sound lifts views.
+
+## Design
+- Each day, 1 of the 3 Instagram slots on EACH Instagram channel (Mind & Sleep Lab @mindandsleep.lab; Glow & Brow Lab
+  @glowandbrowlab) is posted in Instagram itself WITH a sound (reference reel's audio, or a fitting trending sound:
+  calm for sleep, upbeat for strength/beauty duels).
+- The other 2 slots stay on Buffer/Windsor as the control.
+- Same 27/9 grid, same videos, same captions, AI label on.
+- Queue marker while a test item is being posted: platforms.instagram = "hold: D-095 sound test, posting in-app";
+  after posting: "ok_sound:<shortcode or link>|<audio name>".
+
+## Verdict rule (Dec 23)
+Pull views, reach, average watch time, skip rate, likes, comments, shares, saves and follows (Windsor, connector
+instagram) for every SOUND1 post and every control post (same channel, same days, other 2 IG slots), judged at the same
+age. **Win = sound posts average at least 2x the control's views per post.** Verdict goes below, plus a governance.md
+"Waiting on David" proposal (keep / extend / stop).
+
+## Log
+| date | channel | queue id | slot (ET) | audio name | link | status |
+|---|---|---|---|---|---|---|
+| 2026-12-16 | MSL | MSL_JA16I | 12:20 | - | - | not tested: slot 6 min away at run start (12:13 ET), left on Windsor |
+| 2026-12-16 | GBL | GBL_R50 | 13:20 | - | - | web_no_audio: held 12:15, restored to pending (Windsor posts it as control-style) |
+
+## Notes
+- 2026-12-16 web_no_audio. instagram.com Create > Post editor (checked 12:25 ET with GBL_R50's file, draft discarded,
+  nothing posted) shows only Cover photo, Trim and "Sound on"; no music/audio picker. Same finding as the Dec 16 11:48
+  GTA 6 clipping check: Meta Business Suite can add music to reels but only on Facebook; the Instagram API (Windsor)
+  has no licensed-music field. Only the Instagram phone app adds a sound.
+- 2026-12-16 sign-in: Chrome Instagram is on @gta_6_moments_ck. Switching to @glowandbrowlab asked for a passkey
+  ("Use face scan, fingerprint or screen lock to confirm it's you"); Claude does not do sign-ins, so the switch was
+  cancelled. Switching to @mindandsleep.lab will likely ask the same.
+- David pushed once (first web_no_audio day) with the Drive option. Later runs stop retrying the web route unless this
+  file records that David chose the Drive option.
+
+## David's choice
+(none yet)

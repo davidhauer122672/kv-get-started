@@ -7167,7 +7167,7 @@
   "date": "2026-12-16",
   "slot": "13:20",
   "platforms": {
-   "instagram": "hold: D-095 sound test, posting in-app"
+   "instagram": "pending"
   },
   "hook_id": "own riser GBL_R15 \"Over-plucked one brow again?\" (17.9 interactions/1k, 8 shares)",
   "emotion": "satisfaction",
@@ -7184,7 +7184,8 @@
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): GBL_R15 next-day piece (G5) built as a duel reel because carousels are paused (D-092 3); Brow Habit Choices part 6 with \"Part 7 tomorrow\" end card; 23 s = riser length; 0-credit lane E re-cut",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: \"Part 6's quiet winner: the sharpened pencil. Light strokes need a fine tip \u270f\ufe0f Which swap is on your list?\". Pin by hand (evening review, Chrome/app)"
+   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: \"Part 6's quiet winner: the sharpened pencil. Light strokes need a fine tip \u270f\ufe0f Which swap is on your list?\". Pin by hand (evening review, Chrome/app)",
+   "2026-12-16 12:30 ET D-095 sound test: held 12:15, then back to pending (web_no_audio: instagram.com Create editor has only cover, trim, sound on/off; Buffer/Windsor posts it at 13:20 as normal)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
