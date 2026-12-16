@@ -22,7 +22,8 @@ ck-ana-mgr (metrics) → ck-ana-analyst (scores) → ck-ana-remake (G5 briefs) �
 ck-cre-script-mgr with ck-cre-hook-writer + ck-cre-scriptwriter → ck-cre-copy-mgr with ck-cre-caption-writer →
 ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keeper → **ck-qac-prompt-audit (PASS stamp; D-072 gate: no prompt reaches Flow or Higgsfield without it)** → ck-pro-video-mgr + ck-pro-motion →
 ck-pro-post-mgr with ck-pro-editor + ck-pro-graphics → ck-qac-mgr with ck-qac-health, ck-qac-disclosure,
-ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → ck-brain (report to David).
+ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → `python3 system/fb_links.py --from <tomorrow> --write`
+(D-097 Facebook product links) + `qa_check.py --queue` again → ck-brain (report to David).
 
 ## Evening review 21:13
 ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts) → ck-ana-remake (risers) → ck-brain

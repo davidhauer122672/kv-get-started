@@ -13,6 +13,7 @@ BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversin
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
+D097 = '2026-12-16'  # D-097 (David Dec 16 7:24 AM): MSL/GBL Facebook captions carry a product link (system/fb_links.py)
 D086 = '2026-12-15'  # D-086 hook/emotion/interaction/perfection fields required on new items
 EMOTIONS = {'curiosity', 'surprise', 'relief', 'humor', 'nostalgia', 'belonging', 'pride', 'hope', 'satisfaction'}  # positive pulls only; no fear-mongering or shame
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'STRONG'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
@@ -73,7 +74,8 @@ def check(it):
     if it.get('test_arm') not in ('copy', 'transplant'): W.append('test_arm missing')
     fun = it.get('funnel')  # Brain D-001/D-005: every item is tagged top / middle / bottom
     if fun not in ('top', 'middle', 'bottom'): W.append('funnel tag missing (top/middle/bottom, brain/BRAIN.md)')
-    elif fun == 'top' and (it.get('ad') or it.get('affiliate')): E.append('top-funnel item carries a product/affiliate offer')
+    elif fun == 'top' and (it.get('ad') or it.get('affiliate')) and not (channels(it) == ['facebook'] and (it.get('date') or '') >= D097):
+        E.append('top-funnel item carries a product/affiliate offer')  # D-097: Facebook captions carry the product link from Dec 16
     elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate'): W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
