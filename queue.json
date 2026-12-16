@@ -7119,7 +7119,8 @@
   "date": "2026-12-16",
   "slot": "08:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18163096870520795",
+   "first_comment": "ok:18131003017804495"
   },
   "hook_id": "own riser GBL_R33 \"Brows looking thinner in every photo?\" (10.7 interactions/1k, 2 organic comments)",
   "emotion": "humor",
@@ -7136,7 +7137,8 @@
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): G5 1/3 of riser GBL_R33 (Dec 14, 1,871 views, 3 comments): same frame-1 pain hook structure, cover and clip family, one layer changed (text: new hook wording and order), 20 s = riser length (D-048/D-051); 0-credit lane E re-cut",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'Patting dry was the one that surprised us most \ud83e\udd0e Which round are you guilty of?'. Pin by hand (evening review, Chrome/app)"
+   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'Patting dry was the one that surprised us most \ud83e\udd0e Which round are you guilty of?'. Pin by hand (evening review, Chrome/app)",
+   "2026-12-16 08:22 ET posting run: instagram ok (Windsor reel 18163096870520795, AI label, share_to_feed, thumb 1000 ms); first comment ok 18131003017804495 (pin by hand, evening review)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
@@ -7211,7 +7213,8 @@
   "date": "2026-12-16",
   "slot": "08:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122101165215583013",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "hook_id": "own riser GBL_R15 brow duel family (Facebook-native A01 re-cut, GBL-FB-2)",
   "emotion": "humor",
@@ -7229,7 +7232,8 @@
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
    "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment_fb) = caption line 1 + 'Comment BROWS on our Instagram for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'The lukewarm rinse is the easiest switch on the list \ud83d\udca7 Which one would you change first?'. Pin by hand (evening review, Chrome/app)",
-   "2026-12-16 07:26 D-097 fb_links: stamp link added to caption"
+   "2026-12-16 07:26 D-097 fb_links: stamp link added to caption",
+   "2026-12-16 08:22 ET posting run: facebook ok (Windsor reel 1448097148395695_122101165215583013, caption with #ad stamp link); first_comment_fb not posted (no FB comment route), pin by hand in evening review"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
   "fb_product": "stamp"
