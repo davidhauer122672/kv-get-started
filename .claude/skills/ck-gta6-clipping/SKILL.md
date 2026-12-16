@@ -21,7 +21,9 @@ campaign whose owner pays clippers and grants the footage:
 
 ## Accounts (Dec 14)
 - Facebook: page "GTA 6 Moments" (ex-Calm Evening Club, renamed Dec 14; locked 60 days), category Gaming video creator; art in system/clipping/avatar.png, cover.png (original, no Rockstar logos).
-- TikTok and Instagram: @thegta6moments (gta6moments, gta6.moments, gta6momentsdaily, gta6momentshq were taken). David creates the accounts.
+- TikTok: @gta6moments_ck (ex-@davidhauer06, renamed Dec 16; name GTA 6 Moments, G6M sunset photo, bio set; username locked to
+  Jan 15 2027). gta6moments, thegta6moments, gta6.moments.clips, gta6momentsclips were taken. Old talking-head videos still on it.
+- Instagram: set up by David Dec 16 (ex-silent_stack_lab).
 
 ## Daily loop
 1. Find: list open GTA 6 campaigns (rate, cap, budget left, platforms, rules). Pick the 2-3 best by rate x budget left.
