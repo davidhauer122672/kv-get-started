@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-17",
+ "made": "2026-12-16 Flow morning run (lane B), project Coastalkey Content, account davidhauer122672 PRO",
+ "note": "Raw Veo 3.1 Lite 720p 8 s shot (Flow's download saved 720p; no 1080p upscale option on the download control). Evening production renders to 1080x1920 with hook text, labels, AI label and the 1-2 s subscribe end frame (MSL-YT-4) inside the length. Not queued. YouTube: no to-camera speech, no product.",
+ "items": [
+  {
+   "id": "MSL_F09",
+   "slot": "21:20",
+   "page": "MSL",
+   "channel": "youtube",
+   "funnel": "top",
+   "format_id": "SPY-20261216-2",
+   "format_source": "ck-spy: marcus.steele.coach humor-twist (1.46M views, 54,992 likes, 3,869 comments, D-076 qualified); structure only",
+   "lane": "B",
+   "length_s": 8,
+   "edit_note": "Usable 0-5.0 s (Ray on bench 0-2 s, stands 2-3.5 s, walks off left past camera 3.5-5 s); 5-8 s is an empty bench: trim to ~5.5 s + 1.5 s subscribe end frame = ~7 s (D-051 7-10 s). Ray's look matches cast.md (beard, glasses, red/navy flannel, quilted vest).",
+   "shot": "S1 take 1: Ray on a snowy park bench at dusk (Christmas-lit houses), stands up and walks briskly off along the path",
+   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F09_S1_flow_20261217.mp4",
+   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F09_S1_flow_20261217.mp4",
+   "on_screen": [
+    "Stiff from sitting all night?",
+    "Told to rest more? Sure. Between laps."
+   ],
+   "pain_point": "feeling stiff and sluggish after sitting all evening",
+   "solution": "short brisk walking laps outside, with a breather on the bench in between",
+   "emotion": "humor",
+   "interaction_ask": "comment: who still takes an evening lap / share with the one who needs to get off the couch",
+   "seasonal_hook": true,
+   "playlist": "One Move a Day After 50",
+   "packet": "system/prompt_audit/packets/MSL_F09.json",
+   "credits": 10
+  }
+ ],
+ "credits_total": 10,
+ "flow_balance_after": 590
+}
