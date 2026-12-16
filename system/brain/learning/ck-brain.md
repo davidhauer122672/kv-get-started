@@ -60,3 +60,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (morning plan 07:44 ET): morning plan: 22 of 25 Dec 15 items approved (re-confirmed), 0 newly held, CEC 0 of 3 (D-091); compendium v1.44 in sync; no new source; ledger row added (1,936.75 of 3,000, over pace, ~62/day left); P-025, P-026 added; Tuesday, no grading. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): production run done; see daily_plan.md 'Production 2026-12-15 19:41 ET for Dec 16'; 22 approved, 0 held; 40 credits (A 23.75, B 0, C 0, kids 15.75). Candidate lesson: none.
+
+- 2026-12-15 (evening review 21:13 ET): scored Dec 15; followers.csv 9 rows (no drop, all net 0); kids scoreboard (E01/E02 not readable, YT lag) + D-090 proposal #2 (GBL Facebook again, convert, waiting on David); lessons: 3 promoted (ck-ana-analyst own-comment subtraction, ck-cre-hook-writer line lengths, ck-pro-editor host-clip hook_y), 5 not promoted (below the 3-item bar or tool-specific); credit ledger 40 used (1,023.25 left, under pace); no new governance proposal; compendium in sync. Candidate lesson: none.

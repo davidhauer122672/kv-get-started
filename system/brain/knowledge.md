@@ -149,3 +149,18 @@ REJECTED
 WATCH (1 day, not a lesson)
 - 2026-12-14 · MSL Instagram reach fell to 116-141 views on all 3 Dec 14 posts (A01 duels/lists, 5.7-8.2 s avg) vs 1,295-1,472 on the same family
   Dec 11-13, while GBL IG's A01 duel GBL_R33 reached 1,773. Re-read at 24 h before calling it a trend.
+
+## Evening review 2026-12-15 (21:13 ET; Windsor IG/FB/TikTok read 02:1x UTC Dec 16, cache_age empty; YouTube Dec 14-15 not yet in Analytics)
+PROVEN
+- 2026-12-15 · MSL Instagram reach has collapsed for 2 days: 6 of 6 posts Dec 14-15 at 99-442 views (R23 152, R26 121, X19 290,
+  R31 442, JA15I 99, X20 107) vs 1,297-1,474 on 6 of 9 posts Dec 11-13, same A01 family; followers flat at 91. GBL IG on the
+  same days held 1,348-1,872. Cause unknown from the cloud (no Account Status read without a browser).
+- 2026-12-15 · Own comments inflate Windsor comment counts: the 3 comments on GBL_R33 (Dec 14) were all ours (first comment,
+  HAIRLINE trigger test from mindandsleep.lab, EverSell reply); organic comments across 48 IG posts Dec 8-16 = 0.
+REJECTED
+- 2026-12-15 · Bottom posts still convert nothing, 5th day: 0 organic keyword comments on MSL_X19 (290 views), MSL_X20 (107)
+  and GBL_X15 (14 at < 1 h); D-038 line (10 per 1,000 views) still at 0.
+WATCH (1 day, not a lesson)
+- 2026-12-15 · GBL TikTok R45 (23 s duel, 2.6% likes) and R47 (9 s over-plucking how-to, 2.0%) are the first TikTok posts at
+  the 2% engagement line; G5 remakes of GBL_R15 (R43 IG 0.95% like rate, week best on GBL IG) read better than the parent
+  (0.74%). Re-read at 24 h.

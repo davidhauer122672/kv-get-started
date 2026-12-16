@@ -2125,3 +2125,33 @@ rows file written; MSL-YT-2 G5 trio of Q2Dao5nRj4Y moves to Dec 17-19 (Dec 16 18
 | MSL_L01 | gpt_image_2_6 x1 (ref 9fb015bf) + grok 5 + 5 + 5 s | Linda garage gym, closed gummies jar on bench; sit-to-stands; wall push-ups (take 1 lunges, take 2 wall lean) | 1 + 3 (1131b12d; 6f2b9117 used, 74c009c6 1 s tail used, 2f1d9409 unused) | 0.75 + 15 |
 | GBL_X16 | grok_video_v15_lite 8 s from riser frame 60a3ae27 | rushed tweezers vs spoolie at the vanity, holly sprig, both wave | 1 (2d012f7d), used | 8 |
 First-try usable 4 of 6 generations. Total 40 (balance 1,063.25 -> 1,023.25). The 19 lane E re-cuts used 60 raw clips re-downloaded from Higgsfield history (0 credits).
+
+## Evening review 2026-12-15 (21:13 ET; ck-ana-lead + ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> Brain)
+Sources: Windsor instagram, facebook_organic, tiktok_organic read 02:1x UTC Dec 16 (cache_age empty); YouTube Analytics has no Dec 14-15 rows
+yet (2-day lag); Higgsfield balance read-only. Snapshot: system/metrics/2026-12-15.json (183 rows, Dec 8-16 refreshed, own comments removed).
+**Volume (D-017):** 21 of 27 out by 21:15 + NT_E02; GBL_F01 (FB) and MSL_R36 (YT) due 21:22; CEC 0 of 3 (D-091). Creatine: none (P-026 pick = CEC).
+| post | ch | funnel | format | result (age) | read |
+|---|---|---|---|---|---|
+| **GBL_R43** | IG | top | A01 (G5 of R15) | **1,481 views, 14 likes, 12.6 s avg, skip 27% (~8 h)** | best; 0.95% like rate, week best on GBL IG |
+| GBL_X14 | IG | middle | A01 part 5 | 1,348 views, 5 likes, 10.4 s, skip 36% (~3 h) | |
+| GBL_X15 | IG | bottom | B12 RADIANT | 14 views (< 1 h) | too early; 0 keyword comments |
+| GBL_R45 / R47 / R48 | TT | top/mid/top | A01/A01/M10 | 189 (5 likes, 8.0 s) / 294 (6 likes, 4.5 s) / 40 | R45 2.6%, R47 2.0% engagement |
+| GBL_R44 / R46 | FB | top/top | A01/T17 | 19 / 211 impressions, 0 reactions | |
+| MSL_R31 / JA15I / X20 | IG | top/mid/bottom | A01/S3-DfP0gH/A01 | 442 / 99 / 107 views; JA15I skip 70% | MSL IG 2nd low day |
+| MSL_JB15T / R33 / R34 | TT | top/mid/top | T17/A01/A01 | 145 / 49 / 28; avg 2.6-4.3 s on 8-9 s cuts | |
+| MSL_F06 / JA15F / R32 | FB | top/mid/top | N207/S3-DfP0gH/S3-DezQMY | 205 (1 click) / **6** / 242 impressions | **worst: MSL_JA15F** |
+| MSL_JB15Y, R35, NT_E02 | YT | | | not readable yet | |
+By channel (day views): GBL IG 2,843 · GBL TT 523 · MSL IG 648 · MSL FB 453 · GBL FB 230 · MSL TT 222. Organic comments 0 on every channel
+(all IG comments today are ours); keyword comments 0; clicks 1 (MSL FB). No click_spike.
+**24 h (Dec 14):** GBL_R33 1,872 (5 likes, 1 save, 0 organic comments; the production run's "2 organic comments" were our own trigger test +
+EverSell reply) and GBL_X12 1,530 (8 likes, 1 share): both fail the like-rate line (0.27% / 0.52% < 0.8%); they clear the zero shares+saves
+median only by 1 save/share. MSL IG R23 152 / R26 121 / X19 290 FAIL (< 250 or skip > 25%); all Dec 14 TikToks FAIL (< 250). **72 h (Dec 12):**
+no WINNER (0 keyword comments, 0 clicks, 0 follows); GBL_R15 4,590 (flat). **Three numbers (D-083):** no follower drop; all 9 channels net 0;
+follows/1k 0 everywhere; clicks/1k 2.2 on MSL FB only. **Money path:** not Sunday (first Sunday test Dec 20). D-092 EverSell funnel counts and the
+IG account-status check need a browser: not read from the cloud. **JL1:** ab_score.py --write: 0 scored pairs (A: FB arm 6 views; B: YT lag), too early.
+**Kids:** E01/E02 not readable (YT lag), NT subs 0; D-090 proposal #2 = GBL Facebook (convert), waiting on David. Coloring-book stage 1: 0 of
+1,000 subs / ~0 of 250,000 weekly views. **Remakes:** no new D-076 riser; Dec 16-18 already carry GBL_R33 x3 + R15/R26 pieces. Watch GBL_R43 at 24 h.
+**Lessons:** promoted 3 (ck-ana-analyst, ck-cre-hook-writer, ck-pro-editor); not promoted 5 (reasons in each log).
+**Credit ledger:** Higgsfield 1,023.25 (read 21:2x ET) = 40 used Dec 15 (production 19:41: tier A 23.75 [MSL_L01 15.75, GBL_X16 8], B 0, C 0,
+kids 15.75) vs ~100/day pace: under pace; room Dec 16-31 ~64/day. Flow lane B 30 (MSL_F07 20, MSL_F08 10) per the production note; Flow balance
+not readable from the cloud. P-024 stays open. **Compendium:** v1.45, compendium_check in sync; nothing recorded tonight.

@@ -1,0 +1,9 @@
+id,host,pair,channel,views,capture,engage,comments,shares,saves,kw_comments,clicks,watch
+MSL_JA15F,Joan,2026-12-15-A,facebook,6,,0.0,,,,0.0,0.0,0.0
+MSL_JA15I,Linda,2026-12-15-A,instagram,99,,0.0,0.0,0.0,0.0,0.0,,0.3353658536585366
+MSL_JB15T,Linda,2026-12-15-B,tiktok,145,0.0,0.0,0.0,0.0,0.0,0.0,,0.31097560975609756
+MSL_JB15Y,Joan,2026-12-15-B,youtube,0,,,,,,,,0.0
+MSL_JA16F,Linda,2026-12-16-A,facebook,0,,,,,,,,0.0
+MSL_JA16I,Joan,2026-12-16-A,instagram,0,,,,,,,,0.0
+MSL_JB16T,Joan,2026-12-16-B,tiktok,0,,,,,,,,0.0
+MSL_JB16Y,Linda,2026-12-16-B,youtube,0,,,,,,,,0.0

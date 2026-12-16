@@ -25,3 +25,25 @@ GBL Instagram scores lowest only because of the one-off rollback loss; it is tie
   brows, not cartoons; Facebook has no under-13 users, so posts must speak to parents and grandparents; E01 has no numbers
   yet (YouTube lag), so the cartoon itself is still unproven; about 0-15 credits a day.
 - **Recommendation: convert** (nothing to lose on this page, and it tests whether the cartoon travels to Facebook parents).
+
+## 2026-12-15 evening review -> proposal for Dec 16: Glow & Brow Lab Facebook (2nd night, no answer yet)
+Ranking, last 7 days (Dec 9-15; Windsor; follows = net follower change on record incl. TikTok video_new_followers and YouTube
+subscribers_gained; keyword DMs = organic keyword comments, 0 on every channel; CEC left out, D-091):
+| channel | views 7d | follows | keyword DMs | follows + DMs per 1k |
+|---|---|---|---|---|
+| MSL TikTok | 2,857 | 2 | 0 | 0.70 |
+| MSL YouTube | 3,160 | 2 | 0 | 0.63 |
+| MSL Instagram | 11,131 | 1 | 0 | 0.09 |
+| MSL Facebook | 2,972 impr | 0 | 0 | 0.00 |
+| GBL TikTok | 3,157 | 0 | 0 | 0.00 |
+| **GBL Facebook** | **2,998 impr** | **0 (0 followers ever)** | **0** | **0.00** |
+| GBL Instagram | 62,383 | -1 (Dec 14 rollback) | 0 | -0.02 |
+GBL Instagram is again excluded for the same reason as Dec 14 (one-off rollback loss, tier A, 20x the reach). Among the
+channels at 0, GBL Facebook stays weakest: 0 followers lifetime, 0 reactions on every post since Dec 8, 0 clicks today.
+GBL TikTok is the closest call: also 0 follows, but its Dec 15 posts reached the 2% engagement line (R45 2.6%, R47 2.0%).
+- **Three numbers (GBL FB):** 0 followers (net 0), 0 follows per 1,000 views, 0 keyword DMs/clicks per 1,000 views
+  (230 impressions today, 5 post clicks in 7 days).
+- **Would change / keep / risk:** as in the Dec 14 note (episode re-cuts with their own title card and caption aimed at
+  parents; one bio line; brow-stamp/NAD+ selling and the "1/2/BROWS" Messenger automation stop; name, handle, picture,
+  banner and old posts stay). The cartoon itself is still unproven: E01 and E02 have no YouTube numbers yet (2-day lag).
+- **Recommendation: convert** (no audience or revenue to lose; tests whether the cartoon reaches Facebook parents).

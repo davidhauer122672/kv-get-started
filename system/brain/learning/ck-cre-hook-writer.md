@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-15) Keep hook line 1 at <= 24 characters and line 2 at <= 30 at the beats_render sizes; longer lines orphan a single word (9 of 22 Dec 16 hooks had to be rewritten after the still check).
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: skip < 25% missed by more than 20% (readable IG skip 31-79%) + 1 minor rework (Dec 11 hook repeat)). IP: every hook names one pain point in <= 7 words, pain first then keyword (D-020), checked against the last 7 days of hooks on the page before handoff; ck-cre-script-mgr reviews each hook set. Target: IG skip < 25% on >= 3 posts. Window 2026-12-14 to 2026-12-28.
@@ -33,3 +33,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): 22 frame-1 pain hooks; 9 rewritten after the still check because they wrapped to a lone word ('6', '2', 'PM?', 'night?'). Candidate lesson: keep line 1 of a hook at <= 24 characters and line 2 at <= 30 at the beats_render sizes; longer lines orphan a word (evidence: 9 of 22 hooks tonight).
+
+- 2026-12-15 (evening review 21:13 ET, Brain): line-length lesson PROMOTED (9 of 22 hooks).

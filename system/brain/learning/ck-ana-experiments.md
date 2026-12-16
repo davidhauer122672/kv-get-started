@@ -14,3 +14,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (Monday grading, morning plan): grade C. 1 decisive test/week missed: 0 tests decided, 0 run-log entries.
 
 - 2026-12-14 (evening review 21:13 ET): JL1 starts Dec 15 (ab_score.py: 0 pairs, too early). J5 transplant arm: no new arm item today; verdict stays Dec 21. G5 trio GBL_R15 (R43-45) and GBL_R26 (R47) post Dec 15, judged at 24 h. Candidate lesson: none.
+
+- 2026-12-15 (evening review 21:13 ET): JL1: ab_score.py --write = 0 scored pairs (pair 2026-12-15-A FB Joan arm 6 impressions < 100-view floor; pair B YouTube Joan arm not readable yet); too early. J5 verdict stays Dec 21. G5 trio of GBL_R15 at ~8-14 h: R43 IG 1,481/14 likes, R44 FB 19, R45 TT 189/5 likes; GBL_R26 remake R47 TT 294/6 likes; judged at 24 h tomorrow. Candidate lesson: none.

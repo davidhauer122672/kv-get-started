@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - (Dec 13, Brain, D-074) Talking long form and the 3 serif-test talking shorts: edit with system/longform/render_longform.py --plan, caption_style serif; per-beat loudness + 10 ms fades are automatic; run voice_check.py on all talking clips before the edit.
 - (2026-12-13) On cartoon duel footage set beat_y / end_y per footage set from a 0.1 s / mid / end frame check before rendering: the default beat_y 1180 sat on the characters on both the brain (MSL_X19 family) and brow (GBL_X12 family) clips; moved to 880 / 1560 and 1380 / 1560, frame check 22/22 clean (D-064 safe zone).
+- (2026-12-15) On the Dec 14 kitchen host clips (Joan/Linda JL1 footage) place the hook below the faces (hook_y ~890), not the default 400 (4 JL1 arms + MSL_F07 showed the hook over the faces on the first still check).
 
 ## Improvement Policies
 (none)
@@ -33,3 +34,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (evening review, Brain): candidate 'V01-family band positions' NOT PROMOTED: 1 render, below the 3-item proof bar; re-propose after 3 frame checks agree.
 
 - 2026-12-15 (production 19:41, Dec 16 items): still checks found hooks over faces on host clips (fixed hook_y 890/900) and over brain tops (hook_y 330); NT loudness first pass -17.4 LUFS, fixed to -14.5. Candidate lesson: on the Dec 14 kitchen host clips put the hook below the face (hook_y ~890), not at the default 400 (evidence: 4 JL1 arms + MSL_F07).
+
+- 2026-12-15 (evening review 21:13 ET, Brain): host-clip hook_y lesson PROMOTED (5 items).

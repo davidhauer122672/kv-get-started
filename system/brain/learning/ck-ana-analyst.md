@@ -7,6 +7,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-11) Score a carousel against the reels in the same slot and day: on these accounts 12 of 12 carousels read 0-51 views/impressions at 9-48 h (MSL_K01-K05, GBL_K01-K04, IG + FB) while same-day 23 s reels read 96-1,676. Report carousel slots as lost reach; the lane change itself is David's (P-014).
 - (2026-12-13) Score one-shot cast scene reels on Instagram as likely 24 h fails and say so in the Better note: 5 of 5 read 86-189 IG views at 50-75% skip (MSL_X09, GBL_X06, MSL_X13, MSL_F04, GBL_X09) while A01-family duels on the same pages read 1,250-4,570 the same days. Format choice stays the Brain's (Part 11).
 - 2026-12-14 (Monday grading, B): At 24 h, try Windsor tiktok_organic / youtube video reads and log the gap per post when unreadable.
+- (2026-12-15) Subtract our own comments before scoring: Windsor media_comments_count includes our first comment, EverSell public replies and our own trigger tests (40+ IG rows with exactly 1 comment = 0 organic; GBL_R33's 3 comments on Dec 14 were all from glowandbrowlab/mindandsleep.lab). Read the comments table and count only other usernames.
 
 ## Improvement Policies
 (none)
@@ -43,3 +44,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (evening review 21:13 ET): best GBL_R33 IG 1,773 views, 5 likes, 1 save, 11.4 s avg (3.9 interaction/1k, below 2% engagement); worst CEC_R03 FB 0 impressions. 24 h: GBL_X10 1,288 and MSL_R18 1,472 (no riser by interaction). 72 h (Dec 11): GBL duel 1,712 (8.2/1k), MSL kitchen raid 1,351 (8.1/1k), 0 keyword comments, 0 follows -> no WINNER. GBL_R15 stays RISING (4,582, 13.1/1k). Candidate lesson: MSL IG A01 reach fell to 116-141 on all 3 Dec 14 posts vs ~1,300-1,470 Dec 11-13 (3 posts, 1 day; re-read at 24 h).
 
 - 2026-12-15 (production 19:41, Dec 16 items): scored by interaction/1k excluding our own first comment: RISING GBL_R33 8.5/1k (2 organic comments), GBL_R43 9.5/1k, GBL_R15 holds 17.9/1k; MSL IG and both TikToks flat (0 follows since Dec 11). Candidate lesson: Windsor comment counts include our own first comment, so 1 comment = 0 organic; subtract it before scoring (evidence: 40+ IG rows with exactly 1 comment).
+
+- 2026-12-15 (evening review 21:13 ET): best GBL_R43 IG 1,481 views, 14 likes (0.95% like rate, week best on GBL IG), skip 27%, 12.6 s avg; worst MSL_JA15F FB 6 impressions. GBL TikTok R45/R47 like rate 2.6%/2.0% (first TT posts at the 2% line). 24 h (Dec 14): every post FAILS a playbook line (GBL_R33 like rate 0.27%, GBL_X12 0.52%, MSL IG 121-290 views, TT all < 250); GBL_R33 had 0 organic comments (all 3 were ours), so the production run's 8.5/1k was wrong; it still clears the zero shares+saves median by 1 save. 72 h (Dec 12): no WINNER; GBL_R15 4,590 (flat, +8 in 24 h). MSL IG second low day: R31 442, JA15I 99, X20 107. Candidate lesson: MSL IG reach collapse is now 6 of 6 posts Dec 14-15 at 99-442 views vs 1,297-1,474 on Dec 11-13 (promoted as a PROVEN observation in knowledge.md, cause unknown).
+
+- 2026-12-15 (evening review 21:13 ET, Brain): own-comment subtraction lesson PROMOTED (40+ rows).

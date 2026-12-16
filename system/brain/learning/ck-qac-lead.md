@@ -36,3 +36,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (morning plan 07:44 ET): qa_check --queue Dec 15: 22 PASS, 1 BLOCK = CEC_F04 (already held, D-091, skipped by the runner). Result: 0 new blocks. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): qa_check 22/22 PASS; --queue from Dec 16 0 errors. Candidate lesson: none.
+
+- 2026-12-15 (evening review 21:13 ET, Brain): rule-change audit lesson NOT PROMOTED (1 event); keep doing it in the morning plan, it is already the morning plan's job.
