@@ -8097,8 +8097,8 @@
   "interaction_ask": "follow: subscribe for a new cartoon every day",
   "made_for_kids": true,
   "ai_disclosure": true,
-  "title": "The Wobbly Snowman! \u26c4 Nubbin & Tock #shorts #cartoon",
-  "caption": "Nubbin and Tock's new snowman won't stop wobbling, so Tock gives it a friendly wind-up and it wakes up dancing! \u26c4\nNubbin & Tock: a cozy new cartoon every day. Subscribe so you never miss an adventure.\nAI-generated cartoon: original characters made with AI tools and directed by our studio.",
+  "title": "The Wobbly Snowman! \u26c4 Nubbin & Tock | Funny Cartoon for Kids and Toddlers #shorts",
+  "caption": "Nubbin and Tock's new snowman won't stop wobbling, so Tock gives it a friendly wind-up and it wakes up dancing! \u26c4\nNubbin & Tock: short, funny cartoons for kids, toddlers and preschoolers. A cozy new episode every day.\nAI-generated cartoon: original characters made with AI tools and directed by our studio.\n#kidscartoon #cartoonforkids #toddlers #nubbinandtock",
   "perfection_check": "6 stills checked (0.3/2/5/8/11/14.7 s): Nubbin and Tock on-model, nothing scary, no text glitches, 'Uh oh... The Wobbly Snowman!' title card in the top third 0-2.4 s, 'AI-animated' label whole video, loudness -14.5 LUFS / -1.2 dBTP, 1080x1920, 15.0 s, upload copy 3.39 MB at ~1.65 Mbps",
   "is_ai_generated": true,
   "ai_host": false,
@@ -8122,8 +8122,10 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E03_up.mp4",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): E03 from the ck-kids-skits recipe; gpt_image_2_6 still 78f4f0be from reference 7a2b6e1a + grok_video_v15_lite 15 s 720p (8a5219b2), prompt packet NT_E03 PASS; 6-still check passed",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 07:55 title/description rewritten with kids search words; add to playlist after upload (channel fix Dec 16)"
   ],
-  "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+  "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+  "playlist": "Nubbin & Tock Cartoons for Kids"
  }
 ]

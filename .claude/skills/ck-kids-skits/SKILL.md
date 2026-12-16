@@ -36,7 +36,10 @@ before generating. Then post daily. Our version keeps the method and fixes the r
 - Every video: **Made for Kids = Yes**, AI disclosure "Yes, AI was used", category Film & Animation, no paid promotion.
 - No product links, no "buy", no "comment below" (comments are off on kids videos). Calls to action are only
   "Subscribe so you never miss an adventure" and "Watch the next one".
-- Title: "<Episode name>! <emoji> Nubbin & Tock #shorts #cartoon". Description (the queue caption): one-line story, the series line, and "AI-generated cartoon: original characters made with AI tools and directed by our studio." Queue fields: page NT, category kids, made_for_kids true, hook_id NT-uhoh, emotion humor/surprise, interaction_ask "follow: subscribe for a new cartoon every day", perfection_check.
+- Title (Dec 16 fix): "<Episode name>! <emoji> Nubbin & Tock | Funny Cartoon for Kids and Toddlers #shorts". Description: one-line story,
+  "Nubbin & Tock: short, funny cartoons for kids, toddlers and preschoolers. A cozy new episode every day.", the AI line,
+  then "#kidscartoon #cartoonforkids #toddlers #nubbinandtock". Add every upload to the playlist "Nubbin & Tock Cartoons for
+  Kids". The channel itself is set Made for Kids (Dec 16), so uploads default to it.
 - Route: YouTube Studio upload in David's Chrome (file under 3.8 MB at about 1.65 Mbps) or Windsor youtube upload_video with
   made_for_kids true (1 upload a day on the free Windsor plan).
 
