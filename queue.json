@@ -6497,7 +6497,8 @@
   "date": "2026-12-15",
   "slot": "20:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17920245150509056",
+   "first_comment": "ok:18142924375698609"
   },
   "hook_id": "B12 (elenaskintips no.1 essential + comment keyword, 7,942 comments)",
   "emotion": "hope",
@@ -6513,7 +6514,8 @@
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-15 improvement shift 03 ET: D-092 (2) fix per CEO T-07 - #ad, NAD+ pick/fact, affiliate mention and doctor line removed from caption and first comment (they stay in the keyword DM, D-039); caption offers only the free checklist + follow line + AI/education lines; on-screen text checked (12 stills): no product, no #ad; ad/affiliate false"
+   "2026-12-15 improvement shift 03 ET: D-092 (2) fix per CEO T-07 - #ad, NAD+ pick/fact, affiliate mention and doctor line removed from caption and first comment (they stay in the keyword DM, D-039); caption offers only the free checklist + follow line + AI/education lines; on-screen text checked (12 stills): no product, no #ad; ad/affiliate false",
+   "2026-12-16 01:24 UTC posting run 20:22 ET: instagram posted via Windsor (reel 17920245150509056, AI label on, share to feed, thumb 1000 ms); first comment ok 18142924375698609"
   ],
   "first_comment": "RADIANT below = the free 7-day glow checklist in your DMs \ud83c\udf19 Step 1 tonight: damp skin, then moisturizer.",
   "brain": "approved 2026-12-15 (improvement shift 03 ET, Brain; D-092 fix per CEO T-07 applied; qa_check PASS; Part 11 gates 1-10)"
@@ -6890,7 +6892,7 @@
   "date": "2026-12-15",
   "slot": "20:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b21e8393926306790336304"
   },
   "hook_id": "own riser MSL_RM_A02c kitchen raid duel (MSL-TT-1)",
   "emotion": "humor",
@@ -6905,7 +6907,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R34_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 01:24 UTC posting run 20:22 ET: tiktok posted via Buffer (6b21e8393926306790336304, AI label on, caption_tiktok, not branded)"
   ],
   "caption_tiktok": "late night snack ideas before bed \ud83c\udf53\nA few berries instead of a big slice of cake, and a warm caffeine-free mug instead of cola.\nCake or berries at 10 PM? Comment 1 or 2 \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video.\n#latenightsnack #sleeptips #over50 #snacktok\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-14"
