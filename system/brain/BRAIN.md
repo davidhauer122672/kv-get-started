@@ -75,6 +75,9 @@ types passwords, never buys followers or engagement, never copies other creators
 - **Morning plan** (scheduled, ~7:40 ET): reads the queue, metrics, new sources and the formats library. Builds the
   day's 24 slots and approves ready items. Sends David one digest: what will post, open questions, and any
   governance decisions waiting on him.
+  Last step (D-096): `python3 system/phone/build_today.py <today> /tmp/phone/index.html`, then republish the phone page
+  named in `system/phone/ARTIFACT.md` (publish_files, same slug, live base_version from get_artifact). The evening review
+  rebuilds it the same way after posting so statuses are current.
 - **Evening review** (scheduled, ~21:15 ET): scores today's posts, queues G5 remakes of risers, logs lessons, updates
   spend, and prepares tomorrow's production list.
 - **Monday**: weekly scorecard (rulebook), stage check per page, and a formats library refresh.

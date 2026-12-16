@@ -15,6 +15,13 @@ Queue fields (written by the nightly production run): "first_comment" (Instagram
 text; on affiliate/product items it carries the affiliate link + "(affiliate link, #ad)"). If missing, the posting run
 writes them from the caption using the templates below.
 
+## Duel reels (D-096-PIN-1, from Dec 16)
+On every duel reel (IG, FB) the first comment is: the caption's first line (same words) + "Comment <WORD> for the free list"
+with the page's live keyword (WINDDOWN/ENERGY on MSL, BROWS/RADIANT on GBL), then a follow reason in fresh words.
+Free checklist only: no product, no #ad, no link (D-092). Pin it: Instagram and Facebook have no pin action in Windsor or
+Buffer, so the evening review pins the day's duel comments in David's Chrome (post -> comment -> ... -> Pin) and logs
+"pinned" in the item's history; if Chrome is not reachable, the comment still posts unpinned and the next run retries.
+
 ## Templates (slots to fill with NEW wording each time; quoted words are illustrations, not text to paste)
 HEALTH product (MSL, NAD+, keyword ENERGY):
   "<hook echo> 😂 NAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age;
