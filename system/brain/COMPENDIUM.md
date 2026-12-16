@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.45, 2026-12-15) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.46, 2026-12-15) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -337,6 +337,7 @@ live) · skills from SRC-009 (D-047): `ck-dcb-avatar-authority`, `ck-dcb-retenti
 `ck-dcb-product-ladder` · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
 `ck-dc-reel-production`, `ck-dc-hooks-captions-aida`, `ck-dc-carousel-factory` (G5 carousels only), `ck-dc-stories-nurture`
 (inactive; Stories declined while volume is frozen, D-041), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
+skill from SRC-014/015/016 (D-094, D-095): `ck-dcc-course-playbook` (whole Digital Creator course map; reference only, its PROPOSED items wait for David) ·
 `known_index.py` ·
 bots `.claude/agents/ck-*.md`.
 
@@ -400,3 +401,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.43 | 2026-12-14 | D-092 winner engine: 80% duel reels, no #ad reels on the grid (product only inside the DM, #ad there), carousels paused, weekly remakes of top 2, seasonal hooks to Jan 10 | David, Dec 14 7:54 PM |
 | 1.44 | 2026-12-14 | D-093 TikTok trend watch (5 runs a day) feeding system/spy/adopt_next.md; TikTok rules: one 61+ second duel a day per page, comment ask, free-checklist pointer to Instagram | David, Dec 14 8:24 PM |
 | 1.45 | 2026-12-15 | D-094 SRC-014 answers and D-095 SRC-015 answers: original-sound test, Instagram DM agent, Trial Reels after Dec 28, "never a copy" rule after Dec 28; exceptions to the D-083 freeze by David | David, Dec 15 8:22 PM |
+| 1.46 | 2026-12-15 | SRC-016: every non-Base44 course video transcribed; skill ck-dcc-course-playbook maps the whole course to our rules (reference file, no rule change; new items wait on P-027) | David, Dec 15 8:42 PM (request) |
