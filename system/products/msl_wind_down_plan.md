@@ -1,7 +1,9 @@
 # MSL "30-Night Wind-Down Plan" ($9) - D-047 / D-049
 
 Status: guide BUILT Dec 13 (8-page PDF, Letter, MSL navy/gold). The PDF is NOT stored in this public repo (paid product);
-David holds the file and uploads it to Beacons. Waiting on David: open Beacons store + connect Stripe payouts.
+David holds the file and uploads it to Beacons. Dec 16: Beacons dropped (D-097, no new plans). Stripe product created: "The 30-Night Wind-Down Plan", $9 one-time, prod_VowRLakeeGmVUo
+(Stripe account under review 2-3 days after the Dec 16 address fix). Payment Link NOT made yet: the 8-page PDF was not found in
+David's Downloads; the link goes live only once the PDF has a private delivery URL for the after-payment page.
 
 ## Store page copy (Beacons)
 Title: The 30-Night Wind-Down Plan
