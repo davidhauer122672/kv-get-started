@@ -24,6 +24,10 @@ ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keepe
 ck-pro-post-mgr with ck-pro-editor + ck-pro-graphics → ck-qac-mgr with ck-qac-health, ck-qac-disclosure,
 ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → `python3 system/fb_links.py --from <tomorrow> --write`
 (D-097 Facebook product links) + `qa_check.py --queue` again → ck-brain (report to David).
+From Dec 16 (D-098) production also builds, for the next day: 3 Instagram Trial Reels per IG page (MSL, GBL) as hook
+variants of rendered duels (`hook_reoverlay.py`, `"trial": true`, posted with trial_params SS_PERFORMANCE at IG slots +30 min,
+see system/growth/approved.md D-098-TRIAL-1) and, Dec 17-23, 1 duel per IG page opening on a 3-second AI reaction bridge
+(D-096-BRIDGE-1, `"test": "BRIDGE"`).
 
 ## Evening review 21:13
 ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts) → ck-ana-remake (risers) → ck-brain
