@@ -1,0 +1,37 @@
+{
+ "id": "MSL_F09",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 20,
+ "format": "SPY-20261216-2 (marcus.steele.coach humor-twist, 1.46M views, 54,992 likes, 3,869 comments; structure only), MSL YT 21:20 top, Dec 17; no measured length -> 8 s (D-051); playlist 'One Move a Day After 50'",
+ "pain_point": "feeling stiff and sluggish after sitting all evening",
+ "solution": "short brisk walking laps outside, with a breather on the bench in between",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A small neighborhood park path at dusk in winter, houses behind with warm Christmas lights, a light dusting of snow on the grass, a wooden bench beside the path. Ray, a man in his early sixties with a short salt-and-pepper beard, reading glasses, a red-and-navy flannel shirt under an open quilted winter vest, dark jeans and walking shoes, sits on the bench with his arms folded and a playful half-smile, as if told to take it easy. Phone at chest height, medium-wide shot, Ray in the middle third of the frame, empty space above and below. Soft natural evening light. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Stiff from sitting all night?",
+   "prompt": "Static camera at chest height. Ray sits on the park bench for a moment with a playful half-smile, then stands up and walks briskly along the snowy path past the camera. Quiet winter evening ambience only, no speech, no music, no text."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Told to rest more? Sure. Between laps.",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 3-8)"
+  }
+ ]
+}

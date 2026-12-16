@@ -1,0 +1,19 @@
+{
+ "id": "MSL_F09",
+ "verdict": "PASS",
+ "audited_at": "2026-12-16T13:12Z",
+ "runtime_s": 8.0,
+ "pain_point": "feeling stiff and sluggish after sitting all evening",
+ "solution": "short brisk walking laps outside, with a breather on the bench in between",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-8.0s of 8.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "49c8ff0542ad625538a1b5078a6d80463a87e0d4c9b642ed5da8486d69e12a96",
+  "f1181aa61133f678611e57aea1bb17a7a911178f3c312979eb6fb4a810546448",
+  "e048c7101e5f43b26b1b5dff6adeb4a721e65867dabdf1858803bfacd3b7e550"
+ ]
+}
