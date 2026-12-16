@@ -38,3 +38,13 @@
 | 2026-12-15 | T-16 | DONE: GBL IG bio (G-20261214-GBL-IG-3, old text saved), GBL FB pin wax strip vs gel (GBL-FB-4), MSL FB pin sit-to-stand (MSL-FB-3), MSL YT playlists One Move a Day After 50 + Bedtime Swaps (MSL-YT-4, AI-host Short left out); BLOCKED GBL TT playlist (not signed in) | approved.md | CEO (cleared task) |
 | 2026-12-15 | T-01 | today's priorities: checklist-only bottoms -> first keyword DMs; Dec 16 winner-engine build; TikTok sign-in | briefs/2026-12-15.md | CEO |
 | 2026-12-15 | ESCALATION | CREDENTIAL TikTok sign-in (3rd day, Part 6.4 breach live) | briefs/2026-12-15.md | waiting on David |
+| 2026-12-15 | T-07 | MSL YouTube Short d4rf60lwPts (Joan to camera, "AI-generated host") set PRIVATE: Part 6.4 no AI-host items on YouTube; reversible | Windsor youtube update_video_details, account 166690 | CEO (cleared task) |
+| 2026-12-15 | T-07 | adopt_next #1 "58 and these are my..." and #2 "60 and done with..." held as written (first-person age, Part 5.2); rebuild with age as a label only | system/spy/adopt_next.md | CEO (cleared task) |
+| 2026-12-15 | T-07 | MSL_JB16Y (JL1 pair B YT, Dec 16) kept: no speech, ai_host false = cast scene, not an AI-host item; Dec 16 queue otherwise clean (TikTok captions end "Comment 1 or 2", no Instagram pointer) | queue.json, qa_check --queue | CEO (cleared task) |
+| 2026-12-15 | T-03 | 39 of 47 Growth Council proposals APPROVED (BRAIN-OK + BRAIN-CHANGE with change applied); 6 DAVID-ONLY to David; CEC-FB-2/-4 deferred to D-091; 0 rejected | DIGEST.md, approved.md | CEO (cleared task) |
+| 2026-12-15 | T-08 | 0 replies: 0 audience comments on IG (17 rows, all ours) and FB (1 row, ours) in 3 days | Windsor instagram + facebook_organic | CEO |
+| 2026-12-15 | T-09 | 0 pitches: no vetted brand with a real contact; Gmail connector still the wrong inbox | brand_pitch.md | escalated (CREDENTIAL) |
+| 2026-12-15 | T-11/T-12 | Dec 16 Story hook confirmed (audience call-out + "3 things I never skip when I build a page with AI"); 0 leads, 0 drafts | PROGRAM.md, david_fb_2026-12-15.json | CEO |
+| 2026-12-15 | T-17/T-18 | nothing unlocked; Threads = MSL account, LinkedIn not connected; nothing posted | monetization.md | escalated (repeat) |
+| 2026-12-15 | T-19 | CRE KPI line (counts only); lead desk SUCCEEDED 02:22 UTC; blocker = E18 to Alex unsent | list_triggers, cre/log.md | CEO |
+| 2026-12-15 | T-10 | GBL "30-Day Soft-Brow Plan" content draft (no price/store) as ladder rung 2 | products/gbl_soft_brow_plan_draft.md | David to say go |

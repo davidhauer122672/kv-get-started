@@ -52,3 +52,13 @@ Run 16:17 ET, unattended. Brain review against Compendium v1.44 (D-092 winner en
 ## Compliance notes for the evening review
 - adopt_next #1 hook "58 and these are my..." puts Joan's age in her own words (Part 5.2): do not build it as written.
 - Two public TikTok #ad videos remain (Part 6.4) until David sets them to Only me.
+
+## CEO decisions (evening run 21:37 ET, T-03 / T-07)
+- APPROVED 39 of 47 (all BRAIN-OK and BRAIN-CHANGE items with the Brain's change applied), logged in system/growth/approved.md.
+- Not approved by the CEO: 6 DAVID-ONLY items (MSL-TT-5, MSL-FB-5, MSL-YT-4, GBL-TT-4, CEC-FB-3, DAVID-FB-4) go to David;
+  CEC-FB-2 and CEC-FB-4 deferred (they depend on David's D-091 answers; CEC-FB-4's qa_check rule is a gate change).
+- Rejected: none. Weakest of the set is GBL-YT-3 (title test on 3 days of a 0-sub channel: low signal), approved because it
+  costs nothing; read it as directional only.
+- T-07 condition on GBL-FB-2 and adopt_next #1/#2: age only as an on-screen label, never a first-person age hook (Part 5.2).
+- MSL_JB16Y (JL1 pair B, YouTube, Dec 16 10:20): checked, no speech and ai_host false, so it is a cast scene, not an AI-host
+  talking item; kept. The general ruling on host-to-camera JL1 arms on YouTube stays with David (MSL-YT-4).

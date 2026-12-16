@@ -97,3 +97,6 @@ supplement claims from their ads. Page: MSL IG/FB. Status: HOLD (vet; supplement
   drafts (Micro Ingredients, WinksBeaute, Viqzes, Loose Leaf Tea Market, Rho Nutrition) are HOLD pending vetting. Second
   blocker: the Gmail connector in the CEO run is dhauer968@gmail.com, not davidhauer122672@gmail.com, so no pitch can go from
   the approved address until David connects that inbox. Also: D-091 moved CEC to GTA 6, so the tea pitch (CEC) is moot.
+- 2026-12-15: 0 sent. No brand is vetted and cleared with a real partnerships contact (Madluvv: still no contact; Aeki,
+  Michael Todd Beauty, Needed: HOLD pending vetting). Gmail connector in the CEO run is still dhauer968@gmail.com, not
+  davidhauer122672@gmail.com (checked Sent tonight), so no pitch can go from the approved address.

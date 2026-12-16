@@ -203,7 +203,8 @@ How it shows up:
   commercial building on the Treasure Coast? Reply with what you're working on." Commercial framing only; no prices,
   legal or insurance advice. Proof: audience call-out to condo boards ad 200 d; "not all ___ are created equal" ad
   335 d (SPY-20261215-10); self-reveal ad 34 d (SPY-20261214-10). Structure only.
-- Dec 16 (Wed, Coastalkey win / Building Coastalkey): non-negotiables list in David's voice: "3 things I never skip when
+- Dec 16 (Wed, Coastalkey win / Building Coastalkey; CEO T-11 confirmed Dec 15 evening: keep it, frame 1 = audience
+  call-out "Building a business page with AI?" per DAVID-FB-1, then the list; Day 3 Story read 20/15/12/12 views, 0 replies): non-negotiables list in David's voice: "3 things I never skip when
   I build a page with AI" (one real rule per frame, e.g. every post has a proven hook; every video asks for one
   comment), last frame "Reply AI and I'll show you how the studio runs." Proof: "N non-negotiables I've kept for a
   decade" post, 39,617 comments on 1.25M views, 93x (SPY-20261215-1); AI renovation assistant ad 112 d. No income claims.
