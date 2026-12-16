@@ -80,6 +80,25 @@ Why: established device brand, 40+ women audience, confession hooks match our ca
 Why: women-40+ wellness brand paying practitioners. Angle: MSL general evening-routine explainer, #ad + doctor line, no
 supplement claims from their ads. Page: MSL IG/FB. Status: HOLD (vet; supplement claims never reused).
 
+## Pitch drafts - Dec 16 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts, David sends, rates/deals stay with David)
+### ArtNaturals (artnaturals.com, magnesium massage oil/spray, MSL + CEC) - creator ads running 62 d, one creative in 5 ads, plus 2 more creators (59-61 d)
+Why: brand we already work with (D-045, creatine gummies in the MSL STRONG DM) is paying several creators for an
+"evening ritual after a long day" magnesium angle = active creator budget in our exact evening niche. Angle: a sponsored
+MSL "10-minute evening wind-down" reel (cast, AI label, paid-partnership label), approved magnesium fact only (Part 6.2),
+no sleep or pain claims, doctor line. Proof to show: MSL IG keyword-DM rate and our best duel reel. Page: MSL IG/FB.
+Status: DRAFT (no send; ask the existing affiliate contact about a creator brief first; rates/deal with David).
+### Soothing Oasis (sleep-music playlist, CEC/MSL) - one creative in 2 ads, running 261 d
+Why: an 8-month paid run on a 12 s "can't switch off? press play" ad = a cheap, proven evening offer. Angle: a calm evening
+reel with their playlist as the background suggestion, no "fall asleep in N minutes" claims. Page: MSL IG (CEC FB is moving
+to GTA 6, D-091). Status: HOLD (vet: who owns it, real contact, licensing of the music for our use).
+### Elite Home Staging (Florida home staging, David's Story) - ad running 128 d, 1:21
+Why: a local service paying to answer "does staging really work?" fits Property Playbook. Angle: a Story collab frame
+("what I've seen staging do on the job"), referral swap, no fee talk in public. Page: David's FB Story. Status: HOLD (vet
+location, licence and reviews; any referral fee only through R.T Commercial per D-071).
+### Seen and not pitched (Dec 16)
+- Botanique Paris (micro-infusion, 106 d), Elite MD (mini facelift, 367 d), GroundingWell (98 d, "heal your body"): medical/
+  procedure claims -> never partner (Part 6.1). Ozco Goods (482 d) and Sringe (232 d): supplement-style claims -> HOLD, not drafted.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

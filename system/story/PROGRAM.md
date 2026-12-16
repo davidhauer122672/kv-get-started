@@ -194,24 +194,23 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Dec 15 TONIGHT (Tue, Property Playbook; keeps CEO T-11's frame plan): frame 1 self-reveal pattern interrupt ("Wait.
-  I've worked inside half the buildings on this coast, and most owners skip this one check.") or today's alternate,
-  an audience call-out: "Condo boards and building owners on the Treasure Coast: this is the first thing I check." ONE
-  real tip: pull the flood zone and elevation certificate before you buy or renovate; it changes what you can build and
-  what insurance costs. Frame 2 the why (general education; check with your agent, insurer and building department);
-  frame 3 credentials card (Construction PM since 2019, OSHA 30, CAM); frame 4 one soft line: "Own or buying a
-  commercial building on the Treasure Coast? Reply with what you're working on." Commercial framing only; no prices,
-  legal or insurance advice. Proof: audience call-out to condo boards ad 200 d; "not all ___ are created equal" ad
-  335 d (SPY-20261215-10); self-reveal ad 34 d (SPY-20261214-10). Structure only.
-- Dec 16 (Wed, Coastalkey win / Building Coastalkey; CEO T-11 confirmed Dec 15 evening: keep it, frame 1 = audience
-  call-out "Building a business page with AI?" per DAVID-FB-1, then the list; Day 3 Story read 20/15/12/12 views, 0 replies): non-negotiables list in David's voice: "3 things I never skip when
-  I build a page with AI" (one real rule per frame, e.g. every post has a proven hook; every video asks for one
-  comment), last frame "Reply AI and I'll show you how the studio runs." Proof: "N non-negotiables I've kept for a
-  decade" post, 39,617 comments on 1.25M views, 93x (SPY-20261215-1); AI renovation assistant ad 112 d. No income claims.
-- Dec 17 (Thu, Build Smart): "Thinking about impact windows (or a tile shower)? Read this first." then ONE real check from
-  a real project (e.g. product approval and the inspection order agreed before install day); frame 2 why; frame 3
-  credentials; last frame the CHECKLIST reply ask. Proof: "Thinking about <upgrade>? Read this first" ad 299 d
-  (SPY-20261215-10). General education; local code and a licensed contractor where required.
+- Dec 16 TONIGHT (Wed, Building Coastalkey; keeps CEO T-11's frame plan: frame 1 audience call-out "Building a business
+  page with AI?" per DAVID-FB-1, then the list): "3 things I'd tell myself before building a page with AI" (one real rule
+  per frame: every post starts from a proven hook; every video asks for ONE comment; save-worthy lists beat pretty
+  videos), last frame "Reply AI and I'll show you how the studio runs." Proof: "I'm 51, N things I'd tell my younger
+  self" post, 989 comments, 228x (andreaschreiber, Dec 16 spy); "N non-negotiables" post 39,617 comments (SPY-20261215-1);
+  saves outnumber comments 2-7x on the top TikTok routines (SPY-20261216-1/-3). No income claims.
+- Dec 17 (Thu, Build Smart): quote-shock frame 1: "Got a remodel quote that made you choke? Here's what's actually in it."
+  Frame 2 ONE real breakdown from a real project in plain words (demo, rough-in, inspections, finish; no dollar figures);
+  frame 3 why the order matters (credentials card: Construction PM since 2019, OSHA 30); last frame the CHECKLIST reply ask
+  (Free Remodel Build Order). Proof: quote-shock kitchen/bath ads running 219 d (BMR Kitchens and Bath), 153 d (ELIA),
+  75 d (Contractor Source); Florida Luxury Cabinets 408 d, x3 (SPY-20261216-10). General education; licensed contractor where required.
+- Dec 18 (Fri, Property Playbook): owner-pain frame 1: "Florida condo owner? Check this before your next HOA vote."
+  Frame 2 ONE real check: ask the board for the latest reserve study and milestone/structural inspection status (it is
+  what decides future assessments); frame 3 CAM credential card; last frame "Own a condo on the Treasure Coast? Reply
+  CONDO and tell me what your building is dealing with." Calm and practical: never "crash" or fear framing, no legal,
+  insurance or price advice. Proof: Florida condo HOA posts on TikTok, 727 comments / 825 shares on 160K (4.5 comments/1k)
+  and 643 comments on 211K, 13x (SPY-20261216-9); condo-board call-out ad 200 d (SPY-20261215-10). Structure only.
 
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
