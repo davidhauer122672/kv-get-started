@@ -6403,7 +6403,7 @@
   "date": "2026-12-15",
   "slot": "19:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b21da33bd344c45272835f0"
   },
   "hook_id": "M10 (wellnesswithyoli family lineup, 2.9M views, 598 comments)",
   "emotion": "belonging",
@@ -6418,7 +6418,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R48_d15_up.mp4",
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 00:24 UTC posting run: TikTok via Buffer 6b21da33bd344c45272835f0 (AI label on, caption_tiktok, not branded); qa_check PASS"
   ],
   "caption_tiktok": "mom and daughter christmas dance in matching sweaters \ud83c\udf84\nDee's one style rule for photos: one bold colour near the face, everything else simple.\nSend this to the mom or daughter you'd dance with \ud83d\udc83\nFollow for one 30-second brow fix a day and more easy beauty\nAI-generated video. Dee and Kayla are AI characters.\n#momanddaughter #christmassweater #over60style #beautytok",
   "brain": "approved 2026-12-14"
@@ -7023,7 +7024,8 @@
   "date": "2026-12-15",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18103368497656010",
+   "first_comment": "ok:17912564625671888"
   },
   "hook_id": "own riser MSL_RM_A02c 'Kitchen raid' (10.2 interactions/1k)",
   "emotion": "humor",
@@ -7039,7 +7041,8 @@
   "history": [
    "2026-12-14 production 19:41 (Dec 15 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-14 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-15 improvement shift 03 ET: D-092 (2) fix per CEO T-07 - #ad, NAD+ pick/fact, affiliate mention and doctor line removed from caption and first comment (they stay in the keyword DM, D-039); caption offers only the free checklist + follow line + AI/education lines; on-screen text checked (12 stills): no product, no #ad; ad/affiliate false"
+   "2026-12-15 improvement shift 03 ET: D-092 (2) fix per CEO T-07 - #ad, NAD+ pick/fact, affiliate mention and doctor line removed from caption and first comment (they stay in the keyword DM, D-039); caption offers only the free checklist + follow line + AI/education lines; on-screen text checked (12 stills): no product, no #ad; ad/affiliate false",
+   "2026-12-16 00:24 UTC posting run: Instagram Reel via Windsor 18103368497656010 (AI label on, share to feed, thumb 1000 ms); first comment 17912564625671888; qa_check PASS"
   ],
   "first_comment": "WINDDOWN below = the free 7-night checklist in your DMs \ud83c\udf19 Night 1 is the snack swap. Which one are you starting with?",
   "brain": "approved 2026-12-15 (improvement shift 03 ET, Brain; D-092 fix per CEO T-07 applied; qa_check PASS; Part 11 gates 1-10)"
