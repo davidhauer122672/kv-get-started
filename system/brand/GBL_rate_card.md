@@ -1,4 +1,4 @@
-# Glow & Brow Lab rate card (DRAFT for David, Dec 16 2026; D-066: David approves rates and sends every pitch)
+# Glow & Brow Lab rate card (APPROVED by David Dec 16 2026 11:43 AM, D-099; David approves every pitch before it is sent)
 Proof (Windsor, Instagram @glowandbrowlab, Dec 9-15): 68,133 views in 7 days; top reel 199K views (brow tweezers vs
 spoolie duel). Followers are still small, so every quote is priced on views and content, never on followers.
 Mind & Sleep Lab Instagram: 9,394 views the same week (not at 10K yet; no card until it is).
@@ -22,4 +22,4 @@ our weekly views sit well above a typical nano account, so the card opens at the
 the Dec 16 chat with David.
 
 ## Send list (drafts already written, system/brand_pitch.md): BrowPro, Madluvv, Brow Charm.
-Status: waiting on David's approval of the prices above. Nothing is sent until he says so.
+Status: APPROVED Dec 16 (D-099). Pitches go out this week; each send shown to David first.

@@ -9,8 +9,9 @@ in our own words, so no two of our comments are identical either.
 Guardrail G2: never "the one I use" / "I take" / "what we take" (AI characters don't use products). No prices, no
 treats/cures/reverses/prevents. Product comments start with or include "#ad".
 
-Platforms: Instagram (Windsor instagram create_comment on the new media_id) and Facebook (Buffer first comment:
-metadata.facebook.firstComment). TikTok and YouTube connectors cannot comment: skipped.
+Platforms: Instagram only (Windsor instagram create_comment on the new media_id). FACEBOOK FIRST COMMENTS ARE STOPPED
+(D-099, David Dec 16): do not try them and do not write an error; the product link is in the Facebook caption (D-097).
+TikTok and YouTube connectors cannot comment: skipped.
 Queue fields (written by the nightly production run): "first_comment" (Instagram text) and "first_comment_fb" (Facebook
 text; on affiliate/product items it carries the affiliate link + "(affiliate link, #ad)"). If missing, the posting run
 writes them from the caption using the templates below.

@@ -26,7 +26,7 @@ campaign whose owner pays clippers and grants the footage:
 - Instagram: @gta_6_moments_ck (ex-silent_stack_lab, IG id 17841446076660343), bio + G6M photo set Dec 16; display name still
   'David Hauer' (David changes it in the app).
 - Dec 16: all 68 old @gta6moments_ck TikTok posts set to Only me. Both accounts connected to Windsor (posting) and to Content
-  Rewards (account davidhauer122672@gmail.com, username davidh-ujgj). Payout (Whop) not connected yet: David's step.
+  Rewards (account davidhauer122672@gmail.com, username davidh-ujgj). Payout (Whop bank) connected by David Dec 16.
 - Joined: GTA 6 Music Clipping Campaign (Placements, song Tokyo Girl by Passive; $0.50/1k, $2 min, $36 max per clip;
   TikTok + IG Reels). Brief: official in-app Tokyo Girl sound as main audio, trailer music muted, no voice/dialogue, no AI
   Profile label, no reused thumbnails, 60% Tier 1 views, >= 1% engagement. In-app sound: TikTok Studio web (Sounds editor, search 'Tokyo Girl Passive', the 01:00 Passive track) has it, so Claude posts from Chrome.

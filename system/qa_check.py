@@ -67,7 +67,6 @@ def check(it):
         if re.search(r'instagram|\bIG\b|facebook|on our (ig|insta)', ttcap, re.I): E.append('D-077: TikTok caption sends viewers off TikTok')
         if not re.search(r'follow', ttcap, re.I): E.append('D-077: TikTok caption needs a follow line')
     if not it.get('first_comment') and page != 'CEC': W.append('no first_comment (posting run will write one)')
-    if not it.get('first_comment_fb'): W.append('no first_comment_fb')
     if it.get('format') != 'carousel' and not it.get('video_url'): E.append('missing video_url')
     if it.get('format') == 'carousel' and len(it.get('images') or []) != 5: E.append('carousel needs 5 images')
     if it.get('cover_offset_ms') is None and it.get('format') != 'carousel': W.append('no cover_offset_ms (J1)')

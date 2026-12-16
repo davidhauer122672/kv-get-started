@@ -4923,7 +4923,7 @@
   "slot": "14:20",
   "platforms": {
    "facebook": "ok:1513627585163365_122108282583572101",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "credits": 0,
   "lane": "E",
@@ -4963,7 +4963,7 @@
   "slot": "18:20",
   "platforms": {
    "facebook": "ok:1513627585163365_122108315277572101",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "credits": 0,
   "lane": "E",
@@ -5478,7 +5478,7 @@
   "slot": "18:20",
   "platforms": {
    "facebook": "ok:102648042679059_1157401773871424",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "credits": 0,
   "lane": "A",
@@ -5919,7 +5919,7 @@
   "slot": "07:20",
   "platforms": {
    "facebook": "ok:102648042679059_1157970293814572",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "flow_credits": 10,
   "caption": "Evenings feeling flat after a long day? \ud83c\udfb6\nJoan and Ray keep one December kitchen rule: one song on, one slow dance by the stove, and the dishes can wait three minutes.\nWhat song would you put on tonight? Tell us below \ud83d\udc47\nFollow for more cozy evenings with Joan and Ray\nAI-generated video. Joan and Ray are AI characters.\n#over50 #kitchendance #cozyevenings #longmarriage\nGeneral education, not medical advice.",
@@ -6003,7 +6003,7 @@
   "slot": "21:20",
   "platforms": {
    "facebook": "ok:1448097148395695_122100747231583013",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "flow_credits": 30,
   "caption": "Brows vanish in every holiday photo? \ud83c\udf84\nKayla asked her mom first, then showed her the trick right there in the aisle: press, lift, done. A brow stamp gives fuller-looking brows in seconds, no steady hand needed, and it's a sweet little self-care gift idea for mom this Christmas.\nStamp or pencil? Comment 1 for stamp, 2 for pencil \ud83d\udc47\nFollow Dee and Kayla for their next aisle surprise\nAI-generated demo video. Dee and Kayla are AI characters. Results vary.\n#browstamp #over50beauty #holidaybrows #giftsformom",
@@ -6218,7 +6218,7 @@
   "slot": "08:20",
   "platforms": {
    "facebook": "ok:1448097148395695_122100217743583013",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "own riser GBL_R15",
   "emotion": "humor",
@@ -6312,7 +6312,7 @@
   "slot": "12:20",
   "platforms": {
    "facebook": "ok:1448097148395695_122100396921583013",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "T17 (noctishield 'Problem' hook, 78.4M views, 11K comments)",
   "emotion": "humor",
@@ -6547,7 +6547,7 @@
   "slot": "12:20",
   "platforms": {
    "facebook": "ok:102648042679059_1158246893786912",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -6801,7 +6801,7 @@
   "slot": "18:20",
   "platforms": {
    "facebook": "ok:102648042679059_1158501650428103",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "S3-DezQMY (yourcoachsusie walk-then-add strength move)",
   "emotion": "pride",
@@ -7214,7 +7214,7 @@
   "slot": "08:20",
   "platforms": {
    "facebook": "ok:1448097148395695_122101165215583013",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "own riser GBL_R15 brow duel family (Facebook-native A01 re-cut, GBL-FB-2)",
   "emotion": "humor",
@@ -7883,7 +7883,7 @@
   "slot": "07:20",
   "platforms": {
    "facebook": "ok:102648042679059_1159045817040353",
-   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "own riser MSL_RM_A02c \"Kitchen raid\" brain duel (10.2 interactions/1k)",
   "emotion": "humor",

@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.49, 2026-12-16) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.50, 2026-12-16) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -219,8 +219,8 @@ from an account that has never commented on the page. Keyword CTAs add a follow-
   14-day test (D-042, from Dec 12): MSL Facebook NAD+ bottom posts may add the free ViralHunter Worldwide NAD link for
   non-US buyers next to the US link, both disclosed. Rerouted by D-043: the test runs as one disclosed "Outside the US?" line in the
   NAD DMs (ENERGY, WINDDOWN, RADIANT); no Facebook slot change. GBL bio link = disclosed Solae stamp link (D-044).
-- First comment on every IG/FB post (first_comment.md): structure only, fresh wording; product comments carry #ad;
-  Facebook product comments carry the affiliate link "(affiliate link, #ad)".
+- First comment on every Instagram post (first_comment.md): structure only, fresh wording; product comments carry #ad.
+  Facebook first comments are STOPPED (D-099, Dec 16): the product link rides in the Facebook caption (D-097).
 - Replies: once per top-level comment within 48 h, max 20 per run per account; short, warm, on-topic, no links, no
   product, no medical claims; "Sent! Check your DMs 💌" only for live keywords. Never reply to abuse or spam; never
   delete or hide comments.
@@ -408,3 +408,4 @@ bots `.claude/agents/ck-*.md`.
 | 1.47 | 2026-12-15 | D-096 SRC-016 answers: phone schedule page, pinned free-list comment on duels, reaction-bridge test after Dec 28, D-092 kept on Facebook to Dec 28, free store page, 3-top-formats start rule, bans on fake comments, fake scarcity, decoy prices, rage-bait | David, Dec 15 11:04 PM |
 | 1.48 | 2026-12-16 | D-097 Facebook product links in captions (fb_links.py; qa_check top-funnel exception on Facebook); no new subscriptions/plans; refine-only until further notice; store page cancelled | David, Dec 16 7:24 AM |
 | 1.49 | 2026-12-16 | D-098: D-083 freeze lifted; reaction-bridge test + IG Trial Reels start (first posts Dec 17); copy rule changed (Part 4.5, 6.5, Part 14) | David, Dec 16 7:36 AM |
+| 1.50 | 2026-12-16 | D-099: GBL rate card approved (pitches this week, each send shown to David); Facebook first comments stopped; Whop payout connected; GTA Instagram sound route to find | David, Dec 16 11:43 AM |
