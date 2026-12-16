@@ -1,0 +1,44 @@
+{
+ "id": "GBL_X16",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": "BROWS",
+ "ad": false,
+ "budget_credits": 14,
+ "pain_point": "brows looking thinner after a rushed morning of plucking",
+ "solution": "brush brows up with a spoolie and leave the tweezers for the odd stray",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "REUSE start frame job 60a3ae27 (riser d22ad551 tweezers vs spoolie set; no new still)"
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "7:02 AM and still plucking?",
+   "prompt": "see clip 2 (single 8 s shot)"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 4,
+   "line": "",
+   "on_screen": "Brush up with a spoolie. Tweezers only for strays.",
+   "prompt": "Pixar-style 3D animation, static camera. On the pink marble vanity, the sparse frizzy left eyebrow character grabs the metal tweezers in a hurry and plucks at itself, a few little hairs float down onto the counter, it looks thinner and gasps with a comic oops face. The fluffy right eyebrow character calmly brushes itself upward with the soft spoolie, its fur fluffs up fuller and softer, and it does a happy little wiggle. A tiny sprig of holly sits on the counter. Then both characters turn to the camera and wave. Gentle playful cartoon motion, soft cute sound effects, no speech, no text, no logos."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 1,
+   "line": "",
+   "on_screen": "Comment BROWS for the free 7-day checklist",
+   "prompt": "REUSE tail of clip 2 (no new render)"
+  }
+ ]
+}

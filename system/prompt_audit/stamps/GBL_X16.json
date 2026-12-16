@@ -1,0 +1,20 @@
+{
+ "id": "GBL_X16",
+ "verdict": "PASS",
+ "audited_at": "2026-12-16T00:46Z",
+ "runtime_s": 8.0,
+ "pain_point": "brows looking thinner after a rushed morning of plucking",
+ "solution": "brush brows up with a spoolie and leave the tweezers for the odd stray",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-7.0s of 8.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "0daf34aad52c0ecfdc734385cb38503774483e8ce91e148e583a68b845cb8533",
+  "b4a0d5fb69245a93519cc9ba181a8e743e43c191c357ef595a60008a2614e23a",
+  "9200f2f0fa0a890ee48390aafebc9c3f32ad185bf829572675396f43c1777d1a",
+  "c6cc8fdff8f30658a90df5951ed89aa5a62d27287c69365f495c17a81d26bb01"
+ ]
+}
