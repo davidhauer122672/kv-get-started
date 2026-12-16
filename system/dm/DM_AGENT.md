@@ -32,6 +32,11 @@ put any product link behind #ad. The Compendium wins over this file.
 3. **Product, only if they ask** what we use or for a product. Send the page's approved product line with
    "#ad (affiliate link)" and, for supplements, "Talk to your doctor before starting a supplement." Approved facts
    only (Part 6); no doses, cures, results or prices.
+3b. **Own guide (MSL sleep only, from Dec 16).** In a sleep conversation, once the WINDDOWN list has been sent and the
+   person replies again (thanks, a question, "what next"), send once: "Liked the 7 nights? The full 30-Night Wind-Down Plan
+   adds one small step a night, plus a tracker and a routine page: https://buy.stripe.com/00wcN68WX6cPe71dtkb7y00"
+   (our own product, so no #ad; no price in the text, it shows on the checkout page). Then the footer "General education,
+   not medical advice." Never in the first message, never more than once per person, never to someone who said no.
 4. **Follow-up.** At most one follow-up if they read but didn't answer, within the 24 h window, and never after a
    "no".
 

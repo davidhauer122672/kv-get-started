@@ -2,8 +2,11 @@
 
 Status: guide BUILT Dec 13 (8-page PDF, Letter, MSL navy/gold). The PDF is NOT stored in this public repo (paid product);
 David holds the file and uploads it to Beacons. Dec 16: Beacons dropped (D-097, no new plans). Stripe product created: "The 30-Night Wind-Down Plan", $9 one-time, prod_VowRLakeeGmVUo
-(Stripe account under review 2-3 days after the Dec 16 address fix). Payment Link NOT made yet: the 8-page PDF was not found in
-David's Downloads; the link goes live only once the PDF has a private delivery URL for the after-payment page.
+(Stripe account under review 2-3 days after the Dec 16 address fix). PDF rebuilt Dec 16 (8 pages, Letter, navy/gold;
+build script not in this repo) and saved to David's Downloads; delivery copy in Google Drive (david.rtcommercial account,
+anyone-with-link viewer). LIVE buy link: https://buy.stripe.com/00wcN68WX6cPe71dtkb7y00 (cards, Apple Pay, Cash App,
+Amazon Pay, Klarna, Link; automatic tax off; after payment the buyer is sent straight to the PDF). Offered by the DM agent
+(system/dm/DM_AGENT.md step 3b). Sales to revenue_log.csv from the Stripe dashboard.
 
 ## Store page copy (Beacons)
 Title: The 30-Night Wind-Down Plan
