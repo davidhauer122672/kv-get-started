@@ -7593,7 +7593,7 @@
   "date": "2026-12-16",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b231d9bee13432a3397137d"
   },
   "hook_id": "S3-DezQMY (walk + movement format, health_msl TOP)",
   "emotion": "relief",
@@ -7608,7 +7608,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F08_d16_up.mp4",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): Flow lane B shot made 2026-12-15 morning (manifest flow_manifest_2026-12-16.json, packet MSL_F08 PASS, Flow 10 credits counted in the Flow ledger); rendered tonight with hook, beat, AI label, subscribe end card (MSL-YT-4); MSL-YT-2 G5 trio moves to Dec 17-19 because this Flow item holds the 18:20 slot",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 18:22 ET posting run: qa_check PASS; youtube posted via Buffer (6b231d9bee13432a3397137d, AI label on, Short, Howto & Style, public, not made for kids, thumb 1000 ms)"
   ],
   "cast": "joan",
   "title": "Stiff Legs After a Walk? Slow Knee Lifts at a Wall (Over 50)",
@@ -7942,7 +7943,8 @@
   "date": "2026-12-16",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1159554490322819",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "own riser MSL_RM_A02c \"Kitchen raid\" brain duel (10.2 interactions/1k) + D-092 seasonal hook",
   "emotion": "humor",
@@ -7960,7 +7962,8 @@
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
    "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment_fb) = caption line 1 + 'Comment WINDDOWN on our Instagram for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'The warm mug round is the one we lose every December \u2615 Which one is yours?'. Pin by hand (evening review, Chrome/app)",
-   "2026-12-16 07:26 D-097 fb_links: energy link added to caption"
+   "2026-12-16 07:26 D-097 fb_links: energy link added to caption",
+   "2026-12-16 18:22 ET posting run: qa_check PASS, labels OK (#ad first, affiliate + approved NAD+ facts, doctor line, AI line, education line); facebook ok (Windsor reel 102648042679059_1159554490322819, video 1474814934847661); no FB first comment (D-099)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
   "fb_product": "energy"
@@ -8126,7 +8129,7 @@
   "date": "2026-12-16",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:siCMmGomTWs"
   },
   "episode": "E03",
   "episode_brief": "system/kids/episodes/E03_wobbly_snowman.md",
@@ -8141,7 +8144,8 @@
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): E03 from the ck-kids-skits recipe; gpt_image_2_6 still 78f4f0be from reference 7a2b6e1a + grok_video_v15_lite 15 s 720p (8a5219b2), prompt packet NT_E03 PASS; 6-still check passed",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-16 07:55 title/description rewritten with kids search words; add to playlist after upload (channel fix Dec 16)"
+   "2026-12-16 07:55 title/description rewritten with kids search words; add to playlist after upload (channel fix Dec 16)",
+   "2026-12-16 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call); youtube uploaded 2026-12-16 23:24 UTC (Windsor upload_video siCMmGomTWs, account 166686, made_for_kids true, public, category 1 Film & Animation). Playlist add and AI-disclosure toggle not done through the API (no playlist id on file): confirm in YouTube Studio"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
   "playlist": "Nubbin & Tock Cartoons for Kids"
