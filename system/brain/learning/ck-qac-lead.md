@@ -34,3 +34,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 - 2026-12-15 (improvement shift 03 ET): Dec 15 queue audited against D-092/D-093: duels 9 of 18 IG/FB/TT slots (60% of non-JL1 vs 80%), 0 TikTok 61+ s duels, 0 TikTok Instagram pointers; found qa_check D-077 blocks the D-093 pointer (tooling conflict, for the evening review). Queue: 22 PASS, only BLOCK = held CEC_F04 (pre-existing). Candidate lesson: run a rule-change audit on the queued day in the first run after any new decision, since the production run can be built minutes before it (evidence: D-092/D-093 approved 13-43 min after the Dec 15 production started).
 - 2026-12-15 (morning plan 07:44 ET): qa_check --queue Dec 15: 22 PASS, 1 BLOCK = CEC_F04 (already held, D-091, skipped by the runner). Result: 0 new blocks. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): qa_check 22/22 PASS; --queue from Dec 16 0 errors. Candidate lesson: none.

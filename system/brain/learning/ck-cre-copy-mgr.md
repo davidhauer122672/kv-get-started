@@ -36,3 +36,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-13 evening review): 'write follow lines from a per-page rotating bank' - a bank re-uses our own full sentences on the same page inside 7 days, which D-056 (sentence-repeat block), D-021 and Part 6.5 ('never reuse our own caption twice') forbid; vary the follow-line structure per item instead. Not a proposal: the rule is working as intended (it caught 15 repeats).
 - 2026-12-14 (Monday grading, morning plan): grade B. 0 reused captions shipped; first drafts had collisions (Dec 10, CEC_X06 Dec 12) fixed before queueing.
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): 22 captions, new wording each; follow reason in every top/middle caption; MSL FB middles carry the WINDDOWN Instagram pointer (MSL-FB-4). Candidate lesson: none.

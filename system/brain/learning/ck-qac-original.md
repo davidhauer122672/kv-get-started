@@ -30,3 +30,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): New wording on all 24; 15 near-repeat lines fixed; no competitor words. Candidate lesson: none (copy-mgr holds the follow-line lesson).
 - 2026-12-14 (Monday grading, morning plan): grade A. 0 IP claims, 0 copied words.
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): D-021 scan: 0 near-identical captions within 7 days; JL1 footage never repeats on the same channel. Candidate lesson: none.

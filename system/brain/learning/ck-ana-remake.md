@@ -28,3 +28,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-14 (evening review 21:13 ET): no new RISING post today, so no new G5 brief; the Dec 15 queue already carries GBL_R15 x3 and GBL_R26 x1 remakes, each ending on the GBL follow reason. Candidate lesson: none.
 - 2026-12-15 (improvement shift 03 ET): Dec 16 remake brief inside D-092/D-093: GBL_R15 next-day carousel turned into a duel reel (carousels paused), GBL_R26 G5 2/3 as the GBL TikTok 61+ s duel (A01 source runs 76 s, so 61-76 s meets D-051), MSL TikTok long duel from kitchen-raid/bedtime-brain rounds. Result: brief in daily_plan for the 19:41 run. Candidate lesson: none (no measured result yet).
+
+- 2026-12-15 (production 19:41, Dec 16 items): G5 briefs: GBL_R33 x3 (R49 tonight, FB Dec 17, TT Dec 18) + next-day duel; GBL_R15 next-day piece R50 (part 6); GBL_R26 2/3 R55 (68 s) and 3/3 R56. Candidate lesson: none.

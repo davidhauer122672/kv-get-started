@@ -44,3 +44,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): Dec 15 grid: 21 adult posts (7 channels x 3) + NT E02; CEC 0 (D-091 GTA 6 page, setup pending David); JL1 slot shifts: MSL FB middle 11:20->12:20 and MSL TT top 09:20->10:20 so each pair shares a slot hour (account spacing >= 2 h kept).
 - 2026-12-15 (improvement shift 03 ET): Dec 16 slot map: 18 IG/FB/TT slots, 4 D-092 exceptions (creatine MSL IG per creatine_pick, JL1 IG/FB/TT), 14 duels; bottoms MSL IG WINDDOWN + GBL IG BROWS checklist-only; CEC empty (D-091). Candidate lesson: none.
 - 2026-12-15 (morning plan 07:44 ET): Dec 15 grid confirmed: 21 adult (7 channels x 3) + NT_E02; CEC FB 0 of 3 (D-091); mix 12 top / 7 middle / 2 bottom; no grid change this run. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): Dec 16 grid: 21 adult + NT_E03, CEC empty (D-091); JL1 slot shifts kept; creatine on MSL IG 07:20 (tagged middle); Flow F07/F08 on MSL YT 21:20/18:20 moved MSL-YT-2 trio to Dec 17-19. Candidate lesson: none.

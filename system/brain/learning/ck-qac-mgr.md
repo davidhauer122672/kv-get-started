@@ -33,3 +33,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): Frame sheet of 22 videos at 0.1 s / mid / end: hook on frame 1 22/22, AI label 22/22, Read caption on 11/11 middle+bottom videos. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade C. QA miss Dec 11: passed 3 renders with no hook text (self-caught before posting).
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): 3 stills per video (6 for NT) on all 22; every flaw fixed before queueing. Candidate lesson: none.

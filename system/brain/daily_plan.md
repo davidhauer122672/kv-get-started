@@ -50,6 +50,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-15 (made Dec 14 19:41) | 22 of 25 queued + Brain-approved: 21 adult (7 channels x 3; incl. MSL_F06, GBL_F01 from this morning) + NT_E02; CEC FB 0 of 3 (D-091 GTA 6 page, setup pending David; CEC_F04 held); mix 12 top / 7 middle / 2 bottom | **Higgsfield 57** (2 gpt_image_2_6 stills = 1.5; grok_video_v15_lite 15 s NT + 8 x 5 s JL1 = 55; rounding 0.5). By tier: A (MSL IG, GBL IG) 20 (JL1 IG arm 10 + 0-credit re-cuts); B (MSL FB/TT/YT, GBL TT) 30 (JL1 FB/TT/YT arms); C (GBL FB) 0; **kids NT_E02 15.75** (own line) | Higgsfield balance 1,120.25 at run start -> **1,063.25**; **1,936.75 of 3,000** month to date. NOTE: ~804 credits left the balance on Dec 14 between 1,924.25 (D-078 run) and 1,120.25 (this run's start) outside the production ledger (long form GBL_LF04, Linda ref/seedance clips, NT E01): not itemised here | over pace: Dec 15-31 now leaves ~62/day (was ~115) | 15 lane E re-cuts at 0 credits from 41 raw Higgsfield clips; 4 JL1 arms; 1 kids episode |
 | 2026-12-15 (morning plan 07:44) | 22 of 25 queued and Brain-approved (21 adult on 7 channels x 3 + NT_E02 kids); CEC FB 0 of 3 (D-091, CEC_F04 held); mix 12 top / 7 middle / 2 bottom (+1 kids); 2 posted at 07:22 (MSL_F06 FB, MSL_R31 IG) | 0 since the Dec 14 close (Higgsfield balance **1,063.25** ultra, read this run = unchanged since 21:15 ET); Flow not readable from the cloud run (last 640) | Higgsfield **1,936.75 of 3,000** | month OVER pace (1,936.75 vs ~1,452 for Dec 1-15); Dec 15-31 leaves ~62/day (P-024 open) | tonight's 19:41 production makes Dec 16 per the 03 ET D-092/D-093 brief at <= ~62 credits (tier A + 0-credit duel re-cuts) |
 | 2026-12-15 (Flow morning videos, lane B) | 2 videos for Dec 16 made + hosted (not queued; manifest `flow_manifest_2026-12-16.json`): MSL_F07 (MSL YT 21:20 top, S3-DfxEL_, 8 s, seasonal tree carry) and MSL_F08 (MSL YT 18:20 middle, S3-DezQMY, 8 s, walk + wall knee lifts); YouTube slots chosen because D-092 makes the IG/FB/TT slots duels and MSL-YT-2 sends MSL YT to movement Shorts | **Flow 30** (3 Veo 3.1 Lite takes charged x 10; 2 'audio generation failed' outputs refunded); Nano Banana 3 images 0 (8 frames); Higgsfield 0 | Flow balance 610 at start -> **630** read after the last shot (30 spent, +50 daily unlock; cycle resets Jan 9) | under the 80/day lane B cap by 50; 330 above the 300 reserve | Higgsfield not read (no D-036 fallback requested by this run); lane F paused (P-022), none made |
+| 2026-12-16 (made Dec 15 19:41) | 22 of 22 possible queued + Brain-approved: 21 adult (7 channels x 3, incl. MSL_F07/F08 from this morning's Flow lane B) + NT_E03; CEC FB 0 of 3 (D-091); mix 11 top / 8 middle / 2 bottom (+1 kids); D-092 duels 14 of 14 rule-bound IG/FB/TT slots | **Higgsfield 40** (2 gpt_image_2_6 stills 1.5; grok_video_v15_lite NT 15 s + GBL_X16 8 s + 3 x 5 s Linda takes = 38; rounding 0.5). By tier: **A 23.75** (MSL_L01 creatine Linda 15.75 incl. 1 failed redo take; GBL_X16 8); **B 0** (JL1 pairs + duels re-cut at 0); **C 0** (GBL FB re-cuts); **kids NT_E03 15.75** (own line) | Higgsfield balance 1,063.25 at run start -> **1,023.25**; **1,976.75 of 3,000** month to date | under the 60/day split (40); month still over pace (1,976.75 vs ~1,548 for Dec 1-16); Dec 16-31 leaves ~64/day | 19 lane E re-cuts at 0 credits from 60 raw Higgsfield clips; 2 Flow items rendered; 4 JL1 arms at 0 credits |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -2058,3 +2059,69 @@ channel D-088, CEC items now GTA 6 D-091) the Compendium wins and the older line
 - **David FB (Story program):** Thu Dec 17 Build Smart frame 1 = contrast-credibility hook in own words + the one real tip; frames 2-4 unchanged
   (DAVID-FB-2). Nightly snapshot gains counts-only lead tally fields story_replies, lets_work_together_replies, friend_requests_accepted,
   comments (numbers only; never names, handles, messages or links) (DAVID-FB-3).
+
+## Production 2026-12-15 19:41 ET for Dec 16 (ck-ana-* -> ck-pro-asset-lib -> Brain)
+Run started 19:41 ET, unattended, cloud (no browser: Flow not reachable; MSL_F07/F08 were made this morning and rendered + queued tonight).
+**LEARN** (Windsor instagram 54 posts Dec 2-16, cache; Windsor tiktok_organic 50 videos Dec 7-16; Buffer includeMetrics sent posts Dec 13-16;
+YouTube 2-day lag). Interaction per 1k views (likes + 5 comments + 3 shares + 2 saves; our own first comments excluded):
+**RISING GBL_R33** (IG Dec 14, "Brows looking thinner in every photo?") 1,871 views, 5 likes, 2 organic comments, 1 save = 8.5/1k, 11.6 s avg;
+**GBL_R43** (G5 1/3 of R15, Dec 15) 1,480 views, 14 likes = 9.5/1k, 12.6 s avg (best G5 so far); GBL_R15 stays RISING (4,590, 17.9/1k). MSL IG weak:
+MSL_R31 423 views 2.4/1k, JL1 arm MSL_JA15I (Linda, #ad) 97 views. TikTok: best GBL 294 views (6 likes), MSL max 140; 0 comments, 0 new
+followers on either account since Dec 11. Facebook: 0 reactions on every Dec 15 post. Keyword comments (organic): 0. No WINNER.
+**MSL-IG-1 48 h gate (partial):** Dec 14 bottom 125 views / 2.1 s avg, Dec 15 bottom (MSL_X20) at 1 view < 1 h old: on track to < 300; verdict at the Dec 17 run.
+**G5 briefs:** GBL_R33 -> GBL_R49 (IG Dec 16, layer text) + 2 more within 72 h (Dec 17 GBL FB layer see, Dec 18 GBL TT layer text) + next-day piece as a
+duel reel (carousels paused D-092). GBL_R15 next-day piece -> GBL_R50 (Brow Habit Choices part 6). GBL_R26 G5 2/3 -> GBL_R55 (61+ s long cut); 3/3 -> GBL_R56
+(pulled forward to Dec 16 19:20 per GBL-TT-2).
+**Dec 16 grid** (even date: bottoms MSL IG WINDDOWN, GBL IG BROWS, both checklist-only; CEC FB empty, D-091). JL1 shared slot hours as Dec 15 (MSL FB middle
+12:20, MSL TT top 10:20); every account 3 posts >= 2 h apart, one channel per item.
+| slot | id | page | channel | funnel | format_id | lane | credits | note |
+|---|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_L01 | MSL | instagram | middle | S3-DezQMY | D | 15.75 | **D-085 creatine, Linda**, STRONG #ad, sit-to-stand routine first |
+| 07:20 | MSL_R37 | MSL | facebook | top | A01 | E | 0 | Bedtime Snack Duel #1 (FB-native) |
+| 08:20 | GBL_R49 | GBL | instagram | top | A01 | E | 0 | **G5 1/3 GBL_R33**, 20 s |
+| 08:20 | GBL_R51 | GBL | facebook | top | A01 | E | 0 | wash-day duel (GBL-FB-2) |
+| 10:20 | MSL_JB16T | MSL | tiktok | top | T17 | E | 0 | **JL1 pair B, Joan** |
+| 10:20 | MSL_JB16Y | MSL | youtube | top | T17 | E | 0 | **JL1 pair B, Linda** |
+| 10:20 | GBL_R54 | GBL | tiktok | top | A01 | E | 0 | labelled vote tweezers/spoolie (GBL-TT-1) |
+| 12:20 | MSL_JA16I | MSL | instagram | middle | S3-DfP0gH | E | 0 | **JL1 pair A, Joan, ENERGY #ad** |
+| 12:20 | MSL_JA16F | MSL | facebook | middle | S3-DfP0gH | E | 0 | **JL1 pair A, Linda, #ad caption link** |
+| 12:20 | GBL_R52 | GBL | facebook | top | A01 | E | 0 | sun / kit duel |
+| 13:20 | GBL_R50 | GBL | instagram | middle | A01 | E | 0 | GBL_R15 next-day piece, Brow Habit Choices part 6 |
+| 13:20 | MSL_R39 | MSL | tiktok | middle | A01 | E | 0 | Bedtime Snack Duel #2 (MSL-TT-1) |
+| 14:20 | GBL_R55 | GBL | tiktok | middle | A01 | E | 0 | **D-093 68 s duel** (G5 2/3 GBL_R26) |
+| 18:20 | MSL_R38 | MSL | facebook | top | A01 | E | 0 | seasonal holiday-snack duel |
+| 18:20 | MSL_F08 | MSL | youtube | middle | S3-DezQMY | B | (Flow 10) | knee lifts at a wall |
+| 18:20 | NT_E03 | NT | youtube | kids | NT-series | D | 15.75 | **Nubbin & Tock E03 The Wobbly Snowman** (Studio upload) |
+| 19:20 | MSL_X21 | MSL | instagram | bottom | A01 | E | 0 | WINDDOWN checklist, "Tired by 3 PM, wired at 10?" (MSL-IG-4) |
+| 19:20 | GBL_R56 | GBL | tiktok | top | A01 | E | 0 | pluck or grow (G5 3/3 GBL_R26, GBL-TT-2) |
+| 20:20 | GBL_X16 | GBL | instagram | bottom | A01 | D | 8 | BROWS checklist, time-stamp hook "7:02 AM" (GBL-IG-4), new render |
+| 20:20 | MSL_R40 | MSL | tiktok | top | A01 | E | 0 | **D-093 68 s duel**, Bedtime Snack Duel #3 |
+| 21:20 | GBL_R53 | GBL | facebook | middle | A01 | E | 0 | pencil / front-edge duel |
+| 21:20 | MSL_F07 | MSL | youtube | top | S3-DfxEL_ | B | (Flow 20) | seasonal tree carry |
+CEC Facebook 09:20/14:20/18:20: empty (D-091, setup waits on David). GBL YouTube = Nubbin & Tock (D-088). No D-090 changeover approved, so no NT re-cuts.
+**Creatine (D-085):** creatine_pick.py 2026-12-16 = MSL Instagram -> MSL_L01 replaces the 07:20 top slot (tagged middle: product as one habit in the
+caption, so mix is 11/8/2). Linda hosts only this one MSL IG post (her JL1 arms are on MSL FB and MSL YT). The wall push-up shot failed twice
+(74c009c6 lunges, 2f1d9409 wall lean): cut from the video, not shipped; the post shows only sit-to-stands (6.96 s, D-051 7-10 s target missed by 0.04 s).
+**JL1 (D-087):** pair 2026-12-16-A (IG Joan / FB Linda, middle, S3-DfP0gH, 9.0 s, hope, slot 12:20; IG keyword ENERGY, FB #ad link B0DM2N7RNF) and pair
+2026-12-16-B (TT Joan / YT Linda, top, T17, 9.0 s, relief, slot 10:20, no product). Both pairs re-cut at 0 credits from the Dec 14 JL1 host clips with
+new scripts and on-screen text; each channel gets the other host's footage from Dec 15, so no channel sees the same footage twice. Hook moved below
+the faces (hook_y 890) after the first still check showed the hook over both hosts' faces.
+**Kids:** E03 brief system/kids/episodes/E03_wobbly_snowman.md (E03 "Under-Bed Monster" skipped: title too close to "scary"); still 78f4f0be + grok 15 s
+8a5219b2; title card, AI-animated label, -14.5 LUFS / -1.2 dBTP; 6 stills on-model; NT_E03_up.mp4 3.39 MB. Not Sunday: no compilation.
+**Prompt gate (D-072):** 3 packets PASS (GBL_X16 first BLOCK: no solution clip -> split into pain/solution/CTA; MSL_L01 FIX over budget -> budget raised
+inside the day split); credit guard OK on 6 submits + 1 redo with a changed prompt naming the cause.
+**QA (D-086):** 3 stills per video (6 for NT). Flaws found and fixed before queueing: orphan-word hook wraps on 9 videos (rewritten shorter), hooks
+over faces on 4 JL1 arms + MSL_F07 and over brain tops (hook_y 330 on brain clips), missing follow reason on 5 TikTok end cards, GBL_R56 26 s -> 23 s
+(riser length). `qa_check` 22/22 PASS; `qa_check --queue --from 2026-12-16` 0 errors; MSL_R38 caption word "treats" blocked and changed to "sweets".
+money_path.csv has no failed rows, so both bottoms run.
+**Not done tonight:** tiktok_tracker.py (MSL-TT-4) not run: Windsor TikTok rows read in-session (0 new followers, 0 comments on both accounts) but no
+rows file written; MSL-YT-2 G5 trio of Q2Dao5nRj4Y moves to Dec 17-19 (Dec 16 18:20 holds Flow item MSL_F08); D-095 original-sound test not tagged
+(posting-route change for the posting runner).
+
+### Higgsfield generation log 2026-12-16 (production Dec 15 19:41; Brain-approved under D-034; every prompt PASS-stamped, D-072)
+| item | model | prompt (short) | outputs | credits |
+|---|---|---|---|---|
+| NT_E03 | gpt_image_2_6 x1 (ref 7a2b6e1a) + grok_video_v15_lite 15 s | snowy garden, wobbly no-nose snowman; Tock's wind-up wakes it, all dance | 1 + 1 (78f4f0be, 8a5219b2), used | 0.75 + 15 |
+| MSL_L01 | gpt_image_2_6 x1 (ref 9fb015bf) + grok 5 + 5 + 5 s | Linda garage gym, closed gummies jar on bench; sit-to-stands; wall push-ups (take 1 lunges, take 2 wall lean) | 1 + 3 (1131b12d; 6f2b9117 used, 74c009c6 1 s tail used, 2f1d9409 unused) | 0.75 + 15 |
+| GBL_X16 | grok_video_v15_lite 8 s from riser frame 60a3ae27 | rushed tweezers vs spoolie at the vanity, holly sprig, both wave | 1 (2d012f7d), used | 8 |
+First-try usable 4 of 6 generations. Total 40 (balance 1,063.25 -> 1,023.25). The 19 lane E re-cuts used 60 raw clips re-downloaded from Higgsfield history (0 credits).

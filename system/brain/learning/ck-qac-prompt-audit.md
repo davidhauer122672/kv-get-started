@@ -17,3 +17,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (Monday grading, morning plan): grade C. gate miss: 6 long-form packets PASSed with spoken personal ages (minor, nothing shipped from a PASS).
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 - 2026-12-14 (production 19:41, Dec 15 items): 5 packets (NT_E02, MSL_JL1A/B x Joan/Linda) audited: JL1A first BLOCK (NAD+ named in packet solution without doctor line; keyword CTA) -> fixed (product kept to caption only), all 5 PASS; credit guard OK on 9 submits.
+
+- 2026-12-15 (production 19:41, Dec 16 items): 3 packets PASS after 1 BLOCK (GBL_X16 had no solution clip) and 1 FIX (MSL_L01 budget); 7 submits verified. Candidate lesson: single-shot clips must be split into pain/solution/CTA rows in the packet or the gate blocks them (evidence: GBL_X16 tonight, NT packets pass with the split).

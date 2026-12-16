@@ -22,3 +22,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): Signed off 24 scripts/captions. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade C. avg watch >= 50% missed by more than 20%: best IG posts 44-46% (GBL_X10, MSL_R18), one-shot cast reels skip 50-60%, GBL_LF01 4%.
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): signed off 22 scripts and captions inside Part 4/6/9. Candidate lesson: none.

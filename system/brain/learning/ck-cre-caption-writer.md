@@ -46,3 +46,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (Monday grading, morning plan): grade C. 3 minor incidents (Dec 9 held clause, Dec 10 21 collisions, Dec 11 "treats" block).
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 - 2026-12-15 (improvement shift 03 ET): D-092 fix on MSL_X20 + GBL_X15 captions and first comments (checklist-only offer, #ad/NAD+/doctor lines moved to the DM side); asset prepackets/D092_caption_patterns.md. Result: 2 of 2 held bottoms qa_check PASS and released, 0 caption collisions. Candidate lesson: when a bottom caption is written after D-092, start from D092_caption_patterns.md so no #ad/product line reaches the grid (evidence: 2 items held by CEO T-07 on Dec 14 for exactly this).
+
+- 2026-12-15 (production 19:41, Dec 16 items): captions + first comments written; 'Holiday treats' tripped the banned-word gate (treat) and became 'Holiday sweets'. Candidate lesson: avoid 'treats' as a noun in health captions; qa_check reads it as a claim word (evidence: MSL_R38).

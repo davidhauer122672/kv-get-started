@@ -27,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-13 (production 19:41, Dec 14 items): Beat lists for 22 videos, team line on duels, Read caption on middle/bottom. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade C. spoken personal ages written into 6 long-form packets (Part 5.2/14); one such line shipped via GBL_LF01.
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): pain stated by 3 s and solved before the CTA on all 22; creatine post routine-first, product only in the caption. Candidate lesson: none.

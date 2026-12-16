@@ -34,3 +34,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - INCIDENT (2026-12-13 evening review, minor, data): system/metrics/2026-12-14.json labelled IG media 18122602100167084 (posted 22:26 UTC Dec 13) as GBL_LF01B; it is GBL_LF01 (GBL_LF01B is unposted, queued Dec 14 20:22). Corrected in the snapshot by the evening review. Check the IG media id against queue.json/posts_log before labelling.
 - 2026-12-14 (Monday grading, morning plan): grade C. snapshot daily met; 1 minor incident (Dec 13 LF01/LF01B mislabel).
 - 2026-12-14 (production 19:41, Dec 15 items): Windsor instagram 48 posts Dec 1-14 (cache fresh) + Buffer includeMetrics 60 sent posts Dec 11-15 (TT 13 / YT 14 / FB 19). Data gap: Windsor IG reports no reel follows; FB reels 0 reactions on most rows. Candidate lesson: none.
+
+- 2026-12-15 (production 19:41, Dec 16 items): Windsor instagram 54 posts Dec 2-16 (cache) + tiktok_organic 50 videos + Buffer includeMetrics Dec 13-16; FB 0 reactions on all Dec 15 rows; YT lag. Candidate lesson: none.
