@@ -57,8 +57,13 @@ campaign whose owner pays clippers and grants the footage:
 - Facebook Page GTA 6 Moments: same clips as Reels via Windsor facebook_organic_create_reel (account 1513627585163365),
   hosted at raw.githubusercontent.com/.../media/v/. Facebook is reach only (not a paid platform here); the Windsor route
   has no music, so FB reels are silent for now.
-- Instagram @gta_6_moments_ck: needs the in-app Tokyo Girl sound; Windsor can't add it. Held until a route with the IG
-  sound is proven (Meta Business Suite composer music check).
+- Instagram @gta_6_moments_ck: needs the in-app Tokyo Girl sound. Tested Dec 16: instagram.com Create has no music (only
+  cover, trim, sound on/off); Meta Business Suite reel composer HAS Tokyo Girl (Passive) in its library, but Meta says
+  "edits made to your reels will only be shown on Facebook; publishing edited reels on Instagram is not supported";
+  the Instagram API (Windsor) has no licensed-music field. Only the Instagram phone app adds the sound. Held until
+  David picks a phone route (he posts from the app, or Claude drives the app through iPhone Mirroring on his Mac).
+- Facebook bonus: the MBS reel composer (business.facebook.com/latest/reels_composer?asset_id=1513627585163365) can put
+  Tokyo Girl on the Facebook reels instead of silence (Facebook is reach only, not paid).
 - Log every post in system/clipping/clips.csv.
 
 ## Rules
