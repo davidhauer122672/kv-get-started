@@ -6,8 +6,8 @@ description: Coastalkey map of the whole Digital Creator "Faceless Digital Creat
 # Digital Creator course playbook, Coastalkey version
 Sources: SRC-014 (lesson pages, docs, the course's own Claude skill), SRC-015 (7 method videos), SRC-016 (all other
 videos). Transcripts are private to David and are not in this repo; everything below is in our own words.
-Status tags: **RUN** = approved and live · **HELD** = we already do it under another rule · **PROPOSED** = waiting on
-David (SRC-016 questions) · **AFTER-28** = approved, starts after the D-083 freeze ends Dec 28 · **NO** = rejected.
+Status tags: **RUN** = approved and live · **HELD** = we already do it under another rule · **PROPOSED** = was waiting on
+David; D-096 approved all SRC-016 items Dec 15 (now RUN unless marked AFTER-28) · **AFTER-28** = approved, starts after the D-083 freeze ends Dec 28 · **NO** = rejected.
 
 ## The course in one line
 Pick one niche and one buyer pain, copy proven viral formats with your own AI avatar, post every day, turn viewers
@@ -30,7 +30,7 @@ into DM conversations with a free resource, then sell one matching product, and 
 4. Pair the outlier format with a trending or the original sound (K07, L01). **RUN** as the 7-day IG original-sound
    test (D-095) and D-049.
 5. **First 3 videos of a new page or format = its 3 most viral competitor formats, rebuilt** (V05; SRC-016 N1).
-   **PROPOSED** as the start rule for new pages (Q7); already lane B practice.
+   **RUN** (D-096) as the start rule for new pages; already lane B practice.
 
 ## Step 2. Make the video (F03, V01, V02, L01, K03)
 - Our build: Claude drives Google Flow (lane B) or Higgsfield; storyboard and start frames are checked before any credit
@@ -44,14 +44,14 @@ into DM conversations with a free resource, then sell one matching product, and 
 - Hook -> problem -> solution in every body (C02). **HELD** (Part 3, `ck-dc-hooks-captions-aida`).
 - Gift hook ("my sister got me this so I never have to...") and a planned comment gap (made for one group so the
   other asks "what about me?") (C04). **HELD** (D-092 seasonal gift hooks to Jan 10, D-086 comment ask).
-- 3-second AI "reaction bridge" opener (C01). **PROPOSED** test (Q3), AI label unchanged.
+- 3-second AI "reaction bridge" opener (C01). **AFTER-28** 7-day test, 1 duel/day per IG page (D-096), AI label unchanged.
 
 ## Step 3. Post (L02, F05, F07, K04, H01)
 - Every channel posts every day; consistency beats bursts (H01, C03, S01). **HELD** (27-post grid).
 - TikTok for reach, Instagram as the sales page; reuse the same file across platforms (L06, C01). **HELD** (D-077, D-093).
 - Bio: copy the 3-line structure of winning competitor bios + one link (F07). **HELD** (`ck-dc-page-audit`).
 - Instagram Trial Reels for hook tests on non-followers, 3/day/page. **AFTER-28** (D-095).
-- Phone-readable posting schedule (K04). **PROPOSED** (Q2).
+- Phone-readable posting schedule (K04). **RUN** (D-096): private page of today's posts, refreshed each morning.
 
 ## Step 4. Views but no sales (K05, SRC-014 N4)
 1. Do not touch a video that already went viral; re-post a rebuild and change only the caption.
@@ -59,8 +59,8 @@ into DM conversations with a free resource, then sell one matching product, and 
    (energy pain for NAD+, skin pain for skin, never bloating on a dance video).
 3. Then the 9-line pain-led caption. Under D-092 that caption is used **inside DMs and checklists only**, never as a
    product reel on the grid. **RUN** (D-094).
-4. Pin a comment repeating line 1 + the keyword CTA (K05). **PROPOSED** (Q5), free checklist only.
-5. Facebook-only product link in the caption (K05). Conflicts with D-092. **PROPOSED** only after Dec 28 (Q4).
+4. Pin a comment repeating line 1 + the keyword CTA (K05). **RUN** (D-096) on every duel reel, free checklist only.
+5. Facebook-only product link in the caption (K05). Conflicts with D-092: **NO** until the Dec 28 review; then an optional 1 FB #ad-link post a day test (D-096).
 
 ## Step 5. DMs (L03, L06, L07)
 - Open with one qualifying question ("what are you struggling with right now?"), listen, then send the one matching free
@@ -73,8 +73,8 @@ into DM conversations with a free resource, then sell one matching product, and 
 ## Step 6. Offers (X02, X03, SRC-014 N6/N7, D-047)
 - Free resource first (checklist), then a low-ticket guide, then the affiliate product. **HELD** (D-047 ladder,
   `ck-dcb-product-ladder`).
-- One store page with the free checklists on top and the guides below, edited in mobile view (X03). **PROPOSED** (Q6),
-  only if no paid plan is needed.
+- One store page with the free checklists on top and the guides below, edited in mobile view (X03). **RUN** (D-096)
+  only if no paid plan is needed; never fake scarcity.
 - ViralHunter x Amazon links at 50%: payout method is ACH on file (D-094 Q5 done). **HELD**.
 - Brand sponsorships come once views come (C02, C03). **HELD** (Stage 2, `ck-rev-partnerships`).
 
@@ -92,6 +92,6 @@ into DM conversations with a free resource, then sell one matching product, and 
 - Selling the course's own AICA program, or running the course's own skill file unreviewed.
 
 ## Quick checks before a bot uses anything from the course
-1. Is it tagged RUN or HELD here? If PROPOSED or AFTER-28, do not run it yet.
+1. Is it tagged RUN or HELD here? If AFTER-28, do not run it before Dec 28.
 2. Does it pass the Compendium (originality, AI label, #ad + doctor line, no medical claims, D-092 grid rule)?
 3. Does it add a keyword, cast member, page, product or spend? Then it waits for David (D-083 freeze to Dec 28).
