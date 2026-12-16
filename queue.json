@@ -7264,7 +7264,8 @@
   "date": "2026-12-16",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122101467063583013",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "own riser GBL_R15 brow duel family (Team 1/Team 2 re-cut, GBL-FB-1)",
   "emotion": "humor",
@@ -7282,7 +7283,8 @@
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
    "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment_fb) = caption line 1 + 'Comment BROWS on our Instagram for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'The clean spoolie round is ours, every time \ud83e\udeae Which round did you lose?'. Pin by hand (evening review, Chrome/app)",
-   "2026-12-16 07:26 D-097 fb_links: stamp link added to caption"
+   "2026-12-16 07:26 D-097 fb_links: stamp link added to caption",
+   "2026-12-16 12:22 ET posting run: facebook ok (Windsor reel 1448097148395695_122101467063583013, caption with #ad stamp link); no FB first comment (D-099)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
   "fb_product": "stamp"
@@ -7635,7 +7637,8 @@
   "date": "2026-12-16",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1159306920347576",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -7651,7 +7654,8 @@
   "first_comment_fb": "Step 3 is our favourite: ten minutes of daylight does a lot for the evening too \ud83c\udf24\ufe0f Which one for you?",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): JL1 pair A (D-087, schedule Dec 16: IG Joan / FB Linda): 0-credit matched re-cut of the Dec 14 JL1 host clips (Linda ff8c6ca3 + da1febfc), same cut points, script, on-screen text, length and slot hour as MSL_JA16I; only the host differs; FB #ad link in caption (D-022)",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 12:22 ET posting run: facebook ok (Windsor reel 102648042679059_1159306920347576, caption with #ad NAD+ link, doctor + education lines); no FB first comment (D-099)"
   ],
   "ab_test": "JL1",
   "ab_pair": "2026-12-16-A",
@@ -7684,7 +7688,8 @@
   "date": "2026-12-16",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18158050939497173",
+   "first_comment": "ok:18479273791187709"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -7700,7 +7705,8 @@
   "first_comment": "#ad ENERGY below brings the daytime habit list to your DMs, NAD+ pick inside (affiliate link) \ud83c\udf24\ufe0f Step 1 starts with tomorrow's second coffee. Talk to your doctor before starting a supplement.",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): JL1 pair A (D-087, schedule Dec 16: IG Joan / FB Linda): 0-credit matched re-cut of the Dec 14 JL1 host clips (Joan 1918a13f + 6c023c51), same cut points, script, on-screen text, length and slot hour as MSL_JA16F; only the host differs",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 12:22 ET posting run: instagram ok (Windsor reel 18158050939497173, AI label, share_to_feed, thumb 1000 ms); first comment ok 18479273791187709"
   ],
   "ab_test": "JL1",
   "ab_pair": "2026-12-16-A",
