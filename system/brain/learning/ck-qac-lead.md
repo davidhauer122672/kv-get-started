@@ -40,3 +40,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (evening review 21:13 ET, Brain): rule-change audit lesson NOT PROMOTED (1 event); keep doing it in the morning plan, it is already the morning plan's job.
 
 - 2026-12-16 (improvement shift 03 ET): QA audit of the 22 Dec 16 items vs D-092/D-093/D-096 and the Dec 15 Growth directives. Result: 0 new BLOCKs, 1 gap (D-096-PIN-1 missing on 9 duels, fixed by ck-cre-caption-writer); qa_check --queue 22/22 PASS after the fix. Candidate lesson: none.
+- 2026-12-16 (morning plan 07:44 ET): qa_check --queue Dec 16: 22/22 PASS, 0 BLOCK. Result: 0 blocks. Candidate lesson: none.
