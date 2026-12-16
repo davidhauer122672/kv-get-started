@@ -7359,7 +7359,7 @@
   "date": "2026-12-16",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b22acf381c285a9a1b282cd"
   },
   "hook_id": "own riser d22ad551 tweezers-vs-spoolie (199,841 views) + GBL-TT-1 labelled vote",
   "emotion": "humor",
@@ -7375,7 +7375,8 @@
   "caption_tiktok": "tweezers vs spoolie for thin brows after 50 \ud83e\udeae\n1 = tweezers, 2 = spoolie. Brushing up first shows which hairs really need to go.\nComment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day, part 2 tomorrow\nAI-generated video.\n#browtips #over50beauty #thinbrows #browtok",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 15:23 UTC posting run 10:22 ET: tiktok posted via Buffer (6b22acf381c285a9a1b282cd, AI label on, caption_tiktok, not branded)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
@@ -7731,7 +7732,7 @@
   "date": "2026-12-16",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b22acfdc0caded622e23b21"
   },
   "hook_id": "T17 (transplant top format) + JL1 pair B script",
   "emotion": "relief",
@@ -7747,7 +7748,8 @@
   "caption_tiktok": "scrolling till midnight after 50? two bedtime swaps \ud83d\udcf1\nThe phone sleeps in a basket in the kitchen, and a warm caffeine-free mug takes its place in your hands.\nWhich swap first? Comment 1 or 2 \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Joan is an AI character.\n#sleeptips #over50 #bedtimeroutine #phonefree\nGeneral education, not medical advice.",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): JL1 pair B (D-087, schedule Dec 16: TT Joan / YT Linda): 0-credit matched re-cut of the Dec 14 JL1 night clips (Joan 24171d5c + 3b808fb4), same cut points, script, on-screen text, length and slot hour as MSL_JB16Y; only the host differs; no product",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 15:23 UTC posting run 10:22 ET: tiktok posted via Buffer (6b22acfdc0caded622e23b21, AI label on, caption_tiktok, not branded)"
   ],
   "ab_test": "JL1",
   "ab_pair": "2026-12-16-B",
@@ -7780,7 +7782,7 @@
   "date": "2026-12-16",
   "slot": "10:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b22ad0880b9cf0bac0e04a4"
   },
   "hook_id": "T17 (transplant top format) + JL1 pair B script",
   "emotion": "relief",
@@ -7795,7 +7797,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JB16Y_d16_up.mp4",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): JL1 pair B (D-087, schedule Dec 16: TT Joan / YT Linda): 0-credit matched re-cut of the Dec 14 JL1 night clips (Linda 89362d13 + 6379f5c9), same cut points, script, on-screen text, length and slot hour as MSL_JB16T; only the host differs; no product; no speech",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 15:23 UTC posting run 10:22 ET: youtube posted via Buffer (6b22ad0880b9cf0bac0e04a4, AI label on, Short, Howto & Style, public, not made for kids)"
   ],
   "ab_test": "JL1",
   "ab_pair": "2026-12-16-B",
