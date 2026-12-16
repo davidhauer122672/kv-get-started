@@ -7819,7 +7819,8 @@
   "date": "2026-12-16",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18157785556527021",
+   "first_comment": "ok:18119138975136543"
   },
   "hook_id": "S3-DezQMY (walk + wall knee-lift movement format, health_msl TOP)",
   "emotion": "pride",
@@ -7835,7 +7836,8 @@
   "first_comment": "#ad STRONG below sends Linda's free 5-minute routine to your DMs first; the creatine gummies pick (affiliate link) only comes if you ask for it \ud83d\udcaa Talk to your doctor before starting a supplement.",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): D-085 creatine post (creatine_pick.py 2026-12-16 = MSL Instagram): Linda (cast.md, ref 9fb015bf) gpt_image_2_6 still 1131b12d + grok_video_v15_lite 5 s sit-to-stand clip 6f2b9117 (x1.1 speed) + 1 s thumbs-up tail of 74c009c6; wall push-up shot failed twice (74c009c6 lunges, 2f1d9409 wall lean) and was cut, not shipped; packet MSL_L01 PASS; gummies jar shown closed and untouched; no creatine on screen; approved D-085 wording only, no dose/price/result",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 07:22 ET posting run: instagram ok (Windsor reel 18157785556527021, AI label, share_to_feed, thumb 1000 ms); first comment ok 18119138975136543"
   ],
   "cast": "linda",
   "product": "creatine",
@@ -7867,7 +7869,8 @@
   "date": "2026-12-16",
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1159045817040353",
+   "first_comment": "err:no Facebook comment route (Windsor has no FB comment action)"
   },
   "hook_id": "own riser MSL_RM_A02c \"Kitchen raid\" brain duel (10.2 interactions/1k)",
   "emotion": "humor",
@@ -7884,7 +7887,8 @@
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment_fb) = caption line 1 + 'Comment WINDDOWN on our Instagram for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'Team 2 in our house, every round except the popcorn \ud83c\udf7f Which round was hardest?'. Pin by hand (evening review, Chrome/app)"
+   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment_fb) = caption line 1 + 'Comment WINDDOWN on our Instagram for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'Team 2 in our house, every round except the popcorn \ud83c\udf7f Which round was hardest?'. Pin by hand (evening review, Chrome/app)",
+   "2026-12-16 07:22 ET posting run: facebook ok (Windsor reel 102648042679059_1159045817040353); first_comment_fb not posted (no FB comment route), pin by hand in evening review"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
