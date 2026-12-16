@@ -2209,3 +2209,49 @@ has 1 post each on MSL IG, FB and TT (D-084 cap OK).
 ### Carried for the evening review
 Pin the 9 Dec 16 duel comments; P-025 (TikTok pointer) and P-026 (creatine_pick CEC branch) still with David; A01/A02 "unverified" status
 while D-092 puts ~80% of slots on A01 (worth a Sunday-refresh recheck of A01's source numbers).
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-16 16:17 ET)
+Approved 2026-12-15 21:37 by the CEO (T-03), after the Dec 16 grid was built, so they start with the **Dec 17 build**; Dec 16 slots stay as queued.
+Inside D-092/D-093/D-097/D-098/D-099 and every Part 3/6/11 gate; where a Dec 15 line conflicts with a later decision the Compendium wins (noted per item).
+Source: system/growth/approved.md. Every brief still needs a usable format_id or own riser (Part 3.1), hook_id/emotion/interaction_ask/perfection_check (D-086).
+- **GBL IG:** third slot Dec 17-19 = G5 trio of own winner DgtSQqVh3VW "wax strip vs brow gel" (38,562 views), one layer per remake (GBL-IG-1).
+  Every duel: labelled, centered frame-1 vote "1 = <item> · 2 = <item>" with the pair's real names, seeded own first comment + replies inside
+  Part 9 (GBL-IG-2). Series cover on every duel from Dec 17: cartoon pair still + brand v2 Luxe title band "Brow Habit Choices · Part N", no emoji
+  (GBL-IG-3). One A01-look duel Dec 17 or 18 with frame-1 hook "3 brow habits we'd swap after 50" (SPY-20261215-8 structure only, no shaming) (GBL-IG-4).
+- **GBL TikTok:** own riser = **GBL_R47** (7719613330150804750, "how to stop over plucking eyebrows after 50", marked RISING in posts_log;
+  the proposal's "GBL_R31" was a label error): G5 trio Dec 17-19 at 8-10 s, same search-phrase first line, one layer each (GBL-TT-1). Every caption
+  opens with the literal search phrase and the same phrase sits as on-screen text under the hook in frame 1 (GBL-TT-2). Brand v2 cover frame
+  "Brow Duel #N" on every video (GBL-TT-3). One slot, one day: B29 list test at B29's measured length_s (+/- 1 s), not 20-25 s (GBL-TT-5).
+- **GBL Facebook:** Dec 17-19: 3 completely different 0-credit re-cuts each of "Brows looking drawn-on lately?" (568 impr) and "wax strip vs brow gel"
+  (406) (GBL-FB-1); Dec 17 one FB-native re-cut of the 62 s list duel, age only as an on-screen label (GBL-FB-2). Captions add "Free 7-Day Soft-Brow
+  Checklist: comment BROWS on our Instagram @glowandbrowlab" + follow line (GBL-FB-3); **D-097 (Dec 16) overrides the "no link/#ad" part: the
+  fb_links.py product link with #ad and the required lines stays in every GBL FB caption.** One "Brow Habit Choices · Part N" cover on every duel in
+  the brand v2 Luxe palette (noir, rose gold #D8A48F, blush ivory) (GBL-FB-4). The ~20% non-duel slot: brow object-swap list, no host/people clips (GBL-FB-5).
+- **MSL Instagram:** IG-1 "Evening non-negotiables" open-loop bottom runs Dec 17-19 ONLY if tonight's MSL-IG-1 gate keeps the duel chassis
+  (else kitchen-list chassis), checklist-only caption, no #ad, the "other 3" are real list items (G-20261215-MSL-IG-1). Joan & Ray "4 evening rules we
+  never break" duel with SAVE + send-to-your-partner ask, cast ages as on-screen labels only (MSL-IG-2). D-092 sweep: the Brain checked the queue at
+  16:3x (no Dec 17-18 MSL IG items yet; Dec 16 #ad items are only the JL1 pair A and creatine exceptions, kept); tonight's build holds any MSL IG #ad
+  reel that is not a JL1/creatine exception; WINDDOWN is the only keyword asked on MSL IG duels, ENERGY stays live in EverSell (MSL-IG-3). G5 trio of
+  bottom Dg8u9hZhvKR (279 views, 37% skip), one layer each (MSL-IG-4).
+- **MSL TikTok:** today's D-093 61+ s duel = "Bedtime Snack Duel: 6 rounds" (6 pairs x ~10 s, 61-62 s), Joan's age label only (MSL-TT-1). Strongest food
+  duel in the grid's morning MSL TT slot, the 61+ s duel in the midday slot, third duel in the evening slot; existing hours only (MSL-TT-2). Follow end
+  card "Snack Duel #N+1 tomorrow · Follow" in the last 1.5 s inside the winner length (MSL-TT-3). Retention: no host intro or text-only open; frame 1 =
+  split screen with both items and 1/2 labels, payoff by second 4 (MSL-TT-4).
+- **MSL Facebook:** non-duel slot Dec 17-19 = Joan & Ray "4 evening rules we never break", 18:20 ET, each completely different (MSL-FB-1). Calm-evening
+  mug post on SPY-20261215-6, pain-first, 3 kitchen ingredients, hedged facts (D-055) (MSL-FB-4); under D-097 its caption carries the fb_links.py product
+  link. **MSL-FB-2 (vote-seed first comment on FB) does NOT run: D-099 (Dec 16) stopped Facebook first comments.**
+- **MSL YouTube:** G5 trio of riser PimO-p0dHG8 "Floor feels further away every year?" Dec 17-19, one per day in a 10:20/21:20 top slot not held by the
+  JL1 pair B, no host to camera (Part 6.4), riser length (MSL-YT-1). Slot clash (MSL-YT-3): resolved by the Dec 15 build (MSL_F08 ran Dec 16 18:20;
+  the "5 Bedtime Swaps" trio runs 18:20 Dec 17-19). Every new MSL YT Short: set Studio "Related video" to the series top Short (movement ->
+  y8o6aGoxwLs, swaps -> Q2Dao5nRj4Y) at upload or in the 21:13 review (Studio, David's Chrome); no product, no affiliate (MSL-YT-5).
+- **Nubbin & Tock YouTube:** first long-form compilation Sun Dec 20 18:20, 16:9, E01-E06 back to back with title cards and the subscribe end card
+  (GBL-YT-1). Every upload goes into the playlist "Nubbin & Tock Cartoons for Kids" (made Dec 16; it is now the first visible Home-tab section)
+  (GBL-YT-2). Title test on alternate days: days A = the Dec 16 skill title, days B = the search-first variant from the proposal (GBL-YT-3). 48 h riser
+  rule: >= 2x median views AND >= 70% avg viewed = RISING, next episode is its sequel (GBL-YT-4). Monday line in system/kids/scoreboard.csv: subs vs
+  1,000, best weekly views vs 250,000, 365-day watch hours, 90-day Shorts views vs YPP, from Dec 21 (GBL-YT-5).
+- **David FB (Story program):** every Property Playbook day (Fri Dec 18 next) frame 1 = audience call-out + "this is the first thing I check", new
+  group and wording each day (DAVID-FB-1). Fri Dec 18: 3-frame Story test (F1 call-out + tip, F2 why + one credential line, F3 soft CTA; the 15 s
+  credentials card is dropped that day only) (DAVID-FB-2). Nightly snapshot adds kit_checklist_signups (number only) only if Kit opens without a
+  password; never names or emails (DAVID-FB-3).
+- **Start tonight (David, D-098):** IG Trial Reels 3 a day per IG page (D-098-TRIAL-1) and the 3-second AI reaction-bridge duel, 1 a day per IG page,
+  7-day test (D-096-BRIDGE-1), as already set in the 03 ET brief and the morning plan.

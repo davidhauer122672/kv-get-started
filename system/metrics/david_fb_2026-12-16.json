@@ -1,0 +1,44 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "Facebook Professional (Creator) dashboard, read-only, Chrome; Kit subscribers page, read-only, no password entered",
+  "read_at": "2026-12-16 ~16:30 ET",
+  "item": "G-20261213-DAVID-FB-5 + G-20261214-DAVID-FB-3 + G-20261215-DAVID-FB-3",
+  "note": "Counts only; no names, handles, message text, emails or links. Insights window lags: 28-day figures cover Nov 18 - Dec 15. story_replies and lets_work_together_replies stay null (Messenger behind the chat-restore PIN, never entered). friend_requests_accepted not re-read this run (null). kit_checklist_signups = 0: Kit opened without a password and the Subscribers page shows the empty state (no subscribers in the account).",
+  "followers_total": 779,
+  "window_28d": {
+    "range": "2026-11-18..2026-12-15",
+    "views": 413,
+    "views_change_pct_reported": 28,
+    "interactions": 1,
+    "reactions": 1,
+    "comments": 0,
+    "shares": 0,
+    "follows": 10,
+    "unfollows": 5,
+    "net_follows": 5,
+    "profile_visits": 109,
+    "three_second_views": 1,
+    "one_minute_views": 0,
+    "views_from_followers_pct": 20.6,
+    "views_from_non_followers_pct": 79.4,
+    "views_by_content_type_pct": {"link": 33.1, "text": 22.5, "photo": 22.3, "other": 16.9, "reel": 4.2, "multi_media": 1.0}
+  },
+  "story_day4_2026-12-16": {
+    "posted_et": "11:51-11:52",
+    "frame_views": [11, 7, 7, 6],
+    "frame_views_total": 31,
+    "read_age_h": 4.6,
+    "interactions": 0
+  },
+  "story_day3_2026-12-15_at_28h": {
+    "frame_views": [48, 38, 29, 27],
+    "frame_views_total": 142,
+    "interactions": [0, 1, 0, 0]
+  },
+  "story_replies": null,
+  "lets_work_together_replies": null,
+  "friend_requests_accepted": null,
+  "comments": 0,
+  "kit_checklist_signups": 0,
+  "daily_followers_delta_vs_2026-12-15": 1
+}
