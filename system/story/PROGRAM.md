@@ -93,6 +93,23 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   own post only). Messenger still behind the chat-restore PIN (not entered) -> Story replies unread. Followers 778.
   Pipeline note: Downloads folder must be re-granted per run (device_request_folder_access); Flow grid download buttons
   stop after 2 downloads in one tab -> open the clip's edit page in a fresh tab and use Download > 720p.
+- Dec 16 11:58 ET: Day 4 posted (Wed, Building Coastalkey, arc "introduce"; spy brief Dec 16 plan; 4 frames, Public,
+  AI label on, every line in David's ElevenLabs voice): F1 11 s home-office avatar "Building a business page with AI?
+  Here are three things I'd tell myself on day one." + banner "One of my reels: 199,905 views (Instagram count, Dec 16)"
+  · F2 12 s home-office avatar "One: every post starts from a proven hook. Two: every video asks for just one comment."
+  · F3 15 s card, TTS Eleven v4: "Three: save-worthy lists beat pretty videos" + GBL top reel 199,905 views / 597 likes /
+  55 saves / 16 shares (Windsor read Dec 16 11:43 ET) + opportunity line "Business owners: want a page like this built?
+  Always happy to talk about working together." · F4 11 s home-office avatar, the one soft CTA: "Want to see how the
+  studio actually runs? Reply AI, and I'll walk you through it."
+  Flow: 3 Veo 3.1 Lite clips x1 = 30 credits (home-office still "Editing man haircut"); Voice Changer v2 on F1/F2/F4
+  audio (3 files in one batch); trims 7.15/7.6/7.4 s + clean-frame hold (home-office clip 1 ghosted from ~7.3 s).
+  STT word check skipped this run. Friend requests: Kevin Williamson (45 mutual) and Georgia Helman (0 mutual) confirmed.
+  Comments on David's posts/Stories: none new (Patricia Marie Brown loved a story). Messenger still behind the chat-restore
+  PIN -> Story replies unread. Security notice in notifications: "An unrecognized device recently attempted to access
+  your account" (1h) + "You approved a login" (1h). Followers 779.
+  Pipeline notes: ElevenLabs Voice Changer URL is /app/speech-synthesis/speech-to-speech (/app/voice-changer 404s);
+  per-row download icon = "Download options" menu -> "Download with original name" (gives c1_audio.mp3 etc.).
+  No device shell this run: ffmpeg/PIL ran in the cloud workspace; Chrome uploads from /mnt/user-data/outputs work.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
