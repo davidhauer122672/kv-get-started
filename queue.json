@@ -7167,7 +7167,8 @@
   "date": "2026-12-16",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18046550249656290",
+   "first_comment": "ok:17916130842569011"
   },
   "hook_id": "own riser GBL_R15 \"Over-plucked one brow again?\" (17.9 interactions/1k, 8 shares)",
   "emotion": "satisfaction",
@@ -7185,7 +7186,8 @@
    "2026-12-15 production 19:41 (Dec 16 grid): GBL_R15 next-day piece (G5) built as a duel reel because carousels are paused (D-092 3); Brow Habit Choices part 6 with \"Part 7 tomorrow\" end card; 23 s = riser length; 0-credit lane E re-cut",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
    "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: \"Part 6's quiet winner: the sharpened pencil. Light strokes need a fine tip \u270f\ufe0f Which swap is on your list?\". Pin by hand (evening review, Chrome/app)",
-   "2026-12-16 12:30 ET D-095 sound test: held 12:15, then back to pending (web_no_audio: instagram.com Create editor has only cover, trim, sound on/off; Buffer/Windsor posts it at 13:20 as normal)"
+   "2026-12-16 12:30 ET D-095 sound test: held 12:15, then back to pending (web_no_audio: instagram.com Create editor has only cover, trim, sound on/off; Buffer/Windsor posts it at 13:20 as normal)",
+   "2026-12-16 13:22 ET posting run: instagram ok (Windsor reel 18046550249656290, AI label, share_to_feed, thumb 1000 ms); first comment ok 17916130842569011 (pin by hand, evening review)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
@@ -7987,7 +7989,7 @@
   "date": "2026-12-16",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b22d748c10ee80c22dcc0e7"
   },
   "hook_id": "own riser MSL_RM_A02c brain duel (MSL-TT-1 numbered Bedtime Snack Duel)",
   "emotion": "humor",
@@ -8003,7 +8005,8 @@
   "caption_tiktok": "late night snack before bed: Bedtime Snack Duel #2 \ud83c\udf72\nSpicy wings or a warm bowl of oatmeal, and cold pizza or a slice of toast, when you're hungry again at 10 PM.\nTeam 1 or Team 2? Comment 1 or 2 \ud83d\udc47\nFollow for a new bedtime swap every night, duel #3 tomorrow\nAI-generated video.\n#latenightsnack #sleeptips #over50 #snackduel\nGeneral education, not medical advice.",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 13:22 ET posting run: tiktok ok (Buffer 6b22d748c10ee80c22dcc0e7, AI label on, caption_tiktok, not branded content)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
