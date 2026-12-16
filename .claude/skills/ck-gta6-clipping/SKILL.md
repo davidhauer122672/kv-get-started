@@ -29,7 +29,7 @@ campaign whose owner pays clippers and grants the footage:
   Rewards (account davidhauer122672@gmail.com, username davidh-ujgj). Payout (Whop) not connected yet: David's step.
 - Joined: GTA 6 Music Clipping Campaign (Placements, song Tokyo Girl by Passive; $0.50/1k, $2 min, $36 max per clip;
   TikTok + IG Reels). Brief: official in-app Tokyo Girl sound as main audio, trailer music muted, no voice/dialogue, no AI
-  Profile label, no reused thumbnails, 60% Tier 1 views, >= 1% engagement. In-app sound means posting from the phone apps.
+  Profile label, no reused thumbnails, 60% Tier 1 views, >= 1% engagement. In-app sound: TikTok Studio web (Sounds editor, search 'Tokyo Girl Passive', the 01:00 Passive track) has it, so Claude posts from Chrome.
 
 ## Daily loop
 1. Find: list open GTA 6 campaigns (rate, cap, budget left, platforms, rules). Pick the 2-3 best by rate x budget left.
@@ -43,6 +43,23 @@ campaign whose owner pays clippers and grants the footage:
 5. Submit each posted link to its campaign the same day; log it in system/clipping/clips.csv
    (date, campaign, platform, url, views, earned).
 6. Report nightly in the evening review: clips posted, views, money earned, budget left per campaign.
+
+## Daily GTA 6 clip run (started Dec 16; David: "Start the daily GTA 6 clips")
+- Footage: Rockstar's official GTA VI media packs (screenshots zip, 138 shots; video zip) - existing official footage is
+  allowed by the campaign brief. Never reuse a shot sequence: each clip gets a new spec in system/clipping/specs/.
+- Build: python3 system/clipping/render_gta.py spec.json out.mp4 (1080x1920, 6 shots x 2-2.2 s, slow pan, hook text top,
+  label bottom, silent track). No emoji in on-screen text (font shows boxes). Themes rotate: places, Jason & Lucia,
+  characters, Vice City nightlife, vehicles/beach, "what we know" facts from the official site.
+- TikTok @gta6moments_ck: TikTok Studio upload -> Sounds -> add Tokyo Girl (Passive) -> Save -> caption (question hook,
+  no song or band name, 5 hashtags; clear the file-name text TikTok pre-fills) -> Post. 3 clips a day.
+- SUBMIT WITHIN 30 MINUTES OF POSTING: Content Rewards only accepts clips posted in the last 30 min (campaign page ->
+  Submit clip -> pick the new clips -> tick requirements -> Submit).
+- Facebook Page GTA 6 Moments: same clips as Reels via Windsor facebook_organic_create_reel (account 1513627585163365),
+  hosted at raw.githubusercontent.com/.../media/v/. Facebook is reach only (not a paid platform here); the Windsor route
+  has no music, so FB reels are silent for now.
+- Instagram @gta_6_moments_ck: needs the in-app Tokyo Girl sound; Windsor can't add it. Held until a route with the IG
+  sound is proven (Meta Business Suite composer music check).
+- Log every post in system/clipping/clips.csv.
 
 ## Rules
 - No buying views, no bots, no engagement pods (campaigns reject them and stop payouts).
