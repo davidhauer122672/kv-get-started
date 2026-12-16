@@ -46,3 +46,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (morning plan 07:44 ET): Dec 15 grid confirmed: 21 adult (7 channels x 3) + NT_E02; CEC FB 0 of 3 (D-091); mix 12 top / 7 middle / 2 bottom; no grid change this run. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): Dec 16 grid: 21 adult + NT_E03, CEC empty (D-091); JL1 slot shifts kept; creatine on MSL IG 07:20 (tagged middle); Flow F07/F08 on MSL YT 21:20/18:20 moved MSL-YT-2 trio to Dec 17-19. Candidate lesson: none.
+
+- 2026-12-16 (improvement shift 03 ET): Dec 17 brief in daily_plan.md (odd date bottoms MSL IG WINDDOWN + GBL IG RADIANT; creatine MSL IG; JL1 A IG Joan/FB Linda, B TT Linda/YT Joan; Linda 1 per channel; D-096 pins from the start; MSL-IG-1 gate on track to fail). Result: creatine_pick and JL1_schedule agree for Dec 17-21. Candidate lesson: none.

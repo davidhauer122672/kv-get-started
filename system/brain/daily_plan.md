@@ -2155,3 +2155,38 @@ IG account-status check need a browser: not read from the cloud. **JL1:** ab_sco
 **Credit ledger:** Higgsfield 1,023.25 (read 21:2x ET) = 40 used Dec 15 (production 19:41: tier A 23.75 [MSL_L01 15.75, GBL_X16 8], B 0, C 0,
 kids 15.75) vs ~100/day pace: under pace; room Dec 16-31 ~64/day. Flow lane B 30 (MSL_F07 20, MSL_F08 10) per the production note; Flow balance
 not readable from the cloud. P-024 stays open. **Compendium:** v1.45, compendium_check in sync; nothing recorded tonight.
+
+## Improvement shift 2026-12-16 03 ET (Brain; 0 credits)
+Last commit 02:23 ET (posting runner, 51 min earlier), no collision. Queue: 22 Dec 16 items, all PASS before and after; no Dec 17 items yet.
+### 1. QA audit: Dec 16 queue vs D-092/D-093/D-096 and the Dec 15 Growth directives (ck-qac-lead)
+No fix needed beyond item 2: GBL TT labelled votes on R54/R56 (GBL-TT-1), MSL FB WINDDOWN-on-Instagram line on R37/R38 (MSL-FB-4), 2 TikTok
+68 s duels (D-093), bottoms checklist-only (D-092); the 3 #ad reels are the JL1 pair A (MSL_JA16I/F) and creatine (MSL_L01) exceptions. The
+3 TikTok captions without the D-093 Instagram pointer stay that way until P-025.
+### 2. Polish: D-096-PIN-1 duel pinned comments on the Dec 16 queue (ck-cre-caption-writer; D-096 was approved 23:04, after the 19:41 build)
+9 duel reels rewritten to "caption line 1 (same words) + Comment <WORD> for the free list + fresh follow reason", free checklist only, no
+product/#ad/link: IG `first_comment` GBL_R49, GBL_R50, GBL_X16 (BROWS), MSL_X21 (WINDDOWN, + vote seed MSL-IG-2); FB `first_comment_fb`
+GBL_R51/R52/R53 ("Comment BROWS on our Instagram @glowandbrowlab for the free list") and MSL_R37/R38 (WINDDOWN on @mindandsleep.lab): the
+keywords are EverSell on Instagram only, so a keyword typed on Facebook would get no DM. Old text kept in each item's history. Not touched: TT/YT
+(no comment route), JL1 and creatine items (not duels). **For the evening review:** pin the 4 IG + 5 FB comments by hand (no pin action in
+Windsor/Buffer) and log "pinned"; confirm the FB "on our Instagram" reading of D-096-PIN-1 is the one David meant. qa_check --queue 22/22 PASS.
+### 3. Research: formats_check --write (ck-int-comp-mgr)
+5 status flips (4 fresh -> expiring, 1 expiring -> expired), none on a usable entry and none used on Dec 16. Usable pool for Dec 17: beauty 10 (B30 to
+Dec 20, B12 bottom-only to Dec 24), health_msl 12 (S3-DezQMY to Dec 21; 6 SPY-20261215 entries, 3 of them bottom-only), health_cec 2,
+animated_comparison 2 (A01/A02 still "unverified", carried by own-riser remakes), transplant 7, nad_dfy 6 (N507 bottom-only to Dec 18), longform 3.
+adopt_next.md (D-093) checked: items 1-2 hooks ("Your birthday sets your age...") are not proven (reference has no likes/comments, D-076),
+not pain-first (D-072) and too long for line 1; both captions name Instagram on TikTok (qa_check D-077 BLOCK). QA note added on top of the
+list with own-riser pain hooks (GBL_R15 "Over-plucked one brow again?", MSL_RM_A02c "Kitchen raid every night?"); briefs left as written.
+### 4. Brief: Dec 17 grid inside the rules (ck-str-plan-mgr + ck-ana-remake, for the 19:41 production)
+Odd date: bottoms MSL IG (WINDDOWN) + GBL IG (rotation -> **RADIANT**, checklist only, D-092); CEC FB empty (D-091). Creatine
+(`creatine_pick.py 2026-12-17`) = **MSL Instagram** (Linda). JL1 Dec 17: pair A IG Joan / FB Linda, pair B TT Linda / YT Joan. Linda then
+has 1 post each on MSL IG, FB and TT (D-084 cap OK).
+- Duels on every IG/FB/TT slot except creatine + 3 JL1 arms (D-092); every IG/FB duel gets the D-096 pinned comment from the start
+  (pattern: `prepackets/D092_caption_patterns.md` "Duel pinned comment").
+- D-093: one 61+ s TikTok duel per page from adopt_next items 1-2 with the QA-note hooks; TikTok captions end "Comment 1 or 2" + follow line.
+- G5: GBL_R33 2/3 on GBL FB (layer see), 3/3 Dec 18 GBL TT; MSL-YT-2 trio of Q2Dao5nRj4Y in MSL YT 18:20 Dec 17-19 (riser length, hedged facts).
+- MSL-IG-1 gate: Dec 14 bottom 125 views, Dec 15 MSL_X20 107 at the evening review, so the Dec 14-16 average is on track to stay < 300: if the
+  19:41 read confirms it, the Dec 17 MSL IG bottom moves to the "kitchen list" chassis (own risers) and G-20261215-MSL-IG-1 does not run.
+- Seasonal hook >= 1 per page (to Jan 10); hook lines <= 24 / <= 30 chars (promoted lesson); hook_y below faces on host clips (promoted lesson).
+### Carried for the evening review
+Pin the 9 Dec 16 duel comments; P-025 (TikTok pointer) and P-026 (creatine_pick CEC branch) still with David; A01/A02 "unverified" status
+while D-092 puts ~80% of slots on A01 (worth a Sunday-refresh recheck of A01's source numbers).

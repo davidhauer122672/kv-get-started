@@ -6,6 +6,15 @@ The next production run builds the top item first, then deletes it from this lis
 as written. Build only with the age as a name label ("Joan, 58" / "Dee, 62") and a non-first-person hook, e.g.
 "6 evening swaps after 50: old way or new way?" / "6 brow habits to drop after 60: 1 or 2?". Everything else in the brief stands.
 
+**QA note for the Dec 17 build (improvement shift 2026-12-16 03 ET, ck-cre-hook-writer + ck-qac-lead; the briefs below are kept as written):**
+(a) The "Your birthday sets your age / Your birthday is a number" hooks are not proven hooks under D-086/D-076 (the Hope Cruz reference has
+no likes or comments captured, proof 1/3), carry no pain point by 3 s (D-072) and no comment reason (D-020), and line 1 runs 28 chars (promoted
+hook-writer lesson: line 1 <= 24, line 2 <= 30). Keep the six beats and the 62 s length, but put an own-riser pain hook on frame 1, e.g.
+GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and MSL "Kitchen raid" / "every night? 6 swaps: 1 or 2?"
+(MSL_RM_A02c, 10.2/1k); hook_id = that riser. GBL_R55 (Dec 16 14:20) already runs the GBL_R26 "Plucking every stray" 68 s cut, so do not reuse it.
+(b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
+until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
+
 1. (added 2026-12-16 03:14 UTC, score 9/12) GBL TikTok brow list duel, 62 s (Creator Rewards length), T-07-safe hook:
    "Your birthday sets your age. Your habits set your brows." Same six cartoon object swaps as item 3; this replaces item 3's
    first-person hook, so build it once (then delete items 1 and 3). On-screen "Comment 1 or 2" in the last 2 s. Hook, caption and

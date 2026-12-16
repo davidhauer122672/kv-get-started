@@ -50,3 +50,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): captions + first comments written; 'Holiday treats' tripped the banned-word gate (treat) and became 'Holiday sweets'. Candidate lesson: avoid 'treats' as a noun in health captions; qa_check reads it as a claim word (evidence: MSL_R38).
 
 - 2026-12-15 (evening review 21:13 ET, Brain): candidate lessons reviewed: D092_caption_patterns start point NOT PROMOTED (2 items, bar is 3; keep using it); "treats" REJECTED as a lesson (1 item; qa_check already blocks the word).
+
+- 2026-12-16 (improvement shift 03 ET): D-096-PIN-1 duel pinned comments on 9 Dec 16 items (4 IG first_comment, 5 FB first_comment_fb with the "on our Instagram" route); asset: "Duel pinned comment" section in prepackets/D092_caption_patterns.md. Result: 9 of 9 qa_check PASS, 0 bounces, 0 collisions. Candidate lesson: when a rule lands after the 19:41 build, apply it to the queued next-day items in the 03 ET shift before the first slot (evidence: D-092 on Dec 15, 2 items; D-096 on Dec 16, 9 items).

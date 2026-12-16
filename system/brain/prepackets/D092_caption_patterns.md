@@ -24,8 +24,22 @@ reaches you, and for a new bedtime swap every night. / Which of the four is in y
 #latenightsnacks ... / General education, not medical advice."
 
 ## First comment (IG bottom)
-`<KEYWORD> below = the free <checklist short name> in your DMs 🌙` + step 1 of the checklist in one line + optional question.
-No #ad, no product, no link. Different words from the caption.
+Superseded from Dec 16 by D-096-PIN-1 (every bottom here is a duel reel): use the duel pinned comment below.
+
+## Duel pinned comment (D-096-PIN-1, from Dec 16; added improvement shift 2026-12-16 03 ET)
+Source: `system/first_comment.md` "Duel reels". Every A01-family duel reel on IG and FB, any funnel stage:
+1. The caption's first line, same words and emoji (copy it; do not reword)
+2. IG: `Comment <WORD> for the free list` + what arrives in one short clause (checklist name or step 1)
+   FB: `Comment <WORD> on our Instagram @mindandsleep.lab / @glowandbrowlab for the free list` (the keywords are EverSell on Instagram
+   only, so a keyword commented on Facebook sends nothing; same route as the approved MSL-FB-4 caption line)
+3. A follow reason in fresh words (rotate the verb: follow first / hit follow / tap follow / following here / a follow here)
+4. Optional on MSL IG duels: a vote seed ("tell us 1 or 2 on the <round> round", MSL-IG-2)
+Words (first_comment.md): MSL WINDDOWN or ENERGY, GBL BROWS or RADIANT; on a bottom use that item's own keyword so the pin and
+the caption ask for the same word (Dec 16 used WINDDOWN and BROWS throughout). One emoji (from line 1). No product, no #ad, no link, no NAD+ or magnesium fact. Field: `first_comment` (IG) or
+`first_comment_fb` (FB). Not on TikTok/YouTube (no comment route) or JL1/creatine items (not duels; their own lines stay).
+Pinning is by hand (evening review, Chrome or the app); log "pinned" in the item's history.
+Worked example (GBL_R49, Dec 16 IG): "Brows looking patchy in every holiday photo? 📸 Comment BROWS for the free list and The 7-Day
+Soft-Brow Checklist lands in your DMs. Follow us first so the DM can find you, plus a 30-second brow fix every day."
 
 ## TikTok duel (D-093, pending a qa_check change)
 Ends `Team 1 or Team 2? Comment 1 or 2 👇` + follow line. The D-093 pointer ("free checklist: comment BROWS/WINDDOWN on our Instagram")

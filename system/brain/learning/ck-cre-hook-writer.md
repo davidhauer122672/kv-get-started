@@ -35,3 +35,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): 22 frame-1 pain hooks; 9 rewritten after the still check because they wrapped to a lone word ('6', '2', 'PM?', 'night?'). Candidate lesson: keep line 1 of a hook at <= 24 characters and line 2 at <= 30 at the beats_render sizes; longer lines orphan a word (evidence: 9 of 22 hooks tonight).
 
 - 2026-12-15 (evening review 21:13 ET, Brain): line-length lesson PROMOTED (9 of 22 hooks).
+
+- 2026-12-16 (improvement shift 03 ET): checked adopt_next items 1-2 hooks; "Your birthday sets your age..." fails D-076 proof (no likes/comments captured), D-072 pain-first and the 24-char line-1 lesson; own-riser pain hooks written into the QA note (GBL_R15, MSL_RM_A02c). Result: 2 hooks flagged before production. Candidate lesson: none (1 event).
