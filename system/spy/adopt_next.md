@@ -15,6 +15,10 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0. (added 2026-12-16 18:15 UTC, score 9/12) GBL TikTok cartoon duel "10 skincare steps / and 0 for brows? 1 or 2?", 20-23 s.
+   Regular GBL slot (not the 62 s Creator Rewards build; items 1-2 below still go today/tomorrow as planned). Object duel only, no dance,
+   own words. Hook, caption and beats in system/spy/tiktok_trends/2026-12-16.md (Run 18:15 UTC, Top 3 #1). Thin proof (1.2K likes in 2 d):
+   tag it as a test and compare full-watch rate with the GBL duel average (11-14%).
 1. (added 2026-12-16 03:14 UTC, score 9/12) GBL TikTok brow list duel, 62 s (Creator Rewards length), T-07-safe hook:
    "Your birthday sets your age. Your habits set your brows." Same six cartoon object swaps as item 3; this replaces item 3's
    first-person hook, so build it once (then delete items 1 and 3). On-screen "Comment 1 or 2" in the last 2 s. Hook, caption and
