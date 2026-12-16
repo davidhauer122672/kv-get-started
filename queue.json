@@ -7410,7 +7410,7 @@
   "date": "2026-12-16",
   "slot": "14:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b22e52ac1701d6494a07ebf"
   },
   "hook_id": "own riser GBL_R26 TikTok \"Plucking every stray\" (39.6 interactions/1k) + A01 76 s source; D-093 61+ s duel",
   "emotion": "curiosity",
@@ -7426,7 +7426,8 @@
   "caption_tiktok": "plucking every stray? 13 brow duels for women over 50 \ud83e\udeae\nTweezers or spoolie, hot wax or clear gel, black marker or soft pencil, bar soap or gentle cleanser and nine more rounds between a frazzled brow and a fluffy one.\nComment 1 or 2 for every round \ud83d\udc47\nFollow for one 30-second brow fix a day, part 2 tomorrow\nAI-generated video.\n#browtips #over50beauty #browduel #browtok",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): D-093 one 61+ s TikTok duel for GBL = GBL_R26 G5 2/3 long cut: 13 rounds of our own raw A01 brow clips, 0 credits, 68 s (A01 source 76 s, D-051); vote ask on frame 1 and at the end; D-086 fields; one channel",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 19:23 UTC posting run 14:22 ET: tiktok posted via Buffer (6b22e52ac1701d6494a07ebf, AI label on, caption_tiktok, not branded, cover 1000 ms); qa_check PASS"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
