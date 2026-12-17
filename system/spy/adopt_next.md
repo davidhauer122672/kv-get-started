@@ -15,6 +15,11 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0c. (added 2026-12-17 18:13 UTC, score 9/12) MSL TikTok "Longest nights of the year" wind-down countdown, 62 s: the next MSL
+   Creator Rewards (61 s+) slot, post Dec 18-21 (Dec 21 = solstice: hook "Tonight is the longest night"). Story structure with a
+   running 8 PM -> 10 PM clock and 4 one-or-two duels (big light vs lamp, scroll vs paper book, cola vs caffeine-free mug, phone on
+   pillow vs phone in kitchen), not a list. "Comment 1 or 2" card from second 3. Habits only, no sleep or health promises, never a
+   doctor. Needs a D-100 reference pack before qa_check. Hook, caption and beats in system/spy/tiktok_trends/2026-12-17.md (Run 18:13 UTC, Top 3 #1).
 0b. (added 2026-12-17 03:15 UTC, score 9/12) GBL TikTok "6-week tweezer pause", 62 s: the next GBL Creator Rewards (61 s+) slot.
    Use this story structure (Week 1-6 counter, end reveal labelled "illustration") instead of a 13-round list: both 68 s list cuts got
    0-1% full watch. It replaces item 1's six-swap list for that slot. Hook "Over-plucked again?" / "6 weeks: pluck or let grow? 👇"
