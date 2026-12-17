@@ -7316,7 +7316,8 @@
   "date": "2026-12-16",
   "slot": "21:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122101915365583013",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "hook_id": "own riser GBL_R15 brow duel family (Team 1/Team 2 re-cut, GBL-FB-1)",
   "emotion": "satisfaction",
@@ -7334,7 +7335,8 @@
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
    "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment_fb) = caption line 1 + 'Comment BROWS on our Instagram for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'The brushed-up front edge makes the biggest difference for us \u2728 Which swap would you try?'. Pin by hand (evening review, Chrome/app)",
-   "2026-12-16 07:26 D-097 fb_links: stamp link added to caption"
+   "2026-12-16 07:26 D-097 fb_links: stamp link added to caption",
+   "2026-12-16 21:22 ET posting run: qa_check PASS; facebook ok (Windsor reel 1448097148395695_122101915365583013, caption with #ad stamp link); no FB first comment (D-099)"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
   "fb_product": "stamp"
@@ -7550,7 +7552,7 @@
   "date": "2026-12-16",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b2347c895d4c490d9e64d1f"
   },
   "hook_id": "S3-DfxEL_ (health_msl TOP) + D-092 seasonal hook",
   "emotion": "pride",
@@ -7565,7 +7567,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F07_d16_up.mp4",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): Flow lane B shot made 2026-12-15 morning (manifest flow_manifest_2026-12-16.json, packet MSL_F07 PASS, Flow 20 credits counted in the Flow ledger); rendered tonight with hook below the face, beat, AI label, subscribe end card (MSL-YT-4)",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 21:22 ET posting run: qa_check PASS; youtube posted via Buffer (6b2347c895d4c490d9e64d1f, AI label on, Short, Howto & Style, public, not made for kids, thumb 1000 ms)"
   ],
   "cast": "ray",
   "title": "Told You Are Too Old to Carry the Christmas Tree? (Over 50)",
