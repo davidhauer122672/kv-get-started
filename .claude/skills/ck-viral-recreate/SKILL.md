@@ -48,3 +48,12 @@ motion driver, never name them, never post their exact caption. Platform-license
 At 24 h and 72 h compare our views, comments per 1,000 and follows per 1,000 with the reference's. Below 10% of the
 reference's comments per 1,000 at 72 h: recreate the next-ranked reference, and note in system/brain/knowledge.md
 which beat we got wrong (hook, avatar fit, pacing, text). A recreate that reaches 50%+ gets 3 more variations (G5).
+
+## 6. One reference, one file per channel (morning plan holds, Dec 17)
+- Never queue the same mp4 on two channels (Part 2.3): render a separate cut per channel from the same generation
+  (different end card and caption, at least a 0.5 s trim or reframe), each with its own video_url.
+- Instagram cut ends on the comment keyword (BROWS, STRONG...). Facebook cut ends on "Tap the link in the caption"
+  and its caption carries the D-097 product link; never put a comment keyword on a Facebook video.
+- Cast budget: a host appears at most once per page per day on IG and once on FB (D-084); rotate Linda, Joan, Ray,
+  Dee, Marisol, Kayla across the day's recreates before reusing anyone. Creatine/STRONG goes on exactly 1 post a day (D-085).
+- Put each recreate in a slot whose funnel matches the reference's sales move (keyword CTA = middle; product link = bottom).
