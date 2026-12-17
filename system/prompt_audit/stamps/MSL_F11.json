@@ -1,0 +1,20 @@
+{
+ "id": "MSL_F11",
+ "verdict": "PASS",
+ "audited_at": "2026-12-17T13:19Z",
+ "runtime_s": 8.0,
+ "pain_point": "crunches strain the neck and the middle still feels weak",
+ "solution": "one slow plank knee-drive move that works the whole core, no crunches",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 2.0-6.0s of 8.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 2 reused)"
+ ],
+ "prompt_sha256": [
+  "6506ca9c5d94ebada0e26092bb32b286995255abd2347457bac8e0091b5401af",
+  "b7080e1ee9f38bb0744be96127d4395d51c44dfbb840fcccecea43b5b9bd3398",
+  "3d5bca6f98b416d18e09a0763efe05c5a88032fd4045cba99ae34d8b1e1b4c2f",
+  "3e8ab2df497d9fefd7bcf00a321ff164c96be266273ef455a5b0d969be254e8a"
+ ]
+}

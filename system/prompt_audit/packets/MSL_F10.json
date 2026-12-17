@@ -1,0 +1,46 @@
+{
+ "id": "MSL_F10",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 20,
+ "format": "D-100 recreate of VH-1217-M1 (lena.livewell.longevity, 1,427,437 views, 32,117 likes, 1,620 comments, Dec 3; TOP >= 1M), MSL YT 21:20 top, Dec 18; reference length 8 s (D-051); avatar -> Ray (cast.md), background -> garage gym corner; YouTube: no to-camera speech, no product",
+ "pain_point": "crunches strain the neck and the middle still feels weak",
+ "solution": "one slow plank knee-drive move that works the whole core, no crunches",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A tidy garage home gym corner: light wood wall, a low bench, a pair of light dumbbells on the floor, warm overhead light, a dark gray exercise mat on the concrete floor. Ray, a fit man in his early sixties with a short salt-and-pepper beard and reading glasses, wearing a fitted gray henley, dark training pants and sneakers, holds a straight-arm plank on the mat. Static wide side view at floor-mat height, his full body side-on across the middle third of the frame, empty space above and below. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "No crunches. One move. Whole core.",
+   "prompt": "Static wide side view, camera locked off at mat height. Ray holds a straight-arm plank on the mat, then slowly drives one knee toward his chest and back, then the other knee, steady controlled reps for the whole shot, body in a straight line. The camera never moves. Soft quiet room tone only, no speech, no music, no on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 4,
+   "line": "",
+   "on_screen": "Slow knee-drives from a plank",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 2-6)"
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Want the short routine? Comment below",
+   "prompt": "REUSE clip 1 (same 8 s Veo take, seconds 6-8)"
+  }
+ ],
+ "redo_note": "take 1 refused twice by Flow ('Audio generation failed', refunded); redo removes the breathing-sound request from the audio line"
+}
