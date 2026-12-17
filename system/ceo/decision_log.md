@@ -61,3 +61,7 @@
 | 2026-12-16 | T-19 | CRE KPI line (counts only); lead desk SUCCEEDED 02:22 UTC; workbook not granted; blocker = E18 to Alex unsent | list_triggers, cre/log.md | CEO |
 | 2026-12-16 | T-10 | GBL Soft-Brow Plan 30-day body text drafted; delivery route = Stripe Payment Link like MSL (no price) | products/gbl_soft_brow_plan_days.md | David to say go |
 | 2026-12-16 | ESCALATION | EXECUTIVE GBL-IG-2 + MSL-IG-1, MSL-YT-4 ruling; CREDENTIAL David FB login alert; carried E18, TikTok, Gmail, CRM grant, Threads/LinkedIn | briefs/2026-12-16.md | waiting on David |
+| 2026-12-17 | T-02 | morning ops watch: every Coastalkey task's latest run SUCCEEDED in 24 h; 0 failures, 0 re-fires; ViralHunter refresh now daily (first run 17:47) | list_triggers 07:57 ET | CEO (cleared task) |
+| 2026-12-17 | T-07 | Dec 17 queue 26/26 PASS, 0 BLOCK; morning-plan holds (GBL_V01F, MSL_V01I/F) and MSL_JB17Y hold kept; nothing new held; compendium in sync | qa_check --queue, queue.json | CEO (cleared task) |
+| 2026-12-17 | T-16 | G-20261216-MSL-YT-3 DONE partial (playlists Most popular; Short videos + Created playlists rows removed; trailer BLOCKED: no long-form video); G-20261216-GBL-YT-1 DONE (beauty playlists Private, E03 added, oldest-first) | YouTube Studio, approved.md | CEO (cleared task) |
+| 2026-12-17 | T-01 | today's priorities: first keyword DM from GBL_V01I/MSL_X22/GBL_X17; Dec 18 build on SPY-20261217-3/-4 at Flow Lite cost; David's MSL-YT-4, GBL-IG-2/MSL-IG-1, FB login check | briefs/2026-12-17.md | CEO |
