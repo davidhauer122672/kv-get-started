@@ -15,6 +15,12 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0b. (added 2026-12-17 03:15 UTC, score 9/12) GBL TikTok "6-week tweezer pause", 62 s: the next GBL Creator Rewards (61 s+) slot.
+   Use this story structure (Week 1-6 counter, end reveal labelled "illustration") instead of a 13-round list: both 68 s list cuts got
+   0-1% full watch. It replaces item 1's six-swap list for that slot. Hook "Over-plucked again?" / "6 weeks: pluck or let grow? 👇"
+   (riser = Dec 17 "pluck it or let it grow?", 9.72 s avg, 11.7%, 12 likes). Sound: Chopin Nocturne No. 2 from TikTok's in-app picker only,
+   else a calm piano from the Commercial Music Library. Habits only, no regrowth promise. Beats and caption in
+   system/spy/tiktok_trends/2026-12-16.md (Run 03:15 UTC Dec 17, Top 3 #1).
 0a. (added 2026-12-17 00:16 UTC, score 9/12) MSL TikTok cartoon duel "Kettle Balance Duel #1": "Waiting on the kettle?" / "lean or balance? 1 or 2",
    20-23 s, next regular MSL TikTok slot (after item 0 on GBL). Object duel only, a hand always on the counter, habits only (no fall, bone or
    strength claims). Hook, caption and beats in system/spy/tiktok_trends/2026-12-16.md (Run 00:16 UTC Dec 17, Top 3 #1). Thin proof (814 likes
