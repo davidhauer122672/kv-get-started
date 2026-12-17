@@ -7502,7 +7502,8 @@
   "date": "2026-12-16",
   "slot": "20:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18116101205628909",
+   "first_comment": "ok:17970357113982022"
   },
   "hook_id": "own riser d22ad551 tweezers-vs-spoolie (GBL 199,841 views) + SPY-20261214-7 time-stamp hook structure (GBL-IG-4 layer a)",
   "emotion": "humor",
@@ -7519,7 +7520,8 @@
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): Tier A new render: grok_video_v15_lite 8 s (2d012f7d) from the riser start frame 60a3ae27, packet GBL_X16 PASS, 8 credits; cut after the riser reveal clip d22ad551; checklist-only bottom caption, no #ad on the grid (D-092 2), product pick stays in the BROWS DM (D-039)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'BROWS below = the free 7-day soft-brow checklist in your DMs \ud83e\udd0e Day 1 is the spoolie. Which side are you?'. Pin by hand (evening review, Chrome/app)"
+   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment BROWS for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'BROWS below = the free 7-day soft-brow checklist in your DMs \ud83e\udd0e Day 1 is the spoolie. Which side are you?'. Pin by hand (evening review, Chrome/app)",
+   "2026-12-16 20:22 ET posting run: instagram ok (Windsor reel 18116101205628909, AI label, share_to_feed, thumb 1000 ms); first comment ok 17970357113982022 (D-096-PIN-1 duel comment, pin by hand at evening review); qa_check PASS"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
@@ -8040,7 +8042,7 @@
   "date": "2026-12-16",
   "slot": "20:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b2339ca9d055cc19db4856b"
   },
   "hook_id": "A01 measured source \"Bone Food Choices\" (76 s) long duel + own riser MSL_RM_A02c; D-093 61+ s TikTok duel",
   "emotion": "curiosity",
@@ -8056,7 +8058,8 @@
   "caption_tiktok": "bedtime snack duel #3: 13 rounds \ud83e\udde0\ud83c\udf6a\nCoffee or chamomile, chips or almonds, candy or kiwi, wine or cherry juice, cake or berries and eight more late-night match-ups between a tired brain and a sleepy one.\nComment 1 or 2 for every round \ud83d\udc47\nFollow for a new bedtime swap every night, duel #4 tomorrow\nAI-generated video.\n#sleeptips #over50 #snackduel #bedtimeroutine\nGeneral education, not medical advice.",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): D-093 one 61+ s TikTok duel for MSL: 13 rounds of our own raw A01 brain clips, 0 credits, 68 s (A01 source runs 76 s, D-051); vote ask on frame 1 and at the end; D-086 fields; one channel",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 20:22 ET posting run: tiktok posted via Buffer (6b2339ca9d055cc19db4856b, AI label on, caption_tiktok, not branded, cover 1000 ms); qa_check PASS"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
