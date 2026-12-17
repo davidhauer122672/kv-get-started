@@ -7456,7 +7456,7 @@
   "date": "2026-12-16",
   "slot": "19:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b232be1b6be098f59434b9f"
   },
   "hook_id": "own riser GBL_R26 TikTok \"Plucking every stray\" (39.6 interactions/1k), GBL-TT-2",
   "emotion": "humor",
@@ -7472,7 +7472,8 @@
   "caption_tiktok": "how to stop over plucking eyebrows: pluck it or let it grow? \ud83e\udd0e\n1 = pick at every stray, 2 = leave them a few weeks and brush them up. Most of the 'strays' fall back into shape.\nComment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day, part 3 tomorrow\nAI-generated video.\n#overplucked #browtips #over50beauty #browtok",
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
-   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
+   "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
+   "2026-12-16 19:22 ET posting run: tiktok posted via Buffer (6b232be1b6be098f59434b9f, AI label on, caption_tiktok, not branded, cover 1000 ms); qa_check PASS"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
@@ -8084,7 +8085,8 @@
   "date": "2026-12-16",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18156778792548666",
+   "first_comment": "ok:18128947025470180"
   },
   "hook_id": "own riser MSL_RM_A02c brain duel (10.2 interactions/1k) + MSL-IG-4 hook test \"Tired by 3 PM, wired at 10?\"",
   "emotion": "relief",
@@ -8101,7 +8103,8 @@
   "history": [
    "2026-12-15 production 19:41 (Dec 16 grid): 0-credit lane E re-cut of our own raw Higgsfield clips (no burned text), beats_render; D-051 length; pain hook from frame 1 + comment reason (D-020/D-023/D-072); follow reason end card (D-083); D-086 fields; one channel (D-017)",
    "2026-12-15 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS; D-086 fields set)",
-   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment WINDDOWN for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'WINDDOWN below = the free 7-night checklist in your DMs \ud83c\udf19 Night 1 is the 2 PM coffee cut-off. Which round got you?'. Pin by hand (evening review, Chrome/app)"
+   "2026-12-16 improvement shift 03 ET: D-096-PIN-1 duel pinned comment (first_comment) = caption line 1 + 'Comment WINDDOWN for the free list' + fresh follow reason; free checklist only, no product/#ad/link. Old text: 'WINDDOWN below = the free 7-night checklist in your DMs \ud83c\udf19 Night 1 is the 2 PM coffee cut-off. Which round got you?'. Pin by hand (evening review, Chrome/app)",
+   "2026-12-16 19:22 ET posting run: instagram ok (Windsor reel 18156778792548666, AI label, share_to_feed, thumb 1000 ms); first comment ok 18128947025470180 (D-096-PIN-1 duel comment, pin by hand at evening review); qa_check PASS"
   ],
   "brain": "approved 2026-12-15 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set)"
  },
