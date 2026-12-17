@@ -8462,7 +8462,7 @@
   "date": "2026-12-17",
   "slot": "14:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b2436b3978e13739a44aeba"
   },
   "hook_id": "A01 long duel family + own riser GBL_R26 (39.6 interactions/1k); D-093 61+ s TikTok duel",
   "emotion": "curiosity",
@@ -8477,7 +8477,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R63_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 posting 14:22 run: tiktok via Buffer 6b2436b3978e13739a44aeba at 19:23 UTC (AI label on, caption_tiktok, not branded, cover 1000 ms)"
   ],
   "caption_tiktok": "brow tips for sparse brows after 50: brow duel, 12 rounds 🤎\nHot wax or clear gel, tweezers or a spoolie, tanning oil or sunscreen, bar soap or a gentle cleanser and eight more.\nComment 1 or 2 every round 👇\nFollow for one 30-second brow fix a day, brow duel #8 tomorrow\nAI-generated video.\n#sparsebrows #over50beauty #browduel #browtok",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
