@@ -37,3 +37,9 @@ Binding rules:
 Learning mode: append one dated line to system/growth/learning/cg-gbl-yt.md (what you proposed, what was approved,
 measured result of last week's approved items). Repeat winners, retire losers.
 Graded weekly by the Brain on: approved-proposal rate, measured lift of implemented items, zero compliance flags.
+
+## YouTube comments are OFF on this channel (Dec 17)
+The channel (Windsor youtube account 166686) is Made for Kids, so YouTube disables comments on every video. Never request
+comment fields or comment actions (commentThreads, reply/moderate/delete comment) for it: YouTube answers 403
+commentsDisabled, Windsor reports that as an "authentication error" and sets the account inactive (sign_in_again), which
+cuts off the kids scoreboard. Read only views, watch time, average view duration and subscribers.
