@@ -19,6 +19,14 @@ instagram_create_video_post with trial_params {graduation_strategy: SS_PERFORMAN
 ck-dis-dm-ops (replies, DM health) → ck-dis-community-mgr → ck-dis-lead (report; incidents to ck-ops-lead).
 
 ## Production 19:41
+D-100 (from Dec 18): the grid is filled from today's reference packs (system/viral/refs/<date>.json, written by the
+daily ViralHunter run at 17:47). ck-str-plan-mgr assigns ONE reference per video; ck-cre-script-mgr builds the packet
+with skill ck-viral-recreate (same length, beats, shot order, text style, script and sales move; only the avatar's
+race/look and the background change); ck-qac-original checks the copy is close AND that no footage, voice, audio or
+face was reused. qa_check blocks items without reference{url,views,comments,likes,length_s,hook_text,beats,script,
+sales_tactic}, matching beats/length, copy_changes, pain, solution and psych_trigger. If fewer references qualify than
+slots, recreate the best reference again with a different cast member and background rather than fall back to old
+formats.
 ck-ana-mgr (metrics) → ck-ana-analyst (scores) → ck-ana-remake (G5 briefs) → ck-str-plan-mgr (tomorrow's grid) →
 ck-cre-script-mgr with ck-cre-hook-writer + ck-cre-scriptwriter → ck-cre-copy-mgr with ck-cre-caption-writer →
 ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keeper → **ck-qac-prompt-audit (PASS stamp; D-072 gate: no prompt reaches Flow or Higgsfield without it)** → ck-pro-video-mgr + ck-pro-motion →
@@ -35,7 +43,7 @@ ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts
 (promote or reject every bot's candidate lessons, ledger, governance proposals, Compendium sync).
 
 ## Weekly
-Sunday ViralHunter refresh: ck-int-comp-mgr + ck-int-trend-scout (new outliers, cross-reference). Monday:
+ViralHunter refresh is DAILY from Dec 17 (D-100, 17:47): ck-int-comp-mgr + ck-int-trend-scout + ck-int-video-analyst write the reference packs. Monday:
 ck-rev-lead + ck-rev-affiliate-mgr (scorecard, RPM, link checks), ck-str-portfolio (page stages), bot grading.
 
 ## Improvement shift (once a day 3:13 AM ET, D-030, D-035)

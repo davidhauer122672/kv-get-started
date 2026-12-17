@@ -14,6 +14,7 @@ FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b",
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
 D097 = '2026-12-16'  # D-097 (David Dec 16 7:24 AM): MSL/GBL Facebook captions carry a product link (system/fb_links.py)
+D100 = '2026-12-18'  # D-100 (David Dec 17 1:31 AM): every MSL/GBL video is a close copy of one named viral reference
 D086 = '2026-12-15'  # D-086 hook/emotion/interaction/perfection fields required on new items
 EMOTIONS = {'curiosity', 'surprise', 'relief', 'humor', 'nostalgia', 'belonging', 'pride', 'hope', 'satisfaction'}  # positive pulls only; no fear-mongering or shame
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'STRONG'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
@@ -45,6 +46,23 @@ def check(it):
         if ask.split(':')[0].strip() not in ('comment', 'follow', 'save', 'share'): E.append('D-086: interaction_ask must start with comment/follow/save/share + the reason')
         elif not re.search(r'comment|follow|subscribe|save|share|\?', cap, re.I): E.append('D-086: caption does not carry the interaction ask')
         if not it.get('perfection_check'): E.append('D-086: missing perfection_check (3 stills checked: hook frame 1, safe zone, captions, AI label, cover)')
+    # D-100 (David Dec 17 1:31 AM): close copy of ONE viral reference; only the avatar (race/look) and background change
+    if page in ('MSL', 'GBL') and str(it.get('date') or '') >= D100 and not str(it.get('brain') or '').startswith('approved') and it.get('format') != 'carousel':
+        ref = it.get('reference') or {}
+        for k in ('url', 'views', 'comments', 'likes', 'length_s', 'hook_text', 'beats', 'script', 'sales_tactic'):
+            if not ref.get(k): E.append(f'D-100: reference.{k} missing (every video recreates one named viral reference)')
+        if ref.get('beats') and it.get('beats') and len(it['beats']) != len(ref['beats']):
+            E.append(f"D-100: beat count {len(it['beats'])} differs from the reference's {len(ref['beats'])} (copy the shot order 1:1)")
+        try:
+            if ref.get('length_s') and it.get('length_s') and abs(float(it['length_s']) - float(ref['length_s'])) > 1:
+                E.append(f"D-100: length {it['length_s']} s is not the reference's {ref['length_s']} s (+/- 1 s)")
+        except (TypeError, ValueError):
+            pass
+        ch = {c.lower() for c in (it.get('copy_changes') or [])}
+        if not {'avatar', 'background'} <= ch: E.append('D-100: copy_changes must list avatar (race/look) and background')
+        if ch - {'avatar', 'background', 'facts', 'cta', 'language'}: E.append(f'D-100: only avatar and background change (plus approved facts/CTA); found {sorted(ch)}')
+        for k in ('pain', 'solution', 'psych_trigger'):
+            if not it.get(k): E.append(f'D-100: missing {k} (pain shown and solved inside the video; the psychological grip named)')
     claim_txt = FDA_LINE.sub('', txt)
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
     if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')
