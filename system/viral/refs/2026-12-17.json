@@ -1,7 +1,239 @@
 {
  "date": "2026-12-17",
- "source": "ViralHunter Beauty + Mind & Sleep Lab buckets, last 21 days, D-076 pass, ranked by comments per 1,000 views (manual run Dec 17 01:40 ET) + ck-spy 06:41 run (Dec 17): VH-1217-M4..M6, G4 from IG reel breakdowns, AD-1217-G5 from Meta Ad Library",
+ "source": "ViralHunter Beauty + Mind & Sleep Lab buckets, last 21 days, D-076 pass, ranked by comments per 1,000 views (manual run Dec 17 01:40 ET) + ck-spy 06:41 run (Dec 17): VH-1217-M4..M6, G4 from IG reel breakdowns, AD-1217-G5 from Meta Ad Library + 17:47 run (Dec 17): packs for M2, M3; new G6 (Darlene dupe list, ViralHunter transcript), G7, M7, M8 from IG viewing; G2 and G3 removed from IG.",
  "GBL": [
+  {
+   "id": "VH-1217-G7",
+   "url": "https://www.instagram.com/reel/DgUTTV7SKuf/",
+   "creator": "ezekiel.charles.tips (AI content)",
+   "views": 57900,
+   "likes": 3440,
+   "comments": 891,
+   "posted": "2026-11-29",
+   "length_s": 175,
+   "comments_per_1k": 15.39,
+   "ig_seen_dec17": {
+    "likes": 4188,
+    "comments": 1110,
+    "reposts": 168,
+    "sends": 1875
+   },
+   "hook_text": "script-style white word caption with black outline, center-low: 'this' (host points at an older woman's bare under-eye)",
+   "hook_spoken": "(host in a beauty store points at a 50+ woman's under-eye) '... this ...' (audio not transcribed; caption sampled)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "young host in green faux-fur coat + orange sunglasses on head next to a 50+ woman with bare skin, beauty store behind",
+     "framing": "selfie two-shot medium",
+     "text": "center word caption 'this'",
+     "spoken": "host calls out her under-eye darkness"
+    },
+    {
+     "t": "3-10",
+     "seen": "extreme close-up of the woman's under-eyes, host's painted nail pointing",
+     "framing": "macro face close",
+     "text": "'Eyes'",
+     "spoken": "names the problem (dark circles, crepey under-eye)"
+    },
+    {
+     "t": "10-60",
+     "seen": "products held up in-store one by one; application close-ups on the under-eye",
+     "framing": "product close, shelf behind; face macro",
+     "text": "number captions in teal box ('10', '90')",
+     "spoken": "rates each product out of 10 while applying"
+    },
+    {
+     "t": "60-120",
+     "seen": "host talking to camera in aisle",
+     "framing": "selfie medium",
+     "text": "key words in teal/white caps ('STRUCTURE')",
+     "spoken": "explains why it works / technique"
+    },
+    {
+     "t": "120-160",
+     "seen": "host at a display of the partner brand's products",
+     "framing": "selfie medium, display behind",
+     "text": "'OUT OF 10'",
+     "spoken": "gives the hero product its score"
+    },
+    {
+     "t": "160-175",
+     "seen": "host holding a sign 'TOP THREE PRODUCTS ... MELANIN RICH SKIN'",
+     "framing": "selfie medium",
+     "text": "'YOU'RE FOLLOWING ME'",
+     "spoken": "comment-keyword CTA with follow-gate ('make sure you're following me')"
+    }
+   ],
+   "script": "Partial (burned-in captions sampled; audio not transcribed by ViralHunter for this video): '... this ... eyes ... [product] 10 ... 90 ... structure ... out of 10 ... [comment keyword] ... make sure you're following me ...'",
+   "caption": "none (alt text only)",
+   "sales_tactic": "live in-store makeover of a real-looking 50+ face, products rated out of 10, partner product as the top score; comment keyword with follow-gate",
+   "psych_trigger": "visible pain close-up (identification), before/after surprise, authority (rating), social proof",
+   "pain": "dark, hollow under-eyes that make you look tired after 50",
+   "solution": "under-eye routine shown live on her face; result revealed before the CTA",
+   "sound": "voice + store ambience",
+   "text_style": "mix: script-style white outlined words for the hook, bold caps with teal key word for body, numbers in teal box",
+   "cut_rhythm": "fast jump cuts every 1-3 s",
+   "emotion": "surprise, relief",
+   "interaction_ask": "comment keyword",
+   "our_fit": "GBL: brow version (sparse, faded brows close-up -> Solae stamp applied live -> 'out of 10'), our two cast members of different race/look, a different store-like set with no brand names; consent shown before touch (6.6)",
+   "note": "D-100: recreate close (script, beats, text, pacing, sales move); change only avatar race/look and background; health/product lines become approved facts (6.2); never their footage, voice, audio or face; no other brand/store names (6.5).",
+   "rank": 1
+  },
+  {
+   "id": "VH-1217-G6",
+   "url": "https://www.instagram.com/p/Dgl14c8Ay_E/",
+   "creator": "diaryofdarlene (synthetic performer, Jiyu partner)",
+   "views": 1626163,
+   "likes": 46495,
+   "comments": 14862,
+   "posted": "2026-12-06",
+   "length_s": 135,
+   "comments_per_1k": 9.14,
+   "availability": "original removed from IG by Dec 17; beats taken from the creator's live repost of the same template (instagram.com/reel/DgDo-YoB_OU, 135.7 s, Walmart version); script = ViralHunter transcript of the 1.6M original (518 words)",
+   "hook_text": "word captions lower-center, white bold caps with one key word in cyan: 'CHEAP SHIT FROM' (storefront selfie, exaggerated grimace)",
+   "hook_spoken": "I don't know who this woman is, but I would fly her to Bora Bora and rub her feet because I look like a glazed donut after following her advice for two weeks. Just watch.",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "60+ woman in black faux-fur coat outside a big-box store, grimace then grin",
+     "framing": "selfie medium close, handheld, store sign behind",
+     "text": "lower-center word caption 'CHEAP [SHIT] FROM'",
+     "spoken": "(hook line) ... cheap [stuff] from [store] that works just as well as the luxury stuff"
+    },
+    {
+     "t": "3-12",
+     "seen": "same spot, smiling, hand gestures",
+     "framing": "selfie medium",
+     "text": "'THIS LIST'",
+     "spoken": "plus the exact order to put it on. And if you're over 40, you're gonna wanna save this list."
+    },
+    {
+     "t": "12-20",
+     "seen": "walking inside the store, produce aisle behind",
+     "framing": "selfie medium",
+     "text": "'CAN TRUST ME'",
+     "spoken": "Quick context, I'm 60 and a skincare specialist, so you can trust me on these."
+    },
+    {
+     "t": "20-40",
+     "seen": "hand holds the cheap product in front of the shelf; luxury product photo card + price top-left",
+     "framing": "product close, shelf behind",
+     "text": "luxury price card top-left (white tile, red price); word captions center",
+     "spoken": "Dupe 1: luxury serum price vs store serum price; same three ingredients on the box; this one goes on first."
+    },
+    {
+     "t": "40-60",
+     "seen": "same pattern, product 2",
+     "framing": "product close",
+     "text": "price card top-left + captions",
+     "spoken": "Dupe 2: hydrating serum, put it on next while skin is damp."
+    },
+    {
+     "t": "60-80",
+     "seen": "same pattern, product 3",
+     "framing": "product close",
+     "text": "price card top-left + captions",
+     "spoken": "Dupe 3: gel moisturizer, thin layer to seal both serums."
+    },
+    {
+     "t": "80-95",
+     "seen": "same pattern, product 4",
+     "framing": "product close",
+     "text": "price card top-left + captions",
+     "spoken": "Dupe 4: sunscreen always goes on last."
+    },
+    {
+     "t": "95-125",
+     "seen": "back to host selfie, then the jar of toner pads (the sold product)",
+     "framing": "selfie medium -> product close",
+     "text": "word captions",
+     "spoken": "Okay, but I saved the best dupe for last. If you're over 40 and your skin started looking dull, rough, uneven or textured, this is the one... every woman over 50 knows exactly what I mean... toner pads... 100 pads in a jar."
+    },
+    {
+     "t": "125-135",
+     "seen": "host selfie close, smiling",
+     "framing": "selfie close",
+     "text": "word captions",
+     "spoken": "The link is in my bio... Comment GLASS if you want my full aging routine and I'll send it straight to you. Just make sure you're following me first so it actually sends. And send this to your best friend."
+    }
+   ],
+   "script": "I don't know who this woman is, but I would fly her to Bora Bora and rub her feet because I look like a glazed donut after following her advice for two weeks. Just watch. Cheap [stuff] from [store] that works just as well as the luxury stuff, if not better, plus the exact order to put it on. And if you're over 40, you're gonna wanna save this list. Quick context, I'm 60 and a skincare specialist, so you can trust me on these. [Luxury vitamin C serum] costs $185, [store] Vitamin C Serum costs $9.99. And this is what got me: right on the box, it says 15% vitamin C, 1% vitamin E and ferulic acid. That's the same three ingredients [luxury] is known for. This one goes on first. It's the thinnest thing in the routine, and it works best on clean skin with nothing blocking it. [Luxury hydrating serum] is $40 for the big bottle, [store] Hyaluronic Moisture Boost Serum is $8.99. It's built around hyaluronic acid, and there are only five ingredients in the whole thing. Put this on next while your skin's still damp so it grabs that water and locks it in. [Luxury moisturizer] is $48 for 1.7 ounces, [store] Ultra Hydrating Gel Moisturizer is under $10. Same aloe, same hyaluronic acid, same tea, milk thistle and birch extract. After 50, your skin hangs on to less water and a gel cream like this hydrates without feeling heavy. Smooth on a thin layer after that to seal both serums in. [Luxury sunscreen] is $38, [store] Daily Facial Sunscreen is $8.99. Same silicone gels and two of the same sunscreen filters. Sunscreen always goes on last every single morning because it has to sit on top and protect everything underneath. Okay, but I saved the best dupe for last. If you're over 40 and your skin started looking dull, rough, uneven or textured, this is the one I really need you to pay attention to. Because you can spend hundreds on fancy skincare, but if your skin is dull and uneven underneath, none of it is gonna look as smooth as it should. And every woman over 50 knows exactly what I mean. That's why I keep going back to these [toner pads] from one of my favorite Korean skincare brands. [ingredient + benefit claims]. When I stay consistent with them, my skin looks smoother, brighter and more polished. You get 100 pads in a jar, so it lasts me months. The Amazon link is in my bio, or you can just search [product] on Amazon. Watching on Facebook, it's in the description below. Comment GLASS if you want my full aging routine, and I'll send it straight to you. Just make sure you're following me first so it actually sends. And send this to your best friend. She needs to see it too.",
+   "caption": "link + 'Link in bio 🥰' + 5 hashtags (#syntheticperformer #affiliate #antiaging ...); the sell is spoken, not written",
+   "sales_tactic": "dupe price-anchor list (luxury $ vs store $) builds trust, then the one real affiliate product 'saved for last'; double CTA: link in bio (product) + comment keyword (routine DM); follow-gate; send-to-a-friend",
+   "psych_trigger": "curiosity (third-party testimonial hook 'I don't know who this woman is'), identification ('if you're over 40/50'), authority ('I'm 60 and a skincare specialist'), savings relief, open loop ('saved the best for last')",
+   "pain": "dull, rough, uneven skin after 40; overspending on luxury skincare",
+   "solution": "cheap equivalents in the right order, then one hero product (lands ~95 s, before the CTA)",
+   "sound": "voiceover/selfie talk, store ambience, no music bed",
+   "text_style": "word-by-word bold condensed caps, white with one cyan key word, centered lower third; luxury price tile top-left (white card, red price)",
+   "cut_rhythm": "selfie talk segments 5-10 s, product beats ~15-20 s each with jump cuts every 2-4 s",
+   "emotion": "relief, trust",
+   "interaction_ask": "comment keyword + link in bio + share to a friend",
+   "our_fit": "GBL long form or 60-90 s cut: host (different race/look, 60 label) outside a different store; dupe beats become a brow/face routine list with NO brand or store names (6.5); the 'saved for last' hero = Solae stamp with approved fact only; Comment BROWS (IG) / caption link (FB, D-097). Drop profanity and the 'skincare specialist' credential (invented, 5.2).",
+   "note": "D-100: recreate close (script, beats, text, pacing, sales move); change only avatar race/look and background; health/product lines become approved facts (6.2); never their footage, voice, audio or face; no other brand/store names (6.5).",
+   "rank": 2
+  },
+  {
+   "id": "VH-1217-G4",
+   "spy_id": "SPY-20261217-2",
+   "url": "https://www.instagram.com/reel/DgxgKOtRl1r/",
+   "creator": "ezekiel.charles.tips (AI content)",
+   "views": 139785,
+   "likes": 4053,
+   "comments": 1092,
+   "shares": 2514,
+   "shares_note": "2,317 sends + 197 reposts",
+   "posted": "2026-12-10",
+   "outlier": "7x",
+   "length_s": 139,
+   "hook_text": "word-by-word captions in white/teal bold on black boxes, lower-center: 'I'M 45 BUT...'",
+   "hook_spoken": "'I'm 45 but...' (woman being interviewed on a lit holiday street, partner beside her, interviewer's hand + mic in frame)",
+   "beats": [
+    {
+     "t": "0-10",
+     "seen": "night street interview: woman in cream faux-fur coat, sunglasses on head, with her husband; she reveals her age, he kisses her cheek, both laugh",
+     "framing": "medium two-shot, handheld, mic hand bottom right",
+     "text": "lower-center word captions: 'I'M 45 BUT' / 'MY HUSBAND JUST' / (expletive)"
+    },
+    {
+     "t": "10-20",
+     "seen": "split screen: top before/after face photos of a woman, bottom the host reacting ('never ever get...')",
+     "framing": "split top/bottom",
+     "text": "'NEVER EVER GET'"
+    },
+    {
+     "t": "20-40",
+     "seen": "host alone in a festive store entrance: 'so trust me'",
+     "framing": "selfie medium",
+     "text": "'SO TRUST ME'"
+    },
+    {
+     "t": "40-130",
+     "seen": "aisle walk, one product per beat held to camera, pointing at it (about 4-5 products)",
+     "framing": "selfie medium, shelves behind",
+     "text": "word captions + product name in large teal italic caps lower third"
+    },
+    {
+     "t": "130-139",
+     "seen": "store entrance, selfie close: CTA",
+     "framing": "selfie close",
+     "text": "'AND I'LL SEND...'"
+    }
+   ],
+   "script": "Partial (burned-in captions sampled; audio not transcribed): 'I'm 45 but... my husband just... [reaction]... never ever get [wrinkles]... so trust me... [product 1] as retinol... [product 2] the crinkly look is... no stinging... [product N]... comment [keyword] and I'll send [you the list].' Caption is auto alt-text only.",
+   "caption": "none useful (alt text)",
+   "sales_tactic": "age-reveal social proof -> drugstore product list -> comment keyword for the list (affiliate)",
+   "psych_trigger": "surprise (age reveal), social proof (husband reaction), authority ('trust me'), affordable-fix relief",
+   "pain": "wrinkles/crepey skin and expensive routines after 40",
+   "solution": "a short affordable product list shown on the shelf",
+   "emotion": "surprise, pride",
+   "interaction_ask": "comment keyword",
+   "sound": "street audio + voice",
+   "text_style": "word-by-word bold caps, white with teal key word, black box behind; product names large teal italic caps",
+   "cut_rhythm": "fast cuts every 1-3 s",
+   "our_fit": "GBL long form: Dee (62 label) street age-reveal with her partner (consent shown, 6.6), beauty-aisle walk with NO store or brand names except our product (6.5), one Solae stamp beat with the approved fact only ('stamp, press, done; fuller-looking brows in seconds; no steady hand needed'), Comment BROWS; expletive removed; skin claims dropped",
+   "comments_per_1k": 7.81,
+   "rank": 3
+  },
   {
    "id": "VH-1217-G1",
    "url": "https://www.instagram.com/reel/Df3CnewJ2qJ/",
@@ -67,7 +299,9 @@
    "sound": "trending pop song",
    "text_style": "white bold sans with soft shadow, 2 lines, top third",
    "cut_rhythm": "cut every ~3 s",
-   "our_fit": "exact product match: Solae stamp (affiliate), keyword BROWS live"
+   "our_fit": "exact product match: Solae stamp (affiliate), keyword BROWS live",
+   "comments_per_1k": 0.47,
+   "rank": 4
   },
   {
    "id": "VH-1217-G2",
@@ -78,77 +312,24 @@
    "comments": 11732,
    "posted": "2026-12-07",
    "length_s": null,
-   "note": "AI 50+ woman talking-head selling toner pads, link in bio; 21 comments per 1k. Pack beats in the 17:47 run."
+   "note": "AI 50+ woman talking-head selling toner pads, link in bio; 21 comments per 1k. Pack beats in the 17:47 run. Removed from Instagram (link 'page isn't available', checked Dec 17 17:55 ET); ViralHunter numbers kept; no pack possible. Same creator/template packed as VH-1217-G6.",
+   "availability": "Removed from Instagram (link 'page isn't available', checked Dec 17 17:55 ET); ViralHunter numbers kept; no pack possible.",
+   "ig_code_viralhunter": "DgooQMjg694",
+   "comments_per_1k": 21.04,
+   "rank": 5
   },
   {
    "id": "VH-1217-G3",
-   "url": "ig_4043705322604947594",
+   "url": "https://www.instagram.com/p/DgeIJECOWiK/",
    "creator": "elenaskintips",
    "views": 551965,
    "likes": 13038,
    "comments": 7456,
    "posted": "2026-12-03",
-   "note": "'Comment Glass' anti-aging routine; 13.5 comments per 1k. Pack beats in the 17:47 run."
-  },
-  {
-   "id": "VH-1217-G4",
-   "spy_id": "SPY-20261217-2",
-   "url": "https://www.instagram.com/reel/DgxgKOtRl1r/",
-   "creator": "ezekiel.charles.tips (AI content)",
-   "views": 139785,
-   "likes": 4053,
-   "comments": 1092,
-   "shares": 2514,
-   "shares_note": "2,317 sends + 197 reposts",
-   "posted": "2026-12-10",
-   "outlier": "7x",
-   "length_s": 139,
-   "hook_text": "word-by-word captions in white/teal bold on black boxes, lower-center: 'I'M 45 BUT...'",
-   "hook_spoken": "'I'm 45 but...' (woman being interviewed on a lit holiday street, partner beside her, interviewer's hand + mic in frame)",
-   "beats": [
-    {
-     "t": "0-10",
-     "seen": "night street interview: woman in cream faux-fur coat, sunglasses on head, with her husband; she reveals her age, he kisses her cheek, both laugh",
-     "framing": "medium two-shot, handheld, mic hand bottom right",
-     "text": "lower-center word captions: 'I'M 45 BUT' / 'MY HUSBAND JUST' / (expletive)"
-    },
-    {
-     "t": "10-20",
-     "seen": "split screen: top before/after face photos of a woman, bottom the host reacting ('never ever get...')",
-     "framing": "split top/bottom",
-     "text": "'NEVER EVER GET'"
-    },
-    {
-     "t": "20-40",
-     "seen": "host alone in a festive store entrance: 'so trust me'",
-     "framing": "selfie medium",
-     "text": "'SO TRUST ME'"
-    },
-    {
-     "t": "40-130",
-     "seen": "aisle walk, one product per beat held to camera, pointing at it (about 4-5 products)",
-     "framing": "selfie medium, shelves behind",
-     "text": "word captions + product name in large teal italic caps lower third"
-    },
-    {
-     "t": "130-139",
-     "seen": "store entrance, selfie close: CTA",
-     "framing": "selfie close",
-     "text": "'AND I'LL SEND...'"
-    }
-   ],
-   "script": "Partial (burned-in captions sampled; audio not transcribed): 'I'm 45 but... my husband just... [reaction]... never ever get [wrinkles]... so trust me... [product 1] as retinol... [product 2] the crinkly look is... no stinging... [product N]... comment [keyword] and I'll send [you the list].' Caption is auto alt-text only.",
-   "caption": "none useful (alt text)",
-   "sales_tactic": "age-reveal social proof -> drugstore product list -> comment keyword for the list (affiliate)",
-   "psych_trigger": "surprise (age reveal), social proof (husband reaction), authority ('trust me'), affordable-fix relief",
-   "pain": "wrinkles/crepey skin and expensive routines after 40",
-   "solution": "a short affordable product list shown on the shelf",
-   "emotion": "surprise, pride",
-   "interaction_ask": "comment keyword",
-   "sound": "street audio + voice",
-   "text_style": "word-by-word bold caps, white with teal key word, black box behind; product names large teal italic caps",
-   "cut_rhythm": "fast cuts every 1-3 s",
-   "our_fit": "GBL long form: Dee (62 label) street age-reveal with her partner (consent shown, 6.6), beauty-aisle walk with NO store or brand names except our product (6.5), one Solae stamp beat with the approved fact only ('stamp, press, done; fuller-looking brows in seconds; no steady hand needed'), Comment BROWS; expletive removed; skin claims dropped"
+   "note": "'Comment Glass' anti-aging routine; 13.5 comments per 1k. Pack beats in the 17:47 run. Removed from Instagram (link 'page isn't available', checked Dec 17 17:55 ET); ViralHunter numbers kept; no pack possible.",
+   "availability": "Removed from Instagram (link 'page isn't available', checked Dec 17 17:55 ET); ViralHunter numbers kept; no pack possible.",
+   "comments_per_1k": 13.51,
+   "rank": 6
   },
   {
    "id": "AD-1217-G5",
@@ -180,65 +361,177 @@
    "emotion": "relief",
    "interaction_ask": "shop / comment BROWS",
    "note": "PAID proof only (no D-076 interaction counts): use as a GBL hook line, not as a recreate reference until an organic match is found",
-   "our_fit": "Marisol (54 label) 'Your brows changed after 50. Your pencil didn't.' -> Solae stamp approved fact -> Comment BROWS"
+   "our_fit": "Marisol (54 label) 'Your brows changed after 50. Your pencil didn't.' -> Solae stamp approved fact -> Comment BROWS",
+   "rank": 7
   }
  ],
  "MSL": [
   {
-   "id": "VH-1217-M1",
-   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
-   "creator": "lena.livewell.longevity (AI-generated profile)",
-   "views": 1427437,
-   "likes": 32117,
-   "comments": 1620,
-   "posted": "2026-12-03",
-   "length_s": 8,
-   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
-   "hook_spoken": "none (music)",
+   "id": "VH-1217-M8",
+   "url": "https://www.instagram.com/reel/Dgsp8jbh8n8/",
+   "creator": "ken.remedie (AI content)",
+   "bucket_note": "found in ViralHunter's Beauty bucket; topic is a mobility/back-pain home remedy, so it belongs to MSL",
+   "views": 291710,
+   "likes": 10424,
+   "comments": 4076,
+   "posted": "2026-12-08",
+   "length_s": 28,
+   "comments_per_1k": 13.97,
+   "ig_seen_dec17": {
+    "likes": 12900,
+    "comments": 5312,
+    "reposts": 367,
+    "sends": 5641
+   },
+   "hook_text": "none on frame 1 (visual hook: man picks an ice cube out of a glass bowl on the floor)",
+   "hook_spoken": "(not transcribed; opening line over the ice-cube pick-up)",
+   "beats": [
+    {
+     "t": "0-3.5",
+     "seen": "50s man in grey tee and black shorts on a grey sofa, picks an ice cube from a glass bowl at his feet; tall window + plant",
+     "framing": "medium wide, low angle",
+     "text": "word captions lower-center (white serif, lowercase)",
+     "spoken": "opening line"
+    },
+    {
+     "t": "3.5-6.5",
+     "seen": "he holds the ice cube to the back of his knee",
+     "framing": "medium",
+     "text": "'seconds.'",
+     "spoken": "... for [N] seconds."
+    },
+    {
+     "t": "6.5-10",
+     "seen": "talks to camera holding knee",
+     "framing": "medium close",
+     "text": "'a healed patient'",
+     "spoken": "authority/story line about a patient"
+    },
+    {
+     "t": "10-13",
+     "seen": "points at ice resting on the back of the knee",
+     "framing": "close, top-down on knee",
+     "text": "word caption",
+     "spoken": "shows the exact spot"
+    },
+    {
+     "t": "13-16",
+     "seen": "talks, ice on knee",
+     "framing": "close",
+     "text": "'lower back. That'",
+     "spoken": "links the spot to lower-back relief"
+    },
+    {
+     "t": "16-20",
+     "seen": "wide seated shot, city window",
+     "framing": "wide",
+     "text": "'teach folks. If'",
+     "spoken": "'I teach folks...'"
+    },
+    {
+     "t": "20-24",
+     "seen": "places ice, face close",
+     "framing": "extreme close",
+     "text": "'and make sure'",
+     "spoken": "instruction"
+    },
+    {
+     "t": "24-28",
+     "seen": "return to opening shot (loop)",
+     "framing": "medium wide",
+     "text": "captions",
+     "spoken": "close + CTA"
+    }
+   ],
+   "script": "Partial (burned-in captions sampled; audio not transcribed): '... [hold ice behind the knee] ... seconds. ... a healed patient ... lower back. That ... teach folks. If ... and make sure ...'",
+   "caption": "Comment “YES” to get more wellness tricks like this 🧊 + 5 hashtags",
+   "sales_tactic": "comment keyword for more tricks (DM list); no product shown",
+   "psych_trigger": "curiosity (odd remedy: ice behind the knee), authority ('patient', 'I teach folks'), quick relief",
+   "pain": "lower-back pain",
+   "solution": "30-second at-home trick shown from second 3",
+   "sound": "voice, no music",
+   "text_style": "lowercase white serif word captions, no box, lower-center",
+   "cut_rhythm": "cut every 3-4 s, alternating wide/close",
+   "emotion": "curiosity, relief",
+   "interaction_ask": "comment keyword",
+   "compliance": "HIGH RISK: the remedy is a health claim not in 6.2. Recreate only the structure (odd household-object trick, authority tone, comment YES/STRONG) with an approved fact (e.g. a gentle mobility move), never the ice-for-back-pain claim.",
+   "our_fit": "MSL: Ray (different race/look) on a different sofa by a window, same shot order and caption style; trick swapped for an approved mobility move",
+   "note": "D-100: recreate close (script, beats, text, pacing, sales move); change only avatar race/look and background; health/product lines become approved facts (6.2); never their footage, voice, audio or face; no other brand/store names (6.5).",
+   "rank": 1
+  },
+  {
+   "id": "VH-1217-M6",
+   "spy_id": "SPY-20261217-1",
+   "url": "https://www.instagram.com/reel/Dg7Pkx0tlJg/",
+   "creator": "susan.healthy (AI content)",
+   "views": 858944,
+   "likes": 14500,
+   "comments": 4573,
+   "shares": 31937,
+   "shares_note": "30.8K sends + 1,137 reposts",
+   "posted": "2026-12-14",
+   "outlier": "20x",
+   "length_s": 62,
+   "hook_text": "word-by-word white bold captions center ('This...' / 'to the human...'), frame 1 shows a spoon pouring liquid into the mouth of a clear anatomical torso model",
+   "hook_spoken": "'This [is what happens] to the human [body when...]' (spoken over the pour demo; exact words partly unreadable, captions sampled)",
    "beats": [
     {
      "t": "0-6",
-     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
-     "framing": "static wide side view, full body",
-     "text": "top: muscle-map graphic"
+     "seen": "kitchen; host (headscarf, glasses, blue tee) behind a life-size clear torso model; she spoons/pours liquid into its mouth and it runs down a clear tube into the stomach",
+     "framing": "close, model fills frame, host face upper right",
+     "text": "center word-by-word: 'This... to the human...'"
     },
     {
-     "t": "6-8.4",
-     "seen": "same move continues",
-     "framing": "same",
-     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+     "t": "6-12",
+     "seen": "water bottle upended into the model; red fluid in the stomach; she explains 'how much alcohol the average person...'",
+     "framing": "medium, model center, host left",
+     "text": "center: 'much ALCOHOL / the average person' (key word bigger)"
+    },
+    {
+     "t": "12-20",
+     "seen": "'Number one': two models side by side; liquid with purple pieces in the torso; she points",
+     "framing": "selfie-style medium",
+     "text": "'Number one, alcohol is a group... to SEVEN different...' / 'you are never...'"
+    },
+    {
+     "t": "20-30",
+     "seen": "she holds a pink brain model next to a wrinkled grey one, then dips a brain model into a jar of water ('your brain'), compares both ('decrease both')",
+     "framing": "close, props held to camera",
+     "text": "'prevents' / 'your BRAIN.' / 'DECREASE both'"
+    },
+    {
+     "t": "30-38",
+     "seen": "'Number four': she puts a sleep mask on the model",
+     "framing": "close",
+     "text": "'Number four,'"
+    },
+    {
+     "t": "38-44",
+     "seen": "'Last but certainly not least': wooden box pouring sand like an hourglass",
+     "framing": "medium",
+     "text": "'Last but certainly not...'"
+    },
+    {
+     "t": "44-62",
+     "seen": "selfie close in the kitchen, model in background on the counter: CTA",
+     "framing": "handheld selfie, chest-up",
+     "text": "'you probably want to give your [body a reset]...' / 'and the shopping [lists]...' / 'Otherwise,...'"
     }
    ],
-   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
-   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE",
-   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
-   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
-   "pain": "crunches hurt the neck and back / core feels weak after 50",
-   "solution": "one slow plank knee-drive move works the whole core",
-   "sound": "upbeat instrumental",
-   "text_style": "white bold + yellow keyword, bottom center",
-   "cut_rhythm": "single continuous shot",
-   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine), host Linda"
-  },
-  {
-   "id": "VH-1217-M2",
-   "url": "https://www.instagram.com/reel/Dg9BaUSxW2m/",
-   "creator": "patricia_morgan52",
-   "views": 854770,
-   "likes": 32336,
-   "comments": 1216,
-   "posted": "2026-12-15",
-   "note": "'I'M 52... and people still can't believe it' age-reveal; pack in the 17:47 run."
-  },
-  {
-   "id": "VH-1217-M3",
-   "url": "https://www.instagram.com/reel/DgjDLzTwTsg/",
-   "creator": "lena.livewell.longevity",
-   "views": 374060,
-   "likes": 14133,
-   "comments": 527,
-   "posted": "2026-12-05",
-   "note": "'Who needs a gym when you have a door frame?' Myth -> Reality; pack in the 17:47 run."
+   "script": "Partial (burned-in captions sampled every 2-8 s; audio not transcribed, no download): 'This [is what drinking does] to the human [body]... how much alcohol the average person [drinks]... Number one, alcohol is a group [1 carcinogen?]... [linked] to seven different [cancers]... you are never... [it] prevents... your brain... decrease[s] both... Number four, [sleep]... Last but certainly not least, [time / aging]... you probably want to give your [body a reset]... [comment PLAN and I'll send you the recipe book] and the shopping [lists]... Otherwise...'. Caption: 'Comment \"plan\" and I'll send you my full recipe book with the 7-day debloat plan and the shopping lists already written.'",
+   "caption": "keyword first line (Comment plan) -> what they get (recipe book, 7-day plan, shopping lists)",
+   "sales_tactic": "comment keyword -> free recipe book/plan in DM (lead magnet, likely upsell)",
+   "psych_trigger": "surprise (visual prop demo), authority (numbered facts), fear-then-relief, curiosity",
+   "pain": "an everyday habit quietly harming the body (alcohol)",
+   "solution": "a 7-day reset plan with recipes and shopping lists (offered at 44 s)",
+   "emotion": "surprise -> relief",
+   "interaction_ask": "comment keyword + send",
+   "sound": "voiceover, no music bed audible",
+   "text_style": "word-by-word white bold sans center, key word larger/bolder",
+   "cut_rhythm": "cut every 3-6 s with a new prop",
+   "our_fit": "structure only for the claims: every health line must become an approved fact (6.2) -> MSL 'what your evening routine does' with our own body-model prop, magnesium approved fact + doctor line, keyword WINDDOWN (free wind-down checklist). Host Linda, different look, different kitchen. No alcohol/cancer/brain claims.",
+   "comments_per_1k": 5.32,
+   "rank": 2
   },
   {
    "id": "VH-1217-M4",
@@ -298,7 +591,59 @@
    "sound": "upbeat confident trending instrumental",
    "text_style": "center white bold with drop shadow (hook); top all-caps white, then top all-caps yellow with black outline + emoji (CTA)",
    "cut_rhythm": "one hard cut on the thrown object; otherwise one static shot",
-   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine); host Ray (on-screen '68' is a label for our cast member, Part 5.2), different race/look, different doorway/home; no health claims needed"
+   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine); host Ray (on-screen '68' is a label for our cast member, Part 5.2), different race/look, different doorway/home; no health claims needed",
+   "comments_per_1k": 4.83,
+   "rank": 3
+  },
+  {
+   "id": "VH-1217-M7",
+   "url": "https://www.instagram.com/reel/DgxNjLdpMNN/",
+   "creator": "lena.livewell.longevity (AI-generated profile)",
+   "views": 298727,
+   "likes": 6441,
+   "comments": 1001,
+   "posted": "2026-12-10",
+   "length_s": 8.4,
+   "comments_per_1k": 3.35,
+   "ig_seen_dec17": {
+    "likes": 6441,
+    "comments": 1600,
+    "reposts": 113,
+    "sends": 2762
+   },
+   "hook_text": "'I'm 58.' (large white bold) + 'ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT. 🔥' centered mid-frame, white bold caps",
+   "hook_spoken": "none (no voiceover; text-only)",
+   "beats": [
+    {
+     "t": "0-5.5",
+     "seen": "fit 58-label woman in navy sports set doing forearm plank to pike on a mat in a bright classic living room; floating inset top half: same move with red muscle diagram and 5 circular muscle icons",
+     "framing": "static wide side-on, floor level",
+     "text": "center hook stack (white bold), stays all video",
+     "spoken": ""
+    },
+    {
+     "t": "5.5-8.4",
+     "seen": "move continues (loop)",
+     "framing": "same",
+     "text": "adds lower text: 'Want my short ab routine?' + 'Comment CORE 👇' (white bold, larger second line)",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken script. On-screen: I'm 58. / ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT. 🔥 / Want my short ab routine? / Comment CORE 👇",
+   "caption": "Hook repeated in caps -> 'Ladies, after menopause...' story -> move name + sets x reps + rest -> muscles list (✨ bullets) -> how-to cues -> 'If you're just starting...' -> 📌 Save this -> age/values line -> product mention ('Alongside exercise, good nutrition and recovery... ' leads into her supplement plug, same as her door-frame reel: liposomal NAD+)",
+   "sales_tactic": "comment keyword for the routine (DM) + soft supplement mention in caption",
+   "psych_trigger": "identification (age label 58, 'after menopause'), surprise (body at 58), simplicity ('one move, no crunches')",
+   "pain": "core feels weak/unstable after menopause; crunches hurt",
+   "solution": "one move shown from second 0",
+   "sound": "music only (no voiceover)",
+   "text_style": "white bold sans caps, centered, no box; muscle-diagram inset with red highlights",
+   "cut_rhythm": "no cuts (one 8 s loop)",
+   "emotion": "admiration, pride",
+   "interaction_ask": "comment keyword",
+   "our_fit": "MSL: our 58-label cast member (different race/look) in a different bright living room, same move, same inset diagram and text stack; Comment STRONG/MOVES per D-085 budget; no supplement claim except approved facts",
+   "note": "D-100: recreate close (script, beats, text, pacing, sales move); change only avatar race/look and background; health/product lines become approved facts (6.2); never their footage, voice, audio or face; no other brand/store names (6.5).",
+   "rank": 4,
+   "likes_note": "IG count Dec 17 (ViralHunter likes not captured)"
   },
   {
    "id": "VH-1217-M5",
@@ -382,79 +727,160 @@
    "sound": "calm upbeat instrumental (platform-licensed track)",
    "text_style": "white bold title case with soft shadow; move label top center, small timer note upper-left, CTA bottom center from 10.5 s",
    "cut_rhythm": "one continuous take, move changes every ~2.5 s",
-   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine); host Linda (58 label), different race/look, different kitchen; no claims"
+   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine); host Linda (58 label), different race/look, different kitchen; no claims",
+   "comments_per_1k": 2.61,
+   "rank": 5
   },
   {
-   "id": "VH-1217-M6",
-   "spy_id": "SPY-20261217-1",
-   "url": "https://www.instagram.com/reel/Dg7Pkx0tlJg/",
-   "creator": "susan.healthy (AI content)",
-   "views": 858944,
-   "likes": 14500,
-   "comments": 4573,
-   "shares": 31937,
-   "shares_note": "30.8K sends + 1,137 reposts",
-   "posted": "2026-12-14",
-   "outlier": "20x",
-   "length_s": 62,
-   "hook_text": "word-by-word white bold captions center ('This...' / 'to the human...'), frame 1 shows a spoon pouring liquid into the mouth of a clear anatomical torso model",
-   "hook_spoken": "'This [is what happens] to the human [body when...]' (spoken over the pour demo; exact words partly unreadable, captions sampled)",
+   "id": "VH-1217-M2",
+   "url": "https://www.instagram.com/reel/Dg9BaUSxW2m/",
+   "creator": "patricia_morgan52",
+   "views": 854770,
+   "likes": 32336,
+   "comments": 1216,
+   "posted": "2026-12-15",
+   "note": "'I'M 52... and people still can't believe it' age-reveal; pack in the 17:47 run. Packed 17:47 run.",
+   "length_s": 18.8,
+   "ig_seen_dec17": {
+    "likes": 41200,
+    "comments": 1513,
+    "reposts": 768,
+    "sends": 3468
+   },
+   "hook_text": "top-center white bold with shadow: 'I am 52 years old and I still feel young' + lower 'read caption 👇' (both fixed all video)",
+   "hook_spoken": "none audible in captions (selfie running, breathing)",
+   "beats": [
+    {
+     "t": "0-18.8",
+     "seen": "52-label woman jogging in the rain along a wet highway shoulder, earbuds, wet hair, swim/sports top, talking to camera at moments",
+     "framing": "one continuous handheld selfie, arm's length, slight bounce",
+     "text": "fixed top line + fixed 'read caption 👇' lower-center",
+     "spoken": "(no burned-in voice captions)"
+    }
+   ],
+   "script": "No spoken script captured; message is on-screen + caption.",
+   "caption": "✨ I'M 52… AND PEOPLE STILL CAN'T BELIEVE IT! 🤫 -> 'They keep asking me, what's your secret?' -> reveals a face cream by name -> ingredient list -> 'celebrate yourself at every age' -> 'Click the link in my BIO or STORY' -> question CTA 'would you have guessed I'm 52? 😉'",
+   "sales_tactic": "age-reveal + 'read caption' pushes viewers into a caption that sells a skin cream via bio link; question CTA farms comments",
+   "psych_trigger": "surprise/disbelief (age), curiosity ('read caption'), identification",
+   "pain": "looking/feeling older",
+   "solution": "skincare 'secret' revealed in the caption",
+   "sound": "trending audio/music (no voiceover)",
+   "text_style": "white bold sans, soft shadow, no box",
+   "cut_rhythm": "no cuts",
+   "emotion": "admiration, curiosity",
+   "interaction_ask": "question ('would you have guessed?') + bio link",
+   "fit_note": "Sales move is skincare: best recreated on GBL (library row is already in 'beauty'). Swimwear swapped for sports top (6.6); cream claims -> Solae approved facts.",
+   "comments_per_1k": 1.42,
+   "rank": 6
+  },
+  {
+   "id": "VH-1217-M3",
+   "url": "https://www.instagram.com/reel/DgjDLzTwTsg/",
+   "creator": "lena.livewell.longevity",
+   "views": 374060,
+   "likes": 14133,
+   "comments": 527,
+   "posted": "2026-12-05",
+   "note": "'Who needs a gym when you have a door frame?' Myth -> Reality; pack in the 17:47 run. Packed 17:47 run.",
+   "length_s": 21.9,
+   "ig_seen_dec17": {
+    "likes": 18600,
+    "comments": 759,
+    "reposts": 609,
+    "sends": 7556
+   },
+   "hook_text": "(caption headline) I'M 58. WHO NEEDS A GYM WHEN YOU HAVE A DOOR FRAME? 😂💪; frame 1 = move + muscle-diagram inset top-left, no overlay text until ~6 s",
+   "hook_spoken": "none (music only)",
+   "beats": [
+    {
+     "t": "0-5.5",
+     "seen": "58-label woman in white sports set does supported single-leg tiptoe squat holding the door frame of a white hallway",
+     "framing": "static wide front",
+     "text": "inset top-left: same move with red muscle diagram",
+     "spoken": ""
+    },
+    {
+     "t": "5.5-11",
+     "seen": "supported deep side lunge holding the frame, back to camera",
+     "framing": "static wide, rear 3/4",
+     "text": "'Want my 4-move home routine?' + 'Comment MOVES 👇' lower-center white bold (stays to end); inset moves top-center",
+     "spoken": ""
+    },
+    {
+     "t": "11-16.5",
+     "seen": "seated wide-straddle side bend / seated single-leg raise on the floor by the door",
+     "framing": "static wide side",
+     "text": "same CTA + inset",
+     "spoken": ""
+    },
+    {
+     "t": "16.5-21.9",
+     "seen": "seated single-leg raises, then loop back to tiptoe squat",
+     "framing": "static wide",
+     "text": "same CTA + inset",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken script. On-screen: Want my 4-move home routine? / Comment MOVES 👇",
+   "caption": "Headline in caps -> 'Ladies, staying strong after 50 doesn't have to be expensive' -> 'No machines. No fancy equipment.' -> numbered 4 moves with muscles -> 'Start slowly...' -> 📌 Save this -> 'At 58, I want strong legs...' -> supplement plug (liposomal NAD+ in her morning routine)",
+   "sales_tactic": "comment keyword for the routine + supplement plug in caption",
+   "psych_trigger": "identification (58, after 50), humor ('who needs a gym'), no-cost relief",
+   "pain": "weak legs, no gym, getting older",
+   "solution": "4 door-frame moves shown from 0 s",
+   "sound": "music only",
+   "text_style": "white bold sans, centered lower third, no box; muscle-diagram inset with red highlights",
+   "cut_rhythm": "4 shots of ~5.5 s",
+   "emotion": "admiration, amusement",
+   "interaction_ask": "comment keyword",
+   "our_fit": "MSL: our 58-label cast member (different race/look) in a different hallway/door frame, same 4 moves and order, same text and inset; Comment MOVES/STRONG; NAD+ only if in 6.2",
+   "comments_per_1k": 1.41,
+   "rank": 7
+  },
+  {
+   "id": "VH-1217-M1",
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "creator": "lena.livewell.longevity (AI-generated profile)",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "posted": "2026-12-03",
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "hook_spoken": "none (music)",
    "beats": [
     {
      "t": "0-6",
-     "seen": "kitchen; host (headscarf, glasses, blue tee) behind a life-size clear torso model; she spoons/pours liquid into its mouth and it runs down a clear tube into the stomach",
-     "framing": "close, model fills frame, host face upper right",
-     "text": "center word-by-word: 'This... to the human...'"
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
     },
     {
-     "t": "6-12",
-     "seen": "water bottle upended into the model; red fluid in the stomach; she explains 'how much alcohol the average person...'",
-     "framing": "medium, model center, host left",
-     "text": "center: 'much ALCOHOL / the average person' (key word bigger)"
-    },
-    {
-     "t": "12-20",
-     "seen": "'Number one': two models side by side; liquid with purple pieces in the torso; she points",
-     "framing": "selfie-style medium",
-     "text": "'Number one, alcohol is a group... to SEVEN different...' / 'you are never...'"
-    },
-    {
-     "t": "20-30",
-     "seen": "she holds a pink brain model next to a wrinkled grey one, then dips a brain model into a jar of water ('your brain'), compares both ('decrease both')",
-     "framing": "close, props held to camera",
-     "text": "'prevents' / 'your BRAIN.' / 'DECREASE both'"
-    },
-    {
-     "t": "30-38",
-     "seen": "'Number four': she puts a sleep mask on the model",
-     "framing": "close",
-     "text": "'Number four,'"
-    },
-    {
-     "t": "38-44",
-     "seen": "'Last but certainly not least': wooden box pouring sand like an hourglass",
-     "framing": "medium",
-     "text": "'Last but certainly not...'"
-    },
-    {
-     "t": "44-62",
-     "seen": "selfie close in the kitchen, model in background on the counter: CTA",
-     "framing": "handheld selfie, chest-up",
-     "text": "'you probably want to give your [body a reset]...' / 'and the shopping [lists]...' / 'Otherwise,...'"
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
     }
    ],
-   "script": "Partial (burned-in captions sampled every 2-8 s; audio not transcribed, no download): 'This [is what drinking does] to the human [body]... how much alcohol the average person [drinks]... Number one, alcohol is a group [1 carcinogen?]... [linked] to seven different [cancers]... you are never... [it] prevents... your brain... decrease[s] both... Number four, [sleep]... Last but certainly not least, [time / aging]... you probably want to give your [body a reset]... [comment PLAN and I'll send you the recipe book] and the shopping [lists]... Otherwise...'. Caption: 'Comment \"plan\" and I'll send you my full recipe book with the 7-day debloat plan and the shopping lists already written.'",
-   "caption": "keyword first line (Comment plan) -> what they get (recipe book, 7-day plan, shopping lists)",
-   "sales_tactic": "comment keyword -> free recipe book/plan in DM (lead magnet, likely upsell)",
-   "psych_trigger": "surprise (visual prop demo), authority (numbered facts), fear-then-relief, curiosity",
-   "pain": "an everyday habit quietly harming the body (alcohol)",
-   "solution": "a 7-day reset plan with recipes and shopping lists (offered at 44 s)",
-   "emotion": "surprise -> relief",
-   "interaction_ask": "comment keyword + send",
-   "sound": "voiceover, no music bed audible",
-   "text_style": "word-by-word white bold sans center, key word larger/bolder",
-   "cut_rhythm": "cut every 3-6 s with a new prop",
-   "our_fit": "structure only for the claims: every health line must become an approved fact (6.2) -> MSL 'what your evening routine does' with our own body-model prop, magnesium approved fact + doctor line, keyword WINDDOWN (free wind-down checklist). Host Linda, different look, different kitchen. No alcohol/cancer/brain claims."
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "sound": "upbeat instrumental",
+   "text_style": "white bold + yellow keyword, bottom center",
+   "cut_rhythm": "single continuous shot",
+   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine), host Linda",
+   "comments_per_1k": 1.13,
+   "rank": 8
   }
+ ],
+ "cold_styles": [
+  "Brow before/after transformation without a keyword CTA (thebrowshortcut DgjAAb0CYFk: 2.2M views, 243 comments, 0.11/1k): views without interaction, fails D-076.",
+  "Pure longevity talking-head lists (@live_longer_lab, 1.5-2.7M views, 0.3-0.7 comments/1k): reach but weak interaction.",
+  "Mind & Sleep Lab bucket overall: 11 of 699 videos in 21 days pass D-076 (vs 49 of 1,200 Beauty); MSL interaction leaders are AI fitness-age reveals (lena.livewell) and remedy tricks (ken.remedie)."
+ ],
+ "watch": [
+  "Jiyu-partner affiliate reels (diaryofdarlene, elenaskintips) are being removed from IG within ~10 days (3 of 3 checked gone); the format still pulls 9-21 comments per 1k. Recreate from the pack, don't rely on the link."
  ]
 }
