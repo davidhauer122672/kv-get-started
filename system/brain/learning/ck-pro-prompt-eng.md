@@ -39,3 +39,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): 3 packets (NT_E03, MSL_L01, GBL_X16) + 1 redo prompt naming the cause. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): Packets NT_E04, MSL_L02. MSL_L02 BLOCKed: STRONG is not in prompt_audit LIVE_KEYWORDS (qa_check has it) -> keyword kept off the packet. Candidate lesson: prompt_audit.py and qa_check.py keyword lists differ (STRONG); propose syncing them.
+
+- 2026-12-16 (evening review 21:13 ET, Brain): keyword-list mismatch is a tool fix, not a lesson: filed as P-029 for David.

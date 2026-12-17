@@ -50,3 +50,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (evening review 21:13 ET, Brain): own-comment subtraction lesson PROMOTED (40+ rows).
 
 - 2026-12-16 (production 19:41, Dec 17 items): GBL_R50 RISING (3,023 views ~6 h, skip 24.5%) but 5.0 interactions/1k; FB 0 reactions on 42 posts since Dec 13; MSL-IG-1 gate failed (bottom avg 120). Candidate lesson: Windsor media_comments_count includes our own first comment, so every post shows >= 1; subtract it before scoring (evidence: 30 of 34 IG rows show exactly 1).
+
+- 2026-12-16 (evening review 21:13 ET): best GBL_R50 IG 3,082 views, 8 likes, 1 save, 13.8 s avg, skip 24.6% (reach riser, ~3 interactions/1k); worst MSL_JA16F FB 5 impressions (aged posts: MSL_L01 IG 27 views at ~14 h, skip 83%). 24 h (Dec 15): GBL_R43 1,486 / 14 likes (0.94% like rate passes, skip 27% fails); GBL_X14 0.37% FAIL; MSL IG R31 561 / JA15I 112 / X20 118 FAIL; TikTok GBL_R47 294 (2.0%) the only pass, rest < 250 FAIL. 72 h (Dec 13): no WINNER (0 keyword comments, 0 clicks, 0 follows). Organic IG comments Dec 9-16: 1 (emoji spam, lkk60675 on a GBL post). Candidate lesson: none (MSL IG low reach logged as PROVEN observation in knowledge.md; own-comment subtraction is already active).
+
+- 2026-12-16 (evening review 21:13 ET, Brain): production run's own-comment candidate is a duplicate of the lesson promoted Dec 15 (already active); no change.

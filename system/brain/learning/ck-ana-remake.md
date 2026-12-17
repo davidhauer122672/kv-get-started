@@ -34,3 +34,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (evening review 21:13 ET): no new RISING post under D-076 tonight (Dec 14 risers have 0 organic comments; GBL_R33 qualifies only on 1 save over a zero median), so no new G5 brief; Dec 16-18 already carry GBL_R33 x3, GBL_R15 part 6, GBL_R26 2/3 and 3/3, each ending on the GBL follow reason. Watch GBL_R43 at 24 h (0.95% like rate). Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): G5 briefs: GBL_R50 1/3 (GBL_R57) + 2/3 Dec 18 TT + 3/3 Dec 19 FB; DgtSQqVh3VW 1/3 (GBL_R58); GBL_R47 1/3 (GBL_R62); GBL_R33 2/3 (GBL_R61). Candidate lesson: none.
+
+- 2026-12-16 (evening review 21:13 ET): RISING GBL_R50 already carries its G5 trio (R57 Dec 17 IG, Dec 18 GBL TT, Dec 19 GBL FB) from the 19:41 run, each ending on the GBL follow reason; no second brief. Early TikTok riser GBL_R56 (183 views, 3.8% likes at ~2 h): brief held until the 24 h read (D-076 needs interaction, not a 2 h read); if it holds >= 250 views and >= 2% likes, G5 1/3 = same pluck-or-grow chassis on new pairs for GBL TT Dec 19 (tier B), ending "one 30-second brow fix a day". Candidate lesson: none.

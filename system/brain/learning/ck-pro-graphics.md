@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-16) The MSL follow line "Follow: a new bedtime swap every night" needs a manual line break on end cards at 48 px, or "night" orphans (8 MSL end cards on Dec 17 items).
 
 ## Improvement Policies
 (none)
@@ -28,3 +28,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): NT title card + AI-animated label; end cards carry the follow reason. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): End cards: "Follow: a new bedtime swap every night" wrapped an orphan "night" at 48 px on 8 MSL videos; split into 2 lines. Candidate lesson: MSL follow line needs a manual line break on end cards.
+
+- 2026-12-16 (evening review 21:13 ET, Brain): MSL follow-line manual break lesson PROMOTED (8 end cards).

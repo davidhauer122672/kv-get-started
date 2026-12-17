@@ -5,6 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (Dec 13, Brain, D-074) Talking long form and the 3 serif-test talking shorts: edit with system/longform/render_longform.py --plan, caption_style serif; per-beat loudness + 10 ms fades are automatic; run voice_check.py on all talking clips before the edit.
 - (2026-12-13) On cartoon duel footage set beat_y / end_y per footage set from a 0.1 s / mid / end frame check before rendering: the default beat_y 1180 sat on the characters on both the brain (MSL_X19 family) and brow (GBL_X12 family) clips; moved to 880 / 1560 and 1380 / 1560, frame check 22/22 clean (D-064 safe zone).
 - (2026-12-15) On the Dec 14 kitchen host clips (Joan/Linda JL1 footage) place the hook below the faces (hook_y ~890), not the default 400 (4 JL1 arms + MSL_F07 showed the hook over the faces on the first still check).
+- (2026-12-16) On full-body host clips put the hook below the waist line (hook_y >= 1000), and on clips where the host stands up check the frame after the stand, not frame 1 (5 host videos had the hook on hair at 300; MSL_F09 hook over Ray's face after standing).
 
 ## Improvement Policies
 (none)
@@ -38,3 +39,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (evening review 21:13 ET, Brain): host-clip hook_y lesson PROMOTED (5 items).
 
 - 2026-12-16 (production 19:41, Dec 17 items): Host clips: hook_y 300 sat on the hosts' hair on 5 videos; moved to 890/1010; MSL_F09 hook over Ray's face when he stands (380 -> 1150). Candidate lesson: on full-body host clips put the hook below the waist line (hook_y >= 1000), on standing-up shots check the frame after the stand, not frame 1 (evidence: 6 videos).
+
+- 2026-12-16 (evening review 21:13 ET, Brain): full-body host clip hook_y >= 1000 / check after the stand lesson PROMOTED (6 videos).

@@ -16,3 +16,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (evening review 21:13 ET): JL1 starts Dec 15 (ab_score.py: 0 pairs, too early). J5 transplant arm: no new arm item today; verdict stays Dec 21. G5 trio GBL_R15 (R43-45) and GBL_R26 (R47) post Dec 15, judged at 24 h. Candidate lesson: none.
 
 - 2026-12-15 (evening review 21:13 ET): JL1: ab_score.py --write = 0 scored pairs (pair 2026-12-15-A FB Joan arm 6 impressions < 100-view floor; pair B YouTube Joan arm not readable yet); too early. J5 verdict stays Dec 21. G5 trio of GBL_R15 at ~8-14 h: R43 IG 1,481/14 likes, R44 FB 19, R45 TT 189/5 likes; GBL_R26 remake R47 TT 294/6 likes; judged at 24 h tomorrow. Candidate lesson: none.
+
+- 2026-12-16 (evening review 21:13 ET): JL1: ab_score.py --write = 0 scored pairs of 4 posted (pair A FB arm 7 and 5 impressions < 100 floor on Dec 15 and 16; pair B YouTube arm not in Analytics yet); too early. Design unchanged. J5 verdict stays Dec 21. Sound test SOUND1 and D-098 Trial Reels: no arm posted yet (Trial Reels not queued, qa_check cap). Candidate lesson: none (pair A floor issue is a single-test observation, reported to David).

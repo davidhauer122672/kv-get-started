@@ -164,3 +164,20 @@ WATCH (1 day, not a lesson)
 - 2026-12-15 · GBL TikTok R45 (23 s duel, 2.6% likes) and R47 (9 s over-plucking how-to, 2.0%) are the first TikTok posts at
   the 2% engagement line; G5 remakes of GBL_R15 (R43 IG 0.95% like rate, week best on GBL IG) read better than the parent
   (0.74%). Re-read at 24 h.
+
+## Evening review 2026-12-16 (21:13 ET; Windsor IG/FB/TikTok/YouTube read ~02:2x UTC Dec 17, cache_age empty; YouTube Analytics only to Dec 14 uploads)
+PROVEN
+- 2026-12-16 · MSL Instagram low reach is now 3 days, 9 of 9 posts Dec 14-16 at 6-561 views (Dec 16: L01 27 at ~14 h, 83% skip;
+  JA16I 67 at ~9 h, 85% skip) vs GBL IG 1,357-3,082 the same day; MSL IG followers flat at 91. Cause still unknown from the cloud.
+- 2026-12-16 · GBL A01 duels keep the reach: GBL_R50 (part 6) 3,082 views, skip 24.6%, 13.8 s avg on 22.9 s = best GBL IG start since
+  GBL_R15; GBL_R49 1,357; GBL_R43 1,486 at 24 h. Interaction stays low (8 likes, 1 save on R50 = ~3/1k), 0 organic keyword comments.
+- 2026-12-16 · Facebook (both pages) 0 reactions, 0 comments on every readable post Dec 13-16 (now 45+ posts); D-097 caption links
+  drew 2 post clicks on day 1 (MSL_R37, GBL_R51).
+REJECTED
+- 2026-12-16 · Bottom posts convert nothing, 6th day: 0 organic keyword comments on any channel (only organic IG comment in 8 days was
+  emoji spam on a GBL post).
+WATCH (1 day, not a lesson)
+- 2026-12-16 · GBL TikTok GBL_R56 (G5 3/3 of GBL_R26, pluck-or-grow) 183 views, 7 likes (3.8%), 9.5 s avg at ~2 h = best early TikTok
+  read; GBL_R47 held 2.0% at 24 h (294 views). Re-read at 24 h.
+- 2026-12-16 · JL1 pair A: the Facebook arm read 7, 5 impressions (Dec 15, 16), under ab_score's 100-view floor both days, so pair A
+  cannot score while FB reach stays this low (test design unchanged; reported to David).

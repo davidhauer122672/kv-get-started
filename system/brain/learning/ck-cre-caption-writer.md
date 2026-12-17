@@ -5,6 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-09) When a fact is pulled from one item, grep the whole queue (captions, caption_tiktok, first comments, carousel configs) for the same idea the same run (GBL_R01, GBL_K01, GBL_R02).
 - (2026-12-09) Remake captions open with a new pain-point line, never the source winner's hook echo; batch remakes share no sentence (GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03, GBL_R01/R02/R03 shared lines).
 - (2026-12-12) Follow-first lines are the caption line most likely to collide (D-021): write each one fresh and scan it first against the page's 7-day set (evidence: PP_GBL_M10 0.85, PP_MSL_Df2ych 0.79, CEC_X06 1.00; most of the 27 production hits Dec 12).
+- (2026-12-16) When a rule lands after the 19:41 build, apply it to the already-queued next-day captions/first comments in the 03 ET shift before the first slot (D-092 on Dec 15, 2 items; D-096 pinned comments on Dec 16, 9 items, 9/9 PASS).
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: 3 minor incidents (Dec 9 held clause, Dec 10 21 collisions, Dec 11 "treats" block)). IP: run qa_check + caption_scan on own drafts before handoff and check the held-clause list; ck-cre-copy-mgr spot-checks 5 captions a day. Target: 0 compliance bounces. Window 2026-12-14 to 2026-12-28.
@@ -54,3 +55,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (improvement shift 03 ET): D-096-PIN-1 duel pinned comments on 9 Dec 16 items (4 IG first_comment, 5 FB first_comment_fb with the "on our Instagram" route); asset: "Duel pinned comment" section in prepackets/D092_caption_patterns.md. Result: 9 of 9 qa_check PASS, 0 bounces, 0 collisions. Candidate lesson: when a rule lands after the 19:41 build, apply it to the queued next-day items in the 03 ET shift before the first slot (evidence: D-092 on Dec 15, 2 items; D-096 on Dec 16, 9 items).
 
 - 2026-12-16 (production 19:41, Dec 17 items): Bottoms checklist-only (D-092); TikTok captions end Comment 1 or 2 + follow line; FB captions carry the WINDDOWN/BROWS-on-Instagram line + fb_links product link. NT caption missed the subscribe ask (qa BLOCK) and was fixed. Candidate lesson: kids captions need "Subscribe so you never miss an adventure" to pass the D-086 interaction check.
+
+- 2026-12-16 (evening review 21:13 ET, Brain): late-rule 03 ET pass lesson PROMOTED (11 items over D-092 and D-096); kids "Subscribe" ask REJECTED as a lesson (1 item; qa_check D-086 already enforces it).

@@ -2320,3 +2320,33 @@ Flow item). tiktok_tracker.py not run (rows read in-session only).
 | MSL_L02 | grok_video_v15_lite 8 s from still 1131b12d | Linda garage gym, heel raises at the wall, march in place, closed jar untouched on bench | 1 (cf341768), used | 8 |
 First-try usable 3 of 3. **Total 24 (balance 1,023.25 -> 999.25).** By tier: A 8 (MSL_L02), B 0, C 0; **kids 15.75 (NT_E04)**. 19 lane E re-cuts from 71 raw
 clips re-downloaded from Higgsfield history (0 credits). Pace: 999 left for Dec 17-31 = ~67/day, inside the 60/day week split.
+
+## Evening review 2026-12-16 (21:13 ET; ck-ana-lead + ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> Brain)
+Sources: Windsor instagram, facebook_organic, tiktok_organic, youtube read ~02:2x UTC Dec 17 (cache_age empty; on-request refresh not in the
+Windsor plan); YouTube Analytics rows only to Dec 14 uploads; TikTok account daily views for Dec 16 not in yet; Higgsfield balance read-only.
+Snapshot: system/metrics/2026-12-16.json (175 rows, Dec 9-16; rows outside tonight's window carried from Dec 15; own comments removed).
+**Volume (D-017):** 20 of 22 out by 21:15 + NT_E03; GBL_R53 (FB) and MSL_F07 (YT) due 21:22; CEC 0 of 3 (D-091). Creatine: MSL_L01 posted.
+| post | ch | funnel | format | result (age) | read |
+|---|---|---|---|---|---|
+| **GBL_R50** | IG | middle | A01 part 6 | **3,082 views, 8 likes, 1 save, 13.8 s avg, skip 24.6% (~8 h)** | best; reach riser (G5 trio already queued) |
+| GBL_R49 / X16 | IG | top/bottom | A01 | 1,357 (skip 33%) / 68 (~1 h) | 0 keyword comments |
+| GBL_R56 / R55 / R54 | TT | top/mid/top | A01 | **183 (7 likes, 9.5 s, ~2 h)** / 87 / 28 | R56 early riser, 3.8% likes |
+| GBL_R51 / R52 | FB | top/top | A01 | 224 (1 click) / 209 impressions, 0 reactions | D-097 link day 1 |
+| MSL_L01 / JA16I / X21 | IG | mid/mid/bottom | S3-DezQMY/S3-DfP0gH/A01 | 27 (skip 83%) / 67 (85%) / 6 (~2 h) | MSL IG 3rd low day |
+| MSL_R39 / JB16T / R40 | TT | mid/top/top | A01/T17/A01 | 73 / 42 / 9 | |
+| MSL_R37 / JA16F / R38 | FB | top/mid/top | A01/S3-DfP0gH/A01 | 289 (1 click) / **5** / 111 impressions | **worst: MSL_JA16F** |
+| MSL_JB16Y, MSL_F08, NT_E03 | YT | | | not readable yet | |
+By channel (day views): GBL IG 4,507 · GBL FB 433 · MSL FB 405 · GBL TT 298 · MSL TT 124 · MSL IG 100. Organic keyword comments 0 everywhere
+(1 organic IG comment in 8 days, emoji spam); clicks 2 (MSL_R37, GBL_R51, both D-097 caption links). No sales read (no dashboard access from the cloud).
+**24 h (Dec 15):** GBL_R43 1,486 / 14 likes (0.94% passes the like line, skip 27% fails); GBL_X14 1,366 (0.37%) FAIL; MSL IG R31 561 / JA15I 112 /
+X20 118 FAIL; TikTok GBL_R47 294 at 2.0% the only pass, rest under 250 FAIL; FB 7-307 impressions, 0 reactions. **72 h (Dec 13):** no WINNER
+(0 keyword comments, 0 clicks, 0 follows). **Three numbers (D-083):** no follower drop; GBL IG +1 (38, 0.22 follows/1k), MSL YT +1 (3);
+others net 0; MSL TikTok Dec 16 row read 0 = data gap (Dec 17 row 2, no losses). Clicks/1k: MSL FB 2.5, GBL FB 2.3. **Money path:** not
+Sunday (first test Dec 20). **JL1:** ab_score.py --write = 0 scored pairs (pair A FB arm 7/5 impressions under the 100 floor; pair B YT lag);
+too early. **Kids:** E01-E03 not readable (YT lag), NT subs 0; D-090 proposal #3 = GBL Facebook (convert), waiting on David. Coloring-book
+stage 1: 0 of 1,000 subs / ~0 of 250,000 weekly views. **Remakes:** GBL_R50 trio already queued Dec 17-19; GBL_R56 brief waits on its 24 h read.
+**Lessons:** promoted 3 (ck-cre-caption-writer, ck-pro-editor, ck-pro-graphics); not promoted 5 (reasons in each log). **Governance:** P-028
+(Trial Reel cap exception so D-098 can run) and P-029 (STRONG in prompt_audit) added.
+**Credit ledger:** Higgsfield 999.25 (read 21:2x ET) = 24 used Dec 16 (production 19:41: tier A 8 [MSL_L02], B 0, C 0, kids 15.75 [NT_E04]; 0.75
+image) vs ~100/day pace: under pace; room Dec 17-31 ~67/day. Flow: MSL_F09 10 (morning) + Story Day 4 30 per their notes; Flow balance not
+readable from the cloud. P-024 stays open. **Compendium:** compendium_check in sync; nothing recorded tonight.

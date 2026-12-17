@@ -35,3 +35,12 @@ date,page,channel,followers,net_change,follows_per_1k_views,dms_or_clicks_per_1k
 2026-12-15,GBL,tiktok,0,0,0.0,0.0,Evening review 21:13 ET; day views 523 (video_new_followers 0)
 2026-12-15,MSL,youtube,2,0,,,Evening review 21:13 ET; Dec 14-15 views not yet in YouTube Analytics (2-day lag); MSL_R36 due 21:22
 2026-12-15,NT,youtube,0,0,,,Evening review 21:13 ET; NT_E01/E02 views not yet readable (YouTube lag)
+2026-12-16,MSL,instagram,91,0,0.0,0.0,Evening review 21:13 ET (Windsor); day views 100 (3 posts: L01 27 / JA16I 67 / X21 6 at ~2 h); 0 organic keyword comments
+2026-12-16,GBL,instagram,38,1,0.22,0.0,Evening review 21:13 ET (Windsor); day views 4507 (R50 3082 / R49 1357 / X16 68 at ~1 h); 0 organic keyword comments (1 organic spam comment)
+2026-12-16,MSL,facebook,65,0,0.0,2.47,Evening review 21:13 ET (Windsor page_follows); day impressions 405; 1 post click (MSL_R37)
+2026-12-16,CEC,facebook,1,0,,,Evening review 21:13 ET; no posts (D-091 setup waits on David)
+2026-12-16,GBL,facebook,0,0,0.0,2.31,Evening review 21:13 ET; day impressions 433 (GBL_R53 due 21:22); 1 post click (GBL_R51)
+2026-12-16,MSL,tiktok,2,0,0.0,0.0,Evening review 21:13 ET; Dec 17 row 2 (Dec 16 row read 0 = data gap, not a loss; daily_lost_followers 0); day views 124 by post (account daily views for Dec 16 not in yet)
+2026-12-16,GBL,tiktok,0,0,0.0,0.0,Evening review 21:13 ET; day views 298 by post (GBL_R56 183 views / 7 likes at ~2 h)
+2026-12-16,MSL,youtube,3,1,,,Evening review 21:13 ET (Data API subscriber_count 2 -> 3); Dec 15-16 views not yet in YouTube Analytics (lag); MSL_F07 due 21:22
+2026-12-16,NT,youtube,0,0,,,Evening review 21:13 ET; NT_E01-E03 still not in YouTube Analytics; channel subscribers 0

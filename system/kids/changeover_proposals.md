@@ -47,3 +47,30 @@ GBL TikTok is the closest call: also 0 follows, but its Dec 15 posts reached the
   parents; one bio line; brow-stamp/NAD+ selling and the "1/2/BROWS" Messenger automation stop; name, handle, picture,
   banner and old posts stay). The cartoon itself is still unproven: E01 and E02 have no YouTube numbers yet (2-day lag).
 - **Recommendation: convert** (no audience or revenue to lose; tests whether the cartoon reaches Facebook parents).
+
+## 2026-12-16 evening review -> proposal for Dec 17: Glow & Brow Lab Facebook (3rd night, no answer yet)
+Ranking, last 7 days (Dec 10-16; Windsor; follows = net follower change on record incl. TikTok video_new_followers and YouTube
+subscribers; keyword DMs = organic keyword comments, 0 on every channel again; CEC left out, D-091):
+| channel | views 7d | follows | keyword DMs | follows + DMs per 1k |
+|---|---|---|---|---|
+| MSL YouTube | 3,105 (to Dec 14 uploads, lag) | 3 | 0 | 0.97 |
+| MSL TikTok | 3,011 | 2 | 0 | 0.66 |
+| MSL Instagram | 9,389 | 1 | 0 | 0.11 |
+| GBL Instagram | 26,830 | 0 (-1 Dec 14 rollback, +1 today) | 0 | 0.00 |
+| MSL Facebook | 3,395 impr | 0 | 0 | 0.00 |
+| GBL TikTok | 3,519 | 0 | 0 | 0.00 |
+| **GBL Facebook** | **3,121 impr** | **0 (0 followers ever)** | **0** | **0.00** |
+GBL Instagram is tier A with 8x the next channel's reach and today's best post (GBL_R50 3,082 views), so it is not proposed. Of the
+four channels at 0, GBL Facebook stays weakest: 0 followers lifetime, 0 reactions on every post since Dec 8. What changed since
+Dec 15: D-097 put the Solae stamp / NAD+ link in its captions today and it drew 1 post click (GBL_R51), so converting now stops a
+selling test that is one day old.
+- **Three numbers (GBL FB):** 0 followers (net 0), 0 follows per 1,000 views, 2.3 clicks per 1,000 impressions today (1 click / 433).
+- **Would change:** its daily posts become Nubbin & Tock episode re-cuts (own title card and caption per channel, aimed at parents
+  and grandparents as "family cartoons"); one bio line "Now: Nubbin & Tock, a cozy family cartoon every day" + AI line; the D-097
+  stamp/NAD+ caption links and the "1/2/BROWS" Messenger automation stop on that page.
+- **Would keep:** page name, handle, picture, banner and every old post.
+- **Risk:** small money risk (0 sales ever; 1 click today under D-097); the page's few viewers are women 50+ who came for brows; no
+  under-13 users on Facebook, so posts speak to parents; the cartoon is still unproven: E01-E03 have no YouTube numbers yet (lag),
+  and Studio read 0 views on E01/E02 this morning.
+- **Recommendation: convert** (no followers or revenue to lose; it tests whether the cartoon reaches Facebook parents while YouTube
+  numbers catch up). If David prefers to let D-097 run a week first, wait to Dec 23 and re-rank.
