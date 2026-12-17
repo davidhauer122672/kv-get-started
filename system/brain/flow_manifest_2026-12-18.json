@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-18",
+ "made": "2026-12-17 Flow morning run (lane B), project Coastalkey Content, account davidhauer122672 PRO",
+ "note": "Veo 3.1 Lite 8 s shot, Flow free 1080p upscale (1080x1920, 8.0 s, native audio = soft room tone). Evening production adds the muscle-map/hook text (frame 1, safe zone), labels, AI label, CTA text and YouTube subscribe end frame inside the reference length. Not queued. YouTube: no to-camera speech, no product. D-100 recreate of VH-1217-M1; avatar and background changed only.",
+ "items": [
+  {
+   "id": "MSL_F10",
+   "slot": "21:20",
+   "page": "MSL",
+   "channel": "youtube",
+   "funnel": "top",
+   "format_id": "VH-1217-M1",
+   "format_source": "D-100 reference VH-1217-M1: lena.livewell.longevity, https://www.instagram.com/reel/DgfL_skN--J/, 1,427,437 views, 32,117 likes, 1,620 comments, posted Dec 3 (TOP >= 1M, D-076 pass); 8 s single continuous static side shot, plank knee-drive, muscle-map top, CTA bottom",
+   "lane": "B",
+   "length_s": 8,
+   "edit_note": "Single continuous take like the reference (no cuts). Knee-drives visible from ~4 s (6.5 s clearest); 0-4 s is the plank hold + first slow drive. Ray's look matches cast.md (salt-and-pepper beard, reading glasses; gray henley = gym variant). Keyword: reference CTA is a comment keyword; STRONG is not in prompt_audit's live list and is the creatine keyword (open question from the Dec 17 shift), so the evening run picks the CTA word.",
+   "shot": "S1 take 1 (after 2 Flow 'audio generation failed' refusals, refunded): Ray in a straight-arm plank on a dark mat in a garage home gym (vertical wood wall, bench, light dumbbells), static wide side view, slow alternating knee-drives",
+   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F10_S1_flow_20261218.mp4",
+   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F10_S1_flow_20261218.mp4",
+   "on_screen": [
+    "No crunches. One move. Whole core.",
+    "Slow knee-drives from a plank",
+    "Want the short routine? Comment below"
+   ],
+   "pain_point": "crunches strain the neck and the middle still feels weak",
+   "solution": "one slow plank knee-drive move that works the whole core, no crunches",
+   "emotion": "relief",
+   "psych_trigger": "identification (a man his age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "interaction_ask": "comment for the short routine / save for tomorrow's workout",
+   "packet": "system/prompt_audit/packets/MSL_F10.json",
+   "credits": 10
+  }
+ ],
+ "skipped": [
+  {
+   "id": "MSL_F11",
+   "slot": "20:20",
+   "page": "MSL",
+   "channel": "tiktok",
+   "format_id": "VH-1217-M1",
+   "reason": "Joan plank knee-drive (bedroom): Flow refused 4 takes with 'Audio generation failed' (3 prompt variants, all PASS-stamped; refunded). Start frame kept in Flow (Joan frame 3). Slot goes back to the 19:41 production; Flow's 'silent videos' setting was not changed (settings are off-limits for this run)."
+  }
+ ],
+ "credits_total": 10,
+ "flow_balance_after": 630
+}
