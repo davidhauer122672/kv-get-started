@@ -32,3 +32,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): D-021 scan: 0 near-identical captions within 7 days; JL1 footage never repeats on the same channel. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): All footage our own Higgsfield/Flow renders; no reused caption. Candidate lesson: none.

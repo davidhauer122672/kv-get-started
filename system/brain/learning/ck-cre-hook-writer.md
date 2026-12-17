@@ -37,3 +37,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (evening review 21:13 ET, Brain): line-length lesson PROMOTED (9 of 22 hooks).
 
 - 2026-12-16 (improvement shift 03 ET): checked adopt_next items 1-2 hooks; "Your birthday sets your age..." fails D-076 proof (no likes/comments captured), D-072 pain-first and the 24-char line-1 lesson; own-riser pain hooks written into the QA note (GBL_R15, MSL_RM_A02c). Result: 2 hooks flagged before production. Candidate lesson: none (1 event).
+
+- 2026-12-16 (production 19:41, Dec 17 items): Hooks line 1 <= 24 chars, line 2 <= 30 (promoted lesson held: 0 hook wraps). Candidate lesson: none.

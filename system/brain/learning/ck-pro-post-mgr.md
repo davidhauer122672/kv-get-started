@@ -31,3 +31,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): assembled 22 videos (beats_render 21, custom kids edit 1). Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): 21 beats_render videos + NT edit (title card, AI-animated label, 2-pass loudnorm -14.8 LUFS). Candidate lesson: one-pass loudnorm left NT at -16 LUFS; 2-pass linear reached -14.8 (evidence: 1 episode).

@@ -27,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): Linda kitchen still made as an edit of Joan's e0c35a1c still (same room, framing, light) so JL1 pairs differ only by host; Joan from e0c35a1c; both on-model in 4-frame checks.
 
 - 2026-12-15 (production 19:41, Dec 16 items): Linda from ref 9fb015bf on-model in still 1131b12d and both clips; Joan/Linda JL1 footage from the locked Dec 14 kitchen stills; Nubbin & Tock on-model. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): Linda: 1 post per channel (MSL IG creatine, MSL FB + MSL TT JL1 arms); Joan on MSL IG + MSL YT; Ray on MSL YT (F09). Candidate lesson: none.

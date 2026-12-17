@@ -32,3 +32,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (improvement shift 03 ET): label check on MSL_X20 + GBL_X15 after the D-092 caption fix: AI label in caption and on screen on 12 stills each; no #ad needed (ad/affiliate false, no product in caption, frame or first comment); disclosure stays in the keyword DM (D-039). Result: 2 of 2 pass. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): #ad first on MSL_L01, MSL_JA16I, MSL_JA16F; AI-generated in every caption and on screen; no #ad on TikTok/YouTube/kids. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): AI-generated in every caption + on screen; #ad first on JL1 A + creatine; NT Made for Kids + AI disclosure set. Candidate lesson: none.

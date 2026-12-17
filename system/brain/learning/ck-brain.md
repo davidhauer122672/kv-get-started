@@ -65,3 +65,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-16 (improvement shift 03 ET): 5 items: QA audit, D-096 pinned comments on 9 Dec 16 duels, formats_check, adopt_next hook QA note, Dec 17 brief; 0 credits; compendium in sync. Candidate lesson: none.
 - 2026-12-16 (morning plan 07:44 ET): morning plan: 22 of 22 Dec 16 items approved (re-confirmed), 0 held, CEC 0 of 3 (D-091); compendium v1.49 in sync; no new source; ledger row added (1,976.75 of 3,000, over pace, ~64/day left); no new proposals, P-020..P-026 waiting; Wednesday, no grading. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): Approved 22 Dec 17 items; held 0. Not done: Trial Reels (qa cap conflict), bridge test, MSL-FB-1, MSL-YT-1. Push sent. Candidate lesson: none.

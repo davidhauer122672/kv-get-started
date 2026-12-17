@@ -27,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): 6 Higgsfield jobs, 40 credits; 4 of 6 usable first try; Linda wall push-up shot failed twice (lunges, wall lean) and was cut instead of a 3rd take. Candidate lesson: grok_video_v15_lite does not render wall push-ups from a front-facing standing start frame; use sit-to-stands or a start frame with hands already on the wall (evidence: 2 takes).
 
 - 2026-12-15 (evening review 21:13 ET, Brain): grok wall push-up lesson NOT PROMOTED (2 takes, bar is 3); log the next attempt.
+
+- 2026-12-16 (production 19:41, Dec 17 items): 3 Higgsfield jobs, 24 credits, 3/3 usable first try; 71 raw clips re-downloaded from history for lane E. Candidate lesson: none.

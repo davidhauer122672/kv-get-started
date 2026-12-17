@@ -24,3 +24,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): signed off 22 scripts and captions inside Part 4/6/9. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): Signed off 22 items. Candidate lesson: none.

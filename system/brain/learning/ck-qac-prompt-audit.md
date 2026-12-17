@@ -21,3 +21,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): 3 packets PASS after 1 BLOCK (GBL_X16 had no solution clip) and 1 FIX (MSL_L01 budget); 7 submits verified. Candidate lesson: single-shot clips must be split into pain/solution/CTA rows in the packet or the gate blocks them (evidence: GBL_X16 tonight, NT packets pass with the split).
 
 - 2026-12-15 (evening review 21:13 ET, Brain): pain/solution/CTA row split lesson NOT PROMOTED (1 block); the D-072 gate already requires it.
+
+- 2026-12-16 (production 19:41, Dec 17 items): 2 PASS stamps (MSL_L02 after BLOCK + FIX); 3 credit-guard OKs, 0 refusals. Candidate lesson: none.

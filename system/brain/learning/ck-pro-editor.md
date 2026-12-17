@@ -36,3 +36,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): still checks found hooks over faces on host clips (fixed hook_y 890/900) and over brain tops (hook_y 330); NT loudness first pass -17.4 LUFS, fixed to -14.5. Candidate lesson: on the Dec 14 kitchen host clips put the hook below the face (hook_y ~890), not at the default 400 (evidence: 4 JL1 arms + MSL_F07).
 
 - 2026-12-15 (evening review 21:13 ET, Brain): host-clip hook_y lesson PROMOTED (5 items).
+
+- 2026-12-16 (production 19:41, Dec 17 items): Host clips: hook_y 300 sat on the hosts' hair on 5 videos; moved to 890/1010; MSL_F09 hook over Ray's face when he stands (380 -> 1150). Candidate lesson: on full-body host clips put the hook below the waist line (hook_y >= 1000), on standing-up shots check the frame after the stand, not frame 1 (evidence: 6 videos).

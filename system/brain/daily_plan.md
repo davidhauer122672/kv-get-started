@@ -2255,3 +2255,68 @@ Source: system/growth/approved.md. Every brief still needs a usable format_id or
   password; never names or emails (DAVID-FB-3).
 - **Start tonight (David, D-098):** IG Trial Reels 3 a day per IG page (D-098-TRIAL-1) and the 3-second AI reaction-bridge duel, 1 a day per IG page,
   7-day test (D-096-BRIDGE-1), as already set in the 03 ET brief and the morning plan.
+
+## Production 2026-12-16 19:41 ET for Dec 17 (ck-ana-* -> ck-pro-asset-lib -> Brain)
+Run started 19:41 ET, unattended, cloud (no browser: no Flow generation tonight; MSL_F09 was made in this morning's Flow run and rendered tonight).
+**LEARN** (Windsor instagram 61 posts, tiktok_organic 58 videos, facebook_organic 91 posts, last 14 days incl. today; YouTube 2-day lag, not read;
+Buffer not read: every Dec 16 post went out through Windsor). Interaction per 1k = likes + 5 comments + 3 shares + 2 saves + 10 follows (our own first
+comment still counted by Windsor's comment field, so read comments with care).
+**RISING GBL_R50** (IG Dec 16 13:20, Brow Habit Choices part 6): **3,023 views in ~6 h, skip 24.5%, 13.8 s avg on 22.9 s**, 8 likes, 1 save: best GBL IG
+start since GBL_R15 (2x the channel's ~1,400 median, skip under the 25% line); interaction only 5.0/1k, so it is a reach riser, not a money riser.
+GBL_R49 1,356 / 33% skip. MSL IG weak again: JA16I 67 views (85% skip), MSL_L01 26 views (83% skip), R31 561. TikTok: best Dec 16 = 85-73 views,
+2 new followers in 14 days across both pages, 0 organic comments. Facebook: **0 reactions on all 42 posts since Dec 13** (best GBL "drawn-on" 575 impr).
+No WINNER (0 keyword comments, 0 follows read).
+**MSL-IG-1 48 h gate verdict:** Dec 14 bottom 121 views, Dec 15 MSL_X20 118 (avg 120 < 300, skip 49-80%) -> **bottom moves to the kitchen-list chassis
+from Dec 17** (MSL_X22); G-20261215-MSL-IG-1 "Evening non-negotiables" does not run.
+**G5 briefs (GBL_R50):** 1/3 GBL_R57 (IG Dec 17 08:20, layer text, part 7), 2/3 Dec 18 GBL TT (layer see: same pairs on new clips), 3/3 Dec 19 GBL FB
+(layer cut: 62 s list); next-day piece = duel reel (carousels paused D-092). DgtSQqVh3VW trio 1/3 = GBL_R58; GBL_R47 trio 1/3 = GBL_R62; GBL_R33 2/3 = GBL_R61.
+**Dec 17 grid** (odd date: bottoms MSL IG WINDDOWN, GBL IG RADIANT, both checklist-only; CEC FB empty, D-091; no D-090 changeover approved, no NT re-cuts).
+| slot | id | page | channel | funnel | format_id | lane | credits | note |
+|---|---|---|---|---|---|---|---|---|
+| 07:20 | MSL_L02 | MSL | instagram | middle | S3-DezQMY | D | 8 | **D-085 creatine, Linda**, STRONG #ad, heel raises + march |
+| 07:20 | MSL_R41 | MSL | facebook | top | A01 | E | 0 | Bedtime Snack Duel #4 (+ D-097 NAD link) |
+| 08:20 | GBL_R57 | GBL | instagram | top | A01 | E | 0 | **G5 1/3 GBL_R50**, part 7, 22.9 s |
+| 08:20 | GBL_R59 | GBL | facebook | top | A01 | E | 0 | "drawn on" re-cut (GBL-FB-1) |
+| 10:20 | MSL_JB17T | MSL | tiktok | top | T17 | E | 0 | **JL1 pair B, Linda** |
+| 10:20 | MSL_JB17Y | MSL | youtube | top | T17 | E | 0 | **JL1 pair B, Joan** |
+| 10:20 | GBL_R62 | GBL | tiktok | top | A01 | E | 0 | G5 1/3 GBL_R47, 9.24 s, search phrase on screen |
+| 12:20 | MSL_JA17I | MSL | instagram | middle | S3-DfP0gH | E | 0 | **JL1 pair A, Joan, ENERGY #ad** |
+| 12:20 | MSL_JA17F | MSL | facebook | middle | S3-DfP0gH | E | 0 | **JL1 pair A, Linda, #ad caption link** |
+| 12:20 | GBL_R60 | GBL | facebook | middle | A01 | E | 0 | 62 s 12-habit list duel (GBL-FB-2) |
+| 13:20 | GBL_R58 | GBL | instagram | middle | A01 | E | 0 | G5 1/3 DgtSQqVh3VW wax vs gel, labelled vote |
+| 13:20 | MSL_R43 | MSL | tiktok | middle | A01 | E | 0 | **D-093 63 s duel**, 12 rounds |
+| 14:20 | GBL_R63 | GBL | tiktok | middle | A01 | E | 0 | **D-093 62 s duel**, 12 rounds |
+| 18:20 | MSL_R42 | MSL | facebook | top | A01 | E | 0 | seasonal party-snack duel |
+| 18:20 | MSL_R45 | MSL | youtube | middle | A01 | E | 0 | 5 bedtime swaps (MSL-YT-2 G5 1/3 of Q2Dao5nRj4Y) |
+| 18:20 | NT_E04 | NT | youtube | kids | NT-series | D | 15.75 | **Nubbin & Tock E04 The Lost Sock Scarf** |
+| 19:20 | MSL_X22 | MSL | instagram | bottom | A01 | E | 0 | WINDDOWN kitchen-list chassis (MSL-IG-1 verdict) |
+| 19:20 | GBL_R64 | GBL | tiktok | top | A01 | E | 0 | soap/towel duel #7 |
+| 20:20 | GBL_X17 | GBL | instagram | bottom | B12 | E | 0 | RADIANT checklist, "Skin dull by 4 PM?" |
+| 20:20 | MSL_R44 | MSL | tiktok | top | A01 | E | 0 | Snack Duel #5 |
+| 21:20 | GBL_R61 | GBL | facebook | top | A01 | E | 0 | G5 2/3 GBL_R33 (layer see) |
+| 21:20 | MSL_F09 | MSL | youtube | top | SPY-20261216-2 | B | (Flow 10, morning) | Ray evening lap, 7 s |
+Mix: top 11 / middle 8 / bottom 2 + kids 1 (21 adult = 24 grid minus CEC FB x3, D-091). Every account 3 posts >= 2 h apart, one channel per item.
+**Creatine (D-085):** creatine_pick.py 2026-12-17 = MSL Instagram -> MSL_L02 (Linda's only MSL IG post; her JL1 arms are on MSL FB and MSL TT).
+**JL1 (D-087):** pair 2026-12-17-A (IG Joan / FB Linda, middle, S3-DfP0gH, 9.0 s, hope, 12:20, "Wired at night? Flat by 3 PM?" phone-basket swap; IG
+ENERGY, FB #ad NAD link) and 2026-12-17-B (TT Linda / YT Joan, top, T17, 9.0 s, relief, 10:20, water + shoulders, no product). 0-credit re-cuts of the
+matched Dec 14 host clips; no channel gets the footage it showed on Dec 16.
+**Kids:** E04 brief system/kids/episodes/E04_lost_sock_scarf.md ("Pond Skate Puddle" skipped: frozen-pond skating is a danger kids could copy);
+still 52e8ad49 + grok 15 s f977399d; title card, AI-animated label, -14.8 LUFS / -1.4 dBTP; 6 stills on-model; NT_E04_up.mp4 3.23 MB. Not Sunday.
+**Prompt gate (D-072):** 2 packets PASS (MSL_L02 first BLOCK: no pain clip + keyword STRONG missing from prompt_audit's live list -> keyword moved to
+the post, pain/solution split; then FIX over budget -> budget 14 inside the tier A split); credit guard OK on 3 submits, 0 redos.
+**QA (D-086):** 3 stills per video (6 for NT). Fixed before queueing: hooks over hosts' hair on 5 host videos (hook_y 300 -> 890/1010), hook over
+Ray's face on MSL_F09 (380 -> 1150), orphan "night" wraps on 8 MSL end cards, 2 orphan beat wraps on GBL_R61; NT caption lacked the subscribe ask
+(qa BLOCK) -> added. `qa_check --queue --from 2026-12-17` 22/22 PASS, 0 errors; fb_links.py wrote the D-097 link on 5 FB items. money_path.csv has no
+failed rows, so both bottoms run.
+**Not done tonight (and why):** D-098 Trial Reels (3/IG page) not queued: qa_check's per-channel cap counts them as a 4th/5th IG post and would BLOCK
+`--queue` (no "trial" exception in the gate; needs a gate change by David). D-096 reaction-bridge duel not built (no spare IG duel slot on MSL; credits
+kept). MSL-FB-1 Joan & Ray "4 evening rules" and MSL-YT-1 PimO-p0dHG8 trio not built (no Ray/Joan & Ray footage at 0 credits; MSL YT 21:20 holds the
+Flow item). tiktok_tracker.py not run (rows read in-session only).
+
+### Higgsfield generation log 2026-12-17 (production Dec 16 19:41; Brain-approved under D-034; every prompt PASS-stamped, D-072)
+| item | model | prompt (short) | outputs | credits |
+|---|---|---|---|---|
+| NT_E04 | gpt_image_2_6 x1 (ref 7a2b6e1a) + grok_video_v15_lite 15 s | snowy bedroom, Tock shivering; Nubbin finds a striped sock under the bed, wraps it as a scarf | 1 + 1 (52e8ad49, f977399d), used | 0.75 + 15 |
+| MSL_L02 | grok_video_v15_lite 8 s from still 1131b12d | Linda garage gym, heel raises at the wall, march in place, closed jar untouched on bench | 1 (cf341768), used | 8 |
+First-try usable 3 of 3. **Total 24 (balance 1,023.25 -> 999.25).** By tier: A 8 (MSL_L02), B 0, C 0; **kids 15.75 (NT_E04)**. 19 lane E re-cuts from 71 raw
+clips re-downloaded from Higgsfield history (0 credits). Pace: 999 left for Dec 17-31 = ~67/day, inside the 60/day week split.

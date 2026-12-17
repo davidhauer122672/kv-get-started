@@ -38,3 +38,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (evening review, Brain): candidate 'scan captions for at <age>' NOT PROMOTED as a lesson (1 item); the same gap is already in proposal P-022 for David.
 
 - 2026-12-15 (production 19:41, Dec 16 items): creatine wording limited to the two approved D-085 lines; doctor + FDA + education lines present; no dose, price or result; F08 carries the joint/balance doctor line. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): Health captions: approved NAD+/creatine wording only, doctor + FDA lines on creatine, education line last; food duels framed as choices, no claims. Candidate lesson: none.

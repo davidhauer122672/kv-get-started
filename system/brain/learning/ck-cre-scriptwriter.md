@@ -29,3 +29,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (production 19:41, Dec 15 items): run done per SOP; see daily_plan.md 'Production 2026-12-14 19:41 ET for Dec 15'. Candidate lesson: none.
 
 - 2026-12-15 (production 19:41, Dec 16 items): pain stated by 3 s and solved before the CTA on all 22; creatine post routine-first, product only in the caption. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): Duel beats as "1 X vs 2 Y"; 2 beats wrapped an orphan word (GBL_R61) and were shortened. Candidate lesson: duel beat lines <= 32 chars avoid orphan wraps at 56 px (evidence: 2 of 70 beats over 32 chars wrapped).

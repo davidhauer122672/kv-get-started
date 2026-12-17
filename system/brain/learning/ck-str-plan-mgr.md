@@ -49,3 +49,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-16 (improvement shift 03 ET): Dec 17 brief in daily_plan.md (odd date bottoms MSL IG WINDDOWN + GBL IG RADIANT; creatine MSL IG; JL1 A IG Joan/FB Linda, B TT Linda/YT Joan; Linda 1 per channel; D-096 pins from the start; MSL-IG-1 gate on track to fail). Result: creatine_pick and JL1_schedule agree for Dec 17-21. Candidate lesson: none.
 - 2026-12-16 (morning plan 07:44 ET): Dec 16 grid confirmed: 21 adult (7 channels x 3) + NT_E03; CEC FB 0 of 3 (D-091); mix 11 top / 8 middle / 2 bottom (+1 kids); creatine MSL IG (MSL_L01); no grid change this run. Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): Dec 17 grid 21 adult + NT_E04, 11/8/2; creatine MSL IG; JL1 pairs A/B; CEC empty (D-091). Trial Reels not queued (qa cap conflict). Candidate lesson: none.

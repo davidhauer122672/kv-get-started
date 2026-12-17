@@ -32,3 +32,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): G5 briefs: GBL_R33 x3 (R49 tonight, FB Dec 17, TT Dec 18) + next-day duel; GBL_R15 next-day piece R50 (part 6); GBL_R26 2/3 R55 (68 s) and 3/3 R56. Candidate lesson: none.
 
 - 2026-12-15 (evening review 21:13 ET): no new RISING post under D-076 tonight (Dec 14 risers have 0 organic comments; GBL_R33 qualifies only on 1 save over a zero median), so no new G5 brief; Dec 16-18 already carry GBL_R33 x3, GBL_R15 part 6, GBL_R26 2/3 and 3/3, each ending on the GBL follow reason. Watch GBL_R43 at 24 h (0.95% like rate). Candidate lesson: none.
+
+- 2026-12-16 (production 19:41, Dec 17 items): G5 briefs: GBL_R50 1/3 (GBL_R57) + 2/3 Dec 18 TT + 3/3 Dec 19 FB; DgtSQqVh3VW 1/3 (GBL_R58); GBL_R47 1/3 (GBL_R62); GBL_R33 2/3 (GBL_R61). Candidate lesson: none.
