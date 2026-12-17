@@ -15,6 +15,10 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0a. (added 2026-12-17 00:16 UTC, score 9/12) MSL TikTok cartoon duel "Kettle Balance Duel #1": "Waiting on the kettle?" / "lean or balance? 1 or 2",
+   20-23 s, next regular MSL TikTok slot (after item 0 on GBL). Object duel only, a hand always on the counter, habits only (no fall, bone or
+   strength claims). Hook, caption and beats in system/spy/tiktok_trends/2026-12-16.md (Run 00:16 UTC Dec 17, Top 3 #1). Thin proof (814 likes
+   in 3 d): tag it as a test and compare full-watch rate with the MSL duel average (13-23%).
 0. (added 2026-12-16 18:15 UTC, score 9/12) GBL TikTok cartoon duel "10 skincare steps / and 0 for brows? 1 or 2?", 20-23 s.
    Regular GBL slot (not the 62 s Creator Rewards build; items 1-2 below still go today/tomorrow as planned). Object duel only, no dance,
    own words. Hook, caption and beats in system/spy/tiktok_trends/2026-12-16.md (Run 18:15 UTC, Top 3 #1). Thin proof (1.2K likes in 2 d):
