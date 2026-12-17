@@ -8987,7 +8987,7 @@
   "date": "2026-12-17",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b2428d77b8fbe2e711b0a33"
   },
   "hook_id": "A01 measured source \"Bone Food Choices\" (76 s) long duel + own riser MSL_RM_A02c; D-093 61+ s TikTok duel",
   "emotion": "curiosity",
@@ -9002,7 +9002,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R43_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 13:24 ET posting run: tiktok posted via Buffer (6b2428d77b8fbe2e711b0a33, AI label on, caption_tiktok, not branded, cover 1000 ms); qa_check PASS"
   ],
   "caption_tiktok": "late night snack ideas after 50: snack duel, 12 rounds 🍒\nCandy or kiwi, coffee or chamomile, gummies or seeds, chips or almonds, ice cream or banana, wine or cherry juice and six more match-ups between a tired brain and a sleepy one.\nComment 1 or 2 every round 👇\nFollow for a new bedtime swap every night, duel #6 tomorrow\nAI-generated video.\n#latenightsnack #over50 #snackduel #bedtimeroutine\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
@@ -9220,7 +9221,7 @@
   "cast": "Linda + shopper (AI)",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17917320357589074"
   },
   "length_s": 20,
   "beats": [
@@ -9299,7 +9300,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_V01_d17_up.mp4",
   "history": [
    "2026-12-17 01:55 manual D-100 recreate of VH-1217-G1 (Higgsfield Seedance 2.5 + ElevenLabs music bed; avatar race/look and background changed); replaces GBL_R58 in this slot",
-   "2026-12-17 improvement shift 03 ET (ck-cre-caption-writer + ck-qac-health): caption polished: follow-first line (Part 8) + page follow reason (D-083) added; emoji trimmed to 3 (Part 9). Old text: \"Survived the 90s skinny brow trend? 😭🙋\\u200d♀️ This little brow trick is a GAME CHANGER for sparse brows! 😍✨\\n💬 Comment BROWS and we'll send you the link!\\n💕 Follow for more easy beauty after 50\\nAI-generated video. All people shown are AI characters.\\n#SparseBrows #BrowStamp #Over50Beauty #BrowTips\"; first_comment written (Part 9 / first_comment.md structure, fresh wording)"
+   "2026-12-17 improvement shift 03 ET (ck-cre-caption-writer + ck-qac-health): caption polished: follow-first line (Part 8) + page follow reason (D-083) added; emoji trimmed to 3 (Part 9). Old text: \"Survived the 90s skinny brow trend? 😭🙋\\u200d♀️ This little brow trick is a GAME CHANGER for sparse brows! 😍✨\\n💬 Comment BROWS and we'll send you the link!\\n💕 Follow for more easy beauty after 50\\nAI-generated video. All people shown are AI characters.\\n#SparseBrows #BrowStamp #Over50Beauty #BrowTips\"; first_comment written (Part 9 / first_comment.md structure, fresh wording)",
+   "2026-12-17 18:24 UTC posting run: instagram posted (Windsor reel 17917320357589074, AI label, share_to_feed, thumb 600 ms); first comment 17930444343441807; qa_check PASS"
   ],
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)",
   "first_comment": "Sparse brows since the 90s plucking days? 😭 Stamp, press, done: fuller-looking brows in seconds, no steady hand needed. Comment BROWS and the link comes to your DMs (#ad, affiliate link). Hit follow first so it lands."
