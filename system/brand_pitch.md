@@ -95,7 +95,27 @@ to GTA 6, D-091). Status: HOLD (vet: who owns it, real contact, licensing of the
 Why: a local service paying to answer "does staging really work?" fits Property Playbook. Angle: a Story collab frame
 ("what I've seen staging do on the job"), referral swap, no fee talk in public. Page: David's FB Story. Status: HOLD (vet
 location, licence and reviews; any referral fee only through R.T Commercial per D-071).
+## Pitch drafts - Dec 17 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts, David sends, rates/deals stay with David)
+### Miss Actually (missactually.co, brow pen for changed/thinning brows, GBL) - two creatives running 63 d and 52 d
+Why: a brow brand paying for the exact GBL pain ("your brows changed, your pencil didn't") aimed at women whose brows
+thinned with age = our audience and our hook. Angle: a sponsored GBL "brows changed after 50?" reel (labeled cast, AI
+label, paid-partnership label), their product shown with only claims they can back, no before/after promises. Conflict
+check: Solae stamp is our affiliate product (D-044) -> pitch only a non-competing slot or a comparison David approves.
+Page: GBL IG/FB. Proof: GBL IG keyword-DM rate and best brow reel. Status: DRAFT (vet owner/contact first; no send).
+### Bossy Studio & Co (Better Brows Discovery Set, GBL) - ad running 432 d
+Why: a 14-month paid run on a brow kit ("everything you need for real-looking brows", standing 50% off) = a proven,
+long-lived brow offer. Angle: affiliate or sponsored "3-step brow kit after 50" GBL reel; same Solae conflict check.
+Page: GBL IG/FB. Status: HOLD (vet: who owns it, contact, affiliate program terms).
+### Red Fortress Property Management (Fort Myers FL, David's Story) - long-form owner-education ad running 731 d
+Why: a Florida manager has paid 2 years for a 6:28 "ins and outs of property management" video = owners in our state
+buy on education. Angle: a Property Playbook Story collab / referral swap between CAM-licensed managers (no fees in
+public; any referral fee only through R.T Commercial, D-071). Page: David's FB Story. Status: HOLD (vet licence,
+reviews, area overlap with the Treasure Coast).
+
 ### Seen and not pitched (Dec 16)
+- Dec 17: SPNutrition magnesium (111 d), Nature's Bounty (248 d): supplement claims -> HOLD, not drafted. We Heart
+  Nutrition (339-471 d): fronted by a political public figure -> not pitched. Heritage Roofing (104 d), Talbot Companies
+  (269 d): local contractors, Story proof only (no paid partnership on David's personal Story).
 - Botanique Paris (micro-infusion, 106 d), Elite MD (mini facelift, 367 d), GroundingWell (98 d, "heal your body"): medical/
   procedure claims -> never partner (Part 6.1). Ozco Goods (482 d) and Sringe (232 d): supplement-style claims -> HOLD, not drafted.
 

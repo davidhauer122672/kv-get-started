@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "source": "ViralHunter Beauty + Mind & Sleep Lab buckets, last 21 days, D-076 pass, ranked by comments per 1,000 views (manual run Dec 17 01:40 ET)",
+ "source": "ViralHunter Beauty + Mind & Sleep Lab buckets, last 21 days, D-076 pass, ranked by comments per 1,000 views (manual run Dec 17 01:40 ET) + ck-spy 06:41 run (Dec 17): VH-1217-M4..M6, G4 from IG reel breakdowns, AD-1217-G5 from Meta Ad Library",
  "GBL": [
   {
    "id": "VH-1217-G1",
@@ -89,6 +89,98 @@
    "comments": 7456,
    "posted": "2026-12-03",
    "note": "'Comment Glass' anti-aging routine; 13.5 comments per 1k. Pack beats in the 17:47 run."
+  },
+  {
+   "id": "VH-1217-G4",
+   "spy_id": "SPY-20261217-2",
+   "url": "https://www.instagram.com/reel/DgxgKOtRl1r/",
+   "creator": "ezekiel.charles.tips (AI content)",
+   "views": 139785,
+   "likes": 4053,
+   "comments": 1092,
+   "shares": 2514,
+   "shares_note": "2,317 sends + 197 reposts",
+   "posted": "2026-12-10",
+   "outlier": "7x",
+   "length_s": 139,
+   "hook_text": "word-by-word captions in white/teal bold on black boxes, lower-center: 'I'M 45 BUT...'",
+   "hook_spoken": "'I'm 45 but...' (woman being interviewed on a lit holiday street, partner beside her, interviewer's hand + mic in frame)",
+   "beats": [
+    {
+     "t": "0-10",
+     "seen": "night street interview: woman in cream faux-fur coat, sunglasses on head, with her husband; she reveals her age, he kisses her cheek, both laugh",
+     "framing": "medium two-shot, handheld, mic hand bottom right",
+     "text": "lower-center word captions: 'I'M 45 BUT' / 'MY HUSBAND JUST' / (expletive)"
+    },
+    {
+     "t": "10-20",
+     "seen": "split screen: top before/after face photos of a woman, bottom the host reacting ('never ever get...')",
+     "framing": "split top/bottom",
+     "text": "'NEVER EVER GET'"
+    },
+    {
+     "t": "20-40",
+     "seen": "host alone in a festive store entrance: 'so trust me'",
+     "framing": "selfie medium",
+     "text": "'SO TRUST ME'"
+    },
+    {
+     "t": "40-130",
+     "seen": "aisle walk, one product per beat held to camera, pointing at it (about 4-5 products)",
+     "framing": "selfie medium, shelves behind",
+     "text": "word captions + product name in large teal italic caps lower third"
+    },
+    {
+     "t": "130-139",
+     "seen": "store entrance, selfie close: CTA",
+     "framing": "selfie close",
+     "text": "'AND I'LL SEND...'"
+    }
+   ],
+   "script": "Partial (burned-in captions sampled; audio not transcribed): 'I'm 45 but... my husband just... [reaction]... never ever get [wrinkles]... so trust me... [product 1] as retinol... [product 2] the crinkly look is... no stinging... [product N]... comment [keyword] and I'll send [you the list].' Caption is auto alt-text only.",
+   "caption": "none useful (alt text)",
+   "sales_tactic": "age-reveal social proof -> drugstore product list -> comment keyword for the list (affiliate)",
+   "psych_trigger": "surprise (age reveal), social proof (husband reaction), authority ('trust me'), affordable-fix relief",
+   "pain": "wrinkles/crepey skin and expensive routines after 40",
+   "solution": "a short affordable product list shown on the shelf",
+   "emotion": "surprise, pride",
+   "interaction_ask": "comment keyword",
+   "sound": "street audio + voice",
+   "text_style": "word-by-word bold caps, white with teal key word, black box behind; product names large teal italic caps",
+   "cut_rhythm": "fast cuts every 1-3 s",
+   "our_fit": "GBL long form: Dee (62 label) street age-reveal with her partner (consent shown, 6.6), beauty-aisle walk with NO store or brand names except our product (6.5), one Solae stamp beat with the approved fact only ('stamp, press, done; fuller-looking brows in seconds; no steady hand needed'), Comment BROWS; expletive removed; skin claims dropped"
+  },
+  {
+   "id": "AD-1217-G5",
+   "spy_id": "SPY-20261217-8",
+   "url": "https://www.facebook.com/ads/library/?q=brow%20pen (Miss Actually, active 63 d + 52 d)",
+   "creator": "Miss Actually (advertiser, missactually.co)",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "posted": "2026-10-15",
+   "days_running": 63,
+   "length_s": 31,
+   "hook_text": "'Your brows changed. Your pencil didn't.' (ad primary text; second creative: 'The secret to fuller-looking brows? A hair-like brow pen')",
+   "hook_spoken": "not captured (ad video not played)",
+   "beats": [
+    {
+     "t": "0-31",
+     "seen": "not broken down (ad library card only)",
+     "framing": "-",
+     "text": "-"
+    }
+   ],
+   "script": "Not captured: ad library card only. Primary text: 'Your brows changed. Your pencil didn't. A regular brow pencil draws one solid line...'",
+   "caption": "change-callout -> why the old tool fails -> new tool",
+   "sales_tactic": "paid ad, shop now",
+   "psych_trigger": "identification (brows thin with age), relief",
+   "pain": "brows thinned/changed but the routine didn't",
+   "solution": "a tool that draws hair-like strokes",
+   "emotion": "relief",
+   "interaction_ask": "shop / comment BROWS",
+   "note": "PAID proof only (no D-076 interaction counts): use as a GBL hook line, not as a recreate reference until an organic match is found",
+   "our_fit": "Marisol (54 label) 'Your brows changed after 50. Your pencil didn't.' -> Solae stamp approved fact -> Comment BROWS"
   }
  ],
  "MSL": [
@@ -147,6 +239,222 @@
    "comments": 527,
    "posted": "2026-12-05",
    "note": "'Who needs a gym when you have a door frame?' Myth -> Reality; pack in the 17:47 run."
+  },
+  {
+   "id": "VH-1217-M4",
+   "spy_id": "SPY-20261217-3",
+   "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+   "creator": "livinglikerc.fit (AI content)",
+   "views": 157934,
+   "likes": 9048,
+   "comments": 763,
+   "shares": 1808,
+   "shares_note": "1,677 sends + 131 reposts (IG, Dec 17)",
+   "posted": "2026-12-10",
+   "outlier": "12x",
+   "length_s": 11,
+   "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+   "hook_spoken": "none (music)",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+     "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+     "text": "center: 'At 68...'"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "5.5-7",
+     "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "7-9",
+     "seen": "buttons the coat, confident stance, hand to chin",
+     "framing": "same",
+     "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+    },
+    {
+     "t": "9-11.3",
+     "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+     "framing": "same",
+     "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+    }
+   ],
+   "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+   "caption": "identity line about getting 'a smaller life' after 60 -> 'I handed it right back' -> his list -> comment ENERGY",
+   "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+   "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)",
+   "pain": "after 60 life gets smaller: less energy, less effort, less style",
+   "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+   "emotion": "pride",
+   "interaction_ask": "comment keyword",
+   "sound": "upbeat confident trending instrumental",
+   "text_style": "center white bold with drop shadow (hook); top all-caps white, then top all-caps yellow with black outline + emoji (CTA)",
+   "cut_rhythm": "one hard cut on the thrown object; otherwise one static shot",
+   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine); host Ray (on-screen '68' is a label for our cast member, Part 5.2), different race/look, different doorway/home; no health claims needed"
+  },
+  {
+   "id": "VH-1217-M5",
+   "spy_id": "SPY-20261217-4",
+   "url": "https://www.instagram.com/reel/DgxNmoUAirE/",
+   "creator": "marissabennett.timeless (AI-generated profile)",
+   "views": 205274,
+   "likes": 8508,
+   "comments": 535,
+   "shares": 1489,
+   "shares_note": "1,355 sends + 134 reposts",
+   "posted": "2026-12-10",
+   "outlier": "59x",
+   "length_s": 20,
+   "hook_text": "'At 58 / I Don't Do / Long Workouts / Anymore.' then gap then '8 Moves. / 1 Minute Each.' white bold title-case stacked center-lower, frame 1",
+   "hook_spoken": "none (music: Kimo Sounds 'Rise Slowe')",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "woman late 50s look, long blonde hair, dusty-pink fitted tee, charcoal leggings, barefoot, standing in a bright white-and-wood kitchen with an island",
+     "framing": "static wide full body, centered",
+     "text": "center-lower hook stack"
+    },
+    {
+     "t": "2.5-5",
+     "seen": "move 1: small hops in place",
+     "framing": "same",
+     "text": "top center '1. Hops'; left upper small '1 Minute Each Move'; hook stack still center"
+    },
+    {
+     "t": "5-7",
+     "seen": "move 2: body wave",
+     "framing": "same",
+     "text": "top '2. Body Wave'"
+    },
+    {
+     "t": "7-9",
+     "seen": "move 3: alternating arm swings with a step",
+     "framing": "same",
+     "text": "top '3. Arm Swings'"
+    },
+    {
+     "t": "9-10.5",
+     "seen": "move 4: trunk twist",
+     "framing": "same",
+     "text": "top '4. Trunk Twist'"
+    },
+    {
+     "t": "10.5-12.5",
+     "seen": "move 5: loose arm swings across the body",
+     "framing": "same",
+     "text": "top '5. Loose Arms'; bottom 'Want my full routine?' small white + 'Comment ROUTINE' bold white + pointing-down emoji (stays to the end)"
+    },
+    {
+     "t": "12.5-14.5",
+     "seen": "move 6: march in place + tap",
+     "framing": "same",
+     "text": "top '6. March + Tap' + bottom CTA"
+    },
+    {
+     "t": "14.5-17",
+     "seen": "move 7: wide plié squats",
+     "framing": "same",
+     "text": "top '7. Plié Squats' + bottom CTA"
+    },
+    {
+     "t": "17-20.1",
+     "seen": "move 8: alternating punches",
+     "framing": "same",
+     "text": "top '8. Punches' + bottom CTA"
+    }
+   ],
+   "script": "No spoken lines. On-screen: 'At 58 I Don't Do Long Workouts Anymore. 8 Moves. 1 Minute Each.' / '1 Minute Each Move' / '1. Hops' '2. Body Wave' '3. Arm Swings' '4. Trunk Twist' '5. Loose Arms' '6. March + Tap' '7. Plié Squats' '8. Punches' / 'Want my full routine? Comment ROUTINE'. Caption opener: 'At 58, I stopped overcomplicating my routine. For years I thought getting healthy meant doing more. More cardio. More restriction. More time in the gym. More guilt every time I enjoyed a meal.' (then the simpler routine, keyword).",
+   "caption": "age + 'I stopped overcomplicating' -> list of 'more' pains -> what she does now -> Comment ROUTINE",
+   "sales_tactic": "comment keyword -> full routine in DM (lead magnet)",
+   "psych_trigger": "identification (woman her age), effort relief (8 minutes, no long workouts), permission (stop the guilt), easy-to-save list",
+   "pain": "long workouts, restriction and guilt that never stick",
+   "solution": "8 one-minute moves at home, shown move by move",
+   "emotion": "relief",
+   "interaction_ask": "comment keyword + save",
+   "sound": "calm upbeat instrumental (platform-licensed track)",
+   "text_style": "white bold title case with soft shadow; move label top center, small timer note upper-left, CTA bottom center from 10.5 s",
+   "cut_rhythm": "one continuous take, move changes every ~2.5 s",
+   "our_fit": "keyword STRONG (live, free 5-Minute Strength Routine); host Linda (58 label), different race/look, different kitchen; no claims"
+  },
+  {
+   "id": "VH-1217-M6",
+   "spy_id": "SPY-20261217-1",
+   "url": "https://www.instagram.com/reel/Dg7Pkx0tlJg/",
+   "creator": "susan.healthy (AI content)",
+   "views": 858944,
+   "likes": 14500,
+   "comments": 4573,
+   "shares": 31937,
+   "shares_note": "30.8K sends + 1,137 reposts",
+   "posted": "2026-12-14",
+   "outlier": "20x",
+   "length_s": 62,
+   "hook_text": "word-by-word white bold captions center ('This...' / 'to the human...'), frame 1 shows a spoon pouring liquid into the mouth of a clear anatomical torso model",
+   "hook_spoken": "'This [is what happens] to the human [body when...]' (spoken over the pour demo; exact words partly unreadable, captions sampled)",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "kitchen; host (headscarf, glasses, blue tee) behind a life-size clear torso model; she spoons/pours liquid into its mouth and it runs down a clear tube into the stomach",
+     "framing": "close, model fills frame, host face upper right",
+     "text": "center word-by-word: 'This... to the human...'"
+    },
+    {
+     "t": "6-12",
+     "seen": "water bottle upended into the model; red fluid in the stomach; she explains 'how much alcohol the average person...'",
+     "framing": "medium, model center, host left",
+     "text": "center: 'much ALCOHOL / the average person' (key word bigger)"
+    },
+    {
+     "t": "12-20",
+     "seen": "'Number one': two models side by side; liquid with purple pieces in the torso; she points",
+     "framing": "selfie-style medium",
+     "text": "'Number one, alcohol is a group... to SEVEN different...' / 'you are never...'"
+    },
+    {
+     "t": "20-30",
+     "seen": "she holds a pink brain model next to a wrinkled grey one, then dips a brain model into a jar of water ('your brain'), compares both ('decrease both')",
+     "framing": "close, props held to camera",
+     "text": "'prevents' / 'your BRAIN.' / 'DECREASE both'"
+    },
+    {
+     "t": "30-38",
+     "seen": "'Number four': she puts a sleep mask on the model",
+     "framing": "close",
+     "text": "'Number four,'"
+    },
+    {
+     "t": "38-44",
+     "seen": "'Last but certainly not least': wooden box pouring sand like an hourglass",
+     "framing": "medium",
+     "text": "'Last but certainly not...'"
+    },
+    {
+     "t": "44-62",
+     "seen": "selfie close in the kitchen, model in background on the counter: CTA",
+     "framing": "handheld selfie, chest-up",
+     "text": "'you probably want to give your [body a reset]...' / 'and the shopping [lists]...' / 'Otherwise,...'"
+    }
+   ],
+   "script": "Partial (burned-in captions sampled every 2-8 s; audio not transcribed, no download): 'This [is what drinking does] to the human [body]... how much alcohol the average person [drinks]... Number one, alcohol is a group [1 carcinogen?]... [linked] to seven different [cancers]... you are never... [it] prevents... your brain... decrease[s] both... Number four, [sleep]... Last but certainly not least, [time / aging]... you probably want to give your [body a reset]... [comment PLAN and I'll send you the recipe book] and the shopping [lists]... Otherwise...'. Caption: 'Comment \"plan\" and I'll send you my full recipe book with the 7-day debloat plan and the shopping lists already written.'",
+   "caption": "keyword first line (Comment plan) -> what they get (recipe book, 7-day plan, shopping lists)",
+   "sales_tactic": "comment keyword -> free recipe book/plan in DM (lead magnet, likely upsell)",
+   "psych_trigger": "surprise (visual prop demo), authority (numbered facts), fear-then-relief, curiosity",
+   "pain": "an everyday habit quietly harming the body (alcohol)",
+   "solution": "a 7-day reset plan with recipes and shopping lists (offered at 44 s)",
+   "emotion": "surprise -> relief",
+   "interaction_ask": "comment keyword + send",
+   "sound": "voiceover, no music bed audible",
+   "text_style": "word-by-word white bold sans center, key word larger/bolder",
+   "cut_rhythm": "cut every 3-6 s with a new prop",
+   "our_fit": "structure only for the claims: every health line must become an approved fact (6.2) -> MSL 'what your evening routine does' with our own body-model prop, magnesium approved fact + doctor line, keyword WINDDOWN (free wind-down checklist). Host Linda, different look, different kitchen. No alcohol/cancer/brain claims."
   }
  ]
 }
