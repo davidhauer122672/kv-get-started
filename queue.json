@@ -8415,7 +8415,7 @@
   "date": "2026-12-17",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b23fe733cc45767922b2da2"
   },
   "hook_id": "own riser GBL_R47 TikTok \"how to stop over plucking eyebrows after 50\" (RISING, GBL-TT-1)",
   "emotion": "relief",
@@ -8430,7 +8430,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R62_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 10:22 ET posting run: tiktok posted via Buffer (6b23fe733cc45767922b2da2, AI label on, caption_tiktok, not branded, cover 1000 ms); qa_check PASS"
   ],
   "caption_tiktok": "how to stop over plucking eyebrows after 50: tweezers or a spoolie? 🤎\n1 = tweezers and picking every stray, 2 = a spoolie and letting them grow back for a few weeks.\nComment 1 or 2 👇\nFollow for one 30-second brow fix a day, part 2 tomorrow\nAI-generated video.\n#overplucked #browtips #over50beauty #browtok",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
@@ -8740,7 +8741,7 @@
   "date": "2026-12-17",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b23fe7e695db352ad7d1312"
   },
   "hook_id": "T17 (transplant top format) + JL1 pair B script",
   "emotion": "relief",
@@ -8755,7 +8756,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JB17T_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): JL1 pair B (audience): Linda clips ff8c6ca3 + da1febfc, same script/hook/format/length/slot as MSL_JB17Y (Joan)",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 10:22 ET posting run: tiktok posted via Buffer (6b23fe7e695db352ad7d1312, AI label on, caption_tiktok, not branded, cover 1000 ms); qa_check PASS"
   ],
   "caption_tiktok": "yawning by 3 pm after 50? two swaps before coffee number two 🥛\n1 = a full glass of water first, 2 = shoulders back and five slow breaths.\nComment 1 or 2 👇\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#afternoonslump #over50 #energyhabits #dailyhabits\nGeneral education, not medical advice.",
   "cast": "linda",
