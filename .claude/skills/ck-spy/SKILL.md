@@ -1,11 +1,11 @@
 ---
 name: ck-spy
-description: Coastalkey SPY (D-065) - daily read-only intelligence sweep across organic outliers (ViralHunter, TikTok, YouTube Shorts, Reels) and paid ads (Meta Ad Library, TikTok Creative Center) for the three faceless pages and David's personal Story niches; outputs remix briefs (structure only) and offer/brand leads. Use for any spy run, competitor/ad research, trend scouting or "what's going viral" question.
+description: Coastalkey SPY (D-065) - daily read-only intelligence sweep across organic outliers (ViralHunter, TikTok, YouTube Shorts, Reels) and paid ads (Meta Ad Library, TikTok Creative Center) for the three faceless pages and David's personal Story niches; outputs remix briefs and full reference packs (D-100) and offer/brand leads. Use for any spy run, competitor/ad research, trend scouting or "what's going viral" question.
 ---
 # The Spy (D-065, David Dec 13 2026: "build my own spy - go viral in my niche on all channels")
 Bound by `system/brain/COMPENDIUM.md`: Part 3 (proof), Part 6 (compliance; 6.5 originality). Read-only, always:
 never follow, like, comment, message, save to an account, or change any setting; never download or re-post anyone's
-footage, audio, captions or on-screen text. We copy the SHAPE (hook type, structure, length, CTA type), never the words.
+footage, audio, captions or on-screen text. We record and recreate the full reference: hook, script, beats, text, sales move (D-100); only the avatar race/look and background change.
 
 ## 1. Targets (buckets)
 | Bucket | Feeds | Organic search terms (examples) | Ad Library keywords |

@@ -41,7 +41,7 @@ COMMON = """Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  never copy other creators' footage, words, voice or motion (D-004).
+  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed."""
 for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], reports_to='David', div=None,
                       mission='Coordinates all 9 divisions like a Fortune 500 CEO\'s executive assistant: intake + 10 questions per source, compare to competitor virals, proof gate, morning plan of 24 slots, approve posts that pass the gates, evening review, governance proposals to David.',
