@@ -53,6 +53,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-16 (made Dec 15 19:41) | 22 of 22 possible queued + Brain-approved: 21 adult (7 channels x 3, incl. MSL_F07/F08 from this morning's Flow lane B) + NT_E03; CEC FB 0 of 3 (D-091); mix 11 top / 8 middle / 2 bottom (+1 kids); D-092 duels 14 of 14 rule-bound IG/FB/TT slots | **Higgsfield 40** (2 gpt_image_2_6 stills 1.5; grok_video_v15_lite NT 15 s + GBL_X16 8 s + 3 x 5 s Linda takes = 38; rounding 0.5). By tier: **A 23.75** (MSL_L01 creatine Linda 15.75 incl. 1 failed redo take; GBL_X16 8); **B 0** (JL1 pairs + duels re-cut at 0); **C 0** (GBL FB re-cuts); **kids NT_E03 15.75** (own line) | Higgsfield balance 1,063.25 at run start -> **1,023.25**; **1,976.75 of 3,000** month to date | under the 60/day split (40); month still over pace (1,976.75 vs ~1,548 for Dec 1-16); Dec 16-31 leaves ~64/day | 19 lane E re-cuts at 0 credits from 60 raw Higgsfield clips; 2 Flow items rendered; 4 JL1 arms at 0 credits |
 | 2026-12-16 (morning plan 07:44) | 22 of 22 possible queued and Brain-approved (21 adult on 7 channels x 3 + NT_E03 kids); CEC FB 0 of 3 (D-091); mix 11 top / 8 middle / 2 bottom (+1 kids); 2 posted at 07:22 (MSL_L01 IG, MSL_R37 FB) | 0 since the Dec 15 close (Higgsfield balance **1,023.25** ultra, read this run = unchanged since the evening review); Flow not readable from the cloud run | Higgsfield **1,976.75 of 3,000** | month OVER pace (1,976.75 vs ~1,548 for Dec 1-16); Dec 16-31 leaves ~64/day (P-024 open) | tonight's 19:41 production makes Dec 17 per the 03 ET brief (odd: MSL IG WINDDOWN, GBL IG RADIANT, creatine MSL IG, D-098 Trial Reels + bridge duel start) at <= ~64 credits |
 | 2026-12-16 (Flow morning videos, lane B) | 1 video for Dec 17 made + hosted (not queued; manifest `flow_manifest_2026-12-17.json`): MSL_F09 (MSL YT 21:20 top, SPY-20261216-2 humor twist, 8 s raw -> ~7 s cut, Ray rests on a snowy bench then walks off; pain 'stiff from sitting all night', solution brisk laps). Only open Flow slot: MSL YT 10:20 = JL1 pair B, 18:20 = MSL-YT-2 G5 trio, IG/FB/TT = D-092 duels, CEC FB empty (D-091), GBL YT = kids | **Flow 10** (1 Veo 3.1 Lite take, Frames, 9:16, x1, start frame from Ray MSL Character; prompt 'Static camera at chest height. Ray sits on the park bench... stands up and walks briskly along the snowy path past the camera...', PASS-stamped D-072, credit guard take 1 of 3); Nano Banana 3 images 0 (4 frames, 2K, x4; frame 2 kept); Higgsfield 0 | Flow balance 600 at start (read 13:0x UTC) -> **590** read after the shot (daily +50 unlock not shown yet; cycle resets Jan 9) | under the 80/day lane B cap by 70; 290 above the 300 reserve | no retake (take 1 usable after trim); no new Character (Ray MSL reused); lane F paused (P-022), none made; 1080p upscale not offered on download (720p raw, as Dec 15) |
+| 2026-12-17 (morning plan 07:44) | 20 of 24 adult grid slots queued + Brain-approved (7 channels; MSL YT 2 of 3, JB17Y held Part 6.4) + NT_E04 kids; CEC FB 0 of 3 (D-091); mix 10 top / 8 middle / 2 bottom; 3 D-100 recreates held, 3 originals restored; 2 posted at 07:22 (MSL_L02 IG, MSL_R41 FB) | ~200 since the Dec 16 close (01:40 manual D-100 run: Seedance 2.5 GBL_V01 20 s + MSL_V01 8 s, ElevenLabs bed, Nano Banana still); Higgsfield balance **799.3** ultra read this run; Flow not readable from the cloud run | Higgsfield **2,200.7 of 3,000** | month OVER pace (2,200.7 vs ~1,645 for Dec 1-17); Dec 17-31 leaves ~53/day (P-024 open) | tonight's 19:41 production builds Dec 18 (first D-100 gate day) at <= ~53 credits: Flow Veo 3.1 Lite first, Seedance only if nothing cheaper holds the reference look |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -174,6 +175,33 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-17 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
+Run 07:44 ET, cloud, unattended (Thursday: no Monday grading). Health: media pulled clean (head 67c0e52); `compendium_check.py` in sync
+(v1.51, 0 fixes); inbox empty (README only, no new source); Higgsfield 799.3 ultra (read this run); Flow not reachable from the cloud run.
+Formats (`formats_check --write`, 2026-12-17): usable TOP beauty 13, health_msl 18, health_cec 2, animated_comparison 3, transplant 7, nad_dfy 6,
+longform 3; no section at 0; 31 ViralHunter-cold vh_check entries, 0 usable, none queued. All Dec 17 format_ids USE (A01 "unverified", B01, B12
+bottom-only, S3-DezQMY to Dec 21, S3-DfP0gH, T17, SPY-20261216-2, M-VH1217-1). Expiring: N507 (bottom-only) Dec 18, S3-DezQMY + N501 Dec 21.
+Odd date: bottoms MSL IG 19:20 (MSL_X22 WINDDOWN, restored) and GBL IG 20:20 (GBL_X17 RADIANT); CEC no bottom (D-091). Creatine (D-085):
+`creatine_pick` = MSL IG -> MSL_L02 (posted 07:22). Keywords offered: WINDDOWN, RADIANT, BROWS (GBL_V01I), ENERGY (JL1), STRONG once; all live.
+**D-084 / D-100 decision (flag from the 03 ET shift):** the 01:40 manual run's 4 recreates were checked against Part 11:
+| item | ch / slot | verdict | reason | slot now |
+|---|---|---|---|---|
+| GBL_V01I | GBL IG 13:20 middle | **approved** | all gates pass; Linda 1 of 3 on GBL IG; BROWS live | GBL_V01I (GBL_R58 stays held) |
+| GBL_V01F | GBL FB 21:20 | **hold** | gate 8: same mp4 as GBL_V01I (Part 2.3 / Part 14); on-screen "Comment BROWS" dead on FB | GBL_R61 restored |
+| MSL_V01I | MSL IG 19:20 | **hold** | gates 2, 6: Linda 2nd on MSL IG (D-084); middle in the daily bottom slot (Part 2.3); STRONG on a 2nd post (D-085) | MSL_X22 restored |
+| MSL_V01F | MSL FB 18:20 | **hold** | gates 2, 6, 8: same mp4 as V01I; Linda 2nd on MSL FB; middle in a top slot; "Comment STRONG" dead on FB | MSL_R42 restored |
+Held files stay hosted: MSL_V01 can become a MSL TikTok cut Dec 18/20 (Linda free there) with its own end text; GBL_V01 needs its own FB cut.
+Note: GBL FB funnel tags run 12:20 middle / 21:20 top (grid says the reverse); channel mix 2 top / 1 middle is right, left as built.
+**Grid today (live):** MSL IG L02 (mid, Linda, posted) · JA17I (mid, Joan) · X22 (bottom) | MSL FB R41 (top, posted) · JA17F (mid, Linda) · R42 (top)
+| MSL TT JB17T (top, Linda) · R43 (mid) · R44 (top) | MSL YT R45 (mid) · F09 (top, Ray); 10:20 empty (JB17Y held, CEO G-20261216-MSL-YT-2)
+| GBL IG R57 (top) · V01I (mid, Linda) · X17 (bottom) | GBL FB R59 (top) · R60 (mid) · R61 (top) | GBL TT R62 (top) · R63 (mid) · R64 (top)
+| GBL YT = Nubbin & Tock NT_E04 | CEC FB empty (D-091). Every account >= 2 h apart, one channel per item.
+Short of 27: CEC FB 3 (D-091), GBL YT 2 (kids, D-088), MSL YT 1 (Part 6.4 hold). Long form (D-024): 0 this week (lane paused, P-022).
+**Approvals:** `qa_check --queue` 26/26 PASS (warns only). 19 unposted items set "approved 2026-12-17" (incl. the 3 restored and NT_E04);
+3 held (above); MSL_JB17Y brain field set to hold (Part 6.4, CEO hold); no post content edited.
+**Credit ledger:** row added above (Higgsfield 2,200.7 of 3,000, over pace; ~53/day left Dec 17-31; P-024 open).
+**Governance:** P-030 added (qa_check: block the same video file on 2 channels on one date + D-084 Linda cap); P-020 to P-029 still waiting.
 
 ## Morning plan 2026-12-16 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
 Run 07:44 ET, cloud, unattended (Wednesday: no Monday grading). Health: media pulled clean (head a0944bd); `compendium_check.py` in sync
