@@ -1,0 +1,46 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "Facebook Professional (Creator) dashboard, read-only, Chrome; CHECKLIST landing page checked as a visitor by the Brain",
+  "read_at": "2026-12-17 ~16:25 ET",
+  "item": "G-20261213-DAVID-FB-5 + G-20261214-DAVID-FB-3 + G-20261215-DAVID-FB-3 + G-20261216-DAVID-FB-3",
+  "note": "Counts only; no names, handles, message text, emails or links. Insights window lags: 28-day figures cover Nov 19 - Dec 16. story_replies and lets_work_together_replies stay null (Messenger behind the chat-restore PIN, never entered). friend_requests_accepted and kit_checklist_signups not re-read this run (null; Kit last read Dec 16 = 0). checklist_form_live = true: the Brain opened the Kit Remodel Build Order page as a visitor today; form and Subscribe button load (nothing typed, no signup).",
+  "followers_total": 782,
+  "window_28d": {
+    "range": "2026-11-19..2026-12-16",
+    "views": 441,
+    "views_change_pct_reported": 37,
+    "interactions": 2,
+    "reactions": 2,
+    "comments": 0,
+    "shares": 0,
+    "follows": 14,
+    "unfollows": 9,
+    "net_follows": 5,
+    "profile_visits": 124,
+    "three_second_views": 3,
+    "one_minute_views": 0,
+    "watch_time_s": 15,
+    "views_from_followers_pct": 21.5,
+    "views_from_non_followers_pct": 78.5,
+    "views_by_content_type_pct": {"link": 31.7, "text": 25.2, "photo": 21.1, "other": 16.3, "reel": 4.8, "multi_media": 0.9}
+  },
+  "story_day5_2026-12-17": {
+    "posted_et": "11:49-11:50",
+    "frame_views": [13, 7, 7, 7],
+    "frame_views_total": 34,
+    "read_age_h": 4.6,
+    "interactions": 0
+  },
+  "story_day4_2026-12-16_at_28h": {
+    "frame_views": [36, 20, 16, 14],
+    "frame_views_total": 86,
+    "interactions": [0, 0, 0, 0]
+  },
+  "story_replies": null,
+  "lets_work_together_replies": null,
+  "friend_requests_accepted": null,
+  "comments": 0,
+  "kit_checklist_signups": null,
+  "checklist_form_live": true,
+  "daily_followers_delta_vs_2026-12-16": 3
+}

@@ -1,447 +1,447 @@
 {
- "updated": "2026-12-16T21:30:25+00:00",
+ "updated": "2026-12-17T21:28:07+00:00",
  "channels": [
   {
    "agent": "cg-msl-ig",
    "channel": "MSL Instagram",
    "followers": 91,
-   "views_7d": 9394,
-   "views_prev_7d": 2430,
-   "top_post": "Wings vs oatmeal duel DgtSGBqMMmy (1,951 views)"
+   "views_7d": 9306,
+   "views_prev_7d": 3049,
+   "top_post": "Sofa swap duel Dg5aChVzdRY (1,474 views)"
   },
   {
    "agent": "cg-msl-tt",
    "channel": "MSL TikTok",
    "followers": 2,
-   "views_7d": 2908,
-   "views_prev_7d": 1472,
+   "views_7d": 3280,
+   "views_prev_7d": 990,
    "top_post": "Ice cream vs banana duel (523 views)"
   },
   {
    "agent": "cg-msl-fb",
    "channel": "MSL Facebook",
    "followers": 65,
-   "views_7d": 2515,
-   "views_prev_7d": 807,
-   "top_post": "Sit-to-stand 'Need the armrests' (265 viewers)"
+   "views_7d": 2657,
+   "views_prev_7d": 1037,
+   "top_post": "Sit-to-stand 'Need the armrests' (267 viewers)"
   },
   {
    "agent": "cg-msl-yt",
    "channel": "MSL YouTube",
    "followers": 3,
-   "views_7d": 3390,
-   "views_prev_7d": 1061,
-   "top_post": "'Walking but still stiff?' (1,189 views)"
+   "views_7d": 3660,
+   "views_prev_7d": 1163,
+   "top_post": "'Walking but still stiff?' (1,192 views)"
   },
   {
    "agent": "cg-gbl-ig",
    "channel": "GBL Instagram",
-   "followers": 37,
-   "views_7d": 50042,
-   "views_prev_7d": 211991,
-   "top_post": "Dg2Zz5gBl__ 'Over-plucked one brow again?' (4,604 views)"
+   "followers": 38,
+   "views_7d": 46201,
+   "views_prev_7d": 219338,
+   "top_post": "Dg2Zz5gBl__ 'Over-plucked one brow again?' (4,623 views)"
   },
   {
    "agent": "cg-gbl-tt",
    "channel": "GBL TikTok",
    "followers": 0,
-   "views_7d": 3121,
-   "views_prev_7d": 358,
-   "top_post": "R26 'Plucking every stray' (303 views)"
+   "views_7d": 3482,
+   "views_prev_7d": 886,
+   "top_post": "R26 'Plucking every stray' (290 reach)"
   },
   {
    "agent": "cg-gbl-fb",
    "channel": "GBL Facebook",
    "followers": 0,
-   "views_7d": 2681,
-   "views_prev_7d": 2037,
-   "top_post": "'Brows looking drawn-on lately?' duel (571 impressions)"
+   "views_7d": 3202,
+   "views_prev_7d": 2135,
+   "top_post": "'Brows looking drawn-on lately?' duel (575 impressions)"
   },
   {
    "agent": "cg-gbl-yt",
    "channel": "Nubbin & Tock YouTube (ex-GBL)",
    "followers": 0,
-   "views_7d": 361,
-   "views_prev_7d": 1020,
-   "top_post": "'Worried you're too old for a red sweater?' (137 views, old beauty Short, private)"
+   "views_7d": null,
+   "views_prev_7d": null,
+   "top_post": "Windsor YouTube 166686 signed out; E01-E03 0 views (Buffer)"
   },
   {
    "agent": "cg-cec-fb",
    "channel": "GTA 6 Moments Facebook (ex-CEC)",
    "followers": 1,
-   "views_7d": 1379,
-   "views_prev_7d": 44,
-   "top_post": "'Hips stiff after sitting' (253 impressions, retired format)"
+   "views_7d": 1155,
+   "views_prev_7d": 352,
+   "top_post": "Old wind-down video (211 impressions); best GTA post Dec 17 13:10 (98)"
   },
   {
    "agent": "cg-david-fb",
-   "channel": "David FB profile",
-   "followers": 779,
+   "channel": "David Facebook profile",
+   "followers": 782,
    "views_7d": null,
    "views_prev_7d": null,
-   "top_post": "Day 2 Story frame 1 (77 views)"
+   "top_post": "Day 4 Story frame 1 (36 views at 28 h)"
   }
  ],
  "proposals": [
   {
-   "id": "G-20261216-CEC-FB-1",
-   "agent": "cg-cec-fb",
-   "lane": "GROWTH",
-   "action": "Spread the 3 daily FB reels to the existing CEC slot hours (14:20 and 18:20 ET plus the third existing slot) instead of posting all 3 in one minute.",
-   "target": "target: each GTA reel >= 100 impr at 24 h (from 0-1); stretch 300",
-   "status": "BRAIN-OK (existing CEC slot hours, no grid change)"
-  },
-  {
-   "id": "G-20261216-CEC-FB-2",
+   "id": "G-20261217-CEC-FB-1",
    "agent": "cg-cec-fb",
    "lane": "GROWTH (BOLD)",
-   "action": "\"GTA 6 Moment #N\" numbered series with a D-092 duel ask on every FB reel: on-screen \"#N\" + closing card \"follow for #N+1 tomorrow\", caption line 1 a 1-or-2 vote (\"Team Jason = 1, Team Lucia = 2\", \"Vice City = 1, the Keys = 2\"); and post the FB reels through the Meta Business Suite reel composer with",
-   "target": "target: >= 3 follows per 1,000 impr (from 0.7); >= 5 comments per reel; 100 followers in 14 days, stretch 500",
-   "status": "BRAIN-CHANGE: series numbering and 1-or-2 vote OK; sound only the licensed in-library track the campaign allows, campaign-supplied footage only (Part 6.5, D-091); no Rockstar branding"
+   "action": "\"5 places in Leonida\" Facebook reel series: 20-30 s, running \"Place 1/5 ... 5/5\" counter, our own map-pin overlay, most striking shot first, frame-1 question \"How many have you spotted? Comment 0-5\", built only from the official GTA VI media pack (or a campaign-supplied clip when one arrives); one per day in the 18:20 ET slot for 7 days. Places named only from the official site/trailers, never fan \"secret\" claims we can't verify.",
+   "target": "target: >= 300 impr and >= 3 comments per reel at 24 h; Page 25 followers by Dec 31 (stretch 100)",
+   "status": "BRAIN-OK (official media pack / campaign footage only, no spoilers)"
   },
   {
-   "id": "G-20261216-CEC-FB-3",
+   "id": "G-20261217-CEC-FB-2",
    "agent": "cg-cec-fb",
    "lane": "BRAND & IMAGE",
-   "action": "Caption/IP hygiene for every GTA item: drop #rockstargames and any Rockstar-branded tag, add one line \"Fan page. Not affiliated with Rockstar Games.\", keep 5 hashtags (#gta6 #gta6trailer + 3 theme tags). Re-ask Dec 15 FB-3 (bio + hide, never delete, the 19 wind-down/#ad posts) now that the name is l",
-   "target": "target: 0 Rockstar tags on GTA posts from Dec 17; Page views >= 20 in 7 days after the hide; 0 takedowns",
-   "status": "BRAIN-OK (caption hygiene) · DAVID-ONLY for the bio/hide part (Page clean-up waits on David, Dec 15 CEC-FB-3)"
+   "action": "Compliance clean-up of the old CEC funnel on a gaming Page: (a) pause the UNWIND Messenger keyword (magnesium #ad DM) for this Page, (b) hide (never delete) the 3 #ad magnesium posts and the 16 other wind-down posts, (c) update Compendium Part 7 D-085 text, which still names \"CEC Facebook\" for creatine (creatine_pick.py already dropped CEC on Dec 14). Old bio/text saved in repo first.",
+   "target": "target: 0 supplement/#ad items on the Page or in its DM by Dec 19; 0 compliance flags",
+   "status": "BRAIN-OK · DAVID-ONLY (pause a live keyword, hide Page posts, Compendium text fix)"
   },
   {
-   "id": "G-20261216-CEC-FB-4",
+   "id": "G-20261217-CEC-FB-3",
    "agent": "cg-cec-fb",
    "lane": "DEVELOPMENT",
-   "action": "Facebook-specific cut of each clip: render a second spec (D16_n_fb.json) with a different shot order, hook text and cover frame from the same official media pack, so the FB reel is never the identical file posted on TikTok.",
-   "target": "target: 0 identical files across channels from Dec 17; FB reel 24 h impr >= TikTok-matched clip's FB baseline",
-   "status": "BRAIN-OK (Part 2.1: never the same file on two channels)"
+   "action": "Apply the Dec 17 TikTok cut fix to every FB cut: 8-9 s, 5 shots x 1.7 s, action shot first (helicopter, boats, Vice City neon), question or bold claim on frame 1, and 1 of 3 daily FB reels from the official GTAVI_Videos.zip motion footage; keep the FB-specific shot order (Dec 16 FB-4).",
+   "target": "target: FB avg watch >= 50% and >= 100 impr per reel at 24 h; motion vs still compared over 7 d",
+   "status": "BRAIN-OK (matches the Dec 17 skill fix)"
   },
   {
-   "id": "G-20261216-CEC-FB-5",
+   "id": "G-20261217-CEC-FB-4",
+   "agent": "cg-cec-fb",
+   "lane": "GROWTH",
+   "action": "Find and log the Dec 17 13:10 ET post (id 1513627585163365_122110335417572101, 98 impr, no caption in Windsor, missing from clips.csv), then keep exactly one FB reel per slot as the rule and add a nightly Windsor read of every FB reel's impr/views into clips.csv.",
+   "target": "target: 100% of FB posts logged with caption + 24 h impr from Dec 18; caption template check passes on every FB reel",
+   "status": "BRAIN-CHANGE: merge the nightly read into approved G-20261216-CEC-FB-5; new part = identify and log the uncaptioned Dec 17 13:10 post"
+  },
+  {
+   "id": "G-20261217-CEC-FB-5",
    "agent": "cg-cec-fb",
    "lane": "REVENUE",
-   "action": "Route Facebook reach to the paid TikTok clips: last caption line on each FB reel \"More GTA 6 moments daily on TikTok @gta6moments_ck\" (caption only; first comments stay stopped per D-099), and a nightly Windsor read that fills FB views into clips.csv next to the TikTok rows.",
-   "target": "target: clips.csv FB views filled nightly from Dec 17; first $10 campaign payout by Dec 31 (stretch $50)",
-   "status": "BRAIN-OK (caption pointer only; no first comment, D-099)"
-  },
-  {
-   "id": "G-20261216-DAVID-FB-1",
-   "agent": "cg-david-fb",
-   "lane": "GROWTH",
-   "action": "Next Property Playbook after Fri (Tue Dec 22): frame 1 = \"Florida condo owner? Check this before your next HOA vote.\" (own words), one real check (reserve study + milestone inspection status), CAM credential line; relief framing, never \"crash\" fear",
-   "target": "F1 >= 30 at the 4.5 h snapshot; stretch 80 final; >= 1 comment or Story reply",
-   "status": "BRAIN-OK (no legal/financial advice; relief framing)"
-  },
-  {
-   "id": "G-20261216-DAVID-FB-2",
-   "agent": "cg-david-fb",
-   "lane": "DEVELOPMENT (BOLD)",
-   "action": "Mon Dec 21 Build Smart: quote-shock hook \"Got a remodel quote that made you choke? Here's what's actually in it.\" frames = the 3 line items people skip (permits, demo/disposal, contingency), no prices, F4 = CHECKLIST soft CTA",
-   "target": "F1 >= 30 at snapshot; first kit_checklist_signups > 0 within 48 h; stretch 3 signups",
-   "status": "BRAIN-OK (no prices, no contractor named)"
-  },
-  {
-   "id": "G-20261216-DAVID-FB-3",
-   "agent": "cg-david-fb",
-   "lane": "REVENUE",
-   "action": "Read-only funnel check in the next browser run: open the CHECKLIST landing page as a visitor and confirm it loads and shows the Remodel Build Order form (no test signup, no email typed); record pass/fail in the snapshot as checklist_form_live",
-   "target": "pass/fail recorded Dec 17; if pass and still 0 by Dec 20, the CTA wording is the problem, not the plumbing",
-   "status": "BRAIN-OK (read-only; no test signup, no email typed)"
-  },
-  {
-   "id": "G-20261216-DAVID-FB-4",
-   "agent": "cg-david-fb",
-   "lane": "BRAND & IMAGE",
-   "action": "Keep Wed \"Coastalkey win\" frame 1 on a specific owner group with a build/property pain instead of the general \"Building a business\" call-out (Dec 23 next)",
-   "target": "Wed Dec 23 F1 >= 20 at snapshot",
-   "status": "BRAIN-OK"
-  },
-  {
-   "id": "G-20261216-GBL-FB-1",
-   "agent": "cg-gbl-fb",
-   "lane": "GROWTH (BOLD)",
-   "action": "Recreate two TOP Spy references for GBL FB under the D-098 copy rule, one per day in the 08:20 ET top slot Dec 18 and Dec 19: (a) SPY-20261216-7 dialogue-retort list (948K views, 79x, TOP): put-down card -> warm one-word reply -> 4 brow habits as Team 1 vs Team 2 -> save + \"1 or 2\" ask, our line \"'B",
-   "target": "each >= 800 impr at 72 h (stretch 1,500) and first GBL FB follow by Dec 20",
-   "status": "BRAIN-CHANGE: the retort card must be warm, not a put-down (D-096 rage-bait ban, Part 6.6): no age in the spoken/quoted line, \"62\" only as Dee's on-screen cast label (Part 5.2); both refs re-checked usable TOP (D-076) before build"
-  },
-  {
-   "id": "G-20261216-GBL-FB-2",
-   "agent": "cg-gbl-fb",
-   "lane": "REVENUE",
-   "action": "Nightly read-only D-097 link counter for GBL FB: the 21:13 review logs, per GBL FB post with the Solae link, post_impressions and post_clicks (Windsor facebook_organic) into system/metrics/ as clicks per 1,000 impressions, and once a week reads the Solae sca_ref 12913817 click/order count only if th",
-   "target": "a clean D-097 baseline by Dec 23 (clicks/1k on link posts vs link-free Dec 9-15); stretch >= 5 clicks/1k and first tracked Solae click from FB",
-   "status": "BRAIN-OK (numbers only; Solae dashboard only if it opens without a password)"
-  },
-  {
-   "id": "G-20261216-GBL-FB-3",
-   "agent": "cg-gbl-fb",
-   "lane": "BRAND & IMAGE",
-   "action": "Refine G-20261215-GBL-FB-5 with today's numbers: on GBL FB, retire Dee & Kayla clips (2 fails: red knit 20, stamp aisle demo 15 impr) for 14 days (Part 12 retire after 2 fails); the non-duel ~20% slot may run a Marisol no-face-to-camera hands demo (brow powder demo = 307, 3rd best this week) or a br",
-   "target": "0 GBL FB posts under 100 impr at 24 h for 7 days; non-duel slot avg >= 250",
-   "status": "BRAIN-OK (Part 12 retire after 2 fails)"
-  },
-  {
-   "id": "G-20261216-GBL-FB-4",
-   "agent": "cg-gbl-fb",
-   "lane": "DEVELOPMENT",
-   "action": "Holiday save ask on every GBL FB duel through Dec 24 (a true date, D-031): one caption/end-frame line \"Save this for your holiday party\" before the follow line, fresh wording each post; the \"1 or 2\" vote stays",
-   "target": "first saves/shares on GBL FB by Dec 20; post engagements >= 20/7 d (now 11)",
-   "status": "BRAIN-OK (true date, no countdown, D-031)"
-  },
-  {
-   "id": "G-20261216-GBL-FB-5",
-   "agent": "cg-gbl-fb",
-   "lane": "GROWTH",
-   "action": "Read-only distribution check on the two collapsed posts of Dec 15 (\"Brows coming out darker\" 19 impr at ~33 h; Kayla stamp demo 15 at ~19 h) plus earlier 1-3 impr posts: in Meta Business Suite open each post's insights/status for \"limited distribution\", \"unoriginal content\" or recommendation-eligibi",
-   "target": "cause named for each post by Dec 18; if flagged, a fix brief before the Dec 20 build",
+   "action": "Read-only browser run: read Meta's own Content Monetization policy page on originality/third-party footage and the Page's Content Monetization bars; write the answer to system/clipping/fb_monetization.md (marked \"unverified\" there today).",
+   "target": "target: yes/no answer with quoted rule by Dec 19",
    "status": "BRAIN-OK (read-only)"
   },
   {
-   "id": "G-20261216-GBL-IG-1",
-   "agent": "cg-gbl-ig",
-   "lane": "GROWTH (BOLD)",
-   "action": "Point all 3 daily GBL Trial Reels (D-098) at our two proven winners for Dec 17-19: each Trial is a hook_reoverlay.py re-hook (0 credits) of DgtSQqVh3VW (38,596) or DhBPPzsqGli (part 6), never of a sub-1,500 post. Use one new hook type per Trial from today's Spy, structure only, our own words: (a) th",
-   "target": "1 Trial >= 1,800 views at 48 h (graduates); stretch 1 >= 10,000 and +20 followers by Dec 23",
-   "status": "BRAIN-CHANGE: hook (a) as in GBL-FB-1: warm line, no age in the quoted words, \"Dee, 62\" as a cast label only; trials stay AI-labelled, free-list CTA only (D-098-TRIAL-1)"
-  },
-  {
-   "id": "G-20261216-GBL-IG-2",
-   "agent": "cg-gbl-ig",
-   "lane": "REVENUE",
-   "action": "Retire the RADIANT skin reel from the GBL IG bottom slot. Tonight's Dec 17 odd-day plan schedules \"GBL IG RADIANT\"; from the Dec 17 build, swap it for an A01 brow duel whose end frame and caption carry the free 7-Day Soft-Brow Checklist (comment BROWS). RADIANT stays a live keyword in EverSell for a",
-   "target": "bottom slot >= 1,200 views (10x); >= 1 BROWS comment per 1,000 views on the bottom by Dec 23",
-   "status": "BRAIN-OK · DAVID-ONLY (changes the D-028 GBL selling-slot rotation; RADIANT stays live). Needs a yes before 19:41 ET to reach the Dec 17 bottom"
-  },
-  {
-   "id": "G-20261216-GBL-IG-3",
-   "agent": "cg-gbl-ig",
-   "lane": "BRAND & IMAGE",
-   "action": "Add a save ask, because saves are the missing signal (0-2 on every post since Dec 10). On every \"Brow Habit Choices\" list duel, add one honest caption line and a 1-second end-frame line: \"Save this for your next holiday-photo mirror check 📌\". It sits after the 1-or-2 vote; use a fresh wording each d",
-   "target": "saves >= 2 per 1,000 views on duels (from about 0.2) by Dec 23",
-   "status": "BRAIN-OK (true date)"
-  },
-  {
-   "id": "G-20261216-GBL-IG-4",
-   "agent": "cg-gbl-ig",
-   "lane": "DEVELOPMENT",
-   "action": "Build a holiday GRWM-style duel in one GBL IG slot on Dec 19 (SPY-20261216-3 structure, own words, about 30 s): \"Holiday party brows, 3 steps after 50: 1 or 2 each step?\" Show three A01 cartoon object pairs (harsh pencil vs soft pencil, ceiling light vs window light, tweezers vs spoolie). End on the",
-   "target": ">= 3,000 views at 72 h (2.5x the 7-day average post)",
-   "status": "BRAIN-OK (one render inside the credit pace; no product beat on IG, D-092)"
-  },
-  {
-   "id": "G-20261216-GBL-TT-1",
-   "agent": "cg-gbl-tt",
-   "lane": "GROWTH (BOLD)",
-   "action": "Add a SAVE reason to every GBL TT brow duel for 7 days: the end frame and the last caption line become \"Save this for your next brow day\" (native text, brand v2 Luxe band, inside the approved follow end frame, no extra length), and once a day the duel's last 2 s show the winning habit as a 3-step ca",
-   "target": "saves >= 5/1k views on duels in 7 d (stretch 10/1k) and first follow from a duel",
-   "status": "BRAIN-OK (general tips only; no claims, Part 6.1; no extra length, D-051)"
-  },
-  {
-   "id": "G-20261216-GBL-TT-2",
-   "agent": "cg-gbl-tt",
+   "id": "G-20261217-DAVID-FB-1",
+   "agent": "cg-david-fb",
    "lane": "GROWTH",
-   "action": "Retire M10 (matching sweaters / holiday dance) from GBL TikTok for 14 days and give that slot to the R47 riser trio and then the next A01 duel; the Brain's queue check before each posting run skips any GBL TT item with format M10",
-   "target": "zero M10 posts on GBL TT Dec 17-30; GBL TT avg views/video >= 200 (stretch 250) vs 155 now",
-   "status": "BRAIN-OK (evidence-based grid choice)"
-  },
-  {
-   "id": "G-20261216-GBL-TT-3",
-   "agent": "cg-gbl-tt",
-   "lane": "DEVELOPMENT",
-   "action": "One-slot test of the confident-statement hook (SPY-20261216-1, 942K, 201x creator avg; structure only, Part 6.5): frame 1 on-screen statement \"Soft, full-looking brows after 50? Yes.\" (a label, no first-person age claim, Part 5.2), then the full brow build as a cartoon duel at A01's usual length, la",
-   "target": ">= 250 v and >= 1 organic comment (stretch R47's 294 v and 3 saves)",
-   "status": "BRAIN-OK (one slot; label not a first-person age claim)"
-  },
-  {
-   "id": "G-20261216-GBL-TT-4",
-   "agent": "cg-gbl-tt",
-   "lane": "REVENUE",
-   "action": "Put GBL TT's money path in writing: add a GBL TikTok line to system/metrics/money_path.csv each evening review: followers vs 1,000 (bio link / Shop affiliate gate), follows/1k, saves/1k, profile views; and flag the long Creator Rewards-length builds (R55 \"13 brow duels\", 68 s, Dec 16) as a test whos",
-   "target": "money_path line live from Dec 17; long builds kept only if 48 h avg watch % >= R47's (48%) (stretch first 10 followers by Dec 23)",
+   "action": "Mon Dec 21 Build Smart: stack the owner call-out in front of the quote-shock line, e.g. \"Treasure Coast homeowner? Got a roof quote that made you choke? Here's what's in it.\" (own words), frames 2-4 unchanged from the brief",
+   "target": "F1 >= 22 at the 4.5 h snapshot; stretch 60 final at 28 h",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-GBL-YT-1",
-   "agent": "cg-gbl-yt",
+   "id": "G-20261217-DAVID-FB-2",
+   "agent": "cg-david-fb",
+   "lane": "REVENUE (BOLD)",
+   "action": "On Build Smart last frames, replace the \"reply CHECKLIST\" ask with a Facebook Story link sticker to the live Kit Remodel Build Order page (label \"Free build-order checklist\"), Mon Dec 21 first; keep the reply ask as a secondary line",
+   "target": "first kit_checklist_signups > 0 by Dec 23; stretch 5 by Dec 28",
+   "status": "BRAIN-OK (link sticker only if profile Stories offer it; no new account, Kit free plan)"
+  },
+  {
+   "id": "G-20261217-DAVID-FB-3",
+   "agent": "cg-david-fb",
    "lane": "BRAND & IMAGE",
-   "action": "Playlist clean-up in Studio. Keep ONE public season playlist, \"Nubbin & Tock Cartoons for Kids\", which is the Home-tab one, with all episodes in order. Set the other 2 kids playlists to Private (do not delete them) after checking that every video in them is also in the kept one. Set \"Brows After 50\"",
-   "target": "target: 1 public playlist, 0 adult items visible on the channel by Dec 17. Playlist traffic >= 10 views/7 d by Dec 23",
-   "status": "BRAIN-OK (Private, never delete; check every video is in the kept playlist first)"
+   "action": "Add the checklist page as a link on David's profile intro/Featured (\"Free Remodel Build Order checklist\") in a browser run after David's yes",
+   "target": ">= 1 signup traced to the week after; profile visits keep >= 100/28 d",
+   "status": "BRAIN-OK · DAVID-ONLY (David's personal profile intro/Featured: executive)"
   },
   {
-   "id": "G-20261216-GBL-YT-2",
-   "agent": "cg-gbl-yt",
-   "lane": "GROWTH (BOLD)",
-   "action": "Christmas special. Make the Dec 23 and Dec 24 daily skits two seasonal episodes, \"Nubbin & Tock and the Lost Jingle Bell\" and \"The Cookie for Santa\", with kids-search titles on Days A/B of the running title test (e.g. \"Christmas Cartoon for Kids: The Lost Jingle Bell\"). Add both to the season playli",
-   "target": "target: each special >= 2x the median NT episode views at 48 h (the RISING line in G-20261215-GBL-YT-4), and the first 10 subs by Dec 28",
-   "status": "BRAIN-OK (normal daily slot, 0 extra credits; Made for Kids)"
-  },
-  {
-   "id": "G-20261216-GBL-YT-3",
-   "agent": "cg-gbl-yt",
-   "lane": "GROWTH (BOLD)",
-   "action": "\"Christmas Break Cartoons for Kids\" long-form compilation. On Wed Dec 23 at 18:20 ET, upload one horizontal 16:9 video of every episode to date (E01-E09 plus the Dec 23 special when it is ready), using the same title card and subscribe end card as the Dec 20 compilation. Put it first in the season p",
-   "target": "target: >= 60 min watched on the compilation in its first 7 days (vs 73 min channel-wide last week), and avg view duration >= 3 min",
-   "status": "BRAIN-OK (0 credits, re-edit only)"
-  },
-  {
-   "id": "G-20261216-GBL-YT-4",
-   "agent": "cg-gbl-yt",
+   "id": "G-20261217-DAVID-FB-4",
+   "agent": "cg-david-fb",
    "lane": "DEVELOPMENT",
-   "action": "Episode stills as D-089 prep. From each episode, keep 1 clean keyframe of Nubbin & Tock and turn it into black-and-white line art, saved to system/kids/coloring/ (12 pages by Dec 31). Nothing is published or sold, and no link goes in any kids video.",
-   "target": "target: 12 print-ready pages by Dec 31; 0 kids-video changes",
-   "status": "BRAIN-OK (internal files only, nothing sold or linked)"
-  },
-  {
-   "id": "G-20261216-GBL-YT-5",
-   "agent": "cg-gbl-yt",
-   "lane": "REVENUE",
-   "action": "Hold all money moves on this channel until data exists. The weekly Monday line (G-20261215-GBL-YT-5) is the only revenue tracker, and the D-090 check on Dec 20 (E01-E05 each under 100 views -> propose moving credits back) stays the kill rule. No new revenue item until E01-E05 have 48 h data.",
-   "target": "target: a clear go/no-go on Dec 20 from the 5-episode read",
+   "action": "Retire the general \"Building a business\" call-out for good and grade Story days by F1 at 4.5 h AND last/first at 28 h in the nightly snapshot (two numbers, already in the JSON) so Friday's 3-frame test has a clean comparison",
+   "target": "report both numbers daily from Dec 18; 3-frame day last/first >= 0.6",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-MSL-FB-1",
-   "agent": "cg-msl-fb",
-   "lane": "GROWTH (BOLD)",
-   "action": "For Dec 18-20, two of the daily MSL FB duel slots are D-098 copies of SPY-20261216-8 (and sibling Dgx-R9epx1C): same storyline, beats, on-screen text positions, pacing and length; only our cartoon pair and our background change; one everyday evening habit each (e.g. phone in bed vs book in bed), con",
-   "target": ">= 400 viewers and >= 3 comments per post (stretch: first MSL FB post with >= 10 interactions)",
-   "status": "BRAIN-CHANGE: the reference's consequence beat becomes a feeling-word pain + solution (D-072); no disease, outcome or \"your body will\" claims; facts only from 6.2 / hedged D-055; no first comment (D-099)"
-  },
-  {
-   "id": "G-20261216-MSL-FB-2",
-   "agent": "cg-msl-fb",
-   "lane": "BRAND & IMAGE",
-   "action": "Series packaging for MSL FB duels: the Dec 16 caption already says \"Bedtime Snack Duel #1\"; make it one numbered series with a fixed brand v2 Luxe cover (noir field, rose gold title band \"Bedtime Duel · #N\", same template as approved GBL-FB-4/GBL-IG-3, via cover_offset_ms) and a true end-frame follo",
-   "target": ">= 3 follows per 1,000 viewers by Dec 23 (stretch 66 -> 75 followers)",
-   "status": "BRAIN-CHANGE: use the MSL brand v2 palette (midnight #0B1626, champagne gold #CFB07A, ivory), not GBL rose gold"
-  },
-  {
-   "id": "G-20261216-MSL-FB-3",
-   "agent": "cg-msl-fb",
-   "lane": "REVENUE",
-   "action": "D-097 link placement: put the disclosed link above the \"See more\" fold: line 1 hook, line 2 \"#ad The NAD+ we feature: <fb_links.py link>\", then the rest of the caption (free-list line stays); one approved fact only (6.2), doctor line kept",
-   "target": ">= 3 link clicks per 1,000 viewers on MSL FB posts in 7 days (stretch 5/1k)",
-   "status": "BRAIN-OK (#ad next to the link, doctor + education lines kept)"
-  },
-  {
-   "id": "G-20261216-MSL-FB-4",
-   "agent": "cg-msl-fb",
-   "lane": "REVENUE / GROWTH",
-   "action": "Move the JL1 FB arm (17:24 UTC NAD+ host #ad post, D-087) onto the duel chassis for its last days to Dec 21: same host and hook, but a cartoon A-vs-B duel body (\"3 PM slump: coffee #3 vs a 10-minute walk\"), D-097 link in the caption; or end the FB arm now. David decides",
-   "target": "JL1 FB arm >= 150 viewers/post (stretch: >= 2 clicks/post)",
-   "status": "BRAIN-OK · DAVID-ONLY (changes the running JL1 test, D-087)"
-  },
-  {
-   "id": "G-20261216-MSL-FB-5",
-   "agent": "cg-msl-fb",
-   "lane": "DEVELOPMENT",
-   "action": "After the Joan & Ray rules run (Dec 17-19), Dec 20-22 non-duel slot = D-098 copy of SPY-20261216-6 (kitchen dance, share ask): same beats, text positions, pacing, length; avatar = Joan & Ray (labels Joan 58, Ray 61, never first-person age), our kitchen background; end ask \"Send this to the one who'd",
-   "target": ">= 1 share and >= 250 viewers per post (stretch: first post with >= 5 shares)",
-   "status": "BRAIN-OK (labels only, never first-person age; AI label)"
-  },
-  {
-   "id": "G-20261216-MSL-IG-1",
-   "agent": "cg-msl-ig",
+   "id": "G-20261217-GBL-FB-1",
+   "agent": "cg-gbl-fb",
    "lane": "REVENUE + GROWTH (BOLD)",
-   "action": "Take the two David-approved #ad host exceptions off the MSL IG feed grid: (a) JL1 Joan-vs-Linda MSL IG arms (D-087) post through the D-098 Trial Reels lane instead of the grid (non-followers only, matched pairs intact, same captions, views/skip still measured for the Dec 22 report); (b) the D-085 cr",
-   "target": "MSL IG grid avg >= 700 views/post (7 d) by Dec 23 (from 507); stretch 1,000",
-   "status": "BRAIN-OK · DAVID-ONLY (changes D-087 JL1 and D-085 creatine pick)"
+   "action": "D-100 close copy of VH-1217-G1 (thebrowshortcut, 12.6M views, 73.1K likes, 5,928 comments = 0.47 comments/1k, 20 s, posted Nov 19, >= 1M so usable 60 d, D-011) in the GBL FB 12:20 ET slot Dec 18 (not the 08:20 FB-1 slots): same 20 s, 7 beats cut every ~3 s (aisle approach -> stamp on woman 1 -> two-shot delight -> woman 2 stamp -> her reaction -> kit box opened -> back-of-hand swatch), same white bold top-third hook held the whole video, trending-style holiday bed (platform audio); swap only avatars (Marisol as helper, Dee alone or Linda as the 50+ women; no Dee & Kayla pair per GBL-FB-3) and background; one added consent beat inside beat 1 (\"May I?\" / she nods) per Part 4.8 + 6.6; bottom CTA becomes \"Link's in the caption 👇\" (FB has no keyword trigger, D-022); caption keeps the reference's nostalgia hook shape in new words + #ad Solae link + approved stamp fact + \"AI-generated demo\" + follow line",
+   "target": ">= 600 impr at 72 h (stretch 1,500 = Page record x2.6) and >= 3 post clicks (vs 1 click per ~850 impr now)",
+   "status": "BRAIN-OK (consent beat first, Solae approved fact 6.2 only, no \"I use\", #ad link D-097)"
   },
   {
-   "id": "G-20261216-MSL-IG-2",
-   "agent": "cg-msl-ig",
+   "id": "G-20261217-GBL-FB-2",
+   "agent": "cg-gbl-fb",
    "lane": "GROWTH",
-   "action": "Fill the approved D-098 Trial Reels lane (3/day, Dec 17-19) as a hook-TYPE lab on our best duel body (wings vs oatmeal DgtSGBqMMmy, re-overlaid with hook_reoverlay.py): day 1 humor twist (SPY-20261216-2 shape: \"Told to slow down at night... so we slowed the snacks\"), day 2 open question \"Thoughts?\" ",
-   "target": "1 of 9 trials >= 761 views at 48 h (1.5x 7-day avg, the D-098-TRIAL-1 win line) -> that hook type leads the next day's grid; stretch: a trial >= 3,000",
-   "status": "BRAIN-OK (inside approved D-098-TRIAL-1)"
-  },
-  {
-   "id": "G-20261216-MSL-IG-3",
-   "agent": "cg-msl-ig",
-   "lane": "GROWTH",
-   "action": "Break the zero-comment wall with an A/B on the grid's 2 duels Dec 17-19: one duel ends on SPY-20261216-8's open question (\"Phone in bed or book in bed: which one is your house? Thoughts?\") with on-screen \"Thoughts? 👇\" in the last 2 s; the other keeps \"Team 1 or Team 2? Comment 1 or 2\" as control; bo",
-   "target": "first audience comment on MSL IG; >= 1 audience comment per 1,000 views on the open-question arm by Dec 20; stretch 3/1k",
+   "action": "Collapse log: the 21:13 review adds a row per GBL FB post to system/metrics/ (post id, slot, length, format/reference id, cast, link yes/no, BROWS pointer yes/no, impr at ~4 h and 24 h); any post < 25 impr at 24 h is tagged COLLAPSE; on Dec 21 GRACE names the shared factor and proposes one fix; no reposts of collapsed posts meanwhile (Part 6.5, D-061)",
+   "target": "cause named by Dec 21; then 0 posts < 25 impr at 24 h for 7 days",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-MSL-IG-4",
+   "id": "G-20261217-GBL-FB-3",
+   "agent": "cg-gbl-fb",
+   "lane": "REVENUE",
+   "action": "Move the D-097 link above the FB \"See more\" fold: on GBL FB captions the second line becomes the approved fact + link (\"Stamp, press, done: fuller-looking brows in seconds. #ad Brow stamp kit (affiliate link): <link>\"), then the 1-or-2 ask, follow line, AI label, hashtags; fresh wording each post; 5-day test Dec 18-22 vs the 1.2 clicks/1k baseline",
+   "target": ">= 3 clicks/1k (stretch 5) over Dec 18-22",
+   "status": "BRAIN-OK (same fb_links.py line-2 placement as G-20261216-MSL-FB-3, for the Solae/GLOW blocks)"
+  },
+  {
+   "id": "G-20261217-GBL-FB-4",
+   "agent": "cg-gbl-fb",
+   "lane": "DEVELOPMENT",
+   "action": "FB re-cut of our own GBL IG winner DgtSQqVh3VW (38,596 views; Part 3.1 own riser) for the GBL FB 12:20 ET slot Dec 20: new hook line, new on-screen text, new caption, different cut (Part 2.3), 0-credit lane E; judged against the IG original's retention shape",
+   "target": ">= 500 impr at 72 h (stretch 1,000)",
+   "status": "BRAIN-CHANGE: runs only if the Dec 18 D-100 gate accepts our own riser as the reference; else the slot takes a D-100 recreate"
+  },
+  {
+   "id": "G-20261217-GBL-FB-5",
+   "agent": "cg-gbl-fb",
+   "lane": "BRAND & IMAGE",
+   "action": "Read-only page audit (skill ck-dc-page-audit) of the GBL FB Page: profile photo, cover, intro/About line, action button, pinned post, Reels tab first 9 covers vs brand v2 Luxe (page_identity.md); output = an exact fix list for David (no edits)",
+   "target": "fix list by Dec 19; target first follows (>= 3 per 1,000 impr later)",
+   "status": "BRAIN-OK (read-only)"
+  },
+  {
+   "id": "G-20261217-GBL-IG-1",
+   "agent": "cg-gbl-ig",
+   "lane": "GROWTH (BOLD)",
+   "action": "Make \"Brow Habit Choices\" D-100-legal instead of retiring our only engine: from the Dec 18 build, each series part is a close copy of AD-1217-G5 (\"Your brows changed. Your pencil didn't.\", 31 s, 2 live creatives 52-63 d): same beats (problem close-up -> old tool fails -> new tool in 2 steps -> result), timings, text positions and cut rhythm, in our A01 cartoon look (avatar look change only, D-100) with the series title band and the \"1 or 2\" vote kept as the selling CTA (comment BROWS for the free checklist). Reference named in the item's ref field so the Dec 18 qa_check reference gate passes",
+   "target": "part 8 >= 3,300 views at 24 h and >= 3 comments/1k (stretch 10k views, 1 follow/1k)",
+   "status": "BRAIN-CHANGE: run only if formats_check marks AD-1217-G5 usable TOP (D-076 interaction + views/outlier bar; Spy ad proof alone is PROMISING, D-065); otherwise use VH-1217-G1; A01 cartoon look and labelled vote kept"
+  },
+  {
+   "id": "G-20261217-GBL-IG-2",
+   "agent": "cg-gbl-ig",
+   "lane": "BRAND & IMAGE / compliance",
+   "action": "Put the disclosure on the post, not only in the first comment, for every recreate whose CTA sends a product link: caption line 1 starts \"#ad\" and says \"affiliate link by DM\"; same words on the end frame. Applies from the Dec 18 build; for live GBL_V01I (DhD0FCAhiyC) a caption edit only if David says yes (browser run). Also drop hype words like \"GAME CHANGER\" for a plain fact line (6.2)",
+   "target": "zero compliance flags; no drop in comment rate vs free-list posts",
+   "status": "BRAIN-OK (compliance: #ad in caption line 1 on any grid post that pitches a product, Part 6.3)"
+  },
+  {
+   "id": "G-20261217-GBL-IG-3",
+   "agent": "cg-gbl-ig",
+   "lane": "DEVELOPMENT",
+   "action": "Weekly long form (D-024) for GBL IG on Dec 20: close copy of VH-1217-G4 (ezekiel.charles.tips street interview, 2:19, 7.8 comments/1k, 2,514 shares on 140K): night holiday street, interviewer hand + mic in frame, word-by-word lower-center captions, split before/after card, then one tip per beat, selfie close \"comment BROWS and I'll send the list\". Our cast: Dee with the \"Dee · AI host · 62\" on-screen label only; spoken line without an age (\"My brows used to vanish in every photo, but...\", Brain change precedent from GBL-IG-1 Dec 16); no profanity, no store or brand names, no real before/after faces (cartoon or our own renders, AI-labelled), product only inside the DM",
+   "target": ">= 2,500 views, >= 5 comments/1k, >= 20 shares (stretch: first GBL post over 3 comments/1k)",
+   "status": "BRAIN-CHANGE: only if lane F credits fit the monthly pace (799 Higgsfield left Dec 17, ~53/day; Flow Veo 3.1 Lite first, D-036/P-024); Dee's age as on-screen label only; consent shown before any approach (6.6); no brand or store names; no profanity"
+  },
+  {
+   "id": "G-20261217-GBL-IG-4",
+   "agent": "cg-gbl-ig",
+   "lane": "REVENUE",
+   "action": "Judge GBL_V01I (first D-100 recreate) on its reference's numbers before cloning the stencil-stamp copy: at 72 h (Dec 20 13:20 ET) compare views/1k-comments against VH-1217-G1 scaled to our reach; if under 1,200 views (our 7-day per-post average about 2,200 on duels), do not remake it; if over, G5 remake once in the A01 look with the free BROWS checklist CTA",
+   "target": "a clear keep/kill call on Dec 20",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261217-GBL-TT-1",
+   "agent": "cg-gbl-tt",
+   "lane": "GROWTH (BOLD)",
+   "action": "Recreate VH-1217-G1 (thebrowshortcut, AI content, 12.6M views, 73.1K likes, 5,928 comments, 20 s, posted Nov 19; viral/refs/2026-12-17.json) on GBL TikTok under D-100 in one Dec 18-19 slot: same 20 s (+/-1), same beats, POV over-shoulder store-aisle approach, same cut every ~3 s, two stranger reactions, white bold top-third text the whole video; change only the avatars (our labelled cast, consent on camera first, Part 6.6) and background. TikTok swap (Part 6.4, D-092 no product reels on the grid): the product beat becomes the habit demo \"brush up with a spoolie, then light hair strokes\" shown twice; hook text \"Every over-plucked brow after 50 needs this for the holidays\"; CTA \"Comment 1 or 2 👇\" + \"follow for part 2\", no keyword, no link, no #ad",
+   "target": ">= 500 views in 48 h and first follow (stretch: beat R26's 290 reach x3 = 870, and >= 1 organic comment)",
+   "status": "BRAIN-CHANGE: she agrees on camera before anyone touches her (6.6); habit demo, no product, no keyword, no #ad on TikTok (6.4); keep the reference's beats, framing and length (D-100)"
+  },
+  {
+   "id": "G-20261217-GBL-TT-2",
+   "agent": "cg-gbl-tt",
+   "lane": "GROWTH",
+   "action": "Mark 7720293916033043725 (\"how to stop over plucking eyebrows after 50: tweezers or a spoolie?\", 9.3 s, 35.0% full watch, 7.2 s avg) as own RISER and use it as the named reference for GBL TT's short slots Dec 18-20 (Part 3.1 own riser): 3 recreates at 9.3 s (+/-1), same text positions, one layer changed each (hook word / pair / host look), each judged against its 35% full watch",
+   "target": "each recreate >= 25% full watch and >= 250 views (stretch: first 5 follows from the family by Dec 21)",
+   "status": "BRAIN-OK (own riser = Part 3.1 proof)"
+  },
+  {
+   "id": "G-20261217-GBL-TT-3",
+   "agent": "cg-gbl-tt",
+   "lane": "DEVELOPMENT / REVENUE (BOLD, David-only)",
+   "action": "Pause the daily 61 s+ GBL TT duel (D-093 Creator Rewards slot) until the account has 1,000 followers; run the 62 s \"6-week tweezer pause\" story (adopt_next 0b) once as the last long test, and give the freed slot to a D-100 recreate at its reference length",
+   "target": "GBL TT avg full watch >= 15% across the day's 3 posts (now ~6% on a day with a long build); views/video >= 200 (stretch 300)",
+   "status": "BRAIN-OK · DAVID-ONLY (pauses David's D-093 61+ s rule on GBL TikTok)"
+  },
+  {
+   "id": "G-20261217-GBL-TT-4",
+   "agent": "cg-gbl-tt",
+   "lane": "BRAND & IMAGE",
+   "action": "Retire the \"brow powder on your cheeks\" and \"rush morning\" hook families on GBL TT for 14 days (to Dec 31): no recreate may use them as its hook; keep the grid one-story (plucking / sparse brows after 50) so the profile reads as one series behind the \"Brow Duel #N\" covers",
+   "target": "0 retired hooks Dec 18-31; plucking-family share of GBL TT posts >= 2 of 3 per day (stretch: profile views >= 25/7 d)",
+   "status": "BRAIN-OK (Part 12 retire after 2 fails)"
+  },
+  {
+   "id": "G-20261217-GBL-YT-1",
+   "agent": "cg-gbl-yt",
+   "lane": "GROWTH (data)",
+   "action": "Get the kids scoreboard back. David signs Windsor `youtube` account 166686 back in (sign_in_again) before the Dec 18 07:45 read. All readers of this account stay on views, minutes, average view duration and subscribers only, with no comment fields ever (that is what signed it out under the Dec 17 rule).",
+   "target": "Windsor rows for E01-E04 by Dec 18 evening",
+   "status": "BRAIN-OK · DAVID-ONLY (Windsor sign-in: credential)"
+  },
+  {
+   "id": "G-20261217-GBL-YT-2",
+   "agent": "cg-gbl-yt",
+   "lane": "GROWTH (BOLD, diagnosis)",
+   "action": "Zero-view diagnosis before Dec 20, read-only. Studio Analytics > Reach (Advanced mode) for E01-E04 records: impressions, impressions CTR, traffic sources (Shorts feed / YouTube search / Browse / playlist), \"viewed vs swiped away\", and on each video's Details page the visibility, Made for Kids flag, any restriction/claim/\"processing\" badge and the AI-disclosure state. Decision rule: impressions = 0 means distribution or visibility (fix the setting or escalate to David). Impressions > 0 with CTR or stayed-to-watch near 0 means the first frame and title (the next build changes frame 1). Each of these goes to scoreboard.csv.",
+   "target": "Cause named by Dec 18 noon; E05 or later reaches >= 100 views by Dec 21",
+   "status": "BRAIN-OK (read-only Studio)"
+  },
+  {
+   "id": "G-20261217-GBL-YT-3",
+   "agent": "cg-gbl-yt",
+   "lane": "BRAND & IMAGE",
+   "action": "Make the channel 100% kids. Count every public non-kids video left on the channel. The Dec 17 scoreboard says the \"other old beauty Shorts ... stay up until David decides\", but PLAN.md says all 20 were set private Dec 14, so this needs to be checked. Propose setting any still-public beauty Shorts to Private, never deleting them. A Made for Kids channel that still shows adult over-50 beauty Shorts sends YouTube mixed audience signals and confuses a parent who lands on it.",
+   "target": "0 public non-kids videos by Dec 18",
+   "status": "BRAIN-OK (set to Private, never delete; reversible)"
+  },
+  {
+   "id": "G-20261217-GBL-YT-4",
+   "agent": "cg-gbl-yt",
+   "lane": "DEVELOPMENT",
+   "action": "Kids reference lane for the Spy. Add one daily kids sweep: the top 10 rising Shorts and long-form in \"cartoon for kids\", \"preschool cartoon\" and \"toddler cartoon\" search, with views, length, frame-1 description, title pattern and 16:9 or vertical. These go to formats_library.json tagged NT. Only structure, pacing and title pattern are adopted. Characters, footage, music and stories stay our own.",
+   "target": "7 dated kids entries by Dec 24, and one NT structure change backed by a reference",
+   "status": "BRAIN-OK · DAVID-ONLY (adds a sweep to the ck-spy skill: a process change, Part 0.3)"
+  },
+  {
+   "id": "G-20261217-GBL-YT-5",
+   "agent": "cg-gbl-yt",
+   "lane": "DEVELOPMENT (BOLD, contingency)",
+   "action": "Clean-start option for David, decided on Dec 20, not before. If YT-2 shows impressions at about 0 after the fixes and E01-E05 are all under 100 views, David chooses between (a) the D-090 fallback already approved (credits back to duel reels) and (b) a brand-new Made for Kids \"Nubbin & Tock\" channel with no adult history, plus the same episodes, the playlist and the Dec 20/23 compilations. In that case this channel's 4-6 episodes stay up and nothing is deleted. Hypothesis to test, not a proven fact: an ex-beauty channel whose audience history is women 50+ starts kids recommendation with the wrong signals.",
+   "target": "David has a clear option on Dec 20 with YT-2 evidence attached",
+   "status": "BRAIN-OK · DAVID-ONLY (new channel / changeover is David's, D-090)"
+  },
+  {
+   "id": "G-20261217-MSL-FB-1",
+   "agent": "cg-msl-fb",
+   "lane": "GROWTH (BOLD)",
+   "action": "D-100 recreate of SPY-20261217-4 as MSL FB's daily non-duel slot for Dec 18-20 (3 completely different cuts: different 8 moves each day): Joan (on-screen label \"58\", which matches the reference's own age hook) in our bright kitchen; same 20 s length (+/- 1 s), static full-body framing, 8 numbered moves ~2.5 s each, move name top center, \"1 minute each move\" small left, CTA from 10 s; CTA = \"Want the free 5-minute routine? Comment STRONG on our Instagram @mindandsleep.lab\" + follow line; caption carries the D-097 #ad link on line 2 (fb_links.py); chair-supported moves only, \"check with your doctor first if you have joint problems\"; AI label",
+   "target": ">= 300 viewers and >= 3 comments per post (stretch: first MSL FB post with >= 1 follow and >= 5 interactions)",
+   "status": "BRAIN-CHANGE: Dec 18-19 only (Dec 20-22 non-duel slot is held by approved G-20261216-MSL-FB-5); \"58\" only as Joan's on-screen label, hook \"Over 50? 8 moves, 1 minute each\" (Part 5.2); Instagram pointer = WINDDOWN, not STRONG (D-085); #ad link line 2 via fb_links.py"
+  },
+  {
+   "id": "G-20261217-MSL-FB-2",
+   "agent": "cg-msl-fb",
+   "lane": "DEVELOPMENT",
+   "action": "D-100 recreate of SPY-20261217-3 doorway reversal for one MSL FB slot Dec 21: Ray (label \"61\", not the reference's 68), same 11 s single static wide doorway shot, white tee -> shirt-toss transition -> dark coat + turtleneck, top text \"I WENT THE OTHER WAY\", end text \"Comment STRONG on our Instagram for the free 5-minute routine\"; D-097 #ad link on caption line 2; AI label",
+   "target": ">= 250 viewers, >= 2 comments (stretch >= 5 interactions)",
+   "status": "BRAIN-CHANGE: \"61\" only as Ray's on-screen label (Part 5.2); pointer = WINDDOWN, not STRONG (D-085)"
+  },
+  {
+   "id": "G-20261217-MSL-FB-3",
+   "agent": "cg-msl-fb",
+   "lane": "BRAND & IMAGE",
+   "action": "Duplicate-post guard: the Dec 17 JL1 Linda reel MSL_JA17F posted twice (17:28 and 17:31 UTC, posts 102648042679059_1160380403573561 and _1160377263573875, identical caption; posts_log says \"video_url_alt after timeout\"). Proposal: (a) the FB poster, before any video_url_alt retry, reads the Page's posts of the last 15 min and skips the retry if the same caption is already there; (b) the Brain tells David so he can decide whether to delete one copy (we never delete)",
+   "target": "0 duplicate posts on all 9 channels from Dec 18",
+   "status": "BRAIN-OK (runner de-dupe check before any alt-URL retry); deleting one of the two Dec 17 MSL_JA17F copies is David's call"
+  },
+  {
+   "id": "G-20261217-MSL-FB-4",
+   "agent": "cg-msl-fb",
+   "lane": "REVENUE",
+   "action": "Measure the D-097 link correctly: the nightly FB metrics pull and money_path.csv log post_clicks_by_type_link_clicks per MSL FB post (not post_clicks); report link clicks per 1,000 viewers for posts before vs after the Dec 18 line-2 move (G-20261216-MSL-FB-3) on Dec 24",
+   "target": "first true link click logged by Dec 20; >= 2 link clicks per 1,000 viewers by Dec 24 (stretch 5/1k)",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261217-MSL-IG-1",
+   "agent": "cg-msl-ig",
+   "lane": "GROWTH + REVENUE (BOLD)",
+   "action": "D-100 recreate of VH-1217-M6 (susan.healthy, instagram.com/reel/Dg7Pkx0tlJg: 859K views, 14.5K likes, 4,573 comments, 31.9K sends, 62 s, IS 155/1k, 20x) in the MSL IG bottom slot Dec 18-20 via skill ck-viral-recreate: same 62 s, same beats (prop-pour demo on a clear body-model prop on frame 1 -> \"Number one... number four\" list, a new prop per item -> selfie close), same word-by-word center captions, cut rhythm and sales move; change only avatar (Joan, new look, \"58\" label, AI label) and background. Swap every body line for approved 6.2 facts (hedged magnesium/evening-habit lines, feeling words, no organ/\"what it does to your body\" claims, no alcohol); PLAN -> \"Comment WINDDOWN and we'll send the free 7-Night Wind-Down Checklist\" (live keyword, D-039 disclosure inside the DM, no #ad in the reel, D-092)",
+   "target": "target: >= 600 views and >= 3 WINDDOWN comments per post (stretch: reference ratio 5.3/1k, >= 2 follows) by 48 h; kill after 2 posts under 300 views",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261217-MSL-IG-2",
+   "agent": "cg-msl-ig",
+   "lane": "GROWTH",
+   "action": "D-100 recreate of VH-1217-M5 (marissabennett.timeless, instagram.com/reel/DgxNmoUAirE: 205K views, 535 comments, 1,489 shares, 20 s, 59x, TOP) in one MSL IG top/middle slot Dec 18 and Dec 19: \"At 58 / I don't do / long workouts / anymore.\" -> \"8 moves. 1 minute each.\" -> 8 numbered moves ~2.5 s each, move name top center, same bright-kitchen full-body static framing; from 10 s \"Want the full routine? Comment STRONG\". Avatar: Joan (her locked cast age is 58, so the frame-1 label stays true, Part 5.2), new background; moves limited to low-impact standing moves (no claims, no results numbers)",
+   "target": "target: >= 1,200 views each (our duel level), >= 2 STRONG comments, >= 3 follows (stretch 2.6 comments/1k = reference)",
+   "status": "BRAIN-CHANGE: Joan's age only as the on-screen label \"Joan · 58\", the spoken/text hook becomes \"Over 50? I don't do long workouts anymore\" (Part 5.2, no first-person age); CTA = WINDDOWN, not STRONG (STRONG is the D-085 creatine keyword, exactly 1 creatine post a day)"
+  },
+  {
+   "id": "G-20261217-MSL-IG-3",
+   "agent": "cg-msl-ig",
+   "lane": "GROWTH",
+   "action": "D-100 recreate of VH-1217-M4 (livinglikerc.fit, instagram.com/reel/DgyKI0ponXf: 158K views, 763 comments, 1,808 shares/reposts, 11 s, 12x) Dec 20: one static doorway wide shot, frame-1 center text \"At 61...\", shirt-toss transition to coat + turtleneck, top text \"I WENT THE OTHER WAY\", top yellow \"COMMENT STRONG & WE'LL SEND HOW\". Avatar Ray (locked age 61, so the reference's \"68\" becomes \"61\": the only script change, required by Part 5.1), new background",
+   "target": "target: >= 1,000 views, >= 2 STRONG comments, skip < 35%",
+   "status": "BRAIN-CHANGE: \"61\" only as Ray's on-screen cast label, never spoken (Part 5.2); CTA = WINDDOWN, not STRONG (D-085)"
+  },
+  {
+   "id": "G-20261217-MSL-IG-4",
+   "agent": "cg-msl-ig",
+   "lane": "REVENUE + BRAND & IMAGE",
+   "action": "Re-ask, with D-100 added: from Dec 18 the remaining JL1 MSL IG arms (D-087, to Dec 21) and the D-085 creatine reel stop posting as #ad host reels on the IG grid; the JL1 comparison continues inside two D-100 recreates of SPY-20261217-6 (realmenopause lead-magnet talking head, 13.5 comments/1k): arm A Joan, arm B Linda, same script \"the one evening list we'd send every woman over 50: comment WINDDOWN\", no product in the reel, the disclosed NAD+/creatine link only inside the DM (D-092, D-039)",
+   "target": "target: JL1 arms >= 500 views each with the Joan/Linda comparison intact for the Dec 22 report; >= 2 WINDDOWN comments per arm",
+   "status": "BRAIN-OK · DAVID-ONLY (changes David's JL1 test D-087 and the D-085 creatine channel pick)"
+  },
+  {
+   "id": "G-20261217-MSL-IG-5",
    "agent": "cg-msl-ig",
    "lane": "DEVELOPMENT",
-   "action": "Ray humor-twist duel built under the D-098 copy rule from SPY-20261216-2: copy storyline, script beats, text positions, pacing and length; change only avatar (Ray, \"61\" on-screen label) and background (our evening kitchen); line \"Told to slow down in the evenings... so I slow-walk the dog twice\", en",
-   "target": ">= 800 views and >= 3 shares in 48 h; stretch 2,000 views",
-   "status": "BRAIN-OK (humor skit, \"61\" label only, no health claim)"
+   "action": "Unblock the approved Trial Reels lane: Brain takes P-028 (qa_check \"trial\": true exemption, max 3/IG page/day) to David today; once live, MSL IG trials run 1 alternate frame-1 hook of each D-100 recreate above (same body, hook_reoverlay.py), so trials double as hook tests for the grid",
+   "target": "target: 3 trial reels/day from the first day after P-028; any trial hook beating its grid version by 2x views gets the next grid slot",
+   "status": "BRAIN-OK · DAVID-ONLY (P-028 is a qa_check gate change: David decides)"
   },
   {
-   "id": "G-20261216-MSL-TT-1",
+   "id": "G-20261217-MSL-TT-1",
    "agent": "cg-msl-tt",
-   "lane": "GROWTH (BOLD)",
-   "action": "D-098 recreation of SPY-20261216-8 as an MSL TikTok food duel: copy the reference's storyline, script beats and formatting (cartoon characters act out the habit -> consequence -> open question), change only the avatar (our cartoon brains) and background (our kitchen at night); the habit is our best-",
-   "target": ">= 400 views at 72 h and >= 3 comments on the trio; stretch 1,500 views on one + first 10 followers",
-   "status": "BRAIN-CHANGE: as MSL-FB-1 (feeling-word pain, no consequence/disease claims, approved hedged facts); TikTok caption per D-077/6.4 (no #ad, no off-platform keyword)"
+   "lane": "GROWTH + REVENUE (BOLD)",
+   "action": "Make VH-1217-M6 the named D-100 reference for the daily 61+ s MSL TikTok slot Dec 18-21 and build adopt_next 0c inside it: copy M6's length (62 s +/- 1), beats (prop demo on frame 1 -> \"Number one ... number four\", a new prop per item -> close-up wrap), shot order, word-by-word centre captions and cut rhythm; change only the avatar (Joan, AI label, age only as on-screen label) and background (our kitchen at night). The 4 items are 0c's evening habits (big light vs lamp, scroll vs paper book, cola vs caffeine-free mug, phone on pillow vs phone in kitchen), each shown with a real prop and a \"1 or 2\" card from second 3; Dec 21 hook \"Tonight is the longest night\". No body/organ effect lines (M6's anatomy claims are not copied; approved hedged facts only, 6.2/D-055); TikTok close = \"Comment 1 or 2 for each\" + follow line, no WORD offer",
+   "target": ">= 150 views per 62 s video at 48 h and avg watch >= 10 s; >= 3 comments across the 4; stretch: 1,000 views on Dec 21 + 5 follows",
+   "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-MSL-TT-2",
+   "id": "G-20261217-MSL-TT-2",
    "agent": "cg-msl-tt",
    "lane": "GROWTH",
-   "action": "Retire the host/text \"bedtime swap\" format (phone basket, Linda/Joan 2-3 swaps) from MSL TT for 7 days; those slots run G5 remakes (one layer each, D-037) of today's two best holders: Snack Duel #2 (23.0% full) and cake vs berries (13.0% full)",
-   "target": "account views back to >= 500/day by Dec 20 (now 299); avg full watch on MSL TT >= 12% for Dec 17-23",
+   "action": "From Dec 22 (after the JL1 test closes Dec 21), the 10:23 ET MSL TT slot that has carried host/text swaps becomes a D-100 recreate of VH-1217-M1: 8 s, static wide side view of Ray (AI label) doing one slow gentle mat move in our living room, muscle-map graphic top centre on frame 1, pain hook \"Back stiff getting off the floor?\" bottom, last 2 s \"Comment 1 or 2: easy or hard?\" + follow line; 7 days, judged against M1",
+   "target": "slot avg watch >= 4 s (now 2.1 s avg over Dec 16-17) and >= 120 views per post; stretch: 2 follows in the 7 days",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-MSL-TT-3",
+   "id": "G-20261217-MSL-TT-3",
+   "agent": "cg-msl-tt",
+   "lane": "DEVELOPMENT",
+   "action": "Slot test for the 61+ s item: put the daily 61+ s MSL TT video in the 13:22 ET slot only (never the 20:22 ET slot) for 7 days, inside the unchanged grid hours, and log avg watch + follows per slot in tiktok_follow_rate.csv",
+   "target": "61+ s item >= 100 views at 24 h on 6 of 7 days; stretch 3 follows from the 61+ s slot in the week",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261217-MSL-TT-4",
    "agent": "cg-msl-tt",
    "lane": "BRAND & IMAGE",
-   "action": "Update the pending MSL TikTok pin list (tiktok_engagement.md) from the Dec 14 ranking (age joke 2.29 s avg, back-tight, ice cream vs banana) to the food series that now defines the page: pin 1 ice cream vs banana (523, 25.2%), pin 2 Bedtime Snack Duel #2 (23.0%), pin 3 the Dec 17 61+ s \"Bedtime Snac",
-   "target": "follows/1,000 >= 2 by Dec 23 (now 0.46); profile views >= 15/7 d",
-   "status": "BRAIN-OK · DAVID-ONLY (needs @mindandsleep.lab signed in on TikTok: credential)"
+   "action": "Add the Dec 17 63 s duel (7720340512816778526, first follow in 7 days) as pin 1 on the pending MSL TT pin list in tiktok_engagement.md, ahead of ice cream vs banana and Snack Duel #2; carried out in the same signed-in session as the open #ad privatize (G-20261213-MSL-TT-3)",
+   "target": "follows/1,000 >= 2 by Dec 24 (now 0.45); profile views >= 15/7 d",
+   "status": "BRAIN-OK · DAVID-ONLY (needs @mindandsleep.lab signed in: credential)"
   },
   {
-   "id": "G-20261216-MSL-TT-4",
-   "agent": "cg-msl-tt",
-   "lane": "REVENUE",
-   "action": "Morning-plan gate for the Creator Rewards path: the Brain's morning plan checks that the MSL TT queue holds one item >= 61 s each day (D-093) and that its caption passes qa_check D-077 (no Instagram pointer until P-025); a day without one is flagged in the plan, not posted short",
-   "target": "7 of 7 days Dec 17-23 with a 61+ s MSL duel; that duel avg watch >= 15 s",
-   "status": "BRAIN-OK"
-  },
-  {
-   "id": "G-20261216-MSL-YT-1",
+   "id": "G-20261217-MSL-YT-1",
    "agent": "cg-msl-yt",
    "lane": "GROWTH (BOLD)",
-   "action": "7-day movement takeover Dec 20-26: every MSL YT slot not already held by an approved brief (Floor trio 10:20/21:20 Dec 17-19, swaps trio 18:20 Dec 17-19) runs a no-host-to-camera movement Short from the \"One Move a Day After 50\" lane (hands/legs/body framing, our cast, AI label on, \"at your own pace",
-   "target": "3,390 -> 7,000 views/7 d (stretch 12,000); subs/1k 0.59 -> 2; >= 3 of 7 days over 500 views",
-   "status": "BRAIN-OK (no host to camera, Part 6.4)"
+   "action": "D-100 recreate of VH-1217-M5 as the opener of the Dec 20-26 movement takeover (MSL YT 10:20 Dec 20, then a remake in 21:20 Dec 22 testing the hook layer): same 20 s, same 8 beats, stacked white title-case text in the same positions, same cut rhythm; change only avatar (our labelled cast, hands/legs/body framing, no host to camera) and background; hook \"Over 50 and done with long workouts? / 8 moves. 1 minute each.\" (age line removed, Part 14); pain = \"no time/energy for long workouts\", solution = the 8 moves; CTA \"Save this and subscribe for tomorrow's move\"; Related video -> y8o6aGoxwLs; added to \"One Move a Day After 50\".",
+   "target": "1 Short >= 1,500 views in 7 d (stretch 5,000); channel 3,660 -> 7,000 views/7 d; subs/1k 0.82 -> 2",
+   "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-MSL-YT-2",
-   "agent": "cg-msl-yt",
-   "lane": "BRAND & IMAGE",
-   "action": "Hold the remaining JL1 YouTube host arms (Dec 17 \"YT Joan\" and any later YT arm to Dec 21) until David rules on G-20261215-MSL-YT-4; put a movement Short in that 10:20 slot instead. JL1 keeps its other arms (IG/FB/TT), so the test still reads.",
-   "target": "zero compliance flags on MSL YT; slot reused for movement (+300 views/day vs host arm)",
-   "status": "BRAIN-OK (compliance hold under Part 6.4/11 until David rules G-20261215-MSL-YT-4)"
-  },
-  {
-   "id": "G-20261216-MSL-YT-3",
-   "agent": "cg-msl-yt",
-   "lane": "BRAND & IMAGE",
-   "action": "Finish G-20261215-MSL-YT-2 without drag-and-drop: in each playlist's settings set ordering to \"Most popular\" (puts Walking, Act your age, Floor in view order and keeps it current as new Shorts join); in Customization > Layout set \"Walking but still stiff?\" as the featured video for new visitors and ",
-   "target": "playlist views 1 -> 100/week; channel-page subs +3/week (YPP line)",
-   "status": "BRAIN-OK (layout and playlist sort only)"
-  },
-  {
-   "id": "G-20261216-MSL-YT-4",
+   "id": "G-20261217-MSL-YT-2",
    "agent": "cg-msl-yt",
    "lane": "DEVELOPMENT",
-   "action": "First MSL YT long form (lane F, D-045/D-050): \"5 Easy Moves After 50: Floor, Stairs, Walking, Stiff Mornings\" 1:00-2:40, built from our existing movement clips at 1.15x (skill ck-longform-scripts, tier-list architecture), no host to camera, chapters in the description, end screen -> \"One Move a Day ",
-   "target": "1 long form >= 300 views and >= 60 watch-hours-equivalent min in 7 d; +3 subs from it",
-   "status": "BRAIN-CHANGE: build only from already-hosted movement clips at 0-low credits (month is over pace, P-024); it counts as one of MSL YT's 3 posts that day (Part 2.1)"
+   "action": "D-100 recreate of VH-1217-M1 (8 s, one core move, muscle-map graphic top center, music only) as a \"One Move a Day After 50\" episode in the MSL YT 18:20 slot Dec 21: same length, framing, graphic position and pacing; on-screen hook \"After 50? One move. No crunches. Your core feels it.\" (hedged, no outcome claim); pain = \"crunches hurt my neck/back\" feeling words, solution = the move; CTA \"Subscribe: one easy move a day\".",
+   "target": ">= 800 views in 7 d; avg viewed >= 100%; +1 sub",
+   "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261216-MSL-YT-5",
+   "id": "G-20261217-MSL-YT-3",
+   "agent": "cg-msl-yt",
+   "lane": "GROWTH",
+   "action": "Break the 0-comment wall: every movement Short in the takeover ends its on-screen text and description with one real choice ask \"Which move is hardest for you: floor, stairs or walking? Comment 1, 2 or 3 and we make that one next\", and the 21:13 review answers each comment and turns the top answer into the next brief.",
+   "target": "comments 0 -> 10/week; >= 1 brief built from a viewer answer by Dec 26",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261217-MSL-YT-4",
+   "agent": "cg-msl-yt",
+   "lane": "BRAND & IMAGE",
+   "action": "Once the approved long form (G-20261216-MSL-YT-4) is live, set it as the channel trailer for new visitors (unblocks the trailer, which Studio hid with 0 long-form videos) and add the day-1 riser xi3mdIYXU44 \"How to get up off the floor after 50, the easy way\" plus \"Too old for matching pajamas?\" (if no host to camera) to the matching playlist.",
+   "target": "channel-page subs +3/week; playlist views 0 -> 100/week",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261217-MSL-YT-5",
    "agent": "cg-msl-yt",
    "lane": "REVENUE",
-   "action": "YPP-path read at 48 h on the Dec 15-16 uploads, then retire losers: in tomorrow's 21:13 YPP line compare MSL_R35 (floor, movement) vs MSL_R36 (\"happy lungs\" foods) vs JB15Y/JB16Y (swaps, host arm); any non-movement format under 100 views at 48 h is dropped from MSL YT for 14 days (J3 pivot), freeing",
-   "target": "subs 3 -> 30 by Dec 31; subs/1k >= 2",
-   "status": "BRAIN-OK"
+   "action": "YPP path line in the 21:13 review now reads against the actual threshold: subs (3 -> 500) and Shorts views per 90 days; with movement-only slots from Dec 20 the line flags any non-movement Short still on MSL YT under 100 views at 48 h (R36, isNkdtx36i0 type) and moves its format off YT for 14 days.",
+   "target": "30 subs by Dec 31 (stretch 50)",
+   "status": "BRAIN-CHANGE: merge into approved G-20261216-MSL-YT-5 (same 48 h retire rule); the only new part is the subs-vs-500 / 90-day Shorts views line"
   }
  ]
 }
