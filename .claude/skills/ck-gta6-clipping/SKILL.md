@@ -64,6 +64,10 @@ campaign whose owner pays clippers and grants the footage:
   David picks a phone route (he posts from the app, or Claude drives the app through iPhone Mirroring on his Mac).
 - Facebook bonus: the MBS reel composer (business.facebook.com/latest/reels_composer?asset_id=1513627585163365) can put
   Tokyo Girl on the Facebook reels instead of silence (Facebook is reach only, not paid).
+- Dec 17 read of the first 3 TikTok clips (13 s, 6 stills x 2.2 s): 202-310 views, viewers left at 2.6-5.2 s, full-watch
+  1-12%, 0 follows. Fix from Dec 17 on: 8-9 s clips (5 shots x 1.6-1.8 s, "sec": 1.7), the most striking shot FIRST
+  (action, helicopter, boats, Vice City neon - never a calm portrait), hook as a question or a bold claim on frame 1,
+  and at least 1 of 3 clips a day uses the official GTAVI_Videos.zip motion footage (cover-art animation) instead of stills.
 - Log every post in system/clipping/clips.csv.
 
 ## Rules
