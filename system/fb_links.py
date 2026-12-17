@@ -50,7 +50,15 @@ def add_block(cap, key):
     at = len(lines)
     if lines and lines[-1].lstrip().startswith('#'):
         at -= 1
-    lines[at:at] = block.split('\n')
+    blines = block.split('\n')
+    if key == 'energy' and len(lines) > 1:
+        # G-20261216-MSL-FB-3 (CEO T-03, Dec 16): MSL link above Facebook's "See more" fold:
+        # line 1 hook, line 2 "#ad The NAD+ we feature (affiliate link): <link>", then the rest of the caption;
+        # the one approved fact (6.2) and the doctor line stay where the block always sat (above the hashtags).
+        lines[at:at] = blines[1:]
+        lines.insert(1, '#ad ' + blines[0])
+    else:
+        lines[at:at] = blines
     out = '\n'.join(lines + tail)
     if supp:
         out = '#ad ' + out

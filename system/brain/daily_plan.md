@@ -2409,3 +2409,62 @@ MSL IG/FB recreates use Joan, Ray or Joan & Ray to Dec 21; Linda only on GBL (1 
 ### Carried for the evening review
 D-084 decision above if not taken in the morning; STRONG-on-non-creatine question; pin the Dec 16-17 duel comments; P-025, P-026, P-028, P-029 with
 David. Proposal idea for David (not filed, Brain to judge): a qa_check warning for Linda > 1 per channel per day (D-084).
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-17 16:19 ET)
+Approved 2026-12-16 by the CEO (T-03), so they start with the **Dec 18 build** (no Dec 18 items were queued at 16:19 ET). Source: system/growth/approved.md.
+**D-100 (Dec 17, Compendium 1.51) wins over every line below:** every MSL/GBL short video is a close copy of ONE named viral reference
+(ck-viral-recreate, qa_check reference gate from Dec 18). Where a brief says "D-098 copy" read "D-100 recreate". Where a brief is a re-hook or G5 remake
+of our own winner, it runs only if the Dec 18 gate accepts our own RISING post as the reference (Part 3.1 still lists own risers as proof); if not, the
+brief's layer (hook type, save line, cover, caption line) goes onto the D-100 recreate in that slot. D-084 (Linda max 1 per channel per day), D-097
+(FB caption link) and D-099 (no FB first comments) still apply. Every item still needs hook_id/emotion/interaction_ask/perfection_check (D-086).
+- **GBL Instagram:** Trial Reels (D-098-TRIAL-1; still not queueable until P-028 lifts the qa_check cap) = re-hooks of DgtSQqVh3VW or DhBPPzsqGli only,
+  never of a loser; hook (a) is warm, no age in the quoted words, "Dee, 62" as a cast label only (GBL-IG-1). Every "Brow Habit Choices" list duel adds one
+  honest save line in the caption + a 1 s end-frame line (GBL-IG-3). Dec 19: one holiday-party 3-step brow duel (SPY-20261216-3 structure, ~30 s, own
+  words) (GBL-IG-4).
+- **GBL TikTok:** 7 days (Dec 18-24): end frame + last caption line "Save this for your next brow day", brand v2 Luxe band, inside the winner length
+  (GBL-TT-1). M10 (matching sweaters / holiday dance) retired from GBL TT Dec 17-30: the Brain's pre-posting queue check skips any GBL TT item with
+  format_id M10 (GBL-TT-2). One Dec 18-19 slot: confident-statement hook "Soft, full-looking brows after 50? Yes." as an on-screen label (no first-person
+  age), full brow build as a cartoon duel at A01's length, vote + follow end frame kept, judged vs GBL_R47 (GBL-TT-3). The 68 s R55-type builds are a test:
+  no second one until its 48 h avg-watch % beats the 9 s riser (GBL-TT-4, review line below).
+- **GBL Facebook:** 08:20 ET top slot Dec 18 = SPY-20261216-7 dialogue-retort list, Dec 19 = SPY-20261216-4, rendered by us; retort card warm, never a
+  put-down, no age in the spoken/quoted line, "62" only as Dee's cast label (GBL-FB-1). No Dee & Kayla clips on GBL FB Dec 17-30; the non-duel slot may run a
+  Marisol hands-only demo (no face to camera) or a brow object-swap list (GBL-FB-3). Through Dec 24 every GBL FB duel adds one fresh-worded holiday save line
+  ("Save this for your holiday party" style) before the follow line; the 1-or-2 vote stays (GBL-FB-4).
+- **MSL Instagram:** Trial Reels lane (3/day Dec 18-19, once P-028 allows): hook-TYPE lab on the wings vs oatmeal body DgtSGBqMMmy via hook_reoverlay.py,
+  one hook type per day (MSL-IG-2). Dec 18-19 A/B on the grid's 2 MSL IG duels: one ends on an open question ("Phone in bed or book in bed: which one is
+  your house? Thoughts?"), the other on "Comment 1 or 2" (MSL-IG-3). Dec 18: Ray humor-twist duel recreating SPY-20261216-2 (Ray "61" as on-screen label
+  only) (MSL-IG-4).
+- **MSL TikTok:** recreate SPY-20261216-8 as a food duel (cartoon characters act the habit -> a feeling-word consequence -> open question); no disease,
+  outcome or "your body will" claims; approved hedged facts only; caption_tiktok per D-077/6.4 (no #ad, no off-platform keyword) (MSL-TT-1). Host/text
+  "bedtime swap" format (phone basket, Linda/Joan 2-3 swaps) retired from MSL TT Dec 17-23; those slots run one-layer G5 remakes of the day's two best
+  holders (MSL-TT-2). **Morning-plan gate (MSL-TT-4):** the 07:43 plan checks the MSL TT queue holds one item >= 61 s that day (D-093) with a caption that
+  passes qa_check D-077; a day without one is flagged in the plan, never posted short.
+- **MSL Facebook:** Dec 18-20, two daily duel slots recreate SPY-20261216-8 (and sibling Dgx-R9epx1C): consequence beat becomes a feeling-word pain +
+  solution (D-072); facts only from 6.2/hedged D-055 (MSL-FB-1). Duels run as one numbered series "Bedtime Snack Duel #N" with a fixed cover in the MSL
+  palette (midnight #0B1626, champagne gold #CFB07A, ivory) + follow end frame (MSL-FB-2). Link placement is now automatic: fb_links.py puts
+  "#ad The liposomal NAD+ we feature (affiliate link): <link>" on caption line 2 for MSL items (MSL-FB-3, done in code today). Dec 20-22 non-duel slot =
+  recreate of SPY-20261216-6 (kitchen dance, share ask), Joan & Ray with on-screen labels only, our kitchen, "Send this to the one who'd dance with you"
+  (MSL-FB-5).
+- **MSL YouTube:** Dec 20-26 every slot not held by an approved brief runs a no-host-to-camera movement Short (MSL-YT-1). JL1 YouTube host arms Dec 18-21
+  are built for IG/FB/TT only; the MSL YT 10:20 slot gets a movement Short instead, until David rules G-20261215-MSL-YT-4 (MSL-YT-2; Dec 17 JB17Y already
+  held). First MSL YT long form "5 Easy Moves After 50" (1:00-2:40) only from already-hosted movement clips at 0-low credits; counts as one of that day's
+  3 MSL YT posts; chapters, end screen to "One Move a Day After 50", AI label (MSL-YT-4). 21:13 YPP line compares MSL_R35 vs MSL_R36 vs JB15Y/JB16Y; any
+  non-movement format under 100 views at 48 h leaves MSL YT for 14 days (MSL-YT-5).
+- **Nubbin & Tock YouTube:** Dec 23 and Dec 24 skits = "Nubbin & Tock and the Lost Jingle Bell" and "The Cookie for Santa", kids-search titles on the
+  Days A/B test (GBL-YT-2). Wed Dec 23 18:20 ET: "Christmas Break Cartoons for Kids" 16:9 long form of every episode to date (GBL-YT-3). Each build keeps 1
+  clean keyframe and saves a black-and-white line-art page to system/kids/coloring/ (12 by Dec 31; nothing published or sold, no link in any kids video)
+  (GBL-YT-4). No revenue move on the channel until the Dec 20 D-090 read of E01-E05 (GBL-YT-5).
+- **GTA 6 Moments Facebook (ex-CEC; GTA daily clip run, skill ck-gta6-clipping):** FB reels go out at the existing CEC slot hours (14:20, 18:20 and the
+  third existing slot), never all 3 in one minute (CEC-FB-1). "GTA 6 Moment #N" on screen + closing card "follow for #N+1 tomorrow", caption line 1 a 1-or-2
+  vote; sound only the licensed in-library track the campaign allows, campaign-supplied footage only (CEC-FB-2, with the Brain change). Every GTA caption:
+  no #rockstargames or Rockstar-branded tag, one line "Fan page. Not affiliated with Rockstar Games.", 5 hashtags (#gta6 #gta6trailer + 3 theme) (CEC-FB-3).
+  The FB reel is its own render (D17_n_fb.json etc.: different shot order, hook text and cover), never the TikTok file (CEC-FB-4). Last caption line "More
+  GTA 6 moments daily on TikTok @gta6moments_ck" (CEC-FB-5).
+- **David FB (Story program):** Tue Dec 22 Property Playbook frame 1 "Florida condo owner? Check this before your next HOA vote." (own words), one real
+  check (reserve study + milestone inspection status) (DAVID-FB-1). Mon Dec 21 Build Smart: quote-shock hook "Got a remodel quote that made you choke?
+  Here's what's actually in it.", frames = permits, demo/disposal, contingency (DAVID-FB-2). Wed "Coastalkey win" frame 1 names a specific owner group
+  with a build/property pain (Dec 23 next) (DAVID-FB-4).
+- **21:13 evening review adds (standing):** GBL FB D-097 link counter: per GBL FB post with the Solae link, post_impressions and post_clicks (Windsor
+  facebook_organic) -> clicks per 1,000 impressions in system/metrics/; Solae sca_ref 12913817 clicks/orders weekly only if the dashboard opens without a
+  password; numbers only (GBL-FB-2). GBL TikTok line in system/metrics/money_path.csv: followers vs 1,000, follows/1k, saves/1k, profile views (GBL-TT-4).
+  GTA 6 Moments FB views filled into system/clipping/clips.csv next to the TikTok rows (CEC-FB-5).
