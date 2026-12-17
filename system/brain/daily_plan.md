@@ -2352,3 +2352,31 @@ image) vs ~100/day pace: under pace; room Dec 17-31 ~67/day. Flow: MSL_F09 10 (m
 readable from the cloud. P-024 stays open. **Compendium:** compendium_check in sync; nothing recorded tonight.
 
 **Dec 17 01:40-02:10 manual D-100 run:** Higgsfield 999.25 -> 799.3 (about 200 credits): Seedance 2.5 720p 20 s GBL_V01 + 8 s MSL_V01, ElevenLabs Music v2.5 22 s bed, Nano Banana muscle-map still. Seedance 2.5 costs far more per second than the Grok/Kling/Veo Lite lanes: daily D-100 recreates must use the cheapest model that holds the reference look (Flow Veo 3.1 Lite first, Higgsfield only for multi-person store scenes) to stay on the monthly pace.
+
+## Improvement shift 2026-12-17 03 ET (Brain; 0 credits)
+Last commit 02:23 ET (posting runner, 50 min earlier), no collision. Queue: 26 Dec 17 items (4 held for the D-100 recreates), `qa_check --queue`
+26/26 PASS before and after; no Dec 18 items yet.
+### 1. Fix: Dec 17 D-100 recreate captions (ck-cre-caption-writer + ck-qac-health)
+The 01:40 manual run's 4 captions were checked against Parts 5, 7, 8 and 9. Fixed in the queue (old text kept in each item's history):
+MSL_V01I/F opened on "60." = Linda's age outside an on-screen label (5.2; precedent GBL_R37) -> "OVER 50?". GBL_V01F and MSL_V01F (Facebook)
+asked "Comment BROWS/STRONG" but both triggers are EverSell on Instagram only, so a Facebook commenter gets no DM -> "Link's in the caption 👇"
+(D-022) + an Instagram pointer for the free list. All 4 now carry the page follow reason (D-083) and the IG pair the follow-first line (Part 8);
+3 hashtags on MSL, emoji trimmed to 3 on GBL. IG first comments written for GBL_V01I (#ad, Solae fact) and MSL_V01I (free routine).
+qa_check PASS; caption_scan: only the shared follow-reason and link lines repeat (by rule).
+### 2. QA flag for the 07:43 morning plan: D-084 Linda cap on MSL IG and MSL FB today (ck-qac-lead)
+MSL IG: MSL_L02 (creatine, Linda) + MSL_V01I (Linda). MSL FB: MSL_JA17F (JL1 pair A, Linda) + MSL_V01F (Linda). D-084 allows Linda in 1 of a
+channel's 3 daily posts; qa_check does not test it, so it passed. Left as queued (David-era manual run, reversible). **Morning plan decides:**
+keep, or hold MSL_V01I/F and set MSL_X22 (IG 19:20, also restores the MSL IG daily bottom, Part 2.3) and MSL_R42 (FB 18:20) back to pending.
+V01 cannot move to Dec 18-21: Linda's MSL IG/FB slots are full every day (cast map in the prepacket below). Also for the evening review: STRONG is
+the creatine keyword (D-085 "exactly 1 creatine post a day"; its DM offers creatine on YES), and MSL_V01I/F use it on a non-creatine post.
+### 3. Research: D-100 reference pack check (ck-int-comp-mgr + ck-int-fact-checker) -> `prepackets/D100_refs_2026-12-17_qa.md`
+All 6 references pass D-076. Only G1 (12.6M) and M1 (1.43M) are TOP by views; G2, G3, M2, M3 (374K-855K) need a >= 50x outlier multiple in the
+pack (Part 3.1-3.2, unchanged by D-100). G2's URL (DhAvCmPtA05, a Dec 16 reel) does not match its id (= DgooQMjg694, Dec 7); G3's URL is
+DgeIJECOWiK; G1 decodes to Nov 17 (not Nov 19). G2/G3/M2/M3 have no beats/length/script yet: if the 17:47 run cannot fill them, Dec 18 recreates
+use G1/M1 again with other cast and backgrounds. Compliance pre-notes per reference (G2 talking-head product use, M2 spoken age, G3 "anti-aging").
+formats_check --write: usable TOP pool for Dec 18 beauty 13, health_msl 15, health_cec 2, animated_comparison 3, transplant 7, nad_dfy 6, longform 3.
+### 4. Asset: Dec 18-21 cast map and Facebook caption pattern for D-100 recreates (ck-str-plan-mgr; same prepacket, sections 5-6)
+MSL IG/FB recreates use Joan, Ray or Joan & Ray to Dec 21; Linda only on GBL (1 per channel) or MSL TikTok on Dec 18 and 20.
+### Carried for the evening review
+D-084 decision above if not taken in the morning; STRONG-on-non-creatine question; pin the Dec 16-17 duel comments; P-025, P-026, P-028, P-029 with
+David. Proposal idea for David (not filed, Brain to judge): a qa_check warning for Linda > 1 per channel per day (D-084).

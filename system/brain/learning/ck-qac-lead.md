@@ -43,3 +43,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (morning plan 07:44 ET): qa_check --queue Dec 16: 22/22 PASS, 0 BLOCK. Result: 0 blocks. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): qa_check --queue --from 2026-12-17: 22/22 PASS, 0 errors. Candidate lesson: none.
+- 2026-12-17 (improvement shift 03 ET): D-084 audit of the Dec 17 queue: Linda twice on MSL IG (MSL_L02 + MSL_V01I) and MSL FB (MSL_JA17F + MSL_V01F); qa_check has no D-084 test so both passed. Result: flagged to the morning plan with a reversible fix (hold V01I/F, reinstate MSL_X22/MSL_R42). Candidate lesson: after any manual queue swap, count Linda per channel by hand until a qa_check test exists (evidence: 2 breaches today, both from the 01:40 swap).

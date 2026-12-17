@@ -20,3 +20,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 - 2026-12-12 (improvement shift 06 ET): checked sit-to-stand muscle labels (PMC8276699; Bournemouth EMG study) and isometric plank precautions (Mayo Clinic, BHF) for Dec 13 packets. Result: 2/2 PASS, descriptive only, no 6.2 change needed. Candidate lesson: none.
 - 2026-12-14 (Monday grading, morning plan): grade C. 1 minor incident: the held GBL_R02 tweezers clause shipped Dec 9.
+- 2026-12-17 (improvement shift 03 ET): shortcode/id check on the D-100 pack: G2 URL and id name 2 different reels (DhAvCmPtA05 Dec 16 vs DgooQMjg694 Dec 7), G3 URL rebuilt from its id (DgeIJECOWiK), G1 date corrected to Nov 17. Result: 3 data fixes listed for the 17:47 run. Candidate lesson: decode every pack URL and compare it with the pack's id and date before production (evidence: 2 of 6 refs off on Dec 17).
