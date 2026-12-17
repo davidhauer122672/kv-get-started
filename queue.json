@@ -8322,7 +8322,7 @@
   "date": "2026-12-17",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122102595549583013"
   },
   "hook_id": "own 62 s list duel (GBL-FB-2) on A01 measured length family",
   "emotion": "curiosity",
@@ -8338,7 +8338,8 @@
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
-   "2026-12-16 20:11 D-097 fb_links: stamp link added to caption"
+   "2026-12-16 20:11 D-097 fb_links: stamp link added to caption",
+   "2026-12-17 17:25 UTC posting run: facebook posted (Windsor reel, video 1724226042567824, post 1448097148395695_122102595549583013); first comment skipped D-099"
   ],
   "fb_product": "stamp",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
@@ -8643,7 +8644,7 @@
   "date": "2026-12-17",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1160380403573561"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -8658,7 +8659,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA17F_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): JL1 pair A (selling): Linda clips 89362d13 + 6379f5c9, same script/hook/format/length/slot as MSL_JA17I (Joan)",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 17:28 UTC posting run: facebook posted (Windsor reel via video_url_alt after primary call timed out with no action recorded; video 1466994461705389, post 102648042679059_1160380403573561); first comment skipped D-099"
   ],
   "cast": "linda",
   "fb_product": "nad",
@@ -8692,7 +8694,7 @@
   "date": "2026-12-17",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18063427412804491"
   },
   "hook_id": "S3-DfP0gH (the.ageless.lucy.sterl '7 habits' list, 1.8M views, 2.3K comments)",
   "emotion": "hope",
@@ -8707,7 +8709,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA17I_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): JL1 pair A (selling): Joan clips 24171d5c + 3b808fb4, same script/hook/format/length/slot as MSL_JA17F (Linda)",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 17:25 UTC posting run: instagram posted (Windsor reel 18063427412804491, AI label, share_to_feed, thumb 1000 ms); first comment 18122163037804171"
   ],
   "cast": "joan",
   "ab_test": "JL1",
