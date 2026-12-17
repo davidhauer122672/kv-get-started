@@ -2350,3 +2350,5 @@ stage 1: 0 of 1,000 subs / ~0 of 250,000 weekly views. **Remakes:** GBL_R50 trio
 **Credit ledger:** Higgsfield 999.25 (read 21:2x ET) = 24 used Dec 16 (production 19:41: tier A 8 [MSL_L02], B 0, C 0, kids 15.75 [NT_E04]; 0.75
 image) vs ~100/day pace: under pace; room Dec 17-31 ~67/day. Flow: MSL_F09 10 (morning) + Story Day 4 30 per their notes; Flow balance not
 readable from the cloud. P-024 stays open. **Compendium:** compendium_check in sync; nothing recorded tonight.
+
+**Dec 17 01:40-02:10 manual D-100 run:** Higgsfield 999.25 -> 799.3 (about 200 credits): Seedance 2.5 720p 20 s GBL_V01 + 8 s MSL_V01, ElevenLabs Music v2.5 22 s bed, Nano Banana muscle-map still. Seedance 2.5 costs far more per second than the Grok/Kling/Veo Lite lanes: daily D-100 recreates must use the cheapest model that holds the reference look (Flow Veo 3.1 Lite first, Higgsfield only for multi-person store scenes) to stay on the monthly pace.
