@@ -8229,7 +8229,7 @@
   "date": "2026-12-17",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "hold: replaced by D-100 recreate GBL_V01I (Dec 17)"
   },
   "hook_id": "own winner DgtSQqVh3VW \"wax strip vs brow gel\" (38,562 views)",
   "emotion": "humor",
@@ -8247,7 +8247,7 @@
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
   ],
   "first_comment": "Wax strip or brow gel? \ud83e\udd0e Comment BROWS for the free list (7 soft-brow steps, one a day, by DM). Hit follow first so we can reach you.",
-  "brain": "approved 2026-12-16 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set; 3 stills checked)"
+  "brain": "hold: replaced by D-100 recreate (Dec 17); reversible"
  },
  {
   "id": "GBL_R59",
@@ -8366,7 +8366,7 @@
   "date": "2026-12-17",
   "slot": "21:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "hold: replaced by D-100 recreate GBL_V01F (Dec 17)"
   },
   "hook_id": "own riser GBL_R33 \"Brows looking thinner in every photo?\" (1,896 views)",
   "emotion": "humor",
@@ -8385,7 +8385,7 @@
    "2026-12-16 20:11 D-097 fb_links: stamp link added to caption"
   ],
   "fb_product": "stamp",
-  "brain": "approved 2026-12-16 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set; 3 stills checked)"
+  "brain": "hold: replaced by D-100 recreate (Dec 17); reversible"
  },
  {
   "id": "GBL_R62",
@@ -8930,7 +8930,7 @@
   "date": "2026-12-17",
   "slot": "18:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "hold: replaced by D-100 recreate MSL_V01F (Dec 17)"
   },
   "hook_id": "own riser MSL_RM_A02c brain duel (10.2 interactions/1k), seasonal hook (D-092 5)",
   "emotion": "humor",
@@ -8948,7 +8948,7 @@
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
    "2026-12-16 20:11 D-097 fb_links: energy link added to caption"
   ],
-  "brain": "approved 2026-12-16 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set; 3 stills checked)",
+  "brain": "hold: replaced by D-100 recreate (Dec 17); reversible",
   "fb_product": "energy"
  },
  {
@@ -9112,7 +9112,7 @@
   "date": "2026-12-17",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "hold: replaced by D-100 recreate MSL_V01I (Dec 17)"
   },
   "hook_id": "own riser \"Snacking on the sofa after 9 PM?\" kitchen list (Dec 13, 1,474 views) + MSL_RM_A02c brain duel family",
   "emotion": "relief",
@@ -9130,7 +9130,7 @@
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
   ],
   "first_comment": "Kitchen raid at 10 PM again? \ud83c\udf4c Comment WINDDOWN for the free list: seven nights of small swaps, by DM. Follow first so it lands, and tell us which of the 4 swaps you'd keep.",
-  "brain": "approved 2026-12-16 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set; 3 stills checked)"
+  "brain": "hold: replaced by D-100 recreate (Dec 17); reversible"
  },
  {
   "id": "NT_E04",
@@ -9174,5 +9174,399 @@
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
   ],
   "brain": "approved 2026-12-16 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-086 fields set; 3 stills checked)"
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "cover_offset_ms": 600,
+  "date": "2026-12-17",
+  "credits": 0,
+  "lane": "D-100",
+  "perfection_check": "3 stills checked (1 s / mid / CTA): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "copy_changes": [
+   "avatar",
+   "background"
+  ],
+  "id": "GBL_V01I",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "middle",
+  "format_id": "B01",
+  "hook_id": "VH-1217-G1",
+  "format_source": {
+   "library_id": "B01",
+   "outlier": "12,600,000 views, 5,928 comments (https://www.instagram.com/reel/Df3CnewJ2qJ/)",
+   "recipe": "D-100 close copy"
+  },
+  "caption": "Survived the 90s skinny brow trend? \ud83d\ude2d\ud83d\ude4b\u200d\u2640\ufe0f This little brow trick is a GAME CHANGER for sparse brows! \ud83d\ude0d\u2728\n\ud83d\udcac Comment BROWS and we'll send you the link!\n\ud83d\udc95 Follow for more easy beauty after 50\nAI-generated video. All people shown are AI characters.\n#SparseBrows #BrowStamp #Over50Beauty #BrowTips",
+  "keyword": "BROWS",
+  "ad": false,
+  "affiliate": false,
+  "ai_host": false,
+  "cast": "Linda + shopper (AI)",
+  "slot": "13:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "length_s": 20,
+  "beats": [
+   "0-3",
+   "3-6",
+   "6-9",
+   "9-12",
+   "12-15",
+   "15-18",
+   "18-20"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/Df3CnewJ2qJ/",
+   "views": 12600000,
+   "likes": 73100,
+   "comments": 5928,
+   "length_s": 20,
+   "hook_text": "Every invisible BROWS mom need this for the holidays (gift + heart-eyes emoji), white text top-center the whole video",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "beauty store aisle, pink arched shelves; younger woman (brown hair) approaches a silver-haired woman 50+ in red cardigan from behind, brow stencil in hand",
+     "framing": "handheld POV over shoulder",
+     "text": "top hook"
+    },
+    {
+     "t": "3-6",
+     "seen": "silver-haired woman turns, smiles; stencil held over her brow, stamp pressed",
+     "framing": "close-up face, POV hand in frame",
+     "text": "top hook"
+    },
+    {
+     "t": "6-9",
+     "seen": "reveal: both women face camera, the 50+ woman delighted, helper wide-eyed 'wow'",
+     "framing": "selfie two-shot",
+     "text": "top hook"
+    },
+    {
+     "t": "9-12",
+     "seen": "second woman 50+ (blue shirt, pearls) gets stencil + stamp",
+     "framing": "close-up, POV hand",
+     "text": "top hook"
+    },
+    {
+     "t": "12-15",
+     "seen": "her reaction: mouth open in shock and joy",
+     "framing": "close-up face",
+     "text": "top hook"
+    },
+    {
+     "t": "15-18",
+     "seen": "product: pink kit box opened on a counter, stamp + stencils",
+     "framing": "tabletop, hand opens lid",
+     "text": "top hook + bottom 'Comment BROWS for the link'"
+    },
+    {
+     "t": "18-20",
+     "seen": "stamp swatched on the back of a hand at a bathroom counter",
+     "framing": "close-up hand",
+     "text": "top hook + bottom CTA"
+    }
+   ],
+   "script": "No spoken lines; trending song carries it. On-screen: 'Every invisible BROWS mom need this for the holidays' + 'Comment BROWS for the link'.",
+   "sales_tactic": "comment keyword BROWS -> DM link; product reveal after 2 live demos; gift season angle",
+   "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
+   "pain": "thin, invisible, over-plucked brows",
+   "solution": "stencil + stamp gives full brows in seconds, shown twice",
+   "caption": "Survived the 90s skinny brow trend? (crying + hand-raise emoji) This little brow trick is a GAME CHANGER for sparse brows! / Comment BROWS for the link! / Follow for more easy beauty hacks! / #SparseBrows #EyebrowStamp"
+  },
+  "pain": "thin, invisible, over-plucked brows",
+  "solution": "stencil + stamp gives full brows in seconds, shown twice",
+  "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
+  "emotion": "surprise",
+  "interaction_ask": "comment: BROWS for the link",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_V01_d17_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_V01_d17_up.mp4",
+  "history": [
+   "2026-12-17 01:55 manual D-100 recreate of VH-1217-G1 (Higgsfield Seedance 2.5 + ElevenLabs music bed; avatar race/look and background changed); replaces GBL_R58 in this slot"
+  ],
+  "brain": "approved 2026-12-17 (manual D-100 run; Part 11 gates; qa_check PASS; 3 stills checked)"
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "cover_offset_ms": 600,
+  "date": "2026-12-17",
+  "credits": 0,
+  "lane": "D-100",
+  "perfection_check": "3 stills checked (1 s / mid / CTA): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "copy_changes": [
+   "avatar",
+   "background"
+  ],
+  "id": "GBL_V01F",
+  "page": "GBL",
+  "channel": "facebook",
+  "category": "beauty",
+  "funnel": "middle",
+  "format_id": "B01",
+  "hook_id": "VH-1217-G1",
+  "format_source": {
+   "library_id": "B01",
+   "outlier": "12,600,000 views, 5,928 comments (https://www.instagram.com/reel/Df3CnewJ2qJ/)",
+   "recipe": "D-100 close copy"
+  },
+  "caption": "Survived the 90s skinny brow trend? \ud83d\ude2d\ud83d\ude4b\u200d\u2640\ufe0f This little brow trick is a GAME CHANGER for sparse brows! \ud83d\ude0d\u2728\n\ud83d\udcac Comment BROWS and we'll send you the link!\n\ud83d\udc95 Follow for more easy beauty after 50\nAI-generated video. All people shown are AI characters.\n#ad The brow stamp kit we feature (affiliate link): https://solaecosmetics.com/products/stamp?sca_ref=12913817.EbBSHOpNql\nStamp, press, done: fuller-looking brows in seconds, no steady hand needed.\n#SparseBrows #BrowStamp #Over50Beauty #BrowTips",
+  "keyword": "BROWS",
+  "ad": true,
+  "affiliate": true,
+  "ai_host": false,
+  "cast": "Linda + shopper (AI)",
+  "slot": "21:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "length_s": 20,
+  "beats": [
+   "0-3",
+   "3-6",
+   "6-9",
+   "9-12",
+   "12-15",
+   "15-18",
+   "18-20"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/Df3CnewJ2qJ/",
+   "views": 12600000,
+   "likes": 73100,
+   "comments": 5928,
+   "length_s": 20,
+   "hook_text": "Every invisible BROWS mom need this for the holidays (gift + heart-eyes emoji), white text top-center the whole video",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "beauty store aisle, pink arched shelves; younger woman (brown hair) approaches a silver-haired woman 50+ in red cardigan from behind, brow stencil in hand",
+     "framing": "handheld POV over shoulder",
+     "text": "top hook"
+    },
+    {
+     "t": "3-6",
+     "seen": "silver-haired woman turns, smiles; stencil held over her brow, stamp pressed",
+     "framing": "close-up face, POV hand in frame",
+     "text": "top hook"
+    },
+    {
+     "t": "6-9",
+     "seen": "reveal: both women face camera, the 50+ woman delighted, helper wide-eyed 'wow'",
+     "framing": "selfie two-shot",
+     "text": "top hook"
+    },
+    {
+     "t": "9-12",
+     "seen": "second woman 50+ (blue shirt, pearls) gets stencil + stamp",
+     "framing": "close-up, POV hand",
+     "text": "top hook"
+    },
+    {
+     "t": "12-15",
+     "seen": "her reaction: mouth open in shock and joy",
+     "framing": "close-up face",
+     "text": "top hook"
+    },
+    {
+     "t": "15-18",
+     "seen": "product: pink kit box opened on a counter, stamp + stencils",
+     "framing": "tabletop, hand opens lid",
+     "text": "top hook + bottom 'Comment BROWS for the link'"
+    },
+    {
+     "t": "18-20",
+     "seen": "stamp swatched on the back of a hand at a bathroom counter",
+     "framing": "close-up hand",
+     "text": "top hook + bottom CTA"
+    }
+   ],
+   "script": "No spoken lines; trending song carries it. On-screen: 'Every invisible BROWS mom need this for the holidays' + 'Comment BROWS for the link'.",
+   "sales_tactic": "comment keyword BROWS -> DM link; product reveal after 2 live demos; gift season angle",
+   "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
+   "pain": "thin, invisible, over-plucked brows",
+   "solution": "stencil + stamp gives full brows in seconds, shown twice",
+   "caption": "Survived the 90s skinny brow trend? (crying + hand-raise emoji) This little brow trick is a GAME CHANGER for sparse brows! / Comment BROWS for the link! / Follow for more easy beauty hacks! / #SparseBrows #EyebrowStamp"
+  },
+  "pain": "thin, invisible, over-plucked brows",
+  "solution": "stencil + stamp gives full brows in seconds, shown twice",
+  "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
+  "emotion": "surprise",
+  "interaction_ask": "comment: BROWS for the link",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_V01_d17_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_V01_d17_up.mp4",
+  "history": [
+   "2026-12-17 01:55 manual D-100 recreate of VH-1217-G1 (Higgsfield Seedance 2.5 + ElevenLabs music bed; avatar race/look and background changed); replaces GBL_R61 in this slot",
+   "2026-12-17 01:43 D-097 fb_links: stamp link added to caption"
+  ],
+  "fb_product": "stamp",
+  "brain": "approved 2026-12-17 (manual D-100 run; Part 11 gates; qa_check PASS; 3 stills checked)"
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "cover_offset_ms": 600,
+  "date": "2026-12-17",
+  "credits": 0,
+  "lane": "D-100",
+  "perfection_check": "3 stills checked (1 s / mid / CTA): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "copy_changes": [
+   "avatar",
+   "background"
+  ],
+  "id": "MSL_V01I",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "middle",
+  "format_id": "M-VH1217-1",
+  "hook_id": "VH-1217-M1",
+  "format_source": {
+   "library_id": "M-VH1217-1",
+   "outlier": "1,427,437 views, 1,620 comments (https://www.instagram.com/reel/DgfL_skN--J/)",
+   "recipe": "D-100 close copy"
+  },
+  "caption": "60. ONE MOVE. NO CRUNCHES. YOUR WHOLE CORE FEELS IT. \ud83d\udd25\ud83d\udcaa\nLadies, if crunches hurt your neck, try this instead: start in a plank and slowly pull one knee in, then the other. Slow beats fast.\nWant the free 5-Minute Strength Routine? Comment STRONG \ud83d\udc47\nFollow for easy moves after 50.\nAI-generated video. Linda is an AI character.\nGeneral education, not medical advice.",
+  "keyword": "STRONG",
+  "ad": false,
+  "affiliate": false,
+  "ai_host": true,
+  "cast": "Linda",
+  "slot": "19:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "length_s": 8,
+  "beats": [
+   "0-6",
+   "6-8.4"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
+    },
+    {
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+    }
+   ],
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE"
+  },
+  "pain": "crunches hurt the neck and back / core feels weak after 50",
+  "solution": "one slow plank knee-drive move works the whole core",
+  "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+  "emotion": "relief",
+  "interaction_ask": "comment: STRONG for the free 5-Minute Strength Routine",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_V01_d17_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_V01_d17_up.mp4",
+  "history": [
+   "2026-12-17 01:55 manual D-100 recreate of VH-1217-M1 (Higgsfield Seedance 2.5 + ElevenLabs music bed; avatar race/look and background changed); replaces MSL_X22 in this slot"
+  ],
+  "brain": "approved 2026-12-17 (manual D-100 run; Part 11 gates; qa_check PASS; 3 stills checked)"
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "cover_offset_ms": 600,
+  "date": "2026-12-17",
+  "credits": 0,
+  "lane": "D-100",
+  "perfection_check": "3 stills checked (1 s / mid / CTA): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "copy_changes": [
+   "avatar",
+   "background"
+  ],
+  "id": "MSL_V01F",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format_id": "M-VH1217-1",
+  "hook_id": "VH-1217-M1",
+  "format_source": {
+   "library_id": "M-VH1217-1",
+   "outlier": "1,427,437 views, 1,620 comments (https://www.instagram.com/reel/DgfL_skN--J/)",
+   "recipe": "D-100 close copy"
+  },
+  "caption": "#ad 60. ONE MOVE. NO CRUNCHES. YOUR WHOLE CORE FEELS IT. \ud83d\udd25\ud83d\udcaa\nLadies, if crunches hurt your neck, try this instead: start in a plank and slowly pull one knee in, then the other. Slow beats fast.\nWant the free 5-Minute Strength Routine? Comment STRONG \ud83d\udc47\nFollow for easy moves after 50.\nAI-generated video. Linda is an AI character.\nThe liposomal NAD+ we feature (affiliate link): https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas\nNAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nGeneral education, not medical advice.",
+  "keyword": "STRONG",
+  "ad": true,
+  "affiliate": true,
+  "ai_host": true,
+  "cast": "Linda",
+  "slot": "18:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "length_s": 8,
+  "beats": [
+   "0-6",
+   "6-8.4"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
+    },
+    {
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+    }
+   ],
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE"
+  },
+  "pain": "crunches hurt the neck and back / core feels weak after 50",
+  "solution": "one slow plank knee-drive move works the whole core",
+  "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+  "emotion": "relief",
+  "interaction_ask": "comment: STRONG for the free 5-Minute Strength Routine",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_V01_d17_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_V01_d17_up.mp4",
+  "history": [
+   "2026-12-17 01:55 manual D-100 recreate of VH-1217-M1 (Higgsfield Seedance 2.5 + ElevenLabs music bed; avatar race/look and background changed); replaces MSL_R42 in this slot",
+   "2026-12-17 01:43 D-097 fb_links: energy link added to caption"
+  ],
+  "fb_product": "energy",
+  "brain": "approved 2026-12-17 (manual D-100 run; Part 11 gates; qa_check PASS; 3 stills checked)"
  }
 ]
