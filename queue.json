@@ -8786,7 +8786,7 @@
   "date": "2026-12-17",
   "slot": "10:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "held: CEO evening 2026-12-16 T-07 + G-20261216-MSL-YT-2: JL1 YouTube Joan arm held until David rules G-20261215-MSL-YT-4 (Part 6.4 no AI-host items on YouTube); reversible, set back to pending on his yes"
   },
   "hook_id": "T17 (transplant top format) + JL1 pair B script",
   "emotion": "relief",
@@ -8801,7 +8801,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JB17Y_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): JL1 pair B (audience): Joan clips 1918a13f + 6c023c51, same script/hook/format/length/slot as MSL_JB17T (Linda)",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-16 21:4x ET CEO evening (T-07): held, Part 6.4 pending David ruling on MSL-YT-4; pair B TT arm (MSL_JB17T) still posts"
   ],
   "cast": "joan",
   "ab_test": "JL1",

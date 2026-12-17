@@ -217,7 +217,7 @@ How it shows up:
   videos), last frame "Reply AI and I'll show you how the studio runs." Proof: "I'm 51, N things I'd tell my younger
   self" post, 989 comments, 228x (andreaschreiber, Dec 16 spy); "N non-negotiables" post 39,617 comments (SPY-20261215-1);
   saves outnumber comments 2-7x on the top TikTok routines (SPY-20261216-1/-3). No income claims.
-- Dec 17 (Thu, Build Smart): quote-shock frame 1: "Got a remodel quote that made you choke? Here's what's actually in it."
+- Dec 17 (Thu, Build Smart; CEO T-11 confirmed Dec 16 21:4x ET, Day 4 kept the format so Day 5 changes only the pillar; keep the opportunity line on the credentials frame): quote-shock frame 1: "Got a remodel quote that made you choke? Here's what's actually in it."
   Frame 2 ONE real breakdown from a real project in plain words (demo, rough-in, inspections, finish; no dollar figures);
   frame 3 why the order matters (credentials card: Construction PM since 2019, OSHA 30); last frame the CHECKLIST reply ask
   (Free Remodel Build Order). Proof: quote-shock kitchen/bath ads running 219 d (BMR Kitchens and Bath), 153 d (ELIA),

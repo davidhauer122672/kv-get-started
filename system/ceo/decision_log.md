@@ -52,3 +52,12 @@
 | 2026-12-16 | T-07 | Dec 16 queue 22/22 PASS, 0 BLOCK; nothing held; compendium in sync v1.49 | qa_check --queue, compendium_check | CEO (cleared task) |
 | 2026-12-16 | T-16 | MSL YT Home tab ON + playlist sections One Move a Day After 50 / Bedtime Swaps published (G-20261215-MSL-YT-2, partial: top position needs manual drag); GBL-YT-2 left to Growth Council 16:17 | YouTube Studio, approved.md | CEO (cleared task) |
 | 2026-12-16 | T-01 | today's priorities: bottoms + pinned comments -> first keyword DM; Dec 17 build on Spy TOP hooks + D-098 Trial Reels; David's TikTok sign-in and E18 | briefs/2026-12-16.md | CEO |
+| 2026-12-16 | T-07 | MSL_JB17Y (JL1 YT Joan arm, Dec 17) held: Part 6.4 pending David's MSL-YT-4 ruling; Dec 17 queue 22/22 PASS; Stripe acct suffix removed from monetization.md (public repo) | qa_check --queue, queue.json, G-20261216-MSL-YT-2 | CEO (cleared task) |
+| 2026-12-16 | T-03 | 41 of 45 G-20261216 proposals APPROVED (7 with BRAIN-CHANGE applied; CEC-FB-3 caption part only); 4 DAVID-ONLY to David; 0 rejected | DIGEST.md, approved.md | CEO (cleared task) |
+| 2026-12-16 | T-08 | 0 replies: 14 IG comments in 3 days, all ours; FB has no comment read/reply route | Windsor instagram | CEO |
+| 2026-12-16 | T-09 | 0 pitches: no vetted brand with a real contact; Gmail connector = dhauer968@ (wrong inbox); D-099 sends shown to David first | brand_pitch.md, Gmail sent | escalated (repeat) |
+| 2026-12-16 | T-11/T-12 | Dec 17 Build Smart quote-shock hook confirmed; 0 leads, 0 drafts; FB security notice flagged to David | PROGRAM.md log Day 4 | CEO |
+| 2026-12-16 | T-17/T-18 | nothing unlocked (GTA FB criteria not met); Threads = MSL account, LinkedIn not connected; nothing posted | Windsor connectors, monetization.md | escalated (repeat) |
+| 2026-12-16 | T-19 | CRE KPI line (counts only); lead desk SUCCEEDED 02:22 UTC; workbook not granted; blocker = E18 to Alex unsent | list_triggers, cre/log.md | CEO |
+| 2026-12-16 | T-10 | GBL Soft-Brow Plan 30-day body text drafted; delivery route = Stripe Payment Link like MSL (no price) | products/gbl_soft_brow_plan_days.md | David to say go |
+| 2026-12-16 | ESCALATION | EXECUTIVE GBL-IG-2 + MSL-IG-1, MSL-YT-4 ruling; CREDENTIAL David FB login alert; carried E18, TikTok, Gmail, CRM grant, Threads/LinkedIn | briefs/2026-12-16.md | waiting on David |
