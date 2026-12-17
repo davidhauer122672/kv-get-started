@@ -18,3 +18,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 20:22 ET run: IG MSL + GBL (last 48 h, Windsor cache ~3 h old): 0 replies sent; only the pages' own first comments and already-answered keyword tests. Facebook: no comment read route in Windsor.
 - 2026-12-17 11:22 ET run: IG MSL + GBL (last 48 h, Windsor cache ~4 h old): 0 replies sent; only the pages' own first comments. No items due (next slots 12:20). Facebook: no comment read route in Windsor.
 - 2026-12-17 15:22 ET run: IG MSL + GBL (last 48 h, Windsor cache ~2 h old): 0 replies sent; only the pages' own first comments. Facebook (3 Pages, comment fields): 0 comments returned. No items due (next slots 18:20).
+- 2026-12-17 16:22 ET run: IG MSL + GBL (last 48 h): 0 replies sent; only the pages' own first comments. Facebook (3 Pages, comment fields): 0 comments returned. No items due (next slots 18:20).
