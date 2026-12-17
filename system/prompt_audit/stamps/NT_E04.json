@@ -1,0 +1,19 @@
+{
+ "id": "NT_E04",
+ "verdict": "PASS",
+ "audited_at": "2026-12-17T00:43Z",
+ "runtime_s": 15.0,
+ "pain_point": "Tock is shivering on a chilly morning because he has no scarf",
+ "solution": "Nubbin finds a lost striped sock under the bed and turns it into a cozy scarf for Tock",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 4.0-15.0s of 15.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "41c69fdd9f91296b66edaba55731c6b8f78b79c303b312f8dc00553f8f275b68",
+  "c53631c825fb77d64bffada2790aa89c51a1b84612e5b337ecb7a0bdee19229b",
+  "96fe0e6267dd0e0c5919057a6b08b519ffec69ac2194a847f50cd33167130bc2"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "MSL_L02",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": true,
+ "budget_credits": 14,
+ "pain_point": "climbing the stairs feels heavier in the legs every year",
+ "solution": "Linda's free 5-minute routine move 2: slow heel raises with one hand on the wall, then gentle marching in place",
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 2,
+   "line": "",
+   "on_screen": "Stairs feeling heavier lately?",
+   "prompt": "see clip 2 (single 8 s shot; the hook text sits on its first 2 s)"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 6,
+   "line": "",
+   "on_screen": "1 Heel raises  2 March in place",
+   "prompt": "Static phone camera at chest height. In a bright garage home gym with a light wood wall, Linda, a woman of about sixty with a short silver-gray pixie cut, small silver hoop earrings, no glasses, a heather-gray quarter-zip top, black leggings and white sneakers, stands beside a low wooden bench with one hand resting lightly on the wall for balance. She slowly rises up onto her toes and slowly lowers her heels back down, four calm times, then lets go of the wall and marches gently in place with an easy proud smile. A small closed jar sits untouched on the bench the whole time. Natural real-time motion, steady and controlled. No speech. No on-screen writing."
+  }
+ ]
+}

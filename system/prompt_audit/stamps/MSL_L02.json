@@ -1,0 +1,18 @@
+{
+ "id": "MSL_L02",
+ "verdict": "PASS",
+ "audited_at": "2026-12-17T00:47Z",
+ "runtime_s": 8.0,
+ "pain_point": "climbing the stairs feels heavier in the legs every year",
+ "solution": "Linda's free 5-minute routine move 2: slow heel raises with one hand on the wall, then gentle marching in place",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 2.0-8.0s of 8.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "116078f0a777b825a99cf58ea2e61331eae24f8231cc6375475be66d2ff58d46",
+  "0177aae4d14f1d795ee5d53092256aca9ac4b923fc177e27a7bff7eecf5c787c"
+ ]
+}
