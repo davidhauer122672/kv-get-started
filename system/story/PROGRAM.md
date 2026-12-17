@@ -110,6 +110,23 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   Pipeline notes: ElevenLabs Voice Changer URL is /app/speech-synthesis/speech-to-speech (/app/voice-changer 404s);
   per-row download icon = "Download options" menu -> "Download with original name" (gives c1_audio.mp3 etc.).
   No device shell this run: ffmpeg/PIL ran in the cloud workspace; Chrome uploads from /mnt/user-data/outputs work.
+- Dec 17 11:50 ET: Day 5 posted (Thu, Build Smart, arc "introduce"; spy brief Dec 17 quote-shock plan; 4 frames, Public,
+  AI label on, every line in David's ElevenLabs voice): F1 11 s jobsite avatar "Got a remodel quote that made you choke?
+  Here's what's actually in it." · F2 12 s jobsite avatar "Every line on a real quote is a stage: demo, rough-in,
+  inspections, then finishes. In that order." + tip "Ask for your quote broken out by stage. One lump number? Ask why."
+  + "General info. Follow local code and use a licensed contractor where required." · F3 15 s card, TTS Eleven v4: why
+  the order matters (inspectors see the rough-in before walls close; out of order = paying to open finished work) +
+  Construction PM since 2019, OSHA 30, trades since 1985, beach-condo renos to ~$2.5M builds + opportunity line "Got a
+  remodel or build like this coming up? Always open to working together." · F4 11 s jobsite avatar, the one soft CTA:
+  "Doing a remodel? Free checklist: 12 steps in the order the pros do them. Reply CHECKLIST and I'll send it."
+  Flow: 3 Veo 3.1 Lite clips x1 = 30 credits (jobsite still); Voice Changer v2 on F1/F2/F4 audio (3 in one batch;
+  ElevenLabs transcripts match the lines); trims 6.6/7.6/7.4 s + clean-frame hold. QA catch: Veo clip 2 raised a single
+  finger, back of hand to camera, 1.3-3.2 s (reads like a rude gesture) -> that window is blurred + darkened under the
+  breakdown list. Always scan every 0.5 s for hand gestures before posting.
+  Friend requests: Linda Poje (1 mutual) and Helina Morga (0 mutual) confirmed. Comments on David's posts/Stories: none
+  new (notifications: page reels published only). Messenger still behind the chat-restore PIN (not entered); unread
+  threads Erik Swope (8h) and Georgia Helman (18h) could not be read -> possible Story replies/CHECKLIST asks unanswered.
+  Followers 780. Device shell + Downloads grant worked this run; Flow grid Download worked for all 3 clips via element refs.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
