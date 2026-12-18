@@ -10268,12 +10268,16 @@
   "ad": false,
   "affiliate": false,
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18118070675155544",
+   "first_comment": "ok:18109703987002939"
   },
   "interaction_ask": "comment: ENERGY for the free evening energy list",
   "caption": "At 60, they hand you a smaller life. I went the other way. \u26a1\nLess energy, less effort, less style? Linda handed it right back: one small evening habit at a time.\nWant the list she follows? Comment ENERGY and we'll DM you the free evening energy checklist. Follow first so the message can reach you.\nAI-generated video. Linda is an AI character.\n#over50 #agingwell #eveninghabits #energyafter50\nGeneral education, not medical advice.",
   "first_comment": "At 60, they hand you a smaller life. Comment ENERGY for the free evening energy checklist, by DM. Follow first so it lands.",
-  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
+  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)",
+  "history": [
+   "2026-12-18 17:24 UTC posting run: instagram posted (Windsor reel 18118070675155544, AI label, share_to_feed, thumb 600 ms); first comment 18109703987002939"
+  ]
  },
  {
   "is_ai_generated": true,
@@ -10367,13 +10371,14 @@
   "ad": true,
   "affiliate": true,
   "platforms": {
-   "facebook": "pending"
+   "facebook": "err:compliance"
   },
   "interaction_ask": "comment: which \"smaller life\" rule are you done with?",
   "caption": "#ad At 60, they hand you a smaller life. Joan went the other way. \u26a1\n#ad The liposomal NAD+ we feature (affiliate link): https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas\nLess energy, less effort, less style? She handed it right back, one small evening habit at a time.\nWhich \"act your age\" rule are you done with? Tell us below \ud83d\udc47\nFollow Mind & Sleep Lab for a new evening habit every night.\nAI-generated video. Joan is an AI character.\nNAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nGeneral education, not medical advice.",
   "fb_product": "energy",
   "history": [
-   "2026-12-18 05:33 D-097 fb_links: energy link added to caption"
+   "2026-12-18 05:33 D-097 fb_links: energy link added to caption",
+   "2026-12-18 17:24 UTC posting run: NOT posted, err:compliance - #ad NAD+ supplement caption lacks the FDA line ('This product is not intended to diagnose, treat, cure or prevent any disease.') required on product posts by D-104 floor / Part 6.3 (qa_check passes because it does not enforce it). Fix caption and set back to pending to post."
   ],
   "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
  },
