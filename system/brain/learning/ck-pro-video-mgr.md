@@ -29,3 +29,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (evening review 21:13 ET, Brain): grok wall push-up lesson NOT PROMOTED (2 takes, bar is 3); log the next attempt.
 
 - 2026-12-16 (production 19:41, Dec 17 items): 3 Higgsfield jobs, 24 credits, 3/3 usable first try; 71 raw clips re-downloaded from history for lane E. Candidate lesson: none.
+
+- 2026-12-17 (production 19:41, Dec 18 items): 10 Higgsfield jobs, all first-take usable (5 stills, 5 grok lite clips). Candidate lesson: none.

@@ -30,3 +30,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): End cards: "Follow: a new bedtime swap every night" wrapped an orphan "night" at 48 px on 8 MSL videos; split into 2 lines. Candidate lesson: MSL follow line needs a manual line break on end cards.
 
 - 2026-12-16 (evening review 21:13 ET, Brain): MSL follow-line manual break lesson PROMOTED (8 end cards).
+
+- 2026-12-17 (production 19:41, Dec 18 items): Muscle-map inset reused from the Dec 17 MSL_V01 render (same take, same framing). Candidate lesson: none.

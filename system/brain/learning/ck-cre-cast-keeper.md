@@ -29,3 +29,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): Linda from ref 9fb015bf on-model in still 1131b12d and both clips; Joan/Linda JL1 footage from the locked Dec 14 kitchen stills; Nubbin & Tock on-model. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): Linda: 1 post per channel (MSL IG creatine, MSL FB + MSL TT JL1 arms); Joan on MSL IG + MSL YT; Ray on MSL YT (F09). Candidate lesson: none.
+
+- 2026-12-17 (production 19:41, Dec 18 items): Linda from ref 9fb015bf; Joan text-only (full Joan ref job id not in the repo: only short ids 57f4f4f8/e0c35a1c); matched stills checked side by side. Linda: MSL FB 1, MSL TT 1, MSL YT 1 (D-084 ok). Candidate lesson: store full Higgsfield job ids for every cast ref in cast.md.

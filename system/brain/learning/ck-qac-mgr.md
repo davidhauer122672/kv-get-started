@@ -37,3 +37,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): 3 stills per video (6 for NT) on all 22; every flaw fixed before queueing. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): 3 stills per video, 6 for NT; 4 flaw types fixed before queueing. Candidate lesson: none.
+
+- 2026-12-17 (production 19:41, Dec 18 items): 3 stills per video, 6 for NT; all pass after fixes. Candidate lesson: none.

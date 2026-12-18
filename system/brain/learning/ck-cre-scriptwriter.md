@@ -33,3 +33,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): Duel beats as "1 X vs 2 Y"; 2 beats wrapped an orphan word (GBL_R61) and were shortened. Candidate lesson: duel beat lines <= 32 chars avoid orphan wraps at 56 px (evidence: 2 of 70 beats over 32 chars wrapped).
 
 - 2026-12-16 (evening review 21:13 ET, Brain): duel beat <= 32 chars lesson NOT PROMOTED (2 wraps, bar is 3); log the next still check.
+
+- 2026-12-17 (production 19:41, Dec 18 items): No-spoken-line scripts (references are music-only); on-screen stacks copied 1:1 with our CTA. Candidate lesson: none.

@@ -1,0 +1,91 @@
+{
+ "note": "Rendered Dec 17 19:41 production (Higgsfield grok_video_v15_lite: Linda b87285a6+5e5fdd39, Joan 301dbcf4+f2acaf2f; stills 7e017809/54e1981b, fd012a0e/2c2de294; 25 credits). NOT queued: reference VH-1217-M4 = library SPY-20261217-3 is standard tier (12x outlier, 158K views; TOP needs >= 50x or >= 1M, Part 3.1), so qa_check blocks format_id. Release path: a ViralHunter/IG read proving >= 50x (formats_check marks it usable), or David approves. Files are hosted.",
+ "reference": {
+  "id": "VH-1217-M4",
+  "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+  "views": 157934,
+  "likes": 9048,
+  "comments": 763,
+  "length_s": 11,
+  "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+  "beats": [
+   {
+    "t": "0-2.5",
+    "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+    "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+    "text": "center: 'At 68...'"
+   },
+   {
+    "t": "2.5-5.5",
+    "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+    "framing": "same static wide",
+    "text": "none"
+   },
+   {
+    "t": "5.5-7",
+    "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+    "framing": "same static wide",
+    "text": "none"
+   },
+   {
+    "t": "7-9",
+    "seen": "buttons the coat, confident stance, hand to chin",
+    "framing": "same",
+    "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+   },
+   {
+    "t": "9-11.3",
+    "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+    "framing": "same",
+    "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+   }
+  ],
+  "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+  "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+  "pain": "after 60 life gets smaller: less energy, less effort, less style",
+  "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+  "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)"
+ },
+ "items": {
+  "MSL_JA18I": {
+   "channel": "instagram",
+   "slot": "12:20",
+   "funnel": "middle",
+   "cast": "Linda",
+   "ab_pair": "2026-12-18-A",
+   "ab_arm": "Linda",
+   "length_s": 11.0,
+   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JA18I_d18_up.mp4"
+  },
+  "MSL_JA18F": {
+   "channel": "facebook",
+   "slot": "12:20",
+   "funnel": "middle",
+   "cast": "Joan",
+   "ab_pair": "2026-12-18-A",
+   "ab_arm": "Joan",
+   "length_s": 11.0,
+   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JA18F_d18_up.mp4"
+  },
+  "GBL_X18": {
+   "channel": "instagram",
+   "slot": "20:20",
+   "funnel": "bottom",
+   "cast": "Linda",
+   "ab_pair": null,
+   "ab_arm": null,
+   "length_s": 10.7,
+   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X18_d18_up.mp4"
+  },
+  "MSL_JC18T": {
+   "channel": "tiktok",
+   "slot": "20:20",
+   "funnel": "top",
+   "cast": "Joan",
+   "ab_pair": null,
+   "ab_arm": null,
+   "length_s": 10.7,
+   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JC18T_d18_up.mp4"
+  }
+ }
+}

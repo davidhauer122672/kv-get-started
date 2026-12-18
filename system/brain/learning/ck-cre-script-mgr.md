@@ -24,3 +24,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): 22 scripts: 14 duel re-cuts, 2 x 68 s round duels (D-093), 4 JL1 arms (2 new matched scripts), creatine sit-to-stand, NT_E03. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): 21 scripts, each pain hook + solution inside length (D-072); 2 D-093 61+ s duels (62-63 s). Candidate lesson: none.
+
+- 2026-12-17 (production 19:41, Dec 18 items): D-100 packets: VH-1217-M1 (3 cuts), VH-1217-G1 (2 cuts), VH-1217-M4 (4 cuts, held). Candidate lesson: none.

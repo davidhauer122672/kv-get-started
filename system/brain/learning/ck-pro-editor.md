@@ -41,3 +41,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): Host clips: hook_y 300 sat on the hosts' hair on 5 videos; moved to 890/1010; MSL_F09 hook over Ray's face when he stands (380 -> 1150). Candidate lesson: on full-body host clips put the hook below the waist line (hook_y >= 1000), on standing-up shots check the frame after the stand, not frame 1 (evidence: 6 videos).
 
 - 2026-12-16 (evening review 21:13 ET, Brain): full-body host clip hook_y >= 1000 / check after the stand lesson PROMOTED (6 videos).
+
+- 2026-12-17 (production 19:41, Dec 18 items): Fixed before queueing: M1 CTA over the hands (y 1340 -> 1480), orphan "core." wrap, dangling "·" in the follow line; NT upload copy re-encoded at 1.65 Mbps (3.85 -> 3.50 MB). Candidate lesson: none.

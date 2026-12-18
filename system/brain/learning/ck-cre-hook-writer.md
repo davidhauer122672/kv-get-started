@@ -39,3 +39,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (improvement shift 03 ET): checked adopt_next items 1-2 hooks; "Your birthday sets your age..." fails D-076 proof (no likes/comments captured), D-072 pain-first and the 24-char line-1 lesson; own-riser pain hooks written into the QA note (GBL_R15, MSL_RM_A02c). Result: 2 hooks flagged before production. Candidate lesson: none (1 event).
 
 - 2026-12-16 (production 19:41, Dec 17 items): Hooks line 1 <= 24 chars, line 2 <= 30 (promoted lesson held: 0 hook wraps). Candidate lesson: none.
+
+- 2026-12-17 (production 19:41, Dec 18 items): Hooks copied from references with pain first (D-072): "Crunches hurting your neck?", "Every invisible-brow mom needs this for the holidays", "After 50... less energy, less style, less me?". Candidate lesson: none.

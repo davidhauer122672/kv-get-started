@@ -58,3 +58,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-16 (evening review 21:13 ET, Brain): late-rule 03 ET pass lesson PROMOTED (11 items over D-092 and D-096); kids "Subscribe" ask REJECTED as a lesson (1 item; qa_check D-086 already enforces it).
 - 2026-12-17 (improvement shift 03 ET): D-100 recreate captions polished (GBL_V01I/F, MSL_V01I/F): Facebook keyword CTAs -> D-022 'Link's in the caption' + IG pointer, follow reason (D-083) and follow-first line added, 2 IG first comments written. Result: 4/4 qa_check PASS, 0 new line collisions. Candidate lesson: when a manual or late build copies a reference's 'Comment WORD' CTA onto a Facebook item, swap it for 'Link's in the caption' + IG pointer before queueing, because our triggers are Instagram-only (evidence: GBL_V01F, MSL_V01F today; GBL_R51-53 and MSL_R37/38 Dec 16 pattern).
+
+- 2026-12-17 (production 19:41, Dec 18 items): TikTok captions search-first ("core exercise without crunches over 50", "how to fill in sparse eyebrows after 50"), Comment 1 or 2, follow line, no off-platform pointer (P-025 open). Candidate lesson: none.

@@ -41,3 +41,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-16 (production 19:41, Dec 17 items): Health captions: approved NAD+/creatine wording only, doctor + FDA lines on creatine, education line last; food duels framed as choices, no claims. Candidate lesson: none.
 - 2026-12-17 (improvement shift 03 ET): stated-age scan on Dec 17 captions: 2 hits (MSL_V01I/F opened '60.' = Linda's age as a caption claim, 5.2) reworded to 'OVER 50?'. Result: 0 stated ages left in the Dec 17 queue. Candidate lesson: D-100 recreates copy the reference's caption opener, and age-reveal references (M1 'I'M 58', M2 'I'M 52') carry the age into it; check every recreate's line 1 for a number + age (evidence: MSL_V01I/F; 3rd hit after GBL_R37 Dec 14).
+
+- 2026-12-17 (production 19:41, Dec 18 items): Creatine caption: approved D-085 sentences only, no dose/price/result, #ad first, doctor + FDA + education lines; no disease words. Candidate lesson: none.

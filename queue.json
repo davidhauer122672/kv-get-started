@@ -9703,7 +9703,7 @@
   "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
   "emotion": "surprise",
   "interaction_ask": "comment: 1 or 2 (thin brow or full brow)",
-  "caption": "Every invisible-brow mom needs this for the holidays \ud83c\udf84\nSurvived the 90s skinny-brow years? Stamp, press, done: fuller-looking brows in seconds, no steady hand needed. Both shoppers said yes on camera before anyone touched a brow.\nLink's in the caption \ud83d\udc47\nSave this for your holiday party.\nBrow 1 (thin) or brow 2 (full): which one is you? Comment 1 or 2\nFollow Glow & Brow Lab: one 30-second brow fix a day\nAI-generated demo. All people shown are AI characters.\n#sparsebrows #browstamp #over50beauty",
+  "caption": "Every invisible-brow mom needs this for the holidays \ud83c\udf84\nSurvived the 90s skinny-brow years? Stamp, press, done: fuller-looking brows in seconds, no steady hand needed. Both shoppers said yes on camera before anyone touched a brow.\nLink's in the caption \ud83d\udc47\nSave this for your holiday party.\nBrow 1 (thin) or brow 2 (full): which one is you? Comment 1 or 2\nFollow Glow & Brow Lab: one 30-second brow fix a day\nAI-generated demo. All people shown are AI characters.\n#ad The brow stamp kit we feature (affiliate link): https://solaecosmetics.com/products/stamp?sca_ref=12913817.EbBSHOpNql\nStamp, press, done: fuller-looking brows in seconds, no steady hand needed.\n#sparsebrows #browstamp #over50beauty",
   "slot": "21:20",
   "platforms": {
    "facebook": "pending"
@@ -9713,12 +9713,18 @@
   "perfection_check": "3 stills checked (0.1 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze), follow-reason end card present. Fixed before queueing: CTA moved below the hands (y 1340 -> 1480) on the M1 cuts, orphan word wrap 'core.' rewritten, follow/Read-caption line split",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_V02F_d18_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_V02F_d18_up.mp4",
-  "ad": false,
-  "affiliate": false,
+  "ad": true,
+  "affiliate": true,
   "keyword": null,
   "innovation_layer": "text (own channel cut of the held GBL_V01 Seedance take 385f17d4; GBL_V01F was held Dec 17 for sharing the IG file)",
   "source_take": "Higgsfield 385f17d4 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
-  "tier": "C"
+  "tier": "C",
+  "fb_product": "stamp",
+  "history": [
+   "2026-12-17 19:58 D-097 fb_links: stamp link added to caption",
+   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits"
+  ],
+  "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)"
  },
  {
   "is_ai_generated": true,
@@ -9839,7 +9845,11 @@
   "innovation_layer": "text (own channel cut of the held GBL_V01 Seedance take 385f17d4; GBL_V01F was held Dec 17 for sharing the IG file)",
   "source_take": "Higgsfield 385f17d4 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
   "caption_tiktok": "how to fill in sparse eyebrows after 50: stencil, stamp, lift \u2728\nThin brows since the 90s plucking days? Two shoppers said yes, then a stencil and a stamp gave soft, fuller-looking brows in seconds.\nBrow 1 (thin) or brow 2 (full)? Comment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day\nAI-generated demo. All people shown are AI characters.\n#sparsebrows #browtok #over50beauty #eyebrowtutorial",
-  "tier": "B"
+  "tier": "B",
+  "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)",
+  "history": [
+   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits"
+  ]
  },
  {
   "is_ai_generated": true,
@@ -9926,7 +9936,11 @@
   "affiliate": true,
   "keyword": null,
   "product": "creatine",
-  "creatine_pick": "2026-12-18 = MSL facebook"
+  "creatine_pick": "2026-12-18 = MSL facebook",
+  "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)",
+  "history": [
+   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits"
+  ]
  },
  {
   "is_ai_generated": true,
@@ -10012,7 +10026,11 @@
   "ad": false,
   "affiliate": false,
   "keyword": null,
-  "caption_tiktok": "core exercise without crunches over 50: slow plank knee drives \ud83e\uddd8\u200d\u2640\ufe0f\nForearm plank, drive one knee in slowly, back, then the other. Easy on the neck, the whole core works.\nWould you try it tonight? Comment 1 = trying it tonight, 2 = saving it for tomorrow \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#corestrength #over50fitness #nocrunches #homeworkout\nGeneral education, not medical advice."
+  "caption_tiktok": "core exercise without crunches over 50: slow plank knee drives \ud83e\uddd8\u200d\u2640\ufe0f\nForearm plank, drive one knee in slowly, back, then the other. Easy on the neck, the whole core works.\nWould you try it tonight? Comment 1 = trying it tonight, 2 = saving it for tomorrow \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#corestrength #over50fitness #nocrunches #homeworkout\nGeneral education, not medical advice.",
+  "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)",
+  "history": [
+   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits"
+  ]
  },
  {
   "is_ai_generated": true,
@@ -10098,7 +10116,11 @@
   "ad": false,
   "affiliate": false,
   "keyword": null,
-  "title": "Skip the Crunches After 50: One Slow Move for Your Whole Core #shorts"
+  "title": "Skip the Crunches After 50: One Slow Move for Your Whole Core #shorts",
+  "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)",
+  "history": [
+   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits"
+  ]
  },
  {
   "id": "NT_E05",
@@ -10136,6 +10158,10 @@
   "playlist": "Nubbin & Tock Cartoons for Kids",
   "perfection_check": "6 stills checked (0.3/2.5/5/8/11/14.6 s): title card readable in the top third for 2.4 s, AI-animated label all video, characters on-model, no text glitches, nothing scary; -14 LUFS loudnorm; upload copy 3.50 MB at 1.65 Mbps",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/NT_E05_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E05_up.mp4"
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E05_up.mp4",
+  "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)",
+  "history": [
+   "2026-12-17 19:41 production (Brain): built and queued; kids episode E05"
+  ]
  }
 ]

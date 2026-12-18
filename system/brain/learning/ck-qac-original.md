@@ -34,3 +34,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-15 (production 19:41, Dec 16 items): D-021 scan: 0 near-identical captions within 7 days; JL1 footage never repeats on the same channel. Candidate lesson: none.
 
 - 2026-12-16 (production 19:41, Dec 17 items): All footage our own Higgsfield/Flow renders; no reused caption. Candidate lesson: none.
+
+- 2026-12-17 (production 19:41, Dec 18 items): All 10 renders are our own Higgsfield takes; no creator footage/audio/face; music bed = our ElevenLabs beds from Dec 17. Candidate lesson: none.
