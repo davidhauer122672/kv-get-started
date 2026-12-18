@@ -2468,3 +2468,17 @@ brief's layer (hook type, save line, cover, caption line) goes onto the D-100 re
   facebook_organic) -> clicks per 1,000 impressions in system/metrics/; Solae sca_ref 12913817 clicks/orders weekly only if the dashboard opens without a
   password; numbers only (GBL-FB-2). GBL TikTok line in system/metrics/money_path.csv: followers vs 1,000, follows/1k, saves/1k, profile views (GBL-TT-4).
   GTA 6 Moments FB views filled into system/clipping/clips.csv next to the TikTok rows (CEC-FB-5).
+
+## GBL long-form hook A/B verdict 2026-12-17 (scheduled Brain run, Dec 18 00:2x UTC; 0 credits)
+Verdict: **no clear winner, because the test never ran**. Detail is in `sources/SRC-010.md` under "Hook A/B verdict (Dec 17)". GBL_LF01B was held on Dec 13
+(spoken age, P-022) and never posted. GBL_LF01 at ~98 h: 128 views, 0 likes, 0 organic RADIANT comments, 0 shares, 0 saves,
+4.3 s average watch of 123 s, 73.2% skip. That is 0.0 RADIANT and 0.0 shares per 1,000 views.
+**Next GBL hook-swap packet** (neither verdict branch applies, so nothing is queued; the long-form lane stays paused under P-022 until David decides):
+1. First, when the lane reopens: **GBL_LF01E** (pain-first, viewer-age hook, no spoken age) on the LF01 body. It needs a re-audit
+   with the P-022 gate, then `pipeline.py queue add` in a GBL IG grid slot (P-023b). Never post it directly.
+2. GBL_LF01C, then GBL_LF01D: only after their spoken-age hook lines are rewritten (pain first, age as an on-screen label) and
+   re-audited.
+3. Re-run the A/B 72 h after LF01E posts. Compare it to GBL_LF01 (arm A baseline above) on RADIANT comments per 1,000 views and shares per 1,000 views.
+   If the two are within 15%, there is no clear winner.
+4. posts_log row GBL_LF01B (2026-12-14) is a held item, not a post. Its "IN 0v 0L 1c" cell is the Dec 13 mislabel (ck-ana-mgr). Leave it for the
+   evening review to correct.
