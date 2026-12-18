@@ -12,5 +12,14 @@
  "other-content-reviews": "2026-12-18",
  "wins": "2026-12-18",
  "general-questions-v": "2026-12-18",
- "_note": "SRC-019 sweep Dec 18 2026; daily task trig_019aYsXkUHPGquo797rhoyRG reads posts newer than these dates"
+ "_note": "SRC-019 sweep Dec 18 2026; daily task trig_019aYsXkUHPGquo797rhoyRG reads posts newer than these dates",
+ "coverage_pass_2026-12-18": {
+  "posts": 13136,
+  "docs_read": 148,
+  "docs_total": 169,
+  "looms_transcribed": 80,
+  "looms_total": 104,
+  "drive_files_listed": 106,
+  "src": "SRC-020"
+ }
 }
