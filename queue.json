@@ -10099,5 +10099,43 @@
   "affiliate": false,
   "keyword": null,
   "title": "Skip the Crunches After 50: One Slow Move for Your Whole Core #shorts"
+ },
+ {
+  "id": "NT_E05",
+  "page": "NT",
+  "channel": "youtube",
+  "category": "kids",
+  "funnel": "top",
+  "format": "video",
+  "format_id": "NT-series",
+  "hook_id": "NT-uhoh",
+  "emotion": "humor",
+  "interaction_ask": "follow: subscribe for a new cartoon every day",
+  "made_for_kids": true,
+  "ai_disclosure": true,
+  "title": "The Snowflake Collector! \u2744\ufe0f Nubbin & Tock | Funny Cartoon for Kids and Toddlers #shorts",
+  "caption": "Snow piles up on Tock's bells and they go quiet, so Nubbin taps them and every snowflake makes a tiny ding, until the two friends play a whole snowflake song! \u2744\ufe0f\nNubbin & Tock: short, funny cartoons for kids, toddlers and preschoolers. A cozy new episode every day. Subscribe so you never miss an adventure.\nAI-generated cartoon: original characters made with AI tools and directed by our studio.\n#kidscartoon #cartoonforkids #toddlers #nubbinandtock",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "date": "2026-12-18",
+  "slot": "18:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "episode": "E05",
+  "episode_brief": "system/kids/episodes/E05_snowflake_collector.md",
+  "credits": 15.75,
+  "lane": "D",
+  "tier": "kids",
+  "test_arm": "copy",
+  "cover_offset_ms": 3000,
+  "route": "YouTube Studio upload in David's Chrome (Made for Kids = Yes, AI disclosure = Yes, Film & Animation)",
+  "playlist": "Nubbin & Tock Cartoons for Kids",
+  "perfection_check": "6 stills checked (0.3/2.5/5/8/11/14.6 s): title card readable in the top third for 2.4 s, AI-animated label all video, characters on-model, no text glitches, nothing scary; -14 LUFS loudnorm; upload copy 3.50 MB at 1.65 Mbps",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/NT_E05_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E05_up.mp4"
  }
 ]
