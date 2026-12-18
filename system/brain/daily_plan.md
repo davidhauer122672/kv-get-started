@@ -2604,3 +2604,18 @@ P-033 Buffer `isAiGenerated: false` on MSL YT Shorts (F07, JB16Y, R45).
 **Kids (D-088/D-090):** NT_E04 did not post (Windsor YouTube 166686 sign_in_again) and NT_E05 (Dec 18 18:20) will hit the same block until David
 reconnects. Changeover #4: GBL Facebook still weakest; recommendation now WAIT to the Dec 20 read. Coloring gate: stage 1 not met.
 **Not Sunday:** no money-path link test (2c).
+
+## Improvement shift 2026-12-18 13 UTC / 08 ET (Brain; 0 credits; read-write: last commit 12 min before start)
+Validators: `qa_check --queue` 11/11 PASS (warns only, 0 new BLOCK); `formats_check --write` unchanged counts; `compendium_check` in sync.
+1. **Fix (ck-ana-remake -> ck-cre-script-mgr):** evening-review G5 brief 1 (GBL_R57, tier A) was blocked until P-031; D-101 now covers it. Built
+   `prepackets/GBL_R57_G5_2026-12-19.json`: own_riser reference block (2,087 views, measured 5-beat sheet, script, sales move) + 3 one-layer
+   remakes (a part 8 GBL IG, b 0-credit re-cut GBL FB, c sound layer). **Flag:** R57's end card promised "Part 8 tomorrow" (Dec 18); none was
+   queued, so (a) is first in line for GBL IG on Dec 19.
+2. **Polish (ck-qac-lead):** GBL_X18 psych_trigger said "men 60+" (copied from the reference); corrected to women 60+ (Linda, GBL). Video, caption
+   and approval untouched. GBL_X18 "bottom without offer" warn stays by design (D-092 keyword-DM sell on IG).
+3. **Research (ck-int-comp-mgr):** every format_id pencilled into today's empty rows for the Dec 19 brief (B01-B04, B22, SPY-20261218-3,
+   SPY-20261217-4, M12, S3-DfxEL_, M-VH1217-1) is usable TOP on Dec 19 (earliest expiry Dec 31); SPY-20261217-3 and SRC018-P4 pass only as D-101
+   standard-tier references.
+4. **Asset (ck-pro-prompt-eng):** prompt_library.md A01 section gains the measured Brow Habit Choices beat sheet and points to the used-pairs list
+   (20 pairs, parts 1-7 + GBL_R60) so part 8+ never repeats a pair (D-021).
+5. **Learning logs:** entries for ck-ana-remake, ck-qac-lead, ck-int-comp-mgr, ck-pro-prompt-eng, ck-brain.

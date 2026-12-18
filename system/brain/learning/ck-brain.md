@@ -76,3 +76,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (evening review 21:13 ET): scored Dec 17; followers.csv 9 rows (MSL IG 92 +1, MSL YT 4 +1, no drop); kids scoreboard (NT_E04 not posted, Windsor YT sign-in) + D-090 proposal #4 (GBL Facebook, now WAIT to Dec 20); JL1 0 scored pairs; lessons: 6 promoted, 1 held (n=1); P-032 (duplicate MSL FB post) and P-033 (YT AI label) added as compliance fixes; credits 42 Higgsfield + 10 Flow today, under pace. Candidate lesson: none.
 
 - 2026-12-18 (morning plan 07:43 ET): Morning plan: approved MSL_JA18I, MSL_JA18F, GBL_X18, MSL_JC18T (D-101 release); G01I kept approved, funnel tag fixed; ledger 2,355.7 of 3,000 (~46/day left); P-031 marked covered by D-101; no Monday grading (Friday).
+- 2026-12-18 (improvement shift 08 ET): Ran shift items 1-5 (G5 prepacket GBL_R57, GBL_X18 metadata, Dec 19 format check, prompt library beat sheet, logs); 0 credits; validators clean. Candidate lesson: none.

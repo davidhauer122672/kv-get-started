@@ -1,0 +1,38 @@
+{
+  "_about": "G5 remake brief for own riser GBL_R57 (Brow Habit Choices part 7). Written by the improvement shift 2026-12-18 13 UTC (ck-ana-remake -> ck-cre-script-mgr). Evening review Dec 17 brief 1 was blocked by the D-100 gate until P-031; D-101 (David, Dec 18 5:31 AM) now accepts reference.own_riser. Brief only: nothing rendered, queued or spent. Production 19:41 decides, renders and runs qa_check / prompt_audit as usual.",
+  "flag": "GBL_R57's end card says 'Part 8 tomorrow' (Dec 18). No part 8 is queued for Dec 18 (GBL IG 08:20 passed empty, 13:20 empty). Remake (a) below is that part 8, first in line for GBL IG on Dec 19 (tier A).",
+  "reference": {
+    "own_riser": true,
+    "item_id": "GBL_R57",
+    "url": "instagram media 17916474552571086 (GBL IG, posted 2026-12-17 08:22 ET)",
+    "views": 2087,
+    "riser_proof": "evening review 2026-12-17: RISING at 24 h, 2,087 views, skip 24.5%, 62% avg watch (series part 6 GBL_R50: 3,023 views in 6 h, skip 24.5%)",
+    "length_s": 22.94,
+    "hook_text": "'Brows patchy by noon?' white bold on dark rounded box, upper-middle of the safe zone, frame 1; under it 'Part 7: comment 1 or 2' and a small 'AI-generated' line",
+    "beats": [
+      {"t": "0-5", "seen": "two fluffy brow characters on the blush marble vanity; LEFT sad (worse habit), RIGHT happy (better habit); hand brings in the prop", "text": "hook box stays; bottom bar '1 Dull stub vs 2 Sharp soft pencil'"},
+      {"t": "5-10", "seen": "matchup 2, same characters, window light scene", "text": "hook box stays; bottom bar '1 Ceiling light vs 2 Window light'"},
+      {"t": "10-15", "seen": "matchup 3, towel vs cloth, LEFT grumpy and frizzy", "text": "bottom bar '1 Scratchy towel vs 2 Soft cloth'"},
+      {"t": "15-20", "seen": "matchup 4, makeup bag vs remover bottle, darker light on LEFT", "text": "bottom bar '1 Sleep in makeup vs 2 Remover'"},
+      {"t": "20-22.94", "seen": "both characters lying on the counter, LEFT tired, RIGHT content", "text": "end card box: 'Part N+1 tomorrow / Follow: one 30-second brow fix a day / Read caption'"}
+    ],
+    "script": "No voice. On-screen: hook box (pain question + 'Part N: comment 1 or 2' + AI line) for the whole video; one '1 <worse> vs 2 <better>' bar per 5 s matchup x4; end card with part N+1, follow reason and 'Read caption'. Caption: 'Brow Habit Choices, part N: <pain question>' / one line listing the 4 better habits as 'X instead of Y' / 'Team 1 or Team 2? Comment 1 or 2' / parts-on-our-page + follow reason / AI line / 4 hashtags.",
+    "sales_tactic": "vote comment (1 or 2) + series follow (part N+1 tomorrow); first comment offers BROWS free list by DM (IG only)",
+    "measured_by": "ffmpeg scene detect on v/GBL_R57_d17_up.mp4: cuts at 5.03, 10.03, 15.03, 20.03 s; 1080x1920, 30 fps"
+  },
+  "copy_changes_allowed": ["avatar", "background", "cta"],
+  "rules_to_carry": [
+    "same 5 beats and 22.9 s (+/- 1 s, D-048/D-100); hook on frame 1, pain first, centered safe zone (D-020/D-023)",
+    "pain: brows patchy or harsh during the day; solution: the 4 better habits shown inside the video; psych_trigger: self-scoring vote (identification + small win)",
+    "emotion satisfaction; interaction_ask 'comment: 1 or 2 for each brow habit'",
+    "new pairs only: check against every pair used in parts 1-7 and GBL_R60 (list below) and the last 7 days of GBL captions (D-021)",
+    "beauty wording only ('fuller-looking'); no product in the IG/TT video (D-092); Facebook cut gets its Solae link from fb_links.py (D-097)",
+    "AI label on screen + caption; Christmas wording allowed until Dec 25, never sale prices"
+  ],
+  "pairs_used_parts_1_to_7": ["tweezers/spoolie", "wax strip/brow gel", "towel rub/pat dry", "ceiling light/daylight (window light)", "car mirror/counter at home", "ruler/tail brush", "old mascara wand/clean spoolie", "heavy powder/clear gel", "gritty scrub/soft brush", "pluck strays now/let them grow a few weeks", "jet black/light-brown feathery strokes", "blocky front/spoolie-blended front", "hot steamy blast/lukewarm water", "no sunscreen/dab of sunscreen", "black marker line/soft brown pencil", "hot wax/clear gel", "dull stub/freshly sharpened pencil", "scratchy towel/soft cloth", "sleep in makeup/makeup remover", "bar soap/gentle cleanser (GBL_R60)"],
+  "remakes": [
+    {"key": "a", "layer": "text", "channel": "GBL instagram (tier A), Dec 19 first open IG top/middle slot", "what": "Part 8: 4 NEW matchups in the identical beat sheet; hook 'Brows patchy by noon?' family kept, part number 8; end card 'Part 9 tomorrow'", "route": "A01 prompt template in prompt_library.md (GBL brows setting) or lane E tiles if unused matchup clips exist; production picks by the day's credit pace (~46/day, P-024)"},
+    {"key": "b", "layer": "see", "channel": "GBL facebook (tier C: 0-credit re-cut only)", "what": "re-cut of part 7 footage: matchups in a new order, new pain hook (e.g. 'Brows faded by lunch?'), blush/gold cover with the part number big, new caption wording; D-097 Solae link via fb_links.py", "route": "lane E local re-cut (hook_reoverlay.py / cut_tiles.py), 0 credits; Part 2.3 'different cut' satisfied by order + hook + text + caption"},
+    {"key": "c", "layer": "hear", "channel": "GBL instagram original-sound slot (D-095) or GBL tiktok", "what": "same cut as (a) once rendered, on a trending in-app sound; TikTok version uses caption_tiktok (follow line, no Instagram pointer while P-025 is open)", "route": "0 credits, after (a)"}
+  ]
+}

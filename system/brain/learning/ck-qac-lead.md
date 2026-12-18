@@ -52,3 +52,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-17 evening review): Until qa_check has the P-030 tests: after any manual queue swap, count Linda per channel per day (D-084) and compare video_url across channels for the same date (Part 2.3) before sign-off. Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
 
 - 2026-12-18 (morning plan 07:43 ET): qa_check --queue 11/11 PASS (warns only: posting run writes first comments; GBL_X18 bottom without ad flag = keyword-DM pattern since D-092). 0 holds.
+- 2026-12-18 (improvement shift 08 ET): GBL_X18 psych_trigger metadata fixed (reference's 'men 60+' -> women 60+); qa_check --queue 11/11 PASS after the edit, 0 new BLOCK. Candidate lesson: none.

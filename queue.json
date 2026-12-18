@@ -10453,7 +10453,7 @@
   "perfection_check": "3 stills checked at render (Dec 17 19:41): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
   "pain": "after 60 the mirror says \"tired\": dull skin, faded brows, less effort",
   "solution": "she went the other way: one cut into a polished, glowing look; the 7-day glow list comes by DM",
-  "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)",
+  "psych_trigger": "identification (women 60+), defiance of the 'look tired' age script, before/after transformation in one cut, curiosity (how?)",
   "channel": "instagram",
   "slot": "20:20",
   "funnel": "bottom",
@@ -10474,7 +10474,7 @@
   "interaction_ask": "comment: RADIANT for the free 7-day glow checklist",
   "caption": "At 60, they tell you to look \"tired\". I went the other way. \u2728\nDull skin, faded brows, less effort? Linda turned it around with small daily glow steps.\nComment RADIANT and we'll DM you the free 7-day glow checklist. Follow first so the message can reach you, and for one 30-second brow fix a day.\nAI-generated video. Linda is an AI character.\n#over60beauty #glowup #over50skincare #agingwell",
   "first_comment": "At 60, I went the other way \u2728 Comment RADIANT for the free 7-day glow checklist, by DM. Follow first so it lands.",
-  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
+  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS) | improvement shift 2026-12-18 13 UTC: psych_trigger metadata corrected from the reference's 'men 60+' to our avatar (Linda, GBL women 60+); video and caption untouched"
  },
  {
   "is_ai_generated": true,

@@ -43,3 +43,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (evening review 21:13 ET, Brain): keyword-list mismatch is a tool fix, not a lesson: filed as P-029 for David.
 
 - 2026-12-17 (production 19:41, Dec 18 items): Packets MSL_JA18_linda, MSL_JA18_joan, NT_E05 written (stills + 2-clip doorway transition). Candidate lesson: none.
+- 2026-12-18 (improvement shift 08 ET): Added measured Brow Habit Choices beat sheet (22.94 s, 4x5 s + end card) and used-pairs pointer to prompt_library A01. Result: 1 reusable asset. Candidate lesson: none.

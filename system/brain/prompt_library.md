@@ -53,6 +53,11 @@ the middle third, empty space above and below. No text, no logos(, no brand name
   tiny arms)`; setting `on a white marble vanity counter in a blush-pink bathroom with bokeh lights` (used pairs Dec 11:
   towel rub/pat, ceiling light/daylight, car mirror/counter, ruler/tail brush). Check the pair against the last 7
   days of GBL captions and pair banks before reuse (D-021).
+- **Brow Habit Choices beat sheet (measured from own riser GBL_R57, 2,087 IG views, skip 24.5%; improvement shift Dec 18):**
+  22.94 s, 1080x1920, 30 fps, cuts at 5 / 10 / 15 / 20 s = 4 matchups x 5 s + 2.9 s end card. Hook box for the whole video
+  (pain question + 'Part N: comment 1 or 2' + small AI line, upper-middle safe zone); bottom bar per matchup
+  '1 <worse> vs 2 <better>'; end card 'Part N+1 tomorrow / Follow: one 30-second brow fix a day / Read caption'.
+  Pairs already used in parts 1-7 + GBL_R60 (never repeat): `system/brain/prepackets/GBL_R57_G5_2026-12-19.json`.
 
 ## Results
 - Dec 10 production (Dec 11 items): 18 stills + 18 clips, 36/36 first-try usable (ledger 2026-12-11).
