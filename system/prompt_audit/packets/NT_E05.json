@@ -1,0 +1,36 @@
+{
+ "id": "NT_E05",
+ "page": "NT",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 16,
+ "pain_point": "Tock's bells keep getting covered in snowflakes and go quiet, uh oh",
+ "solution": "Nubbin taps the snowy bells and every snowflake makes a tiny ding, so together they play a happy snowflake tune",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Cute 3D animated movie style still, vertical 9:16, same two characters as the reference image (Nubbin the small round fluffy peach baby yeti with tiny blue snowflake mittens and rosy cheeks, and Tock the tiny brass alarm-clock wind-up robot with two bells on top, a friendly clock face, springy legs and a wind-up key on his back). In a cozy snowy village garden with a wooden fence and a little cottage with warm windows, big soft snowflakes falling gently. Tock looks up with a surprised face as fluffy snow piles on his two bells, while Nubbin watches with a curious smile. Bright warm colors, soft rounded shapes, child-friendly. No text, no logos, no real brands."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Uh oh... The Snowflake Collector!",
+   "prompt": "see clip 2 (single 15 s shot)"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 12,
+   "line": "Ta-da... a snowflake song!",
+   "on_screen": "",
+   "prompt": "Cute 3D animated movie style, vertical 9:16, gentle cartoon comedy, continuous shot, static camera. In a cozy snowy village garden with big soft snowflakes falling, Tock, the tiny brass alarm-clock robot with two bells, tries to ring his bells but they are covered in fluffy snow and only go plop, uh oh, and he looks puzzled. Nubbin, the small round fluffy peach baby yeti with blue mittens, gently taps the snowy bells with his mitten and each falling snowflake that lands makes a tiny sparkly ding. Nubbin and Tock catch snowflakes on the bells together and every ding plays a happy little tune, so they bounce and dance in the snow. Nubbin smiles and says happily: Ta-da, a snowflake song! Both laugh. Warm and cozy, soft rounded shapes, child-friendly, nothing scary, nobody is hurt. No text, no logos."
+  }
+ ]
+}

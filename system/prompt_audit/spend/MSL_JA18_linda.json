@@ -1,0 +1,25 @@
+{
+ "id": "MSL_JA18_linda",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "99e36a3e5ab76242f7321a690a4a90047b3d6e8804838b7491410fa4cf2f4a11",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "still2",
+   "sha": "3fc43f3c5c8f0318a2d9dfc131bfad8436a751da4bed08f0f3276e260d660e7c",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "030efe034d3f9a2ca12cf70a2447e761126548f127b7380c43054c5fe307e388",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "clip2",
+   "sha": "70ddc8b2b0f889a7dd1e828b30176676a476b770f43c146ec04dbac4ddd86d04",
+   "at": "2026-12-18T00:48Z"
+  }
+ ]
+}

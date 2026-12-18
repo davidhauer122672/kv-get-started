@@ -1,0 +1,19 @@
+{
+ "id": "NT_E05",
+ "verdict": "PASS",
+ "audited_at": "2026-12-18T00:47Z",
+ "runtime_s": 15.0,
+ "pain_point": "Tock's bells keep getting covered in snowflakes and go quiet, uh oh",
+ "solution": "Nubbin taps the snowy bells and every snowflake makes a tiny ding, so together they play a happy snowflake tune",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-15.0s of 15.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "41c69fdd9f91296b66edaba55731c6b8f78b79c303b312f8dc00553f8f275b68",
+  "b5ce65cc7eda972699f2f87fe16e845aea27780a21be2c223e25c117e9c206a6",
+  "1423c1cf669bcddcb67783922a6afe2693ffae694b6c1a94d6cff63a256c5521"
+ ]
+}

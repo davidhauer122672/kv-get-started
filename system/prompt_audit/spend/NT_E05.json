@@ -1,0 +1,15 @@
+{
+ "id": "NT_E05",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "1423c1cf669bcddcb67783922a6afe2693ffae694b6c1a94d6cff63a256c5521",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "clip2",
+   "sha": "b5ce65cc7eda972699f2f87fe16e845aea27780a21be2c223e25c117e9c206a6",
+   "at": "2026-12-18T00:48Z"
+  }
+ ]
+}

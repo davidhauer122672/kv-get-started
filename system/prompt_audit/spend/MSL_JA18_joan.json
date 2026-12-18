@@ -1,0 +1,25 @@
+{
+ "id": "MSL_JA18_joan",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "af105f7955a6583d67d0fb16198b8dba66e24bad4edd24479981b173a81b842e",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "still2",
+   "sha": "17d3a2a44c2f8b05fc6f65b1b70225301ec3d6d82e813f3725a41962eec0c751",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "cdde00bd62af8d434afa06aa71df97b1a0990b80f6cdf313915e8be8f9938a67",
+   "at": "2026-12-18T00:47Z"
+  },
+  {
+   "shot": "clip2",
+   "sha": "9e4cd08d4309a43283225b9f0d9dcd51d0259dc2e2753a97c7f0d9e5249bc15c",
+   "at": "2026-12-18T00:48Z"
+  }
+ ]
+}

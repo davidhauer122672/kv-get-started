@@ -1,0 +1,40 @@
+{
+ "id": "MSL_JA18_joan",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 13,
+ "pain_point": "after 50 life starts to feel smaller: less energy, less effort, less style",
+ "solution": "she goes the other way: same doorway, a hard cut into a confident dressed-up look and a playful little dance; the evening habit list comes in the DM / caption",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone photo, static wide shot, full body, centered in the open doorway of a bright warm-white farmhouse hallway with light oak floors, a small wooden bench and a green plant at the lower corners. Joan, a woman of about fifty-eight with a chin-length silver bob, warm fair skin and reading glasses on a thin chain around her neck, wearing a loose heather-gray sweatshirt, gray sweatpants and soft slippers, stands in the doorway with both arms open wide and a playful look-at-me smile. Natural daylight, realistic, sharp. No text, no logos."
+  },
+  {
+   "n": 2,
+   "prompt": "Same photo, same doorway, same camera position and framing, same woman (Joan, a woman of about fifty-eight with a chin-length silver bob, warm fair skin and reading glasses on a thin chain around her neck), now dressed up: a long camel wool coat over a black turtleneck, tailored black trousers and black ankle boots, standing tall with a confident smile. Natural daylight, realistic, sharp. No text, no logos."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "After 50... less energy, less style, less me?",
+   "prompt": "Static phone camera, wide shot, full body, centered in the open doorway of a bright warm-white farmhouse hallway with light oak floors. Joan, a woman of about fifty-eight with a chin-length silver bob, warm fair skin and reading glasses on a thin chain around her neck, in a loose heather-gray sweatshirt, gray sweatpants and slippers, stands with both arms open wide as if to say look at me, then reaches behind her back, pulls out a soft folded gray throw blanket and tosses it straight toward the camera so it fills the lens. Natural real-time motion. No speech. No on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 6,
+   "line": "",
+   "on_screen": "I WENT THE OTHER WAY / COMMENT ENERGY & WE'LL SHOW HOW",
+   "prompt": "Static phone camera, wide shot, full body, same doorway of a bright warm-white farmhouse hallway with light oak floors. Joan, a woman of about fifty-eight with a chin-length silver bob, warm fair skin and reading glasses on a thin chain around her neck, now in a long camel wool coat over a black turtleneck, tailored black trousers and ankle boots, does a playful little kick so the coat flares, buttons the coat, rests a hand on her chin with a confident smile, then slips on sunglasses and does a small happy hand-roll dance. Natural real-time motion. No speech. No on-screen writing."
+  }
+ ]
+}
