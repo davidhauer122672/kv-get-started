@@ -10567,5 +10567,69 @@
   },
   "interaction_ask": "comment: 1 or 2 (going the other way, or still deciding)",
   "caption": "aging after 60: when they hand you a smaller life, go the other way \u26a1\nLess energy, less effort, less style? Joan handed it right back.\nComment 1 = I'm going the other way too, 2 = still deciding \ud83d\udc47\nFollow for a new evening habit every night\nAI-generated video. Joan is an AI character.\n#over60 #agingwell #glowup #over50women\nGeneral education, not medical advice."
+ },
+ {
+  "id": "MSL_G01I",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "date": "2026-12-18",
+  "slot": "19:20",
+  "funnel": "middle",
+  "format": "video",
+  "format_id": "SRC018-P4",
+  "hook_id": "SRC018-P4",
+  "lane": "D-104 course method",
+  "format_source": {
+   "library_id": "SRC018-P4",
+   "outlier": "426K views, 4,346 likes, 1,105 comments (https://www.instagram.com/reel/DgsfbqthqSG/)",
+   "recipe": "ck-supplement-dfy-library + ck-genjutsu-craft (Genjutsu motion transfer, D-104)"
+  },
+  "cast": "ray",
+  "ai_host": true,
+  "is_ai_generated": true,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "ENERGY",
+  "test_arm": "copy",
+  "length_s": 8,
+  "beats": [
+   "0-8"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgsfbqthqSG/",
+   "views": 426000,
+   "likes": 4346,
+   "comments": 1105,
+   "length_s": 8,
+   "hook_text": "I'M [AGE] / 10 boring things I do at [AGE]. / No ice baths. / No detoxes.",
+   "beats": [
+    {
+     "t": "0-8",
+     "seen": "man talking to camera, one shot",
+     "text": "hook stack centre, 'Read caption' last 2 s"
+    }
+   ],
+   "script": "On-screen hook only; the caption is a 10-item habit list with NAD+ as item 3 and the keyword twice",
+   "sales_tactic": "comment keyword ENERGY -> NAD+ link by DM; follow-first opener"
+  },
+  "pain": "tired all the time in your late 50s and blaming yourself",
+  "solution": "10 boring daily habits; NAD+ as the inside one",
+  "psych_trigger": "identification (men over 60), anti-extreme relief (no ice baths, no detoxes), curiosity gap (read caption)",
+  "emotion": "relief",
+  "interaction_ask": "comment: ENERGY for the exact NAD+ he takes",
+  "caption": "#ad Before I share my full routine, follow me so my message lands in your inbox \ud83d\udc47\n\nI'm 61. Here are the 10 boring things I do every day.\n\n1. Morning sunlight before my phone. 10 minutes, no sunglasses. It resets my body clock.\n\n2. SPF every single day, even in winter.\n\n3. Liposomal NAD+ every morning. I spent my late 50s blaming myself for being tired all the time. It wasn't willpower. Every cell uses NAD+ to make energy, and our levels drop as we get older, by 50 to about half. Now I wake up ready for the day. This is the one I never skip.\nComment ENERGY and I'll DM you the exact one I take every morning.\n\n4. Protein at every meal.\n\n5. Strength training 3 times a week.\n\n6. A walk after dinner.\n\n7. Water with electrolytes before coffee.\n\n8. Something green on my plate every day.\n\n9. In bed by 10.\n\n10. Less stress, on purpose.\n\nIt was never the extreme stuff. It's the boring things, every day, for years.\n\nComment ENERGY and I'll send you the exact liposomal NAD+ I take every morning. Follow me first so it doesn't land in your hidden requests.\n\nTalk to your doctor before starting a supplement. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nAI-generated video. Ray is an AI character.\n#over60 #healthyaging #menover50 #energy #dailyhabits\nGeneral education, not medical advice.",
+  "cover_offset_ms": 500,
+  "platforms": {
+   "instagram": "pending"
+  },
+  "perfection_check": "3 stills checked (0.1 s / 3 s / 7 s): hook on frame 1 centred in the safe zone, readable under 2 s, AI label on screen, no leftover reference text, every frame moves, 'Read caption' last 2 s",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_G01I_up.mp4",
+  "brain": "approved (D-104: Brain approves; course method Genjutsu, 56 credits from existing balance)",
+  "first_comment": "Comment ENERGY and I'll DM you the exact liposomal NAD+ I take every morning \ud83d\udc47 Follow me first so it lands."
  }
 ]
