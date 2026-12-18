@@ -21,5 +21,10 @@
   "looms_total": 104,
   "drive_files_listed": 106,
   "src": "SRC-020"
+ },
+ "last_check": {
+  "at": "2026-12-18T19:45Z",
+  "result": "quiet: no new lesson posts (content-innovation newest 2026-12-16; announcements 2026-12-08; claude-skills 2026-12-03; weekly-testimonials 2026-12-16; read-this-content-reviews only student submissions); 5 newest coach Looms (Dec 18) repeat existing ck-community-coach-rules items, nothing new",
+  "coach_looms_checked_through": "2026-12-18T19:37Z"
  }
 }
