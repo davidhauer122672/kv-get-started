@@ -125,6 +125,11 @@ def queue(args):
         slot = args[2] if len(args) > 2 and args[1] == '--slot' else now.strftime('%H:%M')
         today = now.strftime('%Y-%m-%d')
         due = [i for i in q if (i['date'] < today or (i['date'] == today and i['slot'] <= slot)) and 'pending' in i['platforms'].values()]
+        for i in due:  # G-20261217-MSL-FB-3 (CEO T-03): duplicate-post guard, shown to the runner with every due item
+            if i['platforms'].get('facebook') == 'pending':
+                i['_fb_retry_rule'] = ('Before ANY retry with video_url_alt after a timeout/error: read this Page\'s posts of the last 15 min '
+                                       '(Windsor facebook_organic post_id, post_message, post_created_time). If a post with this caption '
+                                       'already exists, mark facebook done with that post id and do NOT retry (Part 2.3, D-084).')
         print(json.dumps(due, indent=1))
     elif args[0] == 'done':
         _, pid, plat, result = args[:4]

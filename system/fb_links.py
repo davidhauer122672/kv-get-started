@@ -57,6 +57,10 @@ def add_block(cap, key):
         # the one approved fact (6.2) and the doctor line stay where the block always sat (above the hashtags).
         lines[at:at] = blines[1:]
         lines.insert(1, '#ad ' + blines[0])
+    elif key == 'stamp' and len(lines) > 1:
+        # G-20261217-GBL-FB-3 (CEO T-03, Dec 17): GBL stamp link above the "See more" fold:
+        # line 2 = the approved fact + "#ad ... (affiliate link): <link>", then the 1-or-2 ask, follow line, AI label, hashtags.
+        lines.insert(1, blines[1] + ' ' + blines[0])
     else:
         lines[at:at] = blines
     out = '\n'.join(lines + tail)

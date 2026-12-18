@@ -2633,3 +2633,69 @@ Validators: `qa_check --queue` 11/11 PASS (warns only, 0 new BLOCK); `formats_ch
 4. **Asset (ck-pro-prompt-eng):** prompt_library.md A01 section gains the measured Brow Habit Choices beat sheet and points to the used-pairs list
    (20 pairs, parts 1-7 + GBL_R60) so part 8+ never repeats a pair (D-021).
 5. **Learning logs:** entries for ck-ana-remake, ck-qac-lead, ck-int-comp-mgr, ck-pro-prompt-eng, ck-brain.
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-18 16:19 ET)
+Approved 2026-12-17 by the CEO (T-03). They start with the **Dec 19 build** (tonight's 19:41); Dec 18 slots in a brief are past, so the brief
+moves to its next allowed day only where stated below. Source: system/growth/approved.md. D-100/D-101 (Compendium) win over every line; every
+item keeps hook_id/emotion/interaction_ask/perfection_check (D-086); D-084, D-085 (STRONG = the one creatine post), D-097, D-099 still apply.
+- **GBL Instagram:** Brow Habit Choices parts (8+) name a reference: AD-1217-G5 only if formats_check marks it usable TOP, else VH-1217-G1
+  (or our own riser under D-101); A01 cartoon look, series band and labelled "1 or 2" vote kept (GBL-IG-1). Any recreate whose CTA sends a
+  product link: caption line 1 starts "#ad" and says "affiliate link by DM", same words on the end frame; plain fact lines, no hype words
+  ("GAME CHANGER") (GBL-IG-2; the live GBL_V01I caption edit waits for David). Dec 20 weekly long form = close copy of VH-1217-G4 street
+  interview only if lane F credits fit the pace (Flow Veo 3.1 Lite first); "Dee · AI host · 62" as a label only, no spoken age, consent shown
+  before any approach, no brand/store names, no profanity, cartoon or own AI renders for before/after (GBL-IG-3). No stencil-stamp clone of
+  GBL_V01I before its 72 h verdict (GBL-IG-4, review line below).
+- **GBL TikTok:** Dec 19 one slot recreates VH-1217-G1 (20 s +/-1, same beats, aisle POV, cut ~3 s, white top-third text): she agrees on
+  camera before anyone touches her; product beat becomes the habit demo "brush up with a spoolie, then light hair strokes" x2; hook "Every
+  over-plucked brow after 50 needs this for the holidays"; "Comment 1 or 2 👇" + "follow for part 2"; no keyword, link or #ad (GBL-TT-1).
+  Own RISER 7720293916033043725 (9.3 s, 35% full watch) is the named reference for GBL TT short slots Dec 19-20: recreates at 9.3 s +/-1,
+  same text positions, one layer changed each (GBL-TT-2). Hook families "brow powder on your cheeks" and "rush morning" retired on GBL TT
+  to Dec 31; >= 2 of 3 daily GBL TT posts in the plucking / sparse-brows-after-50 story (GBL-TT-4).
+- **GBL Facebook:** VH-1217-G1 close copy (GBL-FB-1) ran Dec 18 as GBL_V02F (21:20); no second copy. Dec 20 12:20 ET: 0-credit lane E FB
+  re-cut of our IG winner DgtSQqVh3VW (new hook line, on-screen text, caption, different cut) under D-101 own-riser rule; if the gate
+  refuses it, the slot takes a D-100 recreate (GBL-FB-4). Stamp link line 2 is now automatic: fb_links.py puts "Stamp, press, done: ...
+  #ad The brow stamp kit we feature (affiliate link): <link>" on caption line 2 for GBL brow items (GBL-FB-3, code today; 5-day test Dec
+  19-23 vs 1.2 clicks/1k). Page fixes for David: system/growth/reports/2026-12-18/GBL_FB_page_audit.md (GBL-FB-5).
+- **MSL Instagram:** MSL IG bottom slot Dec 19-20: recreate VH-1217-M6 (62 s, prop demo frame 1 -> "Number one ... number four", new prop per
+  item, word-by-word centre captions, selfie close); Joan new look, "58" label, AI label; every body line swapped for approved 6.2 hedged
+  facts (no organ/"what it does to your body", no alcohol); Brain checks the script line by line before render; "Comment WINDDOWN and we'll
+  send the free 7-Night Wind-Down Checklist", no #ad in the reel; kill after 2 posts under 300 views (MSL-IG-1). Dec 19 one top/middle slot:
+  VH-1217-M5 recreate, hook "Over 50? I don't do long workouts anymore", "Joan · 58" label only, 8 low-impact standing moves ~2.5 s, CTA
+  WINDDOWN (MSL-IG-2). Dec 20: VH-1217-M4 doorway reversal with Ray, "61" as on-screen cast label only, "I WENT THE OTHER WAY", CTA WINDDOWN
+  (MSL-IG-3; library tier still standard 12x: runs only if D-101 or the gate accepts it).
+- **MSL TikTok:** daily 61+ s slot Dec 19-21 = VH-1217-M6 recreate (62 s +/-1) carrying adopt_next 0c: 4 evening-habit pairs with real props
+  (big light vs lamp, scroll vs paper book, cola vs caffeine-free mug, phone on pillow vs phone in kitchen), "1 or 2" card from second 3,
+  Dec 21 hook "Tonight is the longest night"; no anatomy/body-effect lines; "Comment 1 or 2 for each" + follow (MSL-TT-1). That item goes in
+  the 13:22 ET slot only, never 20:22, for 7 days (MSL-TT-3). From Dec 22 the 10:23 ET slot = VH-1217-M1 recreate: 8 s static side view of
+  Ray, one slow mat move, muscle-map graphic top centre frame 1, hook "Back stiff getting off the floor?", "go slowly, skip anything that
+  hurts", last 2 s "Comment 1 or 2: easy or hard?" + follow (MSL-TT-2).
+- **MSL Facebook:** Dec 19 non-duel slot = SPY-20261217-4 recreate (20 s, 8 numbered chair-supported moves, move name top centre), hook
+  "Over 50? 8 moves, 1 minute each", "58" only as Joan's label, Instagram pointer WINDDOWN, "check with your doctor first if you have joint
+  problems", #ad link line 2 via fb_links (MSL-FB-1; Dec 20-22 slot stays MSL-FB-5). Dec 21 one slot: SPY-20261217-3 doorway reversal with
+  Ray "61" label only, pointer WINDDOWN (MSL-FB-2).
+- **MSL YouTube:** Dec 20 10:20 opener of the movement takeover = VH-1217-M5 recreate (20 s, 8 beats, no host to camera), hook "Over 50 and
+  done with long workouts? / 8 moves. 1 minute each.", "Save this and subscribe for tomorrow's move", related video y8o6aGoxwLs, playlist
+  "One Move a Day After 50"; Dec 22 21:20 remake tests the hook layer (MSL-YT-1). Dec 21 18:20: VH-1217-M1 recreate "After 50? One move. No
+  crunches. Your core feels it.", "Subscribe: one easy move a day" (MSL-YT-2). Every takeover Short ends text + description with "Which move
+  is hardest for you: floor, stairs or walking? Comment 1, 2 or 3 and we make that one next" (MSL-YT-3).
+- **GTA 6 Moments Facebook:** 18:20 ET slot, 7 days from Dec 19: "5 places in Leonida" series, 20-30 s, "Place 1/5 ... 5/5" counter, our own
+  map-pin overlay, strongest shot first, frame 1 "How many have you spotted? Comment 0-5"; official media pack / campaign footage only, places
+  named only from the official site/trailers, no spoilers (CEC-FB-1). Every FB cut 8-9 s, 5 shots x 1.7 s, action shot first, question or
+  bold claim on frame 1; 1 of 3 daily FB reels from the official GTAVI_Videos.zip motion footage (stills slideshows cannot monetize on FB,
+  see system/clipping/fb_monetization.md) (CEC-FB-3). Exactly one reel per slot: Dec 17 posted 3 reels at 22:46-22:47 UTC (0 impr each) and
+  one with no caption at 18:10 UTC (logged in clips.csv); every FB reel must carry the caption template (CEC-FB-4).
+- **David FB Stories:** Mon Dec 21 Build Smart frame 1 = owner call-out stacked before the quote shock, e.g. "Treasure Coast homeowner? Got a
+  roof quote that made you choke? Here's what's in it." (own words), frames 2-4 unchanged (DAVID-FB-1). Last frame: Facebook Story link
+  sticker to the live Kit Remodel Build Order page, label "Free build-order checklist", if profile Stories offer the sticker; "reply
+  CHECKLIST" stays as a secondary line (DAVID-FB-2). The general "Building a business" call-out is retired (DAVID-FB-4).
+- **Posting runner (standing, code today):** `pipeline.py queue due` now prints `_fb_retry_rule` on every Facebook-pending item: before any
+  video_url_alt retry, read the Page's last 15 min of posts; if the caption is already there, mark done with that id, never retry
+  (MSL-FB-3; deleting the Dec 17 duplicate is David's call, P-032).
+- **21:13 evening review adds (standing):** MSL FB money log uses post_clicks_by_type_link_clicks per post (not post_clicks) and reports link
+  clicks per 1,000 viewers before vs after the line-2 move, verdict Dec 24 (MSL-FB-4). GBL FB collapse log in system/metrics/: per post id,
+  slot, length, format/ref id, cast, link y/n, BROWS pointer y/n, impr ~4 h and 24 h; < 25 impr at 24 h = COLLAPSE; no reposts of collapsed
+  posts; GRACE names the shared factor Dec 21 (GBL-FB-2). COMPASS snapshot grades each Story day by F1 at 4.5 h AND last/first at 28 h
+  (DAVID-FB-4). GBL_V01I verdict at 72 h (Dec 20 13:20 ET): under 1,200 views = no remake; over = one G5 remake in A01 look with the BROWS
+  CTA (GBL-IG-4). MSL TT: log avg watch + follows per slot in tiktok_follow_rate.csv for the 13:22 test, read Dec 24 (MSL-TT-3). MSL YT YPP
+  line reads subs vs 500 and Shorts views per 90 days (merged into G-20261216-MSL-YT-5) (MSL-YT-5); reply to every takeover comment and
+  turn the top answer into the next brief (MSL-YT-3). CEC: FB views into clips.csv nightly (merged into G-20261216-CEC-FB-5).
