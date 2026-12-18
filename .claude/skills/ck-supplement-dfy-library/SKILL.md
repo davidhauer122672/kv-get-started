@@ -45,7 +45,7 @@ Most sales came from middle-funnel posts like this, not from product reels.
 - Captions follow the course scripts: first person ("the exact liposomal NAD+ I take every morning"), the course's
   NAD+/creatine lines, keyword under the product item and at the end, follow-first line, max 5 hashtags. Age = our
   cast member's age.
-- Keywords: ENERGY / GLOW (NAD+), STRONG (creatine), YOUTH (ranking); a keyword is used only once its DM automation
+- Keywords: ENERGY (MSL NAD+) / RADIANT (GBL NAD+ skin; the course's GLOW is not used because @glowandbrowlab contains "glow" and every tag would trigger the DM), STRONG (creatine), YOUTH (ranking); a keyword is used only once its DM automation
   is live (qa_check KEYWORDS_LIVE).
 - Floor (the course's own rules): no cure/treat/prevent/disease claims, no "reverse aging", no "clinically proven"
   or "doctor recommended", no credentials, no fake reviews; #ad + doctor + FDA + education lines; AI label on screen,

@@ -43,3 +43,8 @@ Health checklists end "General education, not medical advice." Never claim treat
 - STRONG (creatine, Linda posts only): ask-first opener with the free 5-Minute Strength Routine (5 moves, no link) +
   approved creatine wording + "Want to see the creatine we feature? (#ad, affiliate link) Reply YES" + AI/education line.
   Reply step sends ArtNaturals Creatine Gummies (Amazon) with #ad + FDA + doctor lines.
+
+## Dec 18 2026 6:30 AM (D-104): YOUTH on Mind & Sleep Lab
+- MSL YOUTH: EverSell Instagram trigger ON, a copy of ENERGY (public reply "Just sent you the link in your DMs", opening DM =
+  NAD+ we feature #ad affiliate link + approved NAD+ facts + doctor + AI/education lines). Used by the ranking videos (ck-supplement-ranking).
+- GBL GLOW: NOT created. EverSell warns the handle @glowandbrowlab contains GLOW, so every tag would trigger a DM. RADIANT stays the GBL NAD+ keyword (same DM).

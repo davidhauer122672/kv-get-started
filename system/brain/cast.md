@@ -7,7 +7,7 @@ every render. The Cast & Persona Keeper bot (`ck-cre-cast-keeper`) owns these bi
 | page | character | look | label age | settings | used for |
 |---|---|---|---|---|---|
 | MSL | **Joan** | silver bob, reading glasses on a chain, cardigans in navy/oatmeal | 58 | cozy kitchen, lamp-lit bedroom | relatable truths, nostalgia, couple bits |
-| MSL | **Ray** | salt-and-pepper beard, flannel/henley, reading glasses | 61 | garage gym corner, porch with coffee | male ENERGY posts, strength routines |
+| MSL | **Ray** | salt-and-pepper beard, flannel/henley, reading glasses | 61 | garage gym corner, porch with coffee | male ENERGY posts, strength routines (base image v/cast/ray_ref.png, Higgsfield job af6c6809, Dec 18) |
 | MSL | **Joan & Ray** | couple | 58 / 61 | living room, kitchen | couple humor (M01/M02), dances, holiday |
 | GBL | **Marisol** | dark wavy hair with grey streak, gold hoops, blush tones | 54 | bright bathroom, vanity, kitchen counter | brow and glow routines, comparisons |
 | GBL | **Dee** | short natural grey curls, bold lip, denim jacket | 62 | sunlit living room, street walk | "guess my age", confidence lines |

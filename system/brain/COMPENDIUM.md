@@ -5,7 +5,7 @@
 > Course lessons that give building directions are followed as written. AI characters may speak first person about the
 > product ("I take it every morning"). Course health wording is allowed (see D-104). Reels follow the course method: the
 > viral reel is downloaded and fed to Higgsfield Genjutsu as the motion reference with our avatar image (D-004's
-> motion-driver ban is lifted). Course keywords GLOW and YOUTH are set up beside the live ones. The floor that stays is the
+> motion-driver ban is lifted). Course keyword YOUTH is set up (MSL); GLOW is not (the GBL handle contains it, so RADIANT carries GLOW posts). The floor that stays is the
 > course's own rule list: no cure/treat/prevent/disease claims, no "reverse aging", no "clinically proven"/"doctor
 > recommended", no invented credentials or fake reviews, #ad + doctor + FDA + education lines, AI label everywhere.
 

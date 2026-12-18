@@ -20,8 +20,7 @@ GLOW posts), Energy (2), Mobility (13), Habits (5). Funnel per reference is in t
 2. The reason: "NAD+ is what our cells use to make energy and repair, and by 50 we have about half of what we had at 20."
 3. The habit: "Liposomal NAD+ every morning. It's the first thing I take." (Liposomal = the form that gets absorbed.)
 4. The change, modest: "Now I have energy all day" / "I look more rested".
-5. Keyword: "Comment ENERGY and I'll DM you the exact one I take every morning" (MSL) / "Comment GLOW ..." (GBL, once
-   GLOW is live; RADIANT until then) + "Follow me first so my message doesn't land in your hidden requests."
+5. Keyword: "Comment ENERGY and I'll DM you the exact one I take every morning" (MSL) / "Comment RADIANT ..." (GBL; GLOW is never used: the handle contains it) + "Follow me first so my message doesn't land in your hidden requests."
 Never (course floor): cure/treat/prevent, disease names, "reverses aging", "clinically proven", credentials, prices.
 
 ## Required lines when NAD+ is pitched in the caption
