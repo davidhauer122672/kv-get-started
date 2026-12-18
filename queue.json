@@ -8554,7 +8554,7 @@
   "date": "2026-12-17",
   "slot": "20:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17909647644672487"
   },
   "hook_id": "B12 (elenaskintips \"no.1 essential\" + comment keyword; bottom-only, fresh to Dec 24)",
   "emotion": "relief",
@@ -8569,7 +8569,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X17_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw clips 4cf29f19 + 095c9de3 + 51078f14; checklist only, no #ad (D-092)",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 20:22 ET posting run: qa_check PASS, labels OK; Windsor reel 17909647644672487 (AI label, share_to_feed, thumb 1000 ms); first comment 18011398494007756"
   ],
   "first_comment": "Skin looking dull by 4 PM? \u2728 Comment RADIANT for the free list: 7 days of small glow steps, by DM. Follow first so it lands.",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
@@ -9036,7 +9037,7 @@
   "date": "2026-12-17",
   "slot": "20:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b248b63c0c7ba1de16b0c34"
   },
   "hook_id": "own riser MSL_RM_A02c brain duel (10.2 interactions/1k)",
   "emotion": "humor",
@@ -9051,7 +9052,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R44_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 20:22 ET posting run: qa_check PASS, labels OK; Buffer TikTok 6b248b63c0c7ba1de16b0c34 (AI label on, caption_tiktok, not branded, cover 1000 ms)"
   ],
   "caption_tiktok": "sweet tooth at 10 pm? bedtime snack duel #5 \ud83c\udf4c\n1 = sour gummies or a tub of ice cream, 2 = pumpkin seeds or a banana.\nComment 1 or 2 \ud83d\udc47\nFollow for a new bedtime swap every night, duel #6 tomorrow\nAI-generated video.\n#bedtimesnack #over50 #snackduel #sleeptok\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
@@ -9191,10 +9193,11 @@
    "2026-12-16 production 19:41 (Dec 17 grid): E04 from the ck-kids-skits recipe; gpt_image_2_6 still 52e8ad49 from reference 7a2b6e1a + grok_video_v15_lite 15 s (f977399d), packet NT_E04 PASS; 6-still check passed; title test day A (skill title, GBL-YT-3)",
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
    "2026-12-17 18:22 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused: account 166686 inactive (sign_in_again). Left pending for the Chrome route (YouTube Studio, NT_E04_up.mp4, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
-   "2026-12-17 19:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
+   "2026-12-17 19:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in",
+   "2026-12-17 20:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
   ],
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)",
-  "last_error": "err:windsor-signin 2026-12-17 19:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
+  "last_error": "err:windsor-signin 2026-12-17 20:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
  },
  {
   "is_ai_generated": true,
