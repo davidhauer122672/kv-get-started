@@ -111,7 +111,8 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    GBL brow stamp 80/20 (D-102): 80% proven store-approach formats; 20% Talking Selfie Try-On (skill ck-brow-selfie-tryon),
    1 Facebook slot a day + Instagram trial reels.
    Health (D-103): MSL/GBL references also from the SRC-018 pack; middle-funnel captions are numbered habit lists with the
-   product as one item (skills ck-supplement-dfy-library, ck-nad-dfy-library, ck-creatine-dfy-library, ck-health-funnel-loop).
+   product as one item (skills ck-supplement-dfy-library, ck-nad-dfy-library, ck-creatine-dfy-library, ck-health-funnel-loop,
+   ck-supplement-ranking for ranking tests, ck-genjutsu-craft for Higgsfield renders).
    Each recreate is judged against its reference's numbers. The D-092 80% duel quota is lifted: the format follows the
    winning reference. We render everything ourselves; never the creator's footage file, voice, audio, face or characters.
 6. Series and growth rules: comparison core (G1), one named send line per video and checklist end frame on
