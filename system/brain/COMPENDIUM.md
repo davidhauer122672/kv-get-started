@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.57, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.58, 2026-12-18) — LIVING DOCUMENT
 
 > **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
 > David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
@@ -126,6 +126,7 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    Community rules (D-105): every MSL/GBL caption and video passes skill ck-community-coach-rules before queueing.
    Funnel mix (D-106): morning plan follows ck-content-funnel-mix (40/40/20 TOF/MOF/BOF, one-change double down);
    transformation stories follow ck-emotional-ladder-story.
+   Stories (D-107): daily Story set + 2 follow-ups at 100K per ck-dc-stories-nurture; 0 credits, outside the feed cap.
    Each recreate is judged against its reference's numbers. The D-092 80% duel quota is lifted: the format follows the
    winning reference. We render everything ourselves; never the creator's footage file, voice, audio, face or characters.
 6. Series and growth rules: comparison core (G1), one named send line per video and checklist end frame on
@@ -363,7 +364,7 @@ skills `.claude/skills/ck-vs-hooks`, `ck-brow-stamp-videos`, `ck-keyword-caption
 live) · skills from SRC-009 (D-047): `ck-dcb-avatar-authority`, `ck-dcb-retention-editing`, `ck-dcb-hook-variants`, `ck-dcb-research-swipe`,
 `ck-dcb-product-ladder` · skills from SRC-007 (D-037): `ck-dc-method-master`, `ck-dc-viral-source-selection`, `ck-dc-avatar-identity-system`,
 `ck-dc-reel-production`, `ck-dc-hooks-captions-aida`, `ck-dc-carousel-factory` (G5 carousels only), `ck-dc-stories-nurture`
-(inactive; Stories declined while volume is frozen, D-041), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
+(ACTIVE since D-107: daily Stories + 100K follow-ups; D-041 decline replaced), `ck-dc-page-audit`, `ck-dc-monetization-funnel`, `ck-dc-performance-loop`, `ck-dc-unit-economics` ·
 skill from SRC-014/015/016 (D-094, D-095): `ck-dcc-course-playbook` (whole Digital Creator course map; D-096: its PROPOSED items approved, AFTER-28 items wait for Dec 28) ·
 `known_index.py` ·
 bots `.claude/agents/ck-*.md`.
@@ -435,6 +436,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.50 | 2026-12-16 | D-099: GBL rate card approved (pitches this week, each send shown to David); Facebook first comments stopped; Whop payout connected; GTA Instagram sound route to find | David, Dec 16 11:43 AM |
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
+| 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 1.55 | 2026-12-18 | D-104: human on the loop (CEO/Brain approve, David spends); first-person AI lines, course health wording, course keywords, Genjutsu with the viral reel as motion reference | David, Dec 18 6:10 AM |
 | 1.54 | 2026-12-18 | D-103: SRC-018 health DFY libraries (NAD+, creatine, ranking): 6 skills, 37 references, habit-list caption model | David, Dec 18 5:42 AM |
 | 1.53 | 2026-12-18 | D-102: SRC-017 Brow Selfie Try-On skill; GBL brow 80/20 split, Facebook first | David, Dec 18 5:27 AM |

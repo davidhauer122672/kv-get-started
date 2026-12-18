@@ -58,8 +58,9 @@ Long form (1:00-2:40) earns more per viewer but costs more credits; the course's
 pain-targeted MOF/BOF, and reaction-hook. For the product shot, the course takes a phone photo from Amazon reviews; we do
 NOT use other people's photos (D-004): generate a phone-style shot of the bottle with Higgsfield instead.
 
-## 9. Not adopted
-- Instagram/Facebook Stories nurture steps (2 follow-up Stories at 100K, daily Stories): David declined Stories earlier
-  (ck-dc-stories-nurture is inactive). The Brain keeps them off and lists the course direction for David (SRC-020 Q4).
+## 9. Stories
+ON since D-107: daily Stories and 2 follow-ups at 100K, per ck-dc-stories-nurture.
+
+## 10. Not adopted
 - Berberine, beetroot, rosemary oil, MMO, budget planners, dog health, travel: not our offers.
 - Discounted Google Flow accounts, paid tools: no new spending.
