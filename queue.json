@@ -9197,10 +9197,11 @@
    "2026-12-17 18:22 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused: account 166686 inactive (sign_in_again). Left pending for the Chrome route (YouTube Studio, NT_E04_up.mp4, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
    "2026-12-17 19:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in",
    "2026-12-17 20:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in",
-   "2026-12-17 21:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
+   "2026-12-17 21:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in",
+   "2026-12-17 22:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
   ],
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)",
-  "last_error": "err:windsor-signin 2026-12-17 21:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
+  "last_error": "err:windsor-signin 2026-12-17 22:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
  },
  {
   "is_ai_generated": true,
