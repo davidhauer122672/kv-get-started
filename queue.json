@@ -10271,7 +10271,8 @@
   },
   "interaction_ask": "comment: ENERGY for the free evening energy list",
   "caption": "At 60, they hand you a smaller life. I went the other way. \u26a1\nLess energy, less effort, less style? Linda handed it right back: one small evening habit at a time.\nWant the list she follows? Comment ENERGY and we'll DM you the free evening energy checklist. Follow first so the message can reach you.\nAI-generated video. Linda is an AI character.\n#over50 #agingwell #eveninghabits #energyafter50\nGeneral education, not medical advice.",
-  "first_comment": "At 60, they hand you a smaller life. Comment ENERGY for the free evening energy checklist, by DM. Follow first so it lands."
+  "first_comment": "At 60, they hand you a smaller life. Comment ENERGY for the free evening energy checklist, by DM. Follow first so it lands.",
+  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
  },
  {
   "is_ai_generated": true,
@@ -10372,7 +10373,8 @@
   "fb_product": "energy",
   "history": [
    "2026-12-18 05:33 D-097 fb_links: energy link added to caption"
-  ]
+  ],
+  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
  },
  {
   "is_ai_generated": true,
@@ -10471,7 +10473,8 @@
   },
   "interaction_ask": "comment: RADIANT for the free 7-day glow checklist",
   "caption": "At 60, they tell you to look \"tired\". I went the other way. \u2728\nDull skin, faded brows, less effort? Linda turned it around with small daily glow steps.\nComment RADIANT and we'll DM you the free 7-day glow checklist. Follow first so the message can reach you, and for one 30-second brow fix a day.\nAI-generated video. Linda is an AI character.\n#over60beauty #glowup #over50skincare #agingwell",
-  "first_comment": "At 60, I went the other way \u2728 Comment RADIANT for the free 7-day glow checklist, by DM. Follow first so it lands."
+  "first_comment": "At 60, I went the other way \u2728 Comment RADIANT for the free 7-day glow checklist, by DM. Follow first so it lands.",
+  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
  },
  {
   "is_ai_generated": true,
@@ -10568,7 +10571,8 @@
    "tiktok": "pending"
   },
   "interaction_ask": "comment: 1 or 2 (going the other way, or still deciding)",
-  "caption": "aging after 60: when they hand you a smaller life, go the other way \u26a1\nLess energy, less effort, less style? Joan handed it right back.\nComment 1 = I'm going the other way too, 2 = still deciding \ud83d\udc47\nFollow for a new evening habit every night\nAI-generated video. Joan is an AI character.\n#over60 #agingwell #glowup #over50women\nGeneral education, not medical advice."
+  "caption": "aging after 60: when they hand you a smaller life, go the other way \u26a1\nLess energy, less effort, less style? Joan handed it right back.\nComment 1 = I'm going the other way too, 2 = still deciding \ud83d\udc47\nFollow for a new evening habit every night\nAI-generated video. Joan is an AI character.\n#over60 #agingwell #glowup #over50women\nGeneral education, not medical advice.",
+  "brain": "approved 2026-12-18 (morning plan 07:43; released under D-101; Part 11 gates 1-10 re-checked; qa_check PASS)"
  },
  {
   "id": "MSL_G01I",
@@ -10577,7 +10581,7 @@
   "category": "health",
   "date": "2026-12-18",
   "slot": "19:20",
-  "funnel": "middle",
+  "funnel": "bottom",
   "format": "video",
   "format_id": "SRC018-P4",
   "hook_id": "SRC018-P4",
@@ -10631,7 +10635,10 @@
   },
   "perfection_check": "Re-rendered Dec 18 under the take-down rule (SRC-019): new setting (park sidewalk vs the reference's sports field), new clothing, own music bed (ElevenLabs), reference text removed. 3 stills checked: hook frame 1 in the safe zone, AI label, Read caption last 2 s, every frame moves",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_G01I_up.mp4",
-  "brain": "approved (D-104/D-105; 112 credits total incl. the re-render)",
-  "first_comment": "Comment ENERGY and I'll DM you the exact liposomal NAD+ I take every morning \ud83d\udc47 Follow me first so it lands."
+  "brain": "approved (D-104/D-105; 112 credits total incl. the re-render); re-checked morning plan 2026-12-18, funnel tag fixed to bottom",
+  "first_comment": "Comment ENERGY and I'll DM you the exact liposomal NAD+ I take every morning \ud83d\udc47 Follow me first so it lands.",
+  "history": [
+   "2026-12-18 07:4x morning plan: funnel tag middle -> bottom (sells: #ad + ENERGY DM, sits in the MSL IG 19:20 daily bottom slot; Part 2.3/Part 7); content unchanged"
+  ]
  }
 ]

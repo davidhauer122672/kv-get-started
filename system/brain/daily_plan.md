@@ -57,6 +57,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-17 (production 19:41, Dec 18 build) | Dec 18: 5 of 24 adult slots + NT_E05 queued and approved; 4 M4 recreates held (Part 3.1); CEC FB 0 of 3 (D-091) | **42** Higgsfield (balance 799.3 -> **757.3** ultra): tier A 13 (Linda M4 arm, MSL IG/GBL IG cuts, held), tier B 13 (Joan M4 arm, MSL FB/TT cuts, held), tier C 0, **kids 16 (NT_E05: still 1 + Grok Lite 15 s 15)**; 5 lane E re-cuts 0; Flow 0 (not reachable) | Higgsfield **2,242.7 of 3,000** | Dec 18-31 leaves ~54/day; tonight 42 = under the ~53 pace | 26 of the 42 credits bought held footage (M4 reference is standard tier): release needs >= 50x proof or David |
 | 2026-12-17 (Flow morning videos, lane B) | 1 video for Dec 18 made + hosted (not queued; manifest `flow_manifest_2026-12-18.json`): MSL_F10 (MSL YT 21:20 top, D-100 recreate of VH-1217-M1, 8 s single take, Ray plank knee-drives in the garage gym; pain 'crunches strain the neck, middle still feels weak', solution one slow plank knee-drive). Skipped: MSL_F11 (MSL TT 20:20, same reference with Joan in a bedroom): 4 takes refused by Flow 'Audio generation failed' (refunded) | **Flow 10** (1 Veo 3.1 Lite take kept, Frames, 9:16, x1, start frame from the Ray MSL Character; final prompt 'Static wide side view, camera locked off at mat height. Ray holds a straight-arm plank on the mat, then slowly drives one knee toward his chest and back, then the other knee, steady controlled reps for the whole shot, body in a straight line. The camera never moves. Soft quiet room tone only, no speech, no music, no on-screen writing.' PASS-stamped D-072, credit guard OK). Refused/refunded: MSL_F10 x2 (breathing-audio prompt), MSL_F11 x4 (3 prompt variants). Nano Banana 3 images 0 (8 frames, 2K, x4: Ray frame 3 + Joan frame 3 kept) | Flow balance 610 at start (read 13:1x UTC) -> **630** read after the run (incl. the +50 daily unlock; up to 50 of refunds may still be landing; cycle resets Jan 9) | under the 80/day lane B cap by 70; 330 above the 300 reserve (D-036) | 1080p free upscale offered on download again (1080x1920 8 s file); no new Character (Ray MSL, Joan MSL reused); lane F paused (P-022), none made; 'Audio generation failed' hit 6 of 7 Veo submits today: tonight's run should not count on Joan from Flow |
 | 2026-12-17 (evening review 21:13) | Dec 17 close: 24 adult posts went out (incl. a duplicate MSL FB reel, P-032), NT_E04 not posted (Windsor YouTube sign-in) | 0 tonight (day total: Higgsfield **42** = A 13 / B 13 / C 0 / kids 16; Flow **10**) | Higgsfield **2,242.7 of 3,000** (balance 757.3) | Dec 18-31 ~54/day; today 42 = under pace | 26 of 42 credits sit in held M4 footage |
+| 2026-12-18 (morning plan 07:43) | 11 of 27 queued and Brain-approved: 10 adult on 7 channels (MSL IG 2, FB 2, TT 2, YT 1; GBL IG 1, FB 1, TT 1) + NT_E05 kids on GBL YT; CEC FB 0 of 3 (D-091); mix 4 top / 4 middle / 2 bottom (+1 kids); 4 M4 recreates released by D-101 approved; MSL_L03F posted 07:22 | ~113 since the Dec 17 close (MSL_G01I Genjutsu course recreate incl. re-render, 112, D-104 session 06:25 ET; Stories 0, D-107); Higgsfield balance **644.3** ultra read this run; Flow not readable from the cloud run (last 630) | Higgsfield **2,355.7 of 3,000** | month OVER pace (2,355.7 vs ~1,742 for Dec 1-18); Dec 18-31 leaves ~46/day (P-024 open) | tonight's 19:41 production builds Dec 19 at <= ~46 credits: lane E re-cuts and D-101 references first; MSL_F10 (Flow raw, hosted, unedited) is a 0-credit MSL YT fill |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -178,6 +179,56 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-18 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
+Run 07:43 ET, cloud, unattended (Friday: no Monday grading). Health: media pulled clean (head 62fde1b); `compendium_check.py` in sync (v1.58,
+0 fixes); inbox empty (README only, no new source, no questions); Higgsfield 644.3 ultra (read this run); Flow not reachable from the cloud run.
+Formats (`formats_check --write`): usable TOP beauty 16, health_msl 19, health_cec 2, animated_comparison 3, transplant 7, nad_dfy 6, longform 3;
+no section at 0; 31 ViralHunter-cold vh_check entries (B14, 6 beauty S3, 2 msl S3, T05, T08, 20 nad_dfy), 0 usable, none queued. Today's
+format_ids all pass the gate: M-VH1217-1, B01, SRC018-P4, SPY-20261217-3 (standard tier, interaction-qualified: D-101). Expiring today: N507, N514, N609.
+Even date: bottoms MSL IG 19:20 + GBL IG 20:20; CEC FB bottom not possible (D-091, 0 CEC items). Creatine (D-085): pick = MSL FB -> MSL_L03F (posted).
+GBL selling keyword: rotation says BROWS today (RADIANT Dec 17), but the only rendered GBL bottom is GBL_X18 RADIANT (M4 recreate); shipped as RADIANT,
+BROWS goes first on Dec 19. Keywords offered today: ENERGY (JA18I, G01I), RADIANT (X18); all in KEYWORDS_LIVE. Long form (D-024): 0 this week (lane paused, P-022).
+**Grid today (27 rows; filled = queued item, hook = centered, pain point first, D-020/D-023):**
+| slot | page channel funnel | item | format_id | cast | hook (pain first) |
+|---|---|---|---|---|---|
+| 07:20 | MSL IG top | empty (slot passed) | - | - | - |
+| 07:20 | MSL FB top | MSL_L03F (middle, creatine D-085, posted 07:22) | M-VH1217-1 | Linda | crunches strain the neck; one move for the core |
+| 08:20 | GBL IG top | empty | (B01) | - | "Brows gone patchy by noon?" |
+| 08:20 | GBL FB top | empty | (B02) | - | "Still drawing brows twice a day?" |
+| 09:20 | CEC FB top | empty (D-091) | - | - | - |
+| 09:20 | MSL TT top | MSL_V02T | M-VH1217-1 | Linda | "Crunches hurt your neck? Do this instead" |
+| 10:20 | GBL TT top | GBL_V02T | B01 | Linda-type + Dee-type shoppers | store-approach brow stamp, consent first |
+| 10:20 | MSL YT top | MSL_V02Y | M-VH1217-1 | Linda (no host to camera) | one move, whole core |
+| 11:20 | MSL FB middle | moved to 12:20 (MSL_JA18F) | - | - | - |
+| 11:20 | GBL YT top | kids slot (D-088) | - | - | - |
+| 12:20 | MSL IG middle | MSL_JA18I (JL1 pair A) | SPY-20261217-3 | Linda | "At 60, they hand you a smaller life" |
+| 12:20 | MSL FB middle | MSL_JA18F (JL1 pair A, #ad link D-097) | SPY-20261217-3 | Joan | same, Joan arm |
+| 12:20 | GBL FB top | empty | (B03) | - | "Faded brows in every photo?" |
+| 13:20 | GBL IG middle | empty | (SPY-20261218-3) | - | "Brows look tired by 4 PM?" |
+| 13:20 | MSL TT middle | empty | (SPY-20261217-4) | - | "Stiff after sitting all evening?" |
+| 14:20 | CEC FB middle | empty (D-091) | - | - | - |
+| 14:20 | GBL TT middle | empty | (B22) | - | "Pencil brows smudging by lunch?" |
+| 14:20 | GBL YT middle | kids (1 a day) | - | - | - |
+| 18:20 | CEC FB bottom (even) | empty (D-091) | - | - | - |
+| 18:20 | MSL FB top | empty | (M12) | - | "Wide awake at 2 AM again?" |
+| 18:20 | MSL YT middle | empty | (S3-DfxEL_) | - | "Knees stiff on the stairs?" |
+| 18:20 | GBL YT | NT_E05 kids (Studio-scheduled 18:15) | NT-series | Nubbin & Tock | - |
+| 19:20 | MSL IG bottom | MSL_G01I (#ad, ENERGY; funnel tag fixed middle -> bottom) | SRC018-P4 | Ray | "10 boring things I do every day" |
+| 19:20 | GBL TT top | empty | (B04) | - | "Thin brows making you look tired?" |
+| 20:20 | GBL IG bottom | GBL_X18 (RADIANT) | SPY-20261217-3 | Linda | "At 60, they tell you to look tired" |
+| 20:20 | MSL TT top | MSL_JC18T | SPY-20261217-3 | Joan | "When they hand you a smaller life" |
+| 21:20 | GBL FB middle | GBL_V02F (D-097 Solae link) | B01 | shoppers | store-approach brow stamp |
+| 21:20 | MSL YT top | empty: MSL_F10 Flow raw hosted but unedited (no text/labels), not queued | (VH-1217-M1) | Ray | "No crunches. One move. Whole core." |
+| 21:20 | GBL YT top | kids slot (D-088) | - | - | - |
+Every account >= 2 h apart; one channel per item; Linda at most 1 per channel (MSL IG JA18I, MSL FB L03F, MSL TT V02T, MSL YT V02Y, GBL IG X18).
+**Queued 11 of 27** (10 adult + NT_E05). Short: CEC FB 3 (D-091), GBL YT 2 (kids, D-088), MSL IG 1 (07:20 passed), MSL FB 1, MSL TT 1, MSL YT 2,
+GBL IG 2, GBL FB 2, GBL TT 2. No daytime production run exists; the empty rows above are the brief for the 19:41 run (Dec 19) at ~46 credits/day.
+**Approvals (`qa_check --queue`, 11/11 PASS, warns only):** approved 2026-12-18: MSL_JA18I, MSL_JA18F, GBL_X18, MSL_JC18T (held last night as standard
+tier; released by D-101 at 05:31; prompt packets PASS-stamped Dec 17). MSL_G01I kept approved (D-104 session) with the funnel tag fixed to bottom (it sells:
+#ad + ENERGY DM, daily bottom slot); content untouched. Already approved: MSL_L03F (posted), MSL_V02T, MSL_V02Y, GBL_V02T, GBL_V02F, NT_E05. Holds: 0.
+**Credit ledger:** row added above (Higgsfield 2,355.7 of 3,000; over pace; ~46/day left Dec 18-31; P-024 open).
+**Governance:** P-031 is covered by D-101 (own-riser reference); P-020 to P-030 and P-032/P-033 still waiting on David.
 
 ## Morning plan 2026-12-17 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
 Run 07:44 ET, cloud, unattended (Thursday: no Monday grading). Health: media pulled clean (head 67c0e52); `compendium_check.py` in sync

@@ -50,3 +50,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): qa_check --queue --from 2026-12-18: 6/6 PASS (warns: first comments). Candidate lesson: none.
 
 - PROMOTED (2026-12-17 evening review): Until qa_check has the P-030 tests: after any manual queue swap, count Linda per channel per day (D-084) and compare video_url across channels for the same date (Part 2.3) before sign-off. Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
+
+- 2026-12-18 (morning plan 07:43 ET): qa_check --queue 11/11 PASS (warns only: posting run writes first comments; GBL_X18 bottom without ad flag = keyword-DM pattern since D-092). 0 holds.

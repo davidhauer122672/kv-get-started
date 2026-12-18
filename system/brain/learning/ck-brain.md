@@ -74,3 +74,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Approved 6 Dec 18 items (5 adult + NT_E05); held 4 (M4 standard tier); JL1 pair A not shipped (held), pair B skipped (YT arm on CEO hold MSL-YT-2); creatine MSL FB. 42 credits. Push sent. Candidate lesson: see ck-str-plan-mgr (usable check before render).
 
 - 2026-12-17 (evening review 21:13 ET): scored Dec 17; followers.csv 9 rows (MSL IG 92 +1, MSL YT 4 +1, no drop); kids scoreboard (NT_E04 not posted, Windsor YT sign-in) + D-090 proposal #4 (GBL Facebook, now WAIT to Dec 20); JL1 0 scored pairs; lessons: 6 promoted, 1 held (n=1); P-032 (duplicate MSL FB post) and P-033 (YT AI label) added as compliance fixes; credits 42 Higgsfield + 10 Flow today, under pace. Candidate lesson: none.
+
+- 2026-12-18 (morning plan 07:43 ET): Morning plan: approved MSL_JA18I, MSL_JA18F, GBL_X18, MSL_JC18T (D-101 release); G01I kept approved, funnel tag fixed; ledger 2,355.7 of 3,000 (~46/day left); P-031 marked covered by D-101; no Monday grading (Friday).
