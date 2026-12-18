@@ -74,3 +74,8 @@
 | 2026-12-17 | T-19 | CRE KPI line (counts only); lead desk SUCCEEDED 02:22 UTC Dec 18; workbook not granted; blocker = E18 to Alex unsent | list_triggers, cre/log.md | CEO |
 | 2026-12-17 | T-10 | MSL 7-Evening Wind-Down Shopping List drafted as free WINDDOWN DM add-on (no price/links) | products/msl_winddown_shopping_list_draft.md | David to say go |
 | 2026-12-17 | ESCALATION | CREDENTIAL Windsor YouTube 166686; EXECUTIVE 9 DAVID-ONLY + P-032/P-033; carried E18, MSL-YT-4, TikTok, FB login, Gmail, CRM grant, Threads/LinkedIn | briefs/2026-12-17.md | waiting on David |
+| 2026-12-18 | T-02 | morning ops watch: improvement shift FAILED (usage limit, 08:13 UTC) -> re-fired once 12:59 UTC; every other Coastalkey task SUCCEEDED in 24 h; Windsor YouTube 166686 still sign_in_again | list_triggers, Windsor get_connectors 07:59 ET | CEO (cleared task) |
+| 2026-12-18 | T-07 | Dec 18 queue 11/11 PASS, 0 BLOCK; nothing new held; compendium in sync v1.58 | qa_check --queue, compendium_check | CEO (cleared task) |
+| 2026-12-18 | T-16 | nothing actionable: MSL-YT-4 trailer waits for a live MSL YT long form; GBL-YT-3 left to Growth Council implement (not a T-16 item type) | approved.md, queue.json | CEO (cleared task) |
+| 2026-12-18 | T-01 | today's priorities: first keyword DM (MSL_G01I, GBL_X18); Dec 19 build on SPY-20261218-1/-2/-3 text-over-clip at ~46 credits/day; David's YouTube reconnect + DAVID-ONLY items | briefs/2026-12-18.md | CEO |
+| 2026-12-18 | ESCALATION | CREDENTIAL Windsor YouTube 166686 reconnect (repeat), deadline 17:00 ET | briefs/2026-12-18.md | waiting on David |
