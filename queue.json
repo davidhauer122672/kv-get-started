@@ -8369,7 +8369,7 @@
   "date": "2026-12-17",
   "slot": "21:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122102918487583013"
   },
   "hook_id": "own riser GBL_R33 \"Brows looking thinner in every photo?\" (1,896 views)",
   "emotion": "humor",
@@ -8386,7 +8386,8 @@
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
    "2026-12-16 20:11 D-097 fb_links: stamp link added to caption",
-   "2026-12-17 07:44 morning plan: restored to pending (its D-100 replacement failed Part 11), re-approved"
+   "2026-12-17 07:44 morning plan: restored to pending (its D-100 replacement failed Part 11), re-approved",
+   "2026-12-17 21:22 ET posting run: qa_check PASS, labels OK (AI-generated, #ad + affiliate link); facebook posted 02:24 UTC Dec 18 (Windsor reel, video 2732925090558043, post 1448097148395695_122102918487583013); first comment skipped D-099"
   ],
   "fb_product": "stamp",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS); restored after the D-100 replacement was held"
@@ -8600,7 +8601,7 @@
   "date": "2026-12-17",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b2499489ad967ec1ee70f6d"
   },
   "hook_id": "SPY-20261216-2 (marcus.steele.coach humor twist, 1.46M views, 3,869 comments)",
   "emotion": "humor",
@@ -8615,7 +8616,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F09_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): Flow lane B shot made in the 2026-12-16 morning Flow run (10 Flow credits, manifest flow_manifest_2026-12-17.json); rendered 0-7.0 s with hook below Ray's face",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 21:22 ET posting run: qa_check PASS, labels OK (AI label, education line, no product); youtube posted via Buffer (6b2499489ad967ec1ee70f6d, AI label on, Short, Howto & Style, public, not made for kids, thumb 1000 ms)"
   ],
   "cast": "ray",
   "title": "Stiff From Sitting All Evening After 50? Take a Lap",
@@ -9194,10 +9196,11 @@
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
    "2026-12-17 18:22 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused: account 166686 inactive (sign_in_again). Left pending for the Chrome route (YouTube Studio, NT_E04_up.mp4, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
    "2026-12-17 19:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in",
-   "2026-12-17 20:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
+   "2026-12-17 20:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in",
+   "2026-12-17 21:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
   ],
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)",
-  "last_error": "err:windsor-signin 2026-12-17 20:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
+  "last_error": "err:windsor-signin 2026-12-17 21:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
  },
  {
   "is_ai_generated": true,
