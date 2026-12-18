@@ -9840,5 +9840,92 @@
   "source_take": "Higgsfield 385f17d4 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
   "caption_tiktok": "how to fill in sparse eyebrows after 50: stencil, stamp, lift \u2728\nThin brows since the 90s plucking days? Two shoppers said yes, then a stencil and a stamp gave soft, fuller-looking brows in seconds.\nBrow 1 (thin) or brow 2 (full)? Comment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day\nAI-generated demo. All people shown are AI characters.\n#sparsebrows #browtok #over50beauty #eyebrowtutorial",
   "tier": "B"
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "ai_host": false,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "lane": "E",
+  "credits": 0,
+  "id": "MSL_L03F",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format_id": "M-VH1217-1",
+  "hook_id": "VH-1217-M1",
+  "format_source": {
+   "library_id": "M-VH1217-1",
+   "outlier": "1,427,437 views, 32,117 likes, 1,620 comments (https://www.instagram.com/reel/DgfL_skN--J/)",
+   "recipe": "D-100 close copy (ck-viral-recreate)"
+  },
+  "reference": {
+   "id": "VH-1217-M1",
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "creator": "lena.livewell.longevity (AI-generated profile)",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "posted": "2026-12-03",
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
+    },
+    {
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+    }
+   ],
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "text_style": "white bold + yellow keyword, bottom center",
+   "cut_rhythm": "single continuous shot"
+  },
+  "beats": [
+   "0-6",
+   "6-8.0"
+  ],
+  "length_s": 8.0,
+  "pain": "crunches hurt the neck and back / core feels weak after 50",
+  "solution": "one slow plank knee-drive move works the whole core",
+  "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+  "emotion": "pride",
+  "interaction_ask": "follow: a new strength move and bedtime swap every night (plus the question: knee drives or crunches?)",
+  "caption": "#ad Crunches hurting your neck? \ud83e\uddd8\u200d\u2640\ufe0f\nMove 1 of Linda's free 5-minute strength routine: forearm plank, then slowly drive one knee in and back, then the other. Slow and controlled, the whole core works and the neck stays relaxed.\nCreatine is one of the most studied supplements. In studies of adults over 50, creatine taken alongside strength training helped strength more than training alone. The training comes first.\nLink's in the caption \ud83d\udc47 The creatine gummies we feature (affiliate link): https://www.amazon.com/dp/B0G2T89NW8?maas=maas_adg_18CA2C806541A0C498F726C29D0D2A19_afap_abs&ref_=aa_maas&tag=maas&th=1\nTalk to your doctor before starting a supplement.\nThese statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nKnee drives or crunches: which one is kinder to your neck?\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#strongover50 #corestrength #homeworkout\nGeneral education, not medical advice.",
+  "slot": "07:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "cast": "linda",
+  "cover_offset_ms": 1000,
+  "tier": "B",
+  "perfection_check": "3 stills checked (0.1 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze), follow-reason end card present. Fixed before queueing: CTA moved below the hands (y 1340 -> 1480) on the M1 cuts, orphan word wrap 'core.' rewritten, follow/Read-caption line split",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_L03F_d18_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_L03F_d18_up.mp4",
+  "innovation_layer": "text + offer (D-085 creatine post, Linda; D-100 recreate of VH-1217-M1, 0 credits)",
+  "source_take": "Higgsfield bfe569e3 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
+  "ad": true,
+  "affiliate": true,
+  "keyword": null,
+  "product": "creatine",
+  "creatine_pick": "2026-12-18 = MSL facebook"
  }
 ]
