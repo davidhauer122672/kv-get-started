@@ -10627,9 +10627,9 @@
   "platforms": {
    "instagram": "pending"
   },
-  "perfection_check": "3 stills checked (0.1 s / 3 s / 7 s): hook on frame 1 centred in the safe zone, readable under 2 s, AI label on screen, no leftover reference text, every frame moves, 'Read caption' last 2 s",
+  "perfection_check": "Re-rendered Dec 18 under the take-down rule (SRC-019): new setting (park sidewalk vs the reference's sports field), new clothing, own music bed (ElevenLabs), reference text removed. 3 stills checked: hook frame 1 in the safe zone, AI label, Read caption last 2 s, every frame moves",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_G01I_up.mp4",
-  "brain": "approved (D-104: Brain approves; course method Genjutsu, 56 credits from existing balance)",
+  "brain": "approved (D-104/D-105; 112 credits total incl. the re-render)",
   "first_comment": "Comment ENERGY and I'll DM you the exact liposomal NAD+ I take every morning \ud83d\udc47 Follow me first so it lands."
  }
 ]
