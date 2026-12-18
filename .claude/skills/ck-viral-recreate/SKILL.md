@@ -20,6 +20,10 @@ is copied. Results are judged against the reference's numbers.
 - GBL brow stamp: also use the standing pack system/viral/refs/brow_selfie_tryon.json (SRC-017, skill
   ck-brow-selfie-tryon) for the daily Facebook innovation slot (D-102, 80/20 split).
 
+- Health (MSL/GBL): standing pack system/viral/refs/health_dfy_src018.json (SRC-018, skills ck-supplement-dfy-library,
+  ck-nad-dfy-library, ck-creatine-dfy-library, ck-supplement-ranking); tag the job with ck-health-funnel-loop and render
+  with ck-genjutsu-craft (never a creator's video as the driver).
+
 ## 2. Break it down (reference pack, one JSON object per reference)
 url, creator, views, likes, comments, shares, posted, length_s, hook_text (frame 1 words), hook_spoken (first line),
 beats (one per shot: seconds, what is seen, camera/framing, on-screen text and its position, spoken line),
