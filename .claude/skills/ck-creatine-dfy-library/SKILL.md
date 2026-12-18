@@ -15,17 +15,16 @@ Exactly 1 creatine post a day, Linda only, on the channel `system/creatine_pick.
 Facebook); never GBL, TikTok or YouTube. Instagram: STRONG (EverSell sends the free 5-Minute Strength Routine first,
 product on YES). Facebook: #ad caption link. Use these formats to make that one post stronger, not to add posts.
 
-## Story shape (approved creatine wording only, Compendium Part 7 D-085)
-1. Moment: the grocery bags, the stairs, a workout that felt heavier than last year.
-2. Facts: "Creatine is one of the most studied supplements." / "In studies of adults over 50, creatine taken
-   alongside strength training helped strength more than training alone." / "The training comes first."
-3. Habit: "Linda takes the creatine gummies we feature every morning, alongside her strength work" (label dose
-   only; the course's "5 grams" line is not used).
-4. Keyword STRONG line under the item and at the end + follow-first line.
-Never: "I take", "after 50 we lose muscle every year" as a scare line, "stronger at 60 than at 45", "the one I
-never skip", prices. Required: #ad first, doctor line, FDA statement, AI label, education ending.
+## Story shape (course wording, first person allowed, D-104)
+1. Moment: "I used to finish a workout and feel weak the rest of the day."
+2. Reason: "Creatine helps your muscles make quick energy, and after 50 we lose muscle every year."
+3. Habit: "Creatine every morning, that's it." (label dose)
+4. Change: "Now carrying groceries and taking the stairs feel easy again."
+5. "Comment STRONG and I'll send you the exact creatine I take every morning" + follow-first line.
+Required: #ad first, doctor line, FDA statement, AI label, education ending. D-085 count (1 Linda post a day) stays
+unless the CEO/Brain changes it.
 
 ## Example caption skeleton (our words)
-"Comment STRONG for the free 5-Minute Strength Routine 👇 Follow first so the DM reaches you." / age line / numbered
+"Comment STRONG and I'll send you the exact creatine I take every morning 👇 Follow me first so it comes through." / age line / numbered
 habits (walk, sit-to-stands, protein at every meal, creatine as item 3 with the fact lines, sleep) / STRONG again /
 required lines / max 5 hashtags.

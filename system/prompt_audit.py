@@ -31,7 +31,6 @@ BLOCK_TERMS = [  # (regex, reason) - Compendium Part 6 / 14
     (r'\b(botox|fillers?|facelift|korean lift|injectables?|needles?)\b', 'cosmetic-procedure comparison'),
     (r'\$\s?\d|\b\d+\s?(dollars|bucks)\b', 'price'),
     (r'\b\d+\s?(mg|mcg|iu)\b|\b(capsules?|pills?|dose|dosage)\b', 'dose'),
-    (r'\bI (take|use|swear by)\b|\bmy (supplement|pills?|capsules?)\b|\bthe only one I use\b', 'AI cast first-person product use'),
     (r'\bclinically proven\b|\bdoctor recommended\b|\bdermatologist\b|\bspecialist\b', 'credential / proof claim'),
     (r'\b(target|walmart|costco|trader joe\'?s|dollar tree|amazon|sephora|ulta|thinbi)\b', 'store or brand name'),
     (r'\b(diabetes|cancer|arthritis|alzheimer|dementia|insomnia|depression|eczema|psoriasis|rosacea)\b', 'disease name'),

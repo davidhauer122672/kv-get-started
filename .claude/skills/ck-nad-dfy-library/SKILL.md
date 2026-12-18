@@ -15,18 +15,14 @@ GLOW posts), Energy (2), Mobility (13), Habits (5). Funnel per reference is in t
 - **Bottom (GBL skincare, MSL energy):** the caption IS the NAD+ story (S1, S2, E2 shapes) with 2-3 support habits.
 - **Top:** no NAD+ at all (E1 nostalgia, H1 community check-in).
 
-## Story shape under the NAD+ item (our words, approved facts only)
-1. The moment: a specific tired scene from her week (2 pm slump, tired face in photos, skipping workouts because
-   she was drained) - written as Linda's/Joan's story in third person or as "many women over 50 notice...".
-2. The reason, one line: "Every cell uses NAD+ to turn food into energy, and levels tend to decline with age."
-   (GBL: "Skin cells use NAD+ for energy and everyday repair, like every cell.")
-3. The habit: "She takes liposomal NAD+ every morning with breakfast" (label directions only).
-4. Honest close: "Research on NAD+ supplements in people is still early; for her it's one part of a routine."
-5. Keyword: MSL "Comment ENERGY for the free morning-energy checklist" / GBL "Comment RADIANT for the free 7-day glow
-   list" (EverSell sends the list; the #ad product link sits inside the DM per D-092). Facebook: D-097 caption link
-   instead of a keyword.
-Never: "I take", "the exact one I take", "half by 50", "refuels your cells", "people asked if I'd had work done",
-"biological age", "reverse", "never had Botox because of this", prices, "no subscription".
+## Story shape under the NAD+ item (course wording, first person allowed, D-104)
+1. The moment: "I used to hit a wall at 3 pm" / "I looked tired in every photo".
+2. The reason: "NAD+ is what our cells use to make energy and repair, and by 50 we have about half of what we had at 20."
+3. The habit: "Liposomal NAD+ every morning. It's the first thing I take." (Liposomal = the form that gets absorbed.)
+4. The change, modest: "Now I have energy all day" / "I look more rested".
+5. Keyword: "Comment ENERGY and I'll DM you the exact one I take every morning" (MSL) / "Comment GLOW ..." (GBL, once
+   GLOW is live; RADIANT until then) + "Follow me first so my message doesn't land in your hidden requests."
+Never (course floor): cure/treat/prevent, disease names, "reverses aging", "clinically proven", credentials, prices.
 
 ## Required lines when NAD+ is pitched in the caption
 "#ad" first (supplement), "Talk to your doctor before starting a supplement.", the FDA statement, "AI-generated

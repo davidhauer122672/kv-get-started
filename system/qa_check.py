@@ -76,7 +76,7 @@ def check(it):
             if not it.get(k): E.append(f'D-100: missing {k} (pain shown and solved inside the video; the psychological grip named)')
     claim_txt = FDA_LINE.sub('', txt)
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
-    if FIRST_PERSON.search(txt): E.append(f'AI character product-use claim: {FIRST_PERSON.search(txt).group(0)}')
+    # D-104 (David Dec 18 6:10 AM): AI characters may speak in first person about the product ("I take it every morning"); the AI label stays required
     if PRICE.search(txt): E.append('price in text')
     if cat == 'health' and not cap.rstrip().endswith('General education, not medical advice.'): E.append('health caption must end "General education, not medical advice."')
     supp = re.search(r'NAD\+|magnesium|creatine', cap, re.I) and it.get('ad')

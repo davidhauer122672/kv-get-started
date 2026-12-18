@@ -37,20 +37,19 @@ Most sales came from middle-funnel posts like this, not from product reels.
   NO product, NO keyword; caption ends on a question. These bring the crowd and the comments.
 - **Couple / family** (M1): two avatars (husband, sister, mother) moving together; built with a 2-image reference.
 
-## Our rules on every recreate (they override the course text)
-- Our cast, labeled AI (D-084 host rotation). Age = the cast member's page age.
-- No first-person product claims by an AI character: the course writes "the exact one I take every morning"; we
-  write "the liposomal NAD+ we feature" / "the creatine gummies we feature", and the story is told as Linda's
-  routine in third person or as general facts (qa_check FIRST_PERSON blocks "I take / I use / we use").
-- Facts only from Compendium 6.2 (NAD+: every cell uses it for energy; levels tend to decline with age; research in
-  people is still early). Never "half by 50", "refuels", "stopped looking exhausted", "people asked if I'd had work
-  done", "biological age", "reverse", "clinically proven", "doctors don't mention".
-- Keywords: ENERGY (MSL NAD+), RADIANT (GBL glow; never GLOW), STRONG (creatine, D-085 only). #ad + doctor + FDA +
-  education lines whenever the caption pitches the supplement; TikTok/YouTube versions carry no product.
-- Footage: never the creator's video as a motion driver (D-004, Compendium 6.5). The course downloads each reel and
-  feeds it to Higgsfield Genjutsu; we recreate the beats with our own renders (see ck-genjutsu-craft).
-- Captions: copy the STRUCTURE (age line, numbered habits, product as one item, keyword twice, follow-first line,
-  max 5 hashtags), write our own words, never their caption.
+## How we recreate (D-104: course method, as written)
+- Download the reference reel (pack URL) and feed it to Higgsfield Genjutsu / Genjutsu Lite as the motion reference
+  with our cast member's base image (skill ck-genjutsu-craft). Prompt: replace her with @image1, keep the setting but
+  change the room colour and her clothing colour, remove any on-screen text. Crop to the best 7-10 s unless the length
+  is the point.
+- Captions follow the course scripts: first person ("the exact liposomal NAD+ I take every morning"), the course's
+  NAD+/creatine lines, keyword under the product item and at the end, follow-first line, max 5 hashtags. Age = our
+  cast member's age.
+- Keywords: ENERGY / GLOW (NAD+), STRONG (creatine), YOUTH (ranking); a keyword is used only once its DM automation
+  is live (qa_check KEYWORDS_LIVE).
+- Floor (the course's own rules): no cure/treat/prevent/disease claims, no "reverse aging", no "clinically proven"
+  or "doctor recommended", no credentials, no fake reviews; #ad + doctor + FDA + education lines; AI label on screen,
+  in the caption and on the platform.
 
 ## Production notes from the course videos
 Crop long references to their best 7-10 s unless the length is the point (exercise lists, walk + moves). Hook text

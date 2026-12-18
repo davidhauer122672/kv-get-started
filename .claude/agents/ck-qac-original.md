@@ -18,7 +18,7 @@ Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  never copy other creators' footage files, voice, face, music stems or motion drivers (D-004); D-098 allows copying a
+  D-104: the viral reel may be the Genjutsu motion reference (course method); never post their footage, voice or face unchanged; D-098 allows copying a
   viral reference's storyline, script and formatting when the avatar AND background are changed and health/product
   lines are swapped for approved facts (6.2).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.

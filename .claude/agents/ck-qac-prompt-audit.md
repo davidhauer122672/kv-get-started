@@ -18,7 +18,7 @@ Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
+  D-104: the viral reel may be downloaded and fed to Higgsfield Genjutsu as the motion reference (course method); never post their footage, voice or face unchanged; the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
@@ -80,7 +80,7 @@ script length.**
 3. **Compliance (Compendium Part 6 and 14):**
    - No treat, cure, heal, reverse or prevent, and no disease names.
    - No prices, doses or capsule counts.
-   - No first-person product use by the AI cast ("I take", "I use").
+   - First-person product lines by the AI cast are allowed (D-104); the AI label must be on screen, in the caption and on the platform.
    - No Botox, filler, facelift or "Korean lift" comparisons.
    - No "clinically proven" or "doctor recommended", no credentials, no store or brand names, and no real person's
      likeness or "in the style of <creator>".

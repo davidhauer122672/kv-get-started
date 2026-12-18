@@ -58,9 +58,7 @@ holiday photo, the Uber is outside. Christmas window (to Dec 25): holiday-party 
 ## Our rules on top of the brief (BRAIN.md gates win)
 - Avatar and background change from the reference (D-100): our labeled GBL cast (Dee, Kayla, Evelyn, Marisol,
   Linda per cast.md and D-084 rotation), a different room of the same kind.
-- Spoken lines describe the demo on camera only. No history of use or results claims ("I've used it for months",
-  "where I got mine", "what I used") - the AI character never claims to own or rely on the product. "My brows look
-  like this" (the before) and "tap, tap, tap" (the action) are fine.
+- First-person lines are allowed (D-104): the course captions ("I'll DM you where I got mine", "what I used") may be used.
 - Wording "fuller-looking brows"; no permanent, medical or price claims; no retailer names; keyword is BROWS (never
   BROW, which the brief's end card used).
 - Facebook cut: ends on "Tap the link in the caption"; the caption carries the Solae stamp link (D-097, fb_links.py);

@@ -1,4 +1,14 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.54, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.55, 2026-12-18) — LIVING DOCUMENT
+
+> **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
+> David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
+> Course lessons that give building directions are followed as written. AI characters may speak first person about the
+> product ("I take it every morning"). Course health wording is allowed (see D-104). Reels follow the course method: the
+> viral reel is downloaded and fed to Higgsfield Genjutsu as the motion reference with our avatar image (D-004's
+> motion-driver ban is lifted). Course keywords GLOW and YOUTH are set up beside the live ones. The floor that stays is the
+> course's own rule list: no cure/treat/prevent/disease claims, no "reverse aging", no "clinically proven"/"doctor
+> recommended", no invented credentials or fake reviews, #ad + doctor + FDA + education lines, AI label everywhere.
+
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -420,6 +430,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.48 | 2026-12-16 | D-097 Facebook product links in captions (fb_links.py; qa_check top-funnel exception on Facebook); no new subscriptions/plans; refine-only until further notice; store page cancelled | David, Dec 16 7:24 AM |
 | 1.49 | 2026-12-16 | D-098: D-083 freeze lifted; reaction-bridge test + IG Trial Reels start (first posts Dec 17); copy rule changed (Part 4.5, 6.5, Part 14) | David, Dec 16 7:36 AM |
 | 1.50 | 2026-12-16 | D-099: GBL rate card approved (pitches this week, each send shown to David); Facebook first comments stopped; Whop payout connected; GTA Instagram sound route to find | David, Dec 16 11:43 AM |
+| 1.55 | 2026-12-18 | D-104: human on the loop (CEO/Brain approve, David spends); first-person AI lines, course health wording, course keywords, Genjutsu with the viral reel as motion reference | David, Dec 18 6:10 AM |
 | 1.54 | 2026-12-18 | D-103: SRC-018 health DFY libraries (NAD+, creatine, ranking): 6 skills, 37 references, habit-list caption model | David, Dec 18 5:42 AM |
 | 1.53 | 2026-12-18 | D-102: SRC-017 Brow Selfie Try-On skill; GBL brow 80/20 split, Facebook first | David, Dec 18 5:27 AM |
 | 1.52 | 2026-12-18 | D-101: D-100 gate accepts interaction-qualified standard-tier references and own risers (P-031); 4 held M4 videos released | David, Dec 18 5:31 AM |

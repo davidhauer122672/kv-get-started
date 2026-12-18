@@ -22,7 +22,7 @@ is copied. Results are judged against the reference's numbers.
 
 - Health (MSL/GBL): standing pack system/viral/refs/health_dfy_src018.json (SRC-018, skills ck-supplement-dfy-library,
   ck-nad-dfy-library, ck-creatine-dfy-library, ck-supplement-ranking); tag the job with ck-health-funnel-loop and render
-  with ck-genjutsu-craft (never a creator's video as the driver).
+  with ck-genjutsu-craft (the reference reel is the Genjutsu motion reference, D-104).
 
 ## 2. Break it down (reference pack, one JSON object per reference)
 url, creator, views, likes, comments, shares, posted, length_s, hook_text (frame 1 words), hook_spoken (first line),
@@ -47,9 +47,11 @@ Get the script from the video's captions/ViralHunter transcript; write it out in
   (+ "facts"/"cta" when used), pain, solution, psych_trigger, hook_id = reference id, emotion, interaction_ask.
   qa_check.py blocks the item if any of these are missing or the beats/length don't match.
 
-## 4. Never (platform rules, D-004 stays)
-Never download or reuse the creator's footage, voice, audio track, face or characters, never use their video as a
-motion driver, never name them, never post their exact caption. Platform-licensed music by name is fine. AI label on.
+## 4. Footage and labels (D-104)
+The reference reel may be downloaded and used as the Higgsfield Genjutsu motion reference with our cast image (course
+method, skill ck-genjutsu-craft). The avatar (race/look) and the background must change; the creator's on-screen text
+is removed; we never post their file, voice or face unchanged and never name them. Platform-licensed music by name is
+fine. AI label on.
 
 ## 5. Judge it against the reference
 At 24 h and 72 h compare our views, comments per 1,000 and follows per 1,000 with the reference's. Below 10% of the
