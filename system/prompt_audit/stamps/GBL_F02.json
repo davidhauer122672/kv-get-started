@@ -1,0 +1,20 @@
+{
+ "id": "GBL_F02",
+ "verdict": "PASS",
+ "audited_at": "2026-12-18T13:13Z",
+ "runtime_s": 14.0,
+ "pain_point": "brows and skin look tired and flat by the afternoon",
+ "solution": "7 small daily habits for a fresher look, listed in the caption",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-11.0s of 14.0s",
+  "est 26 credits (2 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "7e6762d1aa9c1443bf2055960233f8cf291bec120a0d047c64d76076dfb8f984",
+  "9f681fbd8facdd6d3971a1ba2694902ee27d9f2616cc9783133d28d55b5810e7",
+  "adcf85943acaab065873988fb95529e3898f048f2cad73a7e5a70f2a0f4792e0",
+  "68d9c3f5aa5dbfe101c110de277af974331bad43a9b942a4360f4c4a1872eea3"
+ ]
+}

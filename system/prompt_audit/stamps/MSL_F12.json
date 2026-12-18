@@ -1,0 +1,21 @@
+{
+ "id": "MSL_F12",
+ "verdict": "PASS",
+ "audited_at": "2026-12-18T13:21Z",
+ "runtime_s": 20.01,
+ "pain_point": "stiff and sluggish after sitting all evening, and long workouts feel like too much",
+ "solution": "8 easy standing moves, about a minute each, no long workout",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-16.0s of 20.0s",
+  "est 39 credits (3 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "c6bef655caaa8743edff738a411599278b91e2ce1d0cdcb262f4ad18d6fb64a4",
+  "5debd11588e979ee2ad2b911cf617246135fd701cace03daf9bf1fc133022de0",
+  "b39bc008c7a080db8eb742988db574e578878742adbb25c05a66604d1f07c8e5",
+  "6d6ca355a958180d32290ab73b27da92ffae17758d72985fa22d33a5619e70ac",
+  "854e15a90a2b292c4a4728b5635ee5e6f83967ca3489c5a8ee618e58eaecc49b"
+ ]
+}

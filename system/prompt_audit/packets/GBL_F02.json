@@ -1,0 +1,26 @@
+{
+ "id": "GBL_F02",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": "RADIANT",
+ "ad": false,
+ "budget_credits": 30,
+ "format": "D-100 recreate of SPY-20261218-3 (agelessella.nad, https://www.instagram.com/reel/DhDaP98xMRy/, 94K views, 1,441 likes, 625 comments, 2,165 sends, 64x; spy TOP, interaction-qualified), GBL Instagram 13:20 middle, Dec 19; reference length 14 s (D-051 -> 2 Veo shots trimmed to 14 s); structure kept: one dancing take with a static center text block, 7 numbered habits in the caption, keyword CTA; avatar -> Dee (cast.md), background -> sunlit living room; age only as on-screen label",
+ "pain_point": "brows and skin look tired and flat by the afternoon",
+ "solution": "7 small daily habits for a fresher look, listed in the caption",
+ "stills": [
+  {"n": 1, "prompt": "Photorealistic vertical 9:16 phone video still. A sunlit living room with a cream sofa, a green plant and soft window light. Dee, a confident woman in her early sixties with short natural grey curls, a bold berry lip, small gold earrings and a light denim jacket over a white top, stands in the middle of the room smiling at the camera, mid-sway as if dancing. Static wide shot at chest height, full body in frame, empty space in the upper middle of the frame. No text, no logos, no brand names."}
+ ],
+ "clips": [
+  {"n": 1, "role": "pain", "duration_s": 3, "line": "", "on_screen": "If your brows and skin look tired by noon... (Dee, 62 - AI)",
+   "prompt": "Static wide shot, camera locked off at chest height, full body in frame. Dee dances happily in the sunlit living room, easy side-to-side steps, shoulders and hands moving to the beat, smiling at the camera. The camera never moves. Upbeat light room tone only, no speech, no on-screen writing."},
+  {"n": 2, "role": "solution", "duration_s": 8, "line": "", "on_screen": "Start these 7 habits this week (read the caption)",
+   "prompt": "Static wide shot, camera locked off at chest height, full body in frame. Dee keeps dancing in the sunlit living room, a playful little turn, then a confident shoulder shimmy, laughing and smiling at the camera. The camera never moves. Upbeat light room tone only, no speech, no on-screen writing."},
+  {"n": 3, "role": "cta", "duration_s": 3, "line": "", "on_screen": "Comment RADIANT for the free list",
+   "prompt": "REUSE clip 2 (last 3 s of the second 8 s Veo take)"}
+ ],
+ "edit_note": "Two 8 s takes cut to 14 s (one continuous-looking dance, match cut on a step); static center text block; habits in caption; AI label throughout.",
+ "redo_note": ""
+}

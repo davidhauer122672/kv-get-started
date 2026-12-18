@@ -1,0 +1,55 @@
+{
+ "id": "MSL_F12",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 40,
+ "format": "D-100 recreate of SPY-20261217-4 (marissabennett.timeless, https://www.instagram.com/reel/DgxNmoUAirE/, 205K views, 8,508 likes, 535 comments, 1,489 sends, 59x; spy TOP, interaction-qualified), MSL TikTok 13:20 middle, Dec 19; reference length 20 s (D-051 -> 3 Veo shots trimmed to 20 s); structure kept: static wide, hook stack center, 8 numbered moves ~2.5 s each with a move label top center, save CTA bottom from 10 s; avatar -> Ray (cast.md), background -> garage home gym; TikTok: no off-platform keyword (6.4), age only as on-screen label",
+ "pain_point": "stiff and sluggish after sitting all evening, and long workouts feel like too much",
+ "solution": "8 easy standing moves, about a minute each, no long workout",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A tidy garage home gym: light wood wall, a low bench, a pair of light dumbbells on the floor, warm overhead light, a dark gray exercise mat on the concrete floor. Ray, a fit man in his early sixties with a short salt-and-pepper beard and reading glasses, wearing a fitted gray henley, dark training pants and sneakers, stands relaxed in the middle of the mat facing the camera. Static wide shot at chest height, his full body in the middle third of the frame, empty space above his head and below his feet. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "I don't do long workouts anymore. 8 moves. 1 minute each. (Ray, 61 - AI)",
+   "prompt": "Static wide shot, camera locked off at chest height, full body in frame. Ray marches in place on the mat with an easy rhythm, then makes slow big arm circles, then lifts one knee and then the other in slow standing knee lifts. Calm, steady, smiling a little. The camera never moves. Soft quiet room tone only, no speech, no music, no on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 13,
+   "line": "",
+   "on_screen": "1 March in place / 2 Arm circles / 3 Knee lifts / 4 Side steps / 5 Calf raises / 6 Easy squats / 7 Sit-to-stand / 8 Wall push-ups",
+   "prompt": "Static wide shot, camera locked off at chest height, full body in frame. Ray stands on the mat and does slow calf raises, rising up onto his toes and lowering down again, hands relaxed at his sides. The camera never moves."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 0.01,
+   "line": "",
+   "on_screen": "",
+   "prompt": "Static wide shot, camera locked off at chest height, full body in frame. Ray stands facing the light wood wall and does slow push-ups against the wall, arms bending gently and straightening again. The camera never moves."
+  },
+  {
+   "n": 4,
+   "role": "cta",
+   "duration_s": 4,
+   "line": "",
+   "on_screen": "Save this for tonight. Follow for one easy move a day.",
+   "prompt": "REUSE clip 3 (last seconds of the third 8 s Veo take, the wall push-ups)"
+  }
+ ],
+ "edit_note": "Three 8 s takes cut to 20 s: moves 1-3 from take 1, 4-6 from take 2, 7-8 from take 3 (~2.5 s per move, label top center); hook stack center 0-3 s over move 1; CTA bottom from 16 s; AI label throughout.",
+ "redo_note": "S2/S3: take 1 and the no-audio-line rewrite both refused by Flow ('Audio generation failed', refunded); take 3 simplifies each shot to one move (credit-guard advice)"
+}

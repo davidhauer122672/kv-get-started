@@ -1,0 +1,47 @@
+{
+ "id": "MSL_F12",
+ "takes": [
+  {
+   "shot": "S1",
+   "sha": "c6bef655caaa8743edff738a411599278b91e2ce1d0cdcb262f4ad18d6fb64a4",
+   "at": "2026-12-18T13:16Z",
+   "refused": true
+  },
+  {
+   "shot": "S2",
+   "sha": "cc7ca9c9c071042b4230efd601355db6cf8a157fbef7a0a4660e05659239c9dc",
+   "at": "2026-12-18T13:16Z",
+   "refused": true
+  },
+  {
+   "shot": "S3",
+   "sha": "52594e195b107c89e63a503eeb15abfb000aeedfcb20a3a2322477bbecc99a8f",
+   "at": "2026-12-18T13:16Z",
+   "refused": true
+  },
+  {
+   "shot": "S2",
+   "sha": "a72a39e97ac3f3ba434e279be46b303c11e21d87fdbeb41eec18ea991c38c2d4",
+   "at": "2026-12-18T13:18Z",
+   "refused": true
+  },
+  {
+   "shot": "S3",
+   "sha": "9d5c84c09d39ea685fa1ae74112c1d068ba7ad7d7cdf011926cb408a4523d495",
+   "at": "2026-12-18T13:18Z",
+   "refused": true
+  },
+  {
+   "shot": "S2",
+   "sha": "5debd11588e979ee2ad2b911cf617246135fd701cace03daf9bf1fc133022de0",
+   "at": "2026-12-18T13:21Z",
+   "refused": true
+  },
+  {
+   "shot": "S3",
+   "sha": "b39bc008c7a080db8eb742988db574e578878742adbb25c05a66604d1f07c8e5",
+   "at": "2026-12-18T13:21Z",
+   "refused": true
+  }
+ ]
+}
