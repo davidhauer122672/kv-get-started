@@ -9719,5 +9719,126 @@
   "innovation_layer": "text (own channel cut of the held GBL_V01 Seedance take 385f17d4; GBL_V01F was held Dec 17 for sharing the IG file)",
   "source_take": "Higgsfield 385f17d4 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
   "tier": "C"
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "ai_host": false,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "lane": "E",
+  "credits": 0,
+  "id": "GBL_V02T",
+  "page": "GBL",
+  "channel": "tiktok",
+  "category": "beauty",
+  "funnel": "top",
+  "format_id": "B01",
+  "hook_id": "VH-1217-G1",
+  "format_source": {
+   "library_id": "B01",
+   "outlier": "12,600,000 views, 5,928 comments (https://www.instagram.com/reel/Df3CnewJ2qJ/)",
+   "recipe": "D-100 close copy (ck-viral-recreate)"
+  },
+  "reference": {
+   "id": "VH-1217-G1",
+   "url": "https://www.instagram.com/reel/Df3CnewJ2qJ/",
+   "creator": "thebrowshortcut (AI content)",
+   "views": 12600000,
+   "likes": 73100,
+   "comments": 5928,
+   "posted": "2026-11-19",
+   "length_s": 20,
+   "hook_text": "Every invisible BROWS mom need this for the holidays (gift + heart-eyes emoji), white text top-center the whole video",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "beauty store aisle, pink arched shelves; younger woman (brown hair) approaches a silver-haired woman 50+ in red cardigan from behind, brow stencil in hand",
+     "framing": "handheld POV over shoulder",
+     "text": "top hook"
+    },
+    {
+     "t": "3-6",
+     "seen": "silver-haired woman turns, smiles; stencil held over her brow, stamp pressed",
+     "framing": "close-up face, POV hand in frame",
+     "text": "top hook"
+    },
+    {
+     "t": "6-9",
+     "seen": "reveal: both women face camera, the 50+ woman delighted, helper wide-eyed 'wow'",
+     "framing": "selfie two-shot",
+     "text": "top hook"
+    },
+    {
+     "t": "9-12",
+     "seen": "second woman 50+ (blue shirt, pearls) gets stencil + stamp",
+     "framing": "close-up, POV hand",
+     "text": "top hook"
+    },
+    {
+     "t": "12-15",
+     "seen": "her reaction: mouth open in shock and joy",
+     "framing": "close-up face",
+     "text": "top hook"
+    },
+    {
+     "t": "15-18",
+     "seen": "product: pink kit box opened on a counter, stamp + stencils",
+     "framing": "tabletop, hand opens lid",
+     "text": "top hook + bottom 'Comment BROWS for the link'"
+    },
+    {
+     "t": "18-20",
+     "seen": "stamp swatched on the back of a hand at a bathroom counter",
+     "framing": "close-up hand",
+     "text": "top hook + bottom CTA"
+    }
+   ],
+   "script": "No spoken lines; trending song carries it. On-screen: 'Every invisible BROWS mom need this for the holidays' + 'Comment BROWS for the link'.",
+   "caption": "Survived the 90s skinny brow trend? (crying + hand-raise emoji) This little brow trick is a GAME CHANGER for sparse brows! / Comment BROWS for the link! / Follow for more easy beauty hacks! / #SparseBrows #EyebrowStamp",
+   "sales_tactic": "comment keyword BROWS -> DM link; product reveal after 2 live demos; gift season angle",
+   "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
+   "pain": "thin, invisible, over-plucked brows",
+   "solution": "stencil + stamp gives full brows in seconds, shown twice",
+   "text_style": "white bold sans with soft shadow, 2 lines, top third",
+   "cut_rhythm": "cut every ~3 s"
+  },
+  "beats": [
+   "0-3",
+   "3-6",
+   "6-9",
+   "9-12",
+   "12-15",
+   "15-18",
+   "18-19.6"
+  ],
+  "length_s": 19.6,
+  "pain": "thin, invisible, over-plucked brows",
+  "solution": "stencil + stamp gives full brows in seconds, shown twice",
+  "psych_trigger": "identification (90s over-plucked moms), surprise reactions (social proof of strangers), nostalgia",
+  "emotion": "surprise",
+  "interaction_ask": "comment: 1 or 2 (thin brow or full brow)",
+  "caption": "how to fill in sparse eyebrows after 50: stencil, stamp, lift \u2728\nThin brows since the 90s plucking days? Two shoppers said yes, then a stencil and a stamp gave soft, fuller-looking brows in seconds.\nBrow 1 (thin) or brow 2 (full)? Comment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day\nAI-generated demo. All people shown are AI characters.\n#sparsebrows #browtok #over50beauty #eyebrowtutorial",
+  "slot": "10:20",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "cast": "Linda look-alike shopper + Dee-type shopper (AI)",
+  "cover_offset_ms": 1000,
+  "perfection_check": "3 stills checked (0.1 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze), follow-reason end card present. Fixed before queueing: CTA moved below the hands (y 1340 -> 1480) on the M1 cuts, orphan word wrap 'core.' rewritten, follow/Read-caption line split",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_V02T_d18_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_V02T_d18_up.mp4",
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "innovation_layer": "text (own channel cut of the held GBL_V01 Seedance take 385f17d4; GBL_V01F was held Dec 17 for sharing the IG file)",
+  "source_take": "Higgsfield 385f17d4 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
+  "caption_tiktok": "how to fill in sparse eyebrows after 50: stencil, stamp, lift \u2728\nThin brows since the 90s plucking days? Two shoppers said yes, then a stencil and a stamp gave soft, fuller-looking brows in seconds.\nBrow 1 (thin) or brow 2 (full)? Comment 1 or 2 \ud83d\udc47\nFollow for one 30-second brow fix a day\nAI-generated demo. All people shown are AI characters.\n#sparsebrows #browtok #over50beauty #eyebrowtutorial",
+  "tier": "B"
  }
 ]
