@@ -27,6 +27,7 @@ age. **Win = sound posts average at least 2x the control's views per post.** Ver
 | 2026-12-16 | MSL | MSL_JA16I | 12:20 | - | - | not tested: slot 6 min away at run start (12:13 ET), left on Windsor |
 | 2026-12-16 | GBL | GBL_R50 | 13:20 | - | - | web_no_audio: held 12:15, restored to pending (Windsor posts it as control-style) |
 | 2026-12-17 | MSL, GBL | - | - | - | - | not tested: web route has no sound picker (Dec 16) and David has not chosen the Drive/phone option; all IG slots left on Buffer/Windsor |
+| 2026-12-18 | MSL, GBL | - | - | - | - | not tested: web route has no sound picker (Dec 16) and David has not chosen the Drive/phone option; all IG slots left on Buffer/Windsor |
 
 ## Notes
 - 2026-12-16 web_no_audio. instagram.com Create > Post editor (checked 12:25 ET with GBL_R50's file, draft discarded,
@@ -38,6 +39,10 @@ age. **Win = sound posts average at least 2x the control's views per post.** Ver
   cancelled. Switching to @mindandsleep.lab will likely ask the same.
 - David pushed once (first web_no_audio day) with the Drive option. Later runs stop retrying the web route unless this
   file records that David chose the Drive option.
+- 2026-12-18 possible new route (no action taken): Buffer's API now has an Instagram audio search that attaches music or an
+  original sound to a reel (metadata.instagram.audio). A read-only check on @mindandsleep.lab (12:15 ET) returned "Connect this
+  Instagram channel through Facebook Login to search and attach music". If David reconnects the two IG channels in Buffer via
+  Facebook Login, the sound arm could run from Buffer without the phone app. Reconnecting is a sign-in, so it is David's call.
 
 ## David's choice
 (none yet)
