@@ -1,0 +1,43 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "Facebook Professional (Creator) dashboard, read-only, Chrome (COMPASS)",
+  "read_at": "2026-12-18 ~16:32 ET",
+  "item": "G-20261213-DAVID-FB-5 + G-20261217-DAVID-FB-4",
+  "note": "Counts only; no names, handles, message text, emails or links. 28-day window Nov 20 - Dec 17. story_replies, lets_work_together_replies, friend_requests_accepted, kit_checklist_signups and interactions not re-read this run (null). Day 6 ran 4 frames (CEO T-11 kept the 4-frame format), so the Dec 15 3-frame test did not run.",
+  "followers_total": 785,
+  "window_28d": {
+    "range": "2026-11-20..2026-12-17",
+    "views": 480,
+    "views_change_pct_reported": 49,
+    "three_second_views": 3,
+    "one_minute_views": 0,
+    "watch_time_s": 18,
+    "follows": 17,
+    "unfollows": 10,
+    "net_follows": 7,
+    "profile_visits": 150,
+    "views_from_followers_pct": 23.8,
+    "views_from_non_followers_pct": 76.3,
+    "views_by_content_type_pct": {"link": 30.9, "text": 26.5, "photo": 20.2, "other": 16.7, "reel": 4.8, "multi_media": 0.8}
+  },
+  "story_day6_2026-12-18": {
+    "posted_et": "11:48-11:49",
+    "hook": "Florida condo owner call-out",
+    "frame_views": [8, 2, 2, 2],
+    "frame_views_total": 14,
+    "read_age_h": 4.7,
+    "f1_at_4_5h": 8
+  },
+  "story_day5_2026-12-17_at_28h": {
+    "frame_views": [36, 24, 20, 17],
+    "frame_views_total": 97,
+    "last_over_first": 0.47
+  },
+  "grading_f1_at_4_5h": {"day3_treasure_coast_owner": 20, "day4_general_business": 11, "day5_quote_shock": 13, "day6_florida_condo": 8},
+  "grading_last_over_first_28h": {"day3": 0.56, "day4": 0.39, "day5": 0.47},
+  "story_replies": null,
+  "lets_work_together_replies": null,
+  "friend_requests_accepted": null,
+  "kit_checklist_signups": null,
+  "daily_followers_delta_vs_2026-12-17": 3
+}
