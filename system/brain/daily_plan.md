@@ -56,6 +56,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-17 (morning plan 07:44) | 20 of 24 adult grid slots queued + Brain-approved (7 channels; MSL YT 2 of 3, JB17Y held Part 6.4) + NT_E04 kids; CEC FB 0 of 3 (D-091); mix 10 top / 8 middle / 2 bottom; 3 D-100 recreates held, 3 originals restored; 2 posted at 07:22 (MSL_L02 IG, MSL_R41 FB) | ~200 since the Dec 16 close (01:40 manual D-100 run: Seedance 2.5 GBL_V01 20 s + MSL_V01 8 s, ElevenLabs bed, Nano Banana still); Higgsfield balance **799.3** ultra read this run; Flow not readable from the cloud run | Higgsfield **2,200.7 of 3,000** | month OVER pace (2,200.7 vs ~1,645 for Dec 1-17); Dec 17-31 leaves ~53/day (P-024 open) | tonight's 19:41 production builds Dec 18 (first D-100 gate day) at <= ~53 credits: Flow Veo 3.1 Lite first, Seedance only if nothing cheaper holds the reference look |
 | 2026-12-17 (production 19:41, Dec 18 build) | Dec 18: 5 of 24 adult slots + NT_E05 queued and approved; 4 M4 recreates held (Part 3.1); CEC FB 0 of 3 (D-091) | **42** Higgsfield (balance 799.3 -> **757.3** ultra): tier A 13 (Linda M4 arm, MSL IG/GBL IG cuts, held), tier B 13 (Joan M4 arm, MSL FB/TT cuts, held), tier C 0, **kids 16 (NT_E05: still 1 + Grok Lite 15 s 15)**; 5 lane E re-cuts 0; Flow 0 (not reachable) | Higgsfield **2,242.7 of 3,000** | Dec 18-31 leaves ~54/day; tonight 42 = under the ~53 pace | 26 of the 42 credits bought held footage (M4 reference is standard tier): release needs >= 50x proof or David |
 | 2026-12-17 (Flow morning videos, lane B) | 1 video for Dec 18 made + hosted (not queued; manifest `flow_manifest_2026-12-18.json`): MSL_F10 (MSL YT 21:20 top, D-100 recreate of VH-1217-M1, 8 s single take, Ray plank knee-drives in the garage gym; pain 'crunches strain the neck, middle still feels weak', solution one slow plank knee-drive). Skipped: MSL_F11 (MSL TT 20:20, same reference with Joan in a bedroom): 4 takes refused by Flow 'Audio generation failed' (refunded) | **Flow 10** (1 Veo 3.1 Lite take kept, Frames, 9:16, x1, start frame from the Ray MSL Character; final prompt 'Static wide side view, camera locked off at mat height. Ray holds a straight-arm plank on the mat, then slowly drives one knee toward his chest and back, then the other knee, steady controlled reps for the whole shot, body in a straight line. The camera never moves. Soft quiet room tone only, no speech, no music, no on-screen writing.' PASS-stamped D-072, credit guard OK). Refused/refunded: MSL_F10 x2 (breathing-audio prompt), MSL_F11 x4 (3 prompt variants). Nano Banana 3 images 0 (8 frames, 2K, x4: Ray frame 3 + Joan frame 3 kept) | Flow balance 610 at start (read 13:1x UTC) -> **630** read after the run (incl. the +50 daily unlock; up to 50 of refunds may still be landing; cycle resets Jan 9) | under the 80/day lane B cap by 70; 330 above the 300 reserve (D-036) | 1080p free upscale offered on download again (1080x1920 8 s file); no new Character (Ray MSL, Joan MSL reused); lane F paused (P-022), none made; 'Audio generation failed' hit 6 of 7 Veo submits today: tonight's run should not count on Joan from Flow |
+| 2026-12-17 (evening review 21:13) | Dec 17 close: 24 adult posts went out (incl. a duplicate MSL FB reel, P-032), NT_E04 not posted (Windsor YouTube sign-in) | 0 tonight (day total: Higgsfield **42** = A 13 / B 13 / C 0 / kids 16; Flow **10**) | Higgsfield **2,242.7 of 3,000** (balance 757.3) | Dec 18-31 ~54/day; today 42 = under pace | 26 of 42 credits sit in held M4 footage |
 
 ### Higgsfield generation log 2026-12-12 (production Dec 11 19:41; Brain-approved under D-034)
 | item | model | prompt (short) | outputs | credits |
@@ -2528,3 +2529,27 @@ queueing: M1 CTA over Linda's hands (moved to y 1480), orphan "core." wrap, dang
 - **P-031** D-100 gate vs own risers: let qa_check accept our own RISING post as the reference (reference.comments may be 0 when views/skip/watch prove
   the riser), so the Brow Habit Choices series (2-3K views/post, skip ~25%) keeps running on GBL IG. Evidence: GBL_R57 2,087 vs GBL_V01I 114 on Dec 17.
 - Budget note: under D-100 + no cloud Flow, ~53 credits/day fills about 5-8 of 24 adult slots; the rest needs Flow (David's Chrome) or a budget decision (P-024).
+
+## Evening review 2026-12-17 21:13 ET (ck-ana-lead -> ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> ck-brain)
+Data: Windsor instagram/facebook_organic/tiktok_organic/youtube read ~02:15 UTC Dec 18 (cache; plan has no on-request refresh), Buffer for 3 MSL YT
+Shorts. Snapshot `system/metrics/2026-12-17.json` (145 rows, Dec 11-17; 5 late items too new to read). YouTube Analytics only to Dec 15 uploads.
+**Three numbers (followers.csv):** MSL IG 92 (+1) · GBL IG 38 (0) · MSL FB 65 (0) · GBL FB 0 · CEC/GTA FB 1 · MSL TT 2 (0; Dec 17 row 0 = data gap) ·
+GBL TT 0 · MSL YT 4 (+1) · NT YT unreadable (Windsor sign-in). No follower drop. Keyword comments 0 on every channel (7th day); FB clicks 0 today.
+**24 h check (Dec 17):** RISING GBL_R57 (IG top, Brow Habit Choices part 7) 2,087 views, skip 24.5%, 62% watch. WATCH GBL_R63 (TT 62 s duel)
+202 views 4.5% eng; MSL_R43 (TT 63 s duel) 106 views, 1 follow. FAIL: GBL_V01I 114 (skip 61%, first D-100 recreate), MSL_JA17I 11, MSL_L02 151
+(skip 55%), MSL_JB17T 62, GBL_R62 292 (0 likes), every FB post (0 reactions), GBL_R60 0 impressions at ~4 h (re-read 24 h), MSL_R42 6 at ~2 h.
+**72 h review (Dec 14-15):** no post meets engagement >= 2% AND >= 3 follows/1k. Best reach GBL_R33 1,897 / X12 1,533 / R43 1,486 (eng 0.4-0.9%);
+engagement only on GBL TT R45 2.65%, R47 2.04%, R38 2.42% (0 follows). No WINNER. Retire nothing new tonight (hook-id 2-fail rule: no hook id has
+2 logged fails since Dec 10 that is still queued).
+**Tests:** JL1 0 scored pairs of 5 live (too early; FB arms 5-16 impressions keep pair A unscorable). J5 transplant verdict Dec 21. BRIDGE and
+Trial Reels: none posted (P-028). GBL long-form hook A/B: "test never ran" (logged today).
+**G5 briefs (risers, tier A first; each ends on "one 30-second brow fix a day"):**
+1. GBL_R57 -> GBL IG (tier A), 3 one-layer remakes: (a) text layer: part 8 with the patchy-by-noon pain on frame 1 and a save line; (b) see layer: same
+   12-habit list, new cover in the blush/gold palette with the part number big; (c) hear layer: same cut on a trending in-app sound (D-095 test slot).
+   Blocked from the grid by the D-100 gate until P-031; until then the layer goes onto a D-100 recreate in a GBL IG slot.
+2. GBL_R63 -> GBL TT (tier B): 1 remake at 61+ s (D-093) with the first 3 s cut to the vote card, to lift its 15% watch; caption_tiktok rules.
+**Compliance found tonight (proposals, nothing changed):** P-032 duplicate MSL_JA17F reel on MSL FB (17:31 UTC copy; 4 MSL FB posts Dec 17);
+P-033 Buffer `isAiGenerated: false` on MSL YT Shorts (F07, JB16Y, R45).
+**Kids (D-088/D-090):** NT_E04 did not post (Windsor YouTube 166686 sign_in_again) and NT_E05 (Dec 18 18:20) will hit the same block until David
+reconnects. Changeover #4: GBL Facebook still weakest; recommendation now WAIT to the Dec 20 read. Coloring gate: stage 1 not met.
+**Not Sunday:** no money-path link test (2c).

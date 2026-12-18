@@ -38,3 +38,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (evening review 21:13 ET): RISING GBL_R50 already carries its G5 trio (R57 Dec 17 IG, Dec 18 GBL TT, Dec 19 GBL FB) from the 19:41 run, each ending on the GBL follow reason; no second brief. Early TikTok riser GBL_R56 (183 views, 3.8% likes at ~2 h): brief held until the 24 h read (D-076 needs interaction, not a 2 h read); if it holds >= 250 views and >= 2% likes, G5 1/3 = same pluck-or-grow chassis on new pairs for GBL TT Dec 19 (tier B), ending "one 30-second brow fix a day". Candidate lesson: none.
 
 - 2026-12-17 (production 19:41, Dec 18 items): GBL_R57 riser: G5 trio of R50/R57 not buildable Dec 18 (qa_check D-100 gate needs a viral reference with comments; our series has 0 organic comments) -> proposal P-031 for David. Candidate lesson: none.
+
+- 2026-12-17 (evening review 21:13 ET): G5 briefs written for GBL_R57 (tier A, 3 one-layer remakes, held until P-031 or used as the layer on a D-100 recreate) and GBL_R63 (tier B, TikTok). Each ends on the GBL follow reason. Candidate lesson: none.

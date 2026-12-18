@@ -2,6 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
+- 2026-12-17 evening review: On every D-100 recreate, check caption line 1 and on-screen text for a number + age copied from the reference (Part 5.2; 3 hits: MSL_V01I/F, GBL_R37).
 - 2026-12-14 (Monday grading, B): Add a stated-age scan (digits or words next to a cast name) to the first caption review, not only the rescan.
 
 ## Improvement Policies
@@ -43,3 +44,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (improvement shift 03 ET): stated-age scan on Dec 17 captions: 2 hits (MSL_V01I/F opened '60.' = Linda's age as a caption claim, 5.2) reworded to 'OVER 50?'. Result: 0 stated ages left in the Dec 17 queue. Candidate lesson: D-100 recreates copy the reference's caption opener, and age-reveal references (M1 'I'M 58', M2 'I'M 52') carry the age into it; check every recreate's line 1 for a number + age (evidence: MSL_V01I/F; 3rd hit after GBL_R37 Dec 14).
 
 - 2026-12-17 (production 19:41, Dec 18 items): Creatine caption: approved D-085 sentences only, no dose/price/result, #ad first, doctor + FDA + education lines; no disease words. Candidate lesson: none.
+
+- PROMOTED (2026-12-17 evening review): On every D-100 recreate, check caption line 1 and on-screen text for a number + age copied from the reference (Part 5.2; 3 hits: MSL_V01I/F, GBL_R37). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.

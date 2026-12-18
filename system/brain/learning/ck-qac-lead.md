@@ -2,6 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
+- 2026-12-17 evening review: Until qa_check has the P-030 tests: after any manual queue swap, count Linda per channel per day (D-084) and compare video_url across channels for the same date (Part 2.3) before sign-off.
 (none yet)
 
 ## Improvement Policies
@@ -47,3 +48,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (morning plan 07:44 ET): qa_check --queue: 26/26 PASS before; after the morning-plan holds all live Dec 17 items PASS. Gate review beyond qa_check found 2 identical video files on IG+FB pairs (GBL_V01, MSL_V01) and D-084 Linda doubles; qa_check tests neither. Result: 3 held, 3 restored. Candidate lesson: compare video_url across channels for the same date before sign-off (evidence: GBL_V01I/F, MSL_V01I/F).
 
 - 2026-12-17 (production 19:41, Dec 18 items): qa_check --queue --from 2026-12-18: 6/6 PASS (warns: first comments). Candidate lesson: none.
+
+- PROMOTED (2026-12-17 evening review): Until qa_check has the P-030 tests: after any manual queue swap, count Linda per channel per day (D-084) and compare video_url across channels for the same date (Part 2.3) before sign-off. Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.

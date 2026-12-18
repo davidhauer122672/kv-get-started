@@ -2,6 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
+- 2026-12-17 evening review: On any Facebook item, swap a copied 'Comment WORD' CTA for D-022 'Link's in the caption' + Instagram pointer before queueing (keyword triggers are Instagram-only).
 - (2026-12-09) When a fact is pulled from one item, grep the whole queue (captions, caption_tiktok, first comments, carousel configs) for the same idea the same run (GBL_R01, GBL_K01, GBL_R02).
 - (2026-12-09) Remake captions open with a new pain-point line, never the source winner's hook echo; batch remakes share no sentence (GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03, GBL_R01/R02/R03 shared lines).
 - (2026-12-12) Follow-first lines are the caption line most likely to collide (D-021): write each one fresh and scan it first against the page's 7-day set (evidence: PP_GBL_M10 0.85, PP_MSL_Df2ych 0.79, CEC_X06 1.00; most of the 27 production hits Dec 12).
@@ -60,3 +61,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (improvement shift 03 ET): D-100 recreate captions polished (GBL_V01I/F, MSL_V01I/F): Facebook keyword CTAs -> D-022 'Link's in the caption' + IG pointer, follow reason (D-083) and follow-first line added, 2 IG first comments written. Result: 4/4 qa_check PASS, 0 new line collisions. Candidate lesson: when a manual or late build copies a reference's 'Comment WORD' CTA onto a Facebook item, swap it for 'Link's in the caption' + IG pointer before queueing, because our triggers are Instagram-only (evidence: GBL_V01F, MSL_V01F today; GBL_R51-53 and MSL_R37/38 Dec 16 pattern).
 
 - 2026-12-17 (production 19:41, Dec 18 items): TikTok captions search-first ("core exercise without crunches over 50", "how to fill in sparse eyebrows after 50"), Comment 1 or 2, follow line, no off-platform pointer (P-025 open). Candidate lesson: none.
+
+- PROMOTED (2026-12-17 evening review): On any Facebook item, swap a copied 'Comment WORD' CTA for D-022 'Link's in the caption' + Instagram pointer before queueing (keyword triggers are Instagram-only). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.

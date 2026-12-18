@@ -181,3 +181,21 @@ WATCH (1 day, not a lesson)
   read; GBL_R47 held 2.0% at 24 h (294 views). Re-read at 24 h.
 - 2026-12-16 · JL1 pair A: the Facebook arm read 7, 5 impressions (Dec 15, 16), under ab_score's 100-view floor both days, so pair A
   cannot score while FB reach stays this low (test design unchanged; reported to David).
+## Evening review 2026-12-17 (21:13 ET; Windsor IG/FB/TikTok/YouTube read ~02:15 UTC Dec 18 from cache (no on-request refresh on the plan); Buffer for 3 YT Shorts; YouTube Analytics only to Dec 15 uploads; kids channel unreadable)
+PROVEN
+- 2026-12-17 · GBL "Brow Habit Choices" A01 list duels are the only repeat reach engine: GBL_R43 1,486 (72 h), R50 3,319, R57 2,087 at ~12 h
+  (skip 24.5%, 62% avg watch of 22.9 s). Same day the first D-100 recreate on the channel, GBL_V01I, read 114 views, skip 61% (n=1; 72 h
+  read Dec 20). Evidence for P-031, not a rule change.
+- 2026-12-17 · Facebook interaction is still 0 on both pages: 0 reactions and 0 comments on every readable post Dec 13-17 (50+ posts); 0 clicks
+  today (MSL FB 291 impr, GBL FB 226). D-097 caption links: 2 clicks on day 1 (Dec 16), 0 on day 2.
+- 2026-12-17 · MSL Instagram low reach is now 4 days: L02 151 (skip 55%), JA17I 11 (skip 64%); yet MSL IG gained its first follower since Dec 14
+  (91 -> 92).
+REJECTED
+- 2026-12-17 · Bottom posts convert nothing, 7th day: 0 organic keyword comments on every channel (all IG comment counts = our own first comment).
+- 2026-12-17 · JL1 cannot be judged at this reach: 0 of 5 live pairs have both arms >= 100 views (FB arms 5-16 impressions, IG 11-112).
+WATCH (1 day, not a lesson)
+- 2026-12-17 · GBL TikTok GBL_R63 (61+ s D-093 duel) 202 views, 9 likes = 4.5% engagement, best TikTok like rate this week, but 15% avg watch;
+  MSL_R43 (63 s duel) 106 views gave MSL TikTok's first video follow since Dec 14 (9.4 per 1k, n=1).
+- 2026-12-17 · GBL_R60 (GBL FB 12:20) read 0 impressions at ~4 h while R59 read 226: possible distribution failure; re-read at 24 h.
+- 2026-12-17 · Data gaps: TikTok Dec 17 follower rows read 0 (Dec 18 rows 2/0/8, no losses) = cache gap; Nubbin & Tock YouTube not readable
+  (Windsor sign-in expired; NT_E04 did not post).

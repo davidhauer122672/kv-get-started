@@ -44,3 +44,12 @@ date,page,channel,followers,net_change,follows_per_1k_views,dms_or_clicks_per_1k
 2026-12-16,GBL,tiktok,0,0,0.0,0.0,Evening review 21:13 ET; day views 298 by post (GBL_R56 183 views / 7 likes at ~2 h)
 2026-12-16,MSL,youtube,3,1,,,Evening review 21:13 ET (Data API subscriber_count 2 -> 3); Dec 15-16 views not yet in YouTube Analytics (lag); MSL_F07 due 21:22
 2026-12-16,NT,youtube,0,0,,,Evening review 21:13 ET; NT_E01-E03 still not in YouTube Analytics; channel subscribers 0
+2026-12-17,MSL,instagram,92,1,6.17,0.0,Evening review 21:13 ET (Windsor cache); day views 162 (L02 151 / JA17I 11; X22 not in cache yet); 0 organic keyword comments
+2026-12-17,GBL,instagram,38,0,0.0,0.0,Evening review 21:13 ET (Windsor cache); day views 2201 (R57 2087 / V01I 114; X17 not in cache yet); 0 organic keyword comments
+2026-12-17,MSL,facebook,65,0,0.0,0.0,Evening review 21:13 ET (Windsor page_follows); day impressions 291 incl. a duplicate JA17F post (20); 0 clicks
+2026-12-17,CEC,facebook,1,0,,,Evening review 21:13 ET; page runs GTA 6 Moments clips (D-091): 4 posts today 233 impressions (one ~3 h old)
+2026-12-17,GBL,facebook,0,0,0.0,0.0,Evening review 21:13 ET; day impressions 226 (R59 226 / R60 0 at ~4 h; R61 due 21:22); 0 clicks
+2026-12-17,MSL,tiktok,2,0,5.95,0.0,Evening review 21:13 ET; Dec 17 row read 0 = data gap (Dec 18 row 2; daily_lost_followers 0); day views 168 by post (JB17T 62 / R43 106; R44 too new); MSL_R43 video_new_followers 1 (total not yet updated)
+2026-12-17,GBL,tiktok,0,0,0.0,0.0,Evening review 21:13 ET; Dec 17 row 0 is real (0 since start); day views 494 by post (R62 292 / R63 202; R64 too new)
+2026-12-17,MSL,youtube,4,1,,,Evening review 21:13 ET (Windsor subscriber_count 3 -> 4); Dec 16-17 views not yet in YouTube Analytics (lag); Buffer JB16Y 28 views
+2026-12-17,NT,youtube,,,,,Evening review 21:13 ET; DATA GAP: Windsor youtube account 166686 sign_in_again since Dec 17 (NT_E04 not posted); last known 0 subscribers

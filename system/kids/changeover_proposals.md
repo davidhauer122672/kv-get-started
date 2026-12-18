@@ -74,3 +74,30 @@ selling test that is one day old.
   and Studio read 0 views on E01/E02 this morning.
 - **Recommendation: convert** (no followers or revenue to lose; it tests whether the cartoon reaches Facebook parents while YouTube
   numbers catch up). If David prefers to let D-097 run a week first, wait to Dec 23 and re-rank.
+
+## 2026-12-17 evening review -> proposal for Dec 18: Glow & Brow Lab Facebook (4th night), recommendation now WAIT
+Ranking, last 7 days (Dec 11-17; Windsor; follows = net follower change on record plus TikTok video_new_followers and YouTube
+subscribers_gained; keyword DMs = organic keyword comments, 0 on every channel again; CEC left out, D-091 GTA page):
+| channel | views 7d | follows | keyword DMs | follows + DMs per 1k | link clicks |
+|---|---|---|---|---|---|
+| MSL YouTube | 1,968 (Analytics lag to Dec 15) | 2 | 0 | 1.02 | - |
+| MSL TikTok | 2,140 | 1 (MSL_R43 today) | 0 | 0.47 | - |
+| MSL Instagram | 9,326 | 2 | 0 | 0.21 | - |
+| GBL Instagram | 24,464 | 0 | 0 | 0.00 | - |
+| MSL Facebook | 3,007 impr | 0 | 0 | 0.00 | 4 |
+| GBL TikTok | 3,418 | 0 (0 followers ever) | 0 | 0.00 | - |
+| **GBL Facebook** | **2,858 impr** | **0 (0 followers ever)** | **0** | **0.00** | 2 |
+Weakest stays GBL Facebook (0 followers lifetime, 0 reactions on every post, 0 clicks today; 226 impressions today). GBL TikTok
+is level on follows but has 20% more views and 9 likes today on GBL_R63, so it ranks above.
+- **Three numbers (GBL FB):** 0 followers (net 0), 0 follows per 1,000 views, 0 clicks per 1,000 impressions today (0.7 over 7 days).
+- **Would change:** its daily posts become Nubbin & Tock re-cuts (own title card and caption, aimed at parents and grandparents);
+  one bio line "Now: Nubbin & Tock, a cozy family cartoon every day" + AI line; the D-097 Solae/NAD+ caption links and the
+  "1/2/BROWS" Messenger automation stop on that page. **Would keep:** name, handle, picture, banner, every old post.
+- **Risk:** almost no money at risk (0 sales ever, 2 clicks in 7 days); viewers are women 50+ who came for brows; no under-13
+  users on Facebook, so posts aim at parents. NEW tonight: the cartoon still has no proof (E01-E03 last read 0 views) and the
+  kids upload route is broken (NT_E04 did not post: Windsor YouTube sign-in expired), so re-cuts would feed a page with an
+  episode stream that cannot publish reliably.
+- **Recommendation: WAIT** until the Dec 20 E01-E05 read (Growth Council GBL-YT-5) and the YouTube reconnect; re-rank Dec 20.
+  If David wants the Facebook test anyway, a YES converts GBL Facebook in the next production run.
+- **Coloring-book gate (D-089):** kids channel 0 subscribers (last known) and ~0 weekly views vs stage 1 (1,000 subscribers OR
+  250,000 views in a week): not met; stage 0 only.
