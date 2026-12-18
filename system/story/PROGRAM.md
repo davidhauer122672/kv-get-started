@@ -235,7 +235,7 @@ How it shows up:
   75 d (Contractor Source); Florida Luxury Cabinets 408 d, x3 (SPY-20261216-10); NEW Dec 17: Heritage Roofing of North
   Florida 104 d ("$7,000 for a roof? That's crazy"), Talbot Companies 269 d, Rain Master 224 d (SPY-20261217-9).
   General education; licensed contractor where required. Next Build Smart day (Mon): same hook on a roof quote.
-- Dec 18 (Fri, Property Playbook): owner-pain frame 1: "Florida condo owner? Check this before your next HOA vote."
+- Dec 18 (Fri, Property Playbook; CEO T-11 confirmed Dec 17 21:4x ET: Day 5 quote-shock ran clean, keep the 4-frame format, pillar only changes): owner-pain frame 1: "Florida condo owner? Check this before your next HOA vote."
   Frame 2 ONE real check: ask the board for the latest reserve study and milestone/structural inspection status (it is
   what decides future assessments); frame 3 CAM credential card; last frame "Own a condo on the Treasure Coast? Reply
   CONDO and tell me what your building is dealing with." Calm and practical: never "crash" or fear framing, no legal,

@@ -65,3 +65,12 @@
 | 2026-12-17 | T-07 | Dec 17 queue 26/26 PASS, 0 BLOCK; morning-plan holds (GBL_V01F, MSL_V01I/F) and MSL_JB17Y hold kept; nothing new held; compendium in sync | qa_check --queue, queue.json | CEO (cleared task) |
 | 2026-12-17 | T-16 | G-20261216-MSL-YT-3 DONE partial (playlists Most popular; Short videos + Created playlists rows removed; trailer BLOCKED: no long-form video); G-20261216-GBL-YT-1 DONE (beauty playlists Private, E03 added, oldest-first) | YouTube Studio, approved.md | CEO (cleared task) |
 | 2026-12-17 | T-01 | today's priorities: first keyword DM from GBL_V01I/MSL_X22/GBL_X17; Dec 18 build on SPY-20261217-3/-4 at Flow Lite cost; David's MSL-YT-4, GBL-IG-2/MSL-IG-1, FB login check | briefs/2026-12-17.md | CEO |
+| 2026-12-17 | T-07 | nothing paused: Dec 17-18 queue PASS, 0 BLOCK; GBL_V01I kept live (product link only in the BROWS DM with #ad, D-092; caption fix = G-20261217-GBL-IG-2 from Dec 18 build); P-032/P-033 left to David | qa_check --queue, evening review | CEO (cleared task) |
+| 2026-12-17 | T-03 | 36 of 45 G-20261217 proposals APPROVED (26 BRAIN-OK + 10 BRAIN-CHANGE with change); 9 DAVID-ONLY to David; 0 rejected | DIGEST.md, approved.md | CEO (cleared task) |
+| 2026-12-17 | T-08 | 0 replies: 45 IG comment rows in 7 d, all ours; FB 0 comment rows (3 d) | Windsor instagram + facebook_organic | CEO |
+| 2026-12-17 | T-09 | 0 pitches: D-099 requires each send shown to David first; Gmail connector not davidhauer122672@ | brand_pitch.md, governance D-099 | escalated (repeat) |
+| 2026-12-17 | T-11/T-12 | Dec 18 Property Playbook condo hook confirmed; Day 5 13/7/7/7 at 4.6 h; 0 leads, 0 drafts | PROGRAM.md | CEO |
+| 2026-12-17 | T-17/T-18 | nothing unlocked; Threads = MSL account, LinkedIn not connected; nothing posted | Windsor connectors, monetization.md | escalated (repeat) |
+| 2026-12-17 | T-19 | CRE KPI line (counts only); lead desk SUCCEEDED 02:22 UTC Dec 18; workbook not granted; blocker = E18 to Alex unsent | list_triggers, cre/log.md | CEO |
+| 2026-12-17 | T-10 | MSL 7-Evening Wind-Down Shopping List drafted as free WINDDOWN DM add-on (no price/links) | products/msl_winddown_shopping_list_draft.md | David to say go |
+| 2026-12-17 | ESCALATION | CREDENTIAL Windsor YouTube 166686; EXECUTIVE 9 DAVID-ONLY + P-032/P-033; carried E18, MSL-YT-4, TikTok, FB login, Gmail, CRM grant, Threads/LinkedIn | briefs/2026-12-17.md | waiting on David |
