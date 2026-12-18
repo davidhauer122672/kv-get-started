@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-18",
+ "source": "ck-spy 06:41 run (Dec 18): ViralHunter feed (8,000 newest, D-076 + >=3x, ranked by IS per 1k) + live Instagram counts and frame reads; VH-1218-M1..M4, G1..G2",
+ "GBL": [
+  {
+   "id": "VH-1218-G1",
+   "url": "https://www.instagram.com/reel/DhDaP98xMRy/",
+   "creator": "agelessella.nad (AI-generated profile)",
+   "views": 94000,
+   "likes": 1441,
+   "comments": 625,
+   "shares": 2165,
+   "ig_seen_dec18": {
+    "likes": 1441,
+    "comments": 625,
+    "reposts": 42,
+    "sends": 2123
+   },
+   "posted": "2026-12-17",
+   "length_s": 14,
+   "outlier": "64x",
+   "hook_text": "'I'M 6x 💃' (age partly hidden in our frame read) + 'No Botox, no ice bath / If you're between 35-65, / Start these 7 habits / before it's too late / (Read Caption)' white bold center over a dancing woman",
+   "hook_spoken": "none (music: Earth, Wind & Fire - September)",
+   "beats": [
+    {
+     "t": "0-14",
+     "seen": "silver-brown-haired woman in a taupe tank and wide trousers dancing freely in a bright studio full of dancers",
+     "framing": "handheld medium-wide, follows her",
+     "text": "one static white bold block mid-frame the whole clip, '(Read Caption)' italic",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On screen: I'M 6x 💃 / No Botox, no ice bath / If you're between 35-65, / Start these 7 habits / before it's too late / (Read Caption). Caption: 1. something cold on your face every single morning (ice cube, cold compress or frozen cucumber; 30 seconds and free) 2. morning sunlight before your phone (10 minutes outside) 3. water before coffee, every single morning 4. NAD+ every morning 5. omega-3s every single day 6. same bedtime every single night (in bed by 10pm) 7. moisturizer and oil every single night (+ silk pillowcase). 'start all of these now. your future self will thank you' -> 'Comment GLOW and I'll send you the exact NAD+ formula I use every morning. OR Click the link below' -> 'Save this before you forget.'",
+   "caption": "age-range hook -> 7 numbered emoji habits with one-line why -> future-self line -> keyword + link -> save ask",
+   "sales_tactic": "keyword GLOW -> NAD+ product DM + direct link",
+   "psych_trigger": "identification (35-65), urgency ('before it's too late'), admiration (joyful dancing at her age)",
+   "pain": "fear of aging badly",
+   "solution": "7 free-or-cheap daily habits, NAD+ one of them",
+   "sound": "September (Earth, Wind & Fire), use a licensed upbeat disco track",
+   "text_style": "white bold sans center block, emoji after the age, italic '(Read Caption)'",
+   "cut_rhythm": "one continuous 14 s take",
+   "emotion": "admiration, urgency",
+   "interaction_ask": "comment keyword + save",
+   "our_fit": "GBL Marisol 'I'M 54' dancing in a different studio; 'No fancy routine, no ice bath' replaces 'No Botox' (6.1); caption habits kept without skin-result claims ('de-puffs', 'tighter', 'creasing' dropped); habit 4 = NAD+ GLOW approved fact; Comment RADIANT (live)",
+   "comments_per_1k": 6.65,
+   "is_per_1k": 118,
+   "rank": 1,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on. IG counts are Dec 18; VH views (94K) lag them, so per-1k ratios run high."
+  },
+  {
+   "id": "VH-1218-G2",
+   "url": "https://www.instagram.com/reel/Dg_XDk3iOW3/",
+   "creator": "lashtruth.nora (AI content, paid partnership)",
+   "views": 204000,
+   "likes": 5955,
+   "comments": 523,
+   "shares": 3492,
+   "ig_seen_dec18": {
+    "likes": 5955,
+    "comments": 523,
+    "reposts": 106,
+    "sends": 3386
+   },
+   "posted": "2026-12-16",
+   "length_s": 95.7,
+   "outlier": "16x",
+   "hook_text": "man in black coat and scarf, selfie outside a decorated discount store; caption 'Cheap' white serif-italic + 's***'",
+   "hook_spoken": "Cheap [dupes that do the same job as luxury products] ...",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "selfie outside a store front with wreaths and garland, snow",
+     "framing": "selfie medium",
+     "text": "center word captions, key word in serif italic",
+     "spoken": "Cheap [dupes] ..."
+    },
+    {
+     "t": "6-80",
+     "seen": "5 product beats: gloved hand holds the product to camera in front of a skincare shelf, then talks holding it",
+     "framing": "close-up product, then selfie medium",
+     "text": "'Number one, [product]' (brand in sans caps + name in serif italic) mid-lower; pink rounded price card top-left ('[store] $39 vs [luxury] $275')",
+     "spoken": "Number one ... [why it does the same job] ... like ..."
+    },
+    {
+     "t": "80-95.7",
+     "seen": "selfie in the store aisle, lash serum saved for last, then close",
+     "framing": "selfie medium",
+     "text": "'Send this' serif italic",
+     "spoken": "... [lash serum] ... Send this [to someone who ...]"
+    }
+   ],
+   "script": "Partial (word-by-word speech): 'Cheap [dupes] ... Number one, [product] ... like ... Every ... Send this ...'. 19:41 run: read every line with captions on before the long-form packet.",
+   "caption": "hashtags first (#syntheticperformer #ad) -> one-line promise 'Cheap dupes ... that do the same job as luxury products, plus the lash serum I save for last' -> 'Comment DUPES and I'll send you all five. Follow me first so I can message you.'",
+   "sales_tactic": "comment keyword -> all 5 links in DM (paid partnership); follow-first ask; saved-for-last open loop",
+   "psych_trigger": "smart-shopper pride, curiosity (saved for last), price contrast",
+   "pain": "luxury skincare costs too much",
+   "solution": "5 cheaper picks shown one by one from 6 s",
+   "sound": "voice + soft music",
+   "text_style": "white sans + serif italic product names, pink rounded price card top-left",
+   "cut_rhythm": "~15 s per product, selfie between",
+   "emotion": "pride, relief",
+   "interaction_ask": "comment keyword + send",
+   "our_fit": "GBL long form: Dee, '5 drugstore swaps that do the same job', no store, brand or price names on screen (6.1, 6.5); same 5-beat structure and text style without prices; the last item is the Solae stamp (stamp, press, done) -> Comment BROWS",
+   "comments_per_1k": 2.56,
+   "is_per_1k": 93,
+   "rank": 2,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+  }
+ ],
+ "MSL": [
+  {
+   "id": "VH-1218-M1",
+   "url": "https://www.instagram.com/reel/Dg_X79PMwp4/",
+   "creator": "motion.creates.life (AI-generated profile)",
+   "views": 712000,
+   "likes": 26100,
+   "comments": 2862,
+   "shares": 16460,
+   "ig_seen_dec18": {
+    "likes": 26100,
+    "comments": 2862,
+    "reposts": 860,
+    "sends": 15600
+   },
+   "posted": "2026-12-16",
+   "length_s": 45.5,
+   "outlier": "16x",
+   "hook_text": "(frame 1) host in a dark ball cap and black tee, holding a bowl of mashed orange sweet potato and white potato to camera, fork in hand; white word-by-word caption center: 'How old were you...'",
+   "hook_spoken": "How old were you when you found out that if you [mash] sweet potato with a boiled [potato] ...",
+   "beats": [
+    {
+     "t": "0-4.5",
+     "seen": "host eats from the bowl, talking to camera, kitchen with garland and small tree behind",
+     "framing": "handheld selfie close-up, bowl in lower half",
+     "text": "center: word-by-word white sans captions",
+     "spoken": "How old were you when you found out that if you [mash] sweet potato with a boiled [potato]..."
+    },
+    {
+     "t": "4.5-20",
+     "seen": "hands only: eggs and mix whisked in a stoneware bowl on white marble until smooth",
+     "framing": "top-down close-up",
+     "text": "center captions ('it's completely smooth with...')",
+     "spoken": "[mix steps]"
+    },
+    {
+     "t": "20-32",
+     "seen": "host holds up a golden sesame-topped bun; tray of 6 buns below",
+     "framing": "selfie mid close-up",
+     "text": "center captions ('You get these incredibly...')",
+     "spoken": "You get these incredibly [soft buns] ..."
+    },
+    {
+     "t": "32-38",
+     "seen": "bun on a plate held to camera",
+     "framing": "close-up",
+     "text": "captions with one serif-italic word ('your blood', 'bread.')",
+     "spoken": "[health line about blood sugar / digestion] ... bread."
+    },
+    {
+     "t": "38-45.5",
+     "seen": "host on a grey sofa in an open kitchen, bites the bun",
+     "framing": "selfie medium",
+     "text": "'Comment \"yes\" if you...' with 'yes' in serif italic",
+     "spoken": "Comment yes if you [want more recipes like this]"
+    }
+   ],
+   "script": "Partial (word-by-word captions sampled): 'How old were you when you found out that if you [mash] sweet potato with a boiled [potato] ... it's completely smooth with ... You get these incredibly [soft buns] ... [your blood sugar / digestion line] ... bread. ... Comment yes if you [want more recipes like this].' 19:41 run: read the remaining lines with captions on before the packet.",
+   "caption": "one line: 'Comment \"YES\" for more recipes like this' + #usa #health",
+   "sales_tactic": "engagement keyword (YES for more recipes) -> follows; no product",
+   "psych_trigger": "curiosity gap (age-question opener), surprise (bread from potatoes), craving",
+   "pain": "thinks bread/comfort food is off limits",
+   "solution": "a 2-ingredient-base bun shown baked by 32 s",
+   "sound": "voice + light music",
+   "text_style": "white bold sans word-by-word captions center; one word per line in serif italic",
+   "cut_rhythm": "selfie open, 3-4 s process cuts, selfie close",
+   "emotion": "surprise, craving",
+   "interaction_ask": "comment YES + send",
+   "our_fit": "MSL Ray (different race/look), different holiday kitchen; drop the blood-sugar/digestion claim (6.1), keep the recipe and every other line; end 'Comment YES for more recipes like this' + follow reason",
+   "comments_per_1k": 4.02,
+   "is_per_1k": 126,
+   "rank": 1,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+  },
+  {
+   "id": "VH-1218-M2",
+   "url": "https://www.instagram.com/reel/Dg9MALsAXyI/",
+   "creator": "marcus.steele.coach (AI content)",
+   "views": 506000,
+   "likes": 27900,
+   "comments": 1954,
+   "shares": 8404,
+   "ig_seen_dec18": {
+    "likes": 27900,
+    "comments": 1954,
+    "reposts": 682,
+    "sends": 7722
+   },
+   "posted": "2026-12-16",
+   "length_s": 15,
+   "outlier": "26x",
+   "hook_text": "'68.' big white bold rounded font, center, from frame 1 (shirtless silver-haired man turning to camera)",
+   "hook_spoken": "none (music only)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "man turns into the lens, shoulder close-up, brick loft with tall window and plant",
+     "framing": "handheld selfie, very close",
+     "text": "center: '68.'",
+     "spoken": ""
+    },
+    {
+     "t": "3-7.5",
+     "seen": "steps back, points at camera, smiles",
+     "framing": "selfie medium",
+     "text": "'68.' + 'Told to slow down 😏' + 'Turned the music up instead' stacked under it, white",
+     "spoken": ""
+    },
+    {
+     "t": "7.5-15",
+     "seen": "looks down, adjusts, turns sideways",
+     "framing": "selfie medium",
+     "text": "stack stays + 'Want this energy at 68?' white + 'Comment ENERGY ⚡' yellow",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On screen: '68.' / 'Told to slow down 😏' / 'Turned the music up instead' / 'Want this energy at 68?' / 'Comment ENERGY ⚡'. Caption list: \"Slow down.\" Turned the music up. / \"Take it easy.\" Added another set. / \"Act your age.\" This IS my age. / \"Put a shirt on.\" ...maybe later.",
+   "caption": "'Things I've been told to do at 68:' + 4 comeback lines -> 'people who tell you to slow down usually mean well. But slowing down is how most of us get old' -> moving, real food, real sleep + NAD+ explainer -> Amazon rating social proof -> 'Want this energy at 68? Comment ENERGY and I'll send it to you' -> 'Follow me first so it doesn't land in your hidden requests'",
+   "sales_tactic": "comment keyword -> NAD+ product link in DM; follow-first ask; review-count social proof",
+   "psych_trigger": "identification (age), defiance/humor, social proof",
+   "pain": "being told to slow down at your age",
+   "solution": "keeps moving: comebacks shown by 4 s",
+   "sound": "upbeat music",
+   "text_style": "white bold rounded sans center stack, CTA keyword yellow",
+   "cut_rhythm": "single handheld take",
+   "emotion": "pride, defiance",
+   "interaction_ask": "comment keyword ENERGY",
+   "our_fit": "MSL Ray, '61.' label, tank top, different loft; same 3 text beats and timings; Comment ENERGY (live) -> NAD+ approved fact + doctor line in DM; no review-count claim unless true for our product",
+   "comments_per_1k": 3.86,
+   "is_per_1k": 124,
+   "rank": 2,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+  },
+  {
+   "id": "VH-1218-M3",
+   "url": "https://www.instagram.com/reel/Dg3jqBBsIz2/",
+   "creator": "genxhealthsuccess",
+   "views": 2349000,
+   "likes": 26500,
+   "comments": 372,
+   "shares": 31524,
+   "ig_seen_dec18": {
+    "likes": 26500,
+    "comments": 372,
+    "reposts": 1824,
+    "sends": 29700
+   },
+   "posted": "2026-12-13",
+   "length_s": 7,
+   "outlier": "1607x",
+   "hook_text": "'GEN X AT CHRISTMAS DEFINED' title in caps over a decorated tree (teal and pink baubles, striped ribbon)",
+   "hook_spoken": "none (Last Christmas instrumental)",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "slow push on a decorated Christmas tree, gifts below",
+     "framing": "static/slow push, full frame",
+     "text": "title top third white bold caps; ~20 centered white bold lines with drop shadow below it",
+     "spoken": ""
+    }
+   ],
+   "script": "On screen, in order: GEN X AT CHRISTMAS DEFINED / Currently ages 46-61. / Still wants Christmas magic. / Has been in charge of making the Christmas magic since 1998. / Still waiting for someone to take over. / Holiday spirit of an 8-year-old. / Knees of an 85-year-old. / Financial anxiety of a Victorian widow, now paying for university tuition AND Christmas dinner for her parents. / Overstimulated. / Overbooked. / Overheated. (It's not the fireplace) / Wants to be invited to the Christmas party. / Prays it's cancelled. / Coffee by day. / Magnesium by night. Plus melatonin. / And a heating pad. / Retired the elf years ago. / Still buys stocking stuffers for \"kids\" who are 20. / Still thinks Home Alone came out 15 yrs ago. (It's been 36) / Remembers circling her whole Christmas list in the Sears Wish Book. / Making core memories for everyone while forgetting why she walked into the kitchen. / Just wants a silent night. Literally.",
+   "caption": "Sears Wish Book nostalgia line -> peri/menopause + grown kids + aging parents + husband list -> 'But we'll pull it off. We always do.' -> 'Tag your midlife bestie...' -> follow reason 'midlife stuff we're all thinking and nobody's saying'",
+   "sales_tactic": "none (reach + follows via tags/sends)",
+   "psych_trigger": "identification (exact age band), humor, nostalgia",
+   "pain": "carrying all the holiday load in midlife",
+   "solution": "being seen + 'we'll pull it off' (emotional, in caption)",
+   "sound": "Last Christmas (instrumental), use a platform-licensed holiday instrumental",
+   "text_style": "white bold sans caps title, white bold sentence-case lines, drop shadow, centered",
+   "cut_rhythm": "one 7 s shot",
+   "emotion": "recognition, humor",
+   "interaction_ask": "tag/send to a friend",
+   "our_fit": "MSL text reel: different tree/room background (no avatar needed, or Joan out of focus in the background), same title and lines; drop 'Plus melatonin' and keep magnesium as a mention only (no claim); 'Sears Wish Book' kept (nostalgia, not a brand pitch) or swapped for 'the Christmas catalog'; caption 'Tag your midlife bestie' + MSL follow reason",
+   "comments_per_1k": 0.16,
+   "is_per_1k": 52,
+   "rank": 3,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+  },
+  {
+   "id": "VH-1218-M4",
+   "url": "https://www.instagram.com/reel/Dg7ctsah88L/",
+   "creator": "mayabryant.wellness (AI content)",
+   "views": 79000,
+   "likes": 1201,
+   "comments": 515,
+   "shares": 396,
+   "ig_seen_dec18": {
+    "likes": 1201,
+    "comments": 515,
+    "reposts": 39,
+    "sends": 357
+   },
+   "posted": "2026-12-14",
+   "length_s": 25,
+   "outlier": "6.9x",
+   "hook_text": "woman in glasses and a purple cap holds two lemon halves to camera over a steel pot; captions 'The number one'",
+   "hook_spoken": "The number one [thing I make every winter] ...",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "lemon halves held to lens over a pot of water",
+     "framing": "selfie close-up",
+     "text": "center white captions word-by-word",
+     "spoken": "The number one ..."
+    },
+    {
+     "t": "4-16",
+     "seen": "lemons, ginger and garlic in the simmering pot, she leans in",
+     "framing": "selfie low angle over the stove",
+     "text": "captions ('for 10 minutes.')",
+     "spoken": "[add lemons, ginger, garlic] ... for 10 minutes."
+    },
+    {
+     "t": "16-25",
+     "seen": "holds a glass mug of the yellow drink at the counter; a clear anatomy model and a small tree behind",
+     "framing": "selfie medium",
+     "text": "captions ('send')",
+     "spoken": "... send this to someone you love."
+    }
+   ],
+   "script": "Partial: 'The number one [...] ... for 10 minutes. ... send [this to someone you love].' 19:41 run: read the remaining lines.",
+   "caption": "'Share this with someone you love ❤️' + #health #usa",
+   "sales_tactic": "share ask (reach); no product",
+   "psych_trigger": "care/love (send to someone), curiosity ('number one')",
+   "pain": "winter colds and feeling run down (implied)",
+   "solution": "warm lemon-ginger pot drink made in 10 minutes",
+   "sound": "voice",
+   "text_style": "white bold sans word-by-word center",
+   "cut_rhythm": "3 selfie shots",
+   "emotion": "comfort, care",
+   "interaction_ask": "send + comment",
+   "our_fit": "MSL Linda in a different winter kitchen, 'my number one evening drink every winter', no immune/cure claims (6.1); end 'Send this to someone you love' + Comment WINDDOWN",
+   "comments_per_1k": 6.52,
+   "is_per_1k": 63,
+   "rank": 4,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+  }
+ ]
+}

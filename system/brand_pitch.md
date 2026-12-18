@@ -112,6 +112,27 @@ buy on education. Angle: a Property Playbook Story collab / referral swap betwee
 public; any referral fee only through R.T Commercial, D-071). Page: David's FB Story. Status: HOLD (vet licence,
 reviews, area overlap with the Treasure Coast).
 
+## Pitch drafts - Dec 18 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts, David sends, rates/deals stay with David)
+### MoxieLash (moxielash.com, glue-free magnetic/self-adhesive lashes, GBL) - 5+ creatives running 139-390 d, incl. a creator demo 390 d
+Why: a lash brand paying for over a year on "no glue, no appointment" convenience, aimed at women who want easy eyes = the GBL
+audience and our "no steady hand needed" angle. Angle: sponsored or affiliate GBL "easy eyes after 50" reel (labeled cast, AI
+label, paid-partnership label), their own claims only, no before/after promises. No conflict with Solae (brows, not lashes).
+Page: GBL IG/FB. Proof: GBL IG keyword-DM rate + best brow reel. Status: DRAFT (vet reviews/billing complaints and a real
+partnerships contact first; no send).
+### wisp (hellowisp.com, women's health brand selling creatine for women, MSL) - ad running 127 d
+Why: a women's health brand paying 4 months for "creatine formulated for women" = the exact D-085 creatine lane. Angle: MSL
+"strength after 50" sponsored post in the D-085 shape (routine first, creatine as one habit, approved creatine lines only).
+Conflict check: ArtNaturals Creatine Gummies is our STRONG affiliate -> pitch only if David wants a second creatine partner.
+Page: MSL IG/FB. Status: HOLD (vet: telehealth brand, check reviews and that the product is OTC; conflict decision is David's).
+### Colorescience (colorescience.com, mineral SPF makeup, GBL) - creator ad running 158 d, one creative in 2 ads
+Why: a 5-month creator-whitelisted ad ("a full face of makeup using sunscreen") = the brand pays creators for makeup-routine
+reels, our GBL 40+ format. Angle: creator-style GBL "my 3-step winter face" reel with their product as one step; their claims
+only; no skin-result promises. Page: GBL IG/FB. Status: DRAFT (vet contact and creator program; no send).
+### Not pitched (Dec 18)
+- Statewide Windows & Doors (187 d), Gulfside Windows & Doors (221 d), Wrights Impact (165 d): local contractors -> Story proof
+  only (no paid partnership on David's personal Story). Florida Longterm Rentals (784 d): a competing manager -> not pitched.
+- AlgaeCal via a physician (85 d, "diagnosed with significant bone loss"): medical framing -> never partner (Part 6.1).
+
 ### Seen and not pitched (Dec 16)
 - Dec 17: SPNutrition magnesium (111 d), Nature's Bounty (248 d): supplement claims -> HOLD, not drafted. We Heart
   Nutrition (339-471 d): fronted by a political public figure -> not pitched. Heritage Roofing (104 d), Talbot Companies
