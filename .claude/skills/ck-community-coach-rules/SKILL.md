@@ -1,0 +1,57 @@
+---
+name: ck-community-coach-rules
+description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019, Dec 18 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
+---
+
+# Community coach rules (SRC-019, D-105)
+
+Source: facelessaipages.com (Circle), read Dec 18 2026 in David's Chrome: Content Innovation (70 posts), Health/Beauty
+Content Reviews (coach Tane Oakley, 179 review videos in the latest 200 health submissions; sample transcribed),
+Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, Steps 1-3, Courses (80 lessons).
+
+## 1. Pre-post checklist (what the coach fixes again and again)
+1. Keyword in quotes in the caption: Comment "ENERGY" / "STRONG" / "RADIANT" / "BROWS".
+2. The keyword line sits directly under the product item in the habit list, and again at the end.
+3. Under the product mention, add one or two lines of VALUE about the product (what it is, why it matters), not just
+   "comment for the link".
+4. On-screen CTA = "Read caption" for the last ~3 s (replace other on-screen CTAs with it on middle-funnel posts).
+5. Text on screen a little smaller than feels natural; two lines at a time beats one huge line.
+6. Stay on the done-for-you style you are copying: no extra effects or odd transitions (wave wipes etc.).
+7. Seasonal sound is fine (Christmas music in December).
+
+## 2. Viral vs flop: the small details (2.6M-view vs 1,000-view comparison)
+- Voice must sound natural; no robotic echo. A robotic voice kills watch time.
+- Same pacing as the original: if ours feels like slow motion, re-time it.
+- Match the original's caption choices (none on the opening if they had none; smaller, two-line captions).
+- Clean sound effects (clicks, whooshes) matched to the action.
+- Same framing/zoom as the original; nothing touching the edges.
+- Smooth transitions; any lag between scenes is a drop-off point.
+
+## 3. Instagram take-down rule (announcement Nov 24 2026)
+Real creators can enroll in Instagram's content protection and report recreations. For a REAL-creator reference:
+new setting (different place), new clothing, slightly new camera angle, new music (unless the moves are on the beat),
+no on-screen text from the original. AI-page references may keep the setting. Skill ck-genjutsu-craft has the prompt.
+
+## 4. Page game plan (to $10k/month)
+Math: revenue = link clicks x conversion (e-commerce 1-3%). Two levers:
+- **More link clicks:** double down on proven content, test new styles, a clear CTA that states the benefit, DM
+  follow-ups on a delay after the first link, answer DM questions by hand (hottest leads), retarget with Stories,
+  Highlights, pinned posts.
+- **Higher conversion:** content that matches the product's problem (content-product congruency); test a new product
+  only after 1,000 link clicks; build an email list; later your own branded product and a product ladder.
+
+## 5. What the wins and interviews show
+- Facebook drives most sales for health pages; post every reel on Facebook too.
+- NAD+ is the main seller; creatine sells too; NAD+ + creatine on the same reel has produced sales.
+- Pages get restricted or blocked (Facebook reach block, Instagram message ban for new pages DMing). Warm new pages
+  before DMs; keep posting through dry spells (one student's page sat at 0 followers for a month before 369K).
+- Interviewed earners: one product the audience wants, 1-3 posts a day, ~30 min a video, goals in steps ($1k first).
+
+## 6. December Beauty Bonus (Dec 1-31, beauty product videos only)
+- Beat your best month: +10% commission (60% instead of 50%) on revenue above your best month (minimum $500).
+- Most posts: $500 to the creator with the most product videos across Instagram + Facebook + TikTok (the same video on
+  3 platforms counts 3).
+- Biggest revenue jump: $500.
+- Best new concept (top 3): a format not in the winning content doc that went viral; submit in the beauty chat/form.
+GBL action: post every Solae product video on all three platforms (TikTok with the branded-content toggle), keep the
+volume up to Dec 31, and submit any new-concept post that passes 50K views.

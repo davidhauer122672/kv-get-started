@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.55, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.56, 2026-12-18) — LIVING DOCUMENT
 
 > **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
 > David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
@@ -123,6 +123,7 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    Health (D-103): MSL/GBL references also from the SRC-018 pack; middle-funnel captions are numbered habit lists with the
    product as one item (skills ck-supplement-dfy-library, ck-nad-dfy-library, ck-creatine-dfy-library, ck-health-funnel-loop,
    ck-supplement-ranking for ranking tests, ck-genjutsu-craft for Higgsfield renders).
+   Community rules (D-105): every MSL/GBL caption and video passes skill ck-community-coach-rules before queueing.
    Each recreate is judged against its reference's numbers. The D-092 80% duel quota is lifted: the format follows the
    winning reference. We render everything ourselves; never the creator's footage file, voice, audio, face or characters.
 6. Series and growth rules: comparison core (G1), one named send line per video and checklist end frame on
@@ -430,6 +431,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.48 | 2026-12-16 | D-097 Facebook product links in captions (fb_links.py; qa_check top-funnel exception on Facebook); no new subscriptions/plans; refine-only until further notice; store page cancelled | David, Dec 16 7:24 AM |
 | 1.49 | 2026-12-16 | D-098: D-083 freeze lifted; reaction-bridge test + IG Trial Reels start (first posts Dec 17); copy rule changed (Part 4.5, 6.5, Part 14) | David, Dec 16 7:36 AM |
 | 1.50 | 2026-12-16 | D-099: GBL rate card approved (pitches this week, each send shown to David); Facebook first comments stopped; Whop payout connected; GTA Instagram sound route to find | David, Dec 16 11:43 AM |
+| 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.55 | 2026-12-18 | D-104: human on the loop (CEO/Brain approve, David spends); first-person AI lines, course health wording, course keywords, Genjutsu with the viral reel as motion reference | David, Dec 18 6:10 AM |
 | 1.54 | 2026-12-18 | D-103: SRC-018 health DFY libraries (NAD+, creatine, ranking): 6 skills, 37 references, habit-list caption model | David, Dec 18 5:42 AM |
 | 1.53 | 2026-12-18 | D-102: SRC-017 Brow Selfie Try-On skill; GBL brow 80/20 split, Facebook first | David, Dec 18 5:27 AM |
