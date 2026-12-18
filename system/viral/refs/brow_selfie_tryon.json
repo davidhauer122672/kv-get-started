@@ -1,0 +1,157 @@
+{
+ "source": "SRC-017 (course brief Dec 15 2026, read Dec 18)",
+ "library_id": "B-SELFIE-1",
+ "skill": "ck-brow-selfie-tryon",
+ "refs": [
+  {
+   "id": "SRC017-REF1",
+   "url": "https://www.facebook.com/reel/1157671283649767",
+   "creator": "(course reference 1)",
+   "views": "not shown on Facebook (sister posts 700K-880K per the Loom)",
+   "likes": 7900,
+   "comments": 2400,
+   "shares": 304,
+   "length_s": 17,
+   "beats": [
+    {
+     "t": "0-3.2",
+     "seen": "woman in her own bedroom, phone selfie at arm's length, points at one thin faded brow",
+     "framing": "selfie close-up, handheld",
+     "text": "hook line top third",
+     "spoken": "deadline + 'my brows look like this'"
+    },
+    {
+     "t": "3.2-3.9",
+     "seen": "glances down at the stamp powder",
+     "framing": "same",
+     "text": "hook stays",
+     "spoken": "'Fine. Quick fix.'"
+    },
+    {
+     "t": "3.9-5.5",
+     "seen": "holds the stamp up to the lens",
+     "framing": "same",
+     "text": "",
+     "spoken": ""
+    },
+    {
+     "t": "5.5-8.2",
+     "seen": "presses the stamp on the first brow",
+     "framing": "same",
+     "text": "",
+     "spoken": "'tap tap tap'"
+    },
+    {
+     "t": "8.2-9.6",
+     "seen": "stamp lifts away, first brow done",
+     "framing": "same",
+     "text": "",
+     "spoken": "small reaction"
+    },
+    {
+     "t": "9.6-11.7",
+     "seen": "turns her head to show the new brow",
+     "framing": "same",
+     "text": "",
+     "spoken": "'Other side.'"
+    },
+    {
+     "t": "11.7-15.3",
+     "seen": "presses the second brow",
+     "framing": "same",
+     "text": "",
+     "spoken": ""
+    },
+    {
+     "t": "15.3-17",
+     "seen": "both brows done, big smile to camera",
+     "framing": "same",
+     "text": "bottom CTA bar last 3-4 s",
+     "spoken": "joke payoff (the deadline no longer matters)"
+    }
+   ],
+   "hook_text": "frame 1: she points at her thin brow while saying the deadline line",
+   "script": "Deadline hook ('he's picking me up in five and my brows look like this'), 'Fine. Quick fix.', 'tap tap tap', 'Other side.', payoff 'now he could be late'. One continuous shot.",
+   "sales_tactic": "comment keyword BROWS -> product link by DM (IG); Facebook: caption link",
+   "pain": "brows too thin and faded with no time to fix them",
+   "solution": "two stamps, fuller-looking brows in seconds, shown on camera with no cuts",
+   "psych_trigger": "identification + time-pressure relief + one-shot proof (no cuts = believable) + humor payoff",
+   "music": "talking over a trending or Christmas sound bed"
+  },
+  {
+   "id": "SRC017-REF2",
+   "url": "https://www.facebook.com/reel/1831065621441532",
+   "creator": "(course reference 2)",
+   "views": "not shown on Facebook",
+   "likes": 8000,
+   "comments": 822,
+   "shares": 242,
+   "length_s": 15,
+   "beats": [
+    {
+     "t": "0-3.2",
+     "seen": "woman in her own bedroom, phone selfie at arm's length, points at one thin faded brow",
+     "framing": "selfie close-up, handheld",
+     "text": "hook line top third",
+     "spoken": "deadline + 'my brows look like this'"
+    },
+    {
+     "t": "3.2-3.9",
+     "seen": "glances down at the stamp powder",
+     "framing": "same",
+     "text": "hook stays",
+     "spoken": "'Fine. Quick fix.'"
+    },
+    {
+     "t": "3.9-5.5",
+     "seen": "holds the stamp up to the lens",
+     "framing": "same",
+     "text": "",
+     "spoken": ""
+    },
+    {
+     "t": "5.5-8.2",
+     "seen": "presses the stamp on the first brow",
+     "framing": "same",
+     "text": "",
+     "spoken": "'tap tap tap'"
+    },
+    {
+     "t": "8.2-9.6",
+     "seen": "stamp lifts away, first brow done",
+     "framing": "same",
+     "text": "",
+     "spoken": "small reaction"
+    },
+    {
+     "t": "9.6-11.7",
+     "seen": "turns her head to show the new brow",
+     "framing": "same",
+     "text": "",
+     "spoken": "'Other side.'"
+    },
+    {
+     "t": "11.7-15.3",
+     "seen": "presses the second brow",
+     "framing": "same",
+     "text": "",
+     "spoken": ""
+    },
+    {
+     "t": "15.3-17",
+     "seen": "both brows done, big smile to camera",
+     "framing": "same",
+     "text": "bottom CTA bar last 3-4 s",
+     "spoken": "joke payoff (the deadline no longer matters)"
+    }
+   ],
+   "hook_text": "frame 1: she points at her thin brow while saying the deadline line",
+   "script": "Deadline hook ('he's picking me up in five and my brows look like this'), 'Fine. Quick fix.', 'tap tap tap', 'Other side.', payoff 'now he could be late'. One continuous shot.",
+   "sales_tactic": "comment keyword BROWS -> product link by DM (IG); Facebook: caption link",
+   "pain": "brows too thin and faded with no time to fix them",
+   "solution": "two stamps, fuller-looking brows in seconds, shown on camera with no cuts",
+   "psych_trigger": "identification + time-pressure relief + one-shot proof (no cuts = believable) + humor payoff",
+   "music": "talking over a trending or Christmas sound bed"
+  }
+ ]
+}

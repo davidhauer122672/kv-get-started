@@ -24,7 +24,9 @@ daily ViralHunter run at 17:47). ck-str-plan-mgr assigns ONE reference per video
 with skill ck-viral-recreate (same length, beats, shot order, text style, script and sales move; only the avatar's
 race/look and the background change); ck-qac-original checks the copy is close AND that no footage, voice, audio or
 face was reused. qa_check blocks items without reference{url,views,comments,likes,length_s,hook_text,beats,script,
-sales_tactic}, matching beats/length, copy_changes, pain, solution and psych_trigger. If fewer references qualify than
+sales_tactic}, matching beats/length, copy_changes, pain, solution and psych_trigger. GBL (D-102): 1 Facebook slot a day is the Brow Selfie Try-On (skill ck-brow-selfie-tryon, pack
+system/viral/refs/brow_selfie_tryon.json); the other GBL brow videos stay on the proven store-approach formats (80/20).
+If fewer references qualify than
 slots, recreate the best reference again with a different cast member and background rather than fall back to old
 formats.
 ck-ana-mgr (metrics) → ck-ana-analyst (scores) → ck-ana-remake (G5 briefs) → ck-str-plan-mgr (tomorrow's grid) →

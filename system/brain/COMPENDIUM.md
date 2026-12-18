@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.52, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.53, 2026-12-18) — LIVING DOCUMENT
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
 labels, posts, replies to or measures. Every bot reads it first. Detailed how-to files (listed in Part 16) carry the
@@ -108,6 +108,8 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    psychological grip (`psych_trigger`), the pain made apparent and its solution inside the video, and a selling CTA.
    References (D-101): any interaction-qualified library entry that is fresh or expiring (standard tier included), or our own
    RISING post (P-031, >= 2,000 views or riser proof).
+   GBL brow stamp 80/20 (D-102): 80% proven store-approach formats; 20% Talking Selfie Try-On (skill ck-brow-selfie-tryon),
+   1 Facebook slot a day + Instagram trial reels.
    Each recreate is judged against its reference's numbers. The D-092 80% duel quota is lifted: the format follows the
    winning reference. We render everything ourselves; never the creator's footage file, voice, audio, face or characters.
 6. Series and growth rules: comparison core (G1), one named send line per video and checklist end frame on
@@ -415,5 +417,6 @@ bots `.claude/agents/ck-*.md`.
 | 1.48 | 2026-12-16 | D-097 Facebook product links in captions (fb_links.py; qa_check top-funnel exception on Facebook); no new subscriptions/plans; refine-only until further notice; store page cancelled | David, Dec 16 7:24 AM |
 | 1.49 | 2026-12-16 | D-098: D-083 freeze lifted; reaction-bridge test + IG Trial Reels start (first posts Dec 17); copy rule changed (Part 4.5, 6.5, Part 14) | David, Dec 16 7:36 AM |
 | 1.50 | 2026-12-16 | D-099: GBL rate card approved (pitches this week, each send shown to David); Facebook first comments stopped; Whop payout connected; GTA Instagram sound route to find | David, Dec 16 11:43 AM |
+| 1.53 | 2026-12-18 | D-102: SRC-017 Brow Selfie Try-On skill; GBL brow 80/20 split, Facebook first | David, Dec 18 5:27 AM |
 | 1.52 | 2026-12-18 | D-101: D-100 gate accepts interaction-qualified standard-tier references and own risers (P-031); 4 held M4 videos released | David, Dec 18 5:31 AM |
 | 1.51 | 2026-12-17 | D-100: daily ViralHunter reference packs; close-copy rule (avatar race/look + background only); mandatory hook, psych grip, pain+solution, selling CTA; D-092 duel quota lifted; qa_check reference gate from Dec 18 | David, Dec 17 1:31 AM |

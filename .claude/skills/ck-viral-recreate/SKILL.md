@@ -17,6 +17,9 @@ is copied. Results are judged against the reference's numbers.
 - The reference must be the same kind of video we can render: a person or AI character talking, demoing or reacting.
   If the winners in a bucket are not duels, we do not make duels for that bucket.
 
+- GBL brow stamp: also use the standing pack system/viral/refs/brow_selfie_tryon.json (SRC-017, skill
+  ck-brow-selfie-tryon) for the daily Facebook innovation slot (D-102, 80/20 split).
+
 ## 2. Break it down (reference pack, one JSON object per reference)
 url, creator, views, likes, comments, shares, posted, length_s, hook_text (frame 1 words), hook_spoken (first line),
 beats (one per shot: seconds, what is seen, camera/framing, on-screen text and its position, spoken line),

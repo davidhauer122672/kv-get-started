@@ -7,6 +7,9 @@ Library ids: beauty B02 (TOP, 7.6M, fresh to Jan 29 2027) and B13-B16 (no view c
 alone). Until David supplies views or one of our posts rises, B13-B16 run only as the BODY under a usable hook from
 skill ck-vs-hooks (format_id = the hook's id) or as a B01-B04 remake. B02 can be produced as its own format.
 
+**80/20 (D-102, Dec 18):** these styles are the 80% that keeps working. The 20% innovation lane is the Talking Selfie
+Try-On (skill ck-brow-selfie-tryon, library B-SELFIE-1): 1 GBL Facebook slot a day, Instagram as a trial reel.
+
 ## Fixed rules (BRAIN.md gates win)
 - Our own AI cast only (cast.md: Dee, Kayla, Evelyn for GBL), labeled "AI-generated demo" on screen; platform AI label.
 - Product shots: Solae plain product photos or a clearly AI vanity shot; never Solae's models or before/after images.

@@ -1516,6 +1516,33 @@
     "usable": false,
     "interaction_score": 7895,
     "interaction_check": "interaction qualified"
+   },
+   {
+    "id": "B-SELFIE-1",
+    "account": "course reference (SRC-017)",
+    "age": "<1w",
+    "outlier": "n/a (views hidden on FB)",
+    "views": "not shown",
+    "url": "https://www.facebook.com/reel/1157671283649767",
+    "hook": "deadline + 'my brows look like this' -> quick fix",
+    "cta": "Comment BROWS",
+    "category": "beauty",
+    "page": "GBL",
+    "format": "Short Talking Selfie Try-On (one shot, 17 s)",
+    "recipe": "ck-brow-selfie-tryon",
+    "bucket": "Beauty",
+    "captured": "2026-12-18",
+    "est_posted": "2026-12-12",
+    "expires": "2027-01-26",
+    "status": "fresh",
+    "tier": "standard",
+    "usable": false,
+    "bottom_only": false,
+    "interaction_check": "interaction qualified",
+    "likes": "7,900",
+    "comments": "2,400",
+    "engagement_captured": "2026-12-18",
+    "note": "D-101/D-102: usable for D-100 recreates (interaction qualified); 20% innovation lane, Facebook first"
    }
   ],
   "health_msl": [
