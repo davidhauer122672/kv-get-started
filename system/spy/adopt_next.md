@@ -20,6 +20,8 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    running 8 PM -> 10 PM clock and 4 one-or-two duels (big light vs lamp, scroll vs paper book, cola vs caffeine-free mug, phone on
    pillow vs phone in kitchen), not a list. "Comment 1 or 2" card from second 3. Habits only, no sleep or health promises, never a
    doctor. Needs a D-100 reference pack before qa_check. Hook, caption and beats in system/spy/tiktok_trends/2026-12-17.md (Run 18:13 UTC, Top 3 #1).
+   Sound (added 2026-12-18 00:16 UTC, rescored 11/12): Chopin Nocturne No. 2 is now TikTok's #1 sound (vidIQ, 799 videos/day, +48%);
+   add it from TikTok's in-app picker at posting, else a calm piano from the Commercial Music Library (Run 00:16 UTC Dec 18, Top 3 #1).
 0b. (added 2026-12-17 03:15 UTC, score 9/12) GBL TikTok "6-week tweezer pause", 62 s: the next GBL Creator Rewards (61 s+) slot.
    Use this story structure (Week 1-6 counter, end reveal labelled "illustration") instead of a 13-round list: both 68 s list cuts got
    0-1% full watch. It replaces item 1's six-swap list for that slot. Hook "Over-plucked again?" / "6 weeks: pluck or let grow? 👇"
