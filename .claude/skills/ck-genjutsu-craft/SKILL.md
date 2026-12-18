@@ -20,9 +20,15 @@ credits per 8 s), downloads "result only", adds text in CapCut, posts.
   `media_import_url` with https://drive.google.com/uc?export=download&id=<id> (type video). Model `hf_mult_motion_control`,
   roles image_references (cast base image job id) + video_references (the import), 720p: 8 s = 56 credits, ~12 min.
   Overlay the hook with Poppins Bold, white with black stroke, centred at 40% height; AI label at 74%; "Read caption" last 2 s.
-- Genjutsu (or Genjutsu Lite) with the reel as the reference video + our cast base image; prompt: "Replace her with
-  @image1. Keep the same setting but change the colour of the room and the colour of her clothing. Remove any text on
-  screen and any other unwanted elements." 720p. Motion transfer, not object swap.
+- Genjutsu (or Genjutsu Lite) with the reel as the reference video + our cast base image. 720p. Motion transfer.
+- TAKE-DOWN RULE (course announcement Nov 24 2026, AJ Loom 3e7dc202, SRC-019): Instagram's content-protection program
+  lets real creators report recreations that look like their video. When the reference is a REAL creator (not an AI
+  page), the prompt must change: the whole setting (a different place, not a recolour), the clothing, the camera angle
+  slightly; keep only the motion and pacing. Prompt: "Replace the [man/woman] in @video1 with my avatar in @image1.
+  Change the background so it looks like a completely different place: [our setting]. Change [his/her] clothing:
+  [outfit]. Slightly change the camera angle. Keep the same motion and pacing. Remove any text on screen and any other
+  unwanted elements." Then REPLACE THE MUSIC (Instagram sound picker at posting, or our own ElevenLabs bed) unless
+  the moves are timed to the beat (dances). AI-page references (already AI) may keep the setting.
 - Credits come from the Brain-approved daily budget (D-034); only new spending needs David.
 
 ## Outfits, backgrounds, couples
