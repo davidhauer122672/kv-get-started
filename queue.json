@@ -9178,7 +9178,7 @@
   "date": "2026-12-17",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:studio-scheduled 2026-12-18 07:15 https://youtube.com/shorts/OV-q8gNYgjE (Windsor 166686 signed out; uploaded via YouTube Studio)"
   },
   "episode": "E04",
   "episode_brief": "system/kids/episodes/E04_lost_sock_scarf.md",
@@ -10153,7 +10153,7 @@
   "date": "2026-12-18",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:studio-scheduled 2026-12-18 18:15 https://youtube.com/shorts/gXeNht6yuyI (uploaded via YouTube Studio)"
   },
   "episode": "E05",
   "episode_brief": "system/kids/episodes/E05_snowflake_collector.md",
@@ -10171,5 +10171,401 @@
   "history": [
    "2026-12-17 19:41 production (Brain): built and queued; kids episode E05"
   ]
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "credits": 0,
+  "lane": "D-100",
+  "format_id": "SPY-20261217-3",
+  "hook_id": "VH-1217-M4",
+  "format_source": {
+   "library_id": "SPY-20261217-3",
+   "outlier": "157,934 views, 9,048 likes, 763 comments, 12x (https://www.instagram.com/reel/DgyKI0ponXf/)",
+   "recipe": "D-100 close copy (ck-viral-recreate); released under D-101 (interaction-qualified standard tier)"
+  },
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "beats": [
+   "0-2.5",
+   "2.5-5.5",
+   "5.5-7",
+   "7-9",
+   "9-11.3"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+   "views": 157934,
+   "likes": 9048,
+   "comments": 763,
+   "length_s": 11,
+   "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+     "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+     "text": "center: 'At 68...'"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "5.5-7",
+     "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "7-9",
+     "seen": "buttons the coat, confident stance, hand to chin",
+     "framing": "same",
+     "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+    },
+    {
+     "t": "9-11.3",
+     "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+     "framing": "same",
+     "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+    }
+   ],
+   "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+   "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+   "pain": "after 60 life gets smaller: less energy, less effort, less style",
+   "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+   "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)"
+  },
+  "emotion": "pride",
+  "ai_host": true,
+  "cover_offset_ms": 600,
+  "perfection_check": "3 stills checked at render (Dec 17 19:41): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "pain": "after 50 life starts to feel smaller: less energy, less effort, less style",
+  "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+  "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)",
+  "channel": "instagram",
+  "slot": "12:20",
+  "funnel": "middle",
+  "cast": "Linda",
+  "ab_pair": "2026-12-18-A",
+  "ab_arm": "Linda",
+  "length_s": 11.0,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JA18I_d18_up.mp4",
+  "id": "MSL_JA18I",
+  "page": "MSL",
+  "category": "health",
+  "keyword": "ENERGY",
+  "ad": false,
+  "affiliate": false,
+  "platforms": {
+   "instagram": "pending"
+  },
+  "interaction_ask": "comment: ENERGY for the free evening energy list",
+  "caption": "At 60, they hand you a smaller life. I went the other way. \u26a1\nLess energy, less effort, less style? Linda handed it right back: one small evening habit at a time.\nWant the list she follows? Comment ENERGY and we'll DM you the free evening energy checklist. Follow first so the message can reach you.\nAI-generated video. Linda is an AI character.\n#over50 #agingwell #eveninghabits #energyafter50\nGeneral education, not medical advice.",
+  "first_comment": "At 60, they hand you a smaller life. Comment ENERGY for the free evening energy checklist, by DM. Follow first so it lands."
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "credits": 0,
+  "lane": "D-100",
+  "format_id": "SPY-20261217-3",
+  "hook_id": "VH-1217-M4",
+  "format_source": {
+   "library_id": "SPY-20261217-3",
+   "outlier": "157,934 views, 9,048 likes, 763 comments, 12x (https://www.instagram.com/reel/DgyKI0ponXf/)",
+   "recipe": "D-100 close copy (ck-viral-recreate); released under D-101 (interaction-qualified standard tier)"
+  },
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "beats": [
+   "0-2.5",
+   "2.5-5.5",
+   "5.5-7",
+   "7-9",
+   "9-11.3"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+   "views": 157934,
+   "likes": 9048,
+   "comments": 763,
+   "length_s": 11,
+   "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+     "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+     "text": "center: 'At 68...'"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "5.5-7",
+     "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "7-9",
+     "seen": "buttons the coat, confident stance, hand to chin",
+     "framing": "same",
+     "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+    },
+    {
+     "t": "9-11.3",
+     "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+     "framing": "same",
+     "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+    }
+   ],
+   "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+   "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+   "pain": "after 60 life gets smaller: less energy, less effort, less style",
+   "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+   "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)"
+  },
+  "emotion": "pride",
+  "ai_host": true,
+  "cover_offset_ms": 600,
+  "perfection_check": "3 stills checked at render (Dec 17 19:41): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "pain": "after 50 life starts to feel smaller: less energy, less effort, less style",
+  "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+  "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)",
+  "channel": "facebook",
+  "slot": "12:20",
+  "funnel": "middle",
+  "cast": "Joan",
+  "ab_pair": "2026-12-18-A",
+  "ab_arm": "Joan",
+  "length_s": 11.0,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JA18F_d18_up.mp4",
+  "id": "MSL_JA18F",
+  "page": "MSL",
+  "category": "health",
+  "ad": true,
+  "affiliate": true,
+  "platforms": {
+   "facebook": "pending"
+  },
+  "interaction_ask": "comment: which \"smaller life\" rule are you done with?",
+  "caption": "#ad At 60, they hand you a smaller life. Joan went the other way. \u26a1\n#ad The liposomal NAD+ we feature (affiliate link): https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas\nLess energy, less effort, less style? She handed it right back, one small evening habit at a time.\nWhich \"act your age\" rule are you done with? Tell us below \ud83d\udc47\nFollow Mind & Sleep Lab for a new evening habit every night.\nAI-generated video. Joan is an AI character.\nNAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nGeneral education, not medical advice.",
+  "fb_product": "energy",
+  "history": [
+   "2026-12-18 05:33 D-097 fb_links: energy link added to caption"
+  ]
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "credits": 0,
+  "lane": "D-100",
+  "format_id": "SPY-20261217-3",
+  "hook_id": "VH-1217-M4",
+  "format_source": {
+   "library_id": "SPY-20261217-3",
+   "outlier": "157,934 views, 9,048 likes, 763 comments, 12x (https://www.instagram.com/reel/DgyKI0ponXf/)",
+   "recipe": "D-100 close copy (ck-viral-recreate); released under D-101 (interaction-qualified standard tier)"
+  },
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "beats": [
+   "0-2.5",
+   "2.5-5.5",
+   "5.5-7",
+   "7-9",
+   "9-11.3"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+   "views": 157934,
+   "likes": 9048,
+   "comments": 763,
+   "length_s": 11,
+   "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+     "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+     "text": "center: 'At 68...'"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "5.5-7",
+     "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "7-9",
+     "seen": "buttons the coat, confident stance, hand to chin",
+     "framing": "same",
+     "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+    },
+    {
+     "t": "9-11.3",
+     "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+     "framing": "same",
+     "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+    }
+   ],
+   "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+   "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+   "pain": "after 60 life gets smaller: less energy, less effort, less style",
+   "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+   "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)"
+  },
+  "emotion": "pride",
+  "ai_host": true,
+  "cover_offset_ms": 600,
+  "perfection_check": "3 stills checked at render (Dec 17 19:41): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "pain": "after 60 the mirror says \"tired\": dull skin, faded brows, less effort",
+  "solution": "she went the other way: one cut into a polished, glowing look; the 7-day glow list comes by DM",
+  "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)",
+  "channel": "instagram",
+  "slot": "20:20",
+  "funnel": "bottom",
+  "cast": "Linda",
+  "ab_pair": null,
+  "ab_arm": null,
+  "length_s": 10.7,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X18_d18_up.mp4",
+  "id": "GBL_X18",
+  "page": "GBL",
+  "category": "beauty",
+  "keyword": "RADIANT",
+  "ad": false,
+  "affiliate": false,
+  "platforms": {
+   "instagram": "pending"
+  },
+  "interaction_ask": "comment: RADIANT for the free 7-day glow checklist",
+  "caption": "At 60, they tell you to look \"tired\". I went the other way. \u2728\nDull skin, faded brows, less effort? Linda turned it around with small daily glow steps.\nComment RADIANT and we'll DM you the free 7-day glow checklist. Follow first so the message can reach you, and for one 30-second brow fix a day.\nAI-generated video. Linda is an AI character.\n#over60beauty #glowup #over50skincare #agingwell",
+  "first_comment": "At 60, I went the other way \u2728 Comment RADIANT for the free 7-day glow checklist, by DM. Follow first so it lands."
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "credits": 0,
+  "lane": "D-100",
+  "format_id": "SPY-20261217-3",
+  "hook_id": "VH-1217-M4",
+  "format_source": {
+   "library_id": "SPY-20261217-3",
+   "outlier": "157,934 views, 9,048 likes, 763 comments, 12x (https://www.instagram.com/reel/DgyKI0ponXf/)",
+   "recipe": "D-100 close copy (ck-viral-recreate); released under D-101 (interaction-qualified standard tier)"
+  },
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "beats": [
+   "0-2.5",
+   "2.5-5.5",
+   "5.5-7",
+   "7-9",
+   "9-11.3"
+  ],
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+   "views": 157934,
+   "likes": 9048,
+   "comments": 763,
+   "length_s": 11,
+   "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+     "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+     "text": "center: 'At 68...'"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "5.5-7",
+     "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "7-9",
+     "seen": "buttons the coat, confident stance, hand to chin",
+     "framing": "same",
+     "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+    },
+    {
+     "t": "9-11.3",
+     "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+     "framing": "same",
+     "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+    }
+   ],
+   "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+   "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+   "pain": "after 60 life gets smaller: less energy, less effort, less style",
+   "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+   "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)"
+  },
+  "emotion": "pride",
+  "ai_host": true,
+  "cover_offset_ms": 600,
+  "perfection_check": "3 stills checked at render (Dec 17 19:41): hook on frame 1 in the safe zone, text readable under 2 s, AI label on screen and in caption, clean cover, no cut-off text, no freeze frames",
+  "pain": "after 50 life starts to feel smaller: less energy, less effort, less style",
+  "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+  "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)",
+  "channel": "tiktok",
+  "slot": "20:20",
+  "funnel": "top",
+  "cast": "Joan",
+  "ab_pair": null,
+  "ab_arm": null,
+  "length_s": 10.7,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JC18T_d18_up.mp4",
+  "id": "MSL_JC18T",
+  "page": "MSL",
+  "category": "health",
+  "ad": false,
+  "affiliate": false,
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "interaction_ask": "comment: 1 or 2 (going the other way, or still deciding)",
+  "caption": "aging after 60: when they hand you a smaller life, go the other way \u26a1\nLess energy, less effort, less style? Joan handed it right back.\nComment 1 = I'm going the other way too, 2 = still deciding \ud83d\udc47\nFollow for a new evening habit every night\nAI-generated video. Joan is an AI character.\n#over60 #agingwell #glowup #over50women\nGeneral education, not medical advice."
  }
 ]

@@ -9,6 +9,9 @@ import json, os, re, sys, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIB = json.load(open(os.path.join(ROOT, 'system', 'formats_library.json')))
 USABLE = {e['id']: e for sec in LIB['sections'].values() for e in sec if e.get('usable')}
+# D-101 (David Dec 18 5:31 AM approved): D-100 items may also recreate interaction-qualified standard-tier references that are fresh or expiring
+USABLE_D100 = {e['id']: e for sec in LIB['sections'].values() for e in sec
+               if e.get('interaction_check') == 'interaction qualified' and e.get('status') in ('fresh', 'expiring')}
 BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversing|prevent(s|ed|ing)?|heal(s|ed)?|guarantee[sd]?)\b', re.I)
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
@@ -18,6 +21,12 @@ D100 = '2026-12-18'  # D-100 (David Dec 17 1:31 AM): every MSL/GBL video is a cl
 D086 = '2026-12-15'  # D-086 hook/emotion/interaction/perfection fields required on new items
 EMOTIONS = {'curiosity', 'surprise', 'relief', 'humor', 'nostalgia', 'belonging', 'pride', 'hope', 'satisfaction'}  # positive pulls only; no fear-mongering or shame
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'STRONG'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
+
+def _num(v):
+    s = str(v or '0').replace(',', '').strip().upper()
+    mult = 1000 if s.endswith('K') else 1000000 if s.endswith('M') else 1
+    try: return float(s.rstrip('KM')) * mult
+    except ValueError: return 0
 
 def check(it):
     E, W = [], []
@@ -49,7 +58,9 @@ def check(it):
     # D-100 (David Dec 17 1:31 AM): close copy of ONE viral reference; only the avatar (race/look) and background change
     if page in ('MSL', 'GBL') and str(it.get('date') or '') >= D100 and not str(it.get('brain') or '').startswith('approved') and it.get('format') != 'carousel':
         ref = it.get('reference') or {}
+        own_riser = ref.get('own_riser') and (_num(ref.get('views')) >= 2000 or ref.get('riser_proof'))  # P-031/D-101: our own RISING post may be the reference
         for k in ('url', 'views', 'comments', 'likes', 'length_s', 'hook_text', 'beats', 'script', 'sales_tactic'):
+            if own_riser and k in ('comments', 'likes'): continue
             if not ref.get(k): E.append(f'D-100: reference.{k} missing (every video recreates one named viral reference)')
         if ref.get('beats') and it.get('beats') and len(it['beats']) != len(ref['beats']):
             E.append(f"D-100: beat count {len(it['beats'])} differs from the reference's {len(ref['beats'])} (copy the shot order 1:1)")
@@ -97,9 +108,10 @@ def check(it):
     fid = it.get('format_id')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif page == 'NT': pass  # D-088: our own original series, judged by its own scoreboard
-    elif fid not in USABLE and not it.get('legacy_format'): E.append(f'format_id {fid} is not a usable top-tier format')
+    elif fid not in USABLE and not it.get('legacy_format') and not (page in ('MSL', 'GBL') and str(it.get('date') or '') >= D100 and (fid in USABLE_D100 or (it.get('reference') or {}).get('own_riser'))):
+        E.append(f'format_id {fid} is not a usable top-tier format (or an interaction-qualified D-100 reference)')
     elif it.get('legacy_format'): W.append(f'legacy format {fid} (queued before TOP FORMATS ONLY)')
-    elif USABLE[fid].get('bottom_only') and it.get('funnel') != 'bottom': E.append(f'format_id {fid} is a comment-magnet format: bottom-funnel slots only (D-012)')
+    elif USABLE.get(fid, {}).get('bottom_only') and it.get('funnel') != 'bottom': E.append(f'format_id {fid} is a comment-magnet format: bottom-funnel slots only (D-012)')
     if it.get('slot') and '15:00' <= it['slot'] < '18:00': E.append('slot in the 3-6 PM dead zone')
     E += channel_errors(it)
     return E, W
