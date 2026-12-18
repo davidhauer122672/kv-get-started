@@ -15,6 +15,11 @@ credits per 8 s), downloads "result only", adds text in CapCut, posts.
 - Get the reference reel file (pack URL): in Chrome open the reel and read the video source, or use an Instagram
   downloader; Higgsfield `media_import_url` can take a direct video URL. Trim to the 7-10 s that matter (MP4 -> MOV
   if upload fails).
+- PROVEN ROUTE (Dec 18, MSL_G01I): the course's motion folder (Drive folder 11kBCsmGDJzAC9481kTvTYZJYICVlGcxt, files named
+  "<SECTION> VID n - <shortcode>.mp4") is shared with David; read a file's Drive id from the folder in Chrome, then
+  `media_import_url` with https://drive.google.com/uc?export=download&id=<id> (type video). Model `hf_mult_motion_control`,
+  roles image_references (cast base image job id) + video_references (the import), 720p: 8 s = 56 credits, ~12 min.
+  Overlay the hook with Poppins Bold, white with black stroke, centred at 40% height; AI label at 74%; "Read caption" last 2 s.
 - Genjutsu (or Genjutsu Lite) with the reel as the reference video + our cast base image; prompt: "Replace her with
   @image1. Keep the same setting but change the colour of the room and the colour of her clothing. Remove any text on
   screen and any other unwanted elements." 720p. Motion transfer, not object swap.

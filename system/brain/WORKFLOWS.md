@@ -24,7 +24,9 @@ daily ViralHunter run at 17:47). ck-str-plan-mgr assigns ONE reference per video
 with skill ck-viral-recreate (same length, beats, shot order, text style, script and sales move; only the avatar's
 race/look and the background change); ck-qac-original checks the copy is close AND that no footage, voice, audio or
 face was reused. qa_check blocks items without reference{url,views,comments,likes,length_s,hook_text,beats,script,
-sales_tactic}, matching beats/length, copy_changes, pain, solution and psych_trigger. Health (D-103): MSL/GBL health items also draw from system/viral/refs/health_dfy_src018.json; captions follow the
+sales_tactic}, matching beats/length, copy_changes, pain, solution and psych_trigger. Render (D-104): recreates use the course method, skill ck-genjutsu-craft (Drive motion folder -> media_import_url ->
+hf_mult_motion_control with the cast base image); first one shipped Dec 18 (MSL_G01I, Ray, 56 credits).
+Health (D-103): MSL/GBL health items also draw from system/viral/refs/health_dfy_src018.json; captions follow the
 habit-list model (skill ck-supplement-dfy-library), funnel job tagged with ck-health-funnel-loop, NAD+/creatine lines per
 ck-nad-dfy-library / ck-creatine-dfy-library (D-085 unchanged).
 GBL (D-102): 1 Facebook slot a day is the Brow Selfie Try-On (skill ck-brow-selfie-tryon, pack
