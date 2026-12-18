@@ -1,51 +1,636 @@
 {
  "date": "2026-12-18",
- "source": "ck-spy 06:41 run (Dec 18): ViralHunter feed (8,000 newest, D-076 + >=3x, ranked by IS per 1k) + live Instagram counts and frame reads; VH-1218-M1..M4, G1..G2",
+ "source": "ck-spy 06:41 run (Dec 18): ViralHunter feed (8,000 newest, D-076 + >=3x, ranked by IS per 1k) + live Instagram counts and frame reads; VH-1218-M1..M4, G1..G2 + 17:47 run (Dec 18): ViralHunter feed API (bucketId Beauty 1,530 videos / 43 pass D-076; Mind & Sleep Lab 708 / 12 pass, all MSL passers already in packs or cold; Health Short Form 5,237 / 113 pass, filtered to sleep/energy/mobility/food for MSL), 21 days, outlier sort; every reel checked live on Instagram and broken down frame by frame (32-frame contact sheet + burned-in captions read every 0.5-1 s); VH-1218-G3..G10, M5..M12",
  "GBL": [
   {
-   "id": "VH-1218-G1",
-   "url": "https://www.instagram.com/reel/DhDaP98xMRy/",
-   "creator": "agelessella.nad (AI-generated profile)",
-   "views": 94000,
-   "likes": 1441,
-   "comments": 625,
-   "shares": 2165,
+   "url": "https://www.instagram.com/reel/DgRuEdyyt7g/",
+   "creator": "ezekiel.charles.tips (AI content label)",
+   "bucket": "Beauty",
+   "views": 22094,
+   "likes": 1102,
+   "comments": 418,
+   "shares": 454,
    "ig_seen_dec18": {
-    "likes": 1441,
-    "comments": 625,
-    "reposts": 42,
-    "sends": 2123
+    "likes": 1102,
+    "comments": 418,
+    "reposts": 41,
+    "sends": 413
    },
-   "posted": "2026-12-17",
-   "length_s": 14,
-   "outlier": "64x",
-   "hook_text": "'I'M 6x 💃' (age partly hidden in our frame read) + 'No Botox, no ice bath / If you're between 35-65, / Start these 7 habits / before it's too late / (Read Caption)' white bold center over a dancing woman",
-   "hook_spoken": "none (music: Earth, Wind & Fire - September)",
+   "vh": {
+    "likes": 933,
+    "comments": 358,
+    "outlier": "1x"
+   },
+   "posted": "2026-11-27",
+   "length_s": 104,
+   "hook_text": "'NEVER USE A' (word-by-word caption, white bold with cyan active word, black outline, centre-low) over host holding a makeup-wipe pack beside a woman wiping her face, Target beauty aisle",
+   "hook_spoken": "Never use a makeup wipe, never put coconut oil on your face, never use a sheet mask every day, never buy a jade roller, and never ever use a face scrub.",
    "beats": [
     {
-     "t": "0-14",
-     "seen": "silver-brown-haired woman in a taupe tank and wide trousers dancing freely in a bright studio full of dancers",
-     "framing": "handheld medium-wide, follows her",
-     "text": "one static white bold block mid-frame the whole clip, '(Read Caption)' italic",
-     "spoken": ""
+     "t": "0-3",
+     "seen": "host (pink sunglasses on head, sherpa jacket) holds makeup wipes; woman beside him wipes her cheek",
+     "framing": "selfie medium two-shot, handheld, store aisle behind",
+     "text": "word captions centre-low (NEVER USE A / MAKEUP WIPE)",
+     "spoken": "Never use a makeup wipe,"
+    },
+    {
+     "t": "3-6",
+     "seen": "host holds coconut oil jar; woman pats cheeks",
+     "framing": "same two-shot, Target beauty sign behind",
+     "text": "NEVER PUT COCONUT / OIL ON YOUR FACE",
+     "spoken": "never put coconut oil on your face,"
+    },
+    {
+     "t": "6-9",
+     "seen": "woman wears a sheet mask; host holds mask pack",
+     "framing": "two-shot",
+     "text": "SHEET MASK EVERY DAY",
+     "spoken": "never use a sheet mask every day,"
+    },
+    {
+     "t": "9-12",
+     "seen": "host holds jade roller then face-scrub tube",
+     "framing": "two-shot",
+     "text": "NEVER BUY A JADE ROLLER / AND NEVER EVER USE A FACE SCRUB",
+     "spoken": "never buy a jade roller, and never ever use a face scrub."
+    },
+    {
+     "t": "12-22",
+     "seen": "host alone talking, store exterior at dusk then entrance",
+     "framing": "selfie close-up walking",
+     "text": "LADIES IF YOU'RE OVER 50 ...",
+     "spoken": "Ladies, if you're over 50, half of what you're using is working against your skin. So let me show you what actually works at Target, and whatever you do, don't skip the last one. Let's go."
+    },
+    {
+     "t": "22-32",
+     "seen": "hand picks e.l.f. Holy Hydration makeup-melting cleansing balm off shelf, opens jar",
+     "framing": "POV hand-held product close-up at shelf",
+     "text": "captions centre",
+     "spoken": "Instead of makeup wipes, a cleansing balm. e.l.f. Holy Hydration makeup melting cleansing balm. Wipes drag on thin skin and leave half your makeup behind. A balm melts it off without the tugging."
+    },
+    {
+     "t": "32-45",
+     "seen": "Neutrogena Hydro Boost hyaluronic acid jar, finger swipe texture on back of hand",
+     "framing": "POV product close-up",
+     "text": "captions",
+     "spoken": "Instead of coconut oil, hyaluronic acid. Neutrogena Hydro Boost hyaluronic acid. Coconut oil sits on top and clogs your pores. Hyaluronic acid pulls water into the skin. If your fine lines look deeper in the afternoon, that's dehydration, and this fixes it in an hour."
+    },
+    {
+     "t": "45-58",
+     "seen": "e.l.f. Bright Icon vitamin C serum, dropper drip close-up",
+     "framing": "POV macro",
+     "text": "captions",
+     "spoken": "Instead of sheet masks, vitamin C. e.l.f. Bright Icon vitamin C serum. A sheet mask is 20 minutes of glow that's gone by morning. Vitamin C every day brightens that dull grayish tone most women get after 50 and fades sun spots."
+    },
+    {
+     "t": "58-68",
+     "seen": "Good Molecules azelaic acid tube at shelf, swatch",
+     "framing": "POV",
+     "text": "captions",
+     "spoken": "Instead of a jade roller, azelaic acid. Good Molecules azelaic acid treatment. A roller does nothing for redness. Azelaic acid does. It calms the cheeks, the little bumps, the blotchy look makeup never fully covers."
+    },
+    {
+     "t": "68-78",
+     "seen": "JiYu toner pads tin, opens and lifts a pad",
+     "framing": "POV",
+     "text": "captions",
+     "spoken": "Underrated honestly. Instead of a face scrub, use JiYu toner pads. Scrub scratch up skin that's already thin, and after 50 your skin slows way down on shedding dead skin, so it just sits there. That's why you look dull and your cream stops working."
+    },
+    {
+     "t": "78-97",
+     "seen": "host back on camera with red Target cart, holding the pad tin",
+     "framing": "selfie close-up walking through aisle",
+     "text": "captions",
+     "spoken": "These have niacinamide to even out skin tone, and they gently wipe that dead layer off so everything else on this list actually works. Don't buy it here though, it's way cheaper online, especially if you're over 50 and your skin's not looking as smooth as it used to. Try these JiYu toner pads. Just look up JiYu toner pad on Amazon or just click the link in my profile."
+    },
+    {
+     "t": "97-104",
+     "seen": "host outside Target at night, front sign",
+     "framing": "selfie close-up",
+     "text": "captions",
+     "spoken": "If you want the full black anti-aging routine, comment GLOW and I'll send it to you. Just follow me first so I can message you."
     }
    ],
-   "script": "No spoken lines. On screen: I'M 6x 💃 / No Botox, no ice bath / If you're between 35-65, / Start these 7 habits / before it's too late / (Read Caption). Caption: 1. something cold on your face every single morning (ice cube, cold compress or frozen cucumber; 30 seconds and free) 2. morning sunlight before your phone (10 minutes outside) 3. water before coffee, every single morning 4. NAD+ every morning 5. omega-3s every single day 6. same bedtime every single night (in bed by 10pm) 7. moisturizer and oil every single night (+ silk pillowcase). 'start all of these now. your future self will thank you' -> 'Comment GLOW and I'll send you the exact NAD+ formula I use every morning. OR Click the link below' -> 'Save this before you forget.'",
-   "caption": "age-range hook -> 7 numbered emoji habits with one-line why -> future-self line -> keyword + link -> save ask",
-   "sales_tactic": "keyword GLOW -> NAD+ product DM + direct link",
-   "psych_trigger": "identification (35-65), urgency ('before it's too late'), admiration (joyful dancing at her age)",
-   "pain": "fear of aging badly",
-   "solution": "7 free-or-cheap daily habits, NAD+ one of them",
-   "sound": "September (Earth, Wind & Fire), use a licensed upbeat disco track",
-   "text_style": "white bold sans center block, emoji after the age, italic '(Read Caption)'",
-   "cut_rhythm": "one continuous 14 s take",
-   "emotion": "admiration, urgency",
-   "interaction_ask": "comment keyword + save",
-   "our_fit": "GBL Marisol 'I'M 54' dancing in a different studio; 'No fancy routine, no ice bath' replaces 'No Botox' (6.1); caption habits kept without skin-result claims ('de-puffs', 'tighter', 'creasing' dropped); habit 4 = NAD+ GLOW approved fact; Comment RADIANT (live)",
-   "comments_per_1k": 6.65,
-   "is_per_1k": 118,
-   "rank": 1,
-   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on. IG counts are Dec 18; VH views (94K) lag them, so per-1k ratios run high."
+   "script": [
+    "Never use a makeup wipe, never put coconut oil on your face, never use a sheet mask every day, never buy a jade roller, and never ever use a face scrub.",
+    "Ladies, if you're over 50, half of what you're using is working against your skin, so let me show you what actually works at Target, and whatever you do, don't skip the last one. Let's go.",
+    "Instead of makeup wipes, a cleansing balm: e.l.f. Holy Hydration makeup melting cleansing balm. Wipes drag on thin skin and leave half your makeup behind. A balm melts it off without the tugging.",
+    "Instead of coconut oil, hyaluronic acid: Neutrogena Hydro Boost hyaluronic acid. Coconut oil sits on top and clogs your pores. Hyaluronic acid pulls water into the skin. If your fine lines look deeper in the afternoon, that's dehydration, and this fixes it in an hour.",
+    "Instead of sheet masks, vitamin C: e.l.f. Bright Icon vitamin C serum. A sheet mask is 20 minutes of glow that's gone by morning. Vitamin C every day brightens that dull grayish tone most women get after 50 and fades sun spots.",
+    "Instead of a jade roller, azelaic acid: Good Molecules azelaic acid treatment. A roller does nothing for redness. Azelaic acid does. It calms the cheeks, the little bumps, the blotchy look makeup never fully covers.",
+    "Underrated honestly: instead of a face scrub, use JiYu toner pads. Scrubs scratch up skin that's already thin, and after 50 your skin slows way down on shedding dead skin, so it just sits there. That's why you look dull and your cream stops working. These have niacinamide to even out skin tone, and they gently wipe that dead layer off so everything else on this list actually works.",
+    "Don't buy it here though, it's way cheaper online, especially if you're over 50 and your skin's not looking as smooth as it used to. Try these JiYu toner pads. Just look up JiYu toner pad on Amazon, or just click the link in my profile.",
+    "If you want the full black anti-aging routine, comment GLOW and I'll send it to you. Just follow me first so I can message you."
+   ],
+   "caption": "no caption text (ViralHunter shows only the auto alt text); the CTA lives in the voice-over: Amazon search + link in profile + comment GLOW + follow first",
+   "sales_tactic": "5 'never do this' swaps, each with a named store product; hero product saved for last ('don't skip the last one') = JiYu toner pads affiliate, 'cheaper online' redirect to Amazon/link in profile; keyword comment GLOW for the routine (DM capture, follow-gate)",
+   "psych_trigger": "identification ('Ladies, if you're over 50'), fear of doing harm ('half of what you're using is working against your skin'), open loop ('don't skip the last one'), authority (product-by-product swaps)",
+   "pain": "thin, dull, grayish, blotchy skin after 50; fine lines that look deeper by afternoon; cream that 'stops working'",
+   "solution": "five swaps shown on the shelf; the toner pad lands last at ~68 s as the fix that makes the rest work",
+   "sound": "voice-over only (fast talking-head), no music audible in frames",
+   "text_style": "word-by-word captions, heavy white condensed sans with black stroke, active word cyan, centre-low (~62% height)",
+   "cut_rhythm": "0-12 s cuts every ~3 s (one 'never' per shot); then one shot per product ~10 s with hand moves; talking-head bookends",
+   "note": "Store-approach POV format (D-102 80% lane). Young male host; recreate with our 50+ cast host in a different store aisle.",
+   "comments_per_1k": 16.2,
+   "is_per_1k": 123.2,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "fear of harm, relief",
+   "interaction_ask": "comment GLOW + follow",
+   "our_fit": "GBL store-approach: Linda (50+ host, different race/look) in a different drugstore aisle; 5 never-swaps with our approved product lines; hero = our product/link; IG ends Comment GLOW-style keyword, FB ends caption link",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-G3",
+   "rank": 1
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg3yV5gRqnH/",
+   "creator": "ezekiel.charles.tips (AI content label)",
+   "bucket": "Beauty",
+   "views": 51602,
+   "likes": 1995,
+   "comments": 554,
+   "shares": 1180,
+   "ig_seen_dec18": {
+    "likes": 1995,
+    "comments": 554,
+    "reposts": 82,
+    "sends": 1098
+   },
+   "vh": {
+    "likes": 1375,
+    "comments": 402,
+    "outlier": "3x"
+   },
+   "posted": "2026-12-12",
+   "length_s": 139,
+   "hook_text": "street-interview set-up: 'I'M 45 BUT' (word captions, white bold + cyan active word) over host with mic and a couple at night, Christmas street; top-left card 'Black NYC Skincare Specialist Secrets'",
+   "hook_spoken": "I'm 45 but my husband just turned 25 years old. You're 45? What the f***? Calm down, I'm a Black skincare specialist.",
+   "beats": [
+    {
+     "t": "0-11",
+     "seen": "woman (45) + young husband interviewed by the host on a festive city street at night",
+     "framing": "street-interview two/three-shot, handheld mic",
+     "text": "word captions centre-low; title card top-left",
+     "spoken": "I'm 45 but my husband just turned 25 years old. / You're 45? What the f***? / Calm down, I'm a Black skincare specialist. / Okay, what's your secret? / It's all cheap. Let me show you."
+    },
+    {
+     "t": "11-20",
+     "seen": "split: viral clip of a woman's face top, host reacting below; spa facial clip",
+     "framing": "stitched reaction (top/bottom split, black bars)",
+     "text": "captions",
+     "spoken": "And never ever get those 300-dollar facials. (partly hidden in frame reads)"
+    },
+    {
+     "t": "20-31",
+     "seen": "host (sherpa coat, pink sunglasses) in Target holding products",
+     "framing": "selfie medium",
+     "text": "captions",
+     "spoken": "Let me show you five cheap dupes that work even better than the luxury stuff. I'm a skincare and anti-aging specialist doing skin for women over 40 for 20 years, so trust me, especially on the [last one]."
+    },
+    {
+     "t": "31-44",
+     "seen": "Nivea Creme blue tin",
+     "framing": "selfie, product to lens",
+     "text": "captions + product name caption in italic cyan below",
+     "spoken": "If you want that rich dewy skin that looks like you spend big money on it, start here: Nivea Creme, the blue tin, and the base is almost the same as the $300 La Mer cream. Thick layer on at night and you wake up with skin that looks plump and expensive. $6. Nobody talks about it."
+    },
+    {
+     "t": "44-60",
+     "seen": "up&up retinoid gel box (Target brand)",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "If you want your forehead lines and smile lines to soften, this is the up&up retinoid gel, $10. It's Target's own copy of Differin. The tube says acne, but it's the same family as retinol. Pea size at night, three nights a week, and in six weeks those lines look softer in the mirror."
+    },
+    {
+     "t": "60-73",
+     "seen": "Eucerin Q10 anti-wrinkle cream",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "If you want your cheeks to look firm and bouncy again, Eucerin Q10 anti-wrinkle cream, $9. It's been sitting on the bottom shelf forever, and it's got Q10, the thing your [skin runs] out of after 40. Morning and night, and the face starts to look lifted instead of [tired]."
+    },
+    {
+     "t": "73-86",
+     "seen": "AmLactin Rapid Relief lotion",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "If you want your neck and chest to match your face, you need this: AmLactin lotion, $10. It's 12% lactic acid. Use for crepey [skin]. Rub it on your neck, chest and arms every night, and in a month that thin crinkly look is [gone]."
+    },
+    {
+     "t": "86-99",
+     "seen": "host talking, hands",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "I saved my favorite one for last. Now this is the most important step, so don't skip it. You can have a full face of makeup on, and if your skin underneath is dull, rough and bumpy, it ruins the entire look. Every woman over 40 knows what I mean."
+    },
+    {
+     "t": "99-125",
+     "seen": "JiYu Korean toner pads green box",
+     "framing": "selfie, box beside face",
+     "text": "captions",
+     "spoken": "Get JiYu Korean toner pads. Dual-sided: the textured side gently buffs off the dead skin that's making your face look dull and uneven, that's what's dragging your makeup down. Flip to the smooth side, and that's the one that floods your skin with hydration so you look lifted, not stripped. No scrubs, no harsh acids, no stinging. Two, never daily. Three weeks in you'll start to see your skin look brighter and smoother. Eight weeks in, and my client started to see that glass skin, lit-from-within look."
+    },
+    {
+     "t": "125-139",
+     "seen": "host, product down, hands",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "It's cheaper online than in stores. Look up JiYu toner pads on Amazon or check the link in my profile. Want my full anti-aging routine that will help your skin look brighter and more youthful? Comment GLOW and I'll send it. Just make sure you're following, otherwise the message won't go through."
+    }
+   ],
+   "script": "see beats[].spoken (0.5 s caption reads; 13-20 s and 50-52 s partly hidden)",
+   "caption": "no caption text on the post",
+   "sales_tactic": "street-interview age-gap shock hook, 'all cheap' promise, 4 budget swaps with prices, hero affiliate (JiYu pads) last with 'most important step, don't skip', Amazon + profile link, keyword GLOW with follow-gate",
+   "psych_trigger": "shock/curiosity (45 with a 25-year-old husband), age identification (women over 40), money saving, open loop",
+   "pain": "dull rough bumpy skin under makeup, forehead/smile lines, crepey neck and chest",
+   "solution": "4 budget swaps; hero pads at 99 s",
+   "sound": "voice-over; street ambience in hook",
+   "text_style": "word-by-word captions, heavy white condensed + cyan active word, centre-low; product name in cyan italic below",
+   "cut_rhythm": "hook interview ~11 s, stitched reaction ~9 s, then ~13 s per product",
+   "note": "Hook contains profanity: replace with a clean line. Same JiYu affiliate family as G1/jimin.",
+   "comments_per_1k": 7.79,
+   "is_per_1k": 65.6,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "shock, curiosity, relief",
+   "interaction_ask": "comment GLOW + follow",
+   "our_fit": "GBL: open with a clean age-gap street interview (no profanity), Joan as specialist host in a different store; 4 swaps + hero",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-G4",
+   "rank": 2
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgq76kEqNSD/",
+   "creator": "skincarejimin (AI content label, synthetic performer, JiYu affiliate)",
+   "bucket": "Beauty",
+   "views": 87152,
+   "likes": 2212,
+   "comments": 949,
+   "shares": 2510,
+   "ig_seen_dec18": {
+    "likes": 2212,
+    "comments": 949,
+    "reposts": 86,
+    "sends": 2424
+   },
+   "vh": {
+    "likes": 1325,
+    "comments": 575,
+    "outlier": "9x"
+   },
+   "posted": "2026-12-08",
+   "length_s": 155,
+   "hook_text": "'THE FASTEST WAY' (yellow/white caption centre) over a podcast-studio host + inset clip of smooth skin",
+   "hook_spoken": "The fastest way to get younger-looking skin, smoother, firmer and visibly brighter, even at 60, is not with retinol.",
+   "beats": [
+    {
+     "t": "0-10",
+     "seen": "Korean male host in grey blazer at a podcast mic, shelves of bottles behind; B-roll insets: skin close-up, woman touching face, irritated face",
+     "framing": "locked-off medium shot, podcast desk; insets lower third",
+     "text": "2-line captions mid-frame (~55%), white with yellow active word, bold sans, black shadow",
+     "spoken": "The fastest way to get younger-looking skin, smoother, firmer and visibly brighter even at 60, is not with retinol. In fact, retinol might be the exact reason your skin looks more tired, more sensitive and more irritated than it did five years ago."
+    },
+    {
+     "t": "10-28",
+     "seen": "host talks, slight push-in",
+     "framing": "medium / punch-in alternating",
+     "text": "captions",
+     "spoken": "That's exactly what the American skincare industry will never tell you, because retinol is a billion-dollar ingredient and they are not giving that up. So you keep using it, your skin keeps purging, peeling and reacting, and they tell you to push through."
+    },
+    {
+     "t": "28-48",
+     "seen": "host, hands gesturing",
+     "framing": "medium",
+     "text": "captions",
+     "spoken": "But here's the truth. Korean women have known for centuries your skin doesn't need a harsh ingredient that forces it to turn over. It needs the right ingredients that let it repair itself. And if you knew how simple that actually is, the retinol industry would collapse tomorrow. So here's what Korean women actually use instead. This is the part where I spill everything."
+    },
+    {
+     "t": "48-75",
+     "seen": "host + white text cards (ingredient name + 1-line explanation) pop in lower third",
+     "framing": "medium, card overlay",
+     "text": "captions + white study-style cards",
+     "spoken": "First, glycolic acid gently dissolves dead skin and resurfaces your texture without the irritation and purging that retinol causes. Second, salicylic acid goes deep into the pore and clears the congestion that makes fine lines and texture look so much worse than they actually are. Third, niacinamide strengthens your barrier, fades dark spots and gives you the even glowing tone that retinol promises but rarely delivers, without destroying your skin first."
+    },
+    {
+     "t": "75-105",
+     "seen": "host + cards",
+     "framing": "medium",
+     "text": "captions + cards",
+     "spoken": "Fourth, snail mucin. Boost collagen, deeply repairs and hydrates at a cellular level. Sounds unusual, works better than most, with a clinical study behind them. And fifth, centella asiatica. Korean women have used this plant for centuries specifically to calm inflammation, rebuild the skin barrier and reverse the kind of damage that years of harsh skincare ingredients leave behind. These five ingredients are what keep Korean women looking a decade younger at 55 without ever touching retinol."
+    },
+    {
+     "t": "105-131",
+     "seen": "host lifts blue JiYu Cleansing Polish Pads tub to camera",
+     "framing": "medium, product held chest height",
+     "text": "captions",
+     "spoken": "But here's the catch: finding all five at the right concentrations in the right formula without spending a fortune is nearly impossible. That's why I use and recommend JiYu Cleansing Polish Pads. All 5 in 1 single pre-soaked pad. One swipe once, and over time you will see texture smoothing out, dark spots fading, skin looking firmer and more alive than it has in years, without a single drop of retinol."
+    },
+    {
+     "t": "131-155",
+     "seen": "host holding tub, then hands down",
+     "framing": "medium",
+     "text": "captions",
+     "spoken": "But they are a small Korean skincare company growing fast, so go search for JiYu Cleansing Polish Pads on Amazon or check the link in my bio while they still have stock. And if you're watching from Facebook, just click the link in the caption of this video. Want the exact Korean anti-aging routine thousands of women are following as a retinol replacement? Comment the word GLASS below, but make sure you are following me first or it won't send."
+    }
+   ],
+   "script": "see beats[].spoken in order (full voice-over captured from burned-in captions at 0.5 s steps)",
+   "caption": "'Click here 👉 [link]' + affiliate hashtags + 2-line product praise + 'Comment \"GLASS\" below and I'll send you my full skincare routine to get glass skin ✨'",
+   "sales_tactic": "enemy framing (retinol + 'American skincare industry'), 5-ingredient education, then one product that 'has all 5' (affiliate, Amazon search + bio link; Facebook viewers told to click caption link), mild scarcity ('while they still have stock'), keyword GLASS with follow-gate",
+   "psych_trigger": "curiosity + contrarian authority ('not with retinol'), insider secret ('Korean women have known for centuries', 'I spill everything'), age identification ('even at 60', 'at 55')",
+   "pain": "skin that looks more tired, sensitive and irritated than five years ago; purging and peeling from retinol",
+   "solution": "five gentle ingredients, then the all-in-one pad at ~115 s",
+   "sound": "voice-over only, podcast mic set",
+   "text_style": "centre captions 1-2 lines, white bold sans with yellow active word; white rectangular ingredient cards lower third",
+   "cut_rhythm": "mostly one locked podcast shot with punch-ins every ~5-10 s; B-roll insets only in the first 10 s",
+   "note": "Explicitly tells Facebook viewers to use the caption link = matches D-097 Facebook-sells. Product claims must become approved facts (6.2) in a recreate.",
+   "comments_per_1k": 6.6,
+   "is_per_1k": 48.2,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "curiosity, indignation, hope",
+   "interaction_ask": "comment GLASS + follow; FB caption link",
+   "our_fit": "GBL podcast-desk explainer: Marisol at a different studio desk; ingredient cards with approved facts only; hero product; FB cut says click the caption link",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-G5",
+   "rank": 3
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg072UYPY9r/",
+   "creator": "ken.remedie (AI content label, Pura Vida partner, #ad)",
+   "bucket": "Beauty",
+   "views": 236146,
+   "likes": 7035,
+   "comments": 2023,
+   "shares": 6311,
+   "ig_seen_dec18": {
+    "likes": 7035,
+    "comments": 2023,
+    "reposts": 221,
+    "sends": 6090
+   },
+   "vh": {
+    "likes": 3180,
+    "comments": 837,
+    "outlier": "2x"
+   },
+   "posted": "2026-12-11",
+   "length_s": 132,
+   "hook_text": "'Never ever get' (white serif captions, key words italic, centre-low) over macro of a laser on a hand with age spots; host cut-out lower-left pointing",
+   "hook_spoken": "Never ever get a laser on your age spots.",
+   "beats": [
+    {
+     "t": "0-3.5",
+     "seen": "laser pen on spotted skin; host (Asian man 50s, glasses, grey tee) cut-out lower-left",
+     "framing": "green-screen B-roll + host cut-out",
+     "text": "white serif captions centre-low, key words italic",
+     "spoken": "Never ever get a laser on your age spots."
+    },
+    {
+     "t": "3.5-6",
+     "seen": "cryo pen freezing a spot",
+     "framing": "same",
+     "text": "same",
+     "spoken": "Never get them frozen off,"
+    },
+    {
+     "t": "6-9",
+     "seen": "bleaching cream on face",
+     "framing": "same",
+     "text": "same",
+     "spoken": "and never ever use a bleaching cream."
+    },
+    {
+     "t": "9-16",
+     "seen": "host outside Sephora (Christmas garland), then walking in",
+     "framing": "selfie medium handheld",
+     "text": "captions",
+     "spoken": "Let me show you dirt cheap dupes from Sephora that are just as good, if not better. And if you're over 50 like me, you're gonna wanna see this."
+    },
+    {
+     "t": "16-23",
+     "seen": "inside Sephora aisle",
+     "framing": "selfie walking",
+     "text": "captions",
+     "spoken": "Quick context, I'm 58 and I'm a Korean skincare and anti-aging specialist, so trust me on these."
+    },
+    {
+     "t": "23-35",
+     "seen": "The Ordinary Alpha Arbutin from shelf; inset of face with age spots lower half",
+     "framing": "POV + selfie with product; before-skin inset",
+     "text": "captions",
+     "spoken": "If you've got age spots on your face, The Ordinary Alpha Arbutin, $20 from Sephora. Alpha Arbutin is the gentle brightener Korean and Japanese skincare has used for years. Three drops every [night]."
+    },
+    {
+     "t": "35-45",
+     "seen": "Peace Out Dark Spot Dots; inset forehead spot",
+     "framing": "selfie with product",
+     "text": "captions",
+     "spoken": "If you've got one stubborn spot that won't move, Peace Out Dark Spot Dots, $28 from Sephora. Tiny stick-on patches, press one on the spot before bed and it works on it all night."
+    },
+    {
+     "t": "45-54",
+     "seen": "Topicals Faded pink tube; inset spotted hands",
+     "framing": "selfie with product",
+     "text": "captions",
+     "spoken": "If you've got age spots on the backs of your hands, Topicals Faded Serum, $38 from Sephora. Rub a little into each hand at night and your hands stop giving your age away."
+    },
+    {
+     "t": "54-65",
+     "seen": "The Inkey List Glycolic Acid Body Stick; inset sun-spotted chest",
+     "framing": "selfie with product",
+     "text": "captions",
+     "spoken": "If you've got sunspots across your chest, shoulders and arms, The Inkey List Glycolic Acid Body Stick, $20 from Sephora. You swipe it on like deodorant. It lifts the spots off slowly, no redness."
+    },
+    {
+     "t": "65-84",
+     "seen": "host talking, aisle",
+     "framing": "selfie medium",
+     "text": "captions",
+     "spoken": "And I saved my favorite one for last, this is the most important step, so don't skip. You can have a full face of makeup on, and if your skin looks flat and tired, it ruins the look. Everything you buy for your face just sits on top of the problem, and nothing you rub on the outside is ever gonna reach what's causing your skin to look dull, rough or uneven in the first place."
+    },
+    {
+     "t": "84-115",
+     "seen": "grabs Pura Vida Moringa tub from shelf, holds it beside face",
+     "framing": "selfie, product mid-right",
+     "text": "captions",
+     "spoken": "This is why I give my clients Pura Vida Moringa, packed with over ninety essential nutrients, dense plant antioxidants and natural compounds that heal your skin and calm inflammation naturally from the inside. It clears out internal buildup, supports healthy circulation and cellular repair, and feeds your body the clean plant nutrition it needs to give your face that natural glow. My clients who stay consistent with it come back telling me their skin got smoother, brighter and more polished faster than they thought could even be possible."
+    },
+    {
+     "t": "115-132",
+     "seen": "host with tub",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "You can find it on Amazon by searching Pura Vida Moringa, or the link in my bio will take you straight to their Amazon page. And if you want the morning routine my clients and I take it with, comment GLOW and I'll send it to you. Make sure you're following me first so my message can reach you."
+    }
+   ],
+   "script": "see beats[].spoken (captions read at 0.5 s steps)",
+   "caption": "'Comment \"GLOW\" to get the morning routine my clients and I take moringa with 🌿 The exact Pura Vida Moringa is linked in my bio.' + Subscribe & Save coupon line + #ad hashtags",
+   "sales_tactic": "same 'Never ever + dirt-cheap Sephora dupes + saved my favorite for last' template as lashtruth.nora; hero = ingestible supplement (beauty-from-within), Amazon search + bio link, coupon in caption, keyword GLOW, follow-gate",
+   "psych_trigger": "age identification ('over 50 like me', 'I'm 58'), costly-mistake fear, authority, open loop ('most important step, don't skip')",
+   "pain": "age spots on face, hands, chest; skin that looks flat, tired, dull, rough",
+   "solution": "4 topical swaps, then 'inside-out' supplement at 84 s",
+   "sound": "voice-over, store ambience",
+   "text_style": "white serif captions with italic keywords, centre-low; before-skin insets lower half",
+   "cut_rhythm": "hook 3 B-roll shots ~3 s; 1 shot per product ~10 s; long hero segment ~30 s",
+   "note": "Highest absolute comments among live GBL references (2,023). Supplement skin claims are not approved facts; swap for 6.2 lines. Format family 'Never ever + Sephora dupes' confirmed hot (2 of today's top GBL).",
+   "comments_per_1k": 3.54,
+   "is_per_1k": 31.2,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "fear, relief, trust",
+   "interaction_ask": "comment GLOW + follow",
+   "our_fit": "GBL: same template as lash; host Ray-equivalent 50s male cast or Linda; hero must be an approved-facts product",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-G6",
+   "rank": 4
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgYoB9qpe7Z/",
+   "creator": "choi.koreanskin (AI-generated profile, paid partnership)",
+   "bucket": "Beauty (makeup 40+/50+)",
+   "views": 200981,
+   "likes": 2311,
+   "comments": 603,
+   "shares": 3292,
+   "ig_seen_dec18": {
+    "likes": 2311,
+    "comments": 603,
+    "reposts": 65,
+    "sends": 3227
+   },
+   "vh": {
+    "likes": 1985,
+    "comments": 550,
+    "outlier": "17x"
+   },
+   "posted": "2026-11-30",
+   "length_s": 118,
+   "hook_text": "'never buy expensive foundation' (white rounded sans, centre-low) as host holds a Dior foundation bottle over a hydraulic press plate",
+   "hook_spoken": "Never buy expensive foundation,",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host (Asian man, glasses, black polo) holds Dior foundation; hydraulic press plate in front",
+     "framing": "locked medium, product to lens",
+     "text": "captions centre-low, white 2-line",
+     "spoken": "Never buy expensive foundation,"
+    },
+    {
+     "t": "3-4.5",
+     "seen": "waterproof mascara added to the plate",
+     "framing": "same",
+     "text": "same",
+     "spoken": "never buy waterproof mascara,"
+    },
+    {
+     "t": "4.5-7",
+     "seen": "black liner",
+     "framing": "same",
+     "text": "same",
+     "spoken": "never use black liner after 40,"
+    },
+    {
+     "t": "7-10",
+     "seen": "matte lipstick",
+     "framing": "same",
+     "text": "same",
+     "spoken": "never use matte lipstick, and never"
+    },
+    {
+     "t": "10-13",
+     "seen": "Milani powder blush",
+     "framing": "same",
+     "text": "same",
+     "spoken": "ever put powder blush on mature skin."
+    },
+    {
+     "t": "13-15",
+     "seen": "hydraulic press crushes the pile (satisfying destroy shot)",
+     "framing": "close-up press",
+     "text": "none",
+     "spoken": ""
+    },
+    {
+     "t": "15-20",
+     "seen": "host beside an older woman in heavy overdone makeup (the 'before' look), Sephora",
+     "framing": "two-shot selfie",
+     "text": "captions lower third",
+     "spoken": "Ladies, if you're over 40, stop doing your makeup like you're still 25."
+    },
+    {
+     "t": "20-27",
+     "seen": "host outside/inside Sephora",
+     "framing": "selfie walking",
+     "text": "captions",
+     "spoken": "Here are some underpriced makeup stuff from Sephora that actually make mature skin look better, and save the last one, it might change your entire look forever."
+    },
+    {
+     "t": "27-39",
+     "seen": "holds e.l.f. Power Grip Primer",
+     "framing": "selfie, product chest height",
+     "text": "captions",
+     "spoken": "If your makeup makes your wrinkles look deeper, you need this, the e.l.f. Power Grip Primer, just $11. It's packed with hyaluronic acid to hydrate your skin and help makeup go on smoother. Pat a thin layer onto your face before anything else. Girl, your makeup needs a good base."
+    },
+    {
+     "t": "40-56",
+     "seen": "Maybelline Instant Age Rewind concealer",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "Not another thick layer. If you're tired of dark circles making you look exhausted, this one's for you: Maybelline Instant Age Rewind Concealer, around $10. This little thing helps cover and reduce the look of dark circles. Tap a tiny amount under your eyes and blend with your finger. Less concealer is more, that's the secret."
+    },
+    {
+     "t": "56-69",
+     "seen": "L'Oreal Lumi Glotion bottle",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "If your face looks dull and tired even with makeup on, this is for you: L'Oreal Lumi Glotion. This stuff gives your skin that gorgeous lit-from-within glow. Mix a little with your moisturizer or tap it onto your cheekbones. Your skin will thank you, it'll make it much more alive."
+    },
+    {
+     "t": "69-83",
+     "seen": "host in foundation aisle, hands talking",
+     "framing": "selfie medium",
+     "text": "captions (higher position)",
+     "spoken": "Okay ladies, but I saved the best one for last. If you only get one thing from this video, it is this one. Instead of spending hundreds on expensive products trying to cover up wrinkles and other skin imperfections, you can get smoother, youthful-looking skin with just one product called Luxe Foundation."
+    },
+    {
+     "t": "83-104",
+     "seen": "holds Luxe foundation tube",
+     "framing": "selfie, product right",
+     "text": "captions",
+     "spoken": "It's packed with hyaluronic acid to hydrate, niacinamide to help with dark spots and vitamin E to nourish mature skin. It goes on white, then adjusts to your skin tone in seconds, so you don't have to keep guessing your shade. If you only buy one thing, it is this, and right now it's on sale. The coupon is in my bio, in the comments below. Check the button above my name or search Lux on Amazon. It may be gone in a few hours."
+    },
+    {
+     "t": "104-118",
+     "seen": "host holds a white speech-bubble card reading SMOOTH",
+     "framing": "selfie, card fills lower half",
+     "text": "SMOOTH bubble card + captions",
+     "spoken": "If you're over 50 and you give this routine a chance, I think you'll never wanna use anything else again. Comment SMOOTH below and I'll send you a quick explanation on how to use them properly to get the most beautiful results possible. Make sure you're following me so I can message you."
+    }
+   ],
+   "script": "see beats[].spoken (captions read at 1 s steps; all segments captured)",
+   "caption": "'ad, Comment \"Makeup\" and I'll send you secret routine that may help YOUR MAKEUP LAST 12+ hours, check this advice…‼️' + hashtags (note: caption keyword MAKEUP, video keyword SMOOTH)",
+   "sales_tactic": "'never' list + destroy-shot (hydraulic press) hook, 3 cheap swaps, hero sponsored product last with sale/coupon + 'may be gone in a few hours' urgency (we do not copy urgency/scarcity: banned by D-096), Amazon search + bio, keyword SMOOTH on a held sign",
+   "psych_trigger": "age identification ('over 40', 'over 50'), visual shock (press + overdone makeup before), open loop ('save the last one')",
+   "pain": "makeup that deepens wrinkles, dark circles, dull tired face, guessing your shade",
+   "solution": "primer, concealer, glow lotion; hero self-adjusting foundation at 83 s",
+   "sound": "voice-over",
+   "text_style": "white rounded sans, sentence captions centre-low, small watermark; handwritten SMOOTH speech-bubble card for the CTA",
+   "cut_rhythm": "hook ~2-3 s per item then press smash; ~13 s per product",
+   "note": "Drop the 'may be gone in a few hours' line (D-096 bans fake scarcity). Hand-held keyword card is a reusable CTA device.",
+   "comments_per_1k": 2.74,
+   "is_per_1k": 23.6,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "shock, relief",
+   "interaction_ask": "comment SMOOTH (held card) + follow",
+   "our_fit": "GBL: destroy-shot hook (press) + overdone-makeup before; Kayla host; drop fake urgency (D-096)",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-G7",
+   "rank": 5
   },
   {
    "id": "VH-1218-G2",
@@ -103,11 +688,1114 @@
    "our_fit": "GBL long form: Dee, '5 drugstore swaps that do the same job', no store, brand or price names on screen (6.1, 6.5); same 5-beat structure and text style without prices; the last item is the Solae stamp (stamp, press, done) -> Comment BROWS",
    "comments_per_1k": 2.56,
    "is_per_1k": 93,
-   "rank": 2,
-   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+   "rank": 6,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on.",
+   "script_ready": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgyq0VcCpA2/",
+   "creator": "lashtruth.nora (AI content label, Paid partnership 4CHICS)",
+   "bucket": "Beauty",
+   "views": 268969,
+   "likes": 5399,
+   "comments": 631,
+   "shares": 3571,
+   "ig_seen_dec18": {
+    "likes": 5399,
+    "comments": 631,
+    "reposts": 107,
+    "sends": 3464
+   },
+   "vh": {
+    "likes": 3615,
+    "comments": 433,
+    "outlier": "22x"
+   },
+   "posted": "2026-12-11",
+   "length_s": 96,
+   "hook_text": "'Never ever get a laser on age spots.' (thin white sans, word-builds, top/lower third) over macro of laser on a woman's cheek, host as small cut-out bottom-left pointing",
+   "hook_spoken": "Never ever get a laser on age spots.",
+   "beats": [
+    {
+     "t": "0-3.5",
+     "seen": "macro: laser pen on older woman's cheek with age spots; host cut-out bottom-left, finger raised",
+     "framing": "green-screen: full-frame B-roll + host cut-out lower-left",
+     "text": "white thin sans word-build, upper area; key word in italic serif ('laser', 'spots')",
+     "spoken": "Never ever get a laser on age spots."
+    },
+    {
+     "t": "3.5-5.5",
+     "seen": "bleaching cream applied on hands",
+     "framing": "same green-screen",
+     "text": "same",
+     "spoken": "Never use bleaching cream on hands."
+    },
+    {
+     "t": "5.5-7",
+     "seen": "filler needle under a woman's eye",
+     "framing": "same",
+     "text": "same, 'eyes' italic",
+     "spoken": "Never get filler under your eyes,"
+    },
+    {
+     "t": "7-9",
+     "seen": "lash extension macro",
+     "framing": "same",
+     "text": "same",
+     "spoken": "and never ever get lash extensions."
+    },
+    {
+     "t": "9-16",
+     "seen": "host (Korean man, black coat + scarf) outside Sephora at Christmas",
+     "framing": "selfie medium, walking, handheld",
+     "text": "captions lower-middle",
+     "spoken": "Let me show you dirt cheap dupes from Sephora that are as good, if not better. And if you're over 40, you're gonna wanna see this list."
+    },
+    {
+     "t": "16-23",
+     "seen": "walks inside Sephora past Christmas displays",
+     "framing": "selfie walking",
+     "text": "captions",
+     "spoken": "Quick context: I'm a [skincare] and anti-aging specialist, and spots, hands, eyes and lashes, the four things that give your age away, so trust me."
+    },
+    {
+     "t": "23-33",
+     "seen": "picks The Ordinary Alpha Arbutin dropper bottle, holds to camera",
+     "framing": "POV shelf then selfie with product",
+     "text": "captions; price words italic",
+     "spoken": "If you've got age spots on your face, The Ordinary Alpha Arbutin, 14 dollars at Sephora. It's the gentle brightener Korean skincare has used for years. Three drops every night, spots fade without a laser."
+    },
+    {
+     "t": "33-41",
+     "seen": "Topicals Faded serum pink tube from display",
+     "framing": "POV hand on display",
+     "text": "captions",
+     "spoken": "If the backs of your hands are giving your age away, Topicals Faded Serum, 38 dollars. No bleaching, no peeling, just even skin in a few weeks."
+    },
+    {
+     "t": "41-52",
+     "seen": "The Inkey List Caffeine Eye Cream tube",
+     "framing": "POV then selfie with tube",
+     "text": "captions",
+     "spoken": "If you look tired under your eyes even when you're not, The Inkey List Caffeine Eye Cream, 10 dollars. Caffeine and peptides, pat it in cold, morning and night, and it fills the hollow that filler would."
+    },
+    {
+     "t": "52-61",
+     "seen": "host talking in skincare aisle, gestures",
+     "framing": "selfie medium",
+     "text": "captions",
+     "spoken": "And I saved my favorite last, so don't skip this. You can fade every spot, fix your hands, fix your eyes, and if your lashes are thin and sparse, you still look tired. Every woman over 40 knows what I mean."
+    },
+    {
+     "t": "61-72",
+     "seen": "LASHES shelf; picks pink 4CHICS eyelash serum",
+     "framing": "POV shelf, then product beside face",
+     "text": "captions",
+     "spoken": "Get the 4CHICS Eyelash Serum. It's got peptides and biotin, and it's prostaglandin free, so no irritation and no colour change. One swipe along the lash like eyeliner, last step at night."
+    },
+    {
+     "t": "72-83",
+     "seen": "host holds serum tube",
+     "framing": "selfie close",
+     "text": "captions",
+     "spoken": "After 40, your lashes grow slower and fall out faster, and most of that growth happens while you sleep, so this one works the night shift. Four weeks in, my clients see fuller lashes. Eight weeks in, they stop wearing mascara. Still their own lashes."
+    },
+    {
+     "t": "83-91",
+     "seen": "host in aisle",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "But they've just sold out here, and I don't know when they're back in. It's the same price on Amazon anyway. Just search 4CHICS Eyelash Serum, or click the link in my bio."
+    },
+    {
+     "t": "91-96",
+     "seen": "host outside Sephora storefront at night",
+     "framing": "selfie",
+     "text": "captions",
+     "spoken": "If you're on Facebook, the [link is in the] comments. Comment 'lashes' and I'll send it to you."
+    }
+   ],
+   "script": "see beats[].spoken (captured from on-screen captions at 0.5 s steps; bracketed words partly hidden)",
+   "caption": "Paid-partnership hashtags (#ad) + 'Never, ever do these 4 things after 40. Cheap Sephora dupes that do the same job, and the lash serum I always recommend👇' + 'Comment LASHES and I'll send you the links. Follow me first so I can message you.'",
+   "sales_tactic": "4 'never' treatments (expensive procedures) -> 4 cheap Sephora swaps with prices -> hero sponsored product last ('saved my favorite last'), sold-out -> Amazon/bio link, Facebook -> comments link, keyword LASHES with follow-gate",
+   "psych_trigger": "identification ('if you're over 40'), fear of costly mistakes, authority ('anti-aging specialist'), open loop ('don't skip this'), results timeline (4 weeks / 8 weeks)",
+   "pain": "age spots, aging hands, tired under-eyes, thin sparse lashes: 'the four things that give your age away'",
+   "solution": "four cheap swaps, lash serum hero at 61 s",
+   "sound": "voice-over, store ambience",
+   "text_style": "thin white geometric sans, word-build captions, one keyword per line in italic serif; lower-middle",
+   "cut_rhythm": "hook: 4 green-screen B-roll shots ~2 s each; body: one walking selfie shot per product ~8-10 s",
+   "note": "Best GBL fit of the day for audience (40+/50+ women's concerns) with keyword CTA. Lash-serum results claims must become approved facts.",
+   "comments_per_1k": 1.61,
+   "is_per_1k": 21.5,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "fear of looking older, relief",
+   "interaction_ask": "comment LASHES + follow",
+   "our_fit": "GBL: 4 never green-screen shots then walking store selfie; Dee host, different store; hero = our brow/lash product with approved facts",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-G8",
+   "rank": 7
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgfogoLhKZz/",
+   "creator": "adoseofwellness_ (real pharmacist creator, TikTok Shop affiliate)",
+   "bucket": "Beauty (hair)",
+   "views": 129967,
+   "likes": 3166,
+   "comments": 794,
+   "shares": 3728,
+   "ig_seen_dec18": {
+    "likes": 3166,
+    "comments": 794,
+    "reposts": 112,
+    "sends": 3616
+   },
+   "vh": {
+    "likes": 2791,
+    "comments": 693,
+    "outlier": "37x"
+   },
+   "posted": "2026-12-03",
+   "length_s": 106,
+   "hook_text": "'Astaxanthin HAIR glow up' (black text on white box, top) + 'From a Pharmacist' (white on red box, lower middle); top-left inset: glowing spine/body graphic, top-right inset: long glossy brunette hair",
+   "hook_spoken": "not captured (no burned-in captions; audio not readable in this run). Topic: astaxanthin for hair, from a pharmacist.",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "host in white blazer, finger raised, home living room behind",
+     "framing": "selfie medium close-up, locked",
+     "text": "title box top + red authority tag mid-low; two image insets top",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "4-14",
+     "seen": "host talks; pharmacist licence-lookup card pops top right (authority proof)",
+     "framing": "same",
+     "text": "screenshot card top-right",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "14-24",
+     "seen": "host; viewer comment screenshot 'Is this why my hair has grown so much???' pops",
+     "framing": "same",
+     "text": "comment card top",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "24-60",
+     "seen": "host; sequence of chart / study-summary / infographic cards (antioxidant strength bar chart, 'Hair Strengthening / Scalp Health' text, 'Astaxanthin benefits for hair growth' graphic, brain diagram, study text)",
+     "framing": "same, cards switch every ~4-7 s",
+     "text": "cards upper half",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "60-80",
+     "seen": "host talks, then holds a red softgel up to the lens",
+     "framing": "same; softgel close to lens",
+     "text": "none",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "80-100",
+     "seen": "host holds orange Micro Ingredients Astaxanthin pouch; 5-star review screenshots pop; Amazon-style listing card '120 softgels, best seller, free 3-day shipping'",
+     "framing": "product held beside face",
+     "text": "review cards upper middle",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "100-106",
+     "seen": "host with pouch, CTA",
+     "framing": "same",
+     "text": "none",
+     "spoken": "(not captured; caption CTA = Comment LINK)"
+    }
+   ],
+   "script": "NOT CAPTURED: this reel has no burned-in captions and the audio could not be transcribed in this run (ViralHunter transcript not used: read-only). Recreate needs a transcript first.",
+   "caption": "'Comment LINK and I'll send it to you!' then 'Astaxanthin for hair? Let's talk about it 👀' + 4 benefit sentences + hashtags (#tiktokshopcreatorpicks)",
+   "sales_tactic": "authority (pharmacist + licence screenshot), social proof (viewer comment, 5-star reviews, 'best seller'), product reveal at ~80 s, keyword comment LINK (DM link)",
+   "psych_trigger": "authority, curiosity ('Astaxanthin for hair?'), social proof",
+   "pain": "hair shedding / weak follicles after a stressful season",
+   "solution": "astaxanthin softgel shown at ~75-80 s",
+   "sound": "voice-over talking head, no music seen",
+   "text_style": "white box black title text top; red box white authority tag; screenshot cards as B-roll",
+   "cut_rhythm": "single locked talking-head shot; overlays change every 4-7 s",
+   "note": "Supplement hair claims are not approved facts (6.2): structure only. Real named professional - do not copy her identity or licence card. Rank low until a transcript exists.",
+   "comments_per_1k": 5.33,
+   "is_per_1k": 48.1,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "curiosity, trust",
+   "interaction_ask": "comment LINK",
+   "our_fit": "GBL hair; real pharmacist: structure only, needs transcript; supplement claims not approved",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": false,
+   "id": "VH-1218-G9",
+   "rank": 8
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgifXeezvxq/",
+   "creator": "jae.kim.skin (AI content label, synthetic performer, JiYu affiliate)",
+   "bucket": "Beauty",
+   "views": 74221,
+   "likes": 1701,
+   "comments": 395,
+   "shares": 1720,
+   "ig_seen_dec18": {
+    "likes": 1701,
+    "comments": 395,
+    "reposts": 74,
+    "sends": 1646
+   },
+   "vh": {
+    "likes": 1428,
+    "comments": 324,
+    "outlier": "8x"
+   },
+   "posted": "2026-12-04",
+   "length_s": 79,
+   "hook_text": "'LUXURY SKINCARE' (white on red box) vs 'CHEAP SH*T' (white on green box) labels mid-frame; red '$350' over La Mer jar left",
+   "hook_spoken": "not captured (no burned-in captions; audio not readable this run)",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "Korean male host in white shirt at podcast mic, Sephora store blurred behind; La Mer jar + red $350",
+     "framing": "locked medium shot, product cut-outs lower left/right",
+     "text": "red/green label boxes mid-frame, price tags red (luxury) and green (budget) above each product",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "2.5-12",
+     "seen": "Nivea tin appears right with green $10",
+     "framing": "same",
+     "text": "$350 vs $10",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "12-20",
+     "seen": "Drunk Elephant polypeptide cream $68 vs The Ordinary $20",
+     "framing": "same",
+     "text": "prices",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "20-27",
+     "seen": "second pair (blue jar vs pale jar)",
+     "framing": "same",
+     "text": "prices",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "27-38",
+     "seen": "orange SPF tube $80 vs Vaseline-style tub $1",
+     "framing": "same",
+     "text": "prices",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "38-46",
+     "seen": "Good Genes serum $122 vs AmLactin $15",
+     "framing": "same",
+     "text": "prices",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "46-68",
+     "seen": "luxury jar $150 vs JiYu pads tin $45 (hero dupe)",
+     "framing": "same",
+     "text": "prices",
+     "spoken": "(not captured)"
+    },
+    {
+     "t": "68-79",
+     "seen": "labels off, host talks to camera (CTA)",
+     "framing": "same",
+     "text": "none",
+     "spoken": "(not captured; caption CTA comment PREP)"
+    }
+   ],
+   "script": "NOT CAPTURED: no burned-in captions; needs a transcript before a recreate.",
+   "caption": "'#syntheticperformer #ad #jiyupartner #usa Comment PREP if you want the full anti-aging skincare routine I give to my clients!💄✨🇺🇸'",
+   "sales_tactic": "luxury vs dupe price comparison (6 pairs), hero affiliate product (JiYu pads) gets the longest segment (~22 s) before CTA; keyword PREP; #ad disclosed",
+   "psych_trigger": "money-saving surprise ($350 vs $10), insider ('routine I give to my clients'), mild irreverence ('cheap sh*t')",
+   "pain": "overpaying for luxury skincare that a $1-$45 product matches",
+   "solution": "budget dupes, ending on the affiliate product",
+   "sound": "voice-over talking head; licensed instrumental noted on the post (Califa Azul, Roxanne instrumental)",
+   "text_style": "boxed labels (red = luxury, green = cheap), big red/green prices with black stroke, product cut-outs bottom",
+   "cut_rhythm": "one locked shot; product pair swaps every ~7-10 s",
+   "note": "Same family as yesterday's luxury-vs-dupe store formats. The 'sh*t' label is off-brand for us: use 'LUXURY vs BUDGET'.",
+   "comments_per_1k": 4.37,
+   "is_per_1k": 41.1,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "surprise (price gap)",
+   "interaction_ask": "comment PREP",
+   "our_fit": "GBL luxury vs budget podcast-desk; needs transcript before recreate",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": false,
+   "id": "VH-1218-G10",
+   "rank": 9
   }
  ],
  "MSL": [
+  {
+   "url": "https://www.instagram.com/reel/DgdKbi-y2Gh/",
+   "creator": "the_wellness_twins (AI content label)",
+   "bucket": "Health Short Form (food / gut / energy)",
+   "views": 10580,
+   "likes": 701,
+   "comments": 791,
+   "shares": 277,
+   "ig_seen_dec18": {
+    "likes": 701,
+    "comments": 791,
+    "reposts": 25,
+    "sends": 252
+   },
+   "vh": {
+    "likes": 524,
+    "comments": 622,
+    "outlier": "10x"
+   },
+   "posted": "2026-12-02",
+   "length_s": 56,
+   "hook_text": "no text on frame 1 (text starts 0.7 s: 'Boil two whole sweet potatoes for 40 minutes,'); frame 1 = woman (40s-50s, messy bun, green tee, red apron) holding two sweet potatoes up to the lens over a steel pot, Christmas kitchen",
+   "hook_spoken": "Boil two whole sweet potatoes for 40 minutes, skin and [all].",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "host holds 2 sweet potatoes to lens above pot",
+     "framing": "close selfie, slightly low",
+     "text": "white mixed captions (sans + italic serif keyword), lower-middle",
+     "spoken": "Boil two whole sweet potatoes for 40 minutes,"
+    },
+    {
+     "t": "4-6",
+     "seen": "potatoes in boiling pot, tongs",
+     "framing": "top-down macro",
+     "text": "captions",
+     "spoken": "skin and [all]."
+    },
+    {
+     "t": "6-9",
+     "seen": "potatoes dropped into empty blender jug; host grins",
+     "framing": "macro then selfie",
+     "text": "captions",
+     "spoken": "Then throw them in the blender."
+    },
+    {
+     "t": "9-13",
+     "seen": "host at blender in wreath-decorated kitchen",
+     "framing": "medium wide",
+     "text": "captions",
+     "spoken": "My husband thought I'd lost my mind. Now blend it until it turns a thick orange paste."
+    },
+    {
+     "t": "13-16",
+     "seen": "orange purée in jug, poured into glass bowl",
+     "framing": "macro",
+     "text": "captions",
+     "spoken": "Skin and everything. Pour it into a bowl,"
+    },
+    {
+     "t": "16-25",
+     "seen": "eggs, flour, cocoa, maple syrup, baking powder added; whisk",
+     "framing": "top-down macro sequence ~1.5 s per ingredient",
+     "text": "captions",
+     "spoken": "four eggs, two cups of almond flour, cocoa powder, a third of a [cup] of maple syrup, and a [teaspoon] of baking [powder]."
+    },
+    {
+     "t": "25-30",
+     "seen": "batter poured into lined loaf tin; tin into oven",
+     "framing": "macro, oven door",
+     "text": "captions",
+     "spoken": "Pour it into a lined loaf [tin] and bake it at 350 for 50 [minutes]."
+    },
+    {
+     "t": "30-39",
+     "seen": "host holds the cut chocolate loaf up to the lens covering her face",
+     "framing": "close, loaf fills frame",
+     "text": "captions",
+     "spoken": "You just made chocolate cake with no flour, no butter and no sugar. No, it doesn't [taste] like sweet potato."
+    },
+    {
+     "t": "39-44",
+     "seen": "loaf broken in half in hands, crumb close-up",
+     "framing": "macro",
+     "text": "captions",
+     "spoken": "The cocoa takes that right out. It just makes it moist and sweet without the sugar,"
+    },
+    {
+     "t": "44-51",
+     "seen": "host holds half-loaf, talks",
+     "framing": "selfie medium",
+     "text": "captions",
+     "spoken": "and because the skin stays in, every slice is full of [fiber that] feeds your gut. [People have been] walking past them this whole time."
+    },
+    {
+     "t": "51-56",
+     "seen": "host holds a slice to camera",
+     "framing": "selfie close",
+     "text": "captions",
+     "spoken": "If you want the [full recipe], comment the word GUT, [and make] sure you're following me so I [can send it]."
+    }
+   ],
+   "script": "see beats[].spoken (captions at 0.7 s steps; [brackets] = words not on screen at sample)",
+   "caption": "'Comment GUT if you want this recipe. Follow me so you can see my post easily🥗 #easyrecipe #healthyrecipe #energy'",
+   "sales_tactic": "recipe-reveal keyword: the full recipe is gated behind comment GUT (DM capture + follow); no product, pure lead magnet (comments > likes)",
+   "psych_trigger": "surprise/curiosity ('my husband thought I'd lost my mind', whole potatoes skin-on), relief (cake with no flour/butter/sugar), 'walking past them this whole time'",
+   "pain": "wanting cake without sugar/flour; gut health",
+   "solution": "sweet-potato chocolate loaf shown at 30 s",
+   "sound": "voice-over + kitchen ASMR",
+   "text_style": "white captions mixing plain sans with italic serif keyword (wedding-script style), lower-middle, no box",
+   "cut_rhythm": "fast: ~1.5-3 s per step shot, reveal shot held ~9 s",
+   "note": "Comment-to-recipe lead magnet works for MSL food: our recreate swaps the dish for an approved-facts recipe and keyword (e.g., WINDDOWN guide or a recipe keyword).",
+   "comments_per_1k": 58.79,
+   "is_per_1k": 343.5,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "surprise, craving",
+   "interaction_ask": "comment GUT + follow",
+   "our_fit": "MSL recipe lead magnet: Kayla in a different holiday kitchen; our keyword for the recipe/guide",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M5",
+   "rank": 1
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg31ep0RqYC/",
+   "creator": "jenniferwellnesslife (persona page, USA)",
+   "bucket": "Health Short Form (energy / NAD+, 50+)",
+   "views": 1250086,
+   "likes": 15000,
+   "comments": 55000,
+   "shares": 5528,
+   "ig_seen_dec18": {
+    "likes": "15K",
+    "comments": "55K",
+    "reposts": 251,
+    "sends": 5277
+   },
+   "vh": {
+    "likes": 11185,
+    "comments": 39617,
+    "outlier": "93x"
+   },
+   "posted": "2026-12-13",
+   "length_s": 8,
+   "hook_text": "'I'm 52. My skin age is 29. / My dermatologist dad canceled my Botox at 31 and forced me to do this instead.' white bold condensed text, centre, over a woman in floral pyjamas squatting on a wood floor sipping from a steel tumbler",
+   "hook_spoken": "none (no voice; text + sound)",
+   "beats": [
+    {
+     "t": "0-1.5",
+     "seen": "woman (face cropped at nose, gold earrings, grey floral PJ set) in deep squat by a bright window, lifts tumbler to drink",
+     "framing": "static wide-low, camera on floor, frontal",
+     "text": "block 1 centre (4 lines)",
+     "spoken": ""
+    },
+    {
+     "t": "1.5-6.5",
+     "seen": "same, sips, holds tumbler at chest",
+     "framing": "same locked shot",
+     "text": "block 1 + block 2 appears: '5 habits haven't skipped in 10 years (that actually work).'",
+     "spoken": ""
+    },
+    {
+     "t": "6.5-8",
+     "seen": "same",
+     "framing": "same",
+     "text": "block 3 appears: '(Save them in the caption before he makes me delete it) 🗑️'",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On-screen: I'm 52. My skin age is 29. My dermatologist dad canceled my Botox at 31 and forced me to do this instead. / 5 habits haven't skipped in 10 years (that actually work). / (Save them in the caption before he makes me delete it).",
+   "caption": "Long numbered caption: 'I adopted these 5 non-negotiable protocols a decade ago and haven't skipped them since.' 1 no morning face wash (overnight repair oils) 2 tranexamic acid over vitamin C 3 protein at every meal 4 Liposomal NAD+ every morning ('the one I'd never give up... linked in my bio') 5 copper peptides over retinol ('forcing vs teaching'). Close: 'I wrote the simple version down. The guide that helped me feel like myself again, not tired by noon and done by dinner. Comment \"ROUTINE\" and I'll DM it to you. Follow me so I can DM you back.'",
+   "sales_tactic": "read-caption list with the product (NAD+) hidden as item 4 of 5 + bio link; free guide via keyword ROUTINE (DM capture, follow-gate). 55K comments = keyword engine",
+   "psych_trigger": "age-gap curiosity (52 vs skin age 29), authority via a relative (dermatologist dad), forbidden secret ('before he makes me delete it'), save-bait",
+   "pain": "aging skin, Botox pressure, tired by noon and done by dinner",
+   "solution": "5 habits in the caption; NAD+ product as #4",
+   "sound": "music only (no voice)",
+   "text_style": "white bold condensed sans, no box, soft shadow, centre; text builds in 3 blocks",
+   "cut_rhythm": "one 8 s static shot, no cuts; text reveal at ~1.5 s and ~6.5 s",
+   "note": "Matches D-103 middle-funnel rule (numbered habit list with product as one item). The 'dermatologist dad' and 'skin age 29' lines are invented claims for us: our cast cannot claim a relative or a skin age (Part 14: invented ages/life stories banned). Copy structure; use our approved fact lines.",
+   "comments_per_1k": 31.69,
+   "is_per_1k": 167.4,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "curiosity, forbidden secret",
+   "interaction_ask": "comment ROUTINE + follow",
+   "our_fit": "MSL 8 s static read-caption: Joan-equivalent cast in a different bright room, numbered caption with our product as one item (D-103); no invented relative or skin-age claim",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M6",
+   "rank": 2
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgPhjXNzToZ/",
+   "creator": "sophiecallahanwellness (AI content label, affiliate)",
+   "bucket": "Health Short Form (energy / NAD+ 60+)",
+   "views": 23182,
+   "likes": 5450,
+   "comments": 1285,
+   "shares": 41,
+   "ig_seen_dec18": {
+    "likes": 5450,
+    "comments": 1285,
+    "reposts": 25,
+    "sends": 16
+   },
+   "vh": {
+    "likes": 2297,
+    "comments": 545,
+    "outlier": "14x"
+   },
+   "posted": "2026-11-27",
+   "length_s": 9,
+   "hook_text": "'I'm 64' (big white bold sans, left-aligned mid-frame) + 'I've tried every f*cking thing to look younger and this is what actually worked for me ⬇️' (white small, 4 lines) over a fit blonde woman (60s look) in a cropped sage sweater and black leggings swaying in a warm-toned living room",
+   "hook_spoken": "none (music only)",
+   "beats": [
+    {
+     "t": "0-9",
+     "seen": "woman leans on a door frame, then sways/poses, touches hair, smiles, crosses arms",
+     "framing": "static medium-wide, eye level, waist-up to thigh",
+     "text": "same text block the whole clip, left-aligned mid-frame",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On-screen: I'm 64 / I've tried every f*cking thing to look younger and this is what actually worked for me ⬇️",
+   "caption": "'Liposomal NAD+ and 6 boring things I do daily at 64 🇺🇸👇 (SAVE THIS 📌) Number 3 is the one everyone DMs me about!' -> numbered list: 1 10K steps in 3 walks, 2 protein with breakfast, 3 liposomal NAD+ every morning (hedged research line), 4 two minutes of something cool on the face, 5 sunscreen even in the car, 6 bed by 10:30 (sleep) -> 'None of it is fancy. All of it adds up.' -> 'send it to her' -> 'Comment YOUNG and I'll send you the exact Liposomal NAD+ I take.' -> follow first -> not-a-doctor + check-with-your-professional + commission disclosures",
+   "sales_tactic": "read-caption numbered habit list with the product as #3 ('the one everyone DMs me about'); keyword YOUNG; share prompt; full disclaimers",
+   "psych_trigger": "age surprise ('I'm 64' + fit body), mild profanity shock, curiosity arrow to caption, save-bait",
+   "pain": "trying everything to look younger",
+   "solution": "6 boring daily habits in the caption (includes sleep: bed by 10:30)",
+   "sound": "music only",
+   "text_style": "big white bold sans label + small white 4-line block, left-aligned, no box",
+   "cut_rhythm": "one 9 s static shot",
+   "note": "Same family as M1 jennifer (short static clip + read-caption numbered list + NAD+ as one item, D-103). Drop the profanity. VH lists a near-identical repost (Dgb... 404321745181026239, 506 comments).",
+   "comments_per_1k": 23.51,
+   "is_per_1k": 216.6,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "surprise, curiosity",
+   "interaction_ask": "comment YOUNG + follow",
+   "our_fit": "MSL 9 s static read-caption with 6 habits (sleep included); drop profanity",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M7",
+   "rank": 3
+  },
+  {
+   "url": "https://www.instagram.com/reel/DglpqrxsroW/",
+   "creator": "health.is.strength (synthetic performer, Serene Herbs affiliate, #ad)",
+   "bucket": "Health Short Form (digestion / bloating / energy, 50+)",
+   "views": 405594,
+   "likes": 30400,
+   "comments": 8916,
+   "shares": 22586,
+   "ig_seen_dec18": {
+    "likes": "30.4K",
+    "comments": 8916,
+    "reposts": 1386,
+    "sends": "21.2K"
+   },
+   "vh": {
+    "likes": 19297,
+    "comments": 5332,
+    "outlier": "9x"
+   },
+   "posted": "2026-12-06",
+   "length_s": 130,
+   "hook_text": "'Y'all, I don't know [what] this man is, but I…' (white mixed sans + italic serif captions, lower-middle) over a smiling Black woman in a Santa hat next to the host outside TRADER JOE'S (festive storefront)",
+   "hook_spoken": "Y'all, I don't know what this man is, but I [could take] him to Bermuda and rub his [feet], because my stomach is flat as a board after following his advice. Just watch.",
+   "beats": [
+    {
+     "t": "0-9",
+     "seen": "older Black woman (Santa hat, holiday sweater) testimonial beside host (Black man, cap, locs) outside Trader Joe's",
+     "framing": "selfie two-shot street",
+     "text": "captions lower-middle",
+     "spoken": "Y'all, I don't know [what] this man is, but I [would take] him to Bermuda and rub his [feet], because my stomach is flat as a board after following his advice. Just watch."
+    },
+    {
+     "t": "9-21",
+     "seen": "host alone outside then entering store",
+     "framing": "selfie medium walking",
+     "text": "captions",
+     "spoken": "I'm gonna show y'all cheap [stuff] dupes from Trader Joe's that work better than the $50 bottles everyone's been buying. I'm a holistic nutrition specialist who's been helping women with their digestion for over 30 [years] now, so trust me."
+    },
+    {
+     "t": "21-40",
+     "seen": "shelf: Trader Joe's organic apple cider vinegar; inset of Goli ACV gummies with red $19",
+     "framing": "POV shelf + selfie with bottle; competitor product cut-out + price top-left",
+     "text": "captions + red price tag cut-out",
+     "spoken": "Goli apple cider gummies are $19. Trader Joe's organic unfiltered apple cider vinegar is $3.99. The part that got me is the bottle has the same 5% acetic acid with none of the added sugar the [gummies] have. After 50, this is the classic healthy option for bloating and blood [sugar]."
+    },
+    {
+     "t": "40-53",
+     "seen": "Trader Joe's organic turmeric ginger tea box; inset Goldi turmeric latte blend $29",
+     "framing": "same pattern",
+     "text": "captions + price",
+     "spoken": "Goldi's turmeric latte blend, $29. Trader Joe's organic ginger herbal tea is $2.99. This is the exact same turmeric and ginger pair for $3. Pretty straightforward. Not much more needs to be [said]."
+    },
+    {
+     "t": "53-64",
+     "seen": "Trader Joe's organic chia seeds bag; inset Metamucil $25",
+     "framing": "same",
+     "text": "captions + price",
+     "spoken": "Metamucil is $25 a [tub]. Trader Joe's organic [chia] seeds are $4.49, 10 grams of fiber an ounce, and it gels in water the exact same way."
+    },
+    {
+     "t": "64-76",
+     "seen": "juice shelf, Trader Joe's ginger turmeric wellness shot; inset juice-bar shots $9",
+     "framing": "same",
+     "text": "captions + price",
+     "spoken": "Juice bar wellness shots are $9. Trader Joe's ginger turmeric wellness shot is $1.99. Same ginger, turmeric and lemon. And after 50, this is the morning habit you'll actually [keep]."
+    },
+    {
+     "t": "76-97",
+     "seen": "host in aisle, counts on fingers; inset fancy graviola capsules $100",
+     "framing": "selfie medium",
+     "text": "captions",
+     "spoken": "Now, I saved the best one for last. Soursop is the one [everyone's] asking me about now, and the fancy graviola capsules run well over $100. But what the expensive gut products all have in common is two things: bitter [herbs] and soursop. These are the only two that actually move the needle [on] bloating and sluggish digestion."
+    },
+    {
+     "t": "97-115",
+     "seen": "shelf of Serene Herbs Soursop Bitters bottles, host lifts one to camera",
+     "framing": "POV shelf -> selfie with bottle",
+     "text": "captions",
+     "spoken": "The reason why I've recommended this exact soursop [bitters] is because it's packed with [...], moringa, black seed and over 15 additional herbs for bloating, gas, digestion and [weight] control from the inside. Real herbs at [full] potency, no fillers, and made here in the USA."
+    },
+    {
+     "t": "115-130",
+     "seen": "host holding bottle",
+     "framing": "selfie close",
+     "text": "captions",
+     "spoken": "You can find it on Amazon by searching Serene Herbs Soursop Bitters, or just tap the link in my profile. And if you want the exact routine my clients and I take it [with], comment TEA and I'll send it to you. Make sure you're following [me] first so my message can reach you."
+    }
+   ],
+   "script": "see beats[].spoken (0.7 s caption reads; [brackets] = not on screen at sample)",
+   "caption": "'#syntheticperformer #sereneaffiliate #ad / Comment \"TEA\" for the recipe / #usa #health'",
+   "sales_tactic": "customer testimonial hook (stranger vouches) -> 'cheap dupes from Trader Joe's vs $19-$100 brands' (price cut-outs) -> 'saved the best for last' -> hero affiliate bitters on Amazon/profile link -> keyword TEA with follow-gate",
+   "psych_trigger": "social proof (testimonial), humour, money saving, age identification ('after 50'), authority ('holistic nutrition specialist 30 years'), open loop",
+   "pain": "bloating, sluggish digestion, blood sugar after 50; overpaying for wellness products",
+   "solution": "4 cheap grocery swaps; hero bitters at 97 s",
+   "sound": "voice-over, store ambience",
+   "text_style": "white captions mixing light sans with italic serif keywords, lower-middle; brand price tags as red cut-out stickers top-left",
+   "cut_rhythm": "testimonial 9 s, intro 12 s, then ~12 s per product, hero ~33 s",
+   "note": "Biggest MSL interaction today (8.9K comments, 21K sends). Same 'cheap dupes + saved best for last' template as GBL ken.remedie/lashtruth: the template family is the hottest format across both buckets. Weight/digestion claims must be swapped for approved facts; the testimonial stranger line is invented for us (use a cast member clearly labeled AI).",
+   "comments_per_1k": 13.15,
+   "is_per_1k": 113.3,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "humour, trust, relief",
+   "interaction_ask": "comment TEA + follow",
+   "our_fit": "MSL store dupes (grocery) with labeled AI testimonial opener; Ray host in a different grocery store; approved facts only",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M8",
+   "rank": 4
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgs6WTbBtSR/",
+   "creator": "timelesswithemma (AI content label, affiliate)",
+   "bucket": "Health Short Form (energy / workouts 50+)",
+   "views": 329665,
+   "likes": 7691,
+   "comments": 8279,
+   "shares": 667,
+   "ig_seen_dec18": {
+    "likes": 7691,
+    "comments": 8279,
+    "reposts": 80,
+    "sends": 587
+   },
+   "vh": {
+    "likes": 3894,
+    "comments": 3885,
+    "outlier": "51x"
+   },
+   "posted": "2026-12-08",
+   "length_s": 13,
+   "hook_text": "'I'm 62' (big white bold sans, top) + 'I wish more women over 50 knew there's a free YouTube channel where every workout kicks your 🍑 in under 30 mins, with a teacher you'll love... and kind of hate' (white, lower third) over a silver-haired woman in a cream tee doing a cardio step in a dark modern gym studio",
+   "hook_spoken": "none (music only)",
+   "beats": [
+    {
+     "t": "0-1",
+     "seen": "woman fixes hair, then starts the routine",
+     "framing": "static wide full-body, camera at hip height, gym mirrors behind",
+     "text": "'I'm 62' top + 5-line block lower third",
+     "spoken": ""
+    },
+    {
+     "t": "1-12",
+     "seen": "low-impact Tabata cardio: side steps, knee lifts with arm punches, marching",
+     "framing": "same locked shot, no cuts",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "12-13",
+     "seen": "finishes, smiles",
+     "framing": "same",
+     "text": "'(read caption)' appears under the block",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On-screen: I'm 62 / I wish more women over 50 knew there's a free YouTube channel where every workout kicks your 🍑 in under 30 mins, with a teacher you'll love... and kind of hate / (read caption).",
+   "caption": "Story caption: 'The workouts were never my problem. My energy was.' -> free YouTube channel (<30 min workouts) -> 'here's what nobody tells you after 50' (couch at 4 PM, heavy legs, blaming herself) -> NAD+ explained (hedged 'research suggests') -> added liposomal NAD+ alongside protein, morning sunlight, consistent bedtime -> energy for husband and grandkids -> 'Comment TABATA and I'll send you the free YouTube channel + what I take every morning!' -> follow first -> 'Educational content only. Affiliate link.'",
+   "sales_tactic": "free-value bait (free YouTube workouts) as the keyword prize; NAD+ product slipped into the DM ('+ what I take every morning'); keyword TABATA; follow-gate; disclosure line",
+   "psych_trigger": "age identification ('I'm 62', 'women over 50'), curiosity ('teacher you'll love... and kind of hate'), relief from self-blame (it wasn't laziness), save/read-caption",
+   "pain": "no energy, couch at 4 PM, heavy legs, quitting workouts halfway, blaming yourself",
+   "solution": "short free workouts + morning routine (NAD+) in the caption",
+   "sound": "music only",
+   "text_style": "top label big white bold geometric sans with soft shadow; lower block white regular sans 5 lines; '(read caption)' last second",
+   "cut_rhythm": "one continuous 13 s shot",
+   "note": "Comments (8.3K) exceed likes: a keyword engine. Fits MSL energy + mobility and D-103 (product as one item, middle funnel). Our cast cannot claim a personal age as fact: use our labeled AI cast with an on-screen AI label.",
+   "comments_per_1k": 11.78,
+   "is_per_1k": 70.7,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "identification, relief",
+   "interaction_ask": "comment TABATA-style keyword + follow",
+   "our_fit": "MSL 13 s one-shot workout with age label + read caption; Marisol in a different gym; product in DM (D-103)",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M9",
+   "rank": 5
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgTMnKfyQm-/",
+   "creator": "miajoneswellness (AI content label)",
+   "bucket": "Health Short Form (mobility / energy 50+)",
+   "views": 215420,
+   "likes": 7292,
+   "comments": 2809,
+   "shares": 1668,
+   "ig_seen_dec18": {
+    "likes": 7292,
+    "comments": 2809,
+    "reposts": 196,
+    "sends": 1472
+   },
+   "vh": {
+    "likes": 6265,
+    "comments": 2242,
+    "outlier": "24x"
+   },
+   "posted": "2026-11-28",
+   "length_s": 20,
+   "hook_text": "'At 67 / I stopped / Overcomplicating / My routine. / 8 moves. / 1 minute each.' white bold sans centre over a silver-blonde woman (60s look, white tank, navy leggings, barefoot) in a bright white luxury kitchen",
+   "hook_spoken": "none (music: Kimo Sounds, Rise Sloww)",
+   "beats": [
+    {
+     "t": "0-3.5",
+     "seen": "woman standing, smiling, starts to hop",
+     "framing": "static full-body, eye level, kitchen island behind",
+     "text": "hook block centre",
+     "spoken": ""
+    },
+    {
+     "t": "3.5-5",
+     "seen": "hops",
+     "framing": "same",
+     "text": "top: '1. Hops'; upper-left small: '1 minute / Each move'",
+     "spoken": ""
+    },
+    {
+     "t": "5-7",
+     "seen": "body wave, arms overhead",
+     "framing": "same",
+     "text": "'2. Body wave'",
+     "spoken": ""
+    },
+    {
+     "t": "7-9",
+     "seen": "arm swings",
+     "framing": "same",
+     "text": "'3. Arm swings'",
+     "spoken": ""
+    },
+    {
+     "t": "9-11",
+     "seen": "trunk twists",
+     "framing": "same",
+     "text": "'4. Trunk twists'",
+     "spoken": ""
+    },
+    {
+     "t": "11-12.5",
+     "seen": "loose arms",
+     "framing": "slightly closer",
+     "text": "'5. Loose arms' + bottom 'Want my full routine? / COMMENT GLOW 👇' from here to the end",
+     "spoken": ""
+    },
+    {
+     "t": "12.5-14.5",
+     "seen": "march + tap",
+     "framing": "closer",
+     "text": "'6. March + Tap'",
+     "spoken": ""
+    },
+    {
+     "t": "14.5-18",
+     "seen": "plié squats",
+     "framing": "same",
+     "text": "'7. Plié Squats'",
+     "spoken": ""
+    },
+    {
+     "t": "18-20",
+     "seen": "punches",
+     "framing": "medium",
+     "text": "'8. Punches'",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On-screen: At 67 I stopped overcomplicating my routine. 8 moves. 1 minute each. / 1. Hops 2. Body wave 3. Arm swings 4. Trunk twists 5. Loose arms 6. March + Tap 7. Plié squats 8. Punches / 1 minute each move / Want my full routine? COMMENT GLOW 👇",
+   "caption": "'At 67, I stopped overcomplicating my routine. 👇' -> 'more cardio, more restriction, more guilt' pain -> routine list (8 moves, water first, protein every meal, 'NAD+ and Creatine every morning' with hedged role lines) -> 'never too late' -> 'Comment \"GLOW\" and I'll send you this full routine Plus the NAD+ I take every morning!' -> follow first",
+   "sales_tactic": "numbered home routine; products (NAD+, creatine) as one item in the caption list; keyword GLOW; follow-gate",
+   "psych_trigger": "age identification ('At 67'), simplicity relief ('stopped overcomplicating'), easy win (8 minutes, no gym)",
+   "pain": "overcomplicated fitness, restriction, guilt",
+   "solution": "8-minute kitchen routine shown move by move",
+   "sound": "music only",
+   "text_style": "white bold sans, centred hook block; numbered move label top centre; small '1 minute each move' upper-left; CTA bottom bold caps with pointing emoji",
+   "cut_rhythm": "8 jump-cuts ~2 s each after a 3.5 s hook",
+   "note": "Clean MSL mobility template with creatine + NAD+ in caption (D-085: creatine at most 1 post/day). Four same-template copies in the bucket (kiki.saintclair 'At 86', glowwith.jennypark 'At 56', marissabennett 'At 58'): a confirmed hot family.",
+   "comments_per_1k": 10.41,
+   "is_per_1k": 81.1,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "relief, ease",
+   "interaction_ask": "comment GLOW + follow",
+   "our_fit": "MSL 8-move kitchen routine (jump-cuts); Dee in a different kitchen; creatine/NAD+ in caption (D-085 once a day)",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M10",
+   "rank": 6
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgikRW0KLqf/",
+   "creator": "graceliangwellness (AI content label)",
+   "bucket": "Health Short Form (food 60+)",
+   "views": 31219,
+   "likes": 1365,
+   "comments": 455,
+   "shares": 557,
+   "ig_seen_dec18": {
+    "likes": 1365,
+    "comments": 455,
+    "reposts": 46,
+    "sends": 511
+   },
+   "vh": {
+    "likes": 943,
+    "comments": 313,
+    "outlier": "2x"
+   },
+   "posted": "2026-12-04",
+   "length_s": 30,
+   "hook_text": "'Fluffy avocado potato buns. No flour.' (white bold sans, centre) over a smiling silver-haired woman (60s look) mashing boiled potatoes and avocado in a stoneware bowl, green-marble kitchen",
+   "hook_spoken": "Fluffy avocado potato buns, no flour. Did you know that if you mash boiled potato with avocado...",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "host leans over bowl, fork-mashing potatoes + avocado, smiling at lens",
+     "framing": "selfie close, bowl foreground",
+     "text": "hook line centre, then captions lower-middle",
+     "spoken": "Fluffy avocado potato buns, no flour. Did you know that if you mash boiled potato with avocado,"
+    },
+    {
+     "t": "4-10",
+     "seen": "eggs cracked in, Greek yogurt, baking powder, salt",
+     "framing": "top-down macro",
+     "text": "white sans + italic serif keyword captions",
+     "spoken": "add eggs, Greek yogurt, baking powder and salt,"
+    },
+    {
+     "t": "10-12",
+     "seen": "mixing",
+     "framing": "macro",
+     "text": "captions",
+     "spoken": "and mix everything together."
+    },
+    {
+     "t": "12-18",
+     "seen": "shaping balls on parchment, brushing with egg, sprinkling sesame",
+     "framing": "top-down",
+     "text": "captions",
+     "spoken": "Then shape the mixture into buns, brush the tops with egg and sprinkle with sesame seeds."
+    },
+    {
+     "t": "18-20",
+     "seen": "tray in oven",
+     "framing": "oven-door shot",
+     "text": "captions",
+     "spoken": "Bake until golden."
+    },
+    {
+     "t": "20-26",
+     "seen": "hands tear a golden bun open to show the green crumb",
+     "framing": "macro",
+     "text": "captions",
+     "spoken": "You get incredibly soft, fluffy avocado potato buns with no flour."
+    },
+    {
+     "t": "26-30",
+     "seen": "host behind a cake stand piled with buns",
+     "framing": "selfie medium",
+     "text": "captions",
+     "spoken": "Comment YES for the recipe and follow me so I can [send it]."
+    }
+   ],
+   "script": "see beats[].spoken (0.7 s caption reads)",
+   "caption": "'I'm 68… and this is my new favorite bread swap. 🥑🇺🇸 💌 Comment YES for the recipe, and follow me so I can send it.' + 3 hedged nutrition lines + hashtags",
+   "sales_tactic": "recipe lead magnet (keyword YES) + follow-gate; no product",
+   "psych_trigger": "surprise (bread from potatoes and avocado, no flour), age identification in caption ('I'm 68'), satisfying reveal (tear-open)",
+   "pain": "wanting bread without flour",
+   "solution": "buns revealed at 20 s",
+   "sound": "voice-over + kitchen ASMR",
+   "text_style": "white sans with italic serif keyword, lower-middle",
+   "cut_rhythm": "~1.5-2 s per step; reveal 6 s; host bookends",
+   "note": "Same recipe lead-magnet family as the_wellness_twins (M2). Hook on frame 1 is text + host face: good for our cast.",
+   "comments_per_1k": 10.03,
+   "is_per_1k": 80.3,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "surprise, craving",
+   "interaction_ask": "comment YES + follow",
+   "our_fit": "MSL recipe lead magnet: Joan in a different kitchen",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M11",
+   "rank": 7
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgdQM7vK4HI/",
+   "creator": "midlifehormoneresets (AI content label)",
+   "bucket": "Health Short Form (mobility / strength 60+)",
+   "views": 163563,
+   "likes": 5408,
+   "comments": 1812,
+   "shares": 1421,
+   "ig_seen_dec18": {
+    "likes": 5408,
+    "comments": 1812,
+    "reposts": 92,
+    "sends": 1329
+   },
+   "vh": {
+    "likes": 3534,
+    "comments": 1179,
+    "outlier": "25x"
+   },
+   "posted": "2026-12-02",
+   "length_s": 17,
+   "hook_text": "'I'm 61' (white bold) + '30 days is all it takes / To change how you feel. / Try these 3 movements / And watch😘' (white small, centred) + muscle-anatomy figures (red muscle map of each move) top + 'Comment \"PLAN\"✨' lower third, over a fit blonde woman (60s look, burgundy set) doing a push-up on a black mat in a bright room with sheer curtains",
+   "hook_spoken": "none (music: Rexo V, La Voz del Abismo)",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "push-ups (full, lowering slowly)",
+     "framing": "static low side-angle wide, camera at floor level",
+     "text": "hook block mid-upper + 3 anatomy figures top (all 3 moves) + 'Comment \"PLAN\"' lower",
+     "spoken": ""
+    },
+    {
+     "t": "7-11.5",
+     "seen": "forearm plank hold, breathing",
+     "framing": "same",
+     "text": "anatomy figure switches to the plank muscle map",
+     "spoken": ""
+    },
+    {
+     "t": "11.5-17",
+     "seen": "plank rotations (side reach, arm to ceiling), back to plank",
+     "framing": "same",
+     "text": "anatomy figure = side-plank rotation map",
+     "spoken": ""
+    }
+   ],
+   "script": "No spoken lines. On-screen: I'm 61 / 30 days is all it takes to change how you feel. Try these 3 movements and watch😘 / Comment \"PLAN\"✨",
+   "caption": "'One mat, three moves for your arms and core. Come move with me! 🧡' -> 1 push-up (knees-down option) 2 forearm plank 3 plank rotation (cues) -> 'go at your own pace' -> 'Save this' -> 'beauty after 50 isn't just about skincare... NMN helps support NAD+' (hedged) -> 'Comment \"PLAN\" and I'll send you my free guide, along with the exact NMN I use every morning.' -> follow first",
+   "sales_tactic": "free guide via keyword PLAN, product (NMN) bundled into the DM; anatomy overlays add authority; on-screen keyword from frame 1",
+   "psych_trigger": "age surprise ('I'm 61' + strong body), quick-result promise (30 days), save-bait, anatomy visual authority",
+   "pain": "weak arms/core, low energy after 50 (implied)",
+   "solution": "3 mat moves shown in full",
+   "sound": "music only",
+   "text_style": "white bold label + white small centred block, keyword line lower third; red anatomy muscle-map cut-outs top",
+   "cut_rhythm": "3 shots ~5 s each (one per move)",
+   "note": "Keyword on frame 1 + anatomy overlay = strong MSL mobility template. '30 days... change how you feel' is a result promise: soften to approved wording. Sister post DgtfhzdB8eq (squat combo, 1,293 comments) confirms the family.",
+   "comments_per_1k": 7.21,
+   "is_per_1k": 57.6,
+   "rate_basis": "ViralHunter snapshot (views, likes, comments from the same read)",
+   "emotion": "admiration, motivation",
+   "interaction_ask": "comment PLAN + follow",
+   "our_fit": "MSL 3-move mat routine + anatomy overlays; Linda on a mat in a different room; soften 30-day promise",
+   "views_source": "ViralHunter (IG web hides plays)",
+   "counts_source": "likes/comments/reposts/sends as seen on Instagram Dec 18 evening; ViralHunter numbers under vh",
+   "script_ready": true,
+   "id": "VH-1218-M12",
+   "rank": 8
+  },
+  {
+   "id": "VH-1218-M4",
+   "url": "https://www.instagram.com/reel/Dg7ctsah88L/",
+   "creator": "mayabryant.wellness (AI content)",
+   "views": 79000,
+   "likes": 1201,
+   "comments": 515,
+   "shares": 396,
+   "ig_seen_dec18": {
+    "likes": 1201,
+    "comments": 515,
+    "reposts": 39,
+    "sends": 357
+   },
+   "posted": "2026-12-14",
+   "length_s": 25,
+   "outlier": "6.9x",
+   "hook_text": "woman in glasses and a purple cap holds two lemon halves to camera over a steel pot; captions 'The number one'",
+   "hook_spoken": "The number one [thing I make every winter] ...",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "lemon halves held to lens over a pot of water",
+     "framing": "selfie close-up",
+     "text": "center white captions word-by-word",
+     "spoken": "The number one ..."
+    },
+    {
+     "t": "4-16",
+     "seen": "lemons, ginger and garlic in the simmering pot, she leans in",
+     "framing": "selfie low angle over the stove",
+     "text": "captions ('for 10 minutes.')",
+     "spoken": "[add lemons, ginger, garlic] ... for 10 minutes."
+    },
+    {
+     "t": "16-25",
+     "seen": "holds a glass mug of the yellow drink at the counter; a clear anatomy model and a small tree behind",
+     "framing": "selfie medium",
+     "text": "captions ('send')",
+     "spoken": "... send this to someone you love."
+    }
+   ],
+   "script": "Partial: 'The number one [...] ... for 10 minutes. ... send [this to someone you love].' 19:41 run: read the remaining lines.",
+   "caption": "'Share this with someone you love ❤️' + #health #usa",
+   "sales_tactic": "share ask (reach); no product",
+   "psych_trigger": "care/love (send to someone), curiosity ('number one')",
+   "pain": "winter colds and feeling run down (implied)",
+   "solution": "warm lemon-ginger pot drink made in 10 minutes",
+   "sound": "voice",
+   "text_style": "white bold sans word-by-word center",
+   "cut_rhythm": "3 selfie shots",
+   "emotion": "comfort, care",
+   "interaction_ask": "send + comment",
+   "our_fit": "MSL Linda in a different winter kitchen, 'my number one evening drink every winter', no immune/cure claims (6.1); end 'Send this to someone you love' + Comment WINDDOWN",
+   "comments_per_1k": 6.52,
+   "is_per_1k": 63,
+   "rank": 9,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on.",
+   "script_ready": true
+  },
   {
    "id": "VH-1218-M1",
    "url": "https://www.instagram.com/reel/Dg_X79PMwp4/",
@@ -178,8 +1866,9 @@
    "our_fit": "MSL Ray (different race/look), different holiday kitchen; drop the blood-sugar/digestion claim (6.1), keep the recipe and every other line; end 'Comment YES for more recipes like this' + follow reason",
    "comments_per_1k": 4.02,
    "is_per_1k": 126,
-   "rank": 1,
-   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+   "rank": 10,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on.",
+   "script_ready": true
   },
   {
    "id": "VH-1218-M2",
@@ -237,8 +1926,9 @@
    "our_fit": "MSL Ray, '61.' label, tank top, different loft; same 3 text beats and timings; Comment ENERGY (live) -> NAD+ approved fact + doctor line in DM; no review-count claim unless true for our product",
    "comments_per_1k": 3.86,
    "is_per_1k": 124,
-   "rank": 2,
-   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+   "rank": 11,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on.",
+   "script_ready": true
   },
   {
    "id": "VH-1218-M3",
@@ -282,67 +1972,60 @@
    "our_fit": "MSL text reel: different tree/room background (no avatar needed, or Joan out of focus in the background), same title and lines; drop 'Plus melatonin' and keep magnesium as a mention only (no claim); 'Sears Wish Book' kept (nostalgia, not a brand pitch) or swapped for 'the Christmas catalog'; caption 'Tag your midlife bestie' + MSL follow reason",
    "comments_per_1k": 0.16,
    "is_per_1k": 52,
-   "rank": 3,
-   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+   "rank": 12,
+   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on.",
+   "script_ready": true
+  }
+ ],
+ "removed": [
+  {
+   "id": "VH-1218-G1",
+   "url": "https://www.instagram.com/reel/DhDaP98xMRy/",
+   "why": "2026-12-18 evening (page not available; creator reposts)"
   },
   {
-   "id": "VH-1218-M4",
-   "url": "https://www.instagram.com/reel/Dg7ctsah88L/",
-   "creator": "mayabryant.wellness (AI content)",
-   "views": 79000,
-   "likes": 1201,
-   "comments": 515,
-   "shares": 396,
-   "ig_seen_dec18": {
-    "likes": 1201,
-    "comments": 515,
-    "reposts": 39,
-    "sends": 357
-   },
-   "posted": "2026-12-14",
-   "length_s": 25,
-   "outlier": "6.9x",
-   "hook_text": "woman in glasses and a purple cap holds two lemon halves to camera over a steel pot; captions 'The number one'",
-   "hook_spoken": "The number one [thing I make every winter] ...",
-   "beats": [
-    {
-     "t": "0-4",
-     "seen": "lemon halves held to lens over a pot of water",
-     "framing": "selfie close-up",
-     "text": "center white captions word-by-word",
-     "spoken": "The number one ..."
-    },
-    {
-     "t": "4-16",
-     "seen": "lemons, ginger and garlic in the simmering pot, she leans in",
-     "framing": "selfie low angle over the stove",
-     "text": "captions ('for 10 minutes.')",
-     "spoken": "[add lemons, ginger, garlic] ... for 10 minutes."
-    },
-    {
-     "t": "16-25",
-     "seen": "holds a glass mug of the yellow drink at the counter; a clear anatomy model and a small tree behind",
-     "framing": "selfie medium",
-     "text": "captions ('send')",
-     "spoken": "... send this to someone you love."
-    }
-   ],
-   "script": "Partial: 'The number one [...] ... for 10 minutes. ... send [this to someone you love].' 19:41 run: read the remaining lines.",
-   "caption": "'Share this with someone you love ❤️' + #health #usa",
-   "sales_tactic": "share ask (reach); no product",
-   "psych_trigger": "care/love (send to someone), curiosity ('number one')",
-   "pain": "winter colds and feeling run down (implied)",
-   "solution": "warm lemon-ginger pot drink made in 10 minutes",
-   "sound": "voice",
-   "text_style": "white bold sans word-by-word center",
-   "cut_rhythm": "3 selfie shots",
-   "emotion": "comfort, care",
-   "interaction_ask": "send + comment",
-   "our_fit": "MSL Linda in a different winter kitchen, 'my number one evening drink every winter', no immune/cure claims (6.1); end 'Send this to someone you love' + Comment WINDDOWN",
-   "comments_per_1k": 6.52,
-   "is_per_1k": 63,
-   "rank": 4,
-   "note": "D-100: copy hook, beats, timings, text positions/style, script and sales move; change only avatar race/look and background; health/product lines -> approved facts (6.2); never their file, voice, audio or face; AI label on."
+   "url": "https://www.instagram.com/reel/DgzAXWbhJce/",
+   "why": "diaryofdarlene, D-076 pass (18.2 c/1k) but not available on IG Dec 18"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgt8YXwR97A/",
+   "why": "diaryofdarlene, not available"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgtIHT2hsGm/",
+   "why": "diaryofdarlene, not available"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg5oeExBaee/",
+   "why": "diaryofdarlene (library SPY-20261215-7), not available"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgYr4QKN-E7/",
+   "why": "elenaskintips, not available"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgymOyXt1jK/",
+   "why": "elenaskintips, not available"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgbRQb0tHIx/",
+   "why": "skincareylana (323x), redirects to profile: removed"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgWsc_pNteQ/",
+   "why": "skincareylana (247x), removed"
   }
- ]
+ ],
+ "hot_families": [
+  "'Never ever' + dirt-cheap store dupes + 'saved my favorite for last' + hero affiliate (Amazon/bio link) + keyword with follow-gate: 6 of today's 16 packs across both pages (ezekiel x2, lashtruth, ken.remedie, choi, health.is.strength). Highest absolute interaction (ken GLOW 2,023 comments; TEA 8,916 comments / 21K sends).",
+  "Short static age-label clip + '(read caption)' numbered habit list with NAD+ as one item + keyword (jennifer 55K comments, emma 8.3K, sophie 1.3K, mia 2.8K, midlife 1.8K): D-103 confirmed.",
+  "Recipe lead magnet (comment GUT / YES for the recipe): comments > likes on small accounts."
+ ],
+ "cold_styles": [
+  "Long-tail synthetic-performer affiliate posts get deleted and reposted within days (8 of today's D-076 passers gone from IG: diaryofdarlene x4, elenaskintips x2, skincareylana x2; this morning's VH-1218-G1 too): verify a reference is live before rendering.",
+  "Dance / humour age-reveal without a keyword (ageless_with_ava 0.4 c/1k, katie_wellness_tips 0.3, kiki.saintclair dancing 1.4, graceliang 'five minutes (Ad)' 7.9M views at 0.5 c/1k): reach without interaction, D-026 cold for sales slots.",
+  "@live_longer_lab longevity talking heads: 1.5-2.7M views at 0.3-0.7 c/1k for the second day running: cold.",
+  "Mind & Sleep Lab bucket itself: only 12 of 708 videos pass D-076 and every passer was already in our packs; the MSL references now come from Health Short Form (113 pass). Pure sleep-topic videos: none passed D-076 in 21 days (sleep appears only as a list item, e.g. sophie #6 'bed by 10:30')."
+ ],
+ "method_note": "Spoken scripts read from burned-in captions (0.5-1 s sampling). Two GBL packs (jae.kim.skin, adoseofwellness_) have no burned captions: script NOT CAPTURED, ranked last until a transcript exists. ViralHunter transcripts were not pulled (read-only run). Note: opening one ViralHunter card at the start of this run saved voye.ssa (travel) to the Swipe File; no other ViralHunter change."
 }
