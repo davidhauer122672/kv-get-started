@@ -10023,7 +10023,7 @@
   "caption": "core exercise without crunches over 50: slow plank knee drives \ud83e\uddd8\u200d\u2640\ufe0f\nForearm plank, drive one knee in slowly, back, then the other. Easy on the neck, the whole core works.\nWould you try it tonight? Comment 1 = trying it tonight, 2 = saving it for tomorrow \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#corestrength #over50fitness #nocrunches #homeworkout\nGeneral education, not medical advice.",
   "slot": "09:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b2541e3920e14824b431cf3"
   },
   "cast": "linda",
   "cover_offset_ms": 1000,
@@ -10039,7 +10039,8 @@
   "caption_tiktok": "core exercise without crunches over 50: slow plank knee drives \ud83e\uddd8\u200d\u2640\ufe0f\nForearm plank, drive one knee in slowly, back, then the other. Easy on the neck, the whole core works.\nWould you try it tonight? Comment 1 = trying it tonight, 2 = saving it for tomorrow \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#corestrength #over50fitness #nocrunches #homeworkout\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-17 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt PASS stamps where paid)",
   "history": [
-   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits"
+   "2026-12-17 19:41 production (Brain): built and queued; D-100 recreate re-cut at 0 credits",
+   "2026-12-18 09:22 ET posting run: qa_check PASS; labels OK (AI label on, caption_tiktok, AI line, education line last, no #ad/link/keyword offer, not branded); tiktok posted 14:24 UTC via Buffer (6b2541e3920e14824b431cf3, video 7720649358387072269, cover 1000 ms); no first comment (TikTok)"
   ]
  },
  {
