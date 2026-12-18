@@ -10013,5 +10013,91 @@
   "affiliate": false,
   "keyword": null,
   "caption_tiktok": "core exercise without crunches over 50: slow plank knee drives \ud83e\uddd8\u200d\u2640\ufe0f\nForearm plank, drive one knee in slowly, back, then the other. Easy on the neck, the whole core works.\nWould you try it tonight? Comment 1 = trying it tonight, 2 = saving it for tomorrow \ud83d\udc47\nFollow for a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#corestrength #over50fitness #nocrunches #homeworkout\nGeneral education, not medical advice."
+ },
+ {
+  "is_ai_generated": true,
+  "format": "video",
+  "test_arm": "copy",
+  "date": "2026-12-18",
+  "ai_host": false,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "lane": "E",
+  "credits": 0,
+  "id": "MSL_V02Y",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "top",
+  "format_id": "M-VH1217-1",
+  "hook_id": "VH-1217-M1",
+  "format_source": {
+   "library_id": "M-VH1217-1",
+   "outlier": "1,427,437 views, 32,117 likes, 1,620 comments (https://www.instagram.com/reel/DgfL_skN--J/)",
+   "recipe": "D-100 close copy (ck-viral-recreate)"
+  },
+  "reference": {
+   "id": "VH-1217-M1",
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "creator": "lena.livewell.longevity (AI-generated profile)",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "posted": "2026-12-03",
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
+    },
+    {
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+    }
+   ],
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "text_style": "white bold + yellow keyword, bottom center",
+   "cut_rhythm": "single continuous shot"
+  },
+  "beats": [
+   "0-6",
+   "6-7.85"
+  ],
+  "length_s": 7.85,
+  "pain": "crunches hurt the neck and back / core feels weak after 50",
+  "solution": "one slow plank knee-drive move works the whole core",
+  "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+  "emotion": "relief",
+  "interaction_ask": "save: one slow core move for tomorrow morning",
+  "caption": "Skip the crunches after 50: one slow move for the whole core \ud83e\uddd8\u200d\u2640\ufe0f\nForearm plank, then slowly drive one knee in and back, then the other. Slow, controlled, easy on the neck.\nSave it for tomorrow morning, and subscribe to Mind & Sleep Lab for a new bedtime swap every night.\nAI-generated video. Linda is an AI character.\n#shorts #corestrength #over50fitness #nocrunches\nGeneral education, not medical advice.",
+  "slot": "10:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "cast": "linda",
+  "cover_offset_ms": 1000,
+  "tier": "B",
+  "perfection_check": "3 stills checked (0.1 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze), follow-reason end card present. Fixed before queueing: CTA moved below the hands (y 1340 -> 1480) on the M1 cuts, orphan word wrap 'core.' rewritten, follow/Read-caption line split",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_V02Y_d18_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_V02Y_d18_up.mp4",
+  "innovation_layer": "text (MSL-YT-2 movement Short, no host to camera; D-100 recreate of VH-1217-M1, 0 credits)",
+  "source_take": "Higgsfield bfe569e3 (Seedance 2.5, Dec 17 01:40 manual D-100 run)",
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "title": "Skip the Crunches After 50: One Slow Move for Your Whole Core #shorts"
  }
 ]
