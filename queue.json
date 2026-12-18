@@ -8508,7 +8508,7 @@
   "date": "2026-12-17",
   "slot": "19:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b247d22fe56bf747cd87137"
   },
   "hook_id": "own riser GBL_R15 brow duel family (labelled vote, GBL-TT-1)",
   "emotion": "humor",
@@ -8523,7 +8523,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R64_d17_up.mp4",
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): lane E re-cut of our own raw Higgsfield clips (0 credits), beats_render",
-   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)"
+   "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
+   "2026-12-17 19:22 ET posting run: qa_check PASS; Buffer TikTok 6b247d22fe56bf747cd87137 (shareNow, AI label on, caption_tiktok, not branded, cover 1000 ms)"
   ],
   "caption_tiktok": "frizzy brows after washing your face? brow duel #7 🫧\n1 = bar soap and rubbing dry, 2 = a gentle cleanser and patting dry.\nComment 1 or 2 👇\nFollow for one 30-second brow fix a day, part 8 tomorrow\nAI-generated video.\n#browcare #over50beauty #browduel #browtok",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)"
@@ -9127,7 +9128,7 @@
   "date": "2026-12-17",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18154274461562698"
   },
   "hook_id": "own riser \"Snacking on the sofa after 9 PM?\" kitchen list (Dec 13, 1,474 views) + MSL_RM_A02c brain duel family",
   "emotion": "relief",
@@ -9143,7 +9144,8 @@
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): MSL-IG-1 48 h gate: Dec 14-15 bottoms 121 and 118 views (< 300) -> kitchen-list chassis from Dec 17; checklist only, no #ad (D-092)",
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
-   "2026-12-17 07:44 morning plan: restored to pending (its D-100 replacement failed Part 11), re-approved"
+   "2026-12-17 07:44 morning plan: restored to pending (its D-100 replacement failed Part 11), re-approved",
+   "2026-12-17 19:22 ET posting run: qa_check PASS, labels OK; Windsor reel 18154274461562698 (AI label, share_to_feed, thumb 1000 ms); first comment 18356114935254674"
   ],
   "first_comment": "Kitchen raid at 10 PM again? 🍌 Comment WINDDOWN for the free list: seven nights of small swaps, by DM. Follow first so it lands, and tell us which of the 4 swaps you'd keep.",
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS); restored after the D-100 replacement was held"
@@ -9188,10 +9190,11 @@
   "history": [
    "2026-12-16 production 19:41 (Dec 17 grid): E04 from the ck-kids-skits recipe; gpt_image_2_6 still 52e8ad49 from reference 7a2b6e1a + grok_video_v15_lite 15 s (f977399d), packet NT_E04 PASS; 6-still check passed; title test day A (skill title, GBL-YT-3)",
    "2026-12-16 production 19:41: Brain approved (Part 11 gates 1-10; qa_check PASS)",
-   "2026-12-17 18:22 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused: account 166686 inactive (sign_in_again). Left pending for the Chrome route (YouTube Studio, NT_E04_up.mp4, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again"
+   "2026-12-17 18:22 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused: account 166686 inactive (sign_in_again). Left pending for the Chrome route (YouTube Studio, NT_E04_up.mp4, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
+   "2026-12-17 19:22 ET posting run: Windsor youtube 166686 still inactive (sign_in_again); upload not attempted, left pending for the Chrome route or David's Windsor sign-in"
   ],
   "brain": "approved 2026-12-17 (morning plan 07:44; Part 11 gates 1-10 re-checked; qa_check PASS)",
-  "last_error": "err:windsor-signin 2026-12-17 18:22 ET: Windsor youtube account 166686 inactive (sign_in_again); upload refused, nothing posted"
+  "last_error": "err:windsor-signin 2026-12-17 19:22 ET: Windsor youtube account 166686 inactive (sign_in_again); nothing posted"
  },
  {
   "is_ai_generated": true,
