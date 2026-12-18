@@ -127,6 +127,22 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   new (notifications: page reels published only). Messenger still behind the chat-restore PIN (not entered); unread
   threads Erik Swope (8h) and Georgia Helman (18h) could not be read -> possible Story replies/CHECKLIST asks unanswered.
   Followers 780. Device shell + Downloads grant worked this run; Flow grid Download worked for all 3 clips via element refs.
+- Dec 18 11:58 ET: Day 6 posted (Fri, Florida Property Playbook, arc "introduce"; spy brief Dec 18 condo/HOA plan; 4 frames,
+  Public, AI label on, every line in David's ElevenLabs voice): F1 11 s condo avatar "Florida condo owner? Check this
+  before your next HOA vote." · F2 12 s condo avatar tip "Ask your board for the latest reserve study and the milestone
+  inspection status. That's what drives future assessments." + "General education, not legal or financial advice. Ask
+  your association manager or attorney about your building." · F3 13 s card, TTS Eleven v4: "Why that's my first check:
+  I'm a Florida Community Association Manager, and I've been in the trades since 1985. The reserve study shows what
+  repairs are coming, long before the bill does." + CAM / trades since 1985 / Construction PM since 2019 / OSHA 30 +
+  opportunity line "Condo boards and PM companies: always glad to talk about how we can work together." · F4 11 s condo
+  avatar, the one soft CTA: "Own a condo on the Treasure Coast? Reply CONDO and tell me what your building is dealing
+  with." No buying/selling talk -> no brokerage line needed.
+  Flow: 3 Veo 3.1 Lite clips x1 = 30 credits (renovated beach-condo still "Man talking to camera"); Voice Changer v2 on
+  all 3 clip audios in one batch (ElevenLabs transcripts match the lines word for word); trims 6.6/7.5/7.6 s + clean-frame
+  hold. Hand scan every 0.5 s: no finger gestures. Friend requests: Elizabeth Reed (0 mutual) confirmed. Comments on
+  David's posts/Stories: none new (notifications: Milissa Nada followed via a Mindandsleeplab reel; William Shipley
+  liked/loved a story). Messenger still behind the chat-restore PIN (not entered); unread: a message request from
+  "Cinoaja" and Debbie McFadden (attachment, 21h) could not be read. Followers 785.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
