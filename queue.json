@@ -11573,7 +11573,7 @@
   "date": "2026-12-19",
   "slot": "09:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b2693737424fca923e3ad6a"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11597,7 +11597,8 @@
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
    "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
-   "2026-12-19 03:4x ET improvement shift: video MSL_X22_d17_up.mp4 -> MSL_X22_nk_up.mp4 (0 credits, local end-card re-cut): end card 'Comment WINDDOWN...' (Part 6.4 TikTok) replaced by 'Which swap is hardest for you? Tell us in the comments'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video MSL_X22_d17_up.mp4 -> MSL_X22_nk_up.mp4 (0 credits, local end-card re-cut): end card 'Comment WINDDOWN...' (Part 6.4 TikTok) replaced by 'Which swap is hardest for you? Tell us in the comments'; stills re-checked",
+   "2026-12-19 09:24 ET tiktok posted via Buffer 6b2693737424fca923e3ad6a (AI label on, caption_tiktok, not branded, cover 1000 ms) https://tiktok.com/@mindandsleep.lab/video/7721020579448360205"
   ],
   "caption_tiktok": "late night snack swaps before bed \ud83c\udf4c a banana instead of ice cream, warm oats instead of spicy wings, pumpkin seeds instead of sour gummies, tart cherry juice instead of wine. Which one is hardest for you? Follow for a new bedtime swap every night. AI-generated video. #latenightsnack #sleeptips #over50 General education, not medical advice."
  },
