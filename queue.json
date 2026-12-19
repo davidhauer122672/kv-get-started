@@ -11030,5 +11030,96 @@
   "caption": "Brows look tired by noon? Start these 7 habits this week \ud83e\udd0e\n1. Brush brows up with a clean spoolie every morning.\n2. Step back from the magnifying mirror before you pluck.\n3. Let sparse spots grow for a few weeks.\n4. Pat your face dry, never rub over the brows.\n5. Light, feathery strokes instead of one hard line.\n6. Take off brow makeup gently before bed.\n7. A satin pillowcase for less friction overnight.\nWant the free 7-day brow checklist? Comment BROWS and we'll DM it to you. Follow first so our message can reach you.\nWhich habit will you start tonight?\nFollow Glow & Brow Lab: one 30-second brow fix a day.\nAI-generated video. Dee is an AI character.\n#browtips #over50beauty #sparsebrows #browroutine",
   "first_comment": "Comment BROWS and we'll send the free 7-day brow checklist by DM (our brow stamp pick is in there too, #ad affiliate link, only if you want it). Follow first so it lands.",
   "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
+ },
+ {
+  "id": "MSL_L04I",
+  "page": "MSL",
+  "channel": "instagram",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "date": "2026-12-19",
+  "slot": "07:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": true,
+  "affiliate": true,
+  "keyword": "STRONG",
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_L04I_d19_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_L04I_d19_up.mp4",
+  "history": [
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+  ],
+  "format_id": "M-VH1217-1",
+  "hook_id": "VH-1217-M1",
+  "format_source": {
+   "library_id": "M-VH1217-1",
+   "outlier": "1,427,437 views, 32,117 likes, 1,620 comments (https://www.instagram.com/reel/DgfL_skN--J/)",
+   "recipe": "D-100 close copy (ck-viral-recreate)"
+  },
+  "reference": {
+   "id": "VH-1217-M1",
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "creator": "lena.livewell.longevity (AI-generated profile)",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "posted": "2026-12-03",
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
+    },
+    {
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+    }
+   ],
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "text_style": "white bold + yellow keyword, bottom center",
+   "cut_rhythm": "single continuous shot"
+  },
+  "beats": [
+   "0-6",
+   "6-8.0"
+  ],
+  "length_s": 8.0,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "crunches leave the neck sore / core feels weak after 50",
+  "solution": "one slow plank knee-drive move works the whole core, with the neck relaxed",
+  "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+  "emotion": "pride",
+  "interaction_ask": "comment: STRONG for Linda's free 5-minute strength routine",
+  "product": "creatine",
+  "cast": "linda",
+  "lane": "E",
+  "tier": "A",
+  "credits": 0,
+  "innovation_layer": "text + offer (D-085 creatine post, Linda; new hook and CTA on the never-posted M1 take bfe569e3)",
+  "source_take": "Higgsfield bfe569e3 (Seedance 2.5, Dec 17); muscle-map band from our own MSL_V01 edit (never posted)",
+  "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Fixed before queueing: the held MSL_V01 cut had its CTA lines colliding (\"routine?\" over \"Comment STRONG\") and no \"AI-generated\" on screen -> rebuilt from the raw take with new text, CTA at the top over the wall, AI label all video.",
+  "caption": "#ad Neck sore after crunches? \ud83e\uddd8\u200d\u2640\ufe0f\nMove 3 of Linda's free 5-minute strength routine: hold a strong plank, then bring one knee in slowly, back, and the other. Slow beats fast.\nComment STRONG and we'll DM you the whole 5-minute routine first, and our creatine gummies pick only if you ask for it (affiliate link). Follow first so the message reaches you.\nCreatine is one of the most studied supplements. In studies of adults over 50, creatine taken alongside strength training helped strength more than training alone. The training comes first.\nTalk to your doctor before starting a supplement.\nThese statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nKnee drives or crunches: which is kinder to your neck?\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video. Linda is an AI character.\n#strongover50 #planktips #homeworkout #over50women\nGeneral education, not medical advice.",
+  "first_comment": "#ad Comment STRONG for Linda's full 5-minute routine by DM; the creatine gummies pick (affiliate link) only comes if you reply for it \ud83d\udcaa Talk to your doctor before starting a supplement.",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
  }
 ]
