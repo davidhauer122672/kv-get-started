@@ -11427,5 +11427,47 @@
   "caption": "Back sore after crunches? Try one slow move instead \ud83c\udfcb\ufe0f\nHigh plank, bring one knee in slowly, back, then the other. Go slowly and skip anything that hurts.\nSave this and subscribe: one easy move a day.\nWhich move is hardest for you: floor, stairs or walking? Comment 1, 2 or 3 and we make that one next.\nAI-generated video. Ray is an AI character.\n#over50fitness #nocrunches #coreworkout #shorts\nGeneral education, not medical advice.",
   "title": "Back sore after crunches? One slow move instead #shorts",
   "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
+ },
+ {
+  "id": "NT_E06",
+  "page": "NT",
+  "channel": "youtube",
+  "category": "kids",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-19",
+  "slot": "18:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 3000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/NT_E06_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E06_up.mp4",
+  "history": [
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+  ],
+  "format_id": "NT-series",
+  "hook_id": "NT-uhoh",
+  "emotion": "humor",
+  "interaction_ask": "follow: subscribe for a new cartoon every day",
+  "made_for_kids": true,
+  "ai_disclosure": true,
+  "episode": "E06",
+  "episode_brief": "system/kids/episodes/E06_mitten_mix_up.md",
+  "credits": 15.75,
+  "lane": "D",
+  "tier": "kids",
+  "route": "YouTube Studio upload in David's Chrome (Made for Kids = Yes, AI disclosure = Yes, Film & Animation)",
+  "playlist": "Nubbin & Tock Cartoons for Kids",
+  "title": "Mitten Mix-Up! \ud83e\udde4 Nubbin & Tock | Funny Cartoon for Kids and Toddlers #shorts",
+  "perfection_check": "6 stills checked (0.3/2.5/5/8/11/14.7 s): title card readable in the top third for 2.4 s (moved into a box so the flying mittens stay visible), AI-animated label all video, characters on-model, no text glitches, nothing scary; loudnorm (-12.2 LUFS measured, single pass); upload copy 3.11 MB at 1.65 Mbps",
+  "caption": "Nubbin claps and his mittens fly off and land on Tock's feet! Uh oh... but Tock finds out they make the best snow boots, so the two friends share one each and a big warm hug! \ud83e\udde4\nNubbin & Tock: short, funny cartoons for kids, toddlers and preschoolers. A cozy new episode every day. Subscribe so you never miss an adventure.\nAI-generated cartoon: original characters made with AI tools and directed by our studio.\n#kidscartoon #cartoonforkids #toddlers #nubbinandtock",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt packet NT_E06 PASS-stamped)"
  }
 ]
