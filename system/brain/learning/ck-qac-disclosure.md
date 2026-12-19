@@ -38,3 +38,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): AI label on screen all video + in every caption; #ad on L03F and on the fb_links Solae line of GBL_V02F; NT AI-animated + made_for_kids. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): #ad first + doctor + FDA + education on L04I and JA19F; AI labels on screen + caption on all 9; NT made_for_kids + ai_disclosure. Candidate lesson: none.
+
+- 2026-12-19 (improvement shift 03:13 ET): end-card audit of every Dec 19 cross-post (qa_check reads captions only). Found 7 items whose burned-in text broke a rule on the target platform: "Comment BROWS/WINDDOWN/ENERGY" on 3 TikTok copies (Part 6.4), keyword asks on 3 FB/YT copies with no DM route, "Link is in the caption" on GBL_R67 FB with no link (D-109). All 7 re-pointed to 0-credit end-card re-cuts. Candidate lesson: a D-109 cross-post reuses the source file, so its burned-in CTA must be re-checked against the target platform before queueing; evidence: 7 of 11 Dec 19 cross-post/FB items failed this check.

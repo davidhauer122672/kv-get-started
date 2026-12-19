@@ -39,3 +39,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): 10 edits via scratch overlay renderer (PIL cards + ffmpeg), upload copies 3.5-3.7 MB. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): 9 edits with new system/overlay_cut.py. Candidate lesson: none.
+
+- 2026-12-19 (improvement shift 03:13 ET): filled both D-108 slot-floor gaps at 0 credits with D-109 cross-posts of FB risers that never ran on IG: GBL_R34_IG19 (GBL IG 13:20; R34 488 FB views, ~3x GBL FB median) and MSL_R14_IG19 (MSL IG 19:20; R14 261 FB views, 2.3x MSL FB median). Result: qa_check --queue 0 errors (was 2), 22/22 PASS. Candidate lesson: when an IG slot is empty, the cheapest proven fill is a duel that beat the median on FB/TT but never ran on IG (54 such files with >=100 views on Dec 18); evidence: scoreboard 2026-12-18, metrics/2026-12-18.json.

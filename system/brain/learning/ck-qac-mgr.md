@@ -41,3 +41,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): 3 stills per video, 6 for NT; all pass after fixes. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): qa_check 9/9 PASS. Candidate lesson: none.
+
+- 2026-12-19 (improvement shift 03:13 ET): D-108 slot-floor errors MSL IG and GBL IG (2 of 3) cleared; 2 new IG items + 7 re-pointed videos; qa_check --queue 22/22 PASS, 0 errors. Candidate lesson: none beyond ck-qac-disclosure (cross-post end cards).

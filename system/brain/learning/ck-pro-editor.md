@@ -48,3 +48,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (production 19:41, Dec 19 items): Fixed: hook-wrap collisions, orphan words, CTA/follow overlaps, NT title over the action. Candidate lesson: render 3 stills BEFORE the upload copy; every collision tonight was visible in the first still check.
 
 - PROMOTED (2026-12-18 evening review): render the 3 perfection stills BEFORE writing the upload copy (every collision on Dec 18: GBL hook wrap, X19 hook box, MSL_V01 CTA lines, NT title, was visible in the first still). Evidence: 4 items, own run log; process step, no rule change.
+
+- 2026-12-19 (improvement shift 03:13 ET): new 0-credit tool system/end_card_swap.py (blur band from T, centred 2-line card, audio untouched); 6 renders (GBL_R34_IG19, MSL_R14_IG19, GBL_R67_nl, GBL_X19_nk, MSL_X22_nk, MSL_JA19I_nk), frames before/at/after each swap checked, 0 redos. Candidate lesson: none yet (needs 3 production uses).

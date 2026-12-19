@@ -2765,3 +2765,8 @@ MSL FB/TT/YT, 0 credits), ending "a new bedtime swap every night". GBL_R57 trio 
 **Compliance:** P-033 evidence: MSL_V02Y also posted with Buffer isAiGenerated false (4th Short). MSL_JA18F blocked correctly (missing FDA line).
 **Kids (D-088/D-090):** E04 posted late via Studio, E05 via Studio; E01-E04 0 views at the 16:3x Studio read. Changeover #5: GBL Facebook, WAIT to Dec 20.
 Coloring gate: stage 1 not met. **Not Sunday:** no money-path link test (2c).
+
+## Improvement shift 2026-12-19 03:13 ET (cloud, unattended; 0 credits)
+- D-108 slot floor fixed: GBL_R34_IG19 (GBL IG 13:20, top) and MSL_R14_IG19 (MSL IG 19:20, top) = D-109 cross-posts of FB risers R34 (488) / R14 (261) that never ran on IG; end card swapped to the D-108.7 reward line ("Comment 1 or 2 for our free 7-Day Soft-Brow / 7-Night Wind-Down Checklist", what the EverSell 1/2 triggers send).
+- On-screen CTA fixes (qa_check reads captions only): GBL_R67 FB "Link is in the caption" removed (no link since D-109); GBL_X19_FA19/TI19, MSL_X22_FA19/TI19/YO19, MSL_JA19I_TI19 keyword asks (BROWS/WINDDOWN/ENERGY: TikTok Part 6.4, no DM route on FB/YT) replaced by a plain comment question. New files v/*_nk_up.mp4, v/GBL_R67_nl_up.mp4; tool system/end_card_swap.py.
+- qa_check --queue 22/22 PASS, 0 errors; formats_check --write; compendium in sync. For tonight: decide whether qa_check should gate burned-in CTAs (proposal, not made).
