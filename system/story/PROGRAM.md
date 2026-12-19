@@ -244,37 +244,24 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Dec 19 TOMORROW (Sat, "ask me anything"; CEO T-11 set Dec 18 21:4x ET: Day 6 condo hook ran clean, F1 8 at 4.7 h is the
-  lowest so far, so frame 1 names the place and the person, per G-20261218-DAVID-FB-1): F1 "Treasure Coast homeowners and condo
-  owners: ask me anything about your building or your remodel this weekend." F2 three example questions in plain words (what to
-  check before signing a contractor; what a reserve study is; which permit comes first); F3 credentials card (CAM, trades since
-  1985, Construction PM since 2019, OSHA 30); last frame "Reply with your question and I'll answer the best ones on Sunday's
-  recap." No fees, legal, insurance or price advice; the CHECKLIST line only if no other ask runs that day.
+- Dec 19 TONIGHT (Sat, unchanged: CEO T-11 "ask me anything"): F1 "Treasure Coast homeowners and condo owners: ask me anything
+  about your building or your remodel this weekend." F2 three example questions (what to check before signing a contractor; what a
+  reserve study is; which permit comes first); F3 credentials card (CAM, trades since 1985, Construction PM since 2019, OSHA 30);
+  last frame "Reply with your question and I'll answer the best ones on Sunday's recap." No fees, legal, insurance or price advice.
   Sunday (Dec 20) recap answers 2-3 real replies (first names never shown) + the one soft offer (free Remodel Build Order).
-- Dec 18 TONIGHT (Fri, Property Playbook; CEO T-11 confirmed Dec 17 21:4x ET: Day 5 quote-shock ran clean, keep the 4-frame format, pillar only changes): owner-pain frame 1: "Florida condo owner? Check this before your next HOA vote."
-  Frame 2 ONE real check: ask the board for the latest reserve study and milestone/structural inspection status (it is
-  what decides future assessments); frame 3 CAM credential card; last frame "Own a condo on the Treasure Coast? Reply
-  CONDO and tell me what your building is dealing with." Calm and practical: never "crash" or fear framing, no legal,
-  insurance or price advice. Proof: Florida condo HOA posts on TikTok, 727 comments / 825 shares on 160K (4.5 comments/1k)
-  and 643 comments on 211K, 13x (SPY-20261216-9); condo-board call-out ad 200 d (SPY-20261215-10); NEW Dec 17: HOA-complaint
-  question ad 127 d (Perez Mayoral) and a Fort Myers property manager's 6:28 owner-Q&A ad running 731 d (Red Fortress)
-  (SPY-20261217-10). Alt frame 1 if the condo hook was used: "HOA ignoring your complaints? Here's what a manager is supposed to do."
-  NEW Dec 18 proof: Red Fortress owner-Q&A ads now 890 d and 771 d; Florida Longterm Rentals 784 d ("Own a residential
-  rental property in the Florida Panhandle? We are looking for more properties to manage.") (SPY-20261218-8).
-  Second Property hook for the next Property day: "Own a rental on the Treasure Coast? Here's what a good manager should be
-  doing for you." -> reply RENTAL; CAM credential card; no fees, legal or tax advice.
-- Next Build Smart day (Mon Dec 21): quote-shock frame 1 on windows: "Got an impact-window quote that made you choke? Here's
-  what's actually in it." Frame 2 ONE real breakdown in plain words (opening measure, product rating, install, permit and
-  inspection; no dollar figures, no program or rebate promises); frame 3 credentials card (Construction PM since 2019,
-  OSHA 30); last frame the CHECKLIST reply ask. Proof: Gulfside Windows & Doors 221 d, Statewide Windows & Doors 187 d plus
-  two county call-out ads 55 d ("Miami-Dade homeowners:" / "Broward and Palm Beach homeowners:"), Wrights Impact 165 d
-  (SPY-20261218-9); roof quote-shock (Heritage 104 d) stays the alternate. General education; licensed contractor where required.
-- Next Building Coastalkey day (Wed Dec 23): the "DEFINED" list frame that got 29.7K sends and 2.35M views this week
-  (genxhealthsuccess, 1,607x, SPY-20261218-6): frame 1 a photo of David's desk or jobsite at Christmas with caps title
-  "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" and 8-10 short true lines in his own words (e.g. "Construction PM by day." /
-  "AI studio by night." / "Still answers the jobsite phone on the first ring."); frame 2 what the studio actually is (AI pages,
-  labeled cast, one proven reference per post); last frame "Reply AI and I'll show you how it runs." No income claims.
-  Alt (Dec 17 brief): "Everyone said AI pages were a fad. I went the other way."
+- Next Build Smart day (Mon Dec 21), NEW Dec 19 spy hook: frame 1 "POV: you hired a construction PM to run your remodel. Here's
+  day one." Frame 2 the three things done on day one in plain words (walk the site with the owner, confirm the permit path, set
+  the build order); frame 3 credentials card; last frame the CHECKLIST reply ask. Proof: "POV: You Hired Us To Build Your Dream
+  Pool" ad running 968 d (Custom Pools by Design) + Cooney Homes FL 140 d ("You've outgrown the house. But you love the
+  neighborhood.") (SPY-20261219-8). Alt: the impact-window quote-shock (Gulfside 221 d, Statewide 187 d, SPY-20261218-9).
+- Next Property Playbook day, NEW Dec 19 spy hook: frame 1 "Selling on the Treasure Coast? Here's what buyers notice in the first
+  30 seconds." Frame 2 ONE real check (curb, entry, smell/light); frame 3 CAM credential card; last frame "Selling this year?
+  Reply SELL and tell me what your place needs." No price, legal or tax advice. Proof: Elite Home Staging skeptic-question ad 131 d
+  ("Does staging really work? The last 20 years say it does."), a cash-buyer advertiser on 9 ads 81-129 d (SPY-20261219-9).
+  Alt: the rental-owner hook ("Own a rental on the Treasure Coast? Here's what a good manager should be doing for you.").
+- Building Coastalkey (Wed Dec 23) unchanged: "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" list frame (SPY-20261218-6); new proof
+  for its reply ask: "Comment 2027 if you want to learn how to build this" got 6,656 comments on 224K (29.8/1k, rebecca.builds,
+  SPY-20261219-X1). No income claims.
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
   Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends

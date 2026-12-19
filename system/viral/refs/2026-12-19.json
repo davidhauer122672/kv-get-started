@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-19",
+ "source": "ck-spy daily run (ViralHunter 7-day feed via API, Instagram reel pages, live counts Dec 19 ~13:40 UTC)",
+ "GBL": [
+  {
+   "id": "VH-1219-G1",
+   "url": "https://www.instagram.com/reel/DhCHAPyB_lN/",
+   "creator": "lola.hartwell.health (AI content label)",
+   "bucket": "Beauty/aging-well",
+   "views": 748430,
+   "likes": 20200,
+   "comments": 457,
+   "shares": 9114,
+   "ig_seen_dec19": {
+    "likes": "20.2K",
+    "comments": 457,
+    "reposts": 504,
+    "sends": 8610
+   },
+   "vh": {
+    "likes": 18196,
+    "comments": 388,
+    "outlier": "54x"
+   },
+   "posted": "2026-12-17",
+   "length_s": 12,
+   "interaction_score": 49827,
+   "is_per_1k": 66.6,
+   "comments_per_1k": 0.61,
+   "hook_text": "'I'm 58' large white serif, top-centre, over a woman in a black bodysuit doing a deep squat in a doorway",
+   "hook_spoken": "(no speech: original audio)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "woman (long dark hair, black bodysuit, barefoot) holds the door frame and drops into a deep squat, grey-white apartment doorway, wood floor",
+     "framing": "vertical full-body, static tripod at waist height",
+     "text": "I'm 58 (large serif, top-centre)",
+     "spoken": ""
+    },
+    {
+     "t": "3-7",
+     "seen": "calf raises on tiptoe holding the door frame, calves flexed",
+     "framing": "same static frame",
+     "text": "+ But my legs look 25 (upper) + 7 boring things I do / to look like this at 58 (lower-centre)",
+     "spoken": ""
+    },
+    {
+     "t": "7-12",
+     "seen": "back to squat holds and raises",
+     "framing": "same",
+     "text": "+ Read caption (bottom)",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(text-only reel) I'm 58",
+    "But my legs look 25",
+    "7 boring things I do to look like this at 58",
+    "Read caption"
+   ],
+   "caption": "'I'm 58, and my legs look like they're 25.' -> pain line ('told losing muscle, stiff joints and a stubborn midsection after 50 are just part of aging. I refuse to accept that.') -> 'It's 7 boring daily habits' -> 1 SPF 30+ every morning, 2 NAD+ every morning (long product paragraph, link in bio), 3 10 min morning sun, 4 30g+ protein first meal, 5 electrolytes, 6 10-min walk after meals, 7 resistance training 3x/week -> 'Stop accepting it's just aging' -> 'Comment GLOW and I'll DM the supplement' + follow first -> 'Save this' + 'Send it to a woman who needs to see it' -> not-a-doctor line",
+   "sales_tactic": "keyword DM for the product + save/send asks; text lines build up on one static clip (one generation)",
+   "psych_trigger": "identification (age label) + surprise (legs look 25) + 'boring habits' anti-hype",
+   "pain": "told that losing muscle and shape after 50 is just aging",
+   "solution": "7 boring daily habits in the caption",
+   "emotion": "surprise, pride",
+   "interaction_ask": "comment keyword + save + send to a woman",
+   "text_style": "white serif (Times-like), large age label top, smaller lines stacked as they appear, no box",
+   "cut_rhythm": "single continuous shot, text builds at ~0 / 3 / 7 s",
+   "our_version": "GBL (aging-well glow): our labeled cast woman of a different race/look in her late 50s, a different doorway/hallway, same squat + calf-raise moves and the same four text lines; caption keeps the 7-habit list with SPF first and replaces the NAD+ product paragraph with a non-product habit (D-109); keyword RADIANT -> free 7-day glow checklist; product only in the DM. 7 sends per like-ratio: end on 'Send this to a woman who needs it'.",
+   "hook_id": "SPY-20261219-2"
+  }
+ ],
+ "MSL": [
+  {
+   "id": "VH-1219-M1",
+   "url": "https://www.instagram.com/reel/DhCJWtbxy2C/",
+   "creator": "graceliangwellness (AI content label)",
+   "bucket": "Health",
+   "views": 1265119,
+   "likes": 44000,
+   "comments": 768,
+   "shares": 4681,
+   "ig_seen_dec19": {
+    "likes": "44K",
+    "comments": 768,
+    "reposts": 1332,
+    "sends": 3349
+   },
+   "vh": {
+    "likes": 41424,
+    "comments": 714,
+    "outlier": "51x"
+   },
+   "posted": "2026-12-17",
+   "length_s": 15,
+   "interaction_score": 61883,
+   "is_per_1k": 48.9,
+   "comments_per_1k": 0.61,
+   "hook_text": "'He's 69' (top-left) and 'I'm 68' (top-right), white bold sans, no box, over a couple holding hands in a lit European Christmas square",
+   "hook_spoken": "(no speech: original audio, romantic music bed)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "woman in camel coat and man in dark green coat reach for each other's hands, giant lit Christmas tree, wet cobblestones at night",
+     "framing": "vertical wide, handheld follow",
+     "text": "He's 69 (upper left) / I'm 68 (upper right)",
+     "spoken": ""
+    },
+    {
+     "t": "3-8",
+     "seen": "couple embraces and sways in front of the tree, string lights",
+     "framing": "medium two-shot, slow push",
+     "text": "Growing old together doesn't / mean acting old together (white bold, centre)",
+     "spoken": ""
+    },
+    {
+     "t": "8-12",
+     "seen": "couple dances outside a lit shop window, he spins her",
+     "framing": "wide two-shot, static",
+     "text": "6 habits we never break. / Read caption (down-arrow emoji, centre)",
+     "spoken": ""
+    },
+    {
+     "t": "12-15",
+     "seen": "he lifts and twirls her by the window, laughing",
+     "framing": "wide two-shot",
+     "text": "(none)",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(text-only reel) He's 69 / I'm 68",
+    "Growing old together doesn't mean acting old together",
+    "6 habits we never break. Read caption"
+   ],
+   "caption": "'I'm 68. David is 69.' -> 'Comment GLOW and I'll send you my free Daily Ageless Routine.' -> 'Follow me first so it doesn't land in your hidden requests.' -> 6 numbered rules with emoji (1 dance every chance, 2 NAD+ every morning, 3 walk after dinner, 4 water before coffee, 5 lift something heavy, 6 laugh daily) -> 'Six rules. Not one day missed.' -> not-a-doctor + results-vary lines -> 'I'm aging. I'm not disappearing.' + #womenover60",
+   "sales_tactic": "free-routine lead magnet for a keyword comment + follow-first instruction (DM deliverability); product (NAD+) sits as one rule in the caption",
+   "psych_trigger": "identification (ages as labels), romance/aspiration, defiance of 'too old'",
+   "pain": "feeling written off as old; the fear of slowing down together",
+   "solution": "a short list of daily couple habits, read in the caption",
+   "emotion": "romance, pride",
+   "interaction_ask": "comment keyword for the free routine (+ follow first)",
+   "music": "romantic instrumental (original audio; use a platform-licensed romantic track)",
+   "text_style": "white bold sans, soft shadow, no box; labels in the top corners, statement centred",
+   "cut_rhythm": "4 shots, ~3.5 s each",
+   "our_version": "MSL: our labeled couple (different race/look, same 65-70 band), a different lit winter street; keep every text line and the 6-rule caption, swap rule 2 to a non-product habit (morning light or protein first) because D-109 keeps NAD+ out of the feed; keyword YOUTH -> free Daily Routine; NAD+ only in the DM with approved facts; partner name changed (not 'David'). Genjutsu-eligible (>= 1M views, >= 300 comments, D-108.5).",
+   "hook_id": "SPY-20261219-1"
+  },
+  {
+   "id": "VH-1219-M2",
+   "url": "https://www.instagram.com/reel/DhA586tIanx/",
+   "creator": "susan.healthy (AI content label)",
+   "bucket": "Health",
+   "views": 200617,
+   "likes": 8836,
+   "comments": 1271,
+   "comments_facebook": 396,
+   "shares": 5595,
+   "ig_seen_dec19": {
+    "likes": 8836,
+    "comments": 1271,
+    "reposts": 210,
+    "sends": 5385
+   },
+   "vh": {
+    "likes": 6153,
+    "comments": 786,
+    "outlier": "5x"
+   },
+   "posted": "2026-12-16",
+   "length_s": 48,
+   "interaction_score": 31976,
+   "is_per_1k": 159.4,
+   "comments_per_1k": 6.3,
+   "hook_text": "word-by-word caption 'Rub castor' (white bold, active word larger, centre-low) over a close-up of oil being rubbed into an underarm",
+   "hook_spoken": "Rub castor [oil] ... (first line; rest per captions)",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "extreme close-up: fingers rub oil into an underarm, green dots drawn on the skin",
+     "framing": "macro, handheld",
+     "text": "Rub castor (word-by-word, centre-low)",
+     "spoken": "Rub castor oil ..."
+    },
+    {
+     "t": "5-20",
+     "seen": "host beside a mannequin with green lymph-node dots, points to the neck and armpits",
+     "framing": "medium, host right, prop left",
+     "text": "Your lymph nodes sit ...",
+     "spoken": "Your lymph nodes sit ..."
+    },
+    {
+     "t": "20-38",
+     "seen": "host applies oil behind the ear of a bald mannequin head",
+     "framing": "close-up on the prop",
+     "text": "Behind your ears",
+     "spoken": "Behind your ears ..."
+    },
+    {
+     "t": "38-48",
+     "seen": "host leans on kitchen counter, small glass bowl of oil in front, smiles to camera",
+     "framing": "selfie medium close-up",
+     "text": "so you don't miss the ...",
+     "spoken": "... comment yes so you don't miss the next one"
+    }
+   ],
+   "script": [
+    "Rub castor oil ...",
+    "Your lymph nodes sit ...",
+    "Behind your ears ...",
+    "... so you don't miss the ..."
+   ],
+   "script_note": "Spoken track not transcribed (sound off on the run); 19:41 run reads the full lines with captions on before any packet.",
+   "caption": "'Did you know that? Comment yes if you want to see more health tips like this one'",
+   "sales_tactic": "comment 'yes' for more tips (follow-bait series), no product",
+   "psych_trigger": "curiosity gap + body-map 'did you know' authority with a prop",
+   "pain": "unexplained swelling/tension (implied)",
+   "solution": "a home ritual shown point by point on a body map",
+   "emotion": "curiosity, surprise",
+   "interaction_ask": "comment yes",
+   "text_style": "word-by-word white bold, highlighted active word, centre-low",
+   "cut_rhythm": "4-5 shots over 48 s, prop-led",
+   "compliance": "HOLD for topic: castor-oil lymph/detox claims have no approved fact (top comment cites the evidence against). Recreate the FORMAT only (body-map prop + 'did you know' + comment yes) with an approved fact (e.g. a WINDDOWN habit), never the castor-oil claim.",
+   "our_version": "MSL: labeled cast host with a body-map prop, an approved wind-down fact, comment YES for the next tip.",
+   "hook_id": "SPY-20261219-3"
+  },
+  {
+   "id": "VH-1219-M3",
+   "url": "https://www.instagram.com/reel/Dg_TLjmyUpO/",
+   "creator": "mayabryant.wellness (AI content label)",
+   "bucket": "Health",
+   "views": 111186,
+   "likes": 2860,
+   "comments": 718,
+   "shares": 2315,
+   "ig_seen_dec19": {
+    "likes": 2860,
+    "comments": 718,
+    "reposts": 69,
+    "sends": 2246
+   },
+   "vh": {
+    "likes": 2494,
+    "comments": 596,
+    "outlier": "10x"
+   },
+   "posted": "2026-12-16",
+   "length_s": 30,
+   "interaction_score": 13395,
+   "is_per_1k": 120.5,
+   "comments_per_1k": 6.5,
+   "hook_text": "'You will stop' (word caption, white bold centre) over a squeeze bottle pouring ranch onto marble at the lens, host in a cap behind",
+   "hook_spoken": "You will stop [buying ranch] ...",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "bottle pours a ranch puddle on marble at camera, host (cap, glasses) watches",
+     "framing": "low table-level shot, host mid-ground",
+     "text": "You will stop ...",
+     "spoken": "You will stop [buying store ranch] ..."
+    },
+    {
+     "t": "4-15",
+     "seen": "ingredients into a mason jar (yogurt base, dill, oil)",
+     "framing": "overhead/close jar shots",
+     "text": "word captions",
+     "spoken": "(ingredient lines)"
+    },
+    {
+     "t": "15-24",
+     "seen": "immersion blender in the jar",
+     "framing": "close-up",
+     "text": "Blend it for 10 seconds until it ...",
+     "spoken": "Blend it for 10 seconds until it ..."
+    },
+    {
+     "t": "24-30",
+     "seen": "finished ranch, dip shot, host reaction",
+     "framing": "close-up then host",
+     "text": "word captions",
+     "spoken": "(CTA: comment yes for the recipe)"
+    }
+   ],
+   "script": [
+    "You will stop ...",
+    "Blend it for 10 seconds until it ..."
+   ],
+   "script_note": "Spoken lines partly read from on-screen captions; read the rest with captions on before the packet.",
+   "caption": "'Homemade low calorie ranch' + #usa #health #homemade; comments are all 'Yes' (spoken ask)",
+   "sales_tactic": "comment yes for the recipe (lead magnet, no product)",
+   "psych_trigger": "swap/upgrade + satisfying process",
+   "pain": "store dressings you feel bad about",
+   "solution": "a 10-second homemade swap",
+   "emotion": "satisfaction, smart-swap pride",
+   "interaction_ask": "comment yes",
+   "text_style": "word-by-word white bold with italic serif accent word, centre",
+   "cut_rhythm": "fast, ~1.5-2 s shots",
+   "our_version": "MSL TOF recipe: our cast host in a different kitchen, same pour-to-lens opener, same jar-blend beats, keyword YES -> free recipe card; no health claims beyond 'homemade'.",
+   "hook_id": "SPY-20261219-4"
+  },
+  {
+   "id": "VH-1219-M4",
+   "url": "https://www.instagram.com/reel/Dg-Mz_2RQ35/",
+   "creator": "realmenopause (AI content label)",
+   "bucket": "Health",
+   "views": 52077,
+   "likes": 1601,
+   "comments": 568,
+   "shares": 1120,
+   "ig_seen_dec19": {
+    "likes": 1601,
+    "comments": 568,
+    "reposts": 63,
+    "sends": 1057
+   },
+   "vh": {
+    "likes": 1449,
+    "comments": 508,
+    "outlier": "8x"
+   },
+   "posted": "2026-12-15",
+   "length_s": 48,
+   "interaction_score": 7801,
+   "is_per_1k": 149.8,
+   "comments_per_1k": 10.9,
+   "hook_text": "'How old were [you when you found out]' word caption (white bold centre) over a silver-haired woman in glasses dipping a tortilla chip in a pot of queso, Christmas tree behind",
+   "hook_spoken": "How old were you when you found out ...",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "host (short silver hair, glasses, track jacket) dips a chip into a pot of queso, tree and wreath behind",
+     "framing": "medium close-up, pot in foreground",
+     "text": "How old were ...",
+     "spoken": "How old were you when you found out ..."
+    },
+    {
+     "t": "5-40",
+     "seen": "recipe steps over a pot on a gas hob: cheese sauce, spice spoon, small can of green chiles stirred in, Christmas greenery top frame",
+     "framing": "overhead pot close-ups",
+     "text": "then stir in a small can of ...",
+     "spoken": "then stir in a small can of ..."
+    },
+    {
+     "t": "40-48",
+     "seen": "host returns to camera with the dip",
+     "framing": "medium close-up",
+     "text": "word captions",
+     "spoken": "(CTA: comment yes and I'll send it)"
+    }
+   ],
+   "script": [
+    "How old were you when you found out ...",
+    "... then stir in a small can of ..."
+   ],
+   "script_note": "Same 'How old were you when you found out' recipe hook family as SPY-20261218-1 (motion.creates.life); read remaining lines with captions on.",
+   "caption": "'Comment \"yes\" and I'll send it to you!' + #menopause hashtags",
+   "sales_tactic": "comment yes -> recipe sent in DM",
+   "psych_trigger": "curiosity gap (late discovery), holiday comfort",
+   "pain": "holiday snacking guilt",
+   "solution": "an easy pot recipe",
+   "emotion": "surprise, comfort",
+   "interaction_ask": "comment yes",
+   "text_style": "word-by-word white bold with italic serif accent word, centre",
+   "cut_rhythm": "host open -> overhead steps -> host close",
+   "expires_note": "Christmas-dated: make before Dec 25 or drop.",
+   "our_version": "MSL: our cast host (different race/look, 60+) in a different holiday kitchen, same hook line and beats, keyword YES -> free recipe card.",
+   "hook_id": "SPY-20261219-5"
+  }
+ ],
+ "removed": [],
+ "hot_families": [
+  "age-label text-over-clip + 'Read caption' habit list (grace 51x, lola 54x; 4th day running)",
+  "free routine for a keyword (D-109 shape)",
+  "'How old were you when you found out' recipe reveal"
+ ],
+ "cold_styles": [
+  "TikTok search results for brow/makeup/sleep over 50 (no fresh post passes D-076 today)"
+ ],
+ "method_note": "IS = likes + 5 comments + 3 (reposts + sends) (D-076). Views are ViralHunter's. Ranked by interaction score. Text-only reels (M1, G1) are complete; M2-M4 spoken lines need a captions-on read before the packet. Fall back to refs/2026-12-18.json for more packs."
+}

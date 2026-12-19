@@ -112,6 +112,29 @@ buy on education. Angle: a Property Playbook Story collab / referral swap betwee
 public; any referral fee only through R.T Commercial, D-071). Page: David's FB Story. Status: HOLD (vet licence,
 reviews, area overlap with the Treasure Coast).
 
+## Pitch drafts - Dec 19 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts, David sends, rates/deals stay with David)
+### Neurolyfe (shopneurolyfe.com, sleep supplement, MSL) - ad running 286 d
+Why: a sleep brand paying for 9+ months on a "Can't fall asleep?" question hook = the MSL WINDDOWN audience. Angle: MSL
+"7-night wind-down" reel (labeled cast), their product named only in the keyword DM with "#ad, affiliate link" (D-109), their
+claims only. Page: MSL IG/FB/TT/YT. Proof: MSL WINDDOWN keyword-DM count + best wind-down reel. Status: DRAFT (vet reviews,
+billing complaints and a real partnerships contact first; check overlap with the ArtNaturals magnesium partner; no send).
+### Organics Ocean (organicsocean.com, magnesium, MSL) - ad running 186 d
+Why: a magnesium brand paying 6 months on a myth-bust hook ("Think all magnesium supplements are the same? Think again.") =
+the exact WINDDOWN myth-bust shape. Angle: MSL myth-bust reel, product only in the DM. Page: MSL. Status: HOLD (conflict check
+with ArtNaturals magnesium is David's call; vet contact and reviews; no send).
+### Silver Fern Brand (silverfernbrand.com, probiotic/energy, MSL) - two ads running 406-425 d
+Why: 14 months on "Running on caffeine and still running low?" = the ENERGY call-out our over-50 audience answers. Angle: MSL
+"running on coffee" habit list, product only in the DM. Page: MSL. Status: DRAFT (vet reviews and partnerships contact; no send).
+### Young Goose (younggoose.com, skincare, GBL) - ad running 402 d
+Why: 13 months on an "inside-out rejuvenation" skincare angle aimed at women 45+ = the GBL glow audience. Angle: GBL "my 3-step
+winter face" reel, product in the DM only, their claims only, no result promises ("reverse aging" never). Page: GBL. Status:
+DRAFT (vet claims, reviews and contact; no send).
+### Not pitched (Dec 19)
+- BrowPro (291 d): stays HOLD (billing complaints, Dec 13 vetting). Madluvv (370 d): already TOP PICK, still no partnerships contact.
+- Robert Love lion's mane (445 d): controversy/brain-health framing -> never partner (Part 6.1). We Heart Nutrition via an athlete
+  (473 d): political-identity ad copy ("pro-life") -> not a fit for the pages.
+- Custom Pools by Design (968 d), Cooney Homes FL (140 d), Elite Home Staging (131 d, drafted Dec 16): Story proof only.
+
 ## Pitch drafts - Dec 18 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts, David sends, rates/deals stay with David)
 ### MoxieLash (moxielash.com, glue-free magnetic/self-adhesive lashes, GBL) - 5+ creatives running 139-390 d, incl. a creator demo 390 d
 Why: a lash brand paying for over a year on "no glue, no appointment" convenience, aimed at women who want easy eyes = the GBL
