@@ -4,7 +4,7 @@ carries on. Clear a line by writing "CLEARED <date>" at its end once the run see
 
 | first seen | task | step | why automation can't | what fixes it once |
 |---|---|---|---|---|
-| 2026-12-19 | Flow morning videos | Flow signed out (0 generated Dec 19) | sign-in needs David's saved login | save the Google login (davidhauer122672@gmail.com) in Claude's sign-in card as "Always allow"; the run signs in itself |
+| 2026-12-19 | Flow morning videos | Flow signed out (0 generated Dec 19) | sign-in needs David's saved login | save the Google login (davidhauer122672@gmail.com) in Claude's sign-in card as "Always allow"; the run signs in itself | CLEARED 2026-12-19 (signed in, PRO, 630 credits; use https://flow.google.com/ not /u/1/)
 | 2026-12-19 | CEO evening T-09 | Gmail connector is dhauer968@gmail.com, not davidhauer122672@gmail.com | connecting an account is an OAuth sign-in | reconnect the Gmail connector to davidhauer122672@gmail.com once |
 | 2026-12-19 | DM agent | Windsor Instagram messaging permission | OAuth reconnect | reconnect Instagram in Windsor with messaging allowed once |
 | 2026-12-19 | CRE lead desk | E18 package to Alex proposes referral fees/splits | agreeing fees is a hard limit | David sends or edits the E18 draft in RT Gmail drafts |

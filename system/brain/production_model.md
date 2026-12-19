@@ -1,4 +1,6 @@
 # Coastalkey Production Model v1 (APPROVED D-033, David Dec 9 8:23 PM)
+
+> **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens davidhauer122672@gmail.com (PRO). Confirm the account menu email before generating.
 Drafted by the Brain on 2026-12-09 after Google Flow (Google AI Pro) joined the stack. Bound by `COMPENDIUM.md`;
 where they differ, the Compendium wins. Volume rule, proof rule, compliance and
 approval gates do not change. This file decides **which tool makes which part of each post.**
