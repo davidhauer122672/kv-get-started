@@ -11366,7 +11366,7 @@
   "date": "2026-12-19",
   "slot": "10:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b26a182f5ecdd771cd0fb8a"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11378,7 +11378,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_V03Y_d19_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_V03Y_d19_up.mp4",
   "history": [
-   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
+   "2026-12-19 10:23 ET posting run: qa_check PASS, labels OK (AI label, education line, no product); youtube posted via Buffer (6b26a182f5ecdd771cd0fb8a, status sent, AI label on, Short, Howto & Style, public, not made for kids, thumb 1000 ms)"
   ],
   "format_id": "M-VH1217-1",
   "hook_id": "VH-1217-M1",
@@ -11836,7 +11837,7 @@
   "date": "2026-12-19",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b26a1873f69accb1cd1fbf1"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11859,7 +11860,8 @@
   "lane": "E",
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
-   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits"
+   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
+   "2026-12-19 10:23 ET posting run: qa_check PASS, labels OK; tiktok sent to Buffer (6b26a1873f69accb1cd1fbf1, AI label on, caption_tiktok, not branded, cover 1000 ms; Buffer status 'sending' at 10:25)"
   ],
   "caption_tiktok": "over plucked brows after 50? \ud83e\udee3 tweezers, wax strip, blunt pencil and ceiling light vs spoolie, clear gel, sharp pencil and window daylight. Team 1 or Team 2? Follow for one 30-second brow fix a day. AI-generated video. #browtips #over50beauty #overpluckedbrows"
  },
