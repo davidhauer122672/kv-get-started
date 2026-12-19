@@ -1,4 +1,37 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.59, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.0, 2026-12-18) — LIVING DOCUMENT
+
+> **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
+> businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
+> money, not loss"). This block wins over every line below it, including D-017, D-085, D-087, D-093, D-097 and D-100.**
+> **A. The goal order.** (1) Viral views and follows on our own pages (this is what unlocks platform payouts: Facebook
+> content monetization, YouTube Shorts, TikTok Creator Rewards, and what brand deals price on). (2) Comments that turn
+> into DMs. (3) Sales, only from people who asked.
+> **B. No free advertising.** No #ad, product, affiliate wording or links in any MSL/GBL feed caption, first comment
+> or video (qa_check blocks it from Dec 19). The feed gives value; the only offer in the feed is a FREE checklist or
+> routine for a comment keyword. The product pick (with "#ad, affiliate link" and the doctor line) goes only inside the
+> keyword DM, after the viewer asked. Bio links stay. The Linda daily creatine post (D-085), the Facebook caption link
+> (D-097), #ad bottom reels and the JL1 host test (D-087, no new pairs) stop now.
+> **C. The model (the course's own method: recreate a proven winner, double down, same video on every platform).**
+> Each page makes 3 videos a day, ranked by the scoreboard (D-108):
+> 1. NEW WINNER-FORMAT VIDEO: a new episode of our proven format (today: the cartoon duel series), new match-ups, new
+>    hook, same look and pacing as our best riser. Higgsfield, about 25 credits.
+> 2. DOUBLE DOWN: a one-change remake of the newest riser in own_risers.json (D-106), or a re-cut of our own clips.
+>    0-10 credits.
+> 3. TEST: one course/ViralHunter reference in the page's niche (Flow lane, 10-20 Flow credits; Genjutsu only for a
+>    >= 1M-view reference, max 1/day studio-wide). It becomes a winner format only by beating the page median 3 times.
+> Every video carries: a pain-point hook on frame 1, an emotional pull, a comment ask that names the reward (D-108.7),
+> the follow reason, the AI label, perfect formatting (D-086).
+> **D. The volume (decided for return on credits).** 6 new videos a day (3 MSL, 3 GBL), each published natively on every
+> channel of its page = MSL 12 posts (IG/FB/TT/YT) + GBL 9 posts (IG/FB/TT) = **21 posts a day** + 1 Nubbin & Tock
+> episode + 3 GTA 6 clips. Same file across a page's platforms is allowed (the course counts the same video on 3
+> platforms as 3 posts); captions are written per platform; never the same file twice on one channel. Proven risers
+> that ran on one platform only are cross-posted to the others (0 credits). Cost: about 50 Higgsfield + 20-40 Flow
+> credits a day, inside the current plans (no new spending). The course's earners post 1-3 videos a day; 3 is the top of
+> that range, and the scoreboard pulls it down to 2 per page if quality slips (perfection check fails twice in a week).
+> **E. Return on investment, measured weekly (Mondays, CEO T-13):** credits spent -> views -> follows -> keyword DMs ->
+> link clicks -> commission + platform payouts, per page. A format that stays under the page median for 7 days stops.
+> A product link that gets 0 clicks from 300 DMs is swapped for the page's next product (course: test a new product
+> only after 1,000 clicks once clicks flow).
 
 > **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
 > David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
@@ -461,6 +494,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
+| 2.0 | 2026-12-18 | D-109 LOCKED CREATION MODEL: viral first, no product/#ad/affiliate/link in feed posts (DM only), 3 videos per page per day cross-posted to every channel (21 posts), winner format + double down + 1 test, weekly ROI; stops D-085, D-087 pairs, D-093 61 s rule, D-097 caption link; D-100 copies become the test lane | David, Dec 18 8:24 PM |
 | 1.59 | 2026-12-18 | D-108: viral capture engine (scoreboard-led mix, riser double downs, slot floor, Flow orphans, credit guard); system/viral_scoreboard.py; qa_check day-level checks | Brain under D-104, Dec 18 8 PM |
 | 1.55 | 2026-12-18 | D-104: human on the loop (CEO/Brain approve, David spends); first-person AI lines, course health wording, course keywords, Genjutsu with the viral reel as motion reference | David, Dec 18 6:10 AM |
 | 1.54 | 2026-12-18 | D-103: SRC-018 health DFY libraries (NAD+, creatine, ranking): 6 skills, 37 references, habit-list caption model | David, Dec 18 5:42 AM |

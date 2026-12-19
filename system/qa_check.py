@@ -18,6 +18,7 @@ FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? 
 PRICE = re.compile(r'[$€£]\s?\d')
 D097 = '2026-12-16'  # D-097 (David Dec 16 7:24 AM): MSL/GBL Facebook captions carry a product link (system/fb_links.py)
 D100 = '2026-12-18'  # D-100 (David Dec 17 1:31 AM): every MSL/GBL video is a close copy of one named viral reference
+D109 = '2026-12-19'  # D-109 locked creation model (David Dec 18 8:24 PM): viral videos only, no product/#ad/affiliate in MSL/GBL feed posts; one video per page cross-posted to every channel
 D086 = '2026-12-15'  # D-086 hook/emotion/interaction/perfection fields required on new items
 EMOTIONS = {'curiosity', 'surprise', 'relief', 'humor', 'nostalgia', 'belonging', 'pride', 'hope', 'satisfaction'}  # positive pulls only; no fear-mongering or shame
 KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'UNWIND', 'RADIANT', 'STRONG', 'YOUTH'}  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
@@ -55,8 +56,12 @@ def check(it):
         if ask.split(':')[0].strip() not in ('comment', 'follow', 'save', 'share'): E.append('D-086: interaction_ask must start with comment/follow/save/share + the reason')
         elif not re.search(r'comment|follow|subscribe|save|share|\?', cap, re.I): E.append('D-086: caption does not carry the interaction ask')
         if not it.get('perfection_check'): E.append('D-086: missing perfection_check (3 stills checked: hook frame 1, safe zone, captions, AI label, cover)')
+    # D-109: no free advertising - product, #ad, affiliate wording and links live only inside the keyword DM
+    if page in ('MSL', 'GBL') and str(it.get('date') or '') >= D109 and (it.get('ad') or it.get('affiliate')
+            or re.search(r'#ad\b|affiliate|https?://|amzn\.', txt, re.I)):
+        E.append('D-109: product/#ad/affiliate/link in a feed post (the product goes only inside the keyword DM)')
     # D-100 (David Dec 17 1:31 AM): close copy of ONE viral reference; only the avatar (race/look) and background change
-    if page in ('MSL', 'GBL') and str(it.get('date') or '') >= D100 and not str(it.get('brain') or '').startswith('approved') and it.get('format') != 'carousel':
+    if page in ('MSL', 'GBL') and not it.get('crosspost_of') and str(it.get('date') or '') >= D100 and not str(it.get('brain') or '').startswith('approved') and it.get('format') != 'carousel':
         ref = it.get('reference') or {}
         own_riser = ref.get('own_riser') and (_num(ref.get('views')) >= 2000 or ref.get('riser_proof'))  # P-031/D-101: our own RISING post may be the reference
         for k in ('url', 'views', 'comments', 'likes', 'length_s', 'hook_text', 'beats', 'script', 'sales_tactic'):
@@ -104,7 +109,7 @@ def check(it):
     if fun not in ('top', 'middle', 'bottom'): W.append('funnel tag missing (top/middle/bottom, brain/BRAIN.md)')
     elif fun == 'top' and (it.get('ad') or it.get('affiliate')) and not (channels(it) == ['facebook'] and (it.get('date') or '') >= D097):
         E.append('top-funnel item carries a product/affiliate offer')  # D-097: Facebook captions carry the product link from Dec 16
-    elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate'): W.append('bottom-funnel item has no offer (ad/affiliate)')
+    elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate') and (it.get('date') or '') < D109: W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif page == 'NT': pass  # D-088: our own original series, judged by its own scoreboard
@@ -156,6 +161,8 @@ def daily_caps(items):
     for a_i, a in enumerate(seen):  # D-021 (David, Dec 8): no near-identical captions on one page within 7 days
         for b in seen[a_i + 1:]:
             if a.get('page') != b.get('page'): continue
+            fam = lambda x: x.get('crosspost_of') or x.get('id')  # D-109: one video's captions on its page's channels are one post family
+            if fam(a) == fam(b): continue
             try: gap = (dt.date.fromisoformat(b['date']) - dt.date.fromisoformat(a['date'])).days
             except Exception: continue
             if gap > 7: continue
