@@ -11474,7 +11474,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/NT_E06_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E06_up.mp4",
   "history": [
-   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
+   "2026-12-19 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 inactive (sign_in_again), err:windsor-signin. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
