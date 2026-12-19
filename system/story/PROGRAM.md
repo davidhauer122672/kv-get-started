@@ -244,6 +244,13 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
+- Dec 19 TOMORROW (Sat, "ask me anything"; CEO T-11 set Dec 18 21:4x ET: Day 6 condo hook ran clean, F1 8 at 4.7 h is the
+  lowest so far, so frame 1 names the place and the person, per G-20261218-DAVID-FB-1): F1 "Treasure Coast homeowners and condo
+  owners: ask me anything about your building or your remodel this weekend." F2 three example questions in plain words (what to
+  check before signing a contractor; what a reserve study is; which permit comes first); F3 credentials card (CAM, trades since
+  1985, Construction PM since 2019, OSHA 30); last frame "Reply with your question and I'll answer the best ones on Sunday's
+  recap." No fees, legal, insurance or price advice; the CHECKLIST line only if no other ask runs that day.
+  Sunday (Dec 20) recap answers 2-3 real replies (first names never shown) + the one soft offer (free Remodel Build Order).
 - Dec 18 TONIGHT (Fri, Property Playbook; CEO T-11 confirmed Dec 17 21:4x ET: Day 5 quote-shock ran clean, keep the 4-frame format, pillar only changes): owner-pain frame 1: "Florida condo owner? Check this before your next HOA vote."
   Frame 2 ONE real check: ask the board for the latest reserve study and milestone/structural inspection status (it is
   what decides future assessments); frame 3 CAM credential card; last frame "Own a condo on the Treasure Coast? Reply

@@ -79,3 +79,13 @@
 | 2026-12-18 | T-16 | nothing actionable: MSL-YT-4 trailer waits for a live MSL YT long form; GBL-YT-3 left to Growth Council implement (not a T-16 item type) | approved.md, queue.json | CEO (cleared task) |
 | 2026-12-18 | T-01 | today's priorities: first keyword DM (MSL_G01I, GBL_X18); Dec 19 build on SPY-20261218-1/-2/-3 text-over-clip at ~46 credits/day; David's YouTube reconnect + DAVID-ONLY items | briefs/2026-12-18.md | CEO |
 | 2026-12-18 | ESCALATION | CREDENTIAL Windsor YouTube 166686 reconnect (repeat), deadline 17:00 ET | briefs/2026-12-18.md | waiting on David |
+| 2026-12-18 | T-07 | fb_links.py paused for Dec 19+ items (D-109 bans feed product/#ad links); MSL_G01I first comment (product pitch without #ad) hidden, reversible; post kept (posted pre-D-109, #ad present); Dec 19 queue 31 PASS, 0 compliance errors, 2 D-108 slot-floor gaps | qa_check --queue, Windsor instagram comments, D-109 | CEO (cleared task) |
+| 2026-12-18 | T-03 | 38 of 45 G-20261218 APPROVED (13 with CEO change for D-109), 3 REJECTED (MSL-FB-5, GBL-FB-4, GBL-FB-2), 4 DAVID-ONLY escalated | DIGEST.md, approved.md, COMPENDIUM D-109 | CEO (cleared task) |
+| 2026-12-18 | T-08 | 0 replies: 0 audience comments on MSL/GBL IG (14 d) and FB (7 d) | Windsor instagram + facebook_organic | CEO |
+| 2026-12-18 | T-09 | 0 pitches: no vetted brand with a real contact; Gmail connector not davidhauer122672@ | brand_pitch.md | escalated (repeat) |
+| 2026-12-18 | T-11/T-12 | Dec 19 "ask me anything" Story hook set (Treasure Coast frame 1); 0 leads, 0 drafts | PROGRAM.md Spy briefs | CEO |
+| 2026-12-18 | T-17/T-18 | nothing unlocked; Threads = MSL account, LinkedIn not connected; nothing posted | Windsor connectors, monetization.md | escalated (repeat) |
+| 2026-12-18 | T-19 | CRE KPI line (counts only); lead desk SUCCEEDED 02:22 UTC Dec 19; workbook not granted; blocker = E18 to Alex unsent | list_triggers, cre/log.md | CEO |
+| 2026-12-18 | T-14 | Friday memo: recommend follows-only sprint (A) + pause kids renders (C); no paid boost yet | memos/2026-12-18.md | David decides |
+| 2026-12-18 | T-10 | GBL 30-Day Soft-Brow Plan layout spec; DM-only under D-109, no price/link | products/gbl_soft_brow_plan_layout.md | David to say go |
+| 2026-12-18 | ESCALATION | CREDENTIAL YouTube 166686 + Messenger PIN; EXECUTIVE GBL-YT-3, DAVID-FB-2, CEC-FB-5; carried E18, CRM grant, Gmail, Threads/LinkedIn | briefs/2026-12-18.md | waiting on David |

@@ -70,12 +70,17 @@ def add_block(cap, key):
             out = out.rstrip() + '\n' + EDU
     return out
 
+# PAUSED 2026-12-18 by the CEO (T-07): D-109 (David Dec 18 8:24 PM) bans product/#ad/affiliate links in MSL/GBL feed
+# captions from Dec 19; the product goes only inside the keyword DM. Items dated >= D109 are never touched.
+D109 = '2026-12-19'
 q = json.load(open(os.path.join(ROOT, 'queue.json')))
 n = 0
 for it in q:
     pl = it.get('platforms') or {}
     if it.get('page') not in ('MSL', 'GBL') or 'facebook' not in pl or (it.get('date') or '') < day:
         continue
+    if (it.get('date') or '') >= D109:
+        continue  # D-109 pause (CEO T-07)
     if str(pl['facebook']).startswith(('ok', 'skip', 'posted')) or it.get('ad') or it.get('affiliate'):
         continue
     if 'affiliate link' in (it.get('caption') or ''):

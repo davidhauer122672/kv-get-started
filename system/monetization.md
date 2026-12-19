@@ -26,6 +26,7 @@ Tracked weekly by the nightly run (Mondays) and shown on the dashboard "Monetiza
 | 2026-12-13 | Madluvv affiliate (partner.madluvv.com/register) | found during T-09 | available; sign-up creates an account -> David's call (GBL brow niche fit) |
 | 2026-12-14 | all | thresholds vs tonight's counts (evening review): MSL IG ~91, GBL IG ~37, MSL FB 65, GBL FB 0, MSL TT 2, GBL TT 0, MSL YT 2, NT YT 0 (kids, Made for Kids: no comments/memberships), CEC FB now GTA 6 (D-091), David FB 771 (Stars: 500 followers held 30 days, ~Jan 12) | nothing newly unlocked; no enrollment possible; no Chrome check needed |
 | 2026-12-14 | Threads | Windsor | connected account is Mind & Sleep Lab's Threads (0 posts), not David's own account the D-070 plan names | EXECUTIVE: confirm which Threads account runs the D-070 plan (or connect David's); LinkedIn Company Page still not connected (CREDENTIAL) |
+| 2026-12-18 (evening) | all | thresholds vs Growth digest counts: MSL IG 90, GBL IG 37, MSL FB 66, GBL FB 0, GTA FB 1, MSL TT 2, GBL TT 0, MSL YT 4, NT YT 0 (Windsor 166686 signed out), David FB 785 | nothing newly unlocked; no enrollment possible; Threads = MSL account, LinkedIn not connected (carried CREDENTIAL/EXECUTIVE) |
 
 ## Spy offer intel (ck-spy D-065; proven = active Meta ads >= 30 d; offers/angles only, never prices in our posts)
 | date | niche | advertiser (days, re-use) | offer / price angle | what it tells us |

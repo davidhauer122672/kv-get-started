@@ -44,7 +44,7 @@ ck-ana-mgr (metrics) → ck-ana-analyst (scores) → ck-ana-remake (G5 briefs) �
 ck-cre-script-mgr with ck-cre-hook-writer + ck-cre-scriptwriter → ck-cre-copy-mgr with ck-cre-caption-writer →
 ck-cre-lead (sign-off) → ck-pro-lead → ck-pro-prompt-eng + ck-cre-cast-keeper → **ck-qac-prompt-audit (PASS stamp; D-072 gate: no prompt reaches Flow or Higgsfield without it)** → ck-pro-video-mgr + ck-pro-motion →
 ck-pro-post-mgr with ck-pro-editor + ck-pro-graphics → ck-qac-mgr with ck-qac-health, ck-qac-disclosure,
-ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → `python3 system/fb_links.py --from <tomorrow> --write`
+ck-qac-original → ck-qac-lead → ck-pro-asset-lib (host, queue) → `python3 system/fb_links.py --from <tomorrow> --write` (PAUSED by D-109 from Dec 19, CEO T-07)
 (D-097 Facebook product links) + `qa_check.py --queue` again → ck-brain (report to David).
 From Dec 16 (D-098) production also builds, for the next day: 3 Instagram Trial Reels per IG page (MSL, GBL) as hook
 variants of rendered duels (`hook_reoverlay.py`, `"trial": true`, posted with trial_params SS_PERFORMANCE at IG slots +30 min,
