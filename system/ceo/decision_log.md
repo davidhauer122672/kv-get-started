@@ -89,3 +89,8 @@
 | 2026-12-18 | T-14 | Friday memo: recommend follows-only sprint (A) + pause kids renders (C); no paid boost yet | memos/2026-12-18.md | David decides |
 | 2026-12-18 | T-10 | GBL 30-Day Soft-Brow Plan layout spec; DM-only under D-109, no price/link | products/gbl_soft_brow_plan_layout.md | David to say go |
 | 2026-12-18 | ESCALATION | CREDENTIAL YouTube 166686 + Messenger PIN; EXECUTIVE GBL-YT-3, DAVID-FB-2, CEC-FB-5; carried E18, CRM grant, Gmail, Threads/LinkedIn | briefs/2026-12-18.md | waiting on David |
+| 2026-12-19 | T-02 | morning ops watch: Spy (06:41) + CRE lead desk (07:22) suspended device_absent; Spy re-fired once (ran cloud-only, no Mac approval); lead-desk re-fire blocked by auto mode; every other Coastalkey task SUCCEEDED in 24 h; Windsor YouTube 166686 still sign_in_again | list_triggers, get_device_info, Windsor get_connectors 07:58 ET | CEO (cleared task) |
+| 2026-12-19 | T-07 | Dec 19 queue 22/22 PASS, 0 ERROR; nothing held; compendium in sync v2.0 | qa_check --queue, compendium_check | CEO (cleared task) |
+| 2026-12-19 | T-16 | G-20261218-MSL-YT-5 DONE (3 risers added to "One Move a Day After 50" via Windsor); G-20261218-GBL-IG-3 BLOCKED (IG account switch asks for passkey) | approved.md, Windsor youtube 166690, Chrome | CEO (cleared task) |
+| 2026-12-19 | T-01 | today's priorities: first keyword DM (JA19I ENERGY, R14 WINDDOWN, X19 BROWS + first D-107 Stories); restore Mac lanes; Dec 20 build on SPY-20261218 refs at ~46 credits | briefs/2026-12-19.md | CEO |
+| 2026-12-19 | ESCALATION | CREDENTIAL Mac tasks suspended (device_absent) + lead-desk re-fire blocked; YouTube 166686 (repeat); glowandbrowlab passkey | briefs/2026-12-19.md | waiting on David |
