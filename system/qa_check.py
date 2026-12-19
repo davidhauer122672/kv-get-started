@@ -165,6 +165,42 @@ def daily_caps(items):
         if n > 3: E.append(f'D-017 {p} {c} {d}: {n} items > 3 per channel')
     return E
 
+D108 = '2026-12-19'  # D-108 viral capture engine (Brain, Dec 18 2026, under D-104): slot floor, Flow orphans, losing-family cap
+ADULT_CH = {'MSL': ('instagram', 'facebook', 'tiktok', 'youtube'), 'GBL': ('instagram', 'facebook', 'tiktok')}
+
+def _live(i):
+    return not str(i.get('brain') or '').startswith('hold') and not all(
+        str(v).startswith('skip') for k_, v in (i.get('platforms') or {}).items() if k_ != 'first_comment')
+
+def d108_checks(q, frm):
+    """Day-level D-108 checks for dates >= max(frm, D108): every MSL/GBL channel has 3 live items, every Flow manifest
+    item is queued, and at most 1 item per channel per day comes from a family the scoreboard marks LOSING there."""
+    E = []
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'system')); from viral_scoreboard import family
+        board = json.load(open(os.path.join(ROOT, 'system', 'metrics', 'scoreboard.json')))['board']
+    except Exception:
+        family, board = None, {}
+    dates = sorted({i.get('date') for i in q if (i.get('date') or '') >= max(frm, D108)})
+    ids = {i.get('id') for i in q}
+    for d in dates:
+        day = [i for i in q if i.get('date') == d and i.get('page') in ADULT_CH and _live(i)]
+        for p, chs in ADULT_CH.items():
+            for c in chs:
+                n = sum(1 for i in day if i.get('page') == p and c in channels(i))
+                if n < 3: E.append(f'D-108 slot floor {p} {c} {d}: {n} of 3 queued (fill from system/viral/own_risers.json double downs or a PROVEN family)')
+                if family and board.get(f'{p} {c}'):
+                    fam = board[f'{p} {c}']['families']
+                    lose = [i.get('id') for i in day if i.get('page') == p and c in channels(i)
+                            and fam.get(family(i.get('caption') or '', i.get('format_id') or ''), {}).get('verdict') == 'LOSING']
+                    if len(lose) > 1: E.append(f'D-108 losing-family cap {p} {c} {d}: {lose} (max 1 test post per channel per day)')
+        mf = os.path.join(ROOT, 'system', 'brain', f'flow_manifest_{d}.json')
+        if os.path.exists(mf):
+            for it in json.load(open(mf)).get('items', []):
+                if it.get('id') and it['id'] not in ids:
+                    E.append(f"D-108 Flow orphan {it['id']} ({d} {it.get('page')} {it.get('channel')} {it.get('slot')}): made and paid for but not queued")
+    return E
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     if '--queue' in args:
@@ -180,4 +216,5 @@ if __name__ == '__main__':
         bad += bool(E)
     if '--queue' in args:
         for e in daily_caps(items): print('ERROR', e); bad += 1
+        for e in d108_checks(q, frm): print('ERROR', e); bad += 1
     sys.exit(1 if bad else 0)

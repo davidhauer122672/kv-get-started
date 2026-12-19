@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.58, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v1.59, 2026-12-18) — LIVING DOCUMENT
 
 > **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
 > David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
@@ -8,6 +8,24 @@
 > motion-driver ban is lifted). Course keyword YOUTH is set up (MSL); GLOW is not (the GBL handle contains it, so RADIANT carries GLOW posts). The floor that stays is the
 > course's own rule list: no cure/treat/prevent/disease claims, no "reverse aging", no "clinically proven"/"doctor
 > recommended", no invented credentials or fake reviews, #ad + doctor + FDA + education lines, AI label everywhere.
+
+> **D-108 VIRAL CAPTURE ENGINE (Brain, Dec 18 2026 8 PM, under D-104; David asked for the machine to capture viral output
+> in every effort). Works inside D-100/D-101 (our own risers ARE viral references) and lowers spend:**
+> 1. **Scoreboard decides the mix.** `python3 system/viral_scoreboard.py --ig .. --fb .. --tt .. --write` (evening review,
+>    nightly) ranks every format family per page and platform. PROVEN families (median >= page median, n >= 3) fill the
+>    slots first; a LOSING family (median < half the page median) gets at most 1 test post per channel per day
+>    (qa_check enforces). Dec 4-18 evidence: GBL IG duel series median 1,533 views vs D-100 outside recreates 138;
+>    MSL IG duels 292 vs recreates 66; avg watch 8.7-11.2 s vs 3.1-3.2 s.
+> 2. **Every riser gets a double down.** Any own post >= 3x the page median in 21 days is listed in
+>    `system/viral/own_risers.json`; production queues a one-change double down (D-106) within 72 h, best first.
+> 3. **No empty slot.** All 21 MSL/GBL channel slots (MSL IG/FB/TT/YT, GBL IG/FB/TT x 3) are queued every day; a slot
+>    without a fresh reference is filled from a riser double down or a PROVEN family at the cheapest render
+>    (re-cut 0, still + Grok Lite ~15). qa_check prints "D-108 slot floor" until filled.
+> 4. **Paid-for footage ships.** Every Flow manifest item is cut and queued the same night ("D-108 Flow orphan" error).
+> 5. **Credit guard.** Renders over 50 credits (Genjutsu, Seedance) only for a reference with >= 1M views and comments
+>    >= 300, at most 1 a day studio-wide, until one of them beats its page median; then the cap lifts for that family.
+> 6. **Promotion rule.** A test family that beats the page median on 3 posts becomes PROVEN automatically on the next
+>    scoreboard; a PROVEN family that falls under half the median for 7 days drops to test.
 
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
@@ -437,6 +455,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
+| 1.59 | 2026-12-18 | D-108: viral capture engine (scoreboard-led mix, riser double downs, slot floor, Flow orphans, credit guard); system/viral_scoreboard.py; qa_check day-level checks | Brain under D-104, Dec 18 8 PM |
 | 1.55 | 2026-12-18 | D-104: human on the loop (CEO/Brain approve, David spends); first-person AI lines, course health wording, course keywords, Genjutsu with the viral reel as motion reference | David, Dec 18 6:10 AM |
 | 1.54 | 2026-12-18 | D-103: SRC-018 health DFY libraries (NAD+, creatine, ranking): 6 skills, 37 references, habit-list caption model | David, Dec 18 5:42 AM |
 | 1.53 | 2026-12-18 | D-102: SRC-017 Brow Selfie Try-On skill; GBL brow 80/20 split, Facebook first | David, Dec 18 5:27 AM |

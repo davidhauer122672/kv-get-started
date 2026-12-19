@@ -19,6 +19,12 @@ instagram_create_video_post with trial_params {graduation_strategy: SS_PERFORMAN
 ck-dis-dm-ops (replies, DM health) → ck-dis-community-mgr → ck-dis-lead (report; incidents to ck-ops-lead).
 
 ## Production 19:41
+**D-108 first steps (every night):** (1) refresh the scoreboard with Windsor IG/FB/TikTok (last 14 days) via
+`python3 system/viral_scoreboard.py --ig .. --fb .. --tt .. --write`; (2) queue Flow manifest items for tomorrow;
+(3) one-change double downs for the top entries in `system/viral/own_risers.json` not doubled in the last 72 h;
+(4) fill the rest from PROVEN families, at most 1 LOSING-family test per channel; (5) `qa_check --queue` must show no
+"D-108" errors before the run ends.
+
 D-100 (from Dec 18): the grid is filled from today's reference packs (system/viral/refs/<date>.json, written by the
 daily ViralHunter run at 17:47). ck-str-plan-mgr assigns ONE reference per video; ck-cre-script-mgr builds the packet
 with skill ck-viral-recreate (same length, beats, shot order, text style, script and sales move; only the avatar's
@@ -46,6 +52,8 @@ see system/growth/approved.md D-098-TRIAL-1) and, Dec 17-23, 1 duel per IG page 
 (D-096-BRIDGE-1, `"test": "BRIDGE"`).
 
 ## Evening review 21:13
+**D-108:** save the Windsor IG/FB/TikTok 14-day pulls to system/metrics/raw/<date>_{ig,fb,tt}.json and run
+`python3 system/viral_scoreboard.py ... --write`; name new risers (own_risers.json) and LOSING families in the push.
 ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts) → ck-ana-remake (risers) → ck-brain
 (promote or reject every bot's candidate lessons, ledger, governance proposals, Compendium sync).
 
