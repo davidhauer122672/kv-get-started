@@ -11617,7 +11617,7 @@
   "date": "2026-12-19",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b26cbf58853afb10bdc2724"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11640,7 +11640,8 @@
   "lane": "E",
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
-   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits"
+   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
+   "2026-12-19 13:23 ET posting run: qa_check PASS, labels OK; tiktok sent via Buffer (6b26cbf58853afb10bdc2724, AI label on, caption_tiktok, not branded, cover 1000 ms; status sent 18:25 UTC, tiktok video 7721082798022413582)"
   ],
   "caption_tiktok": "still buzzing at bedtime? \u2615 late coffee, energy drink, cola and wine vs the calmer picks our cartoon brains chose. Which drink is hardest to give up? Follow for a new bedtime swap every night. AI-generated video. #sleeptips #bedtimeroutine #over50 General education, not medical advice."
  },
@@ -11692,7 +11693,7 @@
   "date": "2026-12-19",
   "slot": "13:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b26cbff544619e160b35885"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11716,7 +11717,8 @@
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
    "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
-   "2026-12-19 03:4x ET improvement shift: video MSL_X22_d17_up.mp4 -> MSL_X22_nk_up.mp4 (0 credits, local end-card re-cut): end card 'Comment WINDDOWN...' (no YouTube DM route) replaced by 'Which swap is hardest for you? Tell us in the comments'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video MSL_X22_d17_up.mp4 -> MSL_X22_nk_up.mp4 (0 credits, local end-card re-cut): end card 'Comment WINDDOWN...' (no YouTube DM route) replaced by 'Which swap is hardest for you? Tell us in the comments'; stills re-checked",
+   "2026-12-19 13:23 ET posting run: qa_check PASS, labels OK; youtube Short sent via Buffer (6b26cbff544619e160b35885, AI label on, made_for_kids false, public, cover 1000 ms; status sent 18:25 UTC)"
   ],
   "title": "Kitchen raid at 10 PM? 4 late-night swaps #shorts"
  },
@@ -11930,7 +11932,8 @@
   "channel": "instagram",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18106587254383221",
+   "first_comment": "ok:18450481579196477"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R34_IG19_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R34_IG19_up.mp4",
@@ -11943,7 +11946,8 @@
   "caption": "Brows looking drawn-on lately? \ud83c\udf84\nFour soft swaps in one duel: blend the front edge up with a spoolie, trade the jet-black pencil for a soft brown, rinse with lukewarm water instead of a steamy blast, and dab on sunscreen before a winter walk.\nHarsh habit or soft habit, which one is you? Comment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist \ud83d\udc8c Follow first so it reaches you.\nFollow Glow & Brow Lab: one 30-second brow fix a day.\nAI-generated video.\n#browtips #over50beauty #softbrows #winterbeauty",
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-19 improvement shift (D-108 slot floor fill: D-109 cross-post of a proven FB riser to IG, never ran on IG; qa_check PASS)",
   "history": [
-   "2026-12-19 03:3x ET improvement shift: D-108 slot floor GBL IG 2 of 3 -> filled at 0 credits with a D-109 cross-post of FB riser GBL_R34, end card reward line added (D-108.7)"
+   "2026-12-19 03:3x ET improvement shift: D-108 slot floor GBL IG 2 of 3 -> filled at 0 credits with a D-109 cross-post of FB riser GBL_R34, end card reward line added (D-108.7)",
+   "2026-12-19 13:23 ET posting run: qa_check PASS, labels OK; instagram ok 18106587254383221 (Windsor, AI label on, share_to_feed, thumb 1000 ms); first comment 18450481579196477 (duel rule D-096-PIN-1, BROWS free list, no #ad/link)"
   ]
  },
  {
