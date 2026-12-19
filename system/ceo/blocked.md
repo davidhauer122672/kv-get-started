@@ -1,0 +1,10 @@
+# Blocked steps (D-110): things no automation may do
+One line per blocker, deduped. The run that hits it adds the line and pushes once; every other run skips that step and
+carries on. Clear a line by writing "CLEARED <date>" at its end once the run sees it working.
+
+| first seen | task | step | why automation can't | what fixes it once |
+|---|---|---|---|---|
+| 2026-12-19 | Flow morning videos | Flow signed out (0 generated Dec 19) | sign-in needs David's saved login | save the Google login (davidhauer122672@gmail.com) in Claude's sign-in card as "Always allow"; the run signs in itself |
+| 2026-12-19 | CEO evening T-09 | Gmail connector is dhauer968@gmail.com, not davidhauer122672@gmail.com | connecting an account is an OAuth sign-in | reconnect the Gmail connector to davidhauer122672@gmail.com once |
+| 2026-12-19 | DM agent | Windsor Instagram messaging permission | OAuth reconnect | reconnect Instagram in Windsor with messaging allowed once |
+| 2026-12-19 | CRE lead desk | E18 package to Alex proposes referral fees/splits | agreeing fees is a hard limit | David sends or edits the E18 draft in RT Gmail drafts |

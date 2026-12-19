@@ -153,9 +153,9 @@ keywords, later the $9 guide) - never a hard sell, never a fake claim, never eng
 ## Daily automation (scheduled task "David's Facebook Story: daily build + post", 6:23 PM ET, on David's Mac)
 Builds 4 frames (10-15 s, David's avatar + David's ElevenLabs voice "David Hauer" for every spoken line), posts them
 Public with the AI label on, refreshes the wins bank from Windsor, follows the 30-day arc, logs here.
-Comments on David's own posts/Stories: the run reads new comments and replies, then drafts friendly replies and sends
-them to David for a one-word OK (it does not post replies as David to friends unattended). Friend requests: the run
-confirms requests that have 1+ mutual friends; requests with 0 mutual friends are listed for David (scam screen).
+Comments on David's own posts/Stories: the run reads new comments and replies, then posts short, friendly replies
+directly (D-110, Dec 19: no OK step; warm, no prices, legal, tax or investment advice, no commitments). Friend requests: the run
+confirms requests that have 1+ mutual friends; requests with 0 mutual friends are left unconfirmed and counted (scam screen; D-110: no list for David).
 Monetization status checked weekly in Professional dashboard (Stars: 500 followers for 30 days; Subscriptions: 5,000
 followers; Content Monetization: invite-only, "Notify me" registered Dec 13).
 - Dec 13 10:55 ET (David "Yes"): branded content tag ENABLED on David's profile; all 20 pending friend requests confirmed;
@@ -212,8 +212,8 @@ How it shows up:
   something in Florida? Reach out and let's see how we can work together." · "Open to the right project; my DMs are open."
 - Always backed by supporting commentary that is real: the lesson or result in the frame, his licences, years in the
   trades, project sizes from PROGRAM.md v3. No inflated titles, no invented clients, results or availability claims.
-- Comment and DM handling: anyone who replies "let's work together" or similar gets a warm drafted reply ("Thanks! Send
-  me a quick note about the project and I'll reach out") sent to David for OK, and every such lead is listed at the top of
+- Comment and DM handling: anyone who replies "let's work together" or similar gets a warm reply posted directly (D-110) ("Thanks! Send
+  me a quick note about the project and I'll reach out"), and every such lead is listed at the top of
   the daily report (name, what they said, link) so David can follow up himself.
 - Real estate brokerage work (buying/selling/listing for others) may be offered; every such frame names the brokerage:
   "R.T Commercial Real Estate, LLC" (confirmed Dec 13); David's title "FL Real Estate Sales Associate", never "Realtor".

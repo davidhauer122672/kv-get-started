@@ -20,6 +20,12 @@ plus the Growth Council (10 cg-* agents) and the Spy. The CEO directs; the Brain
 - 21:37 ET evening: executive review after the Brain's evening review; decisions log; brief to David.
 - Monday: weekly goals per channel; Friday: trend & economy memo.
 
+## D-110 (Dec 19 2026): zero human in the loop
+Limits 1, 4 and 6 below are replaced by COMPENDIUM D-110: every task is cleared, executive calls and source questions are
+decided by the CEO (memo + decision_log), messages go out directly under their rules, sign-ins use the sign-in card with
+David's saved logins, and the Decision Desk (DECISION_DESK.md) closes every waiting item nightly. Limits 2 and 3 (money,
+typed credentials, new accounts) and contracts/fees/rates stay; they are logged once in blocked.md and never stop a run.
+
 ## Hard limits (never waived, even for a cleared task)
 1. **Clearance first**: the CEO performs ONLY tasks whose status in TASK_REGISTER.md is CLEARED by David, inside the
    scope and limits written on that line. Everything else is drafted as a proposal for David.

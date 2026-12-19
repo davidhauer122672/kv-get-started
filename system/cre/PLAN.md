@@ -43,3 +43,8 @@ Day 90: 100 leads/mo, 15 transfers/mo, go/no-go on lead packs.
   rules: none. NOT yet approved: team name, lead page, referral flow/fees, lead share/split (all in the E18 package).
   BROKERNET stays off until those are approved. CRM Settings approvals unchanged (David flips them).
 - Still David-only: money, contracts/signatures, prices, anything Alex or Peter must approve.
+- D-110 (David, Dec 19 2026: "Go ahead with all"): the lead desk sends E01-E06 and E02 personal replies itself from the
+  approved templates at their due time, and sets CRM Settings "Auto-ack text approved by David" = YES. Scheduling and
+  holding replies to Alex and DelToro Law are sent, not drafted. Anything that agrees to a fee, split, price, signature
+  or contract stays unsent and goes once to system/ceo/blocked.md (the E18 package proposes referral fees: unsent).
+  Gmail sign-ins use the sign-in card with David's saved login, never typed.

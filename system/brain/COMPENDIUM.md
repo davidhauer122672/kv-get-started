@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.0, 2026-12-18) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.1, 2026-12-19) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -32,6 +32,35 @@
 > link clicks -> commission + platform payouts, per page. A format that stays under the page median for 7 days stops.
 > A product link that gets 0 clicks from 300 DMs is swapped for the page's next product (course: test a new product
 > only after 1,000 clicks once clicks flow).
+
+> **D-110 ZERO HUMAN IN THE LOOP (David, Dec 19 2026: "All tasks must run automatically without a human in the loop...
+> create the automation... using Claude only"; "Go ahead with all... The 10 questions can now be answered by the Digital
+> CEO. I only want to do the absolute minimum, like keeping the plug in the computer, making sure the browser is on with
+> claude extension"). Wins over every line below it, every scheduled-task prompt step, skill, agent file, CEO_CHARTER
+> limits 1, 4 and 6, and TASK_REGISTER statuses.**
+> 1. **Nothing waits for David.** Any step that says "send to David for OK", "David decides", "Waiting on David",
+>    "DAVID-ONLY", "reply YES", "drafts stay drafts", "list for David" or "10 questions for David" is replaced by:
+>    the Digital CEO decides. Runs that can decide on the spot do so (Brain's recommended answer, or the safest
+>    reversible option); everything else is recorded for the **Decision Desk** (system/ceo/DECISION_DESK.md, cloud
+>    task 22:13 ET), which decides it that night, logs it in governance.md / system/ceo/decision_log.md, and the owning
+>    task carries it out on its next run. Source "10 questions" are answered by the CEO (answers written under each
+>    question). David gets FYI pushes, never a question.
+> 2. **All CEO tasks T-01 to T-19 are CLEARED**, T-04 included. Executive calls are taken by the CEO with a short memo
+>    in system/ceo/memos/ and a decision_log line; prefer the reversible option; a channel conversion needs the
+>    proposal's evidence rule met.
+> 3. **Messages go out directly** under their existing rules: replies to comments on David's own posts/Stories
+>    (warm, short, no prices, legal, tax or investment advice, no commitments), DM hand-off lines (system/dm/DM_AGENT.md),
+>    brand first-touch pitches to vetted brands (T-09), CRE acknowledgments, follow-ups and E02 personal replies from
+>    the approved templates at their due time, and scheduling/holding replies to the broker and attorney.
+> 4. **Sign-ins are automated, never typed.** When a site in a task shows a sign-in page, the run calls the sign-in card
+>    tool (Claude in Chrome chrome_form_request / built-in browser browser_form_request), which fills David's saved login
+>    when he set it to "Always allow"; then it checks the result with the matching form_status tool and carries on.
+>    Never type a password or code, never ask for one in chat. A login that is not saved goes to blocked.md once.
+>    Tabs, navigation, uploads, account switching and every other browser step are done by the run itself.
+> 5. **Hard limits stay (platform and safety rules, not a review step):** spending money or credits beyond the budget,
+>    purchases, typing passwords or codes, creating accounts, signing contracts, agreeing fees, rates, prices or splits,
+>    tax or bank forms. They never stop a run: the task skips that one step, finishes everything else, and adds ONE
+>    deduped line to system/ceo/blocked.md (pushed once when first seen).
 
 > **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
 > David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
@@ -494,6 +523,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
+| 2.1 | 2026-12-19 | D-110 ZERO HUMAN IN THE LOOP: Digital CEO answers source questions; Decision Desk (22:13 ET) decides every waiting item; all CEO tasks cleared; Story replies, DM hand-offs, CRE template replies sent directly; sign-ins via the sign-in card with saved logins; hard limits logged once in system/ceo/blocked.md | David, Dec 19 2026 |
 | 2.0 | 2026-12-18 | D-109 LOCKED CREATION MODEL: viral first, no product/#ad/affiliate/link in feed posts (DM only), 3 videos per page per day cross-posted to every channel (21 posts), winner format + double down + 1 test, weekly ROI; stops D-085, D-087 pairs, D-093 61 s rule, D-097 caption link; D-100 copies become the test lane | David, Dec 18 8:24 PM |
 | 1.59 | 2026-12-18 | D-108: viral capture engine (scoreboard-led mix, riser double downs, slot floor, Flow orphans, credit guard); system/viral_scoreboard.py; qa_check day-level checks | Brain under D-104, Dec 18 8 PM |
 | 1.55 | 2026-12-18 | D-104: human on the loop (CEO/Brain approve, David spends); first-person AI lines, course health wording, course keywords, Genjutsu with the viral reel as motion reference | David, Dec 18 6:10 AM |
