@@ -194,10 +194,16 @@ def d108_checks(q, frm):
                     lose = [i.get('id') for i in day if i.get('page') == p and c in channels(i)
                             and fam.get(family(i.get('caption') or '', i.get('format_id') or ''), {}).get('verdict') == 'LOSING']
                     if len(lose) > 1: E.append(f'D-108 losing-family cap {p} {c} {d}: {lose} (max 1 test post per channel per day)')
+        for i in day:  # D-108 comment reward: a comment ask on IG/FB must say what the commenter gets (from Dec 19)
+            cap = i.get('caption') or ''
+            if channels(i) and channels(i)[0] in ('instagram', 'facebook') and re.search(r'[Cc]omment (1 or 2|[A-Z]{3,})', cap) \
+               and not re.search(r"free|we.ll (DM|send)|send you", cap, re.I):
+                E.append(f"D-108 comment reward {i.get('id')} {d}: the comment ask names no reward (say what we DM them)")
         mf = os.path.join(ROOT, 'system', 'brain', f'flow_manifest_{d}.json')
         if os.path.exists(mf):
             for it in json.load(open(mf)).get('items', []):
-                if it.get('id') and it['id'] not in ids:
+                same_ref = any(i.get('date') == d and i.get('page') == it.get('page') and i.get('format_id') == it.get('format_id') for i in q)
+                if it.get('id') and it['id'] not in ids and not same_ref:
                     E.append(f"D-108 Flow orphan {it['id']} ({d} {it.get('page')} {it.get('channel')} {it.get('slot')}): made and paid for but not queued")
     return E
 

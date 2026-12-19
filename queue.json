@@ -10675,7 +10675,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R65_d19_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R65_d19_up.mp4",
   "history": [
-   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
+   "2026-12-18 20:30 ET D-108 audit: comment reward added to the caption (EverSell 1/2 triggers sent 0 DMs in 30 days; comment asks named no reward)"
   ],
   "format_id": "A01",
   "hook_id": "own riser GBL_R57 (Brow Habit Choices part 7, 2,108 views, skip 24.7%)",
@@ -10741,7 +10742,7 @@
   "solution": "4 gentle habits shown as the better choice: a normal mirror, brushing up, a moisturizer dab, a satin pillowcase",
   "psych_trigger": "self-scoring vote (identification + small win), series curiosity (part 9)",
   "emotion": "satisfaction",
-  "interaction_ask": "comment: 1 or 2 for each brow habit",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108)",
   "lane": "D",
   "tier": "A",
   "packet": "GBL_R65",
@@ -10749,7 +10750,7 @@
   "credits": 23,
   "innovation_layer": "text (G5 1/3 of GBL_R57: part 8, 4 new pairs, same beat sheet)",
   "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Fixed before queueing: hook wrap (\"noon?\" collided with the part line) -> one line at 60 px; orphan words in 2 matchup bars and the end card -> one-line bars at 44 px.",
-  "caption": "Brow Habit Choices, part 8: brows looking thin by noon? \ud83e\udd0e\nA normal mirror instead of the magnifying one, brushing up instead of combing down, a dab of moisturizer instead of picking at flakes, a satin pillowcase instead of rough cotton.\nTeam 1 or Team 2 for each? Comment 1 or 2 \ud83d\udc47\nParts 1-7 are on our page. Follow Glow & Brow Lab: one 30-second brow fix a day, part 9 tomorrow.\nAI-generated video.\n#browtips #over50beauty #browhabits #sparsebrows",
+  "caption": "Brow Habit Choices, part 8: brows looking thin by noon? \ud83e\udd0e\nA normal mirror instead of the magnifying one, brushing up instead of combing down, a dab of moisturizer instead of picking at flakes, a satin pillowcase instead of rough cotton.\nTeam 1 or Team 2 for each? Comment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist \ud83d\udc8c Follow first so it reaches you.\nParts 1-7 are on our page. Follow Glow & Brow Lab: one 30-second brow fix a day, part 9 tomorrow.\nAI-generated video.\n#browtips #over50beauty #browhabits #sparsebrows",
   "first_comment": "Part 8 is up! Which habit surprised you most? Want the free 7-day brow checklist too? Comment BROWS and we'll DM it. Follow first so it reaches you.",
   "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt packet GBL_R65 PASS-stamped)"
  },
