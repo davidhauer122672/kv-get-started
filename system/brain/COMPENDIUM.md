@@ -26,6 +26,12 @@
 >    >= 300, at most 1 a day studio-wide, until one of them beats its page median; then the cap lifts for that family.
 > 6. **Promotion rule.** A test family that beats the page median on 3 posts becomes PROVEN automatically on the next
 >    scoreboard; a PROVEN family that falls under half the median for 7 days drops to test.
+> 7. **Every comment ask names the reward.** EverSell showed 0 keyword or 1/2 comments in 30 days (a 200K-view duel got
+>    2 comments): the duel captions asked "Comment 1 or 2" without saying what the viewer gets. On IG/FB the ask always
+>    says what we DM ("Comment 1 or 2 and we'll DM you the free 7-Day Soft-Brow Checklist"), and the duel's last 3 s
+>    shows the same line on screen. qa_check prints "D-108 comment reward" otherwise.
+> 8. **Stories run daily** (D-107) through `system/story_build.py` (best feed post of the last 48 h + keyword card,
+>    0 credits) by the scheduled "Coastalkey daily Stories" run.
 
 Owner and sole approver: **David Hauer**. Operator: the Coastalkey Brain and its 51-bot staff.
 This is the single rulebook for every piece of content Coastalkey Digital Creation Studio plans, writes, renders,
