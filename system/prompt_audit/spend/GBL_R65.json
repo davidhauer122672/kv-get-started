@@ -1,0 +1,45 @@
+{
+ "id": "GBL_R65",
+ "takes": [
+  {
+   "shot": "S1",
+   "sha": "deece6c8d189b8169b4e73ed66766c5f611edc9911a8aeca06784c0047108578",
+   "at": "2026-12-19T00:46Z"
+  },
+  {
+   "shot": "S2",
+   "sha": "008db650ec806a972106bde7750c57cb98a826d78b1a5d8ffe861e98faf1ed7d",
+   "at": "2026-12-19T00:46Z"
+  },
+  {
+   "shot": "S3",
+   "sha": "9afe6f5e12270418fd32f0fa50228fa12a970dd6940db3084736288ed6fe9d3b",
+   "at": "2026-12-19T00:46Z"
+  },
+  {
+   "shot": "S4",
+   "sha": "7047cfa73d5ae3bace02243a6b679939816eb76f46804c380001eac0e558aa1c",
+   "at": "2026-12-19T00:46Z"
+  },
+  {
+   "shot": "C1",
+   "sha": "0d59120e4e7fee718b19a4658839d8e06dea736a4ef76df7e3e26e3c87a50f84",
+   "at": "2026-12-19T00:48Z"
+  },
+  {
+   "shot": "C2",
+   "sha": "1e7a5808ac71706d5acf609d7ab1f3465437b6d00d3f70cc7dc9c681ccd39a48",
+   "at": "2026-12-19T00:48Z"
+  },
+  {
+   "shot": "C3",
+   "sha": "68646ef068d52b8120e42ec6bc1b5c33559c931e062fea10fe940a8483dbcc7c",
+   "at": "2026-12-19T00:48Z"
+  },
+  {
+   "shot": "C4",
+   "sha": "65270c24500cf352370cf5ea950130fcdea38c9da0915d96822142497eaf0af1",
+   "at": "2026-12-19T00:48Z"
+  }
+ ]
+}

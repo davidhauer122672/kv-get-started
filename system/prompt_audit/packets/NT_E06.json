@@ -1,0 +1,36 @@
+{
+ "id": "NT_E06",
+ "page": "NT",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 16,
+ "pain_point": "Nubbin's blue mittens slip off in the snow and land on Tock's feet, uh oh, Nubbin's paws are cold and Tock is wobbly",
+ "solution": "Tock discovers the mittens work as snow boots and he glides happily, then they share: one mitten each and a warm hug",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Cute 3D animated movie style still, vertical 9:16, same two characters as the reference image (Nubbin the small round fluffy peach baby yeti with tiny blue snowflake mittens and rosy cheeks, and Tock the tiny brass alarm-clock wind-up robot with two bells on top, a friendly clock face, springy legs and a wind-up key on his back). On a flat snowy village path beside a little cottage with warm glowing windows and a wooden fence, soft snowflakes falling. Nubbin claps his paws and his two blue snowflake mittens fly off into the air, Tock looks up surprised with both bells raised. Bright warm colors, soft rounded shapes, child-friendly. No text, no logos, no real brands."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Uh oh... Mitten Mix-Up!",
+   "prompt": "see clip 2 (single 15 s shot)"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 12,
+   "line": "Ta-da... snow boots!",
+   "on_screen": "",
+   "prompt": "Cute 3D animated movie style, vertical 9:16, gentle cartoon comedy, continuous shot, static camera. On a flat snowy village path beside a cozy cottage with warm windows, soft snowflakes falling. Nubbin, the small round fluffy peach baby yeti, claps his paws and his two little blue snowflake mittens pop off and fly through the air, uh oh, and land right on the springy feet of Tock, the tiny brass alarm-clock robot with two bells. Tock wobbles in surprise, ding-ding, then slides forward and glides happily across the soft snow as if the mittens were snow boots. Nubbin giggles, Tock glides back and gives Nubbin one mitten, keeping one as a boot, and they share a warm hug. Nubbin smiles and says happily: Ta-da, snow boots! Both laugh. Warm and cozy, soft rounded shapes, child-friendly, nothing scary, nobody is hurt. No text, no logos."
+  }
+ ]
+}

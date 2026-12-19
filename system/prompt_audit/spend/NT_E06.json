@@ -1,0 +1,15 @@
+{
+ "id": "NT_E06",
+ "takes": [
+  {
+   "shot": "S1",
+   "sha": "0722e22ca52686eba29d0ccc8e4a8d2ba40652f4559008b6d8c3240baad43302",
+   "at": "2026-12-19T00:46Z"
+  },
+  {
+   "shot": "C2",
+   "sha": "1741e3eb487f207b3f9f6b02ca916113845d82a3dfcff034c4e4e3effabba729",
+   "at": "2026-12-19T00:48Z"
+  }
+ ]
+}

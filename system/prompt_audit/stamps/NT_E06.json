@@ -1,0 +1,19 @@
+{
+ "id": "NT_E06",
+ "verdict": "PASS",
+ "audited_at": "2026-12-19T00:46Z",
+ "runtime_s": 15.0,
+ "pain_point": "Nubbin's blue mittens slip off in the snow and land on Tock's feet, uh oh, Nubbin's paws are cold and Tock is wobbly",
+ "solution": "Tock discovers the mittens work as snow boots and he glides happily, then they share: one mitten each and a warm hug",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-15.0s of 15.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "41c69fdd9f91296b66edaba55731c6b8f78b79c303b312f8dc00553f8f275b68",
+  "1741e3eb487f207b3f9f6b02ca916113845d82a3dfcff034c4e4e3effabba729",
+  "0722e22ca52686eba29d0ccc8e4a8d2ba40652f4559008b6d8c3240baad43302"
+ ]
+}

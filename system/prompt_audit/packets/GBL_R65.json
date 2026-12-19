@@ -1,0 +1,64 @@
+{
+ "id": "GBL_R65",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 27,
+ "pain_point": "brows look thin and patchy by noon",
+ "solution": "4 gentle brow habits shown as better choices: normal mirror, brushing up, a moisturizer dab, a satin pillowcase",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. LEFT character leans right up against a giant round magnifying mirror holding tweezers, worried wide eyes. RIGHT character stands back in front of a normal small round mirror, relaxed happy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. LEFT character combs its fur flat downward with a little comb and looks droopy. RIGHT character brushes its fur upward with a small spoolie brush and looks fluffy and bright. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 3,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. LEFT character scratches at dry flaky white bits on its little patch of skin, grumpy face. RIGHT character dabs a tiny bit of white moisturizer from a small plain jar, calm happy face. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 4,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. Both on tiny pillows on the counter: LEFT character on a rough plain cotton pillow, fur squashed flat and frizzy, tired face. RIGHT character on a shiny smooth satin pillow, fur fluffy, rested smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brows looking thin by noon? Part 8",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character squints into the giant magnifying mirror and nervously waves its tweezers, getting more flustered; the right character steps back from the normal mirror, tilts its head, nods and gives a happy little bounce. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Magnifying mirror vs 2 Normal mirror",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character keeps combing its fur flat downward and droops lower and lower with a sigh; the right character brushes its fur upward with the spoolie and it fluffs up soft and airy, it beams. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Brushing down vs 2 Brushing up",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character keeps scratching at the dry flaky bits and a few flakes puff up, it frowns; the right character pats a tiny dab of moisturizer in, sighs happily and its fur looks soft and glossy. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Cotton pillowcase vs 2 Satin pillowcase",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character tosses and turns on the rough cotton pillow and sits up with flat frizzy fur, yawning; the right character wakes on the smooth satin pillow, stretches with fluffy fur and waves at the camera. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}
