@@ -11149,7 +11149,8 @@
   "date": "2026-12-19",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18082989347742835",
+   "first_comment": "ok:18151028011567659"
   },
   "is_ai_generated": true,
   "ai_host": true,
@@ -11161,7 +11162,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JA19I_d19_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA19I_d19_up.mp4",
   "history": [
-   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
+   "2026-12-19 12:22 ET posting run: instagram ok 18082989347742835 (AI label on, share_to_feed, thumb 600 ms); first comment 18151028011567659"
   ],
   "format_id": "SPY-20261217-3",
   "hook_id": "VH-1217-M4",
@@ -11257,7 +11259,8 @@
   "date": "2026-12-19",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1162438566701078",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
   "ai_host": true,
@@ -11270,7 +11273,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA19F_d19_up.mp4",
   "history": [
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
-   "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM"
+   "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM",
+   "2026-12-19 12:22 ET posting run: facebook ok (Windsor reel 1214494114476092, post 102648042679059_1162438566701078); first comment skipped D-099"
   ],
   "format_id": "SPY-20261217-3",
   "hook_id": "VH-1217-M4",
@@ -11800,7 +11804,8 @@
   "date": "2026-12-19",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122104548933583013",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11824,7 +11829,8 @@
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
    "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
-   "2026-12-19 03:4x ET improvement shift: video GBL_X19_d19_up.mp4 -> GBL_X19_nk_up.mp4 (0 credits, local end-card re-cut): on-screen 'Comment BROWS for the free 7-day brow checklist' (EverSell is Instagram-only) replaced by 'Which habit will you start first? Tell us in the comments'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video GBL_X19_d19_up.mp4 -> GBL_X19_nk_up.mp4 (0 credits, local end-card re-cut): on-screen 'Comment BROWS for the free 7-day brow checklist' (EverSell is Instagram-only) replaced by 'Which habit will you start first? Tell us in the comments'; stills re-checked",
+   "2026-12-19 12:22 ET posting run: facebook ok (Windsor reel 2639633083206676, post 1448097148395695_122104548933583013); first comment skipped D-099; D-109 cross-post of GBL_X19"
   ]
  },
  {
