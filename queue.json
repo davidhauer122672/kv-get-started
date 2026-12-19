@@ -10670,7 +10670,8 @@
   "date": "2026-12-19",
   "slot": "08:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:18665427841022971",
+   "first_comment": "ok:18135840862622447"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11760,7 +11761,8 @@
   "date": "2026-12-19",
   "slot": "08:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122104378281583013",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
   "ai_host": false,
