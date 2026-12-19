@@ -10652,5 +10652,105 @@
    "2026-12-18 07:4x morning plan: funnel tag middle -> bottom (sells: #ad + ENERGY DM, sits in the MSL IG 19:20 daily bottom slot; Part 2.3/Part 7); content unchanged",
    "2026-12-19 00:24 UTC posting run 19:22 ET: instagram posted via Windsor (17979890859169990, AI label on, share_to_feed, thumb 500 ms); first comment 18108863588561536 (note: queued first_comment is a product pitch without #ad, Part 6.3 - flagged to David)"
   ]
+ },
+ {
+  "id": "GBL_R65",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-19",
+  "slot": "08:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R65_d19_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R65_d19_up.mp4",
+  "history": [
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+  ],
+  "format_id": "A01",
+  "hook_id": "own riser GBL_R57 (Brow Habit Choices part 7, 2,108 views, skip 24.7%)",
+  "format_source": {
+   "library_id": "A01",
+   "outlier": "own riser GBL_R57 2,108 views / GBL_R50 3,338 views (Windsor IG Dec 18)",
+   "recipe": "G5 remake (prepacket GBL_R57_G5_2026-12-19.json), A01 beat sheet"
+  },
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_R57",
+   "url": "https://www.instagram.com/p/ (GBL IG media 17916474552571086, own riser GBL_R57)",
+   "views": 2087,
+   "riser_proof": "evening review 2026-12-17: RISING at 24 h, 2,087 views, skip 24.5%, 62% avg watch (series part 6 GBL_R50: 3,023 views in 6 h, skip 24.5%)",
+   "length_s": 22.94,
+   "hook_text": "'Brows patchy by noon?' white bold on dark rounded box, upper-middle of the safe zone, frame 1; under it 'Part 7: comment 1 or 2' and a small 'AI-generated' line",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two fluffy brow characters on the blush marble vanity; LEFT sad (worse habit), RIGHT happy (better habit); hand brings in the prop",
+     "text": "hook box stays; bottom bar '1 Dull stub vs 2 Sharp soft pencil'"
+    },
+    {
+     "t": "5-10",
+     "seen": "matchup 2, same characters, window light scene",
+     "text": "hook box stays; bottom bar '1 Ceiling light vs 2 Window light'"
+    },
+    {
+     "t": "10-15",
+     "seen": "matchup 3, towel vs cloth, LEFT grumpy and frizzy",
+     "text": "bottom bar '1 Scratchy towel vs 2 Soft cloth'"
+    },
+    {
+     "t": "15-20",
+     "seen": "matchup 4, makeup bag vs remover bottle, darker light on LEFT",
+     "text": "bottom bar '1 Sleep in makeup vs 2 Remover'"
+    },
+    {
+     "t": "20-22.94",
+     "seen": "both characters lying on the counter, LEFT tired, RIGHT content",
+     "text": "end card box: 'Part N+1 tomorrow / Follow: one 30-second brow fix a day / Read caption'"
+    }
+   ],
+   "script": "No voice. On-screen: hook box (pain question + 'Part N: comment 1 or 2' + AI line) for the whole video; one '1 <worse> vs 2 <better>' bar per 5 s matchup x4; end card with part N+1, follow reason and 'Read caption'. Caption: 'Brow Habit Choices, part N: <pain question>' / one line listing the 4 better habits as 'X instead of Y' / 'Team 1 or Team 2? Comment 1 or 2' / parts-on-our-page + follow reason / AI line / 4 hashtags.",
+   "sales_tactic": "vote comment (1 or 2) + series follow (part N+1 tomorrow); first comment offers BROWS free list by DM (IG only)",
+   "measured_by": "ffmpeg scene detect on v/GBL_R57_d17_up.mp4: cuts at 5.03, 10.03, 15.03, 20.03 s; 1080x1920, 30 fps"
+  },
+  "remake_of": "GBL_R57",
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20",
+   "20-22.9"
+  ],
+  "length_s": 22.9,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows look thin and patchy by noon",
+  "solution": "4 gentle habits shown as the better choice: a normal mirror, brushing up, a moisturizer dab, a satin pillowcase",
+  "psych_trigger": "self-scoring vote (identification + small win), series curiosity (part 9)",
+  "emotion": "satisfaction",
+  "interaction_ask": "comment: 1 or 2 for each brow habit",
+  "lane": "D",
+  "tier": "A",
+  "packet": "GBL_R65",
+  "source_take": "Higgsfield gpt_image_2_6 0fe1b493/9329ff30/3ff0fbbc/ce163f50 + grok_video_v15_lite 0b980d08/967c8610/e02b4fca/ae93b4e7 (shared by R65/R66/R67)",
+  "credits": 23,
+  "innovation_layer": "text (G5 1/3 of GBL_R57: part 8, 4 new pairs, same beat sheet)",
+  "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Fixed before queueing: hook wrap (\"noon?\" collided with the part line) -> one line at 60 px; orphan words in 2 matchup bars and the end card -> one-line bars at 44 px.",
+  "caption": "Brow Habit Choices, part 8: brows looking thin by noon? \ud83e\udd0e\nA normal mirror instead of the magnifying one, brushing up instead of combing down, a dab of moisturizer instead of picking at flakes, a satin pillowcase instead of rough cotton.\nTeam 1 or Team 2 for each? Comment 1 or 2 \ud83d\udc47\nParts 1-7 are on our page. Follow Glow & Brow Lab: one 30-second brow fix a day, part 9 tomorrow.\nAI-generated video.\n#browtips #over50beauty #browhabits #sparsebrows",
+  "first_comment": "Part 8 is up! Which habit surprised you most? Want the free 7-day brow checklist too? Comment BROWS and we'll DM it. Follow first so it reaches you.",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; prompt packet GBL_R65 PASS-stamped)"
  }
 ]
