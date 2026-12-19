@@ -30,6 +30,25 @@ Real numbers only (no income claims David hasn't earned), #ad on any affiliate f
 bait ("share to win"), no mass tagging, Meta's own scheduler only (Meta Business Suite), no third-party automation.
 Results reviewed every Sunday in the evening review (story views, replies, STUDIO DMs).
 
+## Frame fill rule (David, Dec 19 2026: "Fill the frames on FB daily post without stuttering or overlap. There's
+currently too much silence time in each frame and it causes viewers to lose interest.")
+Why: Days 1-7 used ~7-8 s Veo clips with 6.6-7.6 s of speech, then a frozen "clean-frame hold" to reach 11 s =
+3.5-4.5 s of dead air and a still picture at the end of every frame. That hold is banned.
+1. Script to fill: about 2.6 spoken words per second, so an 11 s frame carries 26-30 words, a 13 s frame 32-36.
+   Write the frame's full line first and time it (ElevenLabs TTS preview) before any render.
+2. Picture keeps moving the whole frame: the Veo talking clip (about 8 s) is followed by a moving continuation for
+   the rest of the line: a 0-credit Nano Banana still of the same set or a screen recording of David's own
+   dashboard/pages, with a slow push-in (zoompan), while the voice continues. No frozen frames, no repeated clip.
+3. One voice track per frame: the Veo audio is replaced by the ElevenLabs line (Voice Changer on the clip part, TTS
+   Eleven v4 for the continuation, same voice "David Hauer"), joined end to end with 0.15-0.25 s between sentences and
+   a 50 ms crossfade. Never two voices layered, never the original Veo audio under the new line.
+4. No stutter: cut only at word boundaries; the ElevenLabs STT transcript of the finished frame must match the script
+   word for word, each word once.
+5. Speech starts within 0.3 s and ends within 0.6 s of the frame's end; no pause over 0.6 s; total silence under 12%.
+6. Gate: run `python3 system/story_frame_check.py F1.mp4 F2.mp4 F3.mp4 F4.mp4` (and per frame `--script "<line>"
+   --transcript <stt.txt>`) before posting. Any BLOCK: fix (re-time the line, extend the continuation, re-cut) and
+   re-check until every frame prints PASS. Log the PASS lines in the Day entry. Credits stay inside the 30-credit cap.
+
 ## Wins bank (real numbers only; refresh from Windsor/evening review before each use)
 - GBL "Brow Habit Choices" (tweezers vs spoolie) reel, posted Dec 7: 199,454 views, 598 likes, 54 saves, 16 shares
   (Windsor read Dec 13 10:20 ET) - https://www.instagram.com/reel/DgqIz0fRJA1/ - the headline win (David, Dec 13).
