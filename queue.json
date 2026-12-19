@@ -10951,5 +10951,84 @@
   "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Same wrap fixes as GBL_R65.",
   "caption": "Brows faded by lunch? Here are 4 small swaps \ud83e\udd0e\nA dab of moisturizer instead of picking at flakes, a normal mirror instead of the magnifying one, a satin pillowcase instead of rough cotton, brushing up instead of combing down.\nWhich team are you on for each, 1 or 2? Tell us below \ud83d\udc47\nFollow Glow & Brow Lab: one 30-second brow fix a day.\nAI-generated video.\n#browtips #over50beauty #browhabits",
   "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
+ },
+ {
+  "id": "GBL_X19",
+  "page": "GBL",
+  "channel": "instagram",
+  "category": "beauty",
+  "funnel": "bottom",
+  "format": "video",
+  "date": "2026-12-19",
+  "slot": "20:20",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": "BROWS",
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X19_d19_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X19_d19_up.mp4",
+  "history": [
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+  ],
+  "format_id": "SPY-20261218-3",
+  "hook_id": "SPY-20261218-3",
+  "format_source": {
+   "library_id": "SPY-20261218-3",
+   "outlier": "94K views, 1,441 likes, 625 comments, 2,165 sends, 64x (spy TOP, interaction-qualified)",
+   "recipe": "D-100 close copy (ck-viral-recreate); Flow lane B takes made Dec 18 morning"
+  },
+  "reference": {
+   "id": "SPY-20261218-3",
+   "url": "https://www.instagram.com/reel/DhDaP98xMRy/",
+   "creator": "agelessella.nad",
+   "views": 94000,
+   "likes": 1441,
+   "comments": 625,
+   "length_s": 14,
+   "hook_text": "'I'M [age] / If you're between 35-65, start these 7 habits before it's too late / (Read Caption)' static centre text block",
+   "beats": [
+    {
+     "t": "0-14",
+     "seen": "one continuous dancing take of the host in a living room, static wide, full body",
+     "framing": "static wide",
+     "text": "static centre text block for the whole video, keyword CTA in caption"
+    }
+   ],
+   "script": "No spoken lines. Static on-screen block: age line + \"start these 7 habits\" + \"(Read Caption)\". Caption: 7 numbered habits, keyword CTA.",
+   "sales_tactic": "keyword comment -> free list + product in DM",
+   "pain": "looking tired / ageing faster than you feel",
+   "solution": "7 daily habits in the caption",
+   "psych_trigger": "identification (her age), curiosity (which 7 habits), admiration (energy on screen)"
+  },
+  "beats": [
+   "0-14"
+  ],
+  "length_s": 14.0,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows look tired and flat by the afternoon",
+  "solution": "7 small daily brow habits for a softer, fuller-looking brow, listed in the caption",
+  "psych_trigger": "identification (Dee, 62 label), curiosity (which 7 habits), admiration (her energy)",
+  "emotion": "hope",
+  "interaction_ask": "comment: BROWS for the free 7-day brow checklist",
+  "lane": "B",
+  "tier": "A",
+  "credits": 0,
+  "cast": "dee",
+  "innovation_layer": "see (D-100 recreate, Dee dancing take; selling keyword rotated to BROWS per the morning plan)",
+  "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Fixed before queueing: hook box overlapped the habits line -> one-line hook at 64 px; CTA and follow line separated (follow y 1100). Cast label \"Dee \u00b7 62\" on screen only, never spoken.",
+  "source_take": "Google Flow Veo 3.1 Lite GBL_F02 S1 + S2 (Dec 18 morning, 20 Flow credits, flow_manifest_2026-12-19.json)",
+  "caption": "Brows look tired by noon? Start these 7 habits this week \ud83e\udd0e\n1. Brush brows up with a clean spoolie every morning.\n2. Step back from the magnifying mirror before you pluck.\n3. Let sparse spots grow for a few weeks.\n4. Pat your face dry, never rub over the brows.\n5. Light, feathery strokes instead of one hard line.\n6. Take off brow makeup gently before bed.\n7. A satin pillowcase for less friction overnight.\nWant the free 7-day brow checklist? Comment BROWS and we'll DM it to you. Follow first so our message can reach you.\nWhich habit will you start tonight?\nFollow Glow & Brow Lab: one 30-second brow fix a day.\nAI-generated video. Dee is an AI character.\n#browtips #over50beauty #sparsebrows #browroutine",
+  "first_comment": "Comment BROWS and we'll send the free 7-day brow checklist by DM (our brow stamp pick is in there too, #ad affiliate link, only if you want it). Follow first so it lands.",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
  }
 ]
