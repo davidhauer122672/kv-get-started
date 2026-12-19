@@ -11337,5 +11337,95 @@
   "source_take": "Higgsfield grok b87285a6 + 5e5fdd39 (Linda, Dec 17 render)",
   "caption": "#ad Over 55 and told to slow down? Linda picked the other path. \u26a1\nSmaller plans, earlier nights, \"sensible\" clothes? She went the other way, one small evening habit at a time.\nLink's in the caption \ud83d\udc47 The liposomal NAD+ we feature (affiliate link): https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas\nNAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nThese statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nWhich \"slow down\" rule are you done with? Tell us below \ud83d\udc47\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video. Linda is an AI character.\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
+ },
+ {
+  "id": "MSL_V03Y",
+  "page": "MSL",
+  "channel": "youtube",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-19",
+  "slot": "10:20",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_V03Y_d19_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_V03Y_d19_up.mp4",
+  "history": [
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+  ],
+  "format_id": "M-VH1217-1",
+  "hook_id": "VH-1217-M1",
+  "format_source": {
+   "library_id": "M-VH1217-1",
+   "outlier": "1,427,437 views, 32,117 likes, 1,620 comments (https://www.instagram.com/reel/DgfL_skN--J/)",
+   "recipe": "D-100 close copy (ck-viral-recreate)"
+  },
+  "reference": {
+   "id": "VH-1217-M1",
+   "url": "https://www.instagram.com/reel/DgfL_skN--J/",
+   "creator": "lena.livewell.longevity (AI-generated profile)",
+   "views": 1427437,
+   "likes": 32117,
+   "comments": 1620,
+   "posted": "2026-12-03",
+   "length_s": 8,
+   "hook_text": "(frame 1) muscle-map graphic floating top center: the same move in miniature with glowing red core muscles",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "fit woman, dark ponytail, navy sports bra and leggings, on a mat in an elegant cream living room (ceiling rose, sofa, plant); plank to knee-drive / pike move, slow controlled reps",
+     "framing": "static wide side view, full body",
+     "text": "top: muscle-map graphic"
+    },
+    {
+     "t": "6-8.4",
+     "seen": "same move continues",
+     "framing": "same",
+     "text": "bottom center: 'Want my short ab routine?' + big yellow 'Comment CORE' with pointing emoji"
+    }
+   ],
+   "script": "No spoken lines. Caption opener: 'I'M 58. ONE MOVE. NO CRUNCHES. MY ENTIRE CORE FEELS IT.'",
+   "caption": "ALL-CAPS age + 'one move, no crunches' promise, then 'Ladies,' paragraph, keyword CTA CORE",
+   "sales_tactic": "comment keyword -> routine in DM (lead magnet), follow ask",
+   "psych_trigger": "identification (woman her age), effort relief (one move, no crunches), curiosity (muscle map)",
+   "pain": "crunches hurt the neck and back / core feels weak after 50",
+   "solution": "one slow plank knee-drive move works the whole core",
+   "text_style": "white bold + yellow keyword, bottom center",
+   "cut_rhythm": "single continuous shot"
+  },
+  "beats": [
+   "0-6",
+   "6-8.0"
+  ],
+  "length_s": 8.0,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "crunches leave the back and neck sore after 50",
+  "solution": "one slow plank knee-drive move, no crunches",
+  "psych_trigger": "identification (his age), effort relief (one move), curiosity",
+  "emotion": "relief",
+  "interaction_ask": "save: one easy move a day (subscribe)",
+  "cast": "ray",
+  "lane": "B",
+  "tier": "B",
+  "credits": 0,
+  "innovation_layer": "host (Ray, Flow take MSL_F10 made Dec 18 morning; MSL-YT-2 movement Short, no host to camera)",
+  "source_take": "Google Flow Veo 3.1 Lite MSL_F10 S1 (Dec 18 morning, 10 Flow credits)",
+  "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Muscle-map graphic not used (it belongs to the Linda take; Ray is shot in another garage), so frame 1 carries the pain hook as text.",
+  "caption": "Back sore after crunches? Try one slow move instead \ud83c\udfcb\ufe0f\nHigh plank, bring one knee in slowly, back, then the other. Go slowly and skip anything that hurts.\nSave this and subscribe: one easy move a day.\nWhich move is hardest for you: floor, stairs or walking? Comment 1, 2 or 3 and we make that one next.\nAI-generated video. Ray is an AI character.\n#over50fitness #nocrunches #coreworkout #shorts\nGeneral education, not medical advice.",
+  "title": "Back sore after crunches? One slow move instead #shorts",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
  }
 ]
