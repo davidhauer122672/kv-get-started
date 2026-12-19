@@ -11229,5 +11229,113 @@
   "caption": "Over 55 and told to slow down? Joan picked the other path. \u26a1\nSmaller plans, earlier nights, \"sensible\" clothes? She went the other way, one small evening habit at a time.\nWant her evening list? Comment ENERGY and we'll DM you the free evening energy checklist. Follow first so the message can reach you.\nWhich \"slow down\" rule are you done with?\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video. Joan is an AI character.\n#over55 #agingwell #eveninghabits #energyafter50\nGeneral education, not medical advice.",
   "first_comment": "Comment ENERGY for Joan's free evening energy checklist, by DM. Follow first so it lands.",
   "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
+ },
+ {
+  "id": "MSL_JA19F",
+  "page": "MSL",
+  "channel": "facebook",
+  "category": "health",
+  "funnel": "middle",
+  "format": "video",
+  "date": "2026-12-19",
+  "slot": "12:20",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "is_ai_generated": true,
+  "ai_host": true,
+  "ad": true,
+  "affiliate": true,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 600,
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_JA19F_d19_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_JA19F_d19_up.mp4",
+  "history": [
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+  ],
+  "format_id": "SPY-20261217-3",
+  "hook_id": "VH-1217-M4",
+  "format_source": {
+   "library_id": "SPY-20261217-3",
+   "outlier": "157,934 views, 9,048 likes, 763 comments, 12x (https://www.instagram.com/reel/DgyKI0ponXf/)",
+   "recipe": "D-100 close copy (ck-viral-recreate); released under D-101 (interaction-qualified standard tier)"
+  },
+  "reference": {
+   "url": "https://www.instagram.com/reel/DgyKI0ponXf/",
+   "views": 157934,
+   "likes": 9048,
+   "comments": 763,
+   "length_s": 11,
+   "hook_text": "'At 68...' white bold text with dark shadow, dead center over his chest, frame 1",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "fit man 60s, white fitted tee, grey joggers, barefoot, standing in a doorway of a bright marble-floored home, arms open wide as if to say 'look'",
+     "framing": "static wide, full body, centered in the doorframe, black armchairs at both lower corners",
+     "text": "center: 'At 68...'"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "he pulls something dark from behind his back and tosses it at the camera (transition object fills the lens)",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "5.5-7",
+     "seen": "cut on the toss: same spot, now in a long charcoal coat over a black turtleneck, dress trousers and shoes, kicks one leg high with the coat flaring",
+     "framing": "same static wide",
+     "text": "none"
+    },
+    {
+     "t": "7-9",
+     "seen": "buttons the coat, confident stance, hand to chin",
+     "framing": "same",
+     "text": "top center white bold all caps: 'I WENT THE OTHER WAY' + smirk emoji"
+    },
+    {
+     "t": "9-11.3",
+     "seen": "sunglasses on, small dance/hand-roll, then hand to chin",
+     "framing": "same",
+     "text": "top center yellow bold all caps with black outline: 'COMMENT ENERGY & I'LL SHOW HOW' + lightning emoji"
+    }
+   ],
+   "script": "No spoken lines (music only). On-screen script in order: 'At 68...' / 'I WENT THE OTHER WAY' / 'COMMENT ENERGY & I'LL SHOW HOW'. Caption opener: 'Somewhere after 60, the world starts handing you a smaller life. Less energy, less effort, less style, less you. I handed it right back. Here's what \"going the other way\" actually looks like for me...' (then his routine list, keyword CTA).",
+   "sales_tactic": "comment keyword -> routine/plan in DM (lead magnet)",
+   "pain": "after 60 life gets smaller: less energy, less effort, less style",
+   "solution": "he 'went the other way': the glow-up transformation shown at 5.5 s, routine promised in DM",
+   "psych_trigger": "identification (men 60+), defiance of the age script, before/after transformation in one cut, curiosity (how?)"
+  },
+  "beats": [
+   "0-2.5",
+   "2.5-5.5",
+   "5.5-7",
+   "7-9",
+   "9-11.3"
+  ],
+  "length_s": 11.0,
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "after 55 life starts to feel smaller: told to slow down, less energy, less style",
+  "solution": "she 'picked the other path': the glow-up shown at 5 s, her evening list offered",
+  "psych_trigger": "identification (women 55+), defiance of the age script, before/after in one cut, curiosity (how?)",
+  "emotion": "pride",
+  "ab_test": "JL1",
+  "ab_pair": "2026-12-19-A",
+  "lane": "E",
+  "tier": "A",
+  "credits": 0,
+  "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Both arms share one text track (same hook, same timings, same positions); only the host differs. Text sits on the chest, never over a face.",
+  "ab_arm": "Linda",
+  "cast": "Linda",
+  "fb_product": "energy",
+  "interaction_ask": "comment: which \"slow down\" rule are you done with?",
+  "innovation_layer": "host (JL1 crossover: Linda arm on FB today, Joan arm on IG; same Dec 17 takes b87285a6 + 5e5fdd39, new text track)",
+  "source_take": "Higgsfield grok b87285a6 + 5e5fdd39 (Linda, Dec 17 render)",
+  "caption": "#ad Over 55 and told to slow down? Linda picked the other path. \u26a1\nSmaller plans, earlier nights, \"sensible\" clothes? She went the other way, one small evening habit at a time.\nLink's in the caption \ud83d\udc47 The liposomal NAD+ we feature (affiliate link): https://www.amazon.com/dp/B0DM2N7RNF?maas=maas_adg_7D097DD9F8361541D384EC13648D8C5E_afap_abs&ref_=aa_maas&tag=maas\nNAD+ is a molecule every cell uses to turn food into energy; levels tend to decline with age; research on NAD+ supplements in people is still early.\nTalk to your doctor before starting a supplement.\nThese statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.\nWhich \"slow down\" rule are you done with? Tell us below \ud83d\udc47\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video. Linda is an AI character.\nGeneral education, not medical advice.",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
  }
 ]
