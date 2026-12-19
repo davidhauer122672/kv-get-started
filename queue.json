@@ -11054,7 +11054,8 @@
   "date": "2026-12-19",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17882890158566940",
+   "first_comment": "ok:18014799134779081"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11067,7 +11068,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_L04I_d19_up.mp4",
   "history": [
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
-   "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM"
+   "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM",
+   "2026-12-19 07:25 ET posting run: instagram ok 17882890158566940 (Windsor, AI label on, share_to_feed, thumb 1000 ms); first comment 18014799134779081"
   ],
   "format_id": "M-VH1217-1",
   "hook_id": "VH-1217-M1",
@@ -11495,7 +11497,8 @@
   "date": "2026-12-19",
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1162179710060297",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11519,7 +11522,8 @@
   "brain": "approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
    "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
-   "2026-12-19 03:4x ET improvement shift: video MSL_X22_d17_up.mp4 -> MSL_X22_nk_up.mp4 (0 credits, local end-card re-cut): end card 'Comment WINDDOWN for the free list' (EverSell is Instagram-only) replaced by 'Which swap is hardest for you? Tell us in the comments'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video MSL_X22_d17_up.mp4 -> MSL_X22_nk_up.mp4 (0 credits, local end-card re-cut): end card 'Comment WINDDOWN for the free list' (EverSell is Instagram-only) replaced by 'Which swap is hardest for you? Tell us in the comments'; stills re-checked",
+   "2026-12-19 07:25 ET posting run: facebook ok (Windsor reel 2223397908283968, post 102648042679059_1162179710060297); first comment skipped D-099"
   ]
  },
  {
