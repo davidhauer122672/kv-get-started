@@ -2,6 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
+- 2026-12-18 evening review: On IG the cartoon duel chassis out-reaches D-100 human recreates ~10x (R57/R50/X22 vs V01I/JA17I/L02/JA18I): rank duel double downs first when scoring slots.
 - (2026-12-09) A01 posts win on watch time, not engagement: like rate 0.2-0.65% on 6 A01 posts incl. a 37.7k-view riser (GBL_A01, GBL_A02, MSL_A02, GBL_R01, GBL_R02, MSL_R01). Score A01 risers on views/watch, and report the like-rate gap as the 'Better' item.
 - (2026-12-10) Score re-cuts on skip rate against the riser's own length: 6-10 s re-cuts of A01 sit at 31-63% skip (GBL_R01 31%, GBL_R02 33%, MSL_R01 39%, GBL_R03 63%) while the 20 s files hold 18.5-23.7% (GBL_A01, GBL_A02, GBL_A01_RP1). Flag any cut under 23 s as the likely cause before blaming the format.
 - (2026-12-11) Score a carousel against the reels in the same slot and day: on these accounts 12 of 12 carousels read 0-51 views/impressions at 9-48 h (MSL_K01-K05, GBL_K01-K04, IG + FB) while same-day 23 s reels read 96-1,676. Report carousel slots as lost reach; the lane change itself is David's (P-014).
@@ -61,3 +62,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - HELD (2026-12-17 evening review): 'own Brow Habit Choices series out-reached the first D-100 recreate ~18x' is n=1 (bar is 3); re-judge at the Dec 20 72 h read. Already carried as evidence in P-031.
 
 - 2026-12-18 (production 19:41, Dec 19 items): MSL_X22 RISING (1,438 views, skip 25.8%, 12.1 s avg on 20 s); GBL_R57 2,108 / R50 3,338 hold; recreates on IG 56-228 views, skip 55-85%. Comments = our own first comment on every post, so interaction ranking used views + skip + watch. Candidate lesson: on IG our cartoon duel chassis out-reaches D-100 human recreates ~10x (R57 2,108 vs V01I 144; X22 1,438 vs JL1 arms 56-228, n=small).
+
+- 2026-12-18 (evening review 21:13 ET): 24 h check: RISING MSL_X22 (IG bottom duel 'kitchen raid', 1,440 views, 12.1 s avg, 11.4x MSL IG median) -> new own riser. FAIL: MSL_JA18I 0 views at ~9 h (distribution failure, own comment only), GBL_X17 74, MSL_JA17I 56, GBL_V01I 144 (D-100 recreates), GBL_R60 0 impressions at 24 h (FB distribution failure confirmed), MSL_L03F FB 190 impr / 0 reactions. EARLY: MSL_G01I 122 at ~2 h (4.5 s avg), GBL_X18 3 at ~1 h; MSL YT V02Y 84 / F09 70 (Buffer). TikTok unreadable tonight (all per-video views 0). 72 h (Dec 15-16): best GBL_R50 3,338, R43 1,486, X14 1,370, R49 1,367 (all A01 duels, eng 0.2-0.9%); GBL_R56 TT 3.97% eng, 0 follows. No WINNER. Candidate lesson: none new (duel vs recreate lesson promoted tonight from the production entry).
+
+- PROMOTED (2026-12-18 evening review): on IG the cartoon duel chassis out-reaches D-100 human recreates ~10x (R57 2,108 / R50 3,338 / X22 1,440 vs V01I 144, JA17I 56, L02 172, JA18I 0). Evidence: >= 3 posts each side, scoreboard Dec 18; matches D-108/D-109, no rule change.

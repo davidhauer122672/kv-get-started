@@ -53,3 +53,12 @@ date,page,channel,followers,net_change,follows_per_1k_views,dms_or_clicks_per_1k
 2026-12-17,GBL,tiktok,0,0,0.0,0.0,Evening review 21:13 ET; Dec 17 row 0 is real (0 since start); day views 494 by post (R62 292 / R63 202; R64 too new)
 2026-12-17,MSL,youtube,4,1,,,Evening review 21:13 ET (Windsor subscriber_count 3 -> 4); Dec 16-17 views not yet in YouTube Analytics (lag); Buffer JB16Y 28 views
 2026-12-17,NT,youtube,,,,,Evening review 21:13 ET; DATA GAP: Windsor youtube account 166686 sign_in_again since Dec 17 (NT_E04 not posted); last known 0 subscribers
+2026-12-18,MSL,instagram,90,-2,0.0,0.0,"Evening review 21:13 ET (Windsor followers_count, Dec 19 UTC row); REAL DROP 92 -> 90; day views 122 (G01I 122 / JA18I 0 at ~9 h); 0 organic keyword comments; X22 (Dec 17 19:20) now 1,440"
+2026-12-18,GBL,instagram,37,-1,0.0,0.0,"Evening review 21:13 ET (Windsor followers_count); REAL DROP 38 -> 37; day views 3 (X18 at ~1 h); 0 organic keyword comments"
+2026-12-18,MSL,facebook,65,0,0.0,0.0,"Evening review 21:13 ET (Windsor page_follows; Dec 18 row read 67, Dec 19 row 65 = net 0 vs last row); day impressions 190 (L03F; JA18F not posted, compliance); 0 clicks"
+2026-12-18,CEC,facebook,1,0,,,"Evening review 21:13 ET; GTA 6 Moments page (D-091): 3 posts 22:4x UTC, 0 impressions yet"
+2026-12-18,GBL,facebook,0,0,,,"Evening review 21:13 ET; GBL_V02F (21:20) not yet posted at read; 0 followers lifetime"
+2026-12-18,MSL,tiktok,2,0,,,"Evening review 21:13 ET; Dec 18 row read 0 = data gap (Dec 19 row 2, no losses); per-video views read 0 on every TikTok video tonight (Windsor gap)"
+2026-12-18,GBL,tiktok,0,0,,,"Evening review 21:13 ET; 0 since start; per-video views data gap tonight (V02T 1 like)"
+2026-12-18,MSL,youtube,4,0,0.0,,"Evening review 21:13 ET (Windsor subscriber_count 4); V02Y 84 views via Buffer (2 likes); Analytics rows only to Dec 16"
+2026-12-18,NT,youtube,,,,,"Evening review 21:13 ET; DATA GAP: Windsor returns only the MSL YouTube channel; Studio read 16:3x ET: E01-E04 0 views, 0 subscribers"

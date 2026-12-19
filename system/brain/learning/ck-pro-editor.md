@@ -2,6 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
+- 2026-12-18 evening review: Render the 3 perfection stills before the upload copy; fix collisions there (4 of 4 collisions on Dec 18 showed in the first still).
 - (Dec 13, Brain, D-074) Talking long form and the 3 serif-test talking shorts: edit with system/longform/render_longform.py --plan, caption_style serif; per-beat loudness + 10 ms fades are automatic; run voice_check.py on all talking clips before the edit.
 - (2026-12-13) On cartoon duel footage set beat_y / end_y per footage set from a 0.1 s / mid / end frame check before rendering: the default beat_y 1180 sat on the characters on both the brain (MSL_X19 family) and brow (GBL_X12 family) clips; moved to 880 / 1560 and 1380 / 1560, frame check 22/22 clean (D-064 safe zone).
 - (2026-12-15) On the Dec 14 kitchen host clips (Joan/Linda JL1 footage) place the hook below the faces (hook_y ~890), not the default 400 (4 JL1 arms + MSL_F07 showed the hook over the faces on the first still check).
@@ -45,3 +46,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Fixed before queueing: M1 CTA over the hands (y 1340 -> 1480), orphan "core." wrap, dangling "·" in the follow line; NT upload copy re-encoded at 1.65 Mbps (3.85 -> 3.50 MB). Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Fixed: hook-wrap collisions, orphan words, CTA/follow overlaps, NT title over the action. Candidate lesson: render 3 stills BEFORE the upload copy; every collision tonight was visible in the first still check.
+
+- PROMOTED (2026-12-18 evening review): render the 3 perfection stills BEFORE writing the upload copy (every collision on Dec 18: GBL hook wrap, X19 hook box, MSL_V01 CTA lines, NT title, was visible in the first still). Evidence: 4 items, own run log; process step, no rule change.

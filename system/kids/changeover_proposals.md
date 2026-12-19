@@ -101,3 +101,30 @@ is level on follows but has 20% more views and 9 likes today on GBL_R63, so it r
   If David wants the Facebook test anyway, a YES converts GBL Facebook in the next production run.
 - **Coloring-book gate (D-089):** kids channel 0 subscribers (last known) and ~0 weekly views vs stage 1 (1,000 subscribers OR
   250,000 views in a week): not met; stage 0 only.
+
+## 2026-12-18 evening review -> proposal for Dec 19: Glow & Brow Lab Facebook (5th night), recommendation WAIT
+Ranking, last 7 days (Dec 12-18; Windsor + Buffer; follows = net follower change Dec 13 -> Dec 18 plus TikTok video_new_followers and YouTube
+subscribers; keyword DMs = organic keyword comments, 0 on every channel; CEC left out, D-091 GTA page):
+| channel | views 7d | follows (net) | keyword DMs | follows + DMs per 1k | link clicks |
+|---|---|---|---|---|---|
+| MSL YouTube | 940 (Analytics to Dec 16) + 154 Buffer | +2 | 0 | ~1.8 | - |
+| MSL TikTok | 1,564 (Dec 18 views unreadable) | +1 video follow (net 0) | 0 | 0.64 | - |
+| MSL Instagram | 9,505 | 0 (+2 then -2 tonight) | 0 | 0.00 | - |
+| MSL Facebook | 2,617 impr | 0 | 0 | 0.00 | 4 |
+| GBL TikTok | 2,854 | 0 (0 ever) | 0 | 0.00 | - |
+| **GBL Facebook** | **2,531 impr** | **0 (0 ever)** | **0** | **0.00** | 2 |
+| GBL Instagram | 22,720 | -1 (38 -> 37 tonight) | 0 | -0.04 | - |
+GBL Instagram is last on the formula only because of tonight's 1-follower loss; it is our biggest reach channel (tier A, D-108 PROVEN duel series),
+so it is not a changeover candidate. The weakest real candidate stays GBL Facebook.
+- **Three numbers (GBL FB):** 0 followers (net 0), 0 follows per 1,000 views, 0.8 clicks per 1,000 impressions over 7 days (GBL_R60 read 0
+  impressions at 24 h; V02F not yet out at the read).
+- **Would change:** daily posts become Nubbin & Tock re-cuts (own title card and caption, aimed at parents and grandparents); one bio line "Now: Nubbin &
+  Tock, a cozy family cartoon every day" + AI line; selling stops on that page (D-109 already removes product links from the feed).
+  **Would keep:** name, handle, picture, banner, every old post.
+- **Risk:** ~0 money at risk (0 sales ever); its 50+ women audience came for brows, not cartoons; no under-13 users on Facebook, so posts aim at parents.
+  Main risk tonight: the cartoon itself has no proof yet: E01-E04 read 0 views and 0 subscribers at the Studio read (no impressions at all =
+  distribution, not the hook), and the kids upload route still runs by hand (Windsor 166686 signed out).
+- **Recommendation: WAIT** to the Dec 20 E01-E06 read. Converting a page to an episode stream with 0 views proves nothing; under D-109 the GBL FB slots
+  now carry 0-credit cross-posts of GBL IG risers, which is the cheaper test of whether this page can grow at all.
+  Reply YES to convert Glow & Brow Lab Facebook tomorrow (if you want the Facebook cartoon test anyway).
+- **Coloring-book gate (D-089):** kids channel 0 subscribers and ~0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views in a week): not met; stage 0.

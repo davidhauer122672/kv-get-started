@@ -79,3 +79,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (improvement shift 08 ET): Ran shift items 1-5 (G5 prepacket GBL_R57, GBL_X18 metadata, Dec 19 format check, prompt library beat sheet, logs); 0 credits; validators clean. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Production Dec 19: 8 adult + NT_E06, 40 credits (A 24, kids 16), on pace; JL1 pair A crossover, pair B skipped; creatine MSL IG. Candidate lesson: none.
+
+- 2026-12-18 (evening review 21:13 ET): scored Dec 18; followers.csv 9 rows (REAL DROPS MSL IG -2 to 90, GBL IG -1 to 37); new riser MSL_X22; kids scoreboard (NT_E04/E05 via Studio, E01-E04 0 views at Studio read) + D-090 proposal #5 (GBL Facebook, WAIT to Dec 20); JL1 0 pairs, stopped by D-109; lessons: 3 promoted (analyst, editor, plan-mgr), 2 held (remake), 1 rejected (copy-mgr, superseded by D-109); P-033 evidence added (V02Y isAiGenerated false); credits Higgsfield 152 today (G01I 112 + production 40) = over the ~46-50 pace, Flow 20. Candidate lesson: none.

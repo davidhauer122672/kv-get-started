@@ -199,3 +199,20 @@ WATCH (1 day, not a lesson)
 - 2026-12-17 · GBL_R60 (GBL FB 12:20) read 0 impressions at ~4 h while R59 read 226: possible distribution failure; re-read at 24 h.
 - 2026-12-17 · Data gaps: TikTok Dec 17 follower rows read 0 (Dec 18 rows 2/0/8, no losses) = cache gap; Nubbin & Tock YouTube not readable
   (Windsor sign-in expired; NT_E04 did not post).
+## Evening review 2026-12-18 (21:13 ET; Windsor IG/FB/TikTok/YouTube read ~02:20 UTC Dec 19 (IG cache ~74 min, plan has no on-request refresh); Buffer for 2 MSL YT Shorts; TikTok per-video views unreadable; kids channel unreadable in Windsor)
+PROVEN
+- 2026-12-18 · Our IG cartoon duel chassis out-reaches D-100 human recreates ~10x: GBL_R57 2,108 / R50 3,338 / MSL_X22 1,440 (12.1 s avg) vs
+  V01I 144, JA17I 56, L02 172, JA18I 0 (scoreboard: GBL IG duel median 1,533 vs recreate 138; MSL IG 292 vs 91). Promoted (ck-ana-analyst); matches D-108/D-109.
+- 2026-12-18 · Render the 3 perfection stills before the upload copy (4 of 4 collisions on Dec 19 builds showed in the first still). Promoted (ck-pro-editor).
+- 2026-12-18 · Every Flow raw is cut and queued the night it is made (MSL_F10 missed its slot). Promoted (ck-str-plan-mgr), enforces D-108.4.
+REJECTED
+- 2026-12-18 · "Add the FDA line by hand on every #ad supplement caption": superseded by D-109 B (no #ad/product lines in the feed from Dec 19).
+- 2026-12-18 · Bottom/keyword posts convert nothing, 8th day: 0 organic keyword comments on every channel.
+HELD (below the proof bar)
+- 2026-12-18 · "Series end card promising part N+1 -> build it first next day" (n=1); "one 4-matchup render feeds all 3 G5 layers" (judge R65-R67 at 24 h, Dec 20).
+WATCH (1 day, not a lesson)
+- 2026-12-18 · Real follower losses on both IG pages the day the feed carried #ad host posts (MSL IG 92 -> 90 after G01I "#ad ... follow me so my message
+  lands in your inbox"; GBL IG 38 -> 37). n=1 day, cause not proven; D-109 removes #ad from the feed from Dec 19, so re-read Dec 19-20.
+- 2026-12-18 · MSL_JA18I (IG, D-100 recreate, Linda) 0 views at ~9 h while G01I read 122 at ~2 h: distribution failure, not a weak hook.
+- 2026-12-18 · Facebook interaction still 0 on both pages (L03F 190 impressions, 0 reactions; GBL_R60 0 impressions at 24 h).
+- 2026-12-18 · Data gaps: TikTok per-video views read 0 on every video and the Dec 18 follower rows 0 (Dec 19 rows normal); last good reads kept.
