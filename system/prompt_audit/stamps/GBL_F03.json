@@ -1,0 +1,20 @@
+{
+ "id": "GBL_F03",
+ "verdict": "PASS",
+ "audited_at": "2026-12-19T13:14Z",
+ "runtime_s": 16.0,
+ "pain_point": "face and brows look tired and older than she feels",
+ "solution": "a short daily glow routine (sunscreen, brush brows up, a minute of moisturizer massage, water and a walk) listed in the caption",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 8.0-13.0s of 16.0s",
+  "est 26 credits (2 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "78a3af15e6975ddb73b3629f45ebd0c42e537700bb8326feb844315e18b6c19f",
+  "a5484478d9f6dce940451f3ad7643fe4f57fa012f40f3a2a4cb6c13a649d8f78",
+  "adcf85943acaab065873988fb95529e3898f048f2cad73a7e5a70f2a0f4792e0",
+  "153d570d093f948f2ec7fcc547ab43af7e9be44eaae1c023fd89f10f1015789c"
+ ]
+}

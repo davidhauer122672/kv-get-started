@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-20",
+ "made": "2026-12-19 Flow morning run (lane B) - STOPPED before any generation",
+ "note": "Flow signed out mid-run: at 08:2x ET the account menu showed davidhauer122672 PRO with 600 credits, then opening project 'Coastalkey Content' bounced through accounts.google.com to flow.google.com/about, and /u/1/ now lands on the signed-out page. Per the run rules no sign-in was started and nothing was generated. Both packets below are PASS-stamped and ready for the next Flow run once David signs Chrome back in to Flow.",
+ "items": [],
+ "skipped": [
+  {
+   "id": "MSL_F13",
+   "page": "MSL",
+   "channels": "instagram, facebook, tiktok, youtube (D-109 page video)",
+   "format_id": "VH-1218-M6",
+   "lane": "B",
+   "planned_credits": 10,
+   "packet": "system/prompt_audit/packets/MSL_F13.json",
+   "reason": "Flow signed out (sign-in required); not generated"
+  },
+  {
+   "id": "GBL_F03",
+   "page": "GBL",
+   "channels": "instagram, facebook, tiktok (D-109 page video)",
+   "format_id": "SPY-20261216-4",
+   "lane": "B",
+   "planned_credits": 20,
+   "packet": "system/prompt_audit/packets/GBL_F03.json",
+   "reason": "Flow signed out (sign-in required); not generated"
+  }
+ ],
+ "credits_total": 0,
+ "flow_balance_start": 600,
+ "flow_balance_after": 600,
+ "daily_unlock": "not used today (no generation possible)"
+}

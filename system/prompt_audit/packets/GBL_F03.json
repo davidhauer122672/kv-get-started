@@ -1,0 +1,26 @@
+{
+ "id": "GBL_F03",
+ "page": "GBL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": "RADIANT",
+ "ad": false,
+ "budget_credits": 30,
+ "format": "D-109 TEST (D-100 close recreate) of SPY-20261216-4 (patricia_morgan52, https://www.instagram.com/p/Dg9BaUSxW2m/, 855K views, 32,336 likes, 1,216 comments, 52x; TOP, interaction-qualified; pack VH-1217-M2), GBL video for Dec 20 (native on GBL IG/FB/TT per D-109); reference 18.8 s one continuous selfie; D-109 test cap 20 credits -> 2 Veo shots joined to ~16 s; structure kept: one handheld arm's-length selfie on the move, fixed top line + fixed 'read caption' lower line, caption reveals the routine, question CTA; avatar -> Marisol (cast.md), background -> sunny seaside boardwalk instead of a rainy highway, sports top -> light zip jacket; no product in the feed (D-109); age only as on-screen cast label",
+ "pain_point": "face and brows look tired and older than she feels",
+ "solution": "a short daily glow routine (sunscreen, brush brows up, a minute of moisturizer massage, water and a walk) listed in the caption",
+ "stills": [
+  {"n": 1, "prompt": "Photorealistic vertical 9:16 phone selfie video still. A sunny seaside boardwalk in the morning, blue sky, ocean and railings softly out of focus behind. Marisol, a warm confident woman in her mid fifties with dark wavy shoulder-length hair with one grey streak, gold hoop earrings and soft blush makeup, wears a light pink zip jacket, holds the phone at arm's length and smiles into the lens while walking briskly. Handheld selfie framing, head and shoulders, empty space in the top third of the frame. No text, no logos, no brand names."}
+ ],
+ "clips": [
+  {"n": 1, "role": "pain", "duration_s": 8, "line": "", "on_screen": "Brows and skin looking tired lately? (Marisol, 54 - AI) / read caption",
+   "prompt": "Handheld arm's-length selfie shot, slight natural walking bounce. Marisol walks briskly along the sunny seaside boardwalk, smiling into the lens, a little out of breath, glances at the ocean and back to the camera with a happy laugh. Hair moving in the sea breeze. Light wind and distant waves only, no speech, no on-screen writing."},
+  {"n": 2, "role": "solution", "duration_s": 5, "line": "", "on_screen": "My 5-minute glow routine is in the caption / read caption",
+   "prompt": "Handheld arm's-length selfie shot, slight natural walking bounce. Marisol keeps walking along the sunny seaside boardwalk toward the camera direction, tucks a strand of hair behind her ear, gives a confident wink and a warm smile into the lens. Light wind and distant waves only, no speech, no on-screen writing."},
+  {"n": 3, "role": "cta", "duration_s": 3, "line": "", "on_screen": "Comment RADIANT for the free list",
+   "prompt": "REUSE clip 2 (last 3 s of the second 8 s Veo take)"}
+ ],
+ "edit_note": "Two 8 s takes joined with a match cut on a step (~16 s); fixed top line + fixed 'read caption' lower centre (white bold, soft shadow, no box); AI label throughout; caption = the 5 routine steps (approved facts only, no product), question CTA 'Would you have guessed this routine takes 5 minutes?' + comment RADIANT for the free list on IG; TikTok/FB: comment question only.",
+ "redo_note": ""
+}

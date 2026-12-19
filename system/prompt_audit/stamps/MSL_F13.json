@@ -1,0 +1,20 @@
+{
+ "id": "MSL_F13",
+ "verdict": "PASS",
+ "audited_at": "2026-12-19T13:14Z",
+ "runtime_s": 8.0,
+ "pain_point": "tired by noon and done by dinner",
+ "solution": "5 simple daily habits (morning light, water first, protein at breakfast, a short walk after lunch, screens off an hour before bed) listed in the caption",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 1.5-6.5s of 8.0s",
+  "est 13 credits (1 new clips x 10 + 30% redo; 2 reused)"
+ ],
+ "prompt_sha256": [
+  "da44f0fb5abf450177abb707544bb336acf6e6b0b75e6edd3f02791ca5379440",
+  "23af17113f8173ef9df2a8ed190f20c6b2299a67a8685ff458ae23024716e68f",
+  "93161d9eb5c284f0ea55494999a84e70fccba628a28fc35f78fc8d64e2544e9c",
+  "b4bb8b10b90df731b83d547a6376fade50c39d97be5d6c0e91329ea5ba19d2d3"
+ ]
+}

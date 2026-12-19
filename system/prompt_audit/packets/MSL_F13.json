@@ -1,0 +1,26 @@
+{
+ "id": "MSL_F13",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": "ENERGY",
+ "ad": false,
+ "budget_credits": 20,
+ "format": "D-109 TEST (D-100 close recreate) of VH-1218-M6 (jenniferwellnesslife, https://www.instagram.com/reel/Dg31ep0RqYC/, 1.25M views, 55K comments, 93x; TOP, interaction-qualified), MSL video for Dec 20 (native on MSL IG/FB/TT/YT per D-109); reference length 8 s = 1 Veo shot (D-051); structure kept: one static low frontal shot, woman in a low squat sipping from a mug by a bright window, text builds in 3 centre blocks, numbered habit list in the caption, keyword CTA; avatar -> Joan (cast.md), background -> cozy kitchen; no invented relative or skin-age claim, no product in the feed (D-109); age only as on-screen cast label",
+ "pain_point": "tired by noon and done by dinner",
+ "solution": "5 simple daily habits (morning light, water first, protein at breakfast, a short walk after lunch, screens off an hour before bed) listed in the caption",
+ "stills": [
+  {"n": 1, "prompt": "Photorealistic vertical 9:16 phone video still. A cozy warm kitchen in the morning, bright window light, wooden floor, a few plants on the sill. Joan, a woman in her late fifties with a silver bob and reading glasses hanging on a chain, wearing a soft navy pyjama set and an oatmeal cardigan, holds a low squat in the middle of the floor and lifts a ceramic mug to her lips. Camera low on the floor, frontal, static wide, her face cropped just below the eyes, plenty of empty space in the upper middle of the frame. No text, no logos, no brand names."}
+ ],
+ "clips": [
+  {"n": 1, "role": "pain", "duration_s": 1.5, "line": "", "on_screen": "Tired by noon and done by dinner? (Joan, 58 - AI)",
+   "prompt": "Static wide shot, camera locked off low on the kitchen floor, frontal. Joan holds a calm low squat in the warm morning kitchen, slowly lifts the ceramic mug and takes a sip, then holds the mug at her chest, relaxed and steady. The camera never moves. Soft cozy instrumental music only, no speech, no on-screen writing."},
+  {"n": 2, "role": "solution", "duration_s": 5, "line": "", "on_screen": "5 habits I haven't skipped in years (they're in the caption)",
+   "prompt": "REUSE clip 1 (seconds 1.5-6.5 of the same 8 s Veo take)"},
+  {"n": 3, "role": "cta", "duration_s": 1.5, "line": "", "on_screen": "Save them, then comment ENERGY for the free checklist",
+   "prompt": "REUSE clip 1 (last 1.5 s of the same 8 s Veo take)"}
+ ],
+ "edit_note": "One 8 s take, no cuts; text builds in 3 white bold condensed centre blocks at 0 / 1.5 / 6.5 s (no box, soft shadow); AI label throughout; caption = 5 numbered habits (approved hedged facts, no product), comment ENERGY for the free 7-day checklist + follow reason; captions per platform (TikTok/YT: comment question, no keyword DM).",
+ "redo_note": ""
+}
