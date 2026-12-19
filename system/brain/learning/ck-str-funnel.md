@@ -27,3 +27,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (morning plan 07:44 ET): Dec 17 keywords: MSL IG WINDDOWN (MSL_X22 restored), GBL IG RADIANT (GBL_X17) + BROWS (GBL_V01I middle), STRONG once (creatine MSL_L02, posted), ENERGY (JL1 MSL_JA17I); STRONG on a 2nd MSL post (V01I) held under D-085; HAIRLINE/NAILPEN not offered. Dec 18 even: GBL IG BROWS. Candidate lesson: none.
 
 - 2026-12-18 (morning plan 07:43 ET): Keywords offered today: ENERGY (JA18I, G01I), RADIANT (X18); all in KEYWORDS_LIVE. MSL_G01I funnel tag fixed middle -> bottom (it sells: #ad + ENERGY DM). Mix 4 top / 4 middle / 2 bottom (+1 kids).
+- 2026-12-19 (morning plan 07:44 ET): keywords offered: STRONG (MSL_L04I, posted), ENERGY (MSL_JA19I), BROWS (GBL_X19), 1/2 checklist triggers on duels; all in KEYWORDS_LIVE; D-109 feed scan 0 #ad/affiliate/links. Candidate lesson: none.

@@ -24,3 +24,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (morning plan 07:44 ET): slot check Dec 17 after restores: 7 adult accounts >= 2 h apart (MSL YT 2 posts 18:20/21:20), one channel per item, odd date so no CEC bottom. Result: 0 conflicts. Candidate lesson: none.
 
 - 2026-12-18 (morning plan 07:43 ET): Even date: bottoms MSL IG 19:20 (G01I) + GBL IG 20:20 (X18); CEC bottom impossible (D-091). Every account >= 2 h apart. GBL keyword rotation slipped (RADIANT 2 days running, only rendered bottom); BROWS first on Dec 19.
+- 2026-12-19 (morning plan 07:44 ET): every account's 3 posts >= 2 h apart; GBL selling slot BROWS today (GBL_X19), RADIANT Dec 20; long form 0 this week (P-022). Candidate lesson: none.

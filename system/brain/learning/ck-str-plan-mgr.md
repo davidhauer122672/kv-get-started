@@ -65,3 +65,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (production 19:41, Dec 19 items): Dec 19 grid: 8 adult + NT_E06; 16 adult slots short (pace + no Flow). Creatine pick MSL IG -> L04I; JL1 pair A crossover; pair B skipped (Part 6.4). Candidate lesson: none.
 
 - PROMOTED (2026-12-18 evening review): queue a Flow lane B raw through the evening edit the same night it is made (MSL_F10 missed its slot). Enforces D-108.4 (Flow orphan), no rule change.
+- 2026-12-19 (morning plan 07:44 ET): grid built on D-109 (21 adult posts + NT + 3 GTA) over the 9-channel slot hours; 21 of 21 adult slots filled (mostly A01 riser cross-posts), CEC/GTA 0 of 3. Candidate lesson: daily_plan.md slot-grid header still shows the pre-D-109 27 grid; propose a D-109 grid table (proposal, not made).

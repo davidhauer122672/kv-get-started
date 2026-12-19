@@ -46,3 +46,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (improvement shift 08 ET): Dec 19 usable check: 10 pencilled format_ids all usable TOP on Dec 19 (earliest expiry Dec 31); 2 D-101 standard-tier refs noted. Result: 0 expired formats in the 19:41 brief. Candidate lesson: none.
 
 - 2026-12-19 (improvement shift 03:13 ET): formats_check --write refreshed 11 library entries; usable TOP tier: beauty 16, MSL health 21, CEC 2, animated comparison 3, transplant 7, NAD DFY 5, long form 3. Candidate lesson: none.
+- 2026-12-19 (morning plan 07:44 ET): formats_check --write: usable TOP beauty 16, health_msl 21, health_cec 2, animated_comparison 3, transplant 7, nad_dfy 5, longform 3; no section at 0; 32 ViralHunter-cold entries (SPY-20261215-7 new on the list), none queued. Candidate lesson: none.
