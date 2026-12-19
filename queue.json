@@ -10867,15 +10867,16 @@
   },
   "is_ai_generated": true,
   "ai_host": false,
-  "ad": false,
-  "affiliate": false,
+  "ad": true,
+  "affiliate": true,
   "keyword": null,
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R67_d19_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R67_d19_up.mp4",
   "history": [
-   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid"
+   "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
+   "2026-12-18 20:02 D-097 fb_links: stamp link added to caption"
   ],
   "format_id": "A01",
   "hook_id": "own riser GBL_R57 (Brow Habit Choices part 7, 2,108 views, skip 24.7%)",
@@ -10949,8 +10950,9 @@
   "credits": 0,
   "innovation_layer": "see (G5 3/3 of GBL_R57: same new clips re-ordered 3-1-4-2, Facebook hook + link end card)",
   "perfection_check": "3 stills checked (0.05 s / middle / last 0.4 s) on the upload copy: hook on frame 1 inside the D-023 safe zone, captions readable in under 2 s and inside the safe zone, AI label visible all video, cover frame clean, no typos, no cut-off text, every frame moves (no freeze frames), follow-reason end card present. Same wrap fixes as GBL_R65.",
-  "caption": "Brows faded by lunch? Here are 4 small swaps \ud83e\udd0e\nA dab of moisturizer instead of picking at flakes, a normal mirror instead of the magnifying one, a satin pillowcase instead of rough cotton, brushing up instead of combing down.\nWhich team are you on for each, 1 or 2? Tell us below \ud83d\udc47\nFollow Glow & Brow Lab: one 30-second brow fix a day.\nAI-generated video.\n#browtips #over50beauty #browhabits",
-  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)"
+  "caption": "Brows faded by lunch? Here are 4 small swaps \ud83e\udd0e\nStamp, press, done: fuller-looking brows in seconds, no steady hand needed. #ad The brow stamp kit we feature (affiliate link): https://solaecosmetics.com/products/stamp?sca_ref=12913817.EbBSHOpNql\nA dab of moisturizer instead of picking at flakes, a normal mirror instead of the magnifying one, a satin pillowcase instead of rough cotton, brushing up instead of combing down.\nWhich team are you on for each, 1 or 2? Tell us below \ud83d\udc47\nFollow Glow & Brow Lab: one 30-second brow fix a day.\nAI-generated video.\n#browtips #over50beauty #browhabits",
+  "brain": "approved 2026-12-18 (production 19:41; Part 11 gates 1-10; qa_check PASS; D-100 reference + D-086 fields; 0 credits)",
+  "fb_product": "stamp"
  },
  {
   "id": "GBL_X19",

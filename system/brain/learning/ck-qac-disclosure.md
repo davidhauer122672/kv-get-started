@@ -36,3 +36,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): AI-generated in every caption + on screen; #ad first on JL1 A + creatine; NT Made for Kids + AI disclosure set. Candidate lesson: none.
 
 - 2026-12-17 (production 19:41, Dec 18 items): AI label on screen all video + in every caption; #ad on L03F and on the fb_links Solae line of GBL_V02F; NT AI-animated + made_for_kids. Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): #ad first + doctor + FDA + education on L04I and JA19F; AI labels on screen + caption on all 9; NT made_for_kids + ai_disclosure. Candidate lesson: none.

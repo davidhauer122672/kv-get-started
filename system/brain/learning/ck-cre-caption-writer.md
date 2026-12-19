@@ -63,3 +63,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): TikTok captions search-first ("core exercise without crunches over 50", "how to fill in sparse eyebrows after 50"), Comment 1 or 2, follow line, no off-platform pointer (P-025 open). Candidate lesson: none.
 
 - PROMOTED (2026-12-17 evening review): On any Facebook item, swap a copied 'Comment WORD' CTA for D-022 'Link's in the caption' + Instagram pointer before queueing (keyword triggers are Instagram-only). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Captions written for R65/R66/R67/X19/L04I/JA19I/JA19F/V03Y/NT_E06. Candidate lesson: none.

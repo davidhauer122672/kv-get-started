@@ -41,3 +41,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-17 (evening review 21:13 ET): G5 briefs written for GBL_R57 (tier A, 3 one-layer remakes, held until P-031 or used as the layer on a D-100 recreate) and GBL_R63 (tier B, TikTok). Each ends on the GBL follow reason. Candidate lesson: none.
 - 2026-12-18 (improvement shift 08 ET): GBL_R57 G5 brief turned into a gate-ready prepacket (own_riser reference, measured beats 5/10/15/20 s, 3 remakes); flagged the undelivered 'Part 8 tomorrow' promise. Result: 1 tier-A brief unblocked, 0 credits. Candidate lesson: when a series end card promises 'part N+1 tomorrow', the production run builds that part first for the same channel next day, evidence: GBL_R57 promise unmet Dec 18 while GBL IG had 2 empty slots (n=1, below proof bar).
+
+- 2026-12-18 (production 19:41, Dec 19 items): G5 trio for GBL_R57 built (R65 IG part 8, R66 TT re-order, R67 FB re-order + link) from one 24-credit render. MSL_X22 trio brief written for Dec 20 (72 h window ends Dec 20 19:22). Candidate lesson: one 4-matchup render can feed all 3 G5 layers on 3 channels at 0 extra credits by re-ordering matchups + new hook.

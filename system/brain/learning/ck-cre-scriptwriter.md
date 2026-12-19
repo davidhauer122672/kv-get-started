@@ -35,3 +35,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (evening review 21:13 ET, Brain): duel beat <= 32 chars lesson NOT PROMOTED (2 wraps, bar is 3); log the next still check.
 
 - 2026-12-17 (production 19:41, Dec 18 items): No-spoken-line scripts (references are music-only); on-screen stacks copied 1:1 with our CTA. Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): On-screen copy for 9 videos; ages only as labels ('Dee · 62'). Candidate lesson: none.

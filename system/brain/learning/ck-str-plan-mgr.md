@@ -60,3 +60,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-17 evening review): Run formats_check usable on a reference BEFORE any render, and check the slot's funnel tag and the D-084 cast map before swapping in a recreate (26 credits bought held M4 footage on Dec 17). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
 
 - 2026-12-18 (morning plan 07:43 ET): Dec 18 grid: 11 of 27 queued (10 adult + NT_E05); 4 M4 recreates released by D-101 fill MSL IG 12:20, MSL FB 12:20, GBL IG 20:20, MSL TT 20:20; MSL_G01I in MSL IG 19:20 bottom. 16 empty rows briefed for the 19:41 run (~46 credits/day). Candidate lesson: queue a Flow lane B raw (MSL_F10) through the evening edit the same night it is made, or it misses its slot.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Dec 19 grid: 8 adult + NT_E06; 16 adult slots short (pace + no Flow). Creatine pick MSL IG -> L04I; JL1 pair A crossover; pair B skipped (Part 6.4). Candidate lesson: none.

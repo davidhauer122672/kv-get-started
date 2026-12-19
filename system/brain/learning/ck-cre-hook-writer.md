@@ -41,3 +41,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): Hooks line 1 <= 24 chars, line 2 <= 30 (promoted lesson held: 0 hook wraps). Candidate lesson: none.
 
 - 2026-12-17 (production 19:41, Dec 18 items): Hooks copied from references with pain first (D-072): "Crunches hurting your neck?", "Every invisible-brow mom needs this for the holidays", "After 50... less energy, less style, less me?". Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Hooks: 'Brows looking thin by noon?' (IG), 'Over-plucked brows after 50?' (TT search phrase), 'Brows faded by lunch?' (FB), 'Neck sore after crunches?', 'Back sore after crunches?', 'Brows look tired by noon?'. Candidate lesson: none.

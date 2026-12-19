@@ -77,3 +77,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (morning plan 07:43 ET): Morning plan: approved MSL_JA18I, MSL_JA18F, GBL_X18, MSL_JC18T (D-101 release); G01I kept approved, funnel tag fixed; ledger 2,355.7 of 3,000 (~46/day left); P-031 marked covered by D-101; no Monday grading (Friday).
 - 2026-12-18 (improvement shift 08 ET): Ran shift items 1-5 (G5 prepacket GBL_R57, GBL_X18 metadata, Dec 19 format check, prompt library beat sheet, logs); 0 credits; validators clean. Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Production Dec 19: 8 adult + NT_E06, 40 credits (A 24, kids 16), on pace; JL1 pair A crossover, pair B skipped; creatine MSL IG. Candidate lesson: none.

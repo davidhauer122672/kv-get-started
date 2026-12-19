@@ -42,3 +42,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): 22 captions, new wording each, D-021 collisions 0 in qa --queue. Candidate lesson: none.
 
 - 2026-12-17 (production 19:41, Dec 18 items): 6 captions + 4 held captions; creatine caption with approved D-085 wording, doctor + FDA + education lines. Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): 9 captions, all new wording vs the last 7 days (D-021); supplement captions carry #ad first, doctor, FDA and education lines. Candidate lesson: the Dec 18 JA18F failure (missing FDA line) shows qa_check does not enforce the FDA line; add it by hand on every #ad supplement caption until qa_check does (proposal material).

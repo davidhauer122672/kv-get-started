@@ -26,3 +26,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): 21 scripts, each pain hook + solution inside length (D-072); 2 D-093 61+ s duels (62-63 s). Candidate lesson: none.
 
 - 2026-12-17 (production 19:41, Dec 18 items): D-100 packets: VH-1217-M1 (3 cuts), VH-1217-G1 (2 cuts), VH-1217-M4 (4 cuts, held). Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Scripts: part 8 pairs checked against the 20 used pairs (none repeated); JL1 shared text track 'Over 55 and told to slow down? / I PICKED THE OTHER PATH'. Candidate lesson: none.

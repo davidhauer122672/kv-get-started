@@ -43,3 +43,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (evening review 21:13 ET, Brain): full-body host clip hook_y >= 1000 / check after the stand lesson PROMOTED (6 videos).
 
 - 2026-12-17 (production 19:41, Dec 18 items): Fixed before queueing: M1 CTA over the hands (y 1340 -> 1480), orphan "core." wrap, dangling "·" in the follow line; NT upload copy re-encoded at 1.65 Mbps (3.85 -> 3.50 MB). Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Fixed: hook-wrap collisions, orphan words, CTA/follow overlaps, NT title over the action. Candidate lesson: render 3 stills BEFORE the upload copy; every collision tonight was visible in the first still check.

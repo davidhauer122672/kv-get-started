@@ -33,3 +33,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (production 19:41, Dec 17 items): 22 files hosted (commit 8dde31e), 22 items queued, fb_links.py wrote 5 FB links. Candidate lesson: none.
 
 - 2026-12-17 (production 19:41, Dec 18 items): 10 files hosted on media (commit 1bc7d0e); 6 queued; 4 held M4 cuts in prepackets/D100_M4_held_2026-12-18.json. Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Hosted 9 upload copies (all < 3.8 MB) and queued 9; fb_links added the Solae link to GBL_R67. Candidate lesson: none.

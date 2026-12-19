@@ -37,3 +37,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (evening review 21:13 ET, Brain): 2-pass loudnorm lesson NOT PROMOTED (2 episodes incl. the Dec 15 -17.4 LUFS fix, bar is 3).
 
 - 2026-12-17 (production 19:41, Dec 18 items): 10 edits via scratch overlay renderer (PIL cards + ffmpeg), upload copies 3.5-3.7 MB. Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): 9 edits with new system/overlay_cut.py. Candidate lesson: none.

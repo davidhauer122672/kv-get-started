@@ -46,3 +46,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Creatine caption: approved D-085 sentences only, no dose/price/result, #ad first, doctor + FDA + education lines; no disease words. Candidate lesson: none.
 
 - PROMOTED (2026-12-17 evening review): On every D-100 recreate, check caption line 1 and on-screen text for a number + age copied from the reference (Part 5.2; 3 hits: MSL_V01I/F, GBL_R37). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Creatine wording = the 2 approved lines only; NAD+ approved fact on JA19F; no dose/price/result. Candidate lesson: none.

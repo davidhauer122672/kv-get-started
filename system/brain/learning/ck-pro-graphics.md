@@ -32,3 +32,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-16 (evening review 21:13 ET, Brain): MSL follow-line manual break lesson PROMOTED (8 end cards).
 
 - 2026-12-17 (production 19:41, Dec 18 items): Muscle-map inset reused from the Dec 17 MSL_V01 render (same take, same framing). Candidate lesson: none.
+
+- 2026-12-18 (production 19:41, Dec 19 items): Muscle-map band reused from our own MSL_V01 edit via pixel-aligned overlay (same take). Candidate lesson: none.
