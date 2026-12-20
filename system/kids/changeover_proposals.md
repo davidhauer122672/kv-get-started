@@ -128,3 +128,30 @@ so it is not a changeover candidate. The weakest real candidate stays GBL Facebo
   now carry 0-credit cross-posts of GBL IG risers, which is the cheaper test of whether this page can grow at all.
   Reply YES to convert Glow & Brow Lab Facebook tomorrow (if you want the Facebook cartoon test anyway).
 - **Coloring-book gate (D-089):** kids channel 0 subscribers and ~0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views in a week): not met; stage 0.
+
+## 2026-12-19 evening review -> proposal for Dec 20: Glow & Brow Lab Facebook (6th night), recommendation WAIT (Decision Desk decides tonight, D-110)
+Ranking, last 7 days (Dec 13-19; Windsor IG/FB 14-day pulls + 3-day IG re-read, TikTok account totals, YouTube subscriber_count; follows = net
+follower change Dec 13 -> Dec 19 rows; keyword DMs = 0 on every channel (dm_log, every run Dec 19); CEC left out, D-091 GTA page):
+| channel | views 7d | follows (net) | keyword DMs | follows + DMs per 1k |
+|---|---|---|---|---|
+| MSL YouTube | ~1,300 (Analytics lag + Buffer) | +4 (2 -> 6) | 0 | ~3.1 |
+| MSL Facebook | 3,130 impr | +2 (65 -> 67; FB rows swing) | 0 | 0.64 |
+| MSL TikTok | ~2,000 (per-video views unreadable; 14-day account 5,347) | 0 (+1 video follow) | 0 | ~0.5 |
+| MSL Instagram | 5,717 | 0 (90 -> 90) | 0 | 0.00 |
+| GBL TikTok | ~600 (3-day account 290) | 0 (0 ever) | 0 | 0.00 |
+| **GBL Facebook** | **2,788 impr** | **0 (0 ever)** | **0** | **0.00** |
+| GBL Instagram | 18,996 | -2 (38 -> 36) | 0 | -0.11 |
+GBL Instagram is last on the formula only through follower losses; it is our biggest reach channel (tier A, PROVEN duel series, median 1,268) and
+not a changeover candidate (see P-034). GBL TikTok and GBL Facebook tie at 0; GBL Facebook stays the candidate (more reach to lose nothing on,
+no under-13 users, the D-090 plan names it).
+- **Three numbers (GBL FB):** 0 followers (net 0), 0 follows per 1,000 views, 0 keyword DMs / clicks per 1,000 views (7 days).
+- **Would change:** daily GBL FB posts become Nubbin & Tock re-cuts (own title card and caption, aimed at parents and grandparents); one bio line
+  "Now: Nubbin & Tock, a cozy family cartoon every day" + AI line. **Would keep:** name, handle, picture, banner, every old post.
+- **Risk:** ~0 money (0 sales ever). The real risk is the cartoon: E01-E04 had 0 views at the last Studio read, E05 unreadable, and **E06 could not
+  even be uploaded today** (Windsor YouTube 166686 signed out, 3 runs). Converting would feed a page with a format that has no proof and no
+  working upload route.
+- **Evidence rule (convert is right when ALL hold):** (1) GBL FB 7-day follows + DMs per 1k = 0 on >= 2,000 impressions (MET: 0 on 2,788);
+  (2) at least one Nubbin & Tock episode reads >= 100 views or the channel gains >= 1 subscriber in a readable read (NOT MET: unreadable / 0);
+  (3) the kids upload route works (an episode uploaded on its day) (NOT MET: E06 failed). Otherwise WAIT.
+- **Recommendation: WAIT** (rule 2 and 3 not met). Re-check Dec 20 after Windsor YouTube is reconnected (blocked.md line added tonight).
+- **Coloring-book gate (D-089):** 0 subscribers (last known), ~0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.

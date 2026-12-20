@@ -64,6 +64,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-19 (morning plan 07:44) | 22 queued and Brain-approved: 21 adult = the full D-109 grid (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each) + NT_E06 kids; CEC/GTA FB 0 of 3 (D-091); mix 13 top / 7 middle / 1 bottom (+1 kids); 2 posted at 07:22 (MSL_L04I IG, MSL_X22_FA19 FB) | 0 since the Dec 18 close (Higgsfield balance **604.3** ultra, read this run); Flow not readable from the cloud run (last 630) | Higgsfield **2,395.7 of 3,000** | over pace (2,395.7 vs ~1,839 for Dec 1-19); Dec 19-31 leaves ~46/day (13 days); D-109 plan of ~50/day Higgsfield is just over that, so hold renders to ~46/day | P-024 open |
 | 2026-12-19 (Flow morning videos, lane B) | 0 videos for Dec 20 (STOPPED, manifest `flow_manifest_2026-12-20.json`): Flow was signed in (davidhauer122672 PRO, **600** credits, resets Jan 9) at the start, then opening project "Coastalkey Content" bounced through accounts.google.com and /u/1/ now shows the signed-out page; no sign-in started (run rule), nothing generated, daily 50 unlock not used. Ready and PASS-stamped for the next Flow run: MSL_F13 (D-109 MSL test, VH-1218-M6 8 s Joan kitchen low-squat read-caption, 10) and GBL_F03 (D-109 GBL test, SPY-20261216-4 Marisol boardwalk selfie, 2 shots ~16 s, 20). Needs David: sign Chrome back in to Flow. | **0** Flow (balance 600 -> 600; was 630 after the Dec 18 run: 30 used outside the logged runs) | - | - |
 | 2026-12-19 (production 19:41, Dec 20 build) | Dec 20: 21 of 21 D-109 adult posts + NT_E07 queued and Brain-approved (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each); 6 page videos: MSL_W20 snack duel #6, MSL_D20 X22 double down, MSL_F13 Flow test; GBL_W20 Brow Habit Choices part 9, GBL_D20 A02 double down, GBL test slot = R25/R50 riser cross-posts (GBL_F03 carried: shot 1 still in Flow) | **47** Higgsfield (balance 604.3 -> **557.3** ultra; stills bill 1.0 each, not 0.75): **MSL 12** (MSL_W20: 2 stills + 2 x 5 s grok lite); **GBL 18** (GBL_W20: 3 stills + 3 x 5 s); **kids 17** (NT_E07: 2 stills incl. 1 rejected for marshmallows + 15 s grok lite); 0-credit: MSL_D20, GBL_D20 (riser re-cuts), MSL_F13 (Flow 10 paid this morning), 3 banked raw clips, 3 cross-posts | Higgsfield **2,442.7 of 3,000** month to date | on pace (47 vs ~46.5/day; Dec 20-31 leaves 557.3 = ~46/day) | Flow 0 tonight (browser-only) |
+| 2026-12-19 (evening review 21:13) | Dec 19 close: 20 of 21 adult posts out (GBL_R67 FB due 21:20) + 4 Stories; NT_E06 NOT uploaded (Windsor YouTube 166686 signed out, 3 runs); RISING MSL_X22_FA19 (FB 987 impr, 7.5x); best IG GBL_R34_IG19 1,962; REAL DROP GBL IG -1 (36, 3rd day) | 0 tonight (day total: Higgsfield **47** = production for Dec 20: tier A 30 (MSL_W20 12 + GBL_W20 18) / B 0 / C 0 / kids 17; Flow **30** morning (MSL_F13 10 + GBL_F03 20)) | Higgsfield **2,442.7 of 3,000** (balance 557.3 ultra, read 21:3x) | on pace (47 vs ~46/day; Dec 20-31 leaves 557.3 = ~46/day) | P-024 open; P-034 to the Decision Desk |
 
 ### Flow generation log 2026-12-19 (Dec 20 lane B; project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034/D-109)
 | # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
@@ -2868,3 +2869,21 @@ leftover old "AI-generated"/"oats" text under the MSL_D20 blur bands (bands wide
 | MSL_W20 | gpt_image_2_6 x2 (style ref 93755aa0) + grok lite 5 s x2 | marshmallow cocoa vs warm milk; pretzels vs walnuts | 2edb81a5, 9fb2e6f7; 21cc676a, 96e50e18 | 2 + 10 |
 | NT_E07 | gpt_image_2_6 x2 (ref 7a2b6e1a) + grok lite 15 s | cream blob lands on Nubbin as a cloud hat; Tock's tiny hat; mug clink | b34eed4f (rejected), 74dc3f6d; 2be6fd5e | 2 + 15 |
 **Total 47 (balance 604.3 -> 557.3).** Banked raw clips reused (0): 4c3cd722, 8eec8cda, 17d1203d.
+
+
+## Evening review 2026-12-19 21:13 ET (ck-ana-lead -> ck-ana-analyst -> ck-ana-experiments -> ck-ana-remake -> ck-brain)
+Data: Windsor instagram (last_14dT cache + last_3dT re-read, cache 111 s), facebook_organic, tiktok_organic (per-video views 0 = gap), youtube (MSL only);
+Buffer for MSL_V03Y/X22_YO19/R18_YO19. Raw in system/metrics/raw/*_2026-12-19.json; `viral_scoreboard.py --write` run; snapshot `system/metrics/2026-12-19.json` (69 rows).
+**Three numbers (followers.csv):** MSL IG 90 (0) · **GBL IG 36 (-1, 3rd day)** · MSL FB 67 (+2, soft) · GBL FB 0 · CEC/GTA FB 1 · MSL TT 2 (0) · GBL TT 0 ·
+MSL YT 6 (+2) · NT YT unreadable. Follows per 1k: MSL FB 1.8, MSL YT 8.4, GBL IG -0.3, rest 0. Keyword comments 0, keyword DMs 0 (9th day).
+**24 h check:** RISING MSL_X22_FA19 (FB cross-post, 987 impr). Strong early: GBL_R34_IG19 1,962 (11.8 s), GBL_R65 1,297. FAIL: MSL_JA18I 7, GBL_X18 124, MSL_G01I 142
+(112 credits), MSL_JA19F and GBL_X19_FA19 0 impr at ~9 h, GBL_X19 11 at ~1 h. TikTok views unreadable (best by watch: GBL_R15_TI19 10.8 s, R66 9.8 s).
+**72 h (Dec 16-17):** GBL_R50 3,338, R57 2,108; no WINNER (follows not readable per post, eng < 2%).
+**Scoreboard (D-108):** PROVEN duel_series on all 4 IG/FB feeds (GBL IG 1,533, MSL IG 260, MSL FB 168, GBL FB 190); LOSING: GBL IG d100_recreate (124), MSL IG
+host_story (52), MSL FB list/host_product, GBL FB other/host_story, CEC other.
+**Tests:** no running A/B (JL1 stopped by D-109); J5 Dec 21; G5 one-render layers judged Dec 20.
+**G5 (tier A first):** GBL_R34_IG19 trio for Dec 21 (part 2 with 4 new soft swaps; re-ordered cover; native cross-post to GBL FB/TT, 0 credits), ending
+"one 30-second brow fix a day". MSL_X22 already doubled for Dec 20 (MSL_D20).
+**Proposals to the Decision Desk:** kids changeover #6 GBL Facebook WAIT (evidence rule in changeover_proposals.md: 1 of 3 parts met); P-034 (GBL IG recreate
+slot -> duel double down for 3 days); P-033 evidence (8 MSL Shorts isAiGenerated false).
+**Blocked (D-110.5):** Windsor YouTube 166686 reconnect added to system/ceo/blocked.md. **Not Sunday:** no money-path link test (2c).

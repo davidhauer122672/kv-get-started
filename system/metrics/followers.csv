@@ -62,3 +62,12 @@ date,page,channel,followers,net_change,follows_per_1k_views,dms_or_clicks_per_1k
 2026-12-18,GBL,tiktok,0,0,,,"Evening review 21:13 ET; 0 since start; per-video views data gap tonight (V02T 1 like)"
 2026-12-18,MSL,youtube,4,0,0.0,,"Evening review 21:13 ET (Windsor subscriber_count 4); V02Y 84 views via Buffer (2 likes); Analytics rows only to Dec 16"
 2026-12-18,NT,youtube,,,,,"Evening review 21:13 ET; DATA GAP: Windsor returns only the MSL YouTube channel; Studio read 16:3x ET: E01-E04 0 views, 0 subscribers"
+2026-12-19,MSL,instagram,90,0,0.0,0.0,"Evening review 21:13 ET (Windsor followers_count, Dec 20 UTC row); net 0 vs 90; day views 381 (L04I 154 / R14_IG19 122 at ~2 h / JA19I 105); 0 organic keyword comments; 0 keyword DMs (dm_log)"
+2026-12-19,GBL,instagram,36,-1,-0.31,0.0,"Evening review 21:13 ET (Windsor followers_count); REAL DROP 37 -> 36 (3rd straight daily loss: 38 -> 37 -> 36) on a 3,270-view day (R34_IG19 1,962 / R65 1,297 / X19 11 at ~1 h); 0 organic keyword comments; 0 keyword DMs"
+2026-12-19,MSL,facebook,67,2,1.77,0.0,"Evening review 21:13 ET (Windsor page_follows Dec 20 row 67; Dec 19 row 69; FB daily rows swing +-2, treat as soft); day impressions 1,133 (X22_FA19 987 / R18_FA19 146 / JA19F 0); clicks not read (no links since D-109)"
+2026-12-19,CEC,facebook,1,0,,,Evening review 21:13 ET; GTA 6 Moments page (D-091); 0 impressions on the Dec 18 GTA posts
+2026-12-19,GBL,facebook,0,0,0.0,0.0,Evening review 21:13 ET; day impressions 156 (R15_FA19 156 / X19_FA19 0); GBL_R67 21:20 not yet posted at read; 0 followers lifetime
+2026-12-19,MSL,tiktok,2,0,,,"Evening review 21:13 ET (Dec 20 row 2; Dec 19 row 0 = data gap, no losses); per-video views read 0 on every video again (Windsor + Buffer gap); 3-day account views 549; JC18T 1 new follower"
+2026-12-19,GBL,tiktok,0,0,,,"Evening review 21:13 ET; 0 since start; per-video views data gap; 3-day account views 290; R15_TI19 5 likes 10.8 s avg, R66 4 likes 9.8 s"
+2026-12-19,MSL,youtube,6,2,8.4,,"Evening review 21:13 ET (Windsor subscriber_count 6, was 4); V03Y 239 views / 2 likes (Buffer 23:36 UTC); X22_YO19 and R18_YO19 0 (Buffer lag)"
+2026-12-19,NT,youtube,,,,,Evening review 21:13 ET; DATA GAP: Windsor youtube 166686 still sign_in_again (only MSL readable); NT_E06 NOT uploaded today (3 posting runs err:windsor-signin)
