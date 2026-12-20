@@ -10976,7 +10976,8 @@
   "date": "2026-12-19",
   "slot": "20:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17942789688126048",
+   "first_comment": "ok:18130389979809986"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -10989,7 +10990,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_X19_d19_up.mp4",
   "history": [
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
-   "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM"
+   "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM",
+   "2026-12-19 20:24 ET posting run: qa_check PASS, labels OK; instagram posted via Windsor (17942789688126048, AI label on, share_to_feed, thumb 1000 ms); first comment 18130389979809986"
   ],
   "format_id": "SPY-20261218-3",
   "hook_id": "SPY-20261218-3",
@@ -11476,7 +11478,8 @@
   "history": [
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
    "2026-12-19 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 inactive (sign_in_again), err:windsor-signin. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
-   "2026-12-19 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video retried: account 166686 not available (Windsor lists only youtube 166690 david.rtcommercial@gmail.com), err:windsor-signin. Not uploaded to any other account. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect of the Nubbin & Tock channel"
+   "2026-12-19 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video retried: account 166686 not available (Windsor lists only youtube 166690 david.rtcommercial@gmail.com), err:windsor-signin. Not uploaded to any other account. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect of the Nubbin & Tock channel",
+   "2026-12-19 20:22 ET posting run: qa_check PASS, kids rules OK; Windsor youtube account 166686 still inactive (sign_in_again), err:windsor-signin; not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
@@ -11660,7 +11663,7 @@
   "date": "2026-12-19",
   "slot": "20:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b272e60c7a6e541bd00cace"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11684,7 +11687,8 @@
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
    "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
-   "2026-12-19 03:4x ET improvement shift: video MSL_JA19I_d19_up.mp4 -> MSL_JA19I_nk_up.mp4 (0 credits, local end-card re-cut): on-screen 'COMMENT ENERGY FOR MY EVENING LIST' (Part 6.4 TikTok) replaced by 'Which slow-down rule are you done with? Tell us'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video MSL_JA19I_d19_up.mp4 -> MSL_JA19I_nk_up.mp4 (0 credits, local end-card re-cut): on-screen 'COMMENT ENERGY FOR MY EVENING LIST' (Part 6.4 TikTok) replaced by 'Which slow-down rule are you done with? Tell us'; stills re-checked",
+   "2026-12-19 20:24 ET posting run: qa_check PASS; tiktok sent via Buffer (6b272e60c7a6e541bd00cace, AI label on, caption_tiktok, not branded)"
   ],
   "caption_tiktok": "told to slow down after 55? she picked the other path ⚡ one small evening habit at a time. Which slow down rule are you done with? Follow for a new evening habit every night. AI-generated video. Joan is an AI character. #over55 #agingwell #eveninghabits General education, not medical advice."
  },
@@ -11737,7 +11741,7 @@
   "date": "2026-12-19",
   "slot": "20:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b272e6ac7a6e541bd00cafe"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11760,7 +11764,8 @@
   "lane": "E",
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
-   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits"
+   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
+   "2026-12-19 20:25 ET posting run: qa_check PASS; youtube Short sent via Buffer (6b272e6ac7a6e541bd00cafe, AI label on, public, not made for kids, People & Blogs)"
   ],
   "title": "Sofa snacking after 9 PM? Team 1 or Team 2 #shorts"
  },
