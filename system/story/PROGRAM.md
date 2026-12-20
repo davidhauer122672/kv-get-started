@@ -168,6 +168,10 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   (Claude extension unreachable, no connected browsers) and the Downloads folder was not attached, so Flow/ElevenLabs/
   posting, comments and friend requests could not be done. 0 Flow credits spent, no opportunity line used. Day 7 (AMA
   brief above) is still due today; the next run with Chrome connected should post it.
+- Dec 20 11:42 ET (daily task run, Sun, Day 7 AMA per the Dec 20 spy brief): NOT posted again. Claude in Chrome had no
+  connected browsers, no Downloads folder was attached (connectedFolders empty), and the built-in browser pane is signed
+  out of Facebook (login page). Flow/ElevenLabs/posting, comments, friend requests and follower count all skipped; 0 Flow
+  credits spent, no opportunity line used. Day 7 (AMA) stays due; the next run with David's Chrome connected posts it.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
