@@ -1,0 +1,43 @@
+{
+  "_about": "G5 / D-108.2 double-down brief for own riser GBL_R34_IG19 ('Brows looking drawn-on lately?'), named by the evening review 2026-12-19 for Dec 21. Written by the improvement shift 2026-12-20 03 ET (ck-ana-remake -> ck-cre-script-mgr + ck-cre-hook-writer). Brief only: nothing rendered, queued or spent. Production 19:41 Dec 20 decides, writes the prompt packet (D-072 gate), renders inside the day's pace and runs qa_check / prompt_audit as usual.",
+  "reference": {
+    "own_riser": true,
+    "item_id": "GBL_R34_IG19",
+    "url": "instagram media 18106587254383221 (GBL IG, posted 2026-12-19 13:20 ET slot); first ran as GBL_R34 on GBL Facebook 2026-12-14",
+    "views": 1962,
+    "riser_proof": "evening review 2026-12-19: 1,962 IG views at ~8 h, 11.8 s avg watch on 20.0 s (59%), 16 likes, 1 share, 1 save; GBL IG page median ~1,289; duel_series PROVEN on GBL IG (median 1,533)",
+    "length_s": 20.04,
+    "hook_text": "'Brows looking drawn-on lately?' white bold on a dark rounded box, upper-middle safe zone, frame 1; under it 'Harsh habit vs soft habit' and a small 'AI-generated' line; holly sprig bottom right (Christmas window to Dec 25)",
+    "beats": [
+      {"t": "0-5", "seen": "two fluffy brow characters on the blush marble vanity, LEFT harsh habit (sad/blocky), RIGHT soft habit (happy)", "text": "hook box stays; bottom bar 'Blocky front vs blended'"},
+      {"t": "5-10", "seen": "matchup 2: LEFT jet-black pencil, RIGHT soft brown pencil", "text": "bottom bar 'Black pencil vs soft brown'"},
+      {"t": "10-15", "seen": "matchup 3: LEFT frizzed under a steamy shower blast, RIGHT calm with a bowl of lukewarm water", "text": "bottom bar 'Steamy blast vs lukewarm'"},
+      {"t": "15-20.04", "seen": "matchup 4 by a snowy window in scarves: LEFT squinting bare in the sun, RIGHT dabbing on cream", "text": "bottom bar 'Bare in the sun vs SPF'; last ~3 s end card 'Comment 1 or 2 for our free / 7-Day Soft-Brow Checklist' (IG file)"}
+    ],
+    "script": "No voice. On-screen: hook box (pain question + 'Harsh habit vs soft habit' + AI line) the whole video; one '<harsh> vs <soft>' bar per 5 s matchup x4; last 3 s end card with the reward line (IG) or a plain comment question (FB/TT). Caption: hook echo / the 4 soft swaps as one line / vote ask with the reward (IG) / follow reason / AI line / 3-4 hashtags.",
+    "sales_tactic": "self-scoring vote (comment 1 or 2) for the free 7-Day Soft-Brow Checklist by DM on IG (EverSell 1/2 triggers); series follow; no product anywhere in the feed (D-109)",
+    "measured_by": "ffprobe 20.04 s, 1080x1920; scene cuts 10.03 and 15.03 s (the 5 s cut is a soft dissolve); stills at 0.3/6/12/17/19.5 s checked in this shift"
+  },
+  "one_change": "D-106 / D-108.2 one-change double down: keep characters, vanity set, text style, positions, timing and the 'drawn-on' hook family; change ONLY the four matchups (part 2: 4 new soft swaps). Cover: matchup 1 frame with the hook box (cover_offset_ms ~1000).",
+  "rules_to_carry": [
+    "20.0 s (+/- 1 s, D-048/D-100), 4 x 5 s matchups; hook on frame 1, pain first, centred safe zone (D-020/D-023); no freeze frames",
+    "pain: brows look harsh or drawn-on in holiday photos; solution: the 4 soft habits shown inside the video; psych_trigger: self-scoring vote (identification + small win) + series curiosity",
+    "emotion: satisfaction (or humor); interaction_ask: 'comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM' on IG (D-108.7); FB/TT end on a plain comment question (no DM route there; TikTok Part 6.4: no keyword, no Instagram pointer)",
+    "beauty wording only ('fuller-looking', 'softer'); no product, #ad, affiliate, brand or link anywhere in the feed (D-109)",
+    "AI label on screen + caption; Christmas wording/holly allowed until Dec 25, never sale prices",
+    "new caption wording on every channel; check the last 7 days of GBL captions (D-021, qa_check)"
+  ],
+  "pairs_already_used": ["tweezers/spoolie", "wax strip/brow gel", "towel rub/pat dry", "ceiling light/window light", "car mirror/counter at home", "ruler/tail brush (matching the tails)", "old mascara wand/clean spoolie", "heavy powder/clear gel", "gritty scrub/soft brush", "pluck strays now/let them grow", "jet black/light-brown feathery strokes", "blocky front/blended front", "hot steamy blast/lukewarm water", "no sunscreen/dab of sunscreen", "black marker line/soft brown pencil", "hot wax/clear gel", "dull stub/sharp pencil", "scratchy towel/soft cloth", "sleep in makeup/remover", "bar soap/gentle cleanser", "face mask over brows/mask below brows (GBL_W20)", "hot dryer/cool setting (GBL_W20)", "rubbing eyes/cool eye pads (GBL_W20)"],
+  "new_pairs_proposed": [
+    {"bar": "Clumpy gel wand vs wiped wand", "seen": "LEFT brows stiff and clumped from a gel wand pulled straight out; RIGHT wipes the wand on the tube rim first, soft brushed-up hairs"},
+    {"bar": "Fill it all vs fill the gaps", "seen": "LEFT colored in solid like a block; RIGHT a few light strokes only where hairs are sparse"},
+    {"bar": "Arch drawn high vs your own arch", "seen": "LEFT surprised look with a high drawn arch; RIGHT relaxed, following her natural curve"},
+    {"bar": "Tails dragged down vs tails level", "seen": "LEFT droopy tired look with tails drawn down; RIGHT tails ending level, brighter look"}
+  ],
+  "dedupe_note": "none of the 4 proposed pairs appears in pairs_already_used; production re-checks against the Dec 20-21 queue before the prompt packet",
+  "remakes": [
+    {"key": "a", "layer": "text", "channel": "GBL instagram (tier A), Dec 21 winner/double-down slot; IG file ends on the reward line", "what": "part 2 of 'drawn-on': 4 new matchups above in the identical beat sheet; hook 'Brows looking drawn-on lately?' kept, sub-line 'Part 2: harsh habit vs soft habit'", "route": "A01 prompt template in prompt_library.md (GBL brow duel style ref) as stills + grok lite 5 s clips, about 4 x (1 + 5) = 24 credits incl. no redo; production may reuse banked unused matchup clips to stay on the ~46/day pace (P-024)"},
+    {"key": "b", "layer": "see", "channel": "GBL facebook + GBL tiktok native cross-post of (a) (D-109.D, 0 credits)", "what": "same footage, separate file ending on 'Team 1 or 2? Tell us below / Follow: one brow fix a day' (end_card_swap.py), caption written per platform; TikTok uses caption_tiktok", "route": "0 credits, after (a)"},
+    {"key": "c", "layer": "hear", "channel": "GBL instagram Trial Reel (D-098) if production builds trials that night", "what": "hook variant of (a) via hook_reoverlay.py, e.g. 'Holiday photos making your brows look harsh?'", "route": "0 credits"}
+  ]
+}

@@ -215,7 +215,7 @@
    "caption": "'Did you know that? Comment yes if you want to see more health tips like this one'",
    "sales_tactic": "comment 'yes' for more tips (follow-bait series), no product",
    "psych_trigger": "curiosity gap + body-map 'did you know' authority with a prop",
-   "pain": "unexplained swelling/tension (implied)",
+   "pain": "(do not use the source pain: unexplained swelling is a symptom; pick a feeling-word wind-down pain)",
    "solution": "a home ritual shown point by point on a body map",
    "emotion": "curiosity, surprise",
    "interaction_ask": "comment yes",
@@ -223,7 +223,18 @@
    "cut_rhythm": "4-5 shots over 48 s, prop-led",
    "compliance": "HOLD for topic: castor-oil lymph/detox claims have no approved fact (top comment cites the evidence against). Recreate the FORMAT only (body-map prop + 'did you know' + comment yes) with an approved fact (e.g. a WINDDOWN habit), never the castor-oil claim.",
    "our_version": "MSL: labeled cast host with a body-map prop, an approved wind-down fact, comment YES for the next tip.",
-   "hook_id": "SPY-20261219-3"
+   "hook_id": "SPY-20261219-3",
+   "fact_check": {
+    "by": "ck-int-fact-checker, improvement shift 2026-12-20",
+    "verdict": "STRUCTURE ONLY: the topic and claims are REJECTED for our pages",
+    "finding": "The spoken claim (rubbing castor oil on lymph-node points to drain or support the lymph system) has no published clinical support; castor oil's only medically recognized use is as a stimulant laxative, and lymph/detox/tumor claims are rated unsupported (Science Feedback; Breastcancer.org; Cleveland Clinic castor oil overview). The implied pain (unexplained swelling) is a medical symptom, not a feeling-word pain (D-072, Part 6.1).",
+    "use": "Usable only as the body-map host format (host + prop with dots, point-by-point tip, 'comment YES for the next one'), with an approved wind-down fact (6.2) and a feeling-word pain. Never castor oil, lymph, drainage, detox or swelling on screen, in the caption or in the DM.",
+    "sources": [
+     "https://science.feedback.org/review/castor-oil-only-medically-recognized-laxative-other-alleged-medical-benefits-treating-cancer-lack-scientific-support/",
+     "https://www.breastcancer.org/treatment/complementary-therapy/castor-oil",
+     "https://health.clevelandclinic.org/castor-oil-benefits"
+    ]
+   }
   },
   {
    "id": "VH-1219-M3",

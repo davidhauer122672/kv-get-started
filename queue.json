@@ -13149,10 +13149,11 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 20.05 s -> GBL_R25_IG20_rw_up.mp4"
   ],
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R25_d13_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R25_d13_up.mp4",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R25_IG20_rw_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R25_IG20_rw_up.mp4",
   "crosspost_of": "GBL_R25",
   "format_id": "A01",
   "hook_id": "own FB riser GBL_R25 (293 FB views, top 5 on GBL FB; never ran on IG)",
@@ -13161,7 +13162,7 @@
   "lane": "E",
   "credits": 0,
   "length_s": 23.0,
-  "perfection_check": "same file as the GBL FB post, first time on IG (D-109 cross-post); 3 stills re-checked (0.3/11.5/21.5 s): hook in the safe zone, AI label, Team 1 or 2 end line, no link or keyword on screen",
+  "perfection_check": "end card swapped at 20.05 s (improvement shift 2026-12-20): 'Team 1 or Team 2? Comment 1 or 2' -> 'Comment 1 or 2 for our free / 7-Day Soft-Brow Checklist' (D-108.7 on-screen reward = caption ask); stills 0.3/11.5/19.9/20.1/22.8 s re-checked: hook in safe zone, AI label, no cut-off text",
   "caption": "Brows looking thinner every holiday season? 🎄\nTweezers, a harsh black line, bar soap and a ruler on one side; a spoolie, a soft brown pencil, a gentle cleanser and matched tails on the other.\nComment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist 👇\nFollow Glow & Brow Lab for one 30-second brow fix a day\nAI-generated video.\n#browtips #holidaybeauty #over50beauty",
   "first_comment": "Holiday photos coming up? Team 1 or Team 2? Comment and we'll send you the free 7-Day Soft-Brow Checklist. Hit follow so it lands 🎄",
   "brain": "approved 2026-12-19 (production 19:41; qa_check PASS incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product; 3 stills checked D-086; D-109 cross-post of GBL_R25)"
@@ -13187,10 +13188,11 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 19.95 s -> GBL_R50_x20_up.mp4"
   ],
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R50_d16_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R50_d16_up.mp4",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R50_x20_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R50_x20_up.mp4",
   "crosspost_of": "GBL_R50",
   "format_id": "A01",
   "hook_id": "own IG riser GBL_R50 (Brow Habit Choices part 6, 3,338 IG views; ran on IG only)",
@@ -13199,7 +13201,7 @@
   "lane": "E",
   "credits": 0,
   "length_s": 22.9,
-  "perfection_check": "same file as the proven IG post, first time on this platform (D-109 cross-post); 3 stills re-checked (0.3/11.5/21.4 s): hook in the safe zone, AI label, end card \"Part 7 tomorrow / Follow / Read caption\", no keyword or link on screen",
+  "perfection_check": "end card swapped at 19.95 s (improvement shift 2026-12-20): stale 'Part 7 tomorrow / Follow / Read caption' (part 7 ran Dec 17; untrue on a cross-post) -> 'Team 1 or 2? Tell us below / Follow: one brow fix a day'; no keyword or link on screen; stills 0.3/11.5/19.9/20.1/22.8 s re-checked",
   "caption": "Brow Habit Choices, part 6: pencil going on too harsh? ✏️\nThe soft list: a spoolie instead of tweezers, a soft brown pencil instead of a black line, a little clear gel instead of a hot wax strip, and a sharp pencil instead of a dull stub.\nTeam 1 or Team 2? Tell us below 👇\nFollow Glow & Brow Lab for one 30-second brow fix a day\nAI-generated video.\n#browtips #over50beauty",
   "brain": "approved 2026-12-19 (production 19:41; qa_check PASS incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product; 3 stills checked D-086; D-109 cross-post of GBL_R50)"
  },
@@ -13223,10 +13225,11 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 19.95 s -> GBL_R50_x20_up.mp4"
   ],
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R50_d16_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R50_d16_up.mp4",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R50_x20_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R50_x20_up.mp4",
   "crosspost_of": "GBL_R50",
   "format_id": "A01",
   "hook_id": "own IG riser GBL_R50 (Brow Habit Choices part 6, 3,338 IG views; ran on IG only)",
@@ -13235,7 +13238,7 @@
   "lane": "E",
   "credits": 0,
   "length_s": 22.9,
-  "perfection_check": "same file as the proven IG post, first time on this platform (D-109 cross-post); 3 stills re-checked (0.3/11.5/21.4 s): hook in the safe zone, AI label, end card \"Part 7 tomorrow / Follow / Read caption\", no keyword or link on screen",
+  "perfection_check": "end card swapped at 19.95 s (improvement shift 2026-12-20): stale 'Part 7 tomorrow / Follow / Read caption' (part 7 ran Dec 17; untrue on a cross-post) -> 'Team 1 or 2? Tell us below / Follow: one brow fix a day'; no keyword or link on screen; stills 0.3/11.5/19.9/20.1/22.8 s re-checked",
   "caption": "Brow Habit Choices, part 6: pencil going on too harsh? ✏️\nThe soft list: a spoolie instead of tweezers, a soft brown pencil instead of a black line, a little clear gel instead of a hot wax strip, and a sharp pencil instead of a dull stub.\nTeam 1 or Team 2? Tell us below 👇\nFollow Glow & Brow Lab for one 30-second brow fix a day\nAI-generated video.\n#browtips #over50beauty",
   "caption_tiktok": "brow pencil going on too harsh? ✏️ spoolie, soft brown pencil, clear gel and a sharp pencil vs tweezers, black line, wax and a dull stub. Team 1 or Team 2? Follow for one 30-second brow fix a day. AI-generated video. #browtips #over50beauty",
   "brain": "approved 2026-12-19 (production 19:41; qa_check PASS incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product; 3 stills checked D-086; D-109 cross-post of GBL_R50)"

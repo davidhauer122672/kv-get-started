@@ -2887,3 +2887,11 @@ host_story (52), MSL FB list/host_product, GBL FB other/host_story, CEC other.
 **Proposals to the Decision Desk:** kids changeover #6 GBL Facebook WAIT (evidence rule in changeover_proposals.md: 1 of 3 parts met); P-034 (GBL IG recreate
 slot -> duel double down for 3 days); P-033 evidence (8 MSL Shorts isAiGenerated false).
 **Blocked (D-110.5):** Windsor YouTube 166686 reconnect added to system/ceo/blocked.md. **Not Sunday:** no money-path link test (2c).
+
+## Improvement shift 2026-12-20 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:24 UTC, 50 min before start)
+1. Fix (ck-qac-lead + ck-pro-editor): Dec 20 riser cross-posts still-checked at the end card. GBL_R25_IG20 (IG 20:20) ended on "Team 1 or Team 2? Comment 1 or 2" with no reward -> `v/GBL_R25_IG20_rw_up.mp4` ("Comment 1 or 2 for our free / 7-Day Soft-Brow Checklist", D-108.7). GBL_R50_FA20/TI20 (FB 12:20, TT 10:20) ended on "Part 7 tomorrow" (part 7 ran Dec 17) -> `v/GBL_R50_x20_up.mp4` ("Team 1 or 2? Tell us below / Follow: one brow fix a day"). Frames before/at/after the swap checked.
+2. Tool fix: `system/end_card_swap.py` was missing `import os, subprocess, sys` (crashed on first call); fixed.
+3. Research (ck-int-comp-mgr + ck-int-fact-checker): formats_check --write; known_index dedupe of refs 12-18 (all known) and 12-19 (1 NEW, VH-1219-M2); VH-1219-M2 castor-oil/lymph claim unsupported -> marked STRUCTURE ONLY with a fact_check block in refs/2026-12-19.json.
+4. Asset (ck-ana-remake): G5 brief `prepackets/GBL_R34_G5_2026-12-21.json` for tonight's production (GBL_R34_IG19 part 2, 4 new pairs, IG/FB/TT end cards).
+5. Learning logs: ck-pro-editor, ck-qac-lead, ck-int-fact-checker, ck-int-comp-mgr, ck-ana-remake.
+qa_check --queue 22/22 PASS, 0 errors; compendium in sync. For the evening review: candidate lesson (ck-qac-lead) to add a last-3-s still to perfection_check on cross-posts of pre-Dec-19 files. NT_E06/E07 still blocked by the Windsor YouTube 166686 sign-in (already in blocked.md).

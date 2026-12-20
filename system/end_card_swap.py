@@ -12,6 +12,7 @@ Each line must fit 880 px (about 30 characters at 50 px).
 usage: python3 system/end_card_swap.py IN.mp4 OUT.mp4 T Y0 Y1 "Line 1" "Line 2"
 First used: improvement shift 2026-12-19 (GBL_R34_IG19, MSL_R14_IG19, GBL_R67, X19/X22/JA19I cross-posts).
 """
+import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 src, out, t0, y0, y1, l1, l2 = sys.argv[1:8]
 t0=float(t0); y0=int(y0); y1=int(y1)

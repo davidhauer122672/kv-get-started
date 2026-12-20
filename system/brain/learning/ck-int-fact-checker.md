@@ -24,3 +24,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (improvement shift 03 ET): shortcode/id check on the D-100 pack: G2 URL and id name 2 different reels (DhAvCmPtA05 Dec 16 vs DgooQMjg694 Dec 7), G3 URL rebuilt from its id (DgeIJECOWiK), G1 date corrected to Nov 17. Result: 3 data fixes listed for the 17:47 run. Candidate lesson: decode every pack URL and compare it with the pack's id and date before production (evidence: 2 of 6 refs off on Dec 17).
 
 - PROMOTED (2026-12-17 evening review): Decode every reference pack URL and compare it with the pack's id and post date before production (Part 3.3; 2 of 6 refs off on Dec 17). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
+
+- 2026-12-20 (improvement shift 03:13 ET): refs/2026-12-19.json VH-1219-M2 (castor oil on lymph nodes, 200,617 views, 1,271 comments) fact-checked: claim unsupported (Science Feedback, Breastcancer.org, Cleveland Clinic), source pain is a symptom (D-072); marked STRUCTURE ONLY with a fact_check block so production keeps only the body-map host format. Candidate lesson: none (1 item).

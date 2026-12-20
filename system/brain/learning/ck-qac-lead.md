@@ -56,3 +56,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (production 19:41, Dec 19 items): Approved 9. Candidate lesson: none.
 - 2026-12-19 (morning plan 07:44 ET): qa_check --queue 22/22 PASS (warns: first_comment by posting run); 0 holds. Candidate lesson: none.
+
+- 2026-12-20 (improvement shift 03:13 ET): still-check of the 3 Dec 20 riser cross-posts (qa_check reads captions only): GBL_R25_IG20 end card lacked the D-108.7 reward (caption had it) and GBL_R50_FA20/TI20 promised 'Part 7 tomorrow' (part 7 ran Dec 17); both fixed before their slots, queue 22/22 PASS, 0 errors. Candidate lesson: cross-posts of pre-Dec-19 files need a last-3-s still in the perfection_check, not only 0.3/11.5/21.5 s (evidence: R25, R50, plus 7 Dec 19 cross-posts fixed the same way = 9 items).
