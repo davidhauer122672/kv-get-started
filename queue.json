@@ -12519,8 +12519,8 @@
   "date": "2026-12-20",
   "slot": "12:20",
   "platforms": {
-   "instagram": "pending",
-   "first_comment": "pending"
+   "instagram": "ok:18420094957088226",
+   "first_comment": "ok:17939004918423839"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12530,7 +12530,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 12:23 ET posting run: qa_check PASS, labels OK (AI-generated, education line, no product); instagram posted via Windsor (media 18420094957088226, AI label on, share_to_feed, thumb 1000 ms); first comment 17939004918423839"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F13_d20_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F13_d20_up.mp4",
@@ -13188,7 +13189,7 @@
   "date": "2026-12-20",
   "slot": "12:20",
   "platforms": {
-   "facebook": "pending",
+   "facebook": "ok:1448097148395695_122105633655583013",
    "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
@@ -13200,7 +13201,8 @@
   "cover_offset_ms": 1000,
   "history": [
    "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
-   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 19.95 s -> GBL_R50_x20_up.mp4"
+   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 19.95 s -> GBL_R50_x20_up.mp4",
+   "2026-12-20 12:23 ET posting run: qa_check PASS, labels OK (AI-generated, no product); facebook reel posted via Windsor (video 906609179207227, post 1448097148395695_122105633655583013); first comment skipped D-099"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R50_x20_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R50_x20_up.mp4",
