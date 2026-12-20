@@ -63,6 +63,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-18 (evening review 21:13) | Dec 18 close: 9 adult posts out + 4 Stories (MSL_JA18F blocked, compliance; GBL_V02F due 21:22) + NT_E04 (late, Studio) + NT_E05 (Studio); new riser MSL_X22; real IG follower drops MSL -2, GBL -1 | 0 tonight (day total: Higgsfield **152** = MSL_G01I Genjutsu 112 (tier A, MSL IG) + production 40 (A 24 / B 0 / C 0 / kids 16); Flow **20**) | Higgsfield **2,395.7 of 3,000** (balance 604.3) | Dec 19-31 ~46/day; today 152 = 3x pace (G01I 112, D-104/D-105 session); production alone on pace | G01I: 122 views at ~2 h for 112 credits; under D-108.5 no >50-credit render until one beats its page median |
 | 2026-12-19 (morning plan 07:44) | 22 queued and Brain-approved: 21 adult = the full D-109 grid (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each) + NT_E06 kids; CEC/GTA FB 0 of 3 (D-091); mix 13 top / 7 middle / 1 bottom (+1 kids); 2 posted at 07:22 (MSL_L04I IG, MSL_X22_FA19 FB) | 0 since the Dec 18 close (Higgsfield balance **604.3** ultra, read this run); Flow not readable from the cloud run (last 630) | Higgsfield **2,395.7 of 3,000** | over pace (2,395.7 vs ~1,839 for Dec 1-19); Dec 19-31 leaves ~46/day (13 days); D-109 plan of ~50/day Higgsfield is just over that, so hold renders to ~46/day | P-024 open |
 | 2026-12-19 (Flow morning videos, lane B) | 0 videos for Dec 20 (STOPPED, manifest `flow_manifest_2026-12-20.json`): Flow was signed in (davidhauer122672 PRO, **600** credits, resets Jan 9) at the start, then opening project "Coastalkey Content" bounced through accounts.google.com and /u/1/ now shows the signed-out page; no sign-in started (run rule), nothing generated, daily 50 unlock not used. Ready and PASS-stamped for the next Flow run: MSL_F13 (D-109 MSL test, VH-1218-M6 8 s Joan kitchen low-squat read-caption, 10) and GBL_F03 (D-109 GBL test, SPY-20261216-4 Marisol boardwalk selfie, 2 shots ~16 s, 20). Needs David: sign Chrome back in to Flow. | **0** Flow (balance 600 -> 600; was 630 after the Dec 18 run: 30 used outside the logged runs) | - | - |
+| 2026-12-19 (production 19:41, Dec 20 build) | Dec 20: 21 of 21 D-109 adult posts + NT_E07 queued and Brain-approved (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each); 6 page videos: MSL_W20 snack duel #6, MSL_D20 X22 double down, MSL_F13 Flow test; GBL_W20 Brow Habit Choices part 9, GBL_D20 A02 double down, GBL test slot = R25/R50 riser cross-posts (GBL_F03 carried: shot 1 still in Flow) | **47** Higgsfield (balance 604.3 -> **557.3** ultra; stills bill 1.0 each, not 0.75): **MSL 12** (MSL_W20: 2 stills + 2 x 5 s grok lite); **GBL 18** (GBL_W20: 3 stills + 3 x 5 s); **kids 17** (NT_E07: 2 stills incl. 1 rejected for marshmallows + 15 s grok lite); 0-credit: MSL_D20, GBL_D20 (riser re-cuts), MSL_F13 (Flow 10 paid this morning), 3 banked raw clips, 3 cross-posts | Higgsfield **2,442.7 of 3,000** month to date | on pace (47 vs ~46.5/day; Dec 20-31 leaves 557.3 = ~46/day) | Flow 0 tonight (browser-only) |
 
 ### Flow generation log 2026-12-19 (Dec 20 lane B; project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034/D-109)
 | # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
@@ -2831,3 +2832,39 @@ Coloring gate: stage 1 not met. **Not Sunday:** no money-path link test (2c).
 - qa_check --queue 22/22 PASS, 0 errors; formats_check --write; compendium in sync. For tonight: decide whether qa_check should gate burned-in CTAs (proposal, not made).
 
 | 2026-12-19 (Flow re-run, live session) | MSL_F13 shot 1 (Veo 3.1 Lite, 10) + GBL_F03 shots 1-2 (Veo 3.1 Lite, 20); start frames Nano Banana 3 x4 (0) | 30 Flow credits | Flow 630 -> 600 (reserve 300 kept) | GBL_F03 shot 1 download blocked by Chrome; in Flow, see flow_manifest_2026-12-20.json |
+
+## Production 2026-12-19 19:41 ET for Dec 20 (D-109 locked model; cloud, unattended, no browser)
+**SCOREBOARD** (Windsor instagram 75 rows + facebook_organic 78 rows, last_14dT, read ~00:45 UTC Dec 20; tiktok_organic 82 rows but every per-video
+view = 0, account totals only: GBL 5,118, MSL 5,347, GTA 2,419): raw in system/metrics/raw/{ig,fb,tt}_2026-12-19.json, `viral_scoreboard.py --write`.
+PROVEN: GBL IG duel_series (median 1,536 vs page 1,289), GBL FB duel_series (190 vs 158), MSL IG duel_series (260 vs 127) + other, MSL FB host_story (180) +
+duel_series (154). LOSING: GBL IG d100_recreate (131), GBL FB other/host_story, MSL IG host_story, MSL FB list/host_product. **No new risers** (list unchanged;
+newest MSL_X22 1,443; GBL_A02 38,622 is the newest GBL riser not doubled in 72 h because GBL_R15 was doubled Dec 17).
+**Dec 20 grid (6 videos, 21 posts + kids):**
+| video | type | IG | FB | TT | YT | credits | note |
+|---|---|---|---|---|---|---|---|
+| MSL_W20 | winner: Bedtime snack duel #6 (ref own riser MSL_X22) | 07:20 | 13:20 | 18:20 | 10:20 | 12 | 2 new matchups (cocoa/warm milk, pretzels/walnuts) + 2 banked raw clips (chips/popcorn, cola/mug) |
+| MSL_D20 | double down of MSL_X22 (one change: hook + order 3-1-4-2) | 19:20 | 08:20 | 13:20 | 21:20 | 0 | old text bands blurred, new boxed text |
+| MSL_F13 | TEST VH-1218-M6 (1.25M views), Flow take | 12:20 | 20:20 | 09:20 | 14:20 | 0 (Flow 10 this morning) | Joan low squat, 5 habits in caption, WINDDOWN free list on IG |
+| GBL_W20 | winner: Brow Habit Choices part 9 (ref own riser GBL_A02) | 08:20 | 19:20 | 14:20 | - | 18 | 3 new matchups (mask, dryer, eye pads) + banked mascara/spoolie clip |
+| GBL_D20 | double down of GBL_A02 (one change: hook + order 3-1-4-2) | 13:20 | 07:20 | 21:20 | - | 0 | |
+| GBL_R25_IG20 / GBL_R50_FA20, _TI20 | proven-riser cross-posts (test slot) | 20:20 | 12:20 | 10:20 | - | 0 | R25 ran on FB only, R50 on IG only |
+| NT_E07 | kids: Cocoa Cloud Hat | - | - | - | GBL-old YT 18:20 | 17 | made_for_kids true |
+Every IG file ends on the reward line ("Comment 1 or 2 ..." free brow checklist / free wind-down list, matching the EverSell 1/2 triggers); FB/TT/YT get a
+separate file ending on a plain comment question (no DM route there, same rule as the Dec 19 improvement shift), so the IG and non-IG video_url differ by
+the end card only.
+**GBL_F03 carried, not cut:** shot 1 is still only in Flow; shot 2 alone is 8 s vs the 18.8 s reference (D-100 +/- 1 s), no freeze or padding allowed. Manifest
+item moved to "carried"; next Flow run downloads shot 1 and production cuts it.
+**Budget:** Higgsfield 47 (stills bill 1.0, not 0.75: ledger corrected from tonight), at the ~46.5/day pace. Plan was 2 full new episodes + kids = ~65, so
+each winner episode mixes new and banked matchups to stay on pace.
+**Prompt gate (D-072):** packets GBL_W20, MSL_W20, NT_E07 PASS (budgets raised 18->22 and 12->15 for the 30% redo reserve); credit guard OK on 13 submits, 0 retakes;
+NT_E07 still re-made once (first still showed marshmallows and cookies, E06 safety note).
+**QA (D-086):** 3 stills per file (6 for NT) checked; fixed before queueing: orphan words in hooks, matchup bars and end cards (2 re-renders), kids title wrap,
+leftover old "AI-generated"/"oats" text under the MSL_D20 blur bands (bands widened). `qa_check --queue --from 2026-12-20` 22/22 PASS, 0 errors
+(slot floor 3/3 on all 7 channels, comment reward, D-109 no product). formats_check --write; compendium in sync.
+### Higgsfield generation log 2026-12-20 (production Dec 19 19:41; every prompt PASS-stamped, D-072)
+| item | model | prompt (short) | outputs | credits |
+|---|---|---|---|---|
+| GBL_W20 | gpt_image_2_6 x3 (style ref 0fe1b493) + grok lite 5 s x3 | mask on brows vs below; hot dryer vs cool; rubbing eyes vs cool eye pads | 0693cd5a, 8f39f4cc, 18991a3c; 6e61a9fd, ef9d514e, fb3966a2 | 3 + 15 |
+| MSL_W20 | gpt_image_2_6 x2 (style ref 93755aa0) + grok lite 5 s x2 | marshmallow cocoa vs warm milk; pretzels vs walnuts | 2edb81a5, 9fb2e6f7; 21cc676a, 96e50e18 | 2 + 10 |
+| NT_E07 | gpt_image_2_6 x2 (ref 7a2b6e1a) + grok lite 15 s | cream blob lands on Nubbin as a cloud hat; Tock's tiny hat; mug clink | b34eed4f (rejected), 74dc3f6d; 2be6fd5e | 2 + 15 |
+**Total 47 (balance 604.3 -> 557.3).** Banked raw clips reused (0): 4c3cd722, 8eec8cda, 17d1203d.

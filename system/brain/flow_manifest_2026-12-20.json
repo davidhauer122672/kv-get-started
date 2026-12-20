@@ -16,20 +16,6 @@
    "length_s": 8,
    "start_frame": "Nano Banana 3 x4 (0 credits), kept #2 (glasses on chain visible, cast.md Joan)",
    "qa": "stills 0.5/4/7.5 s checked: low static squat, sip then mug at chest, face cropped below eyes as packet; no text"
-  },
-  {
-   "id": "GBL_F03",
-   "page": "GBL",
-   "channels": "instagram, facebook, tiktok (D-109 page video)",
-   "format_id": "SPY-20261216-4",
-   "lane": "B",
-   "shot": 2,
-   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_F03_S2_flow_20261220.mp4",
-   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_F03_S2_flow_20261220.mp4",
-   "credits": 10,
-   "length_s": 8,
-   "start_frame": "Nano Banana 3 x4 (0 credits), kept #3 (boardwalk behind, empty top third)",
-   "qa": "stills checked: walking selfie, hair tuck + smile, ocean behind; no text"
   }
  ],
  "skipped": [
@@ -43,5 +29,23 @@
  "credits_total": 30,
  "flow_balance_start": 630,
  "flow_balance_after": 600,
- "daily_unlock": "used (first generation of Dec 19 made)"
+ "daily_unlock": "used (first generation of Dec 19 made)",
+ "carried": [
+  {
+   "id": "GBL_F03",
+   "page": "GBL",
+   "channels": "instagram, facebook, tiktok (D-109 page video)",
+   "format_id": "SPY-20261216-4",
+   "lane": "B",
+   "shot": 2,
+   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_F03_S2_flow_20261220.mp4",
+   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_F03_S2_flow_20261220.mp4",
+   "credits": 10,
+   "length_s": 8,
+   "start_frame": "Nano Banana 3 x4 (0 credits), kept #3 (boardwalk behind, empty top third)",
+   "qa": "stills checked: walking selfie, hair tuck + smile, ocean behind; no text",
+   "carried": "2026-12-19 19:41 production: NOT cut. Shot 1 is still only in Flow (download was blocked), and shot 2 alone is 8 s against the 18.8 s reference: D-100 blocks a length off by more than 1 s and the manifest rule forbids freeze or padding. Hosted shot 2 stays in v/; the next Flow run downloads shot 1 (Coastalkey Content, Dec 19 item) and production cuts the full ~16 s video then. GBL test slot on Dec 20 filled with 0-credit proven-riser cross-posts (GBL_R25_IG20, GBL_R50_FA20, GBL_R50_TI20)."
+  }
+ ],
+ "production_note": "MSL_F13 cut and queued Dec 19 19:41 on MSL IG/FB/TT/YT for Dec 20."
 }
