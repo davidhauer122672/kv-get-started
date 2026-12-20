@@ -26,3 +26,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (morning plan 07:43 ET): Health 07:43: media pulled clean (head 62fde1b); compendium_check in sync v1.58, 0 fixes; inbox empty; Higgsfield 644.3 ultra; Flow not reachable from the cloud.
 - 2026-12-19 (morning plan 07:44 ET): health: media pulled clean (head 22b1563); compendium_check in sync v2.0, 0 fixes; inbox empty; Higgsfield 604.3 ultra; Flow not reachable from the cloud. 0 incidents. Candidate lesson: none.
+- 2026-12-20 (morning plan 07:43 ET): health: media pulled clean (8d1ab1e); compendium_check in sync v2.1 (0 fixes); inbox empty; Higgsfield 557.3; Windsor YouTube 166686 still blocked (NT uploads). Decision Desk: no Dec 19 run recorded. Candidate lesson: none.

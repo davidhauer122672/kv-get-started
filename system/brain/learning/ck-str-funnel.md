@@ -28,3 +28,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (morning plan 07:43 ET): Keywords offered today: ENERGY (JA18I, G01I), RADIANT (X18); all in KEYWORDS_LIVE. MSL_G01I funnel tag fixed middle -> bottom (it sells: #ad + ENERGY DM). Mix 4 top / 4 middle / 2 bottom (+1 kids).
 - 2026-12-19 (morning plan 07:44 ET): keywords offered: STRONG (MSL_L04I, posted), ENERGY (MSL_JA19I), BROWS (GBL_X19), 1/2 checklist triggers on duels; all in KEYWORDS_LIVE; D-109 feed scan 0 #ad/affiliate/links. Candidate lesson: none.
+- 2026-12-20 (morning plan 07:43 ET): Dec 20 offers: WINDDOWN (MSL_F13 IG), 1/2 free-checklist rewards on duels; 0 #ad/affiliate/links in feed (qa_check D-109); mix 15 top / 4 middle / 0 bottom. Candidate lesson: none.

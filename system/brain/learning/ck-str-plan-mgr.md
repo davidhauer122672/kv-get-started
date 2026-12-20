@@ -66,3 +66,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - PROMOTED (2026-12-18 evening review): queue a Flow lane B raw through the evening edit the same night it is made (MSL_F10 missed its slot). Enforces D-108.4 (Flow orphan), no rule change.
 - 2026-12-19 (morning plan 07:44 ET): grid built on D-109 (21 adult posts + NT + 3 GTA) over the 9-channel slot hours; 21 of 21 adult slots filled (mostly A01 riser cross-posts), CEC/GTA 0 of 3. Candidate lesson: daily_plan.md slot-grid header still shows the pre-D-109 27 grid; propose a D-109 grid table (proposal, not made).
+- 2026-12-20 (morning plan 07:43 ET): Dec 20 D-109 grid: 21/21 adult + NT_E07 filled by the Dec 19 production (W20 winners, D20 double downs, F13 test, R25/R50 riser cross-posts). Candidate lesson: none.

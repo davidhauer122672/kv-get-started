@@ -65,6 +65,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-19 (Flow morning videos, lane B) | 0 videos for Dec 20 (STOPPED, manifest `flow_manifest_2026-12-20.json`): Flow was signed in (davidhauer122672 PRO, **600** credits, resets Jan 9) at the start, then opening project "Coastalkey Content" bounced through accounts.google.com and /u/1/ now shows the signed-out page; no sign-in started (run rule), nothing generated, daily 50 unlock not used. Ready and PASS-stamped for the next Flow run: MSL_F13 (D-109 MSL test, VH-1218-M6 8 s Joan kitchen low-squat read-caption, 10) and GBL_F03 (D-109 GBL test, SPY-20261216-4 Marisol boardwalk selfie, 2 shots ~16 s, 20). Needs David: sign Chrome back in to Flow. | **0** Flow (balance 600 -> 600; was 630 after the Dec 18 run: 30 used outside the logged runs) | - | - |
 | 2026-12-19 (production 19:41, Dec 20 build) | Dec 20: 21 of 21 D-109 adult posts + NT_E07 queued and Brain-approved (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each); 6 page videos: MSL_W20 snack duel #6, MSL_D20 X22 double down, MSL_F13 Flow test; GBL_W20 Brow Habit Choices part 9, GBL_D20 A02 double down, GBL test slot = R25/R50 riser cross-posts (GBL_F03 carried: shot 1 still in Flow) | **47** Higgsfield (balance 604.3 -> **557.3** ultra; stills bill 1.0 each, not 0.75): **MSL 12** (MSL_W20: 2 stills + 2 x 5 s grok lite); **GBL 18** (GBL_W20: 3 stills + 3 x 5 s); **kids 17** (NT_E07: 2 stills incl. 1 rejected for marshmallows + 15 s grok lite); 0-credit: MSL_D20, GBL_D20 (riser re-cuts), MSL_F13 (Flow 10 paid this morning), 3 banked raw clips, 3 cross-posts | Higgsfield **2,442.7 of 3,000** month to date | on pace (47 vs ~46.5/day; Dec 20-31 leaves 557.3 = ~46/day) | Flow 0 tonight (browser-only) |
 | 2026-12-19 (evening review 21:13) | Dec 19 close: 20 of 21 adult posts out (GBL_R67 FB due 21:20) + 4 Stories; NT_E06 NOT uploaded (Windsor YouTube 166686 signed out, 3 runs); RISING MSL_X22_FA19 (FB 987 impr, 7.5x); best IG GBL_R34_IG19 1,962; REAL DROP GBL IG -1 (36, 3rd day) | 0 tonight (day total: Higgsfield **47** = production for Dec 20: tier A 30 (MSL_W20 12 + GBL_W20 18) / B 0 / C 0 / kids 17; Flow **30** morning (MSL_F13 10 + GBL_F03 20)) | Higgsfield **2,442.7 of 3,000** (balance 557.3 ultra, read 21:3x) | on pace (47 vs ~46/day; Dec 20-31 leaves 557.3 = ~46/day) | P-024 open; P-034 to the Decision Desk |
+| 2026-12-20 (morning plan 07:43) | 22 queued and Brain-approved: 21 adult = the full D-109 grid (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each; 6 page videos W20/D20/F13, W20/D20/R25-R50 cross-posts) + NT_E07 kids; CEC/GTA FB 0 of 3 (D-091); mix 15 top / 4 middle / 0 bottom (+1 kids); 2 posted at 07:22 (MSL_W20 IG, GBL_D20_FA20 FB) | 0 since the Dec 19 production (Higgsfield balance **557.3** ultra, read this run); Flow not reachable from the cloud run | Higgsfield **2,442.7 of 3,000** | on pace: 557.3 left = ~46.4/day for Dec 20-31 (D-109 plan ~50/day; tonight's build should stay <= 46) | P-024 open; NT_E06/E07 uploads blocked by Windsor YouTube 166686 (blocked.md) |
 
 ### Flow generation log 2026-12-19 (Dec 20 lane B; project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034/D-109)
 | # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
@@ -205,6 +206,50 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-20 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
+Run 07:43 ET, cloud, unattended (Sunday: no Monday grading). Health: media pulled clean (head 8d1ab1e); `compendium_check.py` in sync (v2.1, 0 fixes, no
+new approvals to record); inbox empty (README only: no new source, 0 questions for the CEO); Higgsfield 557.3 ultra (0 used since the Dec 19 production);
+Flow not reachable from the cloud run. **Decision Desk:** no Dec 19 22:13 run is recorded (no decision_log rows or commit after D-110), so there are no
+Desk decisions to carry out today; governance "Waiting on David" (P-020 to P-026, P-028 to P-030, P-032 to P-034) stays open for tonight's Desk.
+**Grid rule today:** Compendium v2.1 D-109: 3 videos per page, each natively on every channel of its page = **21 adult posts** + 1 Nubbin & Tock; GTA 6
+clips 0 of 3 (D-091 setup pending). No #ad/product/affiliate/links in MSL/GBL feed; only feed offer = free checklist for a live keyword / 1-2 reward.
+Formats (`formats_check --write`): usable TOP beauty 17, health_msl 22, health_cec 2, animated_comparison 3, transplant 7, nad_dfy 5, longform 3; no section
+at 0; 0 ViralHunter-cold entries flagged this run; none queued. Expiring today: N508, N513, N602, LF-A (not used). Today's format_ids all pass: A01 (own
+duel risers, PROVEN on all IG/FB feeds, D-108), VH-1218-M6 (TEST slot, 1.25M-view reference), NT-series. Even date: GBL keyword RADIANT not offered in the
+feed (duel 1/2 brow-checklist reward instead); MSL IG WINDDOWN on MSL_F13. Long form (D-024): 0 this week (lane paused, P-022).
+**Grid today (all 21 adult slots filled; hook = centered, pain point first, D-020/D-023):**
+| slot | page channel funnel | item | format_id | cast | hook (pain first) |
+|---|---|---|---|---|---|
+| 07:20 | MSL IG top | MSL_W20 (posted 07:22; winner: snack duel #6) | A01 | cartoon brains | "Hungry again at 10 PM?" |
+| 07:20 | GBL FB top | GBL_D20_FA20 (posted 07:22; double down of GBL_A02) | A01 | cartoon brows | "Brows looking thinner in every photo?" |
+| 08:20 | MSL FB top | MSL_D20_FA20 (double down of MSL_X22) | A01 | cartoon brains | "Fridge raid before bed?" |
+| 08:20 | GBL IG top | GBL_W20 (winner: Brow Habit Choices part 9) | A01 | cartoon brows | "Flat brows this winter?" |
+| 09:20 | MSL TT middle | MSL_F13_TI20 (TEST) | VH-1218-M6 | Joan | "Tired by noon after 50?" |
+| 10:20 | MSL YT top | MSL_W20_YO20 | A01 | cartoon brains | "Hungry again at 10 PM?" |
+| 10:20 | GBL TT top | GBL_R50_TI20 (riser cross-post) | A01 | cartoon brows | "Pencil going on too harsh?" |
+| 12:20 | MSL IG middle | MSL_F13 (TEST; WINDDOWN free list) | VH-1218-M6 | Joan | "Tired by noon and done by dinner?" |
+| 12:20 | GBL FB top | GBL_R50_FA20 (riser cross-post) | A01 | cartoon brows | "Pencil going on too harsh?" |
+| 13:20 | MSL FB top | MSL_W20_FA20 | A01 | cartoon brains | "Hungry again at 10 PM?" |
+| 13:20 | MSL TT top | MSL_D20_TI20 | A01 | cartoon brains | "Fridge raid before bed?" |
+| 13:20 | GBL IG top | GBL_D20 | A01 | cartoon brows | "Brows looking thinner in every photo?" |
+| 14:20 | MSL YT middle | MSL_F13_YO20 | VH-1218-M6 | Joan | "Tired by noon and done by dinner?" |
+| 14:20 | GBL TT top | GBL_W20_TI20 | A01 | cartoon brows | "Flat brows in winter?" |
+| 18:20 | MSL TT top | MSL_W20_TI20 | A01 | cartoon brains | "Late-night snack swaps before bed" |
+| 18:20 | GBL YT (kids) | NT_E07 Cocoa Cloud Hat | NT-series | Nubbin & Tock | - |
+| 19:20 | MSL IG top | MSL_D20 | A01 | cartoon brains | "Fridge raid before bed?" |
+| 19:20 | GBL FB top | GBL_W20_FA20 | A01 | cartoon brows | "Flat brows this winter?" |
+| 20:20 | MSL FB middle | MSL_F13_FA20 | VH-1218-M6 | Joan | "Tired by noon and done by dinner?" |
+| 20:20 | GBL IG top | GBL_R25_IG20 (riser cross-post; free 7-Day Soft-Brow Checklist reward) | A01 | cartoon brows | "Brows thinner every holiday season?" |
+| 21:20 | MSL YT top | MSL_D20_YO20 | A01 | cartoon brains | "Fridge raid before bed?" |
+| 21:20 | GBL TT top | GBL_D20_TI20 | A01 | cartoon brows | "Brows thinner in every photo?" |
+Every account >= 2 h apart; one channel per item; no Linda (D-085 stopped by D-109). **Queued 22: 21 of 21 adult (D-109) + NT_E07.** CEC FB 0 of 3 (D-091).
+Mix 15 top / 4 middle / 0 bottom (+1 kids): bottom = DM only under D-109.
+**Approvals (`qa_check --queue`, 22/22 PASS, warns only: first_comment written by the posting run):** all 22 re-stamped "approved 2026-12-20 (morning plan
+re-check)"; holds 0; no funnel tag fixes needed.
+**Note for tonight:** NT_E06 (Dec 19) and NT_E07 still cannot upload until Windsor YouTube 166686 is reconnected (blocked.md); GBL_F03 carried (Flow shot 1).
+**Credit ledger:** row added above (Higgsfield 2,442.7 of 3,000; on pace at ~46/day for Dec 20-31; P-024 open).
+**Governance:** waiting on David -> Decision Desk tonight: P-020 to P-026, P-028 to P-030, P-032, P-033, P-034.
 
 ## Morning plan 2026-12-19 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
 Run 07:44 ET, cloud, unattended (Saturday: no Monday grading). Health: media pulled clean (head 22b1563); `compendium_check.py` in sync (v2.0,
