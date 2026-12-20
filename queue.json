@@ -11489,7 +11489,8 @@
    "2026-12-20 03:23 ET posting run: nothing due (first slot today 07:20); NT_E06 not due (date passed), still pending, err:windsor-signin unchanged. 0 replies (no unanswered fan comments on IG/FB last 48 h)",
    "2026-12-20 04:22 ET posting run: nothing due (first slot today 07:20); NT_E06 not due (date passed), still pending, err:windsor-signin unchanged. 0 replies (only page first comments on IG; no FB comments last 48 h)",
    "2026-12-20 05:22 ET posting run: nothing due (first slot today 07:20); NT_E06 not due (date passed), still pending, err:windsor-signin unchanged. 0 replies (only page first comments on IG; no FB comments last 48 h)",
-   "2026-12-20 06:22 ET posting run: nothing due (first slot today 07:20); NT_E06 not due (date passed), still pending, err:windsor-signin unchanged. 0 replies (only page first comments on IG; no FB comments last 48 h)"
+   "2026-12-20 06:22 ET posting run: nothing due (first slot today 07:20); NT_E06 not due (date passed), still pending, err:windsor-signin unchanged. 0 replies (only page first comments on IG; no FB comments last 48 h)",
+   "2026-12-20 07:23 ET posting run: not due (date passed), still pending, err:windsor-signin unchanged"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
@@ -12021,8 +12022,8 @@
   "date": "2026-12-20",
   "slot": "07:20",
   "platforms": {
-   "instagram": "pending",
-   "first_comment": "pending"
+   "instagram": "ok:18158431159540675",
+   "first_comment": "ok:18116314478096550"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12032,7 +12033,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 07:23 ET posting run: qa_check PASS, labels OK (AI-generated, education line, no product); instagram posted via Windsor (media 18158431159540675, AI label on, share_to_feed, thumb 1000 ms); first comment 18116314478096550"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W20_d20_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W20_d20_up.mp4",
@@ -13038,7 +13040,7 @@
   "date": "2026-12-20",
   "slot": "07:20",
   "platforms": {
-   "facebook": "pending",
+   "facebook": "ok:1448097148395695_122105369175583013",
    "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
@@ -13049,7 +13051,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 07:23 ET posting run: qa_check PASS, labels OK (AI-generated, no product); facebook reel posted via Windsor (video 29988618250731873, post 1448097148395695_122105369175583013); first comment skipped D-099"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D20_d20x_up.mp4",
