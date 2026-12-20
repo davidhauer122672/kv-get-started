@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-21",
+ "made": "2026-12-20 Flow morning run (scheduled, 14:10 UTC): STOPPED before Flow",
+ "note": "Claude in Chrome extension not connected (David's Chrome not reachable: Mac asleep/off, Chrome closed, or extension signed out). Per run rules nothing was opened or generated; Flow balance not read (last known 600); Dec 20 daily 50-credit unlock NOT used.",
+ "items": [],
+ "skipped": [
+  {"id": "MSL_F14", "page": "MSL", "format_id": "VH-1218-M9", "lane": "B", "shots": 2, "credits": 20,
+   "reason": "Chrome extension not connected. Packet system/prompt_audit/packets/MSL_F14.json is PASS-stamped (D-072) and ready: Joan 13 s living-room low-impact cardio, 2 Veo 3.1 Lite shots."},
+  {"id": "GBL_F03", "page": "GBL", "shot": 1, "credits": 0,
+   "reason": "carried from Dec 20: shot 1 is already generated in Flow (Coastalkey Content, Dec 19) and only needs Download; not reachable this run."}
+ ],
+ "credits_total": 0,
+ "flow_balance_start": null,
+ "flow_balance_after": null,
+ "daily_unlock": "not used (no generation Dec 20)",
+ "production_note": "19:41 production: no new Flow footage for Dec 21. Fill the MSL and GBL TEST slots from riser double downs / PROVEN duel cross-posts at 0 credits (D-108.3)."
+}

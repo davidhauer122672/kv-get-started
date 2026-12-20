@@ -1,0 +1,20 @@
+{
+ "id": "MSL_F14",
+ "verdict": "PASS",
+ "audited_at": "2026-12-20T14:12Z",
+ "runtime_s": 13.0,
+ "pain_point": "on the couch by 4 PM with heavy legs and no energy",
+ "solution": "a 12-minute low-impact living-room routine (side steps, knee lifts with arm punches, marching) plus morning light, water first and a set bedtime, listed in the caption",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 6.5-12.0s of 13.0s",
+  "est 26 credits (2 new clips x 10 + 30% redo; 1 reused)"
+ ],
+ "prompt_sha256": [
+  "f127f1d1945c884c902c5fee04437fb92044dd2e2bed727741a8d517d213aa46",
+  "ab0789aa01c2f42ec6598d27971091541efebe1e746787adbc4d5d0d97bf724b",
+  "8d582b00186239cff05f965c2577b3796eb5b19e7debaa8ee6d21c0683be1687",
+  "fe8653b8dc3769a453c559983a3eacb0e1a2e57521c4471adb13d9d2207fa542"
+ ]
+}

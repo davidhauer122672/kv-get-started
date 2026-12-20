@@ -1,0 +1,47 @@
+{
+ "id": "MSL_F14",
+ "page": "MSL",
+ "platform": "flow",
+ "model": "veo-3.1-lite",
+ "speed": 1.0,
+ "keyword": "ENERGY",
+ "ad": false,
+ "budget_credits": 30,
+ "format": "D-109 TEST (D-100 close recreate) of VH-1218-M9 (timelesswithemma, https://www.instagram.com/reel/Dgs6WTbBtSR/, 330K views, 8.3K comments, 51x; TOP, interaction-qualified), MSL video for Dec 21 (native on MSL IG/FB/TT/YT per D-109); reference 13 s one locked static wide shot of a low-impact cardio routine, music only, age label top + 5-line text block lower third + '(read caption)' last second; D-051 2 Veo shots joined at ~13 s; avatar -> Joan (cast.md), dark gym -> sunlit living room; no spoken or first-person age (Part 5.2), no product in the feed (D-109), no YouTube-channel claim",
+ "pain_point": "on the couch by 4 PM with heavy legs and no energy",
+ "solution": "a 12-minute low-impact living-room routine (side steps, knee lifts with arm punches, marching) plus morning light, water first and a set bedtime, listed in the caption",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Photorealistic vertical 9:16 phone video still. A sunlit cozy living room in the morning, sofa and a rug pushed to the side, plants by a big window, warm wood floor. Joan, a woman in her late fifties with a silver bob and reading glasses hanging on a chain, wears a navy fitted t-shirt, black leggings and white sneakers, stands full body in the middle of the floor, smiling, ready to start a gentle workout. Camera static at hip height, frontal wide, full body in frame, plenty of empty space in the top third of the frame. No text, no logos, no brand names."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 6.5,
+   "line": "",
+   "on_screen": "Joan, 58 (AI) / Couch by 4 PM, legs heavy, energy gone? This 12-minute living-room routine is low impact and you can start today",
+   "prompt": "Static wide shot, camera locked off at hip height, frontal, full body. Joan tucks her hair behind her ear, smiles, then starts a gentle low-impact cardio routine in the sunlit living room: side steps left and right with soft arm swings, then knee lifts with small forward arm punches, steady and cheerful. The camera never moves and there are no cuts. Upbeat light instrumental music only, no speech, no on-screen writing."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5.5,
+   "line": "",
+   "on_screen": "same top label and block (the routine and 3 habits are in the caption)",
+   "prompt": "Static wide shot, camera locked off at hip height, frontal, full body. Joan keeps going in the sunlit living room: marching in place with arms pumping, a few more knee lifts, then slows down, puts her hands on her hips and gives a proud happy smile to the camera, a little out of breath. The camera never moves and there are no cuts. Upbeat light instrumental music only, no speech, no on-screen writing."
+  },
+  {
+   "n": 3,
+   "role": "cta",
+   "duration_s": 1,
+   "line": "",
+   "on_screen": "(read caption) / comment ENERGY for the free checklist",
+   "prompt": "REUSE clip 2 (last 1 s of the second 8 s Veo take)"
+  }
+ ],
+ "edit_note": "Two 8 s takes trimmed 6.5 + 6.5 and joined with a match cut on a step (~13 s, reference length); fixed top label 'Joan, 58 (AI)' big white bold with soft shadow + lower-third 5-line white block, '(read caption)' last second; AI label throughout; caption = the routine + 3 habits (approved hedged facts, no product), IG comment ENERGY for the free 7-day checklist + follow; TikTok/YT/FB: comment question only.",
+ "redo_note": ""
+}
