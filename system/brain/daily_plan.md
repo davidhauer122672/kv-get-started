@@ -2724,7 +2724,7 @@ Trial Reels: none posted (P-028). GBL long-form hook A/B: "test never ran" (logg
 2. GBL_R63 -> GBL TT (tier B): 1 remake at 61+ s (D-093) with the first 3 s cut to the vote card, to lift its 15% watch; caption_tiktok rules.
 **Compliance found tonight (proposals, nothing changed):** P-032 duplicate MSL_JA17F reel on MSL FB (17:31 UTC copy; 4 MSL FB posts Dec 17);
 P-033 Buffer `isAiGenerated: false` on MSL YT Shorts (F07, JB16Y, R45).
-**Kids (D-088/D-090):** NT_E04 did not post (Windsor YouTube 166686 sign_in_again) and NT_E05 (Dec 18 18:20) will hit the same block until David
+**Kids (D-088/D-090):** NT_E04 posted (corrected 2026-12-20, G-20261218-GBL-YT-4: Buffer sent 12:15 UTC Dec 18, public, 0 views at ~8 h; the Windsor YouTube 166686 sign_in_again only blocks the read) and NT_E05 (Dec 18 18:20) will hit the same block until David
 reconnects. Changeover #4: GBL Facebook still weakest; recommendation now WAIT to the Dec 20 read. Coloring gate: stage 1 not met.
 **Not Sunday:** no money-path link test (2c).
 
@@ -2941,3 +2941,35 @@ slot -> duel double down for 3 days); P-033 evidence (8 MSL Shorts isAiGenerated
 4. Asset (ck-ana-remake): G5 brief `prepackets/GBL_R34_G5_2026-12-21.json` for tonight's production (GBL_R34_IG19 part 2, 4 new pairs, IG/FB/TT end cards).
 5. Learning logs: ck-pro-editor, ck-qac-lead, ck-int-fact-checker, ck-int-comp-mgr, ck-ana-remake.
 qa_check --queue 22/22 PASS, 0 errors; compendium in sync. For the evening review: candidate lesson (ck-qac-lead) to add a last-3-s still to perfection_check on cross-posts of pre-Dec-19 files. NT_E06/E07 still blocked by the Windsor YouTube 166686 sign-in (already in blocked.md).
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-20 16:19 ET)
+Approved 2026-12-18 by the CEO (T-03; 13 with the CEO's D-109 change). The Dec 19 Growth Council run did not happen, so they start with the
+**Dec 21 build** (tonight's 19:41); the Dec 20 grid stays as queued. D-109 (locked model: 3 videos/page/day, winner + double down + 1 test, no
+product/#ad/link in feed) and D-110 win over every line. Every brief keeps hook_id/emotion/interaction_ask/perfection_check (D-086) and a usable
+reference (D-100/D-101). Full text: system/growth/reports/2026-12-18/cg-*.md; status: system/growth/approved.md.
+- **MSL IG:** double-down slots = 3 one-layer remakes of own riser DhEdQdJPn9G (MSL-IG-1, no carousel). TEST slots in order: "Gen X at Christmas defined"
+  recreate of SPY-20261218-6, own still with real motion (MSL-IG-2, by Dec 22); Ray "61." recreate of SPY-20261218-2, energy = attitude only, product pick
+  only inside the ENERGY DM (MSL-IG-4, Dec 21 or next free test slot); Ray holiday-kitchen recreate of SPY-20261218-1, ask ENERGY with the named reward,
+  no body-effect hook (MSL-IG-3). Story set per D-107: DhEdQdJPn9G swap poll + quiz + link sticker to the free checklist only + Wind-Down Highlight (MSL-IG-5).
+- **MSL FB / TT / YT (cross-posts, 0 credits, D-109 D):** the MSL-IG-2 render goes natively to FB (Dec 23, MSL-FB-1), TikTok (MSL-TT-1, no WORD offer) and
+  YT Shorts Dec 24 21:20 if free (MSL-YT-2). The MSL-IG-4 Ray render goes to TikTok once (MSL-TT-4) and FB Dec 24 (MSL-FB-2, no caption link).
+  Snack Duels #7-#9 on TikTok: emoji answer card from second 3 (MSL-TT-2). Caption template: one follow reason per series ("Follow for Snack Duel #N+1
+  tomorrow" / "Follow for one easy move a day after 50") (MSL-TT-3). YT: "told I'm too old" movement remakes of oUByyph3etg and Hx55rtXW308 Dec 23/24
+  (MSL-YT-1); long form built tonight from hosted movement clips, post Dec 22 18:20, then set as channel trailer (MSL-YT-3).
+- **GBL IG:** to Dec 31, at least 2 of 3 daily slots are D-101 own-riser close copies (GBL-IG-1); send line on every duel caption and end frame for 7 days,
+  "Send this to your sister before the holidays" (GBL-IG-2); Dec 27 long form = TEST slot copy of VH-1218-G2, credit guard D-108.5, no brand/price compare (GBL-IG-4).
+- **GBL FB:** empty slots filled the same night by cross-posting the day's GBL videos/proven risers, 0 credits (GBL-FB-1); no "DM us BROWS" on FB, IG keyword
+  pointer only, no product link sticker (GBL-FB-3); VH-1218-G1 recreate as the Dec 21 GBL TEST slot, habit list caption without product (GBL-FB-5).
+- **GBL TT:** Dec 21-27, 2 of 3 slots are 9-10 s one-layer recreates of own riser 7720293916033043725, kill a layer under 15% full watch (GBL-TT-1); one of
+  them carries the "Brow tail fading?" pain layer (GBL-TT-4); no stencil/stamp/product beat on GBL TT, Brain re-checks GBL_V02T 7720665007075249421 under
+  6.4 tonight (GBL-TT-3). Follow line (GBL-TT-2): use one promise on caption and bio; where it conflicts with D-083 "one 30-second brow fix a day" the
+  Compendium wording stays and the Decision Desk settles it tonight.
+- **GTA 6 Moments FB (CEC):** 1 of 3 daily reels gets a 15-25 s "Trailer Decoded" own-words AI-labelled voice-over (CEC-FB-1); every "Comment 1 or 2" /
+  "Comment 0-5" line becomes one plain open question (CEC-FB-2); 14:20 reel without hashtags for 4 days vs 18:20 with the 5-tag template (CEC-FB-4).
+- **21:13 review (measurement):** FB rows log post_total_media_view_unique (post_video_views reads 0) (CEC-FB-3); MSL FB collapse log per post, < 25 viewers
+  at 24 h = COLLAPSE, 2 collapses in a slot = move it (MSL-FB-3); Nubbin & Tock Dec 20 compilation read at 24 h and 48 h beside E01-E06 (GBL-YT-2,
+  needs the Windsor 166686 sign-in, blocked.md).
+- **David FB (Story run):** Tue Dec 22 Property Playbook = 3-frame test with the rental-owner hook "Own a rental on the Treasure Coast? Here's what a good
+  manager should be doing for you." (DAVID-FB-1 + DAVID-FB-4).
+- **Browser runs (not possible in cloud):** GBL-YT-1 logged-out Nubbin & Tock check and MSL-FB-4 hide the Dec 17 duplicate _1160380403573561 are BLOCKED until
+  the next Chrome run.

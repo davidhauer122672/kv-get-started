@@ -4,7 +4,7 @@
 - YouTube ex-Glow & Brow Lab (UCeiqvfMd9CC57sWjc-DbAzQ) is now **Nubbin & Tock** (@nubbinandtock): new name, handle,
   picture, banner and description. The old branding is saved in system/ops/before_edit/gbl_youtube_2026-12-14.md.
 - E01 "The Sneeze Cookie!" is live: Made for Kids, AI disclosed, Film & Animation. 1 skit a day from Dec 15
-  (skill ck-kids-skits). The old beauty Shorts are still public on the channel: David decides whether to set them private
+  (skill ck-kids-skits). The old beauty Shorts are all 20 Private (Studio Dec 18; corrected 2026-12-20, G-20261218-GBL-YT-4)
   (nothing is deleted).
 
 ## D-090 Daily channel changeover (one channel a day, David approves each one first)
