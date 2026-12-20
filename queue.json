@@ -11475,7 +11475,8 @@
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E06_up.mp4",
   "history": [
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
-   "2026-12-19 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 inactive (sign_in_again), err:windsor-signin. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again"
+   "2026-12-19 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 inactive (sign_in_again), err:windsor-signin. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
+   "2026-12-19 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video retried: account 166686 not available (Windsor lists only youtube 166690 david.rtcommercial@gmail.com), err:windsor-signin. Not uploaded to any other account. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect of the Nubbin & Tock channel"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
@@ -11544,7 +11545,8 @@
   "date": "2026-12-19",
   "slot": "19:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:102648042679059_1162701873341414",
+   "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11567,7 +11569,8 @@
   "lane": "E",
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
-   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits"
+   "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
+   "2026-12-19 19:23 ET posting run: qa_check PASS, labels OK; facebook ok (Windsor reel 1113149278444430, post 102648042679059_1162701873341414); first comment skipped D-099"
   ]
  },
  {
@@ -11885,7 +11888,7 @@
   "date": "2026-12-19",
   "slot": "19:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b272069cdca2b4c2a4b5c8a"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -11909,7 +11912,8 @@
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-18 (D-109 cross-post of a proven riser; qa_check PASS)",
   "history": [
    "2026-12-18 20:50 ET D-109 locked model: proven Instagram riser cross-posted to a platform where it never ran, 0 credits",
-   "2026-12-19 03:4x ET improvement shift: video GBL_X19_d19_up.mp4 -> GBL_X19_nk_up.mp4 (0 credits, local end-card re-cut): on-screen 'Comment BROWS...' (Part 6.4: no comment-WORD offer on TikTok) replaced by 'Which habit will you start first? Tell us in the comments'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video GBL_X19_d19_up.mp4 -> GBL_X19_nk_up.mp4 (0 credits, local end-card re-cut): on-screen 'Comment BROWS...' (Part 6.4: no comment-WORD offer on TikTok) replaced by 'Which habit will you start first? Tell us in the comments'; stills re-checked",
+   "2026-12-19 19:23 ET posting run: qa_check PASS, labels OK (caption_tiktok, no #ad/link/comment-WORD); tiktok sent via Buffer (6b272069cdca2b4c2a4b5c8a, AI label on, not branded, cover 1000 ms)"
   ],
   "caption_tiktok": "brows look tired by noon? 7 habits to start this week \ud83e\udd0e brush up with a clean spoolie, step back from the magnifying mirror, let sparse spots grow, pat dry, feathery strokes, gentle makeup removal, satin pillowcase. Which habit will you start tonight? Follow for one 30-second brow fix a day. AI-generated video. Dee is an AI character. #browtips #over50beauty #sparsebrows"
  },
@@ -11973,7 +11977,8 @@
   "channel": "instagram",
   "slot": "19:20",
   "platforms": {
-   "instagram": "pending"
+   "instagram": "ok:17975420817197022",
+   "first_comment": "ok:18095195723702745"
   },
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R14_IG19_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R14_IG19_up.mp4",
@@ -11986,7 +11991,9 @@
   "caption": "Late-night snacks and sips piling up again? \ud83c\udf77\nFour brain duels: red wine vs tart cherry juice, an energy drink vs a bowl of cherries, chocolate cake vs berries, and one late-night pizza box.\nWhich brain is yours after dark? Comment 1 or 2 and we'll DM you our free 7-Night Wind-Down Checklist \ud83d\udc8c Follow first so it reaches you.\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video.\n#eveningsnacks #bedtimehabits #over50women #sleepfoodchoices\nGeneral education, not medical advice.",
   "brain": "approved 2026-12-19 (morning plan re-check: Part 11 gates 1-10, qa_check PASS, D-109 feed check clean) | was: approved 2026-12-19 improvement shift (D-108 slot floor fill: D-109 cross-post of a proven FB riser to IG, never ran on IG; qa_check PASS)",
   "history": [
-   "2026-12-19 03:3x ET improvement shift: D-108 slot floor MSL IG 2 of 3 -> filled at 0 credits with a D-109 cross-post of FB riser MSL_R14, end card reward line added (D-108.7)"
-  ]
+   "2026-12-19 03:3x ET improvement shift: D-108 slot floor MSL IG 2 of 3 -> filled at 0 credits with a D-109 cross-post of FB riser MSL_R14, end card reward line added (D-108.7)",
+   "2026-12-19 19:23 ET posting run: qa_check PASS, labels OK (AI-generated, education line, free-checklist reward ask, no product/#ad/link); instagram ok 17975420817197022 (Windsor, AI label on, share_to_feed, thumb 1000 ms); first comment 18095195723702745 (duel rule D-096-PIN-1, WINDDOWN free list, no #ad/link)"
+  ],
+  "first_comment": "Late-night snacks and sips piling up again? \ud83c\udf77 Comment WINDDOWN for the free list: our 7-Night Wind-Down Checklist, one small evening swap a night. Tap follow first so our DM can find you \ud83c\udf19"
  }
 ]
