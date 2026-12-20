@@ -1,0 +1,40 @@
+{
+ "id": "MSL_W20",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 15,
+ "pain_point": "hungry again at 10 PM and then wide awake in bed",
+ "solution": "2 lighter late snacks shown as the better choice: a mug of warm milk instead of a sugary marshmallow cocoa, a few walnuts instead of salty pretzels (plus 2 banked swaps)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute round pink cartoon brain characters with big eyes and tiny arms sit side by side at a wooden kitchen table at night, cozy string lights and a crescent moon in the window behind. LEFT brain holds a huge mug of hot chocolate piled high with marshmallows and sprinkles, eyes wide and jittery; RIGHT brain holds a plain mug of warm milk with both hands, sleepy content smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute round pink cartoon brain characters with big eyes and tiny arms sit side by side at a wooden kitchen table at night, cozy string lights and a crescent moon in the window behind. LEFT brain sits behind a big pile of salty pretzels, crumbs everywhere, droopy tired face; RIGHT brain has a small bowl with a few walnuts, calm happy face. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Hungry again at 10 PM? Swap 1: sugary cocoa for warm milk",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain slurps the giant marshmallow cocoa, marshmallows tumble onto the table and its eyes go wide and twitchy; the right brain sips the warm milk, closes its eyes and sways sleepily with a soft smile. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 2: salty pretzels for a few walnuts",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain crunches pretzel after pretzel, salt flying, then reaches for a glass of water looking thirsty and droopy; the right brain nibbles one walnut, nods happily and gives a little yawn. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}

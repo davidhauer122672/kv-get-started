@@ -1,0 +1,19 @@
+{
+ "id": "NT_E07",
+ "verdict": "PASS",
+ "audited_at": "2026-12-20T00:48Z",
+ "runtime_s": 15.0,
+ "pain_point": "Tock whisks the cream so fast that a big fluffy blob flies up, uh oh, and lands right on top of Nubbin's head",
+ "solution": "the cream looks like a fluffy cloud hat, Nubbin loves it, Tock gives himself one too and they share warm cocoa",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-15.0s of 15.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "41c69fdd9f91296b66edaba55731c6b8f78b79c303b312f8dc00553f8f275b68",
+  "72f03880d4740bffa8c263224deb57e807b65d0bfd1c04ec9f29607e10f50391",
+  "01b1c1be72084737b2999bf96b3d0382cfb4a5e04d298c81831a7ce2789c7910"
+ ]
+}

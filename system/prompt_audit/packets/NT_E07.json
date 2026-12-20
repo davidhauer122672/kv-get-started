@@ -1,0 +1,36 @@
+{
+ "id": "NT_E07",
+ "page": "NT",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 16,
+ "pain_point": "Tock whisks the cream so fast that a big fluffy blob flies up, uh oh, and lands right on top of Nubbin's head",
+ "solution": "the cream looks like a fluffy cloud hat, Nubbin loves it, Tock gives himself one too and they share warm cocoa",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Cute 3D animated movie style still, vertical 9:16, same two characters as the reference image (Nubbin the small round fluffy peach baby yeti with tiny blue snowflake mittens and rosy cheeks, and Tock the tiny brass alarm-clock wind-up robot with two bells on top, a friendly clock face, springy legs and a wind-up key on his back). In a cozy cottage kitchen with a frosty window and soft snowflakes outside, a little wooden table with two plain cocoa mugs (smooth cocoa, no marshmallows, no cookies, no steam). Tock stands on the table whisking a big bowl of white whipped cream very fast with his springy arm, Nubbin watches excitedly. Bright warm colors, soft rounded shapes, child-friendly. No text, no logos, no real brands."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Uh oh... Cocoa Cloud Hat!",
+   "prompt": "see clip 2 (single 15 s shot)"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 12,
+   "line": "Ta-da... cloud hats!",
+   "on_screen": "",
+   "prompt": "Cute 3D animated movie style, vertical 9:16, gentle cartoon comedy, continuous shot, static camera. In a cozy cottage kitchen with a frosty window and soft snowflakes outside, Tock, the tiny brass alarm-clock robot with two bells, whisks a bowl of whipped cream faster and faster, his bells go ding-ding, and a big fluffy blob of cream flies up into the air, uh oh, and lands softly right on top of the head of Nubbin, the small round fluffy peach baby yeti. Nubbin blinks in surprise, looks up and sees a fluffy white cloud hat, and giggles. Tock scoops a little cream and puts a tiny cloud hat on his own bells. They clink their cocoa mugs. Nubbin smiles and says happily: Ta-da, cloud hats! Both laugh. Warm and cozy, soft rounded shapes, child-friendly, nothing scary, nobody is hurt. No text, no logos."
+  }
+ ]
+}

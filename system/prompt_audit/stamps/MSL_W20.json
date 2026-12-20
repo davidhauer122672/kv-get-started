@@ -1,0 +1,20 @@
+{
+ "id": "MSL_W20",
+ "verdict": "PASS",
+ "audited_at": "2026-12-20T00:46Z",
+ "runtime_s": 10.0,
+ "pain_point": "hungry again at 10 PM and then wide awake in bed",
+ "solution": "2 lighter late snacks shown as the better choice: a mug of warm milk instead of a sugary marshmallow cocoa, a few walnuts instead of salty pretzels (plus 2 banked swaps)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 10.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "ac30ba9d822e8c4876e8035d5922f2a25a7efee8653ffe9beacdd16ecc944f36",
+  "1c13582a735ec1ed03ba52c13d505112cbfbfe73fe785fe313c62368f34ef437",
+  "cb9d19ce5140ec3aa4125088575a7917365d8236160cde0bfd525b6d3fc3a36e",
+  "47759a9046bb0094fc66c93cf20a3d567482b72266482d0cf572359413a48f18"
+ ]
+}

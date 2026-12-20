@@ -1,0 +1,52 @@
+{
+ "id": "GBL_W20",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 22,
+ "pain_point": "brows look flat and sparse in winter",
+ "solution": "3 gentle habits shown as the better choice: keeping a peel-off mask below the brows, the cool setting on the hair dryer, a cool eye pad instead of rubbing (plus a clean spoolie from the banked clip)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. Both wear face masks: LEFT character has a sticky peel-off mask smeared right over its fur and is starting to peel it, worried wide eyes; RIGHT character has a smooth mask only on the skin below its fur, fur clean and fluffy, relaxed smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. LEFT character stands in front of a small hair dryer blowing a hot orange gust, its fur puffed and frizzy, squinting; RIGHT character stands in front of a small hair dryer with a gentle blue cool breeze, fur soft and neat, happy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 3,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. LEFT character rubs its fur hard with both tiny arms, fur messy and flattened, tired grumpy face; RIGHT character rests calmly with two small round cool eye pads, fur smooth, peaceful smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brows looking flat this winter? Part 9",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character peels the sticky mask off its fur and a few fur strands come away with it, it gasps comically; the right character peels its mask only from the skin below, its fur stays fluffy, and it does a happy little bounce. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Hot dryer blast vs 2 Cool setting",
+   "prompt": "Pixar-style 3D animation, static camera. The hot gust keeps blowing the left eyebrow character's fur into a wild frizzy puff and it squints and leans into the wind; the right character sways in the gentle cool breeze, its fur stays soft and neat, and it smiles. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Rubbing tired eyes vs 2 Cool eye pads",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character keeps rubbing its fur with both arms until it sticks out every direction, it sighs grumpily; the right character lies back with the cool eye pads, wiggles happily and its fur looks smooth. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}

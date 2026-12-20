@@ -1,0 +1,22 @@
+{
+ "id": "GBL_W20",
+ "verdict": "PASS",
+ "audited_at": "2026-12-20T00:46Z",
+ "runtime_s": 15.0,
+ "pain_point": "brows look flat and sparse in winter",
+ "solution": "3 gentle habits shown as the better choice: keeping a peel-off mask below the brows, the cool setting on the hair dryer, a cool eye pad instead of rubbing (plus a clean spoolie from the banked clip)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-15.0s of 15.0s",
+  "est 20 credits (3 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "09993059e0c1b92c6df41e4f173bd16d08f51437943ebc16888ef289b2066c57",
+  "86f247b7fe20394765d14c0a5f2f1bb357acabe97ff045b485538219b4e29d99",
+  "94aad8176194a0411f82fbb1c01e9643914f356d1cc512e588bc7338b3698cc4",
+  "868df460d8f8f9fe9bc4aca03b8dd840b8177a42ddaf7bef84d8a822e0b29e5d",
+  "5537d77b44d3916f440ad754628b030c024c8185b9f79c2ebe3d5d680920d9ab",
+  "435db44ab047ab71d40ca3e04f1411f340b7ebada464d570745913534624812b"
+ ]
+}
