@@ -269,11 +269,13 @@ How it shows up:
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Dec 19 TONIGHT (Sat, unchanged: CEO T-11 "ask me anything"): F1 "Treasure Coast homeowners and condo owners: ask me anything
-  about your building or your remodel this weekend." F2 three example questions (what to check before signing a contractor; what a
-  reserve study is; which permit comes first); F3 credentials card (CAM, trades since 1985, Construction PM since 2019, OSHA 30);
-  last frame "Reply with your question and I'll answer the best ones on Sunday's recap." No fees, legal, insurance or price advice.
-  Sunday (Dec 20) recap answers 2-3 real replies (first names never shown) + the one soft offer (free Remodel Build Order).
+- Dec 20 TONIGHT (Sun, CEO T-11, set 2026-12-20 09:2x ET): the Dec 19 AMA did NOT post (Chrome not connected), so it runs
+  today as Day 7 instead of the recap: F1 "Treasure Coast homeowners and condo owners: ask me anything about your building or
+  your remodel this week." F2 three example questions (what to check before signing a contractor; what a reserve study is; which
+  permit comes first); F3 credentials card (CAM, trades since 1985, Construction PM since 2019, OSHA 30); last frame "Reply with
+  your question and I'll answer the best ones in Wednesday's Story." No fees, legal, insurance or price advice. Answers to 2-3 real
+  replies (first names never shown) ride as one frame inside the Wed Dec 23 Building Coastalkey set + the one soft offer (free
+  Remodel Build Order). Mon Dec 21 stays Build Smart (POV hook below).
 - Next Build Smart day (Mon Dec 21), NEW Dec 19 spy hook: frame 1 "POV: you hired a construction PM to run your remodel. Here's
   day one." Frame 2 the three things done on day one in plain words (walk the site with the owner, confirm the permit path, set
   the build order); frame 3 credentials card; last frame the CHECKLIST reply ask. Proof: "POV: You Hired Us To Build Your Dream
