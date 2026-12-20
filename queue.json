@@ -10873,7 +10873,7 @@
   "date": "2026-12-19",
   "slot": "21:20",
   "platforms": {
-   "facebook": "pending"
+   "facebook": "ok:1448097148395695_122104919691583013"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -10888,7 +10888,8 @@
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
    "2026-12-18 20:02 D-097 fb_links: stamp link added to caption",
    "2026-12-18 20:45 ET D-109 (David: viral videos, no free advertising): product/#ad/affiliate removed from the feed caption; the product stays only in the keyword DM",
-   "2026-12-19 03:4x ET improvement shift: video GBL_R67_d19_up.mp4 -> GBL_R67_nl_up.mp4 (0 credits, local end-card re-cut): end card 'Link is in the caption' (no link since D-109) replaced by 'Team 1 or 2? Tell us below / Follow for a brow fix a day'; stills re-checked"
+   "2026-12-19 03:4x ET improvement shift: video GBL_R67_d19_up.mp4 -> GBL_R67_nl_up.mp4 (0 credits, local end-card re-cut): end card 'Link is in the caption' (no link since D-109) replaced by 'Team 1 or 2? Tell us below / Follow for a brow fix a day'; stills re-checked",
+   "2026-12-19 21:22 ET posting run: qa_check PASS, labels OK (AI-generated line, no product/#ad per D-109); facebook reel posted via Windsor (video 1737144961078714, post 1448097148395695_122104919691583013); first comment skipped D-099; GBL FB 3/3 today"
   ],
   "format_id": "A01",
   "hook_id": "own riser GBL_R57 (Brow Habit Choices part 7, 2,108 views, skip 24.7%)",
@@ -11479,7 +11480,8 @@
    "2026-12-18 19:41 production (Brain): built for the Dec 19 grid",
    "2026-12-19 18:22 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 inactive (sign_in_again), err:windsor-signin. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or after David signs Windsor YouTube in again",
    "2026-12-19 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video retried: account 166686 not available (Windsor lists only youtube 166690 david.rtcommercial@gmail.com), err:windsor-signin. Not uploaded to any other account. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect of the Nubbin & Tock channel",
-   "2026-12-19 20:22 ET posting run: qa_check PASS, kids rules OK; Windsor youtube account 166686 still inactive (sign_in_again), err:windsor-signin; not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect"
+   "2026-12-19 20:22 ET posting run: qa_check PASS, kids rules OK; Windsor youtube account 166686 still inactive (sign_in_again), err:windsor-signin; not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect",
+   "2026-12-19 21:22 ET posting run: qa_check PASS, kids rules OK; Windsor youtube account 166686 still inactive (sign_in_again), err:windsor-signin; not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E06_up.mp4 3.1 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
