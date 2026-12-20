@@ -12167,7 +12167,7 @@
   "date": "2026-12-20",
   "slot": "18:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b28636f69ca630ae25a5b3b"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12177,7 +12177,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 18:23 ET posting run: qa_check PASS, Part 6 OK (AI label on, caption_tiktok, no #ad/link/comment-word, ends General education line); tiktok sent via Buffer (post 6b28636f69ca630ae25a5b3b, cover 1000 ms)"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W20_d20x_up.mp4",
@@ -13284,7 +13285,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/NT_E07_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E07_up.mp4",
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 grid",
+   "2026-12-20 18:23 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E07_up.mp4 3.65 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
