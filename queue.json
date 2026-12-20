@@ -12219,7 +12219,7 @@
   "date": "2026-12-20",
   "slot": "10:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b27f2f8544619e160196707"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12229,7 +12229,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 10:23 ET posting run: qa_check PASS, labels OK (AI label, education line, no #ad/link); youtube Short sent via Buffer (6b27f2f8544619e160196707, AI label on, public, not made for kids, People & Blogs, cover 1000 ms)"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W20_d20x_up.mp4",
@@ -13225,7 +13226,7 @@
   "date": "2026-12-20",
   "slot": "10:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b27f2fbba690c34a15594cf"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -13236,7 +13237,8 @@
   "cover_offset_ms": 1000,
   "history": [
    "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
-   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 19.95 s -> GBL_R50_x20_up.mp4"
+   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 19.95 s -> GBL_R50_x20_up.mp4",
+   "2026-12-20 10:23 ET posting run: qa_check PASS, labels OK (caption_tiktok, AI label, no #ad/link/comment-WORD); tiktok sent via Buffer (6b27f2fbba690c34a15594cf, AI label on, not branded, cover 1000 ms)"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R50_x20_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R50_x20_up.mp4",
