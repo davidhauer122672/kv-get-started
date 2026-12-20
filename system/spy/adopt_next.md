@@ -15,6 +15,11 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0d. (added 2026-12-20 15:16 UTC, score 10/12) MSL TikTok "Stretch duel #1": "Stiff after the movie?" / "stretch 1 or 2? 👇", 10 s,
+   today's MSL TikTok 18:24 UTC slot (before 0c). Original cartoon duel, Joan labelled AI character: 1 = sit through the whole film,
+   2 = a slow seated figure-4 at the ad break, hand on the chair back. "Comment 1 or 2" card from second 2. No mobility, pain or hormone
+   claims, never a professional. Proof: Instagram "Two simple stretches" reel 681K views, 935 comments (ViralHunter, Dec 19); our 10 s
+   duels hold 23-27% full watch. Caption and beats in system/spy/tiktok_trends/2026-12-20.md (Run 15:16 UTC, Top 3 #1).
 0c. (added 2026-12-17 18:13 UTC, score 9/12) MSL TikTok "Longest nights of the year" wind-down countdown, 62 s: the next MSL
    Creator Rewards (61 s+) slot, post Dec 18-21 (Dec 21 = solstice: hook "Tonight is the longest night"). Story structure with a
    running 8 PM -> 10 PM clock and 4 one-or-two duels (big light vs lamp, scroll vs paper book, cola vs caffeine-free mug, phone on
