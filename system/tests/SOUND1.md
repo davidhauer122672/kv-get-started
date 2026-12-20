@@ -28,6 +28,8 @@ age. **Win = sound posts average at least 2x the control's views per post.** Ver
 | 2026-12-16 | GBL | GBL_R50 | 13:20 | - | - | web_no_audio: held 12:15, restored to pending (Windsor posts it as control-style) |
 | 2026-12-17 | MSL, GBL | - | - | - | - | not tested: web route has no sound picker (Dec 16) and David has not chosen the Drive/phone option; all IG slots left on Buffer/Windsor |
 | 2026-12-18 | MSL, GBL | - | - | - | - | not tested: web route has no sound picker (Dec 16) and David has not chosen the Drive/phone option; all IG slots left on Buffer/Windsor |
+| 2026-12-19 | MSL, GBL | - | - | - | - | no run: the Dec 19 firing was delayed to Dec 20 14:11 UTC; all IG slots left on Buffer/Windsor |
+| 2026-12-20 | MSL, GBL | - | - | - | - | not tested: web route has no sound picker (Dec 16) and David has not chosen the Drive/phone option; all IG slots left on Buffer/Windsor |
 
 ## Notes
 - 2026-12-16 web_no_audio. instagram.com Create > Post editor (checked 12:25 ET with GBL_R50's file, draft discarded,
@@ -43,6 +45,9 @@ age. **Win = sound posts average at least 2x the control's views per post.** Ver
   original sound to a reel (metadata.instagram.audio). A read-only check on @mindandsleep.lab (12:15 ET) returned "Connect this
   Instagram channel through Facebook Login to search and attach music". If David reconnects the two IG channels in Buffer via
   Facebook Login, the sound arm could run from Buffer without the phone app. Reconnecting is a sign-in, so it is David's call.
+
+- 2026-12-20 09:12 ET recheck: Buffer Instagram audio search still returns "Connect this Instagram channel through Facebook Login"
+  on both @mindandsleep.lab and @glowandbrowlab (read-only, nothing changed).
 
 ## David's choice
 (none yet)
