@@ -12113,7 +12113,7 @@
   "date": "2026-12-20",
   "slot": "13:20",
   "platforms": {
-   "facebook": "pending",
+   "facebook": "ok:102648042679059_1163506799927588",
    "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
@@ -12124,7 +12124,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "posting run: facebook reel posted 2026-12-20 18:25 UTC (Windsor video 1827266098487504, post 102648042679059_1163506799927588); first comment skipped D-099"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W20_d20x_up.mp4",
@@ -12415,7 +12416,7 @@
   "date": "2026-12-20",
   "slot": "13:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b281da30a2e7b2b42899a18"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12425,7 +12426,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "posting run: tiktok posted via Buffer shareNow 2026-12-20 18:25 UTC (post 6b281da30a2e7b2b42899a18, AI label on, caption_tiktok, not branded)"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D20_d20x_up.mp4",
@@ -12956,8 +12958,8 @@
   "date": "2026-12-20",
   "slot": "13:20",
   "platforms": {
-   "instagram": "pending",
-   "first_comment": "pending"
+   "instagram": "ok:18115216169182134",
+   "first_comment": "ok:18124893541756722"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12967,7 +12969,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "posting run: instagram reel posted 2026-12-20 18:25 UTC (Windsor 18115216169182134, AI label on, share_to_feed, thumb 1000 ms); first comment 18124893541756722"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D20_d20_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D20_d20_up.mp4",
