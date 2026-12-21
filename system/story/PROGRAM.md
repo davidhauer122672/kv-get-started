@@ -190,6 +190,8 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   miss in a row). Cloud run again: tool search found no Claude in Chrome, no built-in browser and no remote-devices bridge
   (Downloads grant listed, no bridge). Flow/ElevenLabs/posting, comments, friend requests and follower count skipped.
   0 Flow credits, no opportunity line used. Day 7 (Build Smart, "Collecting 4 estimates...") stays due.
+  A manual fire right after (asking for the Day 7 AMA with text-on-still fallback) hit the same blocker: re-searched,
+  still no Chrome/built-in browser/device tools, so even the fallback could not upload. 0 credits.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
