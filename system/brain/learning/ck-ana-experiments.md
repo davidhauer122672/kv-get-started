@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-21, Monday grading B) Each week name the one test to decide, with its read date, in the Monday line of the learning log.
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: 1 decisive test/week missed: 0 tests decided, 0 run-log entries). IP: name one test per week in daily_plan.md with arms, metric and decision date (J5 verdict Dec 21 counts) and log it here. Target: 1 decided test this window. Window 2026-12-14 to 2026-12-28.
@@ -26,3 +26,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-19 (evening review 21:13 ET): ab_score.py --write: 0 scored pairs (JL1 stopped by D-109; no running A/B). J5 verdict stays Dec 21. Transplant arms: none running. G5 layer test (R65 IG / R66 TT / R67 FB from one render): R65 1,297 IG (1.0x median), R66 TT views unreadable (4 likes, 9.8 s), R67 due 21:20 not yet posted: judge Dec 20 evening. Candidate lesson: none.
 
 - 2026-12-20 (evening review 21:13 ET): ab_score.py --write: 0 pairs (no running A/B; JL1 stopped by D-109). G5 one-render layer test judged: R65 IG 1,299 (1.0x), R67 FB 194 (1.2x FB median), R66 TT views unreadable (4 likes): the three layers held the page median at 0 extra credits, none rose. Verdict: keep as a cost tool, not a riser maker. D-109 TEST slot MSL_F13 (Flow, VH Joan reference): IG 126 / 3.9 s (0.9x median), TT 0 likes, FB/YT not readable yet: first of 3 reads, below median. J5 verdict stays Dec 21. Candidate lesson: 'one render feeds 3 G5 layers at the page median' (n=1 trio).
+- 2026-12-21 (Monday grading, morning plan): grade B. 1 decisive test: G5 one-render layer test judged Dec 20 (keep as cost tool); JL1 stopped by D-109 with 0 scored pairs.

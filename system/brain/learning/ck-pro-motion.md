@@ -30,3 +30,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Doorway toss-transition held framing across the cut on both hosts. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): No motion-transfer tonight. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade A. 0 competitor clips used.

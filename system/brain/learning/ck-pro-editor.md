@@ -7,6 +7,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-13) On cartoon duel footage set beat_y / end_y per footage set from a 0.1 s / mid / end frame check before rendering: the default beat_y 1180 sat on the characters on both the brain (MSL_X19 family) and brow (GBL_X12 family) clips; moved to 880 / 1560 and 1380 / 1560, frame check 22/22 clean (D-064 safe zone).
 - (2026-12-15) On the Dec 14 kitchen host clips (Joan/Linda JL1 footage) place the hook below the faces (hook_y ~890), not the default 400 (4 JL1 arms + MSL_F07 showed the hook over the faces on the first still check).
 - (2026-12-16) On full-body host clips put the hook below the waist line (hook_y >= 1000), and on clips where the host stands up check the frame after the stand, not frame 1 (5 host videos had the hook on hair at 300; MSL_F09 hook over Ray's face after standing).
+- (2026-12-21, Monday grading B) On riser re-cuts, blur and cover every old burned text band fully and check the top band on the first still (GBL_T21 needed a widened top band).
 
 ## Improvement Policies
 (none)
@@ -54,3 +55,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-20 (improvement shift 03:13 ET): end_card_swap.py crashed on start (missing `import os, subprocess, sys`; the Dec 19 commit lost the import line) -> fixed; 2 renders: GBL_R25_IG20_rw (IG reward line at 20.05 s), GBL_R50_x20 (stale 'Part 7 tomorrow' card replaced at 19.95 s); cut frame found by a band-diff scan (30 fps), stills before/at/after T checked, 0 redos, 0 credits. Candidate lesson: when a cross-post reuses an old riser file, check its end card for a dated promise ('Part N tomorrow') as well as keyword/link asks (evidence: R50 Dec 16 file, R57 Dec 17 flag; 2 items, needs 1 more).
 
 - 2026-12-21 (improvement shift 03:13 ET): built system/subline_fix.py (blur the old boxed line, redraw it in house style, 0 credits) and re-rendered MSL_T21_d21_up + _d21x_up with '5 snack duels: pick a side' (22.97 s kept, audio copied, 0 freezes, same filenames so queue URLs are unchanged; the jsDelivr alt may serve the old file until its cache clears). Candidate lesson: none yet (1 use).
+- 2026-12-21 (Monday grading, morning plan): grade B. spec pass mostly first time; Dec 18 4 of 4 text collisions needed rework (caught on the first still); lesson promoted.

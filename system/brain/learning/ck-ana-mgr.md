@@ -42,3 +42,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Windsor instagram 67 rows + tiktok_organic 67 rows (14 d incl. today) pulled; facebook_organic and YouTube not read tonight (FB 0 reactions since Dec 13; YT lag); Buffer not read. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Windsor instagram 70 rows (14 d incl. today, cache); TikTok/FB/YT not re-read (evening-review read stands). Candidate lesson: none new.
+- 2026-12-21 (Monday grading, morning plan): grade A. metrics snapshot daily (13 in 7 days); 0 mislabels.

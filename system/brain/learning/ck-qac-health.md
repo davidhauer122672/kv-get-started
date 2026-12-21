@@ -48,3 +48,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-17 evening review): On every D-100 recreate, check caption line 1 and on-screen text for a number + age copied from the reference (Part 5.2; 3 hits: MSL_V01I/F, GBL_R37). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Creatine wording = the 2 approved lines only; NAD+ approved fact on JA19F; no dose/price/result. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade A. 0 claim violations shipped.

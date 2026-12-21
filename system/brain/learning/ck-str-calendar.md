@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - 2026-12-14 (Monday grading, B): Run the 2 h / 3-per-channel check on queue.json plus posts published outside it (posts_log) at the morning plan and evening review.
+- (2026-12-21, Monday grading B) Add a live-post count per channel (Windsor read of the day) to the evening calendar check, not only queue.json.
 
 ## Improvement Policies
 (none)
@@ -26,3 +27,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (morning plan 07:43 ET): Even date: bottoms MSL IG 19:20 (G01I) + GBL IG 20:20 (X18); CEC bottom impossible (D-091). Every account >= 2 h apart. GBL keyword rotation slipped (RADIANT 2 days running, only rendered bottom); BROWS first on Dec 19.
 - 2026-12-19 (morning plan 07:44 ET): every account's 3 posts >= 2 h apart; GBL selling slot BROWS today (GBL_X19), RADIANT Dec 20; long form 0 this week (P-022). Candidate lesson: none.
 - 2026-12-20 (morning plan 07:43 ET): Dec 20 slots checked: every account >= 2 h apart, one channel per item, 3 per channel on all 7 adult channels. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. queue spacing 100% (>= 2 h, 3 per channel); the Dec 17 MSL FB duplicate (outside the queue) was not caught by the calendar check.
+- 2026-12-21 (morning plan 07:44 ET): Dec 21 slots checked: every account >= 2 h apart, one channel per item, 3 per channel on all 7 adult channels; GBL IG 3/3 duel-family (Desk GBL-IG-1). Candidate lesson: none.

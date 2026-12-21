@@ -7,7 +7,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-14 (Monday grading, B): Run caption_scan.py on every draft batch before handing to QA, not after.
 
 ## Improvement Policies
-(none)
+- 2026-12-21 (Monday grading, C: 1 minor compliance incident: MSL_JA18F caption missing the FDA line (err:compliance, never posted, Dec 18)). IP: every caption with a regulated line is checked against the Part 6 line list by hand before queueing until qa_check enforces it; KPI target: 0 compliance bounces, 0 reused captions. Window 2026-12-21 to 2027-01-04.
 
 ## Run log and candidate lessons
 - 2026-12-09 (improvement shift 00 ET): D-021 polish on tomorrow's GBL remakes. GBL_R02/GBL_R03 captions scored 0.84 and GBL_R01/GBL_R03 0.81 (difflib), sharing the same fact, follow and question lines; rewrote GBL_R01 and GBL_R03 with fresh wording (same claim, no new facts). Result: max GBL caption similarity in the 7-day window now 0.42; qa_check PASS, 0 new BLOCK. Candidate lesson: when remakes of one riser are captioned in a batch, the 0.85 whole-caption threshold misses reused sentences (evidence: R01/R02/R03 shared 3 identical lines yet all passed); a shared-sentence check would catch them. Touches a gate, so proposal for David only if the Brain approves.
@@ -46,3 +46,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (production 19:41, Dec 19 items): 9 captions, all new wording vs the last 7 days (D-021); supplement captions carry #ad first, doctor, FDA and education lines. Candidate lesson: the Dec 18 JA18F failure (missing FDA line) shows qa_check does not enforce the FDA line; add it by hand on every #ad supplement caption until qa_check does (proposal material).
 
 - REJECTED (2026-12-18 evening review): 'add the FDA line by hand on every #ad supplement caption until qa_check does'. Superseded by D-109 B: from Dec 19 no #ad/product wording in any MSL/GBL feed caption; product lines live only in the keyword DM. (The Dec 18 JA18F block worked as intended.)
+- 2026-12-21 (Monday grading, morning plan): grade C. 1 minor compliance incident: MSL_JA18F caption missing the FDA line (err:compliance, never posted, Dec 18).

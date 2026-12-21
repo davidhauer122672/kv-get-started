@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-11) Build lane E re-cuts from the raw clips in Higgsfield history (0 credits), not from posted files: 20 Dec 12 re-cuts, 0 blur bands over burned-in text.
+- (2026-12-21, Monday grading B) Before a paid submit of a new motion (e.g. wall push-ups), use a start frame already in the pose; never a 3rd take of a failing motion.
 
 ## Improvement Policies
 (none)
@@ -33,3 +34,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): 10 Higgsfield jobs, all first-take usable (5 stills, 5 grok lite clips). Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): 5 stills + 5 clips, all first-try usable. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. first-try usable 4/6 on Dec 15 (wall push-ups failed twice), otherwise near 1.0 renders per usable clip.

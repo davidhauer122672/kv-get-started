@@ -6,6 +6,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 evening review: Run formats_check usable on a reference BEFORE any render, and check the slot's funnel tag and the D-084 cast map before swapping in a recreate (26 credits bought held M4 footage on Dec 17).
 - (2026-12-11) Build the night's grid from the slot table at the top of daily_plan.md (channel/slot/funnel), not from a shift draft: the Dec 12 12 ET draft had 6 rows off-grid.
 - (2026-12-13) Start every production run with formats_check --date <tomorrow>: a same-day rule change (D-076, 7:28 PM) invalidated the 03 ET packets for 2 bottoms and all 3 J5 arms (A03, C05, T04, T13, T14 no longer usable), which were re-planned at 19:41.
+- (2026-12-21, Monday grading B) When the Flow lane is unreachable, fill the TEST slot with an own-riser double down the same night (Dec 20-21 method) instead of leaving it open.
 
 ## Improvement Policies
 (none)
@@ -67,3 +68,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-18 evening review): queue a Flow lane B raw through the evening edit the same night it is made (MSL_F10 missed its slot). Enforces D-108.4 (Flow orphan), no rule change.
 - 2026-12-19 (morning plan 07:44 ET): grid built on D-109 (21 adult posts + NT + 3 GTA) over the 9-channel slot hours; 21 of 21 adult slots filled (mostly A01 riser cross-posts), CEC/GTA 0 of 3. Candidate lesson: daily_plan.md slot-grid header still shows the pre-D-109 27 grid; propose a D-109 grid table (proposal, not made).
 - 2026-12-20 (morning plan 07:43 ET): Dec 20 D-109 grid: 21/21 adult + NT_E07 filled by the Dec 19 production (W20 winners, D20 double downs, F13 test, R25/R50 riser cross-posts). Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. plan ready every morning; 21/21 D-109 grid Dec 19-21; Dec 18 11/27 (D-100 recreates short) and MSL_F10 Flow raw orphaned.
+- 2026-12-21 (morning plan 07:44 ET): Dec 21 D-109 grid: 21/21 adult + NT_E08 filled by the Dec 20 production (W21 winners, D21 double downs, T21 riser re-cuts in the TEST slots at 0 credits). Candidate lesson: none.

@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - 2026-12-14 (Monday grading, B): After every intake, log in this file: SRC id, links inventoried, duplicates found via known_index.py (count), so the KPI can be graded from evidence.
+- (2026-12-21, Monday grading B) Before closing a source, run known_index.py and paste the KNOWN/NEW count into the run log.
 
 ## Improvement Policies
 (none)
@@ -12,3 +13,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Retired versions
 (none)
 - 2026-12-14 (Monday grading, morning plan): grade B. no duplicate re-upload found, but 0 run-log entries this week to evidence the inventory.
+- 2026-12-21 (Monday grading, morning plan): grade B. no duplicate re-upload found; 0 run-log entries to evidence the inventory.

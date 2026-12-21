@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-21, Monday grading B) Run the D-112 self-stated-age scan on every packet before it goes to the audit gate.
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: spoken personal ages written into 6 long-form packets (Part 5.2/14); one such line shipped via GBL_LF01). IP: no spoken line may state an AI character's own age or a personal before/after story; ages only as on-screen labels; self-check every voice line before handoff, ck-cre-script-mgr co-reviews long form. Target: 0 spoken-age lines. Window 2026-12-14 to 2026-12-28. (Gate change itself = P-022, David.)
@@ -37,3 +37,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): No-spoken-line scripts (references are music-only); on-screen stacks copied 1:1 with our CTA. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): On-screen copy for 9 videos; ages only as labels ('Dee · 62'). Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. 0 new spoken-age lines; 6 older long-form packets still wait for the D-112 re-audit.

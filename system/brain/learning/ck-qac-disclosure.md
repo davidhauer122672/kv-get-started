@@ -5,7 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none yet)
 
 ## Improvement Policies
-(none)
+- 2026-12-21 (Monday grading, C: 100% labeled missed: platform AI flag false on 10 MSL YouTube Shorts (P-033) not caught by the disclosure check until the evening reviews; good catch of 7 end-card errors Dec 19). IP: after each YouTube posting slot, read the Short with get_post and confirm isAiGenerated true; log any false and fix it the same day. KPI target: 100% platform-labeled. Window 2026-12-21 to 2027-01-04.
 
 ## Run log and candidate lessons
 - 2026-12-09 (improvement shift 06 ET): routing/disclosure audit of today's keyword posts. MSL_T02 offered WINDDOWN (DM sends the disclosed NAD+ affiliate link) with affiliate=false and TikTok/YouTube pending; set affiliate=true, TikTok skip:branded, YouTube skip:policy (system/README.md branded-content rule, Compendium 6.4), and the Facebook copy no longer offers WINDDOWN (automation is Instagram-only). CEC_T01 (UNWIND -> magnesium link) set affiliate=true (Facebook only, no routing change). Result: 2 items corrected before their 12:20/19:20 slots, qa_check 7/7 PASS, 0 BLOCK. Candidate lesson: when a caption offers a live keyword whose DM carries an affiliate line, affiliate must be true, but qa_check only checks affiliate items, so the flag can be missed (evidence: MSL_T02, CEC_T01 both false while GBL_T01 BROWS was true); a qa_check rule deriving affiliate from KEYWORDS_LIVE would be a gate change for David.
@@ -40,3 +40,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (production 19:41, Dec 19 items): #ad first + doctor + FDA + education on L04I and JA19F; AI labels on screen + caption on all 9; NT made_for_kids + ai_disclosure. Candidate lesson: none.
 
 - 2026-12-19 (improvement shift 03:13 ET): end-card audit of every Dec 19 cross-post (qa_check reads captions only). Found 7 items whose burned-in text broke a rule on the target platform: "Comment BROWS/WINDDOWN/ENERGY" on 3 TikTok copies (Part 6.4), keyword asks on 3 FB/YT copies with no DM route, "Link is in the caption" on GBL_R67 FB with no link (D-109). All 7 re-pointed to 0-credit end-card re-cuts. Candidate lesson: a D-109 cross-post reuses the source file, so its burned-in CTA must be re-checked against the target platform before queueing; evidence: 7 of 11 Dec 19 cross-post/FB items failed this check.
+- 2026-12-21 (Monday grading, morning plan): grade C. 100% labeled missed: platform AI flag false on 10 MSL YouTube Shorts (P-033) not caught by the disclosure check until the evening reviews; good catch of 7 end-card errors Dec 19.

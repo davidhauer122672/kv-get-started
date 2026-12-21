@@ -5,6 +5,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-09) grok_video_v15_lite costs 1 credit per second at 480p and 720p alike: render at 720p (estimate_video_cost Dec 9; 14 clips at 8 credits, 1 at 6).
 - (2026-12-10) grok_video_v15_lite bills 1 credit per second (5-15 s), so a 23 s one-shot post = one 15 s + one 8 s clip from the same start frame for 23 credits with one join (MSL_X09, GBL_X06, CEC_X04; 36/36 first-try usable).
 - (2026-12-12) Leave sound words (e.g. 'soft room tone') out of Veo 3.1 Lite prompts in Flow: 5 'audio generation failed' outputs in 3 runs (Dec 10, 11, 12), all on prompts with a sound line; the retakes without it rendered (MSL_F04 S1 retake, CEC/MSL walk retakes).
+- (2026-12-21, Monday grading B) Check the packet keyword against both qa_check and prompt_audit keyword lists before submitting.
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: first-try usable >= 70% met, but 1 minor incident (MSL_X19 packet bounced at the D-072 audit)). IP: self-run prompt_audit.py on every packet before handoff, checking the CTA clip carries the live keyword on screen. Target: 0 audit bounces. Window 2026-12-14 to 2026-12-28.
@@ -46,3 +47,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (improvement shift 08 ET): Added measured Brow Habit Choices beat sheet (22.94 s, 4x5 s + end card) and used-pairs pointer to prompt_library A01. Result: 1 reusable asset. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Packets NT_E06, GBL_R65 (style ref c31020bd for the brow characters). Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. first-try usable >= 70%; MSL_L02 packet bounce (keyword list mismatch, tool fix P-029).

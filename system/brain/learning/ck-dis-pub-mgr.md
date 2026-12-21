@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-21, Monday grading B) Before any retry, require the channel agent's 10-minute read (D-112, P-032) and log it in the result.
 
 ## Improvement Policies
 (none)
@@ -16,3 +16,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-11 (improvement shift 00 ET): pre-07:22 runner safety check: every item dated before Dec 11 is ok/skip/held (0 past-date pending, GBL_X03 held), and all 59 primary raw.githubusercontent URLs for Dec 11 (19 videos + 40 carousel slides) return 200. Result: 0 accidental posts possible at 07:22. No candidate lesson.
 - 2026-12-11 (improvement shift 06 ET): pre-07:22 runner safety re-check: 42 past-date items, 0 channel posts pending (GBL_X03 held); 10 err entries are first-comment failures only. Result: 0 accidental posts possible at 07:22. No candidate lesson.
 - 2026-12-14 (Monday grading, morning plan): grade A. 154/154 published ok (>= 98%).
+- 2026-12-21 (Monday grading, morning plan): grade B. 143/146 published (97.9% vs >= 98%, within 20%); duplicate retry on Dec 17 (owner replaced: ck-dis-ig-fb v2).

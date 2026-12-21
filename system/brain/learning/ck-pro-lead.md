@@ -30,3 +30,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Lane D 42 Higgsfield credits (NT 16, JL1/M4 26); 5 lane E re-cuts at 0 from the held Dec 17 Seedance takes. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Lane plan: 40 Higgsfield credits (A 24, kids 16), 6 items lane E/B at 0. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade A. on time every night; Higgsfield 2,488.7 of 3,000 on Dec 21 vs ~2,500 pace; 511.3 left = ~46.5/day.

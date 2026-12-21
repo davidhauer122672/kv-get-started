@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - 2026-12-17 evening review: Until qa_check has the P-030 tests: after any manual queue swap, count Linda per channel per day (D-084) and compare video_url across channels for the same date (Part 2.3) before sign-off.
 (none yet)
+- (2026-12-21, Monday grading B) Add the last-3-s end-card still to the production gate for every cross-post (evidence: 9 items Dec 19-20).
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: 0 platform strikes met; 1 minor incident (CEC_T01 shipped with the wrong FB CTA Dec 9)). IP: any QA flag raised after approval must be fixed or the item held before its slot; recheck flagged items at 13:00 and 17:30. Target: 0 flagged items shipping unchanged. Window 2026-12-14 to 2026-12-28.
@@ -59,3 +60,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-20 (improvement shift 03:13 ET): still-check of the 3 Dec 20 riser cross-posts (qa_check reads captions only): GBL_R25_IG20 end card lacked the D-108.7 reward (caption had it) and GBL_R50_FA20/TI20 promised 'Part 7 tomorrow' (part 7 ran Dec 17); both fixed before their slots, queue 22/22 PASS, 0 errors. Candidate lesson: cross-posts of pre-Dec-19 files need a last-3-s still in the perfection_check, not only 0.3/11.5/21.5 s (evidence: R25, R50, plus 7 Dec 19 cross-posts fixed the same way = 9 items).
 - 2026-12-20 (morning plan 07:43 ET): qa_check --queue 22/22 PASS (warns: first_comment by posting run); 0 holds. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. 0 platform strikes; end-card gaps on 9 cross-posts were self-caught before their slots, not at the production gate.
+- 2026-12-21 (morning plan 07:44 ET): qa_check --queue 22/22 PASS with the D-112 spoken-age gate live (warns: first_comment by posting run); 0 holds. Candidate lesson: none.

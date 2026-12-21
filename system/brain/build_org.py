@@ -55,7 +55,7 @@ for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], r
             f"Direct reports: {', '.join(reports) if reports else 'none'}.", '',
             f"Mission: {b['mission']}", f"Outputs: {b['outputs']}.", f"KPI: {b['kpi']}.", '', COMMON]
     sop = SOPS[b['id']]
-    body += ['', '## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)',
+    body += ['', f"## SOP {sop.get('version', 'v1 (2026-12-08)').split(' ')[0]} (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)",
              f"When you run: {'; '.join(sop['run'])}.", 'Workflow:'] + [f"{i}. {st}" for i, st in enumerate(sop['steps'], 1)] + [
              f"Co-bots you hand off to: {', '.join(sop['handoff'])}.", f"Quality checks before handoff: {'; '.join(sop['checks'])}.",
              f"Learning mode: after every run append to system/brain/learning/{b['id']}.md the result for: {sop['learn']}; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons (\"Active lessons\").",

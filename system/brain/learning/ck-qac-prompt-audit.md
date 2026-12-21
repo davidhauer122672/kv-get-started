@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-21, Monday grading B) Re-audit GBL_LF01B, LF01C, LF01D, LF02, LF03, MSL_LF01 under D-112 before any long-form render.
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: gate miss: 6 long-form packets PASSed with spoken personal ages (minor, nothing shipped from a PASS)). IP: read every spoken line for a stated own age or personal result story before stamping; any hit = FAIL; ck-qac-health co-reviews long-form packets. Target: 0 rule misses on PASS stamps. Window 2026-12-14 to 2026-12-28. (Tool check = P-022, David.)
@@ -27,3 +27,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): 3 packets PASS first time; credit guard OK on 10 submits, 0 redos. Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): NT_E06 PASS; GBL_R65 FIX (estimate 26 over budget 24) -> PASS at 27. Credit guard 10 submits OK. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. 100% PASS stamps on submitted prompts; D-112 spoken-age block live from Dec 21; re-audit of 6 LF packets pending.

@@ -2,7 +2,7 @@
 SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
-(none yet)
+- (2026-12-21, Monday grading B) Log runner success per day with the failing route named.
 
 ## Improvement Policies
 (none)
@@ -18,3 +18,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - REJECTED (2026-12-11 evening review): 'required word-for-word lines go in caption_scan's skip list' - 1 item; the fix is already in the script, no lesson needed.
 - 2026-12-12 (improvement shift 00 ET): caption_scan.py drops URLs before comparing lines (advisory script, no gate changed). Result: two CTAs that shared only the disclosed link fell from 0.94 to about 0.84. Candidate lesson: none (1 item).
 - 2026-12-14 (Monday grading, morning plan): grade A. runner success 154/154.
+- 2026-12-21 (Monday grading, morning plan): grade B. runner success 143/146 = 97.9% (failures = Windsor YouTube sign-in); 0 run-log entries.

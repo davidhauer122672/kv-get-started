@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - 2026-12-14 (Monday grading, B): Log comments seen / replied per account per run so the 24 h reply KPI is gradeable.
+- (2026-12-21, Monday grading B) Count only audience comments (not our own first comment) when reporting reply rate.
 
 ## Improvement Policies
 (none)
@@ -102,3 +103,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-19 17:22 ET posting run: no items due (next slots 18:20 NT_E06 YT, 19:20 MSL_R18_FA19 FB + GBL_X19_TI19 TT + MSL_R14_IG19 IG). Comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0 (only our own first comments); FB 3 Pages: 0 comments returned (cache ~3 h).
 - 2026-12-19 18:22 ET posting run: NT_E06 YT due, Windsor youtube 166686 inactive (sign_in_again), left pending for Chrome route. Comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0 (only our own first comments, live read); FB 3 Pages: 0 comments returned.
 - 2026-12-19 19:23 ET posting run: posted MSL_R14_IG19 IG (+first comment), MSL_R18_FA19 FB, GBL_X19_TI19 TT; NT_E06 YT still blocked (Windsor youtube 166686 not available, only 166690 listed), left pending. Comments seen / replied (last 48 h, third-party top-level only): MSL IG 0/0, GBL IG 0/0 (only our own first comments, cache ~3 h); FB 3 Pages: 0 comments returned (cache ~4 h).
+- 2026-12-21 (Monday grading, morning plan): grade B. replies to all audience comments within 24 h (very few organic comments); 79 run-log entries.

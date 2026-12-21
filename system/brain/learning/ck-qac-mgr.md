@@ -4,6 +4,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-10) Check the on-screen AI label at a mid-video frame (~8 s and ~15 s), not only frame 1: 16 of 17 Dec 11 videos had it only under the 3 s hook until the 8 s frame check.
 - (2026-12-11) After a batch of re-cuts, check frame 0.1 s of every video for hook text; qa_check cannot see it (GBL_R09, GBL_R11, MSL_R06 shipped to the queue with no hook on Dec 10 and were caught only at 00 ET Dec 11).
+- (2026-12-21, Monday grading B) For every cross-post, open the last-3-s still and check it against the target platform rules before PASS.
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: QA miss Dec 11: passed 3 renders with no hook text (self-caught before posting)). IP: frame check at 0.1 s on every video before the production QA pass, not only in the 00 ET sweep. Target: 0 render defects past production QA. Window 2026-12-14 to 2026-12-28.
@@ -45,3 +46,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-19 (improvement shift 03:13 ET): D-108 slot-floor errors MSL IG and GBL IG (2 of 3) cleared; 2 new IG items + 7 re-pointed videos; qa_check --queue 22/22 PASS, 0 errors. Candidate lesson: none beyond ck-qac-disclosure (cross-post end cards).
 
 - 2026-12-21 (improvement shift 03:13 ET): still-check of all 12 Dec 21 MSL/GBL files (0.1 s / middle / last 1.5 s + freezedetect): 0 freezes, AI label and hook in the safe zone on all 12, end-card reward on all 6 IG files; 1 defect: MSL_T21 (+ _d21x) sub-hook said '4 snack duels' while the video has 5 duels and the caption says five (qa_check reads captions only). Fixed before the 09:20 TT slot. Candidate lesson: on duel videos, count the clip labels against the on-screen duel number before queueing (evidence: MSL_T21 Dec 21; GBL_R50 stale 'Part 7' card Dec 20).
+- 2026-12-21 (Monday grading, morning plan): grade B. 100% items checked by qa_check; qa_check reads captions only, so 9 cross-post end cards passed the production gate.

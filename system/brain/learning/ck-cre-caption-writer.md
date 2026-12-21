@@ -7,6 +7,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-09) Remake captions open with a new pain-point line, never the source winner's hook echo; batch remakes share no sentence (GBL_R03 vs GBL_A01, GBL_K01 vs GBL_R03, GBL_R01/R02/R03 shared lines).
 - (2026-12-12) Follow-first lines are the caption line most likely to collide (D-021): write each one fresh and scan it first against the page's 7-day set (evidence: PP_GBL_M10 0.85, PP_MSL_Df2ych 0.79, CEC_X06 1.00; most of the 27 production hits Dec 12).
 - (2026-12-16) When a rule lands after the 19:41 build, apply it to the already-queued next-day captions/first comments in the 03 ET shift before the first slot (D-092 on Dec 15, 2 items; D-096 pinned comments on Dec 16, 9 items, 9/9 PASS).
+- (2026-12-21, Monday grading B) Kids captions always end with "Subscribe so you never miss an adventure" (D-086 interaction check).
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: 3 minor incidents (Dec 9 held clause, Dec 10 21 collisions, Dec 11 "treats" block)). IP: run qa_check + caption_scan on own drafts before handoff and check the held-clause list; ck-cre-copy-mgr spot-checks 5 captions a day. Target: 0 compliance bounces. Window 2026-12-14 to 2026-12-28.
@@ -67,3 +68,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (production 19:41, Dec 19 items): Captions written for R65/R66/R67/X19/L04I/JA19I/JA19F/V03Y/NT_E06. Candidate lesson: none.
 
 - 2026-12-21 (improvement shift 03:13 ET): D-112(10) applied to the 9 Dec 21 GBL captions built before the Decision Desk (IG/FB caption, TT caption_tiktok): '...one 30-second brow fix a day' -> 'Follow for a 10-second brow fix every day' (GBL_W21 keeps '(part 11 tomorrow)'); qa_check 22/22 PASS after. Open for production: GBL end cards still say 'Follow for a brow duel every day' (on-screen, not in D-112(10)'s list) and GBL_W21 promises Part 11 on Dec 22. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. 0 compliance bounces; 1 QA rework (NT caption missed the subscribe ask, fixed before queueing); D-096 pins 9/9 PASS.

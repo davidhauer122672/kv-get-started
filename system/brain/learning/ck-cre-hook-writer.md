@@ -3,6 +3,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 ## Active lessons (Brain-approved, max 15)
 - (2026-12-15) Keep hook line 1 at <= 24 characters and line 2 at <= 30 at the beats_render sizes; longer lines orphan a single word (9 of 22 Dec 16 hooks had to be rewritten after the still check).
+- (2026-12-21, Monday grading B) Write the line-1 pain hook in <= 24 characters and test it against the last 3 risers' hooks before queueing.
 
 ## Improvement Policies
 - 2026-12-14 (Monday grading, C: skip < 25% missed by more than 20% (readable IG skip 31-79%) + 1 minor rework (Dec 11 hook repeat)). IP: every hook names one pain point in <= 7 words, pain first then keyword (D-020), checked against the last 7 days of hooks on the page before handoff; ck-cre-script-mgr reviews each hook set. Target: IG skip < 25% on >= 3 posts. Window 2026-12-14 to 2026-12-28.
@@ -43,3 +44,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-17 (production 19:41, Dec 18 items): Hooks copied from references with pain first (D-072): "Crunches hurting your neck?", "Every invisible-brow mom needs this for the holidays", "After 50... less energy, less style, less me?". Candidate lesson: none.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Hooks: 'Brows looking thin by noon?' (IG), 'Over-plucked brows after 50?' (TT search phrase), 'Brows faded by lunch?' (FB), 'Neck sore after crunches?', 'Back sore after crunches?', 'Brows look tired by noon?'. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade B. duel hooks pain-first and winning (risers skip 24.5-27%); failing hooks were D-100 reference hooks (kept by rule); 2 weak adopt_next hooks flagged before production.

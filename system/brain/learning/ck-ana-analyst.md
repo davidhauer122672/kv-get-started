@@ -9,6 +9,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-13) Score one-shot cast scene reels on Instagram as likely 24 h fails and say so in the Better note: 5 of 5 read 86-189 IG views at 50-75% skip (MSL_X09, GBL_X06, MSL_X13, MSL_F04, GBL_X09) while A01-family duels on the same pages read 1,250-4,570 the same days. Format choice stays the Brain's (Part 11).
 - 2026-12-14 (Monday grading, B): At 24 h, try Windsor tiktok_organic / youtube video reads and log the gap per post when unreadable.
 - (2026-12-15) Subtract our own comments before scoring: Windsor media_comments_count includes our first comment, EverSell public replies and our own trigger tests (40+ IG rows with exactly 1 comment = 0 organic; GBL_R33's 3 comments on Dec 14 were all from glowandbrowlab/mindandsleep.lab). Read the comments table and count only other usernames.
+- (2026-12-21, Monday grading B) Subtract our own first comment from media_comments_count before scoring (30 of 34 IG rows showed exactly 1).
 
 ## Improvement Policies
 (none)
@@ -72,3 +73,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-19 evening review): human-host D-100 recreates hold 3.2-3.3 s average watch on both IG pages vs 8.7-11.2 s for the cartoon duels (scoreboard Dec 19: MSL IG recreate n=10 median 106 / 3.3 s; GBL IG n=5 median 124 / 3.2 s; duels n=14/21, 8.7/11.2 s). Ranks duel double downs above recreates; matches D-108/D-109, no rule change (feeds P-034).
 
 - 2026-12-20 (evening review 21:13 ET): 24 h check (Dec 19 posts): RISER MSL_X22_FA19 grew to 4,989 FB impressions (34x MSL FB median, 0 reactions); GBL_R34_IG19 2,004 / 11.8 s, R65 1,299 / 10.9 s, MSL_R14_IG19 525 / 9.8 s; FAIL MSL_JA19F and GBL_X19_FA19 0 impr at 24 h (FB distribution failure confirmed), GBL_X19 111 / 2.3 s, MSL_JA19I 114 / 3.4 s. Today (early): RISING MSL_W20 IG 1,628 / 12.0 s (11.8x), MSL_D20_FA20 FB 1,400 (9.7x; re-cut of X22); GBL_D20 1,702 / 11.0 s, GBL_W20 1,569 / 11.4 s (1.2-1.3x GBL IG median); weak: MSL_F13 IG 126 / 3.9 s (Flow Joan test, 0.9x). TikTok views unreadable (GBL_W20_TI20 8 likes best). 72 h (Dec 17): no WINNER (eng < 2%, follows not readable per post). Candidate lesson: MSL duel risers cross-posted to MSL FB beat the FB median 3 of 3 (X22_FA19 34x, D20_FA20 9.7x, W20_FA20 1.7x); GBL cross-posts on GBL FB 0 of 3 (~1x).
+- 2026-12-21 (Monday grading, morning plan): grade B. IG/FB scored at 24 h and 72 h every day; TikTok views and YouTube unreadable.

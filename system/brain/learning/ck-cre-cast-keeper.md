@@ -36,3 +36,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-17 evening review): Store the full Higgsfield job id of every cast reference sheet in cast.md (Joan's full id was missing on Dec 17). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Linda 1 per MSL channel (IG L04I, FB JA19F); Joan IG JA19I; Ray YT; Dee GBL IG X19. Candidate lesson: none.
+- 2026-12-21 (Monday grading, morning plan): grade A. cast consistent across renders; 0 cast bounces.
