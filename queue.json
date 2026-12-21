@@ -13498,7 +13498,8 @@
   "tier": "A",
   "perfection_check": "3 stills each of the IG file and the shared FB/TT/YT file checked (0.1/8/18.8 s): hook on frame 1 in the D-023 safe zone, swap bars one line, AI label under the hook, end card with the ask in the last 3 s, no cut-off text; 3 new Higgsfield matchups (noodles/toast 798a4e74, cereal/yogurt d620dc41, nachos/apple c5f03a90) + 1 banked raw clip (big light/lamp bfb455e0)",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 18:23 ET posting run: qa_check PASS, labels OK (AI label on, not branded, caption_tiktok); tiktok sent via Buffer (post 6b29b510a5fa4d02e3ac2847, TikTok 7721902092037803277, status sent, cover 1000 ms)"
   ],
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)",
   "packet": "MSL_W21",
@@ -13507,7 +13508,7 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W21_d21x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W21_d21x_up.mp4",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b29b510a5fa4d02e3ac2847"
   },
   "id": "MSL_W21_TI21",
   "crosspost_of": "MSL_W21",
@@ -14684,7 +14685,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/NT_E08_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/NT_E08_up.mp4",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 18:23 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 not available (configured youtube accounts now 242291 and 166690), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E08_up.mp4 3.13 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
