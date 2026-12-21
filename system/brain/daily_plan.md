@@ -3107,3 +3107,14 @@ Week targets (from approved proposals): MSL FB double downs >= 1,000 viewers eac
 - Next Chrome run (T-16): archive (hide, never delete) GBL_LF01 IG 18122602100167084 (needs glowandbrowlab in the switcher) and the MSL FB
   duplicate 102648042679059_1160377263573875; set YouTube Studio "Altered or synthetic content = Yes" on the 10 MSL Shorts in P-033;
   GBL FB Page fixes (G-20261220-GBL-FB-2); GBL IG pins + bio (G-20261220-GBL-IG-5, passkey permitting).
+
+## Flow morning run 2026-12-21 (scheduled, 13:11-13:30 UTC, Claude in Chrome on David's Mac; lane B for Dec 22; Brain-approved under D-034, every prompt PASS-stamped, D-072)
+Account menu: davidhauer122672@gmail.com PRO, 630 credits at start. Manifest: system/brain/flow_manifest_2026-12-22.json.
+| item | model | prompt (short) | outputs | credits | Flow balance after |
+|---|---|---|---|---|---|
+| MSL_F14 still | Nano Banana 3, 9:16, 2K, x4 | Joan full body, sunlit living room, ready to start a gentle workout | 4 frames, kept #2 (bay window, headroom) | 0 | 630 |
+| MSL_F14 shot 1 | Veo 3.1 Lite, Frames, 9:16, x1 | static wide: hair tuck, side steps + arm swings, knee lifts + punches | Joan doing cardio routine (668b4df2), 1080p | 10 | - |
+| MSL_F14 shot 2 | Veo 3.1 Lite, Frames, 9:16, x1 | static wide: marching, slows, hands on hips, proud smile | take 1 failed ('Audio generation failed', refunded); retake 834806e9, 1080p | 10 | 620 (read; 610 expected, display may lag) |
+| GBL_F03 shot 1 | (made Dec 19) | carried: download only | 491aff6b, 1080p | 0 | 620 |
+**Total 20 Flow credits** (lane B budget 80; D-109 D 20-40). Reserve 300 kept (D-036). Daily unlock used. Hosted: v/MSL_F14_S1/S2_flow_20261222.mp4, v/GBL_F03_S1_flow_20261222.mp4.
+Placement notes for 19:41: MSL_F14 not on MSL IG (MSL-IG-2); GBL_F03 FB/TT only (D-112 8/9). No posts queued by this run.

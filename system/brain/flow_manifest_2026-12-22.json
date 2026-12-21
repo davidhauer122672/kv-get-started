@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-22",
+ "made": "2026-12-21 Flow morning run (scheduled, 13:11-13:30 UTC), Claude in Chrome on David's Mac",
+ "note": "Account menu: davidhauer122672@gmail.com, PRO. flow.google.com/u/1/ redirected to /u/0/ (signed in, no sign-in started). Joan already saved as Flow Character 'Joan MSL' (Dec 10), so no new Character. Downloads folder was not attached to the run at start; read-only access was granted by the access prompt during the run.",
+ "items": [
+  {
+   "id": "MSL_F14",
+   "slot": "TEST (D-109 C.3), Dec 22 MSL video",
+   "page": "MSL",
+   "channels": "facebook, tiktok, youtube (D-109 page video). Not MSL IG: MSL-IG-2 pauses age-label/host recreates on MSL IG through Dec 26. YouTube: Joan smiles to camera at the end of shot 2; production decides if that counts as 'AI host to camera' (Part 6.4) and trims the last 1.5 s for YT if so.",
+   "format_id": "VH-1218-M9",
+   "lane": "B",
+   "shot": 1,
+   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F14_S1_flow_20261222.mp4",
+   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F14_S1_flow_20261222.mp4",
+   "credits": 10,
+   "length_s": 8,
+   "res": "1080x1920 (Flow free 1080p upscale)",
+   "start_frame": "Nano Banana 3 2K x4 (0 credits), kept #2 (bay-window room, most headroom for the top label; silver bob, glasses on chain, navy tee per cast.md Joan)",
+   "qa": "frames 1/4/7.5 s: hair tuck, side steps with arm swings, knee lift with arm punch; camera static, no text, look holds"
+  },
+  {
+   "id": "MSL_F14",
+   "slot": "TEST (D-109 C.3), Dec 22 MSL video",
+   "page": "MSL",
+   "channels": "same as shot 1",
+   "format_id": "VH-1218-M9",
+   "lane": "B",
+   "shot": 2,
+   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F14_S2_flow_20261222.mp4",
+   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F14_S2_flow_20261222.mp4",
+   "credits": 10,
+   "length_s": 8,
+   "res": "1080x1920 (Flow free 1080p upscale)",
+   "start_frame": "same kept frame #2",
+   "qa": "frames 1/4/7.5 s: marching, slows, hands on hips, proud smile; mouth open mid-clip (breathing/laughing). Check Veo audio for any speech-like sound; if any, mute under the pipeline bed (packet says music only). First take failed in Flow ('Audio generation failed', refunded); this is the retake (take 1 of 3 in prompt_audit spend log)."
+  },
+  {
+   "id": "GBL_F03",
+   "slot": "carried TEST footage (D-108.4 Flow orphan), GBL",
+   "page": "GBL",
+   "channels": "facebook, tiktok only. Not GBL IG: D-112 (8)/(9) GBL IG duel-only Dec 21-27 and RADIANT/skin off the GBL IG feed. GBL FB 'other' family is LOSING on the Dec 20 scoreboard: max 1 test post there (D-108.1).",
+   "format_id": "SPY-20261216-4",
+   "lane": "B",
+   "shot": 1,
+   "url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_F03_S1_flow_20261222.mp4",
+   "url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_F03_S1_flow_20261222.mp4",
+   "credits": 0,
+   "credits_note": "generated and paid Dec 19 (10, in the Dec 19 ledger row); downloaded today at 1080p, 0 new credits",
+   "length_s": 8,
+   "res": "1080x1920 (Flow free 1080p upscale)",
+   "pairs_with": "v/GBL_F03_S2_flow_20261220.mp4 (720p, hosted Dec 19/20); join per packet edit_note (~16 s)",
+   "qa": "frames 1/4/7.5 s: Marisol selfie walk on the boardwalk, grey streak, gold hoops, pink zip jacket; laughs; sun flare top right at 7.5 s; no text"
+  }
+ ],
+ "skipped": [
+  {"id": "GBL test (new Flow video)", "reason": "No PASS-stamped GBL Flow packet for Dec 22, and GBL IG is duel-only through Dec 27 (D-112 8). The GBL TEST slot is fed by the carried GBL_F03 footage (FB/TT) and the duel-shell test from the 19:41 production; no new GBL Flow credits spent."}
+ ],
+ "credits_total": 20,
+ "flow_balance_start": 630,
+ "flow_balance_after": 620,
+ "balance_note": "Read in the account menu after both shots finished: 620. 2 kept shots x 10 = 20 charged and the failed take refunded, so 610 was expected; the display may lag a charge or refund. The 19:41 production should re-read the balance before any Flow use. Reserve 300 (D-036) kept with a wide margin.",
+ "daily_unlock": "used (first generation of Dec 21 made: Nano Banana 3 still at 13:13 UTC, then Veo at 13:15 UTC)",
+ "lane_b_budget": "80/day (production_model.md 3); D-109 D: 20-40 Flow/day. Used 20."
+}
