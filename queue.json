@@ -13998,7 +13998,8 @@
   "tier": "A",
   "perfection_check": "3 stills each file checked (0.1/8/21.8 s): old hook/bar/end text blurred and covered by new boxed text, hook frame 1 in the safe zone, labels match each clip, AI label, end card last 3 s",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 09:24 ET posting run: qa_check PASS, labels OK (AI label on, not branded, caption_tiktok); tiktok sent via Buffer (post 6b2936822ec477cce8daa57d, cover 1000 ms)"
   ],
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)",
   "channel": "tiktok",
@@ -14006,7 +14007,7 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T21_d21x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T21_d21x_up.mp4",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b2936822ec477cce8daa57d"
   },
   "id": "MSL_T21_TI21",
   "crosspost_of": "MSL_T21",
