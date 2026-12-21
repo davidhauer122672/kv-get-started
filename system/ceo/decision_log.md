@@ -108,3 +108,13 @@
 | 2026-12-19 | T-17/T-18 | nothing unlocked (followers: MSL IG 90, GBL IG 37, MSL FB 66, TT 0-2, YT 4; every program far from threshold); Threads = MSL account, LinkedIn not connected -> one blocked.md line, nothing posted | Windsor get_connectors, dashboard.json | blocked (logged once) |
 | 2026-12-19 | T-19 | CRE KPI line (counts only): 0 leads, day 7 of 90; lead desk skipped ~26 hourly runs while the Mac was away; workbook not granted; blocker = E18 package to Alex unsent | list_triggers, cre/log.md | CEO (cleared task) |
 | 2026-12-19 | T-10 | GBL 30-Day Soft-Brow Plan: final copy for pages 1, 2, 7, 8, 9 -> all 9 pages now have copy; price/link stay with David | products/gbl_soft_brow_plan_pages_front_back.md | CEO (cleared task) |
+| 2026-12-20 | T-07 | hid MSL IG first comment 18108863588561536 (product pointer, D-109 B); unlisted MSL YT tRDREMPxcbI (#ad + affiliate link) and -h_C584F_iY (MSL_F13 AI host) under Part 6.4; queue 44/44 PASS | Windsor instagram + youtube 166690, qa_check | CEO (cleared task) |
+| 2026-12-20 | T-03 | 41 G-20261220 approved (4 with Brain change, MSL-IG-4 bio only), GBL-IG-4 rejected (overtaken), 6 left to the Decision Desk | DIGEST 2026-12-20, approved.md | CEO (cleared task) |
+| 2026-12-20 | T-08 | 0 replies: 0 audience comments IG (3 d) and FB (3 d) | Windsor instagram + facebook_organic | CEO (cleared task) |
+| 2026-12-20 | T-09 | 0 pitches: Gmail connector still dhauer968@ | blocked.md | blocked (logged once) |
+| 2026-12-20 | T-11/T-12 | Mon Dec 21 Story = Build Smart POV (missed-day rule); AMA -> Sat Dec 26; 0 leads, 0 drafts | PROGRAM.md Spy briefs | CEO (cleared task) |
+| 2026-12-20 | T-17/T-18 | nothing unlocked; Threads = MSL, LinkedIn not connected; nothing posted | Windsor get_connectors, monetization.md | blocked (logged once) |
+| 2026-12-20 | T-19 | first read of CRM workbook (read-only grant given): 0 real leads, 0 brokers, 0 transfers, $0 fees; day 8/90; lead desk SUCCEEDED 02:22 UTC; blocker = E18 package unsent | cre/log.md | CEO (cleared task) |
+| 2026-12-20 | T-06 | week Dec 21-27 themes + targets in daily_plan.md | daily_plan.md | CEO (cleared task) |
+| 2026-12-20 | T-10 | Soft-Brow Plan pre-export QA, day 19 fixed (no product naming, 18 words) | products/gbl_soft_brow_plan_qa.md | CEO (cleared task) |
+| 2026-12-20 | T-01 | evening brief written | briefs/2026-12-20.md | CEO |

@@ -3022,3 +3022,22 @@ GBL_W20 1,569, GBL_R34_IG19 2,004. FAIL: MSL_JA19F and GBL_X19_FA19 0 impr at 24
 **Sunday money path (2c):** 7 keyword rows in money_path.csv: checklists load (raw GitHub 200), affiliate tags present, product pages not fetchable from
 the cloud run (unverified, not failed); YOUTH has no recorded DM link. No holds set.
 **Proposals to the Decision Desk:** kids changeover #7 GBL Facebook WAIT (rule 2/3 unmet); P-033 evidence (10 Shorts); P-034 evidence (loss without recreates).
+
+## Week of Dec 21-27: themes, format mix, remake priorities (CEO T-06, set Sun Dec 20 21:4x ET; inside Compendium v2.2, D-109 model)
+Volume unchanged: D-109 D (3 new videos per page, every channel of the page = 21 posts/day + 1 kids + 3 GTA). Slot order per page:
+WINNER (proven family) -> DOUBLE DOWN (newest riser) -> TEST. Every IG/FB ask names the free reward (D-108.7). No #ad, product or link in
+any feed caption, first comment or video (D-109 B). YouTube: no AI host to camera, no #ad (Part 6.4).
+| day | MSL | GBL | GTA 6 Moments (FB) | Nubbin & Tock | David Story |
+|---|---|---|---|---|---|
+| Mon 21 | Snack Duel countdown #7 (G-..MSL-IG-1, no alcohol); FB double down of MSL_X22 (MSL-FB-1); YT movement winner (MSL-YT-1) | Brow Habit Choices duel (A01 look) + TikTok-length cut (GBL-TT-1) | lane restart, 3 motion reels at 0 credits (CEC-FB-1) | E06/E07 via Buffer YT (GBL-YT-1) | Build Smart POV |
+| Tue 22 | countdown #8; MSL_X22 double down #2; long form goes live (MSL-YT-3) | duel + double down of the best Dec 20-21 duel | 3 reels | E08 | Property Playbook "first 30 seconds" |
+| Wed 23 | countdown #9; MSL_X22 double down #3; SOUND1 verdict day | duel + "N habits" hold check (GBL-TT-2) | 3 reels; meme TEST 1/3 (CEC-FB-5, own words) | kids kill/keep line (Decision Desk) | Building Coastalkey (AI studio at Christmas) |
+| Thu 24 | countdown #10; Christmas Eve calm evening swaps | holiday-photo brow duel ("Team 1 or 2") | 3 reels | episode | Build Smart stacked hook (DAVID-FB-4) |
+| Fri 25 | countdown #11; light, warm, no asks beyond the free list | best riser re-cut (0 credits) | 2-3 reels | episode | Property Playbook, no offer line |
+| Sat 26 | countdown #12; best-of double downs (0-10 credits) | best-of double downs | 3 reels | episode | AMA (moved from Dec 19) |
+| Sun 27 | countdown #13; week recap riser cross-posts (MSL-FB-2) | best-of | 3 reels | episode | week recap + one soft offer |
+Format mix: duels/countdown carry MSL IG/TT/FB; movement/defiance carries MSL YT (96% of YT views); GBL IG/TT/FB = duels (list
+recreates never on GBL FB, GBL-FB-1); age-label/host recreates paused on MSL IG for 7 days (MSL-IG-2). Credits: <= 50 Higgsfield + 20-40
+Flow a day, the 511 Higgsfield balance must last to Dec 31 (~46/day).
+Week targets (from approved proposals): MSL FB double downs >= 1,000 viewers each, MSL YT 7,000 views/7 d and 12 subs, GBL TT full watch
+>= 20%, GTA FB >= 150 viewers per reel, GBL IG followers back to 38; money path: first keyword DM from a feed comment (0 so far).

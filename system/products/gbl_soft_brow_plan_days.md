@@ -27,7 +27,7 @@ regrowth; no product claims beyond 6.2; general beauty tips, not medical advice.
 16. Sparse tail? Press a little powder there with a small angled brush.
 17. Choose a shade one step lighter than your hair today. Lighter reads softer.
 18. Blend after filling: two light passes with the spoolie take away hard edges.
-19. Stamp option (only if you already like stamps): stamp, press, done; fuller-looking brows in seconds; no steady hand needed. If a product is named here it carries #ad and the affiliate line.
+19. Stamp option (only if you already like stamps): stamp, press, done. Fuller-looking brows in seconds, no steady hand needed.
 20. Check both brows side by side in the mirror, then fix only the one that looks heavier.
 21. Rest day: brush and gel only. Notice how little you really need.
 
