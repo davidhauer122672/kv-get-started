@@ -15,6 +15,16 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0f. (added 2026-12-21 02:17 UTC, score 11/12) MSL TikTok "6 rules Joan never breaks", 62 s duel story: next MSL TikTok slot on Dec 21
+   (14:23 UTC), after 0c's solstice post if both land the same day. Each rule is a 1-or-2 duel card on a 7 AM -> 10 PM clock
+   (daylight vs phone first, water vs coffee first, walk vs sofa, stairs vs lift, lamp vs big light, phone in kitchen vs on pillow), not a list.
+   T-07: age only as a name label ("Joan, 63 · AI character"). "Comment 1 or 2" from second 2. No product (D-109). Proof: "Six rules I never
+   break" by two creators on Dec 20 at 50x and 64x + gwenparker 377x. D-109 ended the 61 s rule, so a 20-23 s cut is fine; the 62 s cut is
+   the Creator Rewards option. Hook, caption and beats in system/spy/tiktok_trends/2026-12-20.md (Run 02:17 UTC Dec 21, Top 3 #1).
+0e. (added 2026-12-21 02:17 UTC, score 10/12) GBL TikTok "Hands look older? Team 1 or Team 2", 20-23 s cartoon duel: next GBL TikTok slot
+   (Dec 21 15:23 UTC). Face-only cream vs a dab on the hands too, plus 2 quick rounds (gloves for dishes, cream at the sink). Dee labelled
+   AI character; cosmetic habits only, no wrinkle/spot/age promise, no brand. Proof: glow.with.valentina 98K, 34x, 341 comments (3.5/1k);
+   our GBL 23 s pencil duel held 23.3% full watch Dec 20. Brief in system/spy/tiktok_trends/2026-12-20.md (Run 02:17 UTC Dec 21, Top 3 #2).
 0d. (added 2026-12-20 15:16 UTC, score 10/12) MSL TikTok "Stretch duel #1": "Stiff after the movie?" / "stretch 1 or 2? 👇", 10 s,
    today's MSL TikTok 18:24 UTC slot (before 0c). Original cartoon duel, Joan labelled AI character: 1 = sit through the whole film,
    2 = a slow seated figure-4 at the ad break, hand on the chair back. "Comment 1 or 2" card from second 2. No mobility, pain or hormone
