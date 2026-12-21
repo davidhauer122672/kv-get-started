@@ -211,6 +211,12 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   multiple downloads for flow.google.com or re-download from the clip edit page (Download > 720p).
   Friend requests: none pending. Comments on David's posts/Stories: none new (notifications: page reels/likes only).
   Followers 789. Next run: reuse today's 3 clips (0 new credits) once ElevenLabs is signed in.
+  Follow-up 13:20 ET (David live: "signed into elevenlabs"): the 3 clips are now on disk as ~/Downloads/story_d7/c1.mp4,
+  c2.mp4, c4.mp4 (+ c*_audio.mp3; 720p via each clip's edit page > Download > 720p, one at a time). QA: no hand
+  gestures; c1 smears from ~7.4 s -> trim at 7.3 s. But the ElevenLabs login in Chrome lands on "Let's create your
+  profile" onboarding for every page (a new account, not the Dec 13 account with the "David Hauer" clone + Starter
+  plan). David chose "Skip posting today". Next run: confirm ElevenLabs shows the David Hauer voice before voicing;
+  then build Day 7 from story_d7 (0 new Flow credits).
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
