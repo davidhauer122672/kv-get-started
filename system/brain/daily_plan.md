@@ -3118,3 +3118,45 @@ Account menu: davidhauer122672@gmail.com PRO, 630 credits at start. Manifest: sy
 | GBL_F03 shot 1 | (made Dec 19) | carried: download only | 491aff6b, 1080p | 0 | 620 |
 **Total 20 Flow credits** (lane B budget 80; D-109 D 20-40). Reserve 300 kept (D-036). Daily unlock used. Hosted: v/MSL_F14_S1/S2_flow_20261222.mp4, v/GBL_F03_S1_flow_20261222.mp4.
 Placement notes for 19:41: MSL_F14 not on MSL IG (MSL-IG-2); GBL_F03 FB/TT only (D-112 8/9). No posts queued by this run.
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-21 16:19 ET)
+Approved 2026-12-20 by the CEO (T-03 / D-110), applied from the **Dec 22 build** (tonight's 19:41). D-109, D-110, D-112 win over every line.
+Every brief keeps hook_id/emotion/interaction_ask/perfection_check (D-086). Full text: system/growth/reports/2026-12-20/cg-*.md; status: approved.md.
+- **MSL IG:** "12 Snack Duels of Christmas" countdown, #8 on Dec 22 through #18 on Jan 1, no alcohol in any matchup (also strip the "tart cherry juice
+  instead of wine" pair from every DhEdQdJPn9G remake); DhK5QbRhvc9 joins own_risers (MSL-IG-1). Comment reward = the exact list from that video, free
+  only (MSL-IG-3). The countdown is the same file on every MSL channel with a per-platform end card: IG "Comment 1 or 2 for the free list", FB/TT/YT one
+  plain question; YT copy has no host (MSL-IG-5). No age-label or host "went the other way" recreates on MSL IG to Dec 27 (MSL-IG-2).
+- **MSL FB:** Dec 22-23 DOUBLE DOWN slot (12:2x UTC) = one-change remake of the X22 chain (better of X22_FA19 5,073 / D20_FA20 4,800 leads) (MSL-FB-1).
+  TEST slot Dec 22 and 25 (no fresh ref) = native FB cross-post of MSL IG risers R09, RM_A02c, puffy-ankles; posts_log check first (MSL-FB-2). Every
+  MSL FB duel caption Dec 22-27 ends (before the AI label) with "Free 7-night wind-down list: comment WINDDOWN on our Instagram @mindandsleep.lab";
+  FB end card = one plain open question, no "Comment 1-4" (MSL-FB-5, Brain change).
+- **MSL TT:** age-defiance family trial in the TEST slot Dec 22-24; every remake changes the hook line; judge at 48 h on video_reach vs median 83
+  reach / 3.76 s; YT copy only with no AI host (MSL-TT-1). Comment run: read the comment on 7720819832077257997, warm short reply + pin unless it holds
+  personal/health detail; Dec 23 upload may use the reply-to-comment sticker (MSL-TT-3).
+- **MSL YT:** its own scoreboard decides: WINNER = new movement/defiance episode, DOUBLE DOWN = newest movement riser, max 1 swap/duel/list a day
+  (MSL-YT-1; Dec 20-21 YT posts were all swap lists, fix tonight). Cross-post the SPY-20261219-1 couple-dancing recreate, no host (MSL-YT-3).
+- **GBL IG:** duel-only Dec 21-27, TEST rendered inside the A01 duel shell (GBL-IG-1); no RADIANT/skin or age-label glow on the feed, age only as an
+  on-screen duel label (GBL-IG-3). GBL_R25_IG20 20:20 ET read: 1,556 views at ~20 h (>= 800) -> keep 20:20 ET, no move (GBL-IG-2 answered).
+- **GBL TT:** a separate 9-10 s TikTok file for every GBL winner/double-down episode, 0 credits (GBL-TT-1). The "7 habits" list hold-check failed at
+  48 h (68 reach, 0% full): no list cuts on GBL TT to Dec 31 (GBL-TT-2).
+- **GBL FB:** no numbered-list videos to Jan 3 (GBL-FB-1); duel captions carry "Brow Habit Choices, part N" only when part N+1 is really queued
+  (GBL-FB-3); follow line only "Follow for a 10-second brow fix every day".
+- **GTA 6 Moments FB (CEC):** 3 new reels a day from render_gta_motion.py at 0 credits, one per slot 14:20/18:20/21:20 ET, >= 60 min apart, caption
+  carries "Fan page. Not affiliated with Rockstar Games.", no #rockstargames/#grandtheftauto/#gtavi, no "Comment 1 or 2" (CEC-FB-1). TEST slot Dec 22-24:
+  relatable-meme reel in our own words, official-trailer footage only (CEC-FB-5).
+- **Nubbin & Tock (posting run):** route = Buffer YouTube channel 6b1712765ead0a865d4b0e11 while Windsor 166686 is signed out: Shorts with
+  metadata.youtube.type short, madeForKids true, isAiGenerated true, privacy public, Film & Animation; order E06 -> E07 -> compilation (regularVideo) ->
+  daily; get_post check after each; if Buffer refuses either flag, stop and log (GBL-YT-1). No new paid renders while uploads fail (GBL-YT-3, D-112 (11)).
+- **Qa_check / 03:13 improvement shift:** GTA FB rules machine-checked: slot floor counts the 3 GTA slots, < 60 min apart = error, fan-page line + TikTok
+  pointer required, banned tags and "Comment 1 or 2"/"Comment 0-5" = error (CEC-FB-2). Facebook rows in own_risers.json + viral_scoreboard.py, id
+  <queue_id>_FA<dd> (MSL-FB-4).
+- **21:13 review:** FB views = post_total_media_view_unique everywhere (GBL-FB-5); check every GBL FB caption/Story for "DM us BROWS/RADIANT" and
+  replace with the IG keyword pointer (GBL-FB-4); TikTok kill/keep and tracker on video_reach + full-watch while video_views reads 0 (GBL-TT-4, MSL-TT-2);
+  tiktok_tracker shows distance to 1,000 followers / payout gates (MSL-TT-5); kids scoreboard from Buffer (GBL-YT-2; never read Windsor 242291 Gadget
+  Garage as the kids channel); reply within 24 h to any comment on the 5 MSL YT Shorts that now carry the pinned 1/2/3 question (MSL-YT-4).
+- **Monday ROI read (CEO T-13):** add a GTA 6 Moments row: credits -> views -> follows -> clips submitted -> payouts (CEC-FB-4).
+- **David FB (Story run):** a missed day posts the next pillar day, never a recap of a day that did not air (DAVID-FB-1); from Thu Dec 24 the last frame
+  says "The free checklist is pinned on my profile: comment CHECKLIST there and I'll send it", replies with the approved Kit text, counts only
+  (DAVID-FB-3); Thu Dec 24 Build Smart frame 1 = "Treasure Coast homeowner? POV: you hired a ..." stacked call-out (DAVID-FB-4).
+- **Browser results today (Chrome):** MSL-YT-4 DONE (pinned comment on 5 Shorts). BLOCKED: MSL FB Featured swap (web picker = 6 newest posts only),
+  GTA #ad reels hide (web menu = Edit/Delete only), MSL/GBL TikTok pins (Chrome TikTok = @gta6moments_ck only, no web switch).
