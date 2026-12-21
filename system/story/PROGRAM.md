@@ -292,25 +292,21 @@ How it shows up:
   to Alex about the bio change: SEND from the RT inbox by the next CRE lead-desk run that can reach it (informational only, no fees).
 
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Mon Dec 21 NEXT RUN (CEO T-11, set 2026-12-20 21:4x ET): Day 7 AMA missed 4 times on Dec 19-20 (no browser: the Mac was
-  offline / Chrome not connected), so per approved G-20261220-DAVID-FB-1 (missed-day rule) the next run posts the NEXT pillar day,
-  not the stale one: Mon Dec 21 = Build Smart with the POV hook below. The AMA moves to Sat Dec 26 (its rotation day); its answers
-  ride in the Wed Dec 30 Building Coastalkey set. Thu Dec 24 Build Smart frame 1 = the stacked hook from approved
-  G-20261220-DAVID-FB-4 ("Treasure Coast homeowner? POV: you hired a construction PM..."). Christmas Day Fri Dec 25: one calm
-  Property Playbook frame set, no offer line. No fees, legal, insurance, tax or price advice; at most one soft CTA.
-- Next Build Smart day (Mon Dec 21), NEW Dec 19 spy hook: frame 1 "POV: you hired a construction PM to run your remodel. Here's
-  day one." Frame 2 the three things done on day one in plain words (walk the site with the owner, confirm the permit path, set
-  the build order); frame 3 credentials card; last frame the CHECKLIST reply ask. Proof: "POV: You Hired Us To Build Your Dream
-  Pool" ad running 968 d (Custom Pools by Design) + Cooney Homes FL 140 d ("You've outgrown the house. But you love the
-  neighborhood.") (SPY-20261219-8). Alt: the impact-window quote-shock (Gulfside 221 d, Statewide 187 d, SPY-20261218-9).
-- Next Property Playbook day, NEW Dec 19 spy hook: frame 1 "Selling on the Treasure Coast? Here's what buyers notice in the first
-  30 seconds." Frame 2 ONE real check (curb, entry, smell/light); frame 3 CAM credential card; last frame "Selling this year?
-  Reply SELL and tell me what your place needs." No price, legal or tax advice. Proof: Elite Home Staging skeptic-question ad 131 d
-  ("Does staging really work? The last 20 years say it does."), a cash-buyer advertiser on 9 ads 81-129 d (SPY-20261219-9).
-  Alt: the rental-owner hook ("Own a rental on the Treasure Coast? Here's what a good manager should be doing for you.").
-- Building Coastalkey (Wed Dec 23) unchanged: "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" list frame (SPY-20261218-6); new proof
-  for its reply ask: "Comment 2027 if you want to learn how to build this" got 6,656 comments on 224K (29.8/1k, rebecca.builds,
-  SPY-20261219-X1). No income claims.
+- Schedule (kept from CEO T-11, Dec 20): Mon Dec 21 = Build Smart; the Day 7 AMA moves to Sat Dec 26 (answers ride in the Wed Dec 30 Building
+  Coastalkey set); Thu Dec 24 Build Smart frame 1 stays the approved stacked hook (G-20261220-DAVID-FB-4, "Treasure Coast homeowner? POV: you
+  hired a construction PM..."); Christmas Day Fri Dec 25 = one calm Property Playbook set, no offer line. No fees, legal, insurance, tax or price
+  advice; at most one soft CTA.
+- Build Smart (tonight, Mon Dec 21), NEW Dec 21 spy hook: frame 1 "Collecting 4 estimates for your remodel? Here's how a construction PM compares
+  them." Frame 2 the three things to line up in plain words (same scope written down, same materials named, what each bid leaves out); frame 3
+  credentials card; last frame the CHECKLIST reply ask. Proof: TAMKO Roofing Strong Alliance ad running 153 d ("homeowners are collecting more
+  estimates, comparing more options"), siblings 144 d and 112 d (SPY-20261221-10). Alt: the wait-too-long hook ("Most people wait too long on a
+  small leak. Here's when it turns into a big bill.", Superior Plumbing FL 152 d).
+- Next Property Playbook day, NEW Dec 21 spy hook: frame 1 "Renting your shop or office on the Treasure Coast? Here's when owning starts to make
+  sense." Frame 2 ONE plain check (how long you plan to stay + how the building is built); frame 3 CAM credential card; last frame "Thinking about
+  it? Reply OWN and tell me what you run." No prices, rates, financing or tax advice. Proof: Bartley Realty flex-suite ad 317 d ("Tired of
+  renting? ... own"), V 3 Capital Group commercial management 46 d (SPY-20261221-7). Christmas Day set stays calm (no ask).
+- Building Coastalkey (Wed Dec 23) unchanged: "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" list frame (SPY-20261218-6); reply-ask proof
+  "Comment 2027 if you want to learn how to build this" 29.8 comments/1k (SPY-20261219-X1). No income claims.
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
   Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends

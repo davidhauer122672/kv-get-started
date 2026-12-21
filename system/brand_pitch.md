@@ -166,6 +166,23 @@ only; no skin-result promises. Page: GBL IG/FB. Status: DRAFT (vet contact and c
 - Botanique Paris (micro-infusion, 106 d), Elite MD (mini facelift, 367 d), GroundingWell (98 d, "heal your body"): medical/
   procedure claims -> never partner (Part 6.1). Ozco Goods (482 d) and Sringe (232 d): supplement-style claims -> HOLD, not drafted.
 
+## Pitch drafts - Dec 21 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Prime Prometics (primeprometics.com, Instant Coverage Hairline Powder, GBL) - one creative in 3 ads running 180 d, plus a 26 d creative in 2 ads
+Why: a hairline-powder brand paying 6 months on an objection-first hook ("yes, it's expensive; yes, it works") aimed at thinning roots and
+greys = the GBL HAIRLINE lane (women 50+). Angle: GBL "roots in 10 seconds" reel in our dab-press-done demo shape (labeled cast, AI-generated
+demo label, paid-partnership label), their own claims only, no before/after promises, no price in the feed. Conflict check: Solae hairline
+powder is the HAIRLINE DM pick -> pitch only as a second hairline partner (CEO decision under D-110). Page: GBL IG/FB/TT. Proof: GBL IG
+keyword-DM rate + best brow/duel reel. Status: DRAFT (vet reviews/billing complaints and a real partnerships contact first; no send today).
+### Facelove Cosmetics (Everlove mascara, GBL) - one creative in 3 ads running 180 d
+Why: a mascara brand paying 6 months on sale-window urgency ("Prime Day sale ending right now") = an easy-eyes product for the GBL 40+
+audience, no conflict with Solae (brows). Angle: GBL "easy eyes after 50" reel (smudge-proof wear test on a labeled cast member, AI label,
+paid-partnership label), their claims only. Page: GBL IG/FB. Status: DRAFT (vet reviews, Amazon-seller status and a real contact; no send).
+### Seen and not pitched (Dec 21)
+- Together Through Menopause (187 d, x2): menopause/medical framing -> never partner (Part 6.1); hook format only (SPY-20261221-8).
+- Tradesman Nutrition (166 d, x4): supplement aimed at blue-collar workers; supplement claims -> HOLD, not drafted (and no paid partnership on
+  David's personal Story). TAMKO, Superior Plumbing, Dantzler, Bartley Realty, V 3 Capital: Story proof only.
+- The Glow Up (30 d x7): insult hook ("you look older than she does") -> never copied (6.6), not pitched.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

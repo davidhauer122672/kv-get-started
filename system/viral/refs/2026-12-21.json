@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-21",
+ "source": "ck-spy daily run Dec 21 (Monday)",
+ "method_note": "ViralHunter feed API (outlier sort, 7 days; buckets Beauty, Health Short Form, Mind & Sleep Lab, Calm Evening Club) + each pack watched on Instagram in David's Chrome (frames sampled across the reel), live IG counts Dec 21 ~12:00 UTC. IS = likes + 5 comments + 3 (reposts + sends) (D-076). Views are ViralHunter's. All four packs are text-only reels (no speech): scripts complete. D-109-adapted: keyword DM for a free routine, no product/link in our feed.",
+ "GBL": [],
+ "MSL": [
+  {
+   "id": "VH-1221-M4",
+   "url": "https://www.instagram.com/reel/Dg-j-QqziSD/",
+   "creator": "vitalagingbydana (AI content, 17K followers)",
+   "bucket": "Health Short Form (women 60+ energy)",
+   "views": 1399251,
+   "likes": 23500,
+   "comments": 1445,
+   "shares": 2216,
+   "ig_seen_dec21": {
+    "likes": 23500,
+    "comments": 1445,
+    "reposts": 500,
+    "sends": 1716
+   },
+   "vh": {
+    "likes": 15737,
+    "comments": 873,
+    "outlier": "895x"
+   },
+   "posted": "2026-12-15",
+   "length_s": 14,
+   "interaction_score": 37373,
+   "is_per_1k": 26.7,
+   "comments_per_1k": 1.03,
+   "d076": "pass",
+   "hook_text": "Two blonde women in matching white crop tops and ripped light jeans dancing side by side in a warm wood-beamed living room; labels 'Mom: 63' (left) and 'Daughter: 29' (right) in white bold, plus centre quote '\"Mom let me show you the steps\"'",
+   "hook_spoken": "(no speech; 'Ice Ice Baby' style throwback track)",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "mother and daughter dance in sync, mother slightly more confident",
+     "framing": "vertical full-body two-shot, static, eye level",
+     "text": "LABELS on each woman: 'Mom: 63' / 'Daughter: 29'; LOWER-MIDDLE: '\"Mom let me show you the steps\"' then 'I reminded her that this is my era [emoji]'",
+     "spoken": ""
+    },
+    {
+     "t": "6-14",
+     "seen": "dance continues; both end hands on hips laughing",
+     "framing": "same",
+     "text": "LABELS stay; LOWER-MIDDLE switches to 'Be honest.. / Who keep up better?' and 'Comment \"AGELESS\" and see what supports my energy [lightning]'",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) Mom: 63 / Daughter: 29",
+    "(on-screen) \"Mom let me show you the steps\"",
+    "(on-screen) I reminded her that this is my era",
+    "(on-screen) Be honest.. Who keep up better?",
+    "(on-screen) Comment \"AGELESS\" and see what supports my energy",
+    "Caption: 'Youth is an advantage. But experience? That's a whole different kind of energy.' -> 'My daughter is 29.' -> 'She thought she was going to teach me how to dance.' -> 'Sweetheart, I've been moving to the beat since before you were born!' -> 'Energy is freedom.' -> 5 habits (move daily, strength, protein, protect sleep, NAD+ paragraph) -> 'My daughter can keep her 30-year head start.' -> keyword AGELESS -> 'be honest... who kept up better?' -> mantra 'KEEP MOVING. KEEP DANCING. KEEP SAYING YES TO LIFE.' -> 'General wellness info, not medical advice. Results vary. I may earn from affiliate links.'"
+   ],
+   "caption": "generational banter -> 'energy is freedom' -> 5-habit list -> keyword -> debate question -> mantra -> disclosure",
+   "sales_tactic": "keyword DM + debate question ('who kept up better?') that drives comments; product only in the DM",
+   "psych_trigger": "surprise (mom keeps up), playful rivalry, pride, debate bait",
+   "pain": "being written off as too old to keep up with the young",
+   "solution": "daily movement, strength, protein, sleep (shown by her dancing)",
+   "emotion": "joy, pride, humour",
+   "interaction_ask": "comment keyword + answer 'who kept up better?'",
+   "music": "90s throwback hip-hop (copyrighted song): use a platform-licensed throwback track",
+   "text_style": "white bold sans, labels at each person's waist, quote lines centred lower third with shadow",
+   "cut_rhythm": "one continuous two-shot",
+   "our_version": "Two labeled cast women (mother 60s / daughter late 20s, different race/look) in matching outfits in a different living room; same labels (labels only, D-112), same quote lines and debate question; keyword YOUTH -> free Daily Ageless Routine; caption copies the banter + 5 habits with the NAD+ habit swapped for a non-product one. Genjutsu-eligible (>= 1M views, comments >= 300, D-108.5: max 1/day studio-wide). GBL IG is duel-only Dec 21-27 (D-112(8)), so MSL carries it.",
+   "script_status": "complete (text-only reel)",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/NAD+/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line."
+  },
+  {
+   "id": "VH-1221-M2",
+   "url": "https://www.instagram.com/reel/DhEg5RoNGMn/",
+   "creator": "marcus.steele.coach (AI content, 197K followers)",
+   "bucket": "Health Short Form (men 60+)",
+   "views": 130790,
+   "likes": 7512,
+   "comments": 476,
+   "shares": 1455,
+   "ig_seen_dec21": {
+    "likes": 7512,
+    "comments": 476,
+    "reposts": 165,
+    "sends": 1290
+   },
+   "vh": {
+    "likes": 6477,
+    "comments": 399,
+    "outlier": "7x"
+   },
+   "posted": "2026-12-18",
+   "length_s": 15,
+   "interaction_score": 14257,
+   "is_per_1k": 109.0,
+   "comments_per_1k": 3.64,
+   "d076": "pass",
+   "hook_text": "'Started at 63 [flexed-arm emoji]' white bold centre over a fit grey-haired, grey-bearded shirtless man (60s look, tattooed arm) standing waist-deep in a lit resort pool at night, palm trees behind",
+   "hook_spoken": "(no speech; music Rm6 - TFOO)",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "man turns from side profile to camera, smiles, points/gestures with both hands",
+     "framing": "vertical, waist-up, static, slight low angle",
+     "text": "CENTRE: 'Started at 63 [flexed arm]'",
+     "spoken": ""
+    },
+    {
+     "t": "5-8",
+     "seen": "looks into camera, small nod, relaxed confidence",
+     "framing": "same",
+     "text": "adds line 2: 'Never looked back [smirk emoji]'",
+     "spoken": ""
+    },
+    {
+     "t": "8-15",
+     "seen": "points both index fingers at the viewer, grin",
+     "framing": "same",
+     "text": "adds line 3: 'Still think it's too late?' then line 4 in YELLOW: 'Comment ENERGY [lightning]'",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) Started at 63",
+    "(on-screen) Never looked back",
+    "(on-screen) Still think it's too late?",
+    "(on-screen, yellow) Comment ENERGY",
+    "Caption: 'I started at 63. Never looked back.' -> 'Comment ENERGY and I'll send you what I use personally' -> 'If you're starting after 60, start here (SAVE THIS)': 1 walk 20 min a day for the first month, 2 add 2 days of light strength, 3 liposomal NAD+ (coenzyme line), 4 protein every meal, 5 same bedtime -> 'You don't need to do it all at once. You just need to start.' -> 'Why I trust it' (Amazon rating) -> 'Still think it's too late? Comment ENERGY' -> follow first -> 'Send this to someone who thinks they're too old to start' -> 'NEVER STOP MOVING. NEVER STOP GROWING. NEVER STOP SMILING.'"
+   ],
+   "caption": "age-start brag -> keyword -> SAVE THIS 5-step starter list -> reassurance -> keyword again -> follow first -> send to a friend -> 3-part mantra",
+   "sales_tactic": "keyword DM ('what I use personally') + SAVE + SEND; product only in the DM",
+   "psych_trigger": "aspiration + permission ('still think it's too late?'), identification (starting after 60)",
+   "pain": "feeling it's too late to start at 60+",
+   "solution": "a 5-step starter plan, beginning with a 20-minute walk",
+   "emotion": "pride, hope",
+   "interaction_ask": "comment keyword + save + send to someone who thinks they're too old",
+   "music": "moody rap/R&B track (Rm6 - TFOO); use a platform-licensed equivalent",
+   "text_style": "white bold sans centred with emoji, lines stack downward; CTA line yellow",
+   "cut_rhythm": "one continuous shot; text lines added at ~0, 5, 8 and 9 s",
+   "our_version": "Ray (or another labeled male cast, different race/look, 60s band) waist-deep in a different night pool or on a lit beach; same 4 stacked lines with our keyword STRONG in yellow; caption copies the 5-step list with step 3 swapped to a non-product habit (5-minute strength routine), drops the Amazon-rating block, keeps SAVE / follow-first / send-to-a-friend / mantra. Free 5-Minute Strength Routine in the DM.",
+   "script_status": "complete (text-only reel)",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/NAD+/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line."
+  },
+  {
+   "id": "VH-1221-M1",
+   "url": "https://www.instagram.com/reel/Dg8Qe-SN1XI/",
+   "creator": "timelesswithemma (AI content, 83K followers)",
+   "bucket": "Health Short Form (fitness 50+)",
+   "views": 131055,
+   "likes": 2913,
+   "comments": 1971,
+   "shares": 231,
+   "ig_seen_dec21": {
+    "likes": 2913,
+    "comments": 1971,
+    "reposts": 39,
+    "sends": 192
+   },
+   "vh": {
+    "likes": 1484,
+    "comments": 753,
+    "outlier": "17x"
+   },
+   "posted": "2026-12-14",
+   "length_s": 13,
+   "interaction_score": 13461,
+   "is_per_1k": 102.7,
+   "comments_per_1k": 15.04,
+   "d076": "pass",
+   "hook_text": "'I'm 62' large white bold, top-centre, over a slim woman (60s look, long brown hair tied back, red fitted tee, black leggings, grey trainers) standing in an empty dark-wood gym",
+   "hook_spoken": "(no speech; music only)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "woman stands, catches breath, hands on hips, then starts a tabata move",
+     "framing": "vertical full-body, static, eye level, gym floor to ceiling lights",
+     "text": "TOP: 'I'm 62' (stays whole video). LOWER-MIDDLE paragraph, white with soft shadow: 'I wish more women over 50 knew there's a free YouTube channel where every workout kicks your [peach emoji] in under 30 mins, with a teacher you'll love... and kind of hate'",
+     "spoken": ""
+    },
+    {
+     "t": "3-9",
+     "seen": "continuous tabata moves: side reach / arm swing / step-out, energetic but not perfect",
+     "framing": "same static full-body",
+     "text": "same two text blocks",
+     "spoken": ""
+    },
+    {
+     "t": "9-13",
+     "seen": "keeps moving, arms out at shoulder height, small jump steps",
+     "framing": "same",
+     "text": "adds '(read caption)' small white under the paragraph",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) I'm 62",
+    "(on-screen) I wish more women over 50 knew there's a free YouTube channel where every workout kicks your [peach] in under 30 mins, with a teacher you'll love... and kind of hate",
+    "(on-screen) (read caption)",
+    "Caption opens: 'The workouts were never my problem. My energy was.' -> found a free YouTube channel, every workout under 30 min -> 'what nobody tells you after 50': leggings on, mat out, still on the couch at 4 PM -> blamed herself: lazy, no discipline, too old -> 'It wasn't any of that.' -> NAD+ paragraph + liposomal NAD+ with protein, morning sun, bedtime -> 'not chasing a younger body, I just want the energy to keep showing up' -> 'Comment TABATA and I'll send you the free YouTube channel + what I take every morning' -> follow first so it lands in your inbox -> 'Educational content only. Affiliate link.'"
+   ],
+   "caption": "relief story (energy, not the workouts, was the problem) -> self-blame list -> turn -> habits list -> keyword for a FREE resource (YouTube channel) + product -> follow-first line",
+   "sales_tactic": "free-resource lead magnet (a free workout channel) for a keyword; product rides along in the DM; follow first",
+   "psych_trigger": "identification (women over 50), self-blame relief ('it wasn't any of that'), free-thing curiosity, humour ('love... and kind of hate')",
+   "pain": "starting workouts and quitting halfway; on the couch at 4 PM with nothing left; calling yourself lazy",
+   "solution": "short free workouts under 30 minutes + simple daily habits (shown by her moving at 62)",
+   "emotion": "relief, pride, humour",
+   "interaction_ask": "comment keyword for the free routine + follow first",
+   "music": "upbeat pop workout track (platform-licensed equivalent)",
+   "text_style": "white bold sans, top label large; paragraph medium white with drop shadow, centred lower third; no boxes",
+   "cut_rhythm": "single continuous shot, no cuts",
+   "our_version": "Our labeled cast woman (different race/look, same 60s band, red-tee energy) in a different empty gym or studio; same 'I'm 62'-style on-screen age label (label only, D-112), same paragraph rewritten to OUR free thing: 'I wish more women over 50 knew a 5-minute routine can kick your [peach] at home... you'll love it and kind of hate it' -> keyword STRONG -> free 5-Minute Strength Routine; caption copies the story beats (energy not workouts was the problem, couch at 4 PM, 'It wasn't any of that.'), NAD+ paragraph replaced by non-product habits (protein, morning light, same bedtime); 'General education, not medical advice.'",
+   "script_status": "complete (text-only reel; caption structure recorded in full)",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/NAD+/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line."
+  },
+  {
+   "id": "VH-1221-M3",
+   "url": "https://www.instagram.com/reel/DhI7FQ-h0aA/",
+   "creator": "midlifehormoneresets (AI content, 91K followers)",
+   "bucket": "Health Short Form (women 40+ fitness)",
+   "views": 168422,
+   "likes": 2260,
+   "comments": 741,
+   "shares": 1376,
+   "ig_seen_dec21": {
+    "likes": 2260,
+    "comments": 741,
+    "reposts": 58,
+    "sends": 1318
+   },
+   "vh": {
+    "likes": 1668,
+    "comments": 491,
+    "outlier": "19x"
+   },
+   "posted": "2026-12-19",
+   "length_s": 8,
+   "interaction_score": 10093,
+   "is_per_1k": 59.9,
+   "comments_per_1k": 4.4,
+   "d076": "pass",
+   "hook_text": "'No matter how big / Your belly is' white bold top, over a fit blonde woman (40s-50s look, blue sports bra, black flared leggings) in a wide sumo squat on a mat in front of a terracotta wall with white geometric lines",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-8",
+     "seen": "one move on repeat: wide sumo squat, arms swing down between the knees and back up as she stands",
+     "framing": "vertical full-body, static, eye level",
+     "text": "ALL ON SCREEN FROM FRAME 1, stacked: TOP 'No matter how big / Your belly is'; MID 'It will be gone in a month [fire]'; LOWER-MID 'Do this 100 times / For 30 days'; LOWER 'Comment \"ENERGY\" [sparkles]'",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) No matter how big your belly is",
+    "(on-screen) It will be gone in a month",
+    "(on-screen) Do this 100 times for 30 days",
+    "(on-screen) Comment \"ENERGY\"",
+    "Caption: 'A simple exercise that's easy to add to your daily routine.' -> 'The key is consistency, and don't forget about eating healthy, too.' -> 'Comment ENERGY and I'll share exactly what helps me stay consistent after 40 and how I stay in the shape I'm in today.' -> 'Follow for more.'"
+   ],
+   "caption": "one-line habit framing -> consistency line -> keyword for 'what helps me stay consistent' -> follow",
+   "sales_tactic": "keyword DM; product tag (Products) on the reel; nothing sold in the caption text",
+   "psych_trigger": "pain callout (belly), simple 30-day challenge, short loop rewatch (8 s)",
+   "pain": "belly that won't go away after 40",
+   "solution": "one easy move, 100 reps a day, 30 days",
+   "emotion": "hope, determination",
+   "interaction_ask": "comment keyword",
+   "music": "upbeat track (platform-licensed equivalent)",
+   "text_style": "white bold sans with dark shadow, four centred blocks stacked, all visible from frame 1",
+   "cut_rhythm": "single 8 s loop, no cuts",
+   "our_version": "Labeled cast woman (different race/look, 50s band) in a different studio wall colour; keep 'No matter how big your belly is' and 'Do this 100 times for 30 days'; the guarantee line 'It will be gone in a month' is a result promise (6.1) -> becomes 'Your core will thank you'; keyword STRONG; caption copies the consistency + follow lines.",
+   "script_status": "complete (text-only reel)",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/NAD+/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line."
+  }
+ ],
+ "shortfall": "GBL: no new beauty reference passes D-076 this week (Beauty bucket 371 videos, 7 d; every passing reel is already packed: jiyuskin, ken.remedie, lashtruth.nora). GBL IG is duel-only Dec 21-27 (D-112(8)); fill GBL test slots from refs/2026-12-20.json (VH-1220-G1..G4) and 2026-12-19.json (VH-1219-G1). MSL: 4 new packs.",
+ "not_opened": [
+  "lena.livewell.longevity Dg-FhcWh4rZ (SPY-20261221-5)",
+  "ageless.couple Dg8J_dNSfG9 (SPY-20261221-6)"
+ ]
+}
