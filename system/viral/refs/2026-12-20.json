@@ -133,7 +133,15 @@
    "text_style": "white bold sans age label, small white regular block under it, left-centre, no box",
    "cut_rhythm": "1 shot, 9 s",
    "our_version": "GBL: our labeled 60-65 cast member of a different race/look, same knee-up pose loop, a different bright living room; drop the swear word ('tried every single thing'); keep 'this is what actually worked for me'; caption = 6 habits from approved facts; keyword DM = free checklist (D-109).",
-   "script_status": "complete (text-only)"
+   "script_status": "complete (text-only)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice.",
+     "'look younger' result claim: keep 'this is what I do every day' (D-104 first-person allowed), no 'actually worked' result line."
+    ]
+   }
   },
   {
    "id": "VH-1220-G3",
@@ -307,7 +315,14 @@
    "text_style": "small white sans, two lines, top-centre, no box; step name then benefit line",
    "cut_rhythm": "6 beats, 3-6 s each, one locked selfie frame + top-down hand insert at the end",
    "our_version": "GBL: our labeled 55-60 cast member of a different race/look, a different tiled bathroom; same 4 steps and text; 'for dark spots' -> 'helps dark spots look lighter' (approved wording); keyword DM = free hand-care checklist (D-109).",
-   "script_status": "complete (text-only)"
+   "script_status": "complete (text-only)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "Part 6.5: no brand names on screen: 'Vaseline' -> 'petroleum jelly'; 'softens fine lines' -> 'softer-looking hands by morning'; the age-pair hook is a label ('58'), not a claim about the viewer's or character's age."
+    ]
+   }
   }
  ],
  "MSL": [
@@ -482,7 +497,14 @@
    "cut_rhythm": "1 shot, lines added every ~3.5 s",
    "our_version": "MSL: Ray (our labeled 60s man, different look), a different modern living room; same stacked lines; ENERGY DM = free energy routine checklist (D-109).",
    "script_status": "complete (text-only)",
-   "note": "likes from ViralHunter; IG shows comments 1,188 (VH 313)"
+   "note": "likes from ViralHunter; IG shows comments 1,188 (VH 313)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice."
+    ]
+   }
   },
   {
    "id": "VH-1220-M3",
@@ -533,7 +555,15 @@
    "text_style": "white bold age label + white regular lines centre, small Read caption with emoji",
    "cut_rhythm": "1 shot, 8 s",
    "our_version": "MSL: our labeled 55-60 cast member of a different race/look in a different sunny loft; 'I eat my estrogen' is a claim: swap to an approved line (e.g. 'the 8 foods on my plate every day'); LIST DM = free food list (D-109).",
-   "script_status": "complete (text-only)"
+   "script_status": "complete (text-only)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice.",
+     "Fact check: phytoestrogens are plant compounds with weak estrogen-like activity, not estrogen; trials on menopause outcomes are mixed (PubMed 33395316; Cleveland Clinic 'Phytoestrogens'). 'I eat my estrogen' is not usable. 'to stay slim' is a weight outcome (Part 4.9, 6.1): drop it; the pain stays 'midsection feels heavier after 50', the solution 'the 8 foods on my plate', no outcome promised."
+    ]
+   }
   },
   {
    "id": "VH-1220-M4",
@@ -684,7 +714,15 @@
    "cut_rhythm": "1 shot, 6 s loop",
    "our_version": "MSL: our labeled 60s cast member of a different race/look, a different hallway with a door frame; 'completely transform how your body operates' -> approved wording ('can make your legs feel stronger'); PLAN DM = free 30-day squat plan (D-109).",
    "script_status": "complete (text-only)",
-   "family": "midlifehormoneresets anatomy-overlay series (VH-1218-M12 same creator): 3rd pack from this account"
+   "family": "midlifehormoneresets anatomy-overlay series (VH-1218-M12 same creator): 3rd pack from this account",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice.",
+     "Part 6.1 (no guarantees): '30 days ... will completely transform' is a promised result; use the our_version hedge ('can make your legs feel stronger'), no day-count result."
+    ]
+   }
   },
   {
    "id": "VH-1220-M6",
@@ -735,7 +773,15 @@
    "cut_rhythm": "1 shot, 30 s",
    "our_version": "MSL: our labeled couple of a different race/look (same 65-75 band), a different bright living room; same text; LOVE DM = free couple routine (D-109).",
    "script_status": "complete (text-only)",
-   "family": "couple ages + 'rules we never break' (VH-1219-M1 graceliang same family)"
+   "family": "couple ages + 'rules we never break' (VH-1219-M1 graceliang same family)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice.",
+     "'We look a lot younger than our ages because...' is a personal before/after age claim (Part 5.2, 6.1 'aging backwards'): use '6 rules we never break' only."
+    ]
+   }
   },
   {
    "id": "VH-1220-M7",
@@ -798,7 +844,15 @@
    "text_style": "white bold lines centre, one word in italic serif, hand emoji",
    "cut_rhythm": "1 shot, 11 s",
    "our_version": "MSL: our labeled 65-70 cast member of a different race/look, a different home gym; lymph lines -> approved wording; 'unrecognizable by the New Year' kept (seasonal hook, valid to Jan 1); GLOW DM = free 4-week plan (D-109).",
-   "script_status": "complete (text-only)"
+   "script_status": "complete (text-only)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice.",
+     "Part 6.1 (no guarantees): 'you'll be unrecognizable by the New Year' promises a result; the New Year date is true (D-031) but keep it as a start date: 'start these 5 moves before the New Year'. Swollen ankles can be a medical symptom (D-072: feeling words, no disease): use 'puffy mornings' only."
+    ]
+   }
   },
   {
    "id": "VH-1220-M8",
@@ -875,7 +929,15 @@
    "cut_rhythm": "2 poses, ~6 s each, top-down locked",
    "our_version": "MSL: our labeled 60s cast member of a different race/look on a different bed/sheet colour; fix grammar (these simple stretches); ENERGY DM = free stretch routine (D-109). 75x outlier, 680K views in 1 day: the freshest TOP-tier mobility reference.",
    "script_status": "complete (text-only)",
-   "tier_hint": "TOP (75x outlier)"
+   "tier_hint": "TOP (75x outlier)",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-21 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. '61 · AI-generated character'), never 'I'm 61' in on-screen lines, caption or voice.",
+     "Part 6.1: 'watch your body completely transform' -> 'feel looser by bedtime' (no promised result)."
+    ]
+   }
   }
  ],
  "reserve": [

@@ -65,3 +65,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - PROMOTED (2026-12-17 evening review): On any Facebook item, swap a copied 'Comment WORD' CTA for D-022 'Link's in the caption' + Instagram pointer before queueing (keyword triggers are Instagram-only). Evidence: own run log 2026-12-17; enforces an existing rule, no rule change.
 
 - 2026-12-18 (production 19:41, Dec 19 items): Captions written for R65/R66/R67/X19/L04I/JA19I/JA19F/V03Y/NT_E06. Candidate lesson: none.
+
+- 2026-12-21 (improvement shift 03:13 ET): D-112(10) applied to the 9 Dec 21 GBL captions built before the Decision Desk (IG/FB caption, TT caption_tiktok): '...one 30-second brow fix a day' -> 'Follow for a 10-second brow fix every day' (GBL_W21 keeps '(part 11 tomorrow)'); qa_check 22/22 PASS after. Open for production: GBL end cards still say 'Follow for a brow duel every day' (on-screen, not in D-112(10)'s list) and GBL_W21 promises Part 11 on Dec 22. Candidate lesson: none.

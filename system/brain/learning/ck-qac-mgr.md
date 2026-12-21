@@ -43,3 +43,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-18 (production 19:41, Dec 19 items): qa_check 9/9 PASS. Candidate lesson: none.
 
 - 2026-12-19 (improvement shift 03:13 ET): D-108 slot-floor errors MSL IG and GBL IG (2 of 3) cleared; 2 new IG items + 7 re-pointed videos; qa_check --queue 22/22 PASS, 0 errors. Candidate lesson: none beyond ck-qac-disclosure (cross-post end cards).
+
+- 2026-12-21 (improvement shift 03:13 ET): still-check of all 12 Dec 21 MSL/GBL files (0.1 s / middle / last 1.5 s + freezedetect): 0 freezes, AI label and hook in the safe zone on all 12, end-card reward on all 6 IG files; 1 defect: MSL_T21 (+ _d21x) sub-hook said '4 snack duels' while the video has 5 duels and the caption says five (qa_check reads captions only). Fixed before the 09:20 TT slot. Candidate lesson: on duel videos, count the clip labels against the on-screen duel number before queueing (evidence: MSL_T21 Dec 21; GBL_R50 stale 'Part 7' card Dec 20).

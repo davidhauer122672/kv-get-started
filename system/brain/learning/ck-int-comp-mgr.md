@@ -50,3 +50,5 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-20 (improvement shift 03:13 ET): formats_check --write (usable TOP: beauty 17, health_msl 22, health_cec 2, animated_comparison 3, transplant 7, nad_dfy 5, longform 3; LF-A expires today); known_index dedupe of refs 2026-12-18 (30/30 KNOWN) and 2026-12-19 (4 KNOWN, 1 NEW: DhA586tIanx = VH-1219-M2, sent to fact-check). Candidate lesson: none.
 - 2026-12-20 (morning plan 07:43 ET): formats_check --write: usable TOP beauty 17, health_msl 22, health_cec 2, animated 3, transplant 7, nad_dfy 5, longform 3; no section at 0; 0 cold flagged; expiring today N508/N513/N602/LF-A (unused). Candidate lesson: none.
+
+- 2026-12-21 (improvement shift 03:13 ET): formats_check --write (usable TOP: beauty 17, health_msl 27 (+5 vs Dec 20), health_cec 2, animated_comparison 3, transplant 7, nad_dfy 5, longform 3; LF-A expired Dec 20); known_index dedupe of refs/2026-12-20.json: 13/13 KNOWN, 0 NEW. Candidate lesson: none.
