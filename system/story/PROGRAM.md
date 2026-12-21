@@ -182,6 +182,10 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   profile, so it was not used. 0 credits.
 - Dec 20 20:52 ET (another fire of the same run, Day 7 AMA): NOT posted, same cause (cloud run, no Chrome/built-in
   browser/device tools; Downloads grant listed but no bridge). 0 credits, no opportunity line, no comments/friend requests.
+- Dec 20 ~21:00 ET (manual fire, David "go": post Day 7 AMA now, text-on-still fallback OK): NOT posted. This run again
+  had no Claude in Chrome, no built-in browser and no device bridge (tool search: none), so Facebook, Flow, ElevenLabs and
+  the stills on David's Mac were all unreachable; the text-on-still fallback still needs a browser to upload. 0 credits.
+  Exact blocker: the task runs in the cloud, not bound to David's Mac. Fix: "Require this computer" on the task.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
