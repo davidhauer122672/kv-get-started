@@ -12471,7 +12471,7 @@
   "date": "2026-12-20",
   "slot": "21:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b288dd41ade8fa540dcd9a5"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -12481,7 +12481,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 21:24 ET posting run: qa_check PASS, labels OK (AI line, education line, no product); YouTube Short sent via Buffer (6b288dd41ade8fa540dcd9a5, AI label on, public, Howto & Style, cover 1000 ms)"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D20_d20x_up.mp4",
@@ -13107,7 +13108,7 @@
   "date": "2026-12-20",
   "slot": "21:20",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b288dd6e5e3a1422b431f19"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -13117,7 +13118,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 21:24 ET posting run: qa_check PASS, labels OK (AI line, caption_tiktok, no #ad/link/keyword offer, branded content off); TikTok sent via Buffer (6b288dd6e5e3a1422b431f19, AI label on)"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D20_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D20_d20x_up.mp4",
@@ -13292,7 +13294,8 @@
    "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 grid",
    "2026-12-20 18:23 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E07_up.mp4 3.65 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect",
    "2026-12-20 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect",
-   "2026-12-20 20:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect"
+   "2026-12-20 20:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect",
+   "2026-12-20 21:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
