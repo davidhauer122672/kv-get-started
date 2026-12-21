@@ -13353,7 +13353,8 @@
   "tier": "A",
   "perfection_check": "3 stills each of the IG file and the shared FB/TT/YT file checked (0.1/8/18.8 s): hook on frame 1 in the D-023 safe zone, swap bars one line, AI label under the hook, end card with the ask in the last 3 s, no cut-off text; 3 new Higgsfield matchups (noodles/toast 798a4e74, cereal/yogurt d620dc41, nachos/apple c5f03a90) + 1 banked raw clip (big light/lamp bfb455e0)",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 07:24 ET posting run: qa_check PASS, labels OK; instagram reel posted via Windsor (17916175527667508, AI label on, share_to_feed, thumb 1000 ms); first comment 18119424472866518"
   ],
   "brain": "approved 2026-12-20 (production 19:41: Part 11 gates, D-086 3-still check, qa_check --queue PASS incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product)",
   "packet": "MSL_W21",
@@ -13362,8 +13363,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W21_d21_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W21_d21_up.mp4",
   "platforms": {
-   "instagram": "pending",
-   "first_comment": "pending"
+   "instagram": "ok:17916175527667508",
+   "first_comment": "ok:18119424472866518"
   },
   "id": "MSL_W21",
   "reference": {
@@ -14386,7 +14387,8 @@
   "tier": "A",
   "perfection_check": "3 stills per file checked (0.1/16/18.8 s): old hook/bar bands blurred and covered by new boxed text, old AI line fully hidden (band widened), hook frame 1 in the safe zone, matchup labels match the clips, AI label, end card last 3 s",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 07:24 ET posting run: qa_check PASS, labels OK; facebook Reel posted via Windsor (video 29373977588970861, post 1448097148395695_122106554661583013); first comment skipped D-099"
   ],
   "brain": "approved 2026-12-20 (production 19:41: Part 11 gates, D-086 3-still check, qa_check --queue PASS incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product)",
   "channel": "facebook",
@@ -14394,7 +14396,7 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D21_d21x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D21_d21x_up.mp4",
   "platforms": {
-   "facebook": "pending",
+   "facebook": "ok:1448097148395695_122106554661583013",
    "first_comment": "skip: D-099 no Facebook first comments"
   },
   "id": "GBL_D21_FA21",
