@@ -12605,7 +12605,7 @@
   "date": "2026-12-20",
   "slot": "20:20",
   "platforms": {
-   "facebook": "pending",
+   "facebook": "ok:102648042679059_1163758939902374",
    "first_comment": "skip: D-099 no Facebook first comments"
   },
   "is_ai_generated": true,
@@ -12616,7 +12616,8 @@
   "test_arm": "copy",
   "cover_offset_ms": 1000,
   "history": [
-   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid"
+   "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
+   "2026-12-20 20:23 ET posting run: qa_check PASS, labels OK (AI-generated line, education line, no product); facebook Reel posted via Windsor (video 2340618730068238, post 102648042679059_1163758939902374); first comment skipped D-099"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F13_d20x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_F13_d20x_up.mp4",
@@ -13158,8 +13159,8 @@
   "date": "2026-12-20",
   "slot": "20:20",
   "platforms": {
-   "instagram": "pending",
-   "first_comment": "pending"
+   "instagram": "ok:17992032050888056",
+   "first_comment": "ok:18133276018804317"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -13170,7 +13171,8 @@
   "cover_offset_ms": 1000,
   "history": [
    "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 D-109 grid",
-   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 20.05 s -> GBL_R25_IG20_rw_up.mp4"
+   "2026-12-20 03 ET improvement shift (ck-pro-editor + ck-qac-lead): end card swapped at 20.05 s -> GBL_R25_IG20_rw_up.mp4",
+   "2026-12-20 20:23 ET posting run: qa_check PASS, labels OK (AI label, no product, comment ask names free checklist); instagram Reel posted via Windsor (media 17992032050888056, is_ai_generated, share_to_feed, thumb 1000 ms); first comment 18133276018804317"
   ],
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_R25_IG20_rw_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_R25_IG20_rw_up.mp4",
@@ -13289,7 +13291,8 @@
   "history": [
    "2026-12-19 19:41 production (Brain, cloud): built for the Dec 20 grid",
    "2026-12-20 18:23 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E07_up.mp4 3.65 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect",
-   "2026-12-20 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect"
+   "2026-12-20 19:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect",
+   "2026-12-20 20:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
