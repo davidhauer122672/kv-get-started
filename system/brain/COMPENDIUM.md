@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.1, 2026-12-19) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.2, 2026-12-20) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -209,7 +209,7 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    Health (D-103): MSL/GBL references also from the SRC-018 pack; middle-funnel captions are numbered habit lists with the
    product as one item (skills ck-supplement-dfy-library, ck-nad-dfy-library, ck-creatine-dfy-library, ck-health-funnel-loop,
    ck-supplement-ranking for ranking tests, ck-genjutsu-craft for Higgsfield renders).
-   Community rules (D-105): every MSL/GBL caption and video passes skill ck-community-coach-rules before queueing.
+   Community rules (D-105, D-111): every MSL/GBL caption and video passes skill ck-community-coach-rules before queueing.
    Funnel mix (D-106): morning plan follows ck-content-funnel-mix (40/40/20 TOF/MOF/BOF, one-change double down);
    transformation stories follow ck-emotional-ladder-story.
    Stories (D-107): daily Story set + 2 follow-ups at 100K per ck-dc-stories-nurture; 0 credits, outside the feed cap.
@@ -523,6 +523,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
+| 2.2 | 2026-12-20 | D-111: SRC-021 daily intake; ck-community-coach-rules items 8-10 (text eye zone, same size, caption one step per line) and coach notes (new-page soft offer, visual carousels) | Digital CEO under D-110, Dec 20 |
 | 2.1 | 2026-12-19 | D-110 ZERO HUMAN IN THE LOOP: Digital CEO answers source questions; Decision Desk (22:13 ET) decides every waiting item; all CEO tasks cleared; Story replies, DM hand-offs, CRE template replies sent directly; sign-ins via the sign-in card with saved logins; hard limits logged once in system/ceo/blocked.md | David, Dec 19 2026 |
 | 2.0 | 2026-12-18 | D-109 LOCKED CREATION MODEL: viral first, no product/#ad/affiliate/link in feed posts (DM only), 3 videos per page per day cross-posted to every channel (21 posts), winner format + double down + 1 test, weekly ROI; stops D-085, D-087 pairs, D-093 61 s rule, D-097 caption link; D-100 copies become the test lane | David, Dec 18 8:24 PM |
 | 1.59 | 2026-12-18 | D-108: viral capture engine (scoreboard-led mix, riser double downs, slot floor, Flow orphans, credit guard); system/viral_scoreboard.py; qa_check day-level checks | Brain under D-104, Dec 18 8 PM |

@@ -1,6 +1,6 @@
 ---
 name: ck-community-coach-rules
-description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019, Dec 18 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
+description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
 ---
 
 # Community coach rules (SRC-019, D-105)
@@ -18,6 +18,20 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 5. Text on screen a little smaller than feels natural; two lines at a time beats one huge line.
 6. Stay on the done-for-you style you are copying: no extra effects or odd transitions (wave wipes etc.).
 7. Seasonal sound is fine (Christmas music in December).
+8. (SRC-021) Text block sits in the "eye zone": one compact block in the upper-middle of the frame, above the
+   avatar's head, never running edge to edge or getting cut off. Break long lines with a return so it reads in one glance.
+9. (SRC-021) Same text size on every scene of the video; the age or number in an age hook ("I'm 38") is sized up so
+   it lands with the face in the first second; the text changes around 3 s, then "Read caption".
+10. (SRC-021) Caption readability: one habit/step per line (hit return after each step); keyword always in quotes.
+
+## 1b. Coach notes Dec 20 (SRC-021)
+- New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine
+  (matches D-109 B). Put the comment trigger word in every caption anyway, so a video that suddenly pops is ready.
+  Once videos pass a few thousand views, go to 3 posts a day.
+- Carousels: plain slides read as "boring". Make every slide visual. Use a real lifestyle photo (for example a
+  morning-sunlight breakfast or coffee scene found on Pinterest) only as a COMPOSITION reference, then generate our own
+  image of that scene with our character (new person, new details; never edit or reuse the photographer's picture,
+  take-down rule section 3). Swap generic slides for a real product shot where the slide names a product.
 
 ## 2. Viral vs flop: the small details (2.6M-view vs 1,000-view comparison)
 - Voice must sound natural; no robotic echo. A robotic voice kills watch time.
