@@ -6,3 +6,18 @@ date,page,keyword,comment_ok,dm_ok,link_ok,product_page_ok,affiliate_tag_ok,resu
 2026-12-20,GBL,BROWS,,,yes,unverified,yes,PASS-partial,"Checklist GBL_checklist_BROWS_7day.jpg raw.githubusercontent 200; Solae stamp page not fetchable from the cloud run; sca_ref present. No hold."
 2026-12-20,GBL,RADIANT,,,yes,unverified,yes,PASS-partial,"Checklist GBL_checklist_GLOW_7day.jpg raw 200; NAD+ Amazon not fetchable; tag=maas present. No hold."
 2026-12-20,CEC,UNWIND,,,yes,unverified,yes,PASS-partial,"Checklist CEC_checklist_CALM_evening.jpg raw 200 (jsdelivr blocked here); magnesium Amazon (B0F1ZFFQC3) not fetchable; tag=maas present. No hold."
+2026-12-20,MSL,1,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,MSL,2,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,MSL,CALM,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,MSL,ENERGY,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,MSL,STRONG,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,MSL,WINDDOWN,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,MSL,YOUTH,,no,,,,trigger ON / 0 DMs,EverSell @mindandsleep.lab: trigger on; Sent/Replied show no data and "No comments yet" (0 trigger DMs in 30 d; 24 DMs went out from non-trigger openings)
+2026-12-20,GBL,2,,no,,,,trigger ON / 0 DMs,EverSell Glow & Brow Lab @glowandbrowlab: trigger on; Sent shows no data (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,GBL,1,,no,,,,trigger ON / 0 DMs,EverSell Glow & Brow Lab @glowandbrowlab: trigger on; Sent shows no data (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,GBL,STRONG,,no,,,,trigger OFF,EverSell Glow & Brow Lab @glowandbrowlab: toggle OFF (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,GBL,NAILPEN,,no,,,,trigger ON / 0 DMs,EverSell Glow & Brow Lab @glowandbrowlab: trigger on; Sent shows no data (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,GBL,HAIRLINE,,no,,,,trigger ON / 0 DMs,EverSell Glow & Brow Lab @glowandbrowlab: trigger on; Sent shows no data (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,GBL,RADIANT,,no,,,,trigger ON / 0 DMs,EverSell Glow & Brow Lab @glowandbrowlab: trigger on; Sent shows no data (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,GBL,BROWS,,no,,,,trigger ON / 0 DMs,EverSell Glow & Brow Lab @glowandbrowlab: trigger on; Sent shows no data (0 trigger DMs in 30 d; 1 DM from a non-trigger opening)
+2026-12-20,ALL,Meta automations,,,,,,not checked,Meta Business Suite inbox automations page looped (ERR_TOO_MANY_REDIRECTS) in Chrome; read-only check not done
