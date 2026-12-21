@@ -176,6 +176,10 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   tools at all (no Claude in Chrome, no built-in browser, no device bridge/Downloads), so Flow/ElevenLabs/posting,
   comments, friend requests and follower count were all skipped. 0 Flow credits, no opportunity line used. Day 7 (AMA)
   stays due; Mon Dec 21 should post the Build Smart POV set if only one set can go (AMA moves to Sat Dec 26).
+- Dec 20 20:5x ET (manual re-fire, David: "Facebook is signed in, use my browser"): still NOT posted. The re-fired run also
+  came up in the cloud with zero browser/device tools (tool search: no claude-in-chrome, no remote-devices, no built-in
+  browser), so David's signed-in Chrome was unreachable. Windsor only publishes Stories to Pages, not David's personal
+  profile, so it was not used. 0 credits.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
