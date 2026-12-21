@@ -1,6 +1,6 @@
 ---
 name: ck-community-coach-rules
-description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
+description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
 ---
 
 # Community coach rules (SRC-019, D-105)
@@ -23,6 +23,13 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 9. (SRC-021) Same text size on every scene of the video; the age or number in an age hook ("I'm 38") is sized up so
    it lands with the face in the first second; the text changes around 3 s, then "Read caption".
 10. (SRC-021) Caption readability: one habit/step per line (hit return after each step); keyword always in quotes.
+11. (SRC-022) Real motion, not a still: a still image with a slow zoom reads as low effort and gets cut. Animate the
+    scene (a simple image-to-video prompt in Flow/frames is enough; Higgsfield is not required).
+12. (SRC-022) Reaction payoff: in any reaction or demo video (nails, brows, product reveal), the person must look
+    clearly shocked/amazed at the END reveal, not only at the start. Regenerate the last clip if the end face is flat.
+13. (SRC-022) Topic matches the offer: a video whose topic pulls viewers for a different problem (for example a recipe
+    video on a page whose DM product is about bloating or stress) brings the wrong viewers. Do not repeat that topic;
+    keep every video on the problem the page's keyword offer solves (section 4, content-product congruency).
 
 ## 1b. Coach notes Dec 20 (SRC-021)
 - New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine
@@ -32,6 +39,13 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
   morning-sunlight breakfast or coffee scene found on Pinterest) only as a COMPOSITION reference, then generate our own
   image of that scene with our character (new person, new details; never edit or reuse the photographer's picture,
   take-down rule section 3). Swap generic slides for a real product shot where the slide names a product.
+
+## 1c. Coach notes Dec 21 (SRC-022)
+- Caption visual appeal: the item line can be in CAPS with one matching emoji (for example a gift emoji on a gift
+  video). Under D-109 B the feed never names a product, so on MSL/GBL apply this to the free-offer / keyword line
+  (Comment "BROWS" 🎁), not to a product name.
+- "Link in bio" end lines lose comments; the comment-keyword line ("Comment X and I'll send it to you") wins. Already
+  our rule (D-109, item 1).
 
 ## 2. Viral vs flop: the small details (2.6M-view vs 1,000-view comparison)
 - Voice must sound natural; no robotic echo. A robotic voice kills watch time.

@@ -47,6 +47,12 @@ on hand -> press on brow -> filled -> kit into handbag. Strong for "over 50" cal
 1 cast reference image (reuse) + 2-3 Higgsfield 5 s clips (grok_video_v15_lite) + a stamp-print close-up still with
 motion from our own/stock hand footage; text overlay with pipeline.py. Reuse winner clips for remakes (G5).
 
+## Brow realism (SRC-022 coach note, Dec 21)
+- Put a reference image of a well-filled, natural brow (our own generated close-up, kept with the cast references)
+  into the video prompt so the stamped brow comes out crisp and believable.
+- If the brow "morphs" or fades onto the face instead of being pressed on, cut the clip just before the morph starts
+  (or regenerate). A brow that appears by itself breaks the demo.
+
 ## Caption
 Use skill ck-keyword-captions (BROWS bank). Add "#ad" when the caption or first comment carries the affiliate link.
 

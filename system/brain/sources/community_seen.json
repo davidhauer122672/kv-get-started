@@ -7,8 +7,8 @@
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18",
- "health-content-reviews": "2026-12-20",
- "beauty-content-reviews": "2026-12-20",
+ "health-content-reviews": "2026-12-21",
+ "beauty-content-reviews": "2026-12-21",
  "other-content-reviews": "2026-12-18",
  "wins": "2026-12-20",
  "general-questions-v": "2026-12-20",
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-21T02:35Z",
-  "result": "SRC-021: no new lesson posts in any lesson space (content-innovation newest 2026-12-16); 5 newest coach Looms (Dec 20) gave new formatting fixes (text eye zone, same text size, caption line breaks) plus new-page soft offer and visual carousel notes -> ck-community-coach-rules, D-111",
-  "coach_looms_checked_through": "2026-12-20T22:08Z",
-  "src": "SRC-021"
+  "at": "2026-12-21T19:45Z",
+  "result": "SRC-022: no new lesson posts (content-innovation newest 2026-12-16); 5 newest coach Looms (Dec 21) gave new fixes: animate stills, shocked end reveal, topic matches offer, caps+emoji keyword line, brow reference + cut before morph -> ck-community-coach-rules, ck-brow-stamp-videos, D-113",
+  "coach_looms_checked_through": "2026-12-21T13:06Z",
+  "src": "SRC-022"
  }
 }
