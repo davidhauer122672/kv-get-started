@@ -15,6 +15,13 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0g. (added 2026-12-21 15:16 UTC, score 9/12) MSL TikTok "Not lazy. Just tired?" 1-or-2 duel, 62 s (5 rounds on a 7 AM -> 10 PM clock)
+   or 20-23 s (3 rounds): next MSL TikTok slot (Dec 21 18:24 UTC). Joan labelled "Joan, 63 · AI character" (T-07). Our own moments,
+   never the reference's lines: push through (third coffee, sofa scroll, big light at 9 PM) vs small reset (water + 5 min window
+   daylight, 10-min walk after lunch, lamp only after dinner). Habits only, no energy/sleep/supplement claims, no product (D-109).
+   "Comment 1 or 2" from second 2. Proof: ariel.lee.glow tiredness reel 1.1M views, 99x+ (ViralHunter, 5 d). Note: the 14:24 UTC
+   MSL slot today went to a snack-swap list, not 0f, so 0f is still unbuilt. Brief in system/spy/tiktok_trends/2026-12-21.md
+   (Run 15:16 UTC, Top 3 #1).
 0f. (added 2026-12-21 02:17 UTC, score 11/12) MSL TikTok "6 rules Joan never breaks", 62 s duel story: next MSL TikTok slot on Dec 21
    (14:23 UTC), after 0c's solstice post if both land the same day. Each rule is a 1-or-2 duel card on a 7 AM -> 10 PM clock
    (daylight vs phone first, water vs coffee first, walk vs sofa, stairs vs lift, lamp vs big light, phone in kitchen vs on pillow), not a list.
