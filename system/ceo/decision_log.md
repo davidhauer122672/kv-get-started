@@ -118,3 +118,29 @@
 | 2026-12-20 | T-06 | week Dec 21-27 themes + targets in daily_plan.md | daily_plan.md | CEO (cleared task) |
 | 2026-12-20 | T-10 | Soft-Brow Plan pre-export QA, day 19 fixed (no product naming, 18 words) | products/gbl_soft_brow_plan_qa.md | CEO (cleared task) |
 | 2026-12-20 | T-01 | evening brief written | briefs/2026-12-20.md | CEO |
+| 2026-12-20 | DESK governance | P-020, P-021, P-024, P-026, P-029, P-031 | CLOSED (covered by D-101/D-108/D-109, overtaken by D-091/D-109, or already done) | rows were stale; nothing left to apply | Decision Desk |
+| 2026-12-20 | DESK governance | P-022 spoken-age gate | APPROVED -> D-112 (1); qa_check + prompt_audit block self-stated AI ages from Dec 21; re-audit 6 long-form packets | Part 5.2/14 compliance; Brain recommendation | production 19:41 |
+| 2026-12-20 | DESK governance | P-023 GBL_LF01 spoken-age reel + long form outside queue | (a) archive (hide, not delete) IG 18122602100167084; (b) long form only via queue add | reversible compliance fix; Brain recommendation | T-16 next Chrome run (passkey) / production |
+| 2026-12-20 | DESK governance | P-025 TikTok IG pointer | D-077 wins, no qa_check exception | platform redirect risk; D-093 61 s rule already ended by D-109 | TikTok growth run, production |
+| 2026-12-20 | DESK governance | P-028 Trial Reels cap | APPROVED: trial IG items outside the cap, max 3/IG page/day (code live) | enables D-098 without breaking the grid; permissive only | production |
+| 2026-12-20 | DESK governance | P-030 same file / Linda | APPROVED with D-109 change: same file twice on ONE channel per day blocked; Linda max 1 per channel/day (code live) | enforces D-084 and D-109 D | qa_check |
+| 2026-12-20 | DESK governance | P-032 MSL FB duplicate + retry | (a) archive (hide) duplicate 1160377263573875; (b) read last 10 min of posts before any retry | Part 2 cap; reversible | next Chrome run / posting runs |
+| 2026-12-20 | DESK governance | P-033 YouTube AI flag | APPROVED: every Short with isAiGenerated true + get_post check; Studio 'altered or synthetic = Yes' on 10 MSL Shorts | Part 6.3 compliance (10 Shorts showed false) | posting runs, T-16 Chrome run |
+| 2026-12-20 | DESK governance | P-034 GBL IG | APPROVED as revised (duel-only to Dec 22, not a follower fix), extended by GBL-IG-1 | 0 credits, reversible | production |
+| 2026-12-20 | DESK growth | G-20261220-GBL-IG-1 | APPROVED: GBL IG duel-only Dec 21-27, test inside the duel shell; re-read Dec 27 | 10/10 duels 1,289-3,338 vs non-duels 61-278 | production 19:41, evening review |
+| 2026-12-20 | DESK growth | G-20261220-GBL-IG-3 | APPROVED with change: RADIANT/skin family off GBL IG feed; 'I'm 58' only as an on-screen label in a duel | D-108.6 losing > 7 days; P-022 compliance | production |
+| 2026-12-20 | DESK growth | G-20261220-GBL-IG-5 | APPROVED with Brain change (keep '(#ad)' in bio while the bio link stays) | disclosure; passkey needed | T-16 Chrome run (blocked: passkey) |
+| 2026-12-20 | DESK growth | G-20261220-GBL-FB-2 + GBL TT promise pick | APPROVED: FB intro/Featured/button fixes; one GBL promise 'Follow for a 10-second brow fix every day' | live TT bio and 9-10 s winners; resolves the open promise pick | T-16 Chrome run, production |
+| 2026-12-20 | DESK growth + memo | G-20261220-GBL-YT-3, G-20261218-GBL-YT-3, memo 12-18 option C | APPROVED merged: no new paid kids renders while uploads fail; 72 h kill/keep after uploads resume | E06/E07 never uploaded; saves ~16 credits/day | production 19:41, evening review |
+| 2026-12-20 | DESK growth + memo | G-20261220-DAVID-FB-2 (supersedes 12-18 FB-2) | APPROVED: one pinned free-checklist post on David's profile, first Chrome run on/after Dec 23 | free offer only (D-109 B); memo recommendation | Story/COMPASS Chrome run |
+| 2026-12-20 | DESK growth + memo | G-20261218-DAVID-FB-3 Messenger PIN | BLOCKED (typed code) -> blocked.md; routed around by G-20261220-DAVID-FB-3 | hard limit | blocked (logged once) |
+| 2026-12-20 | DESK growth + memo | G-20261218-CEC-FB-5 own FB Group | REJECTED: wait for 100 Page followers | new channel at 1 follower; memo recommendation | Growth Council (re-propose) |
+| 2026-12-20 | DESK memo | 2026-12-18 option A (follows-only sprint) / B (paid boost) | A APPROVED (already the D-109 model); B not taken (money = hard limit; memo says only after a 10K organic riser) | CEO recommendation | CEO T-05/T-06 |
+| 2026-12-20 | DESK sources | SRC-001 to SRC-021 10 questions | CEO answer (D-110) written in each file; superseded answers noted (D-109 no product in feed, D-085 ended) | all were already decided; record closes them | none (record) |
+| 2026-12-20 | DESK kids | GBL Facebook changeover (7th proposal) | WAIT (rules 2 and 3 not met) | proposal's evidence rule | evening review |
+| 2026-12-20 | DESK tests | SOUND1 | phone/Drive option not used; Buffer audio needs a Facebook Login reconnect (blocked.md); Dec 23 verdict = not run | no hands-free route; D-110 | sound test run |
+| 2026-12-20 | DESK tests | JL1 | no verdict written yet (report runs Dec 22 13:43 UTC; 0 pairs since D-109) | applied by the Dec 22 Desk | JL1 report run |
+| 2026-12-20 | DESK drafts | Brand pitches BrowPro, Madluvv, Brow Charm, Doresty (Dec 13) | SEND first touch (no rate) once Gmail is davidhauer122672@; refresh numbers first | D-110 item 3; no fees in a first touch | T-09 |
+| 2026-12-20 | DESK drafts | Dec 13 bio-change email to Alex (RT Gmail) | SEND (informational, no fees) | D-110 item 3 | CRE lead desk |
+| 2026-12-20 | DESK drafts | E18 package to Alex; Soft-Brow / Wind-Down Plan price + store | stay BLOCKED (fees/splits; prices/store setup) | hard limits | blocked.md |
+| 2026-12-20 | DESK blocked.md | Mac offline line | CLEARED (computer-bound runs SUCCEEDED 02:16-02:25 UTC Dec 21); added Messenger PIN, Buffer IG Facebook Login, product price/store, glowandbrowlab passkey | deduped | Decision Desk |

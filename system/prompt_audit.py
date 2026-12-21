@@ -43,6 +43,8 @@ RISK_TERMS = [  # render risks -> FIX
 ]
 SUPP = re.compile(r'\b(nad\+?|magnesium|supplement)\b', re.I)
 DOCTOR = re.compile(r'talk to your doctor', re.I)
+SPOKEN_AGE = re.compile(r"\bI(?:'|\u2019| a)m\s+(?:\d{2}|(?:forty|fifty|sixty|seventy|eighty)(?:[- ](?:one|two|three|four|five|six|seven|eight|nine))?)\b(?!\s*(?:%|percent|minutes?|seconds?|days?|nights?))"
+                        r"|\bI\s+(?:just\s+)?turned\s+(?:\d{2}|forty|fifty|sixty|seventy|eighty)\b", re.I)  # same as qa_check.py (P-022)
 
 def risky(rx, text):
     """A render-risk word counts only when the prompt asks FOR it, not when it forbids it ("no label or writing")."""
@@ -93,6 +95,8 @@ def audit(p):
             if w / WPS > dur - 0.5: fix.append(f'clip {n}: speech needs ~{w / WPS:.1f}s but clip is {dur:.0f}s; shorten')
             if re.sub(r'\W+', ' ', line).lower().strip() not in re.sub(r'\W+', ' ', prompt).lower():
                 fix.append(f'clip {n}: prompt does not hold the scripted line word for word (put it in quotes: She says: "...")')
+        if line and SPOKEN_AGE.search(line):  # P-022 (CEO, D-110 -> D-112): no self-stated age in a spoken line
+            block.append(f'clip {n} line: AI character states her/his own age ("{SPOKEN_AGE.search(line).group(0)}"); on-screen label only')
         for rx, why in BLOCK_TERMS:
             for field, txt in (('line', line), ('on_screen', c.get('on_screen', '')), ('prompt', prompt)):
                 if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')

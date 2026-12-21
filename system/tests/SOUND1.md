@@ -50,4 +50,9 @@ age. **Win = sound posts average at least 2x the control's views per post.** Ver
   on both @mindandsleep.lab and @glowandbrowlab (read-only, nothing changed).
 
 ## David's choice
-(none yet)
+CEO decision 2026-12-20 (Decision Desk, D-110; replaces David's choice): the Drive/phone option is NOT used (D-110: David does
+nothing by hand). The web route stays off (no sound picker). The only hands-free route, Buffer Instagram audio, needs the two IG
+channels reconnected in Buffer through Facebook Login: a sign-in, logged once in system/ceo/blocked.md. Until then the sound task
+changes nothing (no holds, all IG slots stay on Buffer/Windsor). Dec 23 verdict = "not run: 0 sound posts" (no win, no loss); the
+verdict run writes no Waiting-on-David row. If the reconnect happens before Dec 23, the sound task may run the Buffer audio arm on
+1 IG slot per page per day as designed.

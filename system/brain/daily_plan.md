@@ -3041,3 +3041,18 @@ recreates never on GBL FB, GBL-FB-1); age-label/host recreates paused on MSL IG 
 Flow a day, the 511 Higgsfield balance must last to Dec 31 (~46/day).
 Week targets (from approved proposals): MSL FB double downs >= 1,000 viewers each, MSL YT 7,000 views/7 d and 12 subs, GBL TT full watch
 >= 20%, GTA FB >= 150 viewers per reel, GBL IG followers back to 38; money path: first keyword DM from a feed comment (0 so far).
+
+## Decision Desk 2026-12-20 (22:13 ET, CEO under D-110) -> production 19:41 and the 21:13 review from Dec 21
+- D-112 (governance.md, Compendium v2.3). qa_check now blocks: a self-stated AI age in captions (from Dec 21), the same video file twice on
+  one channel in a day, Linda on 2+ of a channel's posts a day; IG items with "trial": true sit outside the cap (max 3 per IG page/day).
+  prompt_audit blocks a self-stated age in a spoken line: re-audit GBL_LF01B, LF01C, LF01D, LF02, LF03, MSL_LF01 before any render.
+- GBL IG duel-only Dec 21-27 (G-20261220-GBL-IG-1): slot 3 = the D-109 test rendered inside the A01 duel shell. No RADIANT/skin or
+  age-label glow reel on GBL IG (G-20261220-GBL-IG-3); RADIANT stays on GBL FB/TT only where their scoreboards allow.
+- GBL follow line everywhere (IG/FB/TT captions, FB intro, TT bio): "Follow for a 10-second brow fix every day".
+- Kids: no new paid Nubbin & Tock render from the Dec 22 build while Windsor YouTube 166686 is signed out; queue made episodes first.
+- YouTube: every Short with Buffer isAiGenerated true; check with get_post after posting and log it (P-033).
+- Posting: after any timeout read the page's last 10 minutes of posts before retrying; never retry onto an existing match (P-032b).
+- Long form only via pipeline.py queue add in a grid slot (P-023b).
+- Next Chrome run (T-16): archive (hide, never delete) GBL_LF01 IG 18122602100167084 (needs glowandbrowlab in the switcher) and the MSL FB
+  duplicate 102648042679059_1160377263573875; set YouTube Studio "Altered or synthetic content = Yes" on the 10 MSL Shorts in P-033;
+  GBL FB Page fixes (G-20261220-GBL-FB-2); GBL IG pins + bio (G-20261220-GBL-IG-5, passkey permitting).

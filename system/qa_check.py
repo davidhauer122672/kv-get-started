@@ -16,6 +16,11 @@ BANNED = re.compile(r'\b(cure[sd]?|curing|treat(s|ed|ing)?|reverse[sd]?|reversin
 FIRST_PERSON = re.compile(r"\b(I use|I take|what we take|we use|my favorite)\b", re.I)
 FDA_LINE = re.compile(r'This product is not intended to diagnose, treat, cure,? or prevent any disease\.?', re.I)  # required supplement disclaimer (Compendium caption rules, D-050) - not a claim
 PRICE = re.compile(r'[$€£]\s?\d')
+# P-022 (APPROVED 2026-12-20, CEO, D-110 -> D-112): an AI character never states her/his own age in a spoken line or caption
+# sentence (Part 5.2, Part 14 'invented personal ages'); ages stay on-screen labels only. Shared with prompt_audit.py.
+SPOKEN_AGE = re.compile(r"\bI(?:'|\u2019| a)m\s+(?:\d{2}|(?:forty|fifty|sixty|seventy|eighty)(?:[- ](?:one|two|three|four|five|six|seven|eight|nine))?)\b(?!\s*(?:%|percent|minutes?|seconds?|days?|nights?))"
+                        r"|\bI\s+(?:just\s+)?turned\s+(?:\d{2}|forty|fifty|sixty|seventy|eighty)\b", re.I)
+D112 = '2026-12-21'  # Decision Desk Dec 20 (D-112): P-022 age gate, P-028 trial-reel exemption, P-030 same-file/Linda checks
 D097 = '2026-12-16'  # D-097 (David Dec 16 7:24 AM): MSL/GBL Facebook captions carry a product link (system/fb_links.py)
 D100 = '2026-12-18'  # D-100 (David Dec 17 1:31 AM): every MSL/GBL video is a close copy of one named viral reference
 D109 = '2026-12-19'  # D-109 locked creation model (David Dec 18 8:24 PM): viral videos only, no product/#ad/affiliate in MSL/GBL feed posts; one video per page cross-posted to every channel
@@ -83,6 +88,8 @@ def check(it):
     if BANNED.search(claim_txt): E.append(f'banned claim word: {BANNED.search(claim_txt).group(0)}')
     # D-104 (David Dec 18 6:10 AM): AI characters may speak in first person about the product ("I take it every morning"); the AI label stays required
     if PRICE.search(txt): E.append('price in text')
+    if str(it.get('date') or '') >= D112 and SPOKEN_AGE.search(txt):
+        E.append(f'P-022: AI character states her/his own age ("{SPOKEN_AGE.search(txt).group(0)}"); ages are on-screen labels only')
     if cat == 'health' and not cap.rstrip().endswith('General education, not medical advice.'): E.append('health caption must end "General education, not medical advice."')
     supp = re.search(r'NAD\+|magnesium|creatine', cap, re.I) and it.get('ad')
     if supp and not cap.lstrip().startswith('#ad'): E.append('supplement ad caption must start with #ad')
@@ -146,13 +153,22 @@ def channel_errors(it):
     return E
 
 def daily_caps(items):
-    E = []; cnt = {}; chc = {}
+    E = []; cnt = {}; chc = {}; trc = {}; same = {}; linda = {}
     for i in items:
         if str(i.get('brain') or '').startswith('hold') or all(str(v).startswith('skip') for k_, v in (i.get('platforms') or {}).items() if k_ != 'first_comment'):
             continue  # held or skipped items never post, so they don't use a slot
         k = (i.get('page'), i.get('date')); cnt[k] = cnt.get(k, 0) + 1
         if (i.get('date') or '') >= D017:
-            for c in channels(i): kk = (i.get('page'), c, i.get('date')); chc[kk] = chc.get(kk, 0) + 1
+            for c in channels(i):
+                if i.get('trial') and c == 'instagram' and (i.get('date') or '') >= D112:  # P-028: IG Trial Reels (non-followers) sit outside the cap, max 3 per IG page/day
+                    tk = (i.get('page'), 'instagram-trial', i.get('date')); trc[tk] = trc.get(tk, 0) + 1; continue
+                kk = (i.get('page'), c, i.get('date')); chc[kk] = chc.get(kk, 0) + 1
+            if (i.get('date') or '') >= D112:  # P-030: never the same file twice on one channel in a day; Linda max 1 of a channel's posts a day (D-084)
+                for c in channels(i):
+                    for u in {i.get('video_url'), i.get('video_url_alt')} - {None, ''}:
+                        fk = (i.get('page'), c, i.get('date'), u); same.setdefault(fk, []).append(i.get('id'))
+                    if str(i.get('cast') or '').lower() == 'linda':
+                        lk = (i.get('page'), c, i.get('date')); linda.setdefault(lk, []).append(i.get('id'))
     for (p, d), n in cnt.items():
         cap = PAGE_CAP(p, d)
         if n > cap: E.append(f'{p} {d}: {n} items > cap {cap}')
@@ -170,6 +186,12 @@ def daily_caps(items):
                 E.append(f"D-021 {a.get('id')} and {b.get('id')}: near-identical captions within 7 days")
     for (p, c, d), n in chc.items():
         if n > 3: E.append(f'D-017 {p} {c} {d}: {n} items > 3 per channel')
+    for (p, c, d), n in trc.items():
+        if n > 3: E.append(f'P-028 {p} {d}: {n} Instagram Trial Reels > 3 per IG page per day')
+    for (p, c, d, u), ids in same.items():
+        if len(set(ids)) > 1: E.append(f'P-030 {p} {c} {d}: same video file on {sorted(set(ids))} (never the same file twice on one channel)')
+    for (p, c, d), ids in linda.items():
+        if len(ids) > 1: E.append(f'P-030 {p} {c} {d}: Linda on {ids} (max 1 of a channel\'s posts a day, D-084)')
     return E
 
 D108 = '2026-12-19'  # D-108 viral capture engine (Brain, Dec 18 2026, under D-104): slot floor, Flow orphans, losing-family cap

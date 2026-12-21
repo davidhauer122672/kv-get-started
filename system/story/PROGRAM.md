@@ -286,6 +286,11 @@ How it shows up:
   Estate, LLC · CAM · Open to projects" (old: "Restoration and healing of myself and for others is becoming of me. Calling
   out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
 
+- Decision Desk 2026-12-20 (CEO, D-110): G-20261220-DAVID-FB-2 APPROVED: first Chrome run on or after Wed Dec 23 posts ONE feed post on
+  David's profile (own jobsite photo or the checklist cover + "The 12 steps in the order the pros do them. Free. Comment CHECKLIST and
+  I'll send the link." + the Kit Remodel Build Order link) and pins it for 2 weeks (log the old Dec 13 pin first). The Dec 13 draft email
+  to Alex about the bio change: SEND from the RT inbox by the next CRE lead-desk run that can reach it (informational only, no fees).
+
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
 - Mon Dec 21 NEXT RUN (CEO T-11, set 2026-12-20 21:4x ET): Day 7 AMA missed 4 times on Dec 19-20 (no browser: the Mac was
   offline / Chrome not connected), so per approved G-20261220-DAVID-FB-1 (missed-day rule) the next run posts the NEXT pillar day,

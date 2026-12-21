@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.2, 2026-12-20) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.3, 2026-12-20) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -61,6 +61,16 @@
 >    purchases, typing passwords or codes, creating accounts, signing contracts, agreeing fees, rates, prices or splits,
 >    tax or bank forms. They never stop a run: the task skips that one step, finishes everything else, and adds ONE
 >    deduped line to system/ceo/blocked.md (pushed once when first seen).
+
+> **D-112 DECISION DESK 2026-12-20 (Digital CEO under D-110; governance.md has the full row).** (1) No AI character states
+> her/his own age in a caption or spoken line (qa_check + prompt_audit block it from Dec 21; ages are on-screen labels).
+> (2) Long form only through `pipeline.py queue add` in a grid slot. (3) TikTok captions never point to Instagram/Facebook
+> (D-077 wins). (4) Instagram Trial Reels (`"trial": true`) sit outside the 3-per-channel cap, max 3 per IG page a day.
+> (5) Never the same file twice on one channel in a day; Linda max 1 of a channel's posts a day. (6) After a posting
+> timeout, read the page's last 10 minutes of posts before any retry. (7) Every YouTube Short goes out with the platform AI
+> flag on (Buffer isAiGenerated true), checked after posting. (8) GBL IG duel-only Dec 21-27 (test rendered inside the
+> duel shell). (9) RADIANT/skin family off the GBL IG feed (DM keyword stays). (10) GBL follow promise: "Follow for a
+> 10-second brow fix every day". (11) No new paid Nubbin & Tock renders while the YouTube upload route is down.
 
 > **D-104 OVERRIDE (David, Dec 18 2026 6:10 AM) - wins over every older line in this document, skills and agent files:**
 > David is human ON the loop; the CEO (dh-ceo) or the Brain approves everything except spending (David only).
@@ -523,6 +533,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
+| 2.3 | 2026-12-20 | D-112 Decision Desk: P-020 to P-034 closed; spoken-age gate, trial-reel exemption, same-file/Linda checks in qa_check/prompt_audit; GBL IG duel-only to Dec 27; RADIANT/skin off GBL IG feed; YouTube AI flag; kids render hold; source questions answered (CEO answer D-110) | Digital CEO under D-110, Dec 20 |
 | 2.2 | 2026-12-20 | D-111: SRC-021 daily intake; ck-community-coach-rules items 8-10 (text eye zone, same size, caption one step per line) and coach notes (new-page soft offer, visual carousels) | Digital CEO under D-110, Dec 20 |
 | 2.1 | 2026-12-19 | D-110 ZERO HUMAN IN THE LOOP: Digital CEO answers source questions; Decision Desk (22:13 ET) decides every waiting item; all CEO tasks cleared; Story replies, DM hand-offs, CRE template replies sent directly; sign-ins via the sign-in card with saved logins; hard limits logged once in system/ceo/blocked.md | David, Dec 19 2026 |
 | 2.0 | 2026-12-18 | D-109 LOCKED CREATION MODEL: viral first, no product/#ad/affiliate/link in feed posts (DM only), 3 videos per page per day cross-posted to every channel (21 posts), winner format + double down + 1 test, weekly ROI; stops D-085, D-087 pairs, D-093 61 s rule, D-097 caption link; D-100 copies become the test lane | David, Dec 18 8:24 PM |

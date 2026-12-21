@@ -180,3 +180,5 @@ GBL Facebook stays the weakest real candidate (0 followers ever on 2,862 impress
   (3) the kids upload route works (an episode uploaded on its day) (NOT MET: E06 and E07 failed). Otherwise WAIT.
 - **Recommendation: WAIT** (rules 2 and 3 not met). Re-check the evening after Windsor YouTube 166686 is reconnected (blocked.md line open since Dec 19).
 - **Coloring-book gate (D-089):** 0 subscribers (last known), ~0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
+- **Decision Desk 2026-12-20 (CEO, D-110): WAIT.** Evidence rule not met (rule 2 and rule 3: E06 and E07 never uploaded, Windsor
+  YouTube 166686 signed out). GBL Facebook stays an adult duel page; recorded in governance.md. Re-checked each night by the evening review.

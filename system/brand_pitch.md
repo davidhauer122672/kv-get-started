@@ -12,6 +12,9 @@ Would a <format> concept be useful for your Q<n> plans?
 Rules: never claim a real person uses the product; no medical claims; disclosure always on.
 
 ## Pitch drafts (D-066: Brain-approved drafts; David sends; rates/deals stay with David) - Dec 13 2026
+**Decision Desk 2026-12-20 (CEO, D-110): SEND** BrowPro, Madluvv, Brow Charm, Doresty: T-09 sends each first touch from davidhauer122672@
+once the Gmail connector is on that account (blocked.md), after refreshing the 30-day numbers (the 199K line is from Dec 13) and finding
+a real partnerships contact. No rate is quoted in a first touch; any rate, fee or deal reply goes to blocked.md (hard limit).
 Proof used (Windsor, IG @glowandbrowlab, last 30 days): 256K views over 16 reels, top reel 199,463 views (brow stamp
 demo), second 38,551. Followers are small (38), so every pitch leads with views and the content fit, never followers.
 Attach system/brand/GBL_media_kit.pdf.
