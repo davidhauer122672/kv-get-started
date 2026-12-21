@@ -1,0 +1,21 @@
+{
+ "id": "MSL_F14",
+ "takes": [
+  {
+   "shot": "1",
+   "sha": "f127f1d1945c884c902c5fee04437fb92044dd2e2bed727741a8d517d213aa46",
+   "at": "2026-12-21T13:14Z"
+  },
+  {
+   "shot": "2",
+   "sha": "ab0789aa01c2f42ec6598d27971091541efebe1e746787adbc4d5d0d97bf724b",
+   "at": "2026-12-21T13:15Z",
+   "refused": true
+  },
+  {
+   "shot": "2",
+   "sha": "ab0789aa01c2f42ec6598d27971091541efebe1e746787adbc4d5d0d97bf724b",
+   "at": "2026-12-21T13:17Z"
+  }
+ ]
+}
