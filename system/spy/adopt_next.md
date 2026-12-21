@@ -15,7 +15,13 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
-0h. (added 2026-12-21 18:16 UTC, score 11/12) MSL TikTok "Christmas week: 1 or 2 for each?" holiday habits duel, 62 s (5 rounds on a
+0h. (added 2026-12-21 18:16 UTC, score 11/12; hook upgraded 21:16 UTC, 10/12) BUILD FIRST: the Dec 21 18:24 UTC MSL TikTok slot ran another
+   snack swap list (0% full watch) instead of 0g, and MSL lists are at 0-4% full watch on 4 of the last 5. Frame-1 hook now
+   "Christmas burnout?" / "Rush or rest: 1 or 2? 🎄" (pain point on frame 1, QA note (a)). Rounds = rush vs rest: 3 errands vs one
+   errand + tea by the window, wrapping at midnight vs at 4 PM, ceiling light + TV at 10 PM vs tree lights only, every party vs one
+   party and home by 9, phone on pillow vs in the kitchen. Brief: system/spy/tiktok_trends/2026-12-21.md (Run 21:16 UTC, #1).
+   Original 18:16 UTC brief follows.
+   MSL TikTok "Christmas week: 1 or 2 for each?" holiday habits duel, 62 s (5 rounds on a
    Dec 21 -> Dec 25 calendar) or 20-23 s (3 rounds). Window closes Dec 25, so build for the next MSL TikTok slot after 0g (0g keeps the
    Dec 21 18:24 UTC slot if it is already built). Joan labelled "Joan, 63 · AI character" (T-07). Our own moments, never the reference's list:
    sofa vs walk to see the lights, mince pie at 10 PM vs warm mug + lamp, wrapping at midnight vs at 4 PM, phone on pillow vs in kitchen,
