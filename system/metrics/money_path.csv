@@ -1,1 +1,8 @@
 date,page,keyword,comment_ok,dm_ok,link_ok,product_page_ok,affiliate_tag_ok,result,note
+2026-12-20,MSL,WINDDOWN,,,yes,unverified,yes,PASS-partial,"Sunday check (cloud run): checklist MSL_checklist_SLEEP_7night.jpg in repo (217 KB), raw.githubusercontent 200; jsdelivr URL blocked by this run's network; NAD+ Amazon page not fetchable (web fetch needs approval in an unattended run); tag=maas present in URL. No hold."
+2026-12-20,MSL,ENERGY,,,n/a,unverified,yes,PASS-partial,"NAD+ Amazon (B0DM2N7RNF) not fetchable from the cloud run; tag=maas present. No hold."
+2026-12-20,MSL,STRONG,,,n/a,unverified,yes,PASS-partial,"ArtNaturals creatine Amazon (B0G2T89NW8) not fetchable; tag=maas present. D-109 stopped the Linda creatine post; keyword stays live. No hold."
+2026-12-20,MSL,YOUTH,,,n/a,unverified,n/a,UNKNOWN,"No DM link recorded in system/checklists/urls.json or Compendium Part 8 for YOUTH; add its link to urls.json. No hold."
+2026-12-20,GBL,BROWS,,,yes,unverified,yes,PASS-partial,"Checklist GBL_checklist_BROWS_7day.jpg raw.githubusercontent 200; Solae stamp page not fetchable from the cloud run; sca_ref present. No hold."
+2026-12-20,GBL,RADIANT,,,yes,unverified,yes,PASS-partial,"Checklist GBL_checklist_GLOW_7day.jpg raw 200; NAD+ Amazon not fetchable; tag=maas present. No hold."
+2026-12-20,CEC,UNWIND,,,yes,unverified,yes,PASS-partial,"Checklist CEC_checklist_CALM_evening.jpg raw 200 (jsdelivr blocked here); magnesium Amazon (B0F1ZFFQC3) not fetchable; tag=maas present. No hold."

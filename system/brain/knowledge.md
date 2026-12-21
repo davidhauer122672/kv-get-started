@@ -231,3 +231,20 @@ WATCH (not a lesson)
   Dec 18 "#ad causes losses" watch is weakened; P-034 tests removing the human-recreate slot instead.
 - 2026-12-19 · FB distribution failures: MSL_JA19F and GBL_X19_FA19 0 impressions at ~9 h (both 17:2x UTC posts); MSL FB page_follows rows swing +-2 a day.
 - 2026-12-19 · Keyword comments 0 and keyword DMs 0 on every channel (9th day); MSL YouTube is the only channel adding followers steadily (2 -> 6 in 7 days).
+
+## Evening review 2026-12-20 (21:13 ET; Windsor IG 14-day force_refresh, FB 14-day, TikTok (per-video views 0 = data gap, 3rd night), YouTube subscriber_count (MSL only); Buffer YT metrics stale; kids channel unreadable)
+PROVEN
+- 2026-12-20 · On MSL Facebook, MSL duel risers cross-posted natively (or re-cut) beat the MSL FB median 3 of 3: MSL_X22_FA19 4,989 impr (34x),
+  MSL_D20_FA20 1,400 (9.7x), MSL_W20_FA20 242 (1.7x). Scoped to MSL FB only: on GBL FB the same move gave ~1x 3 of 3 (R15_FA19 162, D20_FA20 190,
+  R50_FA20 170). Promoted (ck-ana-remake / ck-ana-analyst); matches D-109 D, no rule change.
+- 2026-12-20 · One 4-matchup render feeding all 3 G5 layers holds the page median at 0 extra credits but did not make a riser (R65 IG 1.0x, R67 FB
+  1.2x, R66 TT unreadable). Use it to fill slots cheaply, not to chase a riser. Promoted as a cost lesson (n=1 trio, ck-ana-experiments).
+HELD
+- none tonight.
+REJECTED
+- none tonight.
+WATCH (not a lesson)
+- 2026-12-20 · GBL IG lost a 4th follower in 4 days (38 -> 35) on a day with 0 human recreates and 0 #ad in the feed: neither the recreate slot nor #ad
+  explains it (P-034 evidence). Net -0.15 per 1k views over 7 days; small but steady.
+- 2026-12-20 · D-109 TEST slot MSL_F13 (Flow, Joan host reference): IG 126 / 3.9 s, the same short watch as earlier human-host posts.
+- 2026-12-20 · Keyword comments 0 and keyword DMs 0 on every channel (10th day). MSL FB reactions stay 0 even at 4,989 impressions.

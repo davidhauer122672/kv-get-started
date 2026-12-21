@@ -155,3 +155,28 @@ no under-13 users, the D-090 plan names it).
   (3) the kids upload route works (an episode uploaded on its day) (NOT MET: E06 failed). Otherwise WAIT.
 - **Recommendation: WAIT** (rule 2 and 3 not met). Re-check Dec 20 after Windsor YouTube is reconnected (blocked.md line added tonight).
 - **Coloring-book gate (D-089):** 0 subscribers (last known), ~0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
+
+## 2026-12-20 evening review -> proposal for Dec 21: Glow & Brow Lab Facebook (7th night), recommendation WAIT (Decision Desk decides tonight, D-110)
+Ranking, last 7 days (Dec 14-20; Windsor IG/FB 14-day pulls, TikTok 14-day account totals halved, YouTube subscriber_count; follows = net follower
+change Dec 13 -> Dec 20 rows; keyword DMs = 0 on every channel (dm_log); CEC left out, D-091 GTA page):
+| channel | views 7d | follows (net) | keyword DMs | follows + DMs per 1k |
+|---|---|---|---|---|
+| MSL YouTube | ~1,300 (Buffer/Analytics lag) | +4 (2 -> 6) | 0 | ~3.1 |
+| MSL Facebook | 8,290 impr | +4 (65 -> 69; FB rows swing) | 0 | 0.48 |
+| MSL Instagram | 6,233 | 0 (90 -> 90) | 0 | 0.00 |
+| MSL TikTok | ~2,600 (per-video views unreadable) | 0 | 0 | 0.00 |
+| GBL TikTok | ~2,700 (per-video views unreadable) | 0 (0 ever) | 0 | 0.00 |
+| **GBL Facebook** | **2,862 impr** | **0 (0 ever)** | **0** | **0.00** |
+| GBL Instagram | 20,548 | -3 (38 -> 35) | 0 | -0.15 |
+GBL Instagram is last only through follower losses; it is the biggest reach channel (tier A, PROVEN duel series) and not a changeover candidate.
+GBL Facebook stays the weakest real candidate (0 followers ever on 2,862 impressions; cross-posted GBL risers ran ~1x median 3 of 3).
+- **Three numbers (GBL FB):** 0 followers (net 0), 0 follows per 1,000 views, 0 keyword DMs / clicks per 1,000 views (7 days).
+- **Would change:** daily GBL FB posts become Nubbin & Tock re-cuts (own title card and caption, aimed at parents and grandparents); one bio line
+  "Now: Nubbin & Tock, a cozy family cartoon every day" + AI line. **Would keep:** name, handle, picture, banner, every old post.
+- **Risk:** ~0 money (0 sales ever). The real risk is the cartoon: no readable episode numbers since Dec 18 (E01-E04 0 views), and E06 and E07 were
+  not uploaded (Windsor YouTube 166686 signed out). Converting would feed a page with an unproven format and no working upload route.
+- **Evidence rule (convert is right when ALL hold):** (1) GBL FB 7-day follows + DMs per 1k = 0 on >= 2,000 impressions (MET: 0 on 2,862);
+  (2) at least one Nubbin & Tock episode reads >= 100 views or the channel gains >= 1 subscriber in a readable read (NOT MET: unreadable);
+  (3) the kids upload route works (an episode uploaded on its day) (NOT MET: E06 and E07 failed). Otherwise WAIT.
+- **Recommendation: WAIT** (rules 2 and 3 not met). Re-check the evening after Windsor YouTube 166686 is reconnected (blocked.md line open since Dec 19).
+- **Coloring-book gate (D-089):** 0 subscribers (last known), ~0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.

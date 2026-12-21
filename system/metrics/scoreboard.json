@@ -2,6 +2,52 @@
  "built": "2026-12-20",
  "days": 14,
  "board": {
+  "Calm Evening Club facebook": {
+   "page_median": 6,
+   "posts": 34,
+   "families": {
+    "duel_series": {
+     "n": 1,
+     "median_views": 0,
+     "best": 0,
+     "avg_watch_s": null,
+     "comments_per_1k": 1000.0,
+     "verdict": "TEST"
+    },
+    "host_story": {
+     "n": 1,
+     "median_views": 28,
+     "best": 28,
+     "avg_watch_s": null,
+     "comments_per_1k": 0.0,
+     "verdict": "TEST"
+    },
+    "list": {
+     "n": 1,
+     "median_views": 0,
+     "best": 0,
+     "avg_watch_s": null,
+     "comments_per_1k": 1000.0,
+     "verdict": "TEST"
+    },
+    "other": {
+     "n": 28,
+     "median_views": 1,
+     "best": 210,
+     "avg_watch_s": null,
+     "comments_per_1k": 0.0,
+     "verdict": "LOSING"
+    },
+    "product": {
+     "n": 3,
+     "median_views": 41,
+     "best": 193,
+     "avg_watch_s": null,
+     "comments_per_1k": 0.0,
+     "verdict": "PROVEN"
+    }
+   }
+  },
   "GBL facebook": {
    "page_median": 164,
    "posts": 37,
@@ -206,6 +252,20 @@
      "best": 9,
      "avg_watch_s": null,
      "comments_per_1k": 111.11,
+     "verdict": "TEST"
+    }
+   }
+  },
+  "gta_6_moments_ck instagram": {
+   "page_median": 114,
+   "posts": 1,
+   "families": {
+    "other": {
+     "n": 1,
+     "median_views": 114,
+     "best": 114,
+     "avg_watch_s": 4.3,
+     "comments_per_1k": 0.0,
      "verdict": "TEST"
     }
    }

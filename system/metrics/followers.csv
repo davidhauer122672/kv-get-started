@@ -71,3 +71,12 @@ date,page,channel,followers,net_change,follows_per_1k_views,dms_or_clicks_per_1k
 2026-12-19,GBL,tiktok,0,0,,,"Evening review 21:13 ET; 0 since start; per-video views data gap; 3-day account views 290; R15_TI19 5 likes 10.8 s avg, R66 4 likes 9.8 s"
 2026-12-19,MSL,youtube,6,2,8.4,,"Evening review 21:13 ET (Windsor subscriber_count 6, was 4); V03Y 239 views / 2 likes (Buffer 23:36 UTC); X22_YO19 and R18_YO19 0 (Buffer lag)"
 2026-12-19,NT,youtube,,,,,Evening review 21:13 ET; DATA GAP: Windsor youtube 166686 still sign_in_again (only MSL readable); NT_E06 NOT uploaded today (3 posting runs err:windsor-signin)
+2026-12-20,MSL,instagram,90,0,0.0,0.0,"Evening review 21:13 ET (Windsor followers_count, Dec 21 UTC row); net 0; day views 1,754 (W20 1,628 / F13 126 / D20 0 at ~1 h); 0 organic keyword comments; 0 keyword DMs (dm_log 7 runs)"
+2026-12-20,GBL,instagram,35,-1,-0.31,0.0,"Evening review 21:13 ET (Windsor followers_count); REAL DROP 36 -> 35 (4th straight daily loss: 38 -> 37 -> 36 -> 35) on a 3,271-view day with 0 recreates and 0 #ad in the feed (D20 1,702 / W20 1,569 / R25_IG20 not yet indexed); 0 organic keyword comments; 0 keyword DMs"
+2026-12-20,MSL,facebook,69,2,1.22,0.0,"Evening review 21:13 ET (Windsor page_follows Dec 21 row 69; Dec 20 row 75; FB rows swing, soft); day impressions 1,642 (D20_FA20 1,400 / W20_FA20 242); MSL_X22_FA19 now 4,989 impr"
+2026-12-20,CEC,facebook,1,0,,,Evening review 21:13 ET; GTA 6 Moments page (D-091); 0 impressions today
+2026-12-20,GBL,facebook,0,0,0.0,0.0,Evening review 21:13 ET; day impressions 360 (D20_FA20 190 / R50_FA20 170 / W20_FA20 0 at ~1 h); 0 followers lifetime
+2026-12-20,MSL,tiktok,2,0,,,"Evening review 21:13 ET (Dec 21 row 2; Dec 20 row 0 = data gap, no losses); per-video views 0 again (Windsor gap, 3rd night); 14-day account views 5,264"
+2026-12-20,GBL,tiktok,0,0,,,"Evening review 21:13 ET; 0 since start; per-video views data gap; W20_TI20 8 likes, R50_TI20 2 likes / 23% full watch"
+2026-12-20,MSL,youtube,6,0,,,"Evening review 21:13 ET (Windsor subscriber_count 6); W20_YO20 / F13_YO20 0 in Buffer (metrics not refreshed since send); D20_YO20 due 21:20"
+2026-12-20,NT,youtube,,,,,Evening review 21:13 ET; DATA GAP: Windsor youtube 166686 still sign_in_again (only MSL readable); NT_E07 NOT uploaded (err:windsor-signin), 2nd episode missed
