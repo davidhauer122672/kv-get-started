@@ -15,6 +15,15 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0h. (added 2026-12-21 18:16 UTC, score 11/12) MSL TikTok "Christmas week: 1 or 2 for each?" holiday habits duel, 62 s (5 rounds on a
+   Dec 21 -> Dec 25 calendar) or 20-23 s (3 rounds). Window closes Dec 25, so build for the next MSL TikTok slot after 0g (0g keeps the
+   Dec 21 18:24 UTC slot if it is already built). Joan labelled "Joan, 63 · AI character" (T-07). Our own moments, never the reference's list:
+   sofa vs walk to see the lights, mince pie at 10 PM vs warm mug + lamp, wrapping at midnight vs at 4 PM, phone on pillow vs in kitchen,
+   no water at the party vs a glass between drinks. Habits only, no claims, no product (D-109). "Comment 1 or 2" from second 2.
+   Proof: gwenparker.agelessfit "4 habits even at Christmas" 290K, 99x+ (2 d). Brief: system/spy/tiktok_trends/2026-12-21.md (Run 18:16 UTC, #1).
+0i. (added 2026-12-21 18:16 UTC, score 10/12) GBL TikTok "Brows vanish in Christmas photos? 1 or 2" Team 1 or 2 duel, 20-23 s, next GBL
+   TikTok slot (by Dec 24). Dee labelled "Dee · AI character". Black pencil / heavy powder / flash vs clear gel / soft brown strokes /
+   window light. Cosmetic only, no brands, no product. Proof: our photo/thinner-brow duels hold 13.5-20.1% full watch. Brief: same file, #2.
 0g. (added 2026-12-21 15:16 UTC, score 9/12) MSL TikTok "Not lazy. Just tired?" 1-or-2 duel, 62 s (5 rounds on a 7 AM -> 10 PM clock)
    or 20-23 s (3 rounds): next MSL TikTok slot (Dec 21 18:24 UTC). Joan labelled "Joan, 63 · AI character" (T-07). Our own moments,
    never the reference's lines: push through (third coffee, sofa scroll, big light at 9 PM) vs small reset (water + 5 min window
