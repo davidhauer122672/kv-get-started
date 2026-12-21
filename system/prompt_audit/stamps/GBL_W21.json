@@ -1,0 +1,20 @@
+{
+ "id": "GBL_W21",
+ "verdict": "PASS",
+ "audited_at": "2026-12-21T00:44Z",
+ "runtime_s": 10.0,
+ "pain_point": "brows look frizzy and flat by noon in winter",
+ "solution": "gentler habits shown as the better choice: a soft cotton pad instead of a rough towel, a cozy hat on cold walks instead of bare wind (plus 2 banked swaps: lukewarm water instead of a steamy blast, a spoolie brushed front instead of a blocky edge)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-10.0s of 10.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "d6deef8313066f446021051f7fead9fe57fa230ffa4d21aa5401e934719ef3ba",
+  "4fb33b1f32a6b51f18fc8118cae0e9aeb0c393b39095e0fdeaa822249c250496",
+  "b3cf1d4d5d537fb6882e078b21fe7b2ab75ee8caaddc62bb44d010f592e02cac",
+  "9c865c478eb5d2076155c2fb50039368e910809861e3a7670582e9d749f6a57d"
+ ]
+}

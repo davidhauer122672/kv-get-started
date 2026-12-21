@@ -1,0 +1,25 @@
+{
+ "id": "GBL_W21",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "b3cf1d4d5d537fb6882e078b21fe7b2ab75ee8caaddc62bb44d010f592e02cac",
+   "at": "2026-12-21T00:44Z"
+  },
+  {
+   "shot": "still2",
+   "sha": "9c865c478eb5d2076155c2fb50039368e910809861e3a7670582e9d749f6a57d",
+   "at": "2026-12-21T00:44Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "d6deef8313066f446021051f7fead9fe57fa230ffa4d21aa5401e934719ef3ba",
+   "at": "2026-12-21T00:45Z"
+  },
+  {
+   "shot": "clip2",
+   "sha": "4fb33b1f32a6b51f18fc8118cae0e9aeb0c393b39095e0fdeaa822249c250496",
+   "at": "2026-12-21T00:45Z"
+  }
+ ]
+}

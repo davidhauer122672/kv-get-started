@@ -1,0 +1,40 @@
+{
+ "id": "GBL_W21",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 15,
+ "pain_point": "brows look frizzy and flat by noon in winter",
+ "solution": "gentler habits shown as the better choice: a soft cotton pad instead of a rough towel, a cozy hat on cold walks instead of bare wind (plus 2 banked swaps: lukewarm water instead of a steamy blast, a spoolie brushed front instead of a blocky edge)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. LEFT character scrubs itself with a big rough striped towel, fur frazzled and sticking out, grumpy face; RIGHT character pats itself gently with a small soft white cotton pad, fur smooth and glossy, happy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights. A small open window behind them shows a snowy day with a cold breeze. LEFT character stands bare in the chilly gust, fur blown flat and messy, shivering comically; RIGHT character wears a tiny cozy knitted hat and scarf, fur soft and neat, cheerful smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brows frizzy by noon? 1 Rough towel vs 2 Soft cotton pad",
+   "prompt": "Pixar-style 3D animation, static camera. The left eyebrow character rubs itself harder and harder with the rough towel and its fur puffs into a wild frizz, it blinks in comic shock; the right character pats itself softly with the cotton pad, its fur stays smooth and it smiles. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "1 Cold wind vs 2 Cozy hat",
+   "prompt": "Pixar-style 3D animation, static camera. A chilly breeze blows through, the left eyebrow character's fur flattens and flaps and it shivers comically; the right character snuggles into its tiny knitted hat and scarf, its fur stays soft and it waves happily. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}

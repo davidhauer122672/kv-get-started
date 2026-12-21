@@ -1,0 +1,36 @@
+{
+ "id": "NT_E08",
+ "page": "NT",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 16,
+ "pain_point": "Tock's bells go ding-ding and wake up a tiny sleepy snow owl napping in the snowy garden tree, uh oh",
+ "solution": "Nubbin hums a soft lullaby and Tock rocks gently like a clock pendulum, the little owl falls back asleep with a happy smile",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Cute 3D animated movie style still, vertical 9:16, same two characters as the reference image (Nubbin the small round fluffy peach baby yeti with tiny blue snowflake mittens and rosy cheeks, and Tock the tiny brass alarm-clock wind-up robot with two bells on top, a friendly clock face, springy legs and a wind-up key on his back). In a cozy snowy village garden at dusk with soft falling snowflakes and warm window lights, a low snowy tree branch right beside them holds a tiny round fluffy white baby snow owl sleeping with its eyes closed. Nubbin and Tock stand in the snow below it looking up, Tock's bells mid-jingle. Bright warm colors, soft rounded shapes, child-friendly. No text, no logos, no real brands."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 3,
+   "line": "",
+   "on_screen": "Uh oh... The Sleepy Snow Owl!",
+   "prompt": "see clip 2 (single 15 s shot)"
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 12,
+   "line": "Shhh... sweet dreams!",
+   "on_screen": "",
+   "prompt": "Cute 3D animated movie style, vertical 9:16, gentle cartoon comedy, continuous shot, static camera. In a cozy snowy village garden at dusk with soft falling snow, Tock, the tiny brass alarm-clock robot, jumps and his two bells go ding-ding loudly, uh oh, and a tiny fluffy white baby snow owl on a low snowy branch pops one eye open and puffs up its feathers grumpily. Nubbin, the small round fluffy peach baby yeti, puts a mitten to his mouth, then hums softly and sways side to side, and Tock rocks gently left and right like a slow clock. The little owl yawns, smiles and snuggles back to sleep. Nubbin whispers happily: Shhh, sweet dreams! Both giggle quietly. Warm and cozy, soft rounded shapes, child-friendly, nothing scary, nobody is hurt. No text, no logos."
+  }
+ ]
+}

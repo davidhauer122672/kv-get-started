@@ -1,0 +1,22 @@
+{
+ "id": "MSL_W21",
+ "verdict": "PASS",
+ "audited_at": "2026-12-21T00:44Z",
+ "runtime_s": 15.0,
+ "pain_point": "raiding the kitchen at midnight and then lying awake feeling heavy",
+ "solution": "3 lighter late picks shown as the better choice: plain toast instead of salty instant noodles, a small bowl of yogurt instead of a big bowl of sugary cereal, apple slices instead of cheesy nachos (plus 1 banked swap: one small lamp instead of the big bright light)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-15.0s of 15.0s",
+  "est 20 credits (3 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "6bd89be5d60390e1f6282baf6782c5a6fda34c82fb5c7edc95ba22a1ef9a6d9e",
+  "dc415d09223e6049112a745067f8c8f0d950517fae14ce79c48afcdcc846b6c5",
+  "333945cf19302307fb157d1de8184abf3793d717441cc8b5a4d5f0ae0d05e1e7",
+  "22f2c4e2e9623d6f332cdaed6577fa1be5e795c55bad857cda96c1ca212243d4",
+  "36a0f16f5b82e5ceb663cdf54dbf8604519d5d5c5f15476b2a2bc59100eeb1f0",
+  "75d609dee8428fd15d1c74845e443b5469b13feab124579512159b6e2b1de442"
+ ]
+}

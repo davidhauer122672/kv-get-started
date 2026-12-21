@@ -1,0 +1,19 @@
+{
+ "id": "NT_E08",
+ "verdict": "PASS",
+ "audited_at": "2026-12-21T00:44Z",
+ "runtime_s": 15.0,
+ "pain_point": "Tock's bells go ding-ding and wake up a tiny sleepy snow owl napping in the snowy garden tree, uh oh",
+ "solution": "Nubbin hums a soft lullaby and Tock rocks gently like a clock pendulum, the little owl falls back asleep with a happy smile",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 3.0-15.0s of 15.0s",
+  "est 13 credits (2 new clips x 5 + 30% redo; 0 reused)"
+ ],
+ "prompt_sha256": [
+  "41c69fdd9f91296b66edaba55731c6b8f78b79c303b312f8dc00553f8f275b68",
+  "366fb3c145cfc705112cf0571b4e777cf7779e10f3ddac13b2f78f2f8e7ec14b",
+  "00c35eea9b7258289e986730c17d4fe2f540e068254457b9e8b8ad2282f1e030"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "MSL_W21",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 22,
+ "pain_point": "raiding the kitchen at midnight and then lying awake feeling heavy",
+ "solution": "3 lighter late picks shown as the better choice: plain toast instead of salty instant noodles, a small bowl of yogurt instead of a big bowl of sugary cereal, apple slices instead of cheesy nachos (plus 1 banked swap: one small lamp instead of the big bright light)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute round pink cartoon brain characters with big eyes and tiny arms sit side by side at a wooden kitchen table at night, cozy string lights and a crescent moon in the window behind. LEFT brain slurps from a huge steaming bowl of instant noodles, broth splashing, eyes wide and wired; RIGHT brain nibbles one slice of plain toast on a small plate, calm sleepy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 2,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute round pink cartoon brain characters with big eyes and tiny arms sit side by side at a wooden kitchen table at night, cozy string lights and a crescent moon in the window behind. LEFT brain sits behind a giant overflowing bowl of colorful sugary cereal, cereal everywhere, jittery face; RIGHT brain holds a small bowl of plain yogurt with a spoon, content sleepy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  },
+  {
+   "n": 3,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute round pink cartoon brain characters with big eyes and tiny arms sit side by side at a wooden kitchen table at night, cozy string lights and a crescent moon in the window behind. LEFT brain sits behind a huge tray of cheesy nachos with melted cheese strings, droopy heavy face; RIGHT brain has a small plate of fresh apple slices, happy relaxed face. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Kitchen raid at midnight? Swap 1: noodles for plain toast",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain slurps noodle after noodle, broth splashes and its eyes go wide and twitchy; the right brain takes a small bite of toast, closes its eyes and sways sleepily with a soft smile. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 2: sugary cereal for a small yogurt",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain shovels spoonful after spoonful of sugary cereal, bounces in its chair and can't sit still; the right brain eats one spoon of yogurt, gives a slow happy yawn and nods. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 3: nachos for apple slices",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain pulls a long cheesy nacho string, chews and slumps heavily onto the table; the right brain crunches one apple slice, smiles and stretches comfortably. Gentle playful cartoon motion, no speech, no text, no logos."
+  }
+ ]
+}
