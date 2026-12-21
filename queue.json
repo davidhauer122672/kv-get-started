@@ -13692,7 +13692,8 @@
   "tier": "A",
   "perfection_check": "3 stills each file checked (0.1/16/18.8 s): old burned hook/swap/end bands blurred and fully covered by new boxed text, hook on frame 1 in the safe zone, swap labels match each clip (first cut mislabeled cola as chips, re-cut 2-1-3-4 and fixed), AI label, end card last 3 s",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 08:24 ET posting run: qa_check PASS, labels OK; facebook Reel posted via Windsor (video 1431963298815862, post 102648042679059_1164272919850976); first comment skipped D-099"
   ],
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)",
   "channel": "facebook",
@@ -13700,7 +13701,7 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D21_d21x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D21_d21x_up.mp4",
   "platforms": {
-   "facebook": "pending",
+   "facebook": "ok:102648042679059_1164272919850976",
    "first_comment": "skip: D-099 no Facebook first comments"
   },
   "id": "MSL_D21_FA21",
@@ -14102,7 +14103,8 @@
   "tier": "A",
   "perfection_check": "3 stills per file checked (0.1/8/18.8 s): hook box frame 1 in the safe zone, one-line matchup bars, AI label, end card last 3 s, no cut-off text; 2 new Higgsfield matchups (towel/cotton pad 736b6934, cold wind/hat 5be4b8a1) + 2 banked raw clips (steam/lukewarm 71208024, blocky front/spoolie a9c698a1)",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 08:24 ET posting run: qa_check PASS, labels OK; instagram reel posted via Windsor (18185340163429035, AI label on, share_to_feed, thumb 1000 ms); first comment 18159381094548335"
   ],
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)",
   "packet": "GBL_W21",
@@ -14111,8 +14113,8 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_W21_d21_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_W21_d21_up.mp4",
   "platforms": {
-   "instagram": "pending",
-   "first_comment": "pending"
+   "instagram": "ok:18185340163429035",
+   "first_comment": "ok:18159381094548335"
   },
   "id": "GBL_W21",
   "reference": {
