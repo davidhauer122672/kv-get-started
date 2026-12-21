@@ -192,6 +192,25 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   0 Flow credits, no opportunity line used. Day 7 (Build Smart, "Collecting 4 estimates...") stays due.
   A manual fire right after (asking for the Day 7 AMA with text-on-still fallback) hit the same blocker: re-searched,
   still no Chrome/built-in browser/device tools, so even the fallback could not upload. 0 credits.
+- Dec 21 12:41 ET (daily task run, Mon, Day 7 Build Smart "4 estimates"): NOT posted (seventh miss), but most of the set
+  is built. This run DID reach David's Mac (device shell, Downloads granted) and Chrome (Flow + Facebook signed in).
+  Flow: 3 Veo 3.1 Lite clips x1 = 30 credits, jobsite still, all rendered in the Story project (Dec 21): F1 "Collecting
+  four estimates for your remodel? Here's how a construction PM compares them, so you're not just guessing." · F2 "Line
+  up three things. One, the same scope, written down. Two, the same materials, named." · F4 "Doing a remodel? I made a
+  free checklist: the twelve steps in the order the pros do them." + 3 Nano Banana 3 continuation stills (0 credits,
+  estimates on a jobsite table) downloaded to ~/Downloads/story_d7 (s1-s3.jpg); overlays o1a-o4b + F3 card built in
+  story_d7/build (F3 opportunity line: "Planning a build on the Treasure Coast? Reach out, and let's see how we can work
+  together." - not yet used on a posted frame). Continuation TTS lines planned: F1 "It comes down to three checks." ·
+  F2 "Three, what each bid leaves out. That's where the surprises hide." · F3 (TTS) "In the trades since 1985, a
+  construction PM since 2019, on builds up to about two and a half million. Planning a build on the Treasure Coast?
+  Reach out, and let's see how we can work together." · F4 "Reply CHECKLIST, and I'll send it right over."
+  Blockers: (1) ElevenLabs is SIGNED OUT in David's Chrome and the built-in browser; Google sign-in opens a popup the run
+  cannot see, the sign-in card was closed, and no sign-in arrived in ~20 min -> no Voice Changer/TTS, so nothing posted
+  (voice rule). (2) Chrome stopped saving Flow video downloads after the first (stills zip) download (likely the
+  "download multiple files" prompt on flow.google.com) -> the 3 clips are in Flow but not yet on disk; next run: allow
+  multiple downloads for flow.google.com or re-download from the clip edit page (Download > 720p).
+  Friend requests: none pending. Comments on David's posts/Stories: none new (notifications: page reels/likes only).
+  Followers 789. Next run: reuse today's 3 clips (0 new credits) once ElevenLabs is signed in.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
