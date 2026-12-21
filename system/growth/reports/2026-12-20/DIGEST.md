@@ -78,3 +78,6 @@ Agents ran as general-purpose agents reading their .claude/agents/cg-*.md files 
 - MSL_F13 (AI host Joan) is queued to MSL YT 14:20 Dec 20: against Part 6.4 (YouTube: no AI-host items); MSL-YT-2.
 - GBL TT follow promise vs D-083 wording (G-20261218-GBL-TT-2) needs one Decision Desk pick.
 - Chrome not connected today (spy, Story Day 7, all browser items blocked).
+
+## Duplicate firing 21:17 ET (02:17 UTC Dec 21)
+- Third firing of the Dec 20 council. No new APPROVED lines open in approved.md (only the standing D-096-PIN-1, IN PLACE). Sprints not re-run, reports and dashboard.json left as written; no live account changes made. The Dec 20 proposals still go to the CEO at 21:37 ET.
