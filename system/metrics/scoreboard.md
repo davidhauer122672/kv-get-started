@@ -2,6 +2,16 @@
 
 PROVEN = family median >= page median (n >= 3): fill slots from these first. LOSING = under half the page median: test lane only.
 
+## Calm Evening Club facebook: page median 6 views, 34 posts
+
+| family | n | median | best | avg watch s | comments/1k | verdict |
+|---|---|---|---|---|---|---|
+| product | 3 | 42 | 193 | - | 0.0 | PROVEN |
+| host_story | 1 | 28 | 28 | - | 0.0 | TEST |
+| other | 28 | 1 | 210 | - | 0.0 | LOSING |
+| duel_series | 1 | 0 | 0 | - | 1000.0 | TEST |
+| list | 1 | 0 | 0 | - | 1000.0 | TEST |
+
 ## GBL facebook: page median 164 views, 39 posts
 
 | family | n | median | best | avg watch s | comments/1k | verdict |
@@ -44,6 +54,12 @@ PROVEN = family median >= page median (n >= 3): fill slots from these first. LOS
 | host_product | 3 | 91 | 126 | 3.5 | 9.8 | TEST |
 | host_story | 2 | 72 | 134 | 5.5 | 13.99 | TEST |
 | product | 1 | 9 | 9 | - | 111.11 | TEST |
+
+## gta_6_moments_ck instagram: page median 114 views, 1 posts
+
+| family | n | median | best | avg watch s | comments/1k | verdict |
+|---|---|---|---|---|---|---|
+| other | 1 | 114 | 114 | 4.3 | 0.0 | TEST |
 
 ## Own risers (>= 3x page median, last 21 days): each gets a one-change double down
 

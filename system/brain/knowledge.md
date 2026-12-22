@@ -248,3 +248,19 @@ WATCH (not a lesson)
   explains it (P-034 evidence). Net -0.15 per 1k views over 7 days; small but steady.
 - 2026-12-20 · D-109 TEST slot MSL_F13 (Flow, Joan host reference): IG 126 / 3.9 s, the same short watch as earlier human-host posts.
 - 2026-12-20 · Keyword comments 0 and keyword DMs 0 on every channel (10th day). MSL FB reactions stay 0 even at 4,989 impressions.
+
+## Evening review 2026-12-21 (21:13 ET; Windsor IG/FB 14-day (plan cache), TikTok 14-day (per-video views 0 = data gap, 4th night), YouTube subscriber_count (MSL 7); Buffer YT metrics stale; kids channel read via Buffer 6b1712765ead0a865d4b0e11)
+PROVEN
+- 2026-12-21 · Transplant/host formats do not beat our duel series on either IG page (J5 closed): MSL IG d100_recreate n=11 median 112 / 3.5 s,
+  GBL IG n=5 125 / 3.1 s, host_story 72-200, vs duel_series MSL 526 / 9.0 s, GBL 1,546 / 11.1 s (scoreboard 2026-12-21). Matches D-109 C (no rule change).
+- 2026-12-21 · Evidence for the Dec 20 MSL FB cross-post lesson: MSL_D21_FA21 254 and MSL_W21_FA21 221 (1.7x / 1.5x the MSL FB median 152) make it 5 of 5.
+HELD
+- 2026-12-21 · TikTok watch splits by page on the same duel chassis: GBL 6.5-8.8 s avg (3-13 likes) vs MSL 3.2-4.2 s (0 likes) today (n=3 each);
+  re-judge over 7 days once per-video views read again (ck-ana-analyst).
+REJECTED
+- 2026-12-21 · 'Transplant arms (J5: other-niche T-formats / host split screens) can become a winner format' - rejected on 10+ days of median-under reads (above).
+WATCH (not a lesson)
+- 2026-12-21 · GBL IG gained +1 (35 -> 36) on a duel-only day, ending a 4-day loss run; GBL FB got its first follower ever.
+- 2026-12-21 · FB distribution failure again: GBL_D21_FA21 7 impressions at ~9 h (12:26 UTC), like MSL_JA19F / GBL_X19_FA19 on Dec 19.
+- 2026-12-21 · YouTube AI flag: Buffer shows isAiGenerated false on MSL_D20_YO20, W21_YO21, T21_YO21 although the posting runs logged 'true checked' (P-035).
+- 2026-12-21 · Keyword comments 0 on every channel (11th day); MSL DM reads failed all day (Windsor 20-message limit).
