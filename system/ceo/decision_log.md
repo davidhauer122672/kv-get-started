@@ -150,3 +150,15 @@
 | 2026-12-21 | CEO morning T-16 | GBL IG bio (G-20261220-GBL-IG-5) | DONE (passkey blocker gone): line 3 = 1-or-2 ask + free checklist, (#ad) kept; pins BLOCKED (web has no Pin) | approved.md; blocked.md | David in app (logged once) |
 | 2026-12-21 | CEO morning T-16 | GBL FB (G-20261220-GBL-FB-2) | (a) intro ends with the 10-second promise DONE; (c) button: no Follow/None option on FB, kept Message; (b) Featured carried to next Chrome run | approved.md | next CEO morning T-16 |
 | 2026-12-21 | CEO morning T-16 | P-023a archive Dg58io3hCZo | BLOCKED on web (no Archive in IG web menu); not deleted, not removed from grid (not the approved action) | blocked.md | David in app, or Desk approves grid removal |
+| 2026-12-21 | CEO evening T-07 | compliance | unlisted MSL YT oUByyph3etg + JtFWtFfK3X0 (AI hosts to camera, Part 6.4; G-20261221-MSL-YT-1); qa_check --queue Dec 22 21/21 PASS | Windsor youtube 166690 OK; qa output | none |
+| 2026-12-21 | CEO evening T-03 | Growth Council 2026-12-21 (47) | 40 APPROVED (7 with Brain change; credit items under the P-036 pace), 4 REJECTED (MSL-FB-2 possible David post, CEC-FB-1/-5 GTA task disabled, CEC-FB-2 Gadget Garage bio), 3 to Decision Desk (sign-ins) | approved.md lines; Windsor IG name coastal_key_treasure; GTA trigger disabled 21:41 UTC | production, posting, Chrome runs |
+| 2026-12-21 | CEO evening T-08 | page replies | 0 sent: no audience comments in 7 d on MSL/GBL IG and the 3 FB Pages | Windsor instagram + facebook_organic reads | none |
+| 2026-12-21 | CEO evening T-09 | pitches | 0 sent: Gmail connector is still dhauer968@ (in:sent check) | blocked.md | David reconnect |
+| 2026-12-21 | CEO evening T-11/T-12 | Story + leads | Tue Dec 22 = Property Playbook OWN hook, fallbacks DAVID-FB-5 / DAVID-FB-1; 0 Story leads, 0 CRE drafts | PROGRAM.md; lead desk commits | Story run |
+| 2026-12-21 | CEO evening T-17/T-18 | monetization, Threads/LinkedIn | nothing unlocked; channels unchanged (Threads = MSL, LinkedIn not connected) | monetization.md | none |
+| 2026-12-21 | CEO evening T-19 | CRE KPIs + Monday scorecard | all 0; lead desk SUCCEEDED 09:19 UTC Dec 22; blocker E18 unsent | cre/log.md | David (E18) |
+| 2026-12-21 | CEO evening T-05 | week Dec 22-28 | targets per channel; Higgsfield split MSL 6 / GBL 6 / kids 0 / GTA 0 / reserve 2 per day | balance 141.59 | production |
+| 2026-12-21 | CEO evening T-15 | org | no F grades; learning notes for PULSE, PRISM, EMBER (C) | scorecard.md | Growth Council |
+| 2026-12-21 | CEO evening T-13 | revenue & P&L | $0 recorded; CRE fees $0/$0/$0; report ceo/reports/2026-12-21.md | revenue_log, dm_log | none |
+| 2026-12-21 | CEO evening T-10 | product ladder | Soft-Brow Plan Canva build sheet + fit check (no cuts) | products/gbl_soft_brow_plan_canva_build.md | next run with Canva |
+| 2026-12-21 | CEO evening escalations | Higgsfield budget (MONEY); account identity (EXECUTIVE) | recommendation A on both | brief 2026-12-21 | David |

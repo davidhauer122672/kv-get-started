@@ -3211,3 +3211,22 @@ MSL TT 2 (0) · GBL TT 0 · MSL YT 7 (+1) · NT YT unreadable. Follows per 1k to
 **Tests:** no running A/B; **J5 closed: transplant arms LOSE** (lesson promoted). MSL_F13 Flow test 2 of 3 reads below/at median.
 **G5 (tier A):** MSL FB 'Fridge raid at midnight, part 4' native double down + MSL_W21 one-change remake, both Dec 23 (D22 slots already filled).
 **Proposals to the Decision Desk:** P-035 YouTube AI flag (3 more Shorts false), P-036 off-ledger Higgsfield spend 357.7 (141.59 left), kids #8 GBL TikTok WAIT; P-034 evidence +1.
+
+## Week of Dec 22-28: per-channel targets and credit split (CEO T-05, Mon Dec 21, evening run fired late 2026-12-22 04:2x ET)
+Credits: Higgsfield balance **141.59** (read 09:2x UTC Dec 22; month 2,858 of 3,000) after 357.7 off-ledger credits on Dec 21 (P-036). Approved monthly
+budget is not raised (money = David). Split to Dec 31 (~14/day): **MSL 6/day, GBL 6/day, Nubbin & Tock 0 (no paid renders while uploads fail,
+D-112 (11)), GTA 6 Moments 0 (clip task disabled Dec 21), reserve 2/day** for one retake. Everything else is 0-credit: double downs,
+re-cuts, banked clips, Flow manifest footage (Flow lane B keeps 20-40 Flow credits/day). If the balance falls below 60 before Dec 31 (the
+marketing-team and Gadget Garage tasks David added Dec 21 also draw on it), production switches to 0-credit re-cuts only and the brief says so.
+| channel | 7-day target (Dec 22-28) | basis |
+|---|---|---|
+| MSL IG | 3 posts/day >= 1,000 views on duel days; 7 d views >= 12,000; followers 90 -> 95 | MSL-IG-1 target; duels avg 1,253 |
+| MSL FB | each X22 double down >= 1,500 viewers at 24 h; followers 78 -> 95 | MSL-FB-1 |
+| MSL TT | countdown duels full-watch >= 20%; followers 2 -> 10 | PULSE C grade, MSL-TT-1 |
+| MSL YT | 7 d views >= 4,500 with 0 AI-host videos public; subs 7 -> 12 | MSL-YT-1/-3 (2 AI-host Shorts unlisted tonight) |
+| GBL IG | duel-only; followers 36 -> 40; >= 1 keyword DM per 1,000 views | GBL-IG-1, P-034 |
+| GBL FB | duel-only (GBL-FB-1); followers 1 -> 5 | GBL-FB-1 |
+| GBL TT | 22.9 s benchmark >= 23% full; first 5 followers | GBL-TT-4 |
+| Nubbin & Tock | E06-E08 live (Buffer route), 0 new renders | GBL-YT-1/-4 |
+| David FB Story | 7 of 7 days posted (fallback rules DAVID-FB-1/-5) | missed Dec 19-21 |
+| money path | first keyword DM from a feed comment (0 so far) | D-109 A |

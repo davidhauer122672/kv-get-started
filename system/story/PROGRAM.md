@@ -327,6 +327,11 @@ How it shows up:
   Coastalkey set); Thu Dec 24 Build Smart frame 1 stays the approved stacked hook (G-20261220-DAVID-FB-4, "Treasure Coast homeowner? POV: you
   hired a construction PM..."); Christmas Day Fri Dec 25 = one calm Property Playbook set, no offer line. No fees, legal, insurance, tax or price
   advice; at most one soft CTA.
+- Tue Dec 22 NEXT RUN (CEO T-11, set 2026-12-22 04:3x ET after the Dec 21 run rendered Day 7 clips but did not post: ElevenLabs signed out):
+  post the Property Playbook set below ("Renting your shop or office on the Treasure Coast? Here's when owning starts to make sense.", reply
+  OWN). If its voiced set is not ready by 14:00 ET, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set instead
+  (approved G-20261221-DAVID-FB-5), and if no voice is available at all use the silent-frame fallback (G-20261221-DAVID-FB-1): same frames,
+  on-screen text only, no voiceover. Keep frames on local owner topics only (G-20261221-DAVID-FB-3). No prices, rates, financing, tax or legal advice.
 - Build Smart (tonight, Mon Dec 21), NEW Dec 21 spy hook: frame 1 "Collecting 4 estimates for your remodel? Here's how a construction PM compares
   them." Frame 2 the three things to line up in plain words (same scope written down, same materials named, what each bid leaves out); frame 3
   credentials card; last frame the CHECKLIST reply ask. Proof: TAMKO Roofing Strong Alliance ad running 153 d ("homeowners are collecting more

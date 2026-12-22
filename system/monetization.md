@@ -72,3 +72,4 @@ descriptor COASTAL KEY PROPERTY, support phone 352-232-0279, website coastalkey-
 system/brand/GBL_rate_card.md, prices await David), Stripe Payment Links for existing own products (no store plan, D-097).
 No account numbers are kept in this repo.
 
+| 2026-12-21 (evening, ran 2026-12-22 04:2x ET) | all | counts vs thresholds (Brain evening review followers.csv): MSL IG 90, GBL IG 36, MSL FB 78, GBL FB 1, GTA FB 1, MSL TT 2, GBL TT 0, MSL YT 7, NT YT unreadable (Windsor 166686 sign_in_again), Threads = MSL account, LinkedIn not connected | nothing newly unlocked; no enrollment possible; no new escalation |
