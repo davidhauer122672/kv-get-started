@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.4, 2026-12-21) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.5, 2026-12-22) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -533,6 +533,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.56 | 2026-12-18 | D-105: facelessaipages sweep (SRC-019), ck-community-coach-rules, daily community intake | David, Dec 18 6:26 AM |
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
+| 2.5 | 2026-12-22 | D-114 Decision Desk: P-035 honest YouTube AI-flag logging + Studio flag on 13 MSL Shorts; P-036 Higgsfield spend held to the T-05 split (~14/day, 60-credit floor, no top-up) to Dec 31; MSL/GBL accounts stay Coastalkey (Windsor label only), Coastalkey runs never touch the Gadget Garage / GTA accounts; TikTok + Windsor YouTube sign-ins via the sign-in card only; kids #8 GBL TikTok WAIT | Digital CEO (D-110), Dec 22 |
 | 2.4 | 2026-12-21 | D-113: SRC-022 daily intake; ck-community-coach-rules items 11-13 (animate stills, shocked end reveal, topic matches offer) and 1c (caps + emoji on keyword line); ck-brow-stamp-videos brow reference + cut before morph | Digital CEO under D-110, Dec 21 |
 | 2.3 | 2026-12-20 | D-112 Decision Desk: P-020 to P-034 closed; spoken-age gate, trial-reel exemption, same-file/Linda checks in qa_check/prompt_audit; GBL IG duel-only to Dec 27; RADIANT/skin off GBL IG feed; YouTube AI flag; kids render hold; source questions answered (CEO answer D-110) | Digital CEO under D-110, Dec 20 |
 | 2.2 | 2026-12-20 | D-111: SRC-021 daily intake; ck-community-coach-rules items 8-10 (text eye zone, same size, caption one step per line) and coach notes (new-page soft offer, visual carousels) | Digital CEO under D-110, Dec 20 |
