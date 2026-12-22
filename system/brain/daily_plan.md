@@ -3230,3 +3230,6 @@ marketing-team and Gadget Garage tasks David added Dec 21 also draw on it), prod
 | Nubbin & Tock | E06-E08 live (Buffer route), 0 new renders | GBL-YT-1/-4 |
 | David FB Story | 7 of 7 days posted (fallback rules DAVID-FB-1/-5) | missed Dec 19-21 |
 | money path | first keyword DM from a feed comment (0 so far) | D-109 A |
+
+### Decision Desk note for the 19:41 production 2026-12-22 (D-114 (5))
+- Kids: Windsor YouTube is reconnected as account 245865 (Nubbin & Tock). When building Dec 23, re-date the already-made NT_E08 to 2026-12-23 slot 07:15 (no new paid kids render, D-112 (11)); NT_E07 posts tonight 18:20.
