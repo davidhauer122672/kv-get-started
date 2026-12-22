@@ -1240,6 +1240,207 @@
    "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line.",
    "source": "spy 2026-12-22 (7-day sweep)",
    "rank": 13
+  },
+  {
+   "id": "VH-1222-M10",
+   "url": "https://www.instagram.com/reel/DhOLfwthB9m/",
+   "creator": "lena.livewell.longevity (AI content, #syntheticperformer, 456K followers)",
+   "bucket": "Health Short Form (mobility / core at home 50+)",
+   "posted": "2026-12-21",
+   "length_s": 37,
+   "hook_text": "'I'm [torso icon, lower abs red] 58' top-centre + small caps 'LOWER ABS AT HOME' under it; word-by-word caption mid-frame; '3x20' black pill bottom-centre",
+   "hook_spoken": "I'm 58 and this is how I work my lower abs at home.",
+   "beats": [
+    {
+     "t": "0-7.0",
+     "seen": "fit brunette woman (58 label) in plum sports bra + leggings lies on a cream rug in front of a tan leather sectional, warm wood-panelled room; doing alternating leg raises",
+     "framing": "static wide, side-on, floor level, whole body in frame",
+     "text": "top: 'I'm [icon] 58' + 'LOWER ABS AT HOME'; mid: word-by-word white caption; bottom: '3x20' pill",
+     "spoken": "I'm 58 and this is how I work my lower abs at home. Just a mat and my couch. No gym."
+    },
+    {
+     "t": "7.0-12.2",
+     "seen": "move 1: lifts one leg, reaches both arms back overhead, lowers slowly",
+     "framing": "same static wide (cut on move change)",
+     "text": "top label -> 'LOWER ABS + CORE'; mid caption; '3x20' pill",
+     "spoken": "Lift one leg and reach both arms back. Slow on the way down."
+    },
+    {
+     "t": "12.2-16.8",
+     "seen": "move 1 reps continue, no speech",
+     "framing": "same static wide",
+     "text": "label + '3x20' (no caption)",
+     "spoken": ""
+    },
+    {
+     "t": "16.8-23.0",
+     "seen": "move 2: hips up off the rug, one knee pulled in, upper back flat",
+     "framing": "same static wide",
+     "text": "top label -> 'LOWER ABS' (17.5 s); mid caption",
+     "spoken": "Bring your hips up and one knee in, and keep your upper back pressed into the mat."
+    },
+    {
+     "t": "23.0-30.0",
+     "seen": "move 3: one leg up, both arms over the head, alternating sides",
+     "framing": "same static wide",
+     "text": "top label -> 'OBLIQUES + LOWER ABS'; mid caption",
+     "spoken": "One leg up, both arms over your head. 20 each side, three rounds."
+    },
+    {
+     "t": "30.0-34.2",
+     "seen": "move 4: feet up on the couch seat, crunch reaching outside then inside the leg",
+     "framing": "same static wide",
+     "text": "top label -> 'FULL CORE'; mid caption",
+     "spoken": "Feet (on) the couch. Reach outside the leg, then inside."
+    },
+    {
+     "t": "34.2-37.1",
+     "seen": "move 4 reps continue under the end card",
+     "framing": "same static wide",
+     "text": "mid: 'Comment CORE' (large white bold) + 'for my at-home ab routine' (small) replaces the caption; label + pill stay",
+     "spoken": "(end card, no new line read)"
+    }
+   ],
+   "script": [
+    "I'm 58 and this is how I work my lower abs at home.",
+    "Just a mat and my couch. No gym.",
+    "Lift one leg and reach both arms back.",
+    "Slow on the way down.",
+    "Bring your hips up and one knee in, and keep your upper back pressed into the mat.",
+    "One leg up, both arms over your head.",
+    "20 each side, three rounds.",
+    "Feet (on) the couch.",
+    "Reach outside the leg, then inside.",
+    "[end card] Comment CORE for my at-home ab routine.",
+    "(read from burned word-by-word captions sampled every 0.15 s; '(on)' inferred)"
+   ],
+   "caption": "'#ad #syntheticperformer' / 'I'm 58. This is how I work my lower abs at home. No gym, just a mat and my couch. 🔥' / 'Here are the 5 moves in this video 👇' / numbered 🔥 move list with cues (CTA on the end card)",
+   "sales_tactic": "keyword comment CORE for the at-home ab routine (DM lead magnet); #ad affiliate account",
+   "psych_trigger": "identification + surprise (age label on a very fit body), simplicity ('just a mat and my couch'), numbered-move completion",
+   "pain": "no gym / no time, a soft lower belly at 50+",
+   "solution": "4 floor moves at home with the couch as the only prop (shown from 7 s)",
+   "emotion": "surprise, aspiration, 'I can do that'",
+   "interaction_ask": "comment keyword",
+   "music": "voiceover over a soft background track (use a licensed equivalent)",
+   "text_style": "white bold sans word-by-word caption mid-frame (black shadow); top torso icon with red target zone + small white caps zone label; black rounded '3x20' pill bottom-centre; end card 'Comment CORE' white heavy + small subline",
+   "cut_rhythm": "one static wide floor-level camera; jump cut at each move change (~5-7 s), 4 moves + CTA",
+   "our_version": "Labeled cast woman, different race/look (age label 58 on screen only), modest activewear, different living room with a different-coloured sofa; same side-on floor shot, same 4 moves in order, same top zone label + icon, word caption, '3x20' pill, end card at 34 s. Spoken hook without age: 'This is how I work my lower abs at home. Just a mat and my couch. No gym.' Keyword ROUTINE (free at-home core routine; CORE only if an EverSell trigger exists).",
+   "views": 37756,
+   "likes": 1235,
+   "comments": 533,
+   "shares": 714,
+   "ig_seen_dec22": {
+    "likes": 1235,
+    "comments": 533,
+    "reposts": 49,
+    "sends": 665,
+    "time": "~22:50 UTC"
+   },
+   "vh": {
+    "views": 37756,
+    "likes": 1199,
+    "comments": 519,
+    "outlier": "0.8 (VH score)"
+   },
+   "interaction_score": 6042,
+   "comments_per_1k": 14.12,
+   "is_per_1k": 160.0,
+   "d076": "pass",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed (the reference is #ad); the feed offer is the FREE routine for the keyword. D-112(1): the reference speaks 'I'm 58' - ours keeps 58 only as the on-screen label, never spoken or in the caption.",
+   "source": "ck-viral daily run Dec 22 evening (17:47 ET): new passer since the 09:20 UTC run",
+   "rank": 14
+  },
+  {
+   "id": "VH-1222-M11",
+   "url": "https://www.instagram.com/reel/DhK9iEzB6sW/",
+   "creator": "lena.livewell.longevity (AI content, #syntheticperformer, 456K followers)",
+   "bucket": "Health Short Form (mobility / core at home 50+)",
+   "posted": "2026-12-20",
+   "length_s": 31,
+   "hook_text": "'I'm [torso icon] 58' top-centre + 'LOWER ABS' small caps; word-by-word caption low-centre over the mat; '20x a day' black pill at the bottom",
+   "hook_spoken": "So if you can do this move 20 times a day, your lower belly starts to feel tighter.",
+   "beats": [
+    {
+     "t": "0-6.4",
+     "seen": "fit brunette woman (58 label), white sports bra + red leggings, seated on a black mat on a lawn terrace with sea/hill view, hands behind, legs up doing wide scissor open-close",
+     "framing": "static, front-on, slightly high, full body",
+     "text": "top: 'I'm [icon] 58' + 'LOWER ABS'; low-centre word caption; '20x a day' pill",
+     "spoken": "So if you can do this move 20 times a day, your lower belly starts to feel tighter."
+    },
+    {
+     "t": "6.4-15.7",
+     "seen": "move 2: seated knee tucks with a twist side to side",
+     "framing": "same static front-on (jump cut)",
+     "text": "top label -> 'OBLIQUES + WAIST'; caption to 11.8 s, then reps without text",
+     "spoken": "20 of these a day and your waist feels stronger. Like more solid."
+    },
+    {
+     "t": "15.7-21.3",
+     "seen": "move 3: seated alternating leg extensions / bicycles",
+     "framing": "same static front-on",
+     "text": "top label -> 'FULL CORE'; caption",
+     "spoken": "Do this one 20 times and you'll feel the middle of your abs actually working."
+    },
+    {
+     "t": "21.3-27.0",
+     "seen": "move 4: seated single straight-leg raises out to the side",
+     "framing": "same static front-on",
+     "text": "top label -> 'HIP FLEXORS + LOWER ABS'; caption",
+     "spoken": "And 20 of these: your hip flexors get stronger too. I'm 58."
+    },
+    {
+     "t": "27.0-31.1",
+     "seen": "move 4/1 reps continue under the end card",
+     "framing": "same static front-on",
+     "text": "mid: 'Comment CORE' (large white bold) + 'for my at-home ab routine'; word caption continues below",
+     "spoken": "Comment CORE and I'll send you my short at-home ab routine."
+    }
+   ],
+   "script": [
+    "So if you can do this move 20 times a day, your lower belly starts to feel tighter.",
+    "20 of these a day and your waist feels stronger.",
+    "Like more solid.",
+    "Do this one 20 times and you'll feel the middle of your abs actually working.",
+    "And 20 of these: your hip flexors get stronger too.",
+    "I'm 58.",
+    "Comment CORE and I'll send you my short at-home ab routine.",
+    "(read from burned word-by-word captions sampled every 0.15 s)"
+   ],
+   "caption": "'#ad #syntheticperformer' / 'I'm 58. If you can do these 20 times a day… your core will feel it. 🔥' / 'No gym. Just a mat, my backyard terrace, and 4 moves.' / 'Here are the 4 moves in this video 👇' / numbered 🔥 list",
+   "sales_tactic": "keyword comment CORE for a short at-home ab routine (DM lead magnet); #ad affiliate account",
+   "psych_trigger": "identification (age reveal at the end), simple dose ('20 times a day'), outcome promise per move, open loop to the routine",
+   "pain": "soft lower belly / weak middle at 50+",
+   "solution": "4 seated mat moves, 20 a day (shown from 0 s)",
+   "emotion": "aspiration, 'that's doable'",
+   "interaction_ask": "comment keyword",
+   "music": "voiceover over soft background track (licensed equivalent)",
+   "text_style": "same template as VH-1222-M10: top torso icon + zone label, white bold word caption (low-centre here), black pill '20x a day', end card 'Comment CORE'",
+   "cut_rhythm": "one static front-on camera; jump cut per move (5-9 s); 4 moves + CTA",
+   "our_version": "Labeled cast woman, different race/look, modest activewear, different outdoor terrace (garden or patio, not sea view); same front-on seated mat shot and 4 moves in order. Claim lines replaced (6.2): 'your lower belly starts to feel tighter' -> 'you'll feel your lower abs working'; 'waist feels stronger / hip flexors get stronger' -> 'you'll feel it in your sides' / 'you'll feel it at the front of your hips'. 'I'm 58' line dropped (label only). Keyword ROUTINE.",
+   "views": 52402,
+   "likes": 1097,
+   "comments": 432,
+   "shares": 443,
+   "ig_seen_dec22": {
+    "likes": 1097,
+    "comments": 432,
+    "reposts": 27,
+    "sends": 416,
+    "time": "~22:55 UTC"
+   },
+   "vh": {
+    "views": 52402,
+    "likes": 1085,
+    "comments": 428,
+    "outlier": "1.1 (VH score)"
+   },
+   "interaction_score": 4586,
+   "comments_per_1k": 8.24,
+   "is_per_1k": 87.5,
+   "d076": "pass",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed (the reference is #ad); the feed offer is the FREE routine for the keyword. D-112(1): the reference speaks 'I'm 58' - ours keeps 58 only as the on-screen label, never spoken or in the caption.",
+   "source": "ck-viral daily run Dec 22 evening (17:47 ET): new passer since the 09:20 UTC run",
+   "rank": 15
   }
  ],
  "shortfall": "GBL: 1 new reference (VH-1222-G1). Beauty bucket's 37 passers are already packed, ken.remedie celebrity reels, giveaways, or 2-minute Target product hauls. VH-1222-M9 (1976 / turning 50) also fits GBL Facebook. GBL IG is duel-only to Dec 27 (D-112(8)); fill other GBL test slots from refs/2026-12-20.json (VH-1220-G1..G4). MSL: 9 packs (8 + 1 TOP reserve). No pure sleep reference passes again.",
@@ -1287,5 +1488,6 @@
   "@live_longer_lab / @animated.health talking-head animations: 4th day cold.",
   "Pure sleep topics: still no D-076 passer in Mind & Sleep Lab or Health Short Form (sleep only as a list item)."
  ],
- "spy_append": "Spy 2026-12-22 (7-day ViralHunter sweep + IG breakdowns) appended SPY-20261222-1..4 to MSL (ranks 10-13). SPY-20261222-1/-2/-3 are one creator template ('68.' + stacked lines + yellow Comment ENERGY): use as the MSL double-down. GBL: no new pass."
+ "spy_append": "Spy 2026-12-22 (7-day ViralHunter sweep + IG breakdowns) appended SPY-20261222-1..4 to MSL (ranks 10-13). SPY-20261222-1/-2/-3 are one creator template ('68.' + stacked lines + yellow Comment ENERGY): use as the MSL double-down. GBL: no new pass.",
+ "evening_append": "17:47 ET re-run: ViralHunter re-read (Beauty 1,363 / Health Short Form 3,000 / Mind & Sleep Lab 703 / Calm Evening Club 402, 21 d, outlier). 156 D-076 passers; 2 new since the 09:20 UTC run, both lena.livewell.longevity at-home core reels (Dec 20, Dec 21) -> VH-1222-M10 (14.1 comments/1k) and VH-1222-M11 (8.2/1k), appended as ranks 14-15 so the morning order holds. Same creator template ('I'm 58' + torso zone icon + word caption + reps pill + Comment CORE end card): use M10 as a double-down if a STRONG/ROUTINE slot opens. GBL: still no new pass."
 }
