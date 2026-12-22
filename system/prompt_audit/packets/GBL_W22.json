@@ -1,0 +1,52 @@
+{
+ "id": "GBL_W22",
+ "page": "GBL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 8,
+ "pain_point": "brows look dry and frizzy in the dry heated air of winter",
+ "solution": "gentler winter habits shown as the better choice: a small humidifier instead of sitting in the hot heater blast (plus 3 banked swaps: a normal mirror instead of the magnifying mirror, brushing up with a spoolie instead of combing flat, a satin pillowcase instead of rough cotton)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and tiny arms) on a white marble vanity counter in a blush-pink bathroom with soft bokeh lights and a little Christmas garland. LEFT character sits right in front of a hot heater vent blowing dry air, fur dry, crinkly and sticking out, grumpy squint; RIGHT character sits beside a small round humidifier puffing a soft cloud of mist, fur soft, glossy and neat, happy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Brows dry and frizzy all winter? Swap 1: heater blast for a humidifier",
+   "prompt": "Pixar-style 3D animation, static camera. The dry heater air keeps blowing at the left eyebrow character, its fur crinkles and puffs out and it squints grumpily; the right character leans into the soft cool mist from the little humidifier, its fur stays soft and shiny and it wiggles happily. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 2: magnifying mirror for a normal mirror",
+   "prompt": "REUSE banked 0b980d08 (Dec 19 clip, 0 credits)"
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 3: combing flat for brushing up",
+   "prompt": "REUSE banked 967c8610 (Dec 19 clip, 0 credits)"
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 4: rough pillow for a satin pillowcase",
+   "prompt": "REUSE banked ae93b4e7 (Dec 19 clip, 0 credits)"
+  }
+ ]
+}

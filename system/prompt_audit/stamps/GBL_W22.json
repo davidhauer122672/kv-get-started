@@ -1,0 +1,21 @@
+{
+ "id": "GBL_W22",
+ "verdict": "PASS",
+ "audited_at": "2026-12-22T00:48Z",
+ "runtime_s": 20.0,
+ "pain_point": "brows look dry and frizzy in the dry heated air of winter",
+ "solution": "gentler winter habits shown as the better choice: a small humidifier instead of sitting in the hot heater blast (plus 3 banked swaps: a normal mirror instead of the magnifying mirror, brushing up with a spoolie instead of combing flat, a satin pillowcase instead of rough cotton)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-20.0s of 20.0s",
+  "est 6 credits (1 new clips x 5 + 30% redo; 3 reused)"
+ ],
+ "prompt_sha256": [
+  "eb2953a05d21efd39e8bfbc1362664d475013d4aaa5bca5d86dbba2eead5f5a5",
+  "9da6b64aa9b0a3449e2fa79730e5ebc8a6b324fdcf255f52de4fee567c00d649",
+  "3ba520350a79fd75941171908b6229268e9b9d98bfad82b61f5cd58b7408f1fd",
+  "941e56bdb33598d9cb892dab95d4c26496444b6bc1dd3c89930018d28deb4701",
+  "9329b1b412e1cffe8343d3ae66ff2ec0c52ad95023a9ca1e62b913089ae2f80f"
+ ]
+}

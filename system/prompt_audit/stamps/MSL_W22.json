@@ -1,0 +1,21 @@
+{
+ "id": "MSL_W22",
+ "verdict": "PASS",
+ "audited_at": "2026-12-22T00:48Z",
+ "runtime_s": 20.0,
+ "pain_point": "holiday cookie grazing late at night and then lying awake wired",
+ "solution": "lighter late picks shown as the better choice: a few clementine slices instead of a tin of frosted cookies (plus 3 banked swaps: warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of cheesy nachos)",
+ "block": [],
+ "fix": [],
+ "info": [
+  "pain at 0.0s; solution 5.0-20.0s of 20.0s",
+  "est 6 credits (1 new clips x 5 + 30% redo; 3 reused)"
+ ],
+ "prompt_sha256": [
+  "84a0e537cf271b34bbaecfb2581eadf0ff651f20d69dc3154be7e5e31f85c018",
+  "c99bbc062462df0a4deef684a828b840841c1153fc094b4cb3fdfec36b2231e8",
+  "52dae1a377d5ae21fe232bf398ec280eedd53a525529294e2829b3511b34cc9a",
+  "6d735bfa45fe06988921a0d92ff72cdaa3f137aa998d4293167fd64b657fd45b",
+  "cc2e011be0464623ee7259e6a2077f117044539a4b12e705955711cdf5f3a2be"
+ ]
+}

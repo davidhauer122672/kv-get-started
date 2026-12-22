@@ -1,0 +1,52 @@
+{
+ "id": "MSL_W22",
+ "page": "MSL",
+ "platform": "higgsfield",
+ "model": "grok_video_v15_lite",
+ "speed": 1.0,
+ "keyword": null,
+ "ad": false,
+ "budget_credits": 8,
+ "pain_point": "holiday cookie grazing late at night and then lying awake wired",
+ "solution": "lighter late picks shown as the better choice: a few clementine slices instead of a tin of frosted cookies (plus 3 banked swaps: warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of cheesy nachos)",
+ "stills": [
+  {
+   "n": 1,
+   "prompt": "Pixar-style 3D cartoon, vertical 9:16, same look as the reference image. Two cute round pink cartoon brain characters with big eyes and tiny arms sit side by side at a wooden kitchen table at night, cozy string lights, a small Christmas tree with warm lights in the corner and a crescent moon in the window behind. LEFT brain sits behind a huge open tin of frosted Christmas cookies and candy canes, sugar crumbs everywhere, eyes wide and wired; RIGHT brain holds a small bowl of peeled clementine slices, calm sleepy smile. Characters in the middle third, empty space above and below. No text, no logos, no brand names on packaging."
+  }
+ ],
+ "clips": [
+  {
+   "n": 1,
+   "role": "pain",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Holiday snack raid at 10 PM? Swap 1: cookie tin for clementine slices",
+   "prompt": "Pixar-style 3D animation, static camera. The left brain grabs frosted cookie after frosted cookie from the tin, crumbs fly and it bounces wide-eyed in its chair; the right brain pops one clementine slice into its mouth, closes its eyes and sways sleepily with a soft smile. Gentle playful cartoon motion, no speech, no text, no logos."
+  },
+  {
+   "n": 2,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 2: marshmallow cocoa for warm milk",
+   "prompt": "REUSE banked 21cc676a (Dec 20 MSL_W20 clip, 0 credits)"
+  },
+  {
+   "n": 3,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 3: salty pretzels for walnuts",
+   "prompt": "REUSE banked 96e50e18 (Dec 20 MSL_W20 clip, 0 credits)"
+  },
+  {
+   "n": 4,
+   "role": "solution",
+   "duration_s": 5,
+   "line": "",
+   "on_screen": "Swap 4: nachos for apple slices",
+   "prompt": "REUSE banked c5f03a90 (Dec 21 MSL_W21 clip, 0 credits)"
+  }
+ ]
+}

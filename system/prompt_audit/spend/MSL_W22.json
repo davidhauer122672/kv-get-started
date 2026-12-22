@@ -1,0 +1,15 @@
+{
+ "id": "MSL_W22",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "cc2e011be0464623ee7259e6a2077f117044539a4b12e705955711cdf5f3a2be",
+   "at": "2026-12-22T00:48Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "84a0e537cf271b34bbaecfb2581eadf0ff651f20d69dc3154be7e5e31f85c018",
+   "at": "2026-12-22T00:48Z"
+  }
+ ]
+}

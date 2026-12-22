@@ -1,0 +1,15 @@
+{
+ "id": "GBL_W22",
+ "takes": [
+  {
+   "shot": "still1",
+   "sha": "9329b1b412e1cffe8343d3ae66ff2ec0c52ad95023a9ca1e62b913089ae2f80f",
+   "at": "2026-12-22T00:48Z"
+  },
+  {
+   "shot": "clip1",
+   "sha": "eb2953a05d21efd39e8bfbc1362664d475013d4aaa5bca5d86dbba2eead5f5a5",
+   "at": "2026-12-22T00:48Z"
+  }
+ ]
+}
