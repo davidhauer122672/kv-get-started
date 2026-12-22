@@ -31,6 +31,7 @@ age. **Win = sound posts average at least 2x the control's views per post.** Ver
 | 2026-12-19 | MSL, GBL | - | - | - | - | no run: the Dec 19 firing was delayed to Dec 20 14:11 UTC; all IG slots left on Buffer/Windsor |
 | 2026-12-20 | MSL, GBL | - | - | - | - | not tested: web route has no sound picker (Dec 16) and David has not chosen the Drive/phone option; all IG slots left on Buffer/Windsor |
 | 2026-12-21 | MSL, GBL | - | - | - | - | not tested (D-110): Buffer IG audio still needs Facebook Login reconnect (rechecked 12:41 ET, both channels); no holds, all IG slots left on Buffer/Windsor |
+| 2026-12-22 | MSL, GBL | - | - | - | - | not tested (D-110): Buffer IG audio still needs Facebook Login reconnect (rechecked 18:26 ET, both channels; run fired late at 18:22 ET); no holds, all IG slots left on Buffer/Windsor |
 
 ## Notes
 - 2026-12-16 web_no_audio. instagram.com Create > Post editor (checked 12:25 ET with GBL_R50's file, draft discarded,
