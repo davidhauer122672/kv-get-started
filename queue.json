@@ -13802,7 +13802,8 @@
   "tier": "A",
   "perfection_check": "3 stills each file checked (0.1/16/18.8 s): old burned hook/swap/end bands blurred and fully covered by new boxed text, hook on frame 1 in the safe zone, swap labels match each clip (first cut mislabeled cola as chips, re-cut 2-1-3-4 and fixed), AI label, end card last 3 s",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 21:24 ET posting run: qa_check PASS; YouTube Short via Buffer 6b29df49b3b57be55d10d871, sent, isAiGenerated true checked after posting (D-112.7), madeForKids false, public, People & Blogs, cover 1000 ms; caption ends 'General education, not medical advice.'"
   ],
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)",
   "channel": "youtube",
@@ -13810,7 +13811,7 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D21_d21x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D21_d21x_up.mp4",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b29df49b3b57be55d10d871"
   },
   "id": "MSL_D21_YO21",
   "crosspost_of": "MSL_D21",
@@ -14454,7 +14455,8 @@
   "tier": "A",
   "perfection_check": "3 stills per file checked (0.1/16/18.8 s): old hook/bar bands blurred and covered by new boxed text, old AI line fully hidden (band widened), hook frame 1 in the safe zone, matchup labels match the clips, AI label, end card last 3 s",
   "history": [
-   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid"
+   "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
+   "2026-12-21 21:24 ET posting run: qa_check PASS, labels OK (AI label on, not branded, caption_tiktok, no product); tiktok sent via Buffer (post 6b29df3e57f52dcb11f12801, status sending at check, cover 1000 ms)"
   ],
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)",
   "channel": "tiktok",
@@ -14462,7 +14464,7 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D21_d21x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D21_d21x_up.mp4",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "ok:buffer:6b29df3e57f52dcb11f12801"
   },
   "id": "GBL_D21_TI21",
   "crosspost_of": "GBL_D21",
@@ -14692,7 +14694,8 @@
    "2026-12-20 19:41 production (Brain, cloud): built for the Dec 21 D-109 grid",
    "2026-12-21 18:23 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 not available (configured youtube accounts now 242291 and 166690), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E08_up.mp4 3.13 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect",
    "2026-12-21 19:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
-   "2026-12-21 20:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect"
+   "2026-12-21 20:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
+   "2026-12-21 21:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
