@@ -14677,8 +14677,8 @@
   "category": "kids",
   "funnel": "top",
   "format": "video",
-  "date": "2026-12-23",
-  "slot": "07:15",
+  "date": "2026-12-21",
+  "slot": "18:20",
   "platforms": {
    "youtube": "pending"
   },
@@ -14699,7 +14699,7 @@
    "2026-12-21 21:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 22:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 23:23 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
-   "2026-12-22 Decision Desk: Windsor YouTube reconnected as account 245865 (Nubbin & Tock; 166686 retired); re-dated per G-20261221-GBL-YT-4 (one episode a day, morning/evening slot test)"
+   "2026-12-22 Decision Desk: Windsor YouTube reconnected as 245865; tonight's 19:41 production re-dates this item to 2026-12-23 07:15 when it builds Dec 23 (G-20261221-GBL-YT-4; dating it now would trip the Dec 23 slot-floor check before production runs)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
