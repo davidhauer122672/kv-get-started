@@ -14695,7 +14695,8 @@
    "2026-12-21 18:23 ET posting run: qa_check PASS, kids rules OK (no product, no link, no comment call, made_for_kids true); Windsor upload_video refused: account 166686 not available (configured youtube accounts now 242291 and 166690), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route (YouTube Studio, NT_E08_up.mp4 3.13 MB, Made for Kids yes, AI yes, Film & Animation, Public) or a Windsor YouTube reconnect",
    "2026-12-21 19:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 20:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
-   "2026-12-21 21:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect"
+   "2026-12-21 21:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
+   "2026-12-21 22:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
