@@ -4,28 +4,30 @@
   {
    "page": "MSL",
    "platform": "facebook",
-   "queue_id": null,
-   "format_id": "",
-   "family": "other",
+   "queue_id": "MSL_X22_FA19",
+   "format_id": "A01",
+   "family": "duel_series",
    "hook": "kitchen raid at 10 pm again? \ud83c\udf4c four late-night swaps our car",
    "posted": "2026-12-19",
    "views": 5073,
    "x_median": 33.4,
    "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept",
+   "source_file": "v/MSL_X22_nk_up.mp4"
   },
   {
    "page": "MSL",
    "platform": "facebook",
-   "queue_id": null,
-   "format_id": "",
-   "family": "other",
+   "queue_id": "MSL_D20_FA20",
+   "format_id": "A01",
+   "family": "duel_series",
    "hook": "fridge raid before bed? \ud83c\udf4c pumpkin seeds over sour gummies, a",
    "posted": "2026-12-20",
    "views": 4808,
    "x_median": 31.6,
    "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept",
+   "source_file": "v/MSL_D20_d20x_up.mp4"
   },
   {
    "page": "GBL",
@@ -182,6 +184,24 @@
    "x_median": 3.4,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+  },
+  {
+   "page": "GBL",
+   "platform": "tiktok",
+   "tiktok_id": "7721407111304924429",
+   "queue_id": null,
+   "format_id": "",
+   "family": "duel_series",
+   "hook": "brow pencil going on too harsh?",
+   "posted": "2026-12-21",
+   "views": null,
+   "reach": 178,
+   "length_s": 22.9,
+   "full_watch_pct": 23.3,
+   "avg_watch_s": 11.6,
+   "likes": 2,
+   "role": "G-20261221-GBL-TT-4: GBL TT reference for 20-23 s cross-posts (frame-1 tool-pain question, 4 v 4 objects, \"Team 1 or Team 2?\" end); judge 20-23 s files vs 23.3% full / 11.6 s avg; provisional until its 48 h reach is re-read (drop if under the page median)",
+   "double_down": "one change only (D-106)"
   }
  ]
 }

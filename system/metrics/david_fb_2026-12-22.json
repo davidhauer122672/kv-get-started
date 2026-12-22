@@ -1,0 +1,18 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "COMPASS nightly snapshot attempt, read-only Chrome, 2026-12-22 ~18:15 ET",
+  "item": "G-20261213-DAVID-FB-5; G-20261221-DAVID-FB-2 (follows_7d/unfollows_7d fields)",
+  "note": "Counts only. NO DATA: /professional_dashboard/insights/overview returned 'This Page Isn't Available'; Chrome extension then disconnected (3 retries over ~2 min). Every metric null. Last known: 800 followers end of Dec 20 (david_fb_2026-12-20.json). No David Story row for Dec 22 in posts_log.csv or system/story/PROGRAM.md at read time. Kit subscribers 0 on Dec 22 (implement step, app.kit.com; trial banner 'Upgrade - 6 days left').",
+  "date": "2026-12-22",
+  "followers_total": null,
+  "views_7d": null,
+  "views_prior_7d": null,
+  "reach_7d": null,
+  "reach_prior_7d": null,
+  "follows_7d": null,
+  "unfollows_7d": null,
+  "profile_visits_7d": null,
+  "story_frame_views": null,
+  "posts": null,
+  "kit_checklist_signups": 0
+}

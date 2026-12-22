@@ -52,15 +52,28 @@ def rows(args):
     for r in load(args.get('--fb')):
         out.append(dict(platform='facebook', page=page(r.get('account_name')), ts=r.get('post_created_time'), cap=r.get('post_message_oneline'),
                         views=max(r.get('post_video_views') or 0, r.get('post_impressions_unique') or 0), likes=r.get('post_reactions_total') or 0,
-                        comments=r.get('post_comments_total') or 0, shares=0, saves=0, watch_s=None))
+                        comments=r.get('post_comments_total') or 0, shares=0, saves=0, watch_s=None, post_id=r.get('post_id')))
     for r in load(args.get('--tt')):
         if not r.get('video_create_datetime'): continue
         out.append(dict(platform='tiktok', page=page(r.get('account_name')), ts=r.get('video_create_datetime'), cap=r.get('video_caption'),
                         views=r.get('video_views') or 0, likes=r.get('video_likes') or 0, comments=r.get('video_comments') or 0,
                         shares=0, saves=0, watch_s=None, full_watch=r.get('video_full_watched_rate')))
+    fbmap = {}  # G-20261221-MSL-FB-5: FB rows resolve by FB post id -> posts_log post_code (queue id) + format_id
+    try:
+        import csv
+        for row in csv.DictReader(open(os.path.join(ROOT, 'posts_log.csv'))):
+            for pid in re.findall(r'post (\d+_\d+)', row.get('notes') or ''):
+                fbmap[pid] = row
+    except Exception:
+        pass
+    qid = {i.get('id'): i for i in q}
     for r in out:
         it = qmap.get(first_line(r['cap']), {})
         r['queue_id'] = it.get('id'); r['format_id'] = it.get('format_id') or ''
+        if r['platform'] == 'facebook' and r.get('post_id') in fbmap:
+            row = fbmap[r['post_id']]; src = qid.get(row.get('post_code'), {})
+            r['queue_id'] = row.get('post_code') or r['queue_id']
+            r['format_id'] = row.get('format_id') or src.get('format_id') or qid.get(src.get('crosspost_of'), {}).get('format_id') or r['format_id']
         r['family'] = family(r['cap'], r['format_id'])
         r['hook'] = first_line(r['cap'])
     return out
@@ -115,4 +128,8 @@ if __name__ == '__main__':
     if '--write' in a:
         json.dump(dict(built=str(dt.date.today()), days=days, board=board), open(os.path.join(ROOT, 'system/metrics/scoreboard.json'), 'w'), indent=1)
         open(os.path.join(ROOT, 'system/metrics/scoreboard.md'), 'w').write(text)
-        json.dump(dict(built=str(dt.date.today()), risers=risers), open(os.path.join(ROOT, 'system/viral/own_risers.json'), 'w'), indent=1)
+        try:  # keep approved manual entries (role 'G-...', e.g. G-20261221-GBL-TT-4) across rebuilds
+            keep = [r for r in json.load(open(os.path.join(ROOT, 'system/viral/own_risers.json'))).get('risers', []) if str(r.get('role', '')).startswith('G-')]
+        except Exception:
+            keep = []
+        json.dump(dict(built=str(dt.date.today()), risers=risers + keep), open(os.path.join(ROOT, 'system/viral/own_risers.json'), 'w'), indent=1)

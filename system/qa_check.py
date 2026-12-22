@@ -236,6 +236,53 @@ def d108_checks(q, frm):
                     E.append(f"D-108 Flow orphan {it['id']} ({d} {it.get('page')} {it.get('channel')} {it.get('slot')}): made and paid for but not queued")
     return E
 
+GC1221 = '2026-12-23'  # Growth Council items approved 2026-12-21 (CEO, T-03), applied from the Dec 23 build
+
+def _item_set(cap):
+    """The foods/habits a swap or duel names: the 'a, b and c vs d, e and f' sentence, as a normalized set."""
+    m = re.search(r'([^.?!\n]*\bvs\.?\b[^.?!\n]*)', cap or '', re.I)
+    if not m: return frozenset()
+    s = re.sub(r'[^\w\s,]', ' ', m.group(1).lower())
+    parts = re.split(r',|\band\b|\bvs\b|\bor\b', s)
+    return frozenset(p.strip() for p in parts if len(p.strip()) > 2)
+
+def growth_checks(q, frm):
+    """G-20261221 rules: MSL TT repeat guard (MSL-TT-3, ERROR) + series follow line (warn); MSL YT max 1 swap/duel/list post
+    a day (MSL-YT-3, ERROR); GBL FB never 'DM us' (GBL-FB-2, ERROR); GBL IG duels carry a 'Send this to ...' line (GBL-IG-2, warn)."""
+    E, W = [], []
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'system')); from viral_scoreboard import family
+    except Exception:
+        family = None
+    live = [i for i in q if _live(i)]
+    for i in live:
+        d = i.get('date') or ''
+        if d < max(frm, GC1221): continue
+        ch = channels(i); c = ch[0] if len(ch) == 1 else None; p = i.get('page')
+        cap = i.get('caption_tiktok') if c == 'tiktok' and i.get('caption_tiktok') else (i.get('caption') or '')
+        if p == 'MSL' and c == 'tiktok':
+            s = _item_set(cap)
+            fam = i.get('crosspost_of') or i.get('id')
+            for o in live:
+                if o is i or o.get('page') != 'MSL' or channels(o) != ['tiktok'] or (o.get('crosspost_of') or o.get('id')) == fam: continue
+                try: gap = (dt.date.fromisoformat(d) - dt.date.fromisoformat(o.get('date') or '')).days
+                except Exception: continue
+                os_ = _item_set(o.get('caption_tiktok') or o.get('caption') or '')
+                if 0 <= gap <= 7 and len(s) >= 4 and os_ and len(s & os_) / len(s | os_) >= 0.75:  # same foods/habits (first part carries the hook words)
+                    E.append(f"G-20261221-MSL-TT-3 repeat guard {i.get('id')} {d}: same item set as {o.get('id')} ({o.get('date')}) on MSL TikTok within 7 days")
+            if re.search(r'Snack Duel', cap) and not re.search(r'Follow for Snack Duel', cap):
+                W.append(f"G-20261221-MSL-TT-3 follow line {i.get('id')} {d}: Snack Duel caption should end 'Follow for Snack Duel #N+1 tomorrow'")
+        if p == 'GBL' and c == 'facebook' and re.search(r'\bDM us\b', cap, re.I):
+            E.append(f"G-20261221-GBL-FB-2 {i.get('id')} {d}: 'DM us' on GBL Facebook (use 'comment BROWS on our Instagram @glowandbrowlab')")
+        if p == 'GBL' and c == 'instagram' and family and family(cap, i.get('format_id') or '') == 'duel_series' and not re.search(r'\bSend this to\b', cap, re.I):
+            W.append(f"G-20261221-GBL-IG-2 send line {i.get('id')} {d}: GBL IG duel without a warm 'Send this to ...' line")
+    if family:
+        for d in sorted({i.get('date') for i in live if (i.get('date') or '') >= max(frm, GC1221)}):
+            sw = [i.get('id') for i in live if i.get('date') == d and i.get('page') == 'MSL' and channels(i) == ['youtube']
+                  and (family(i.get('caption') or '', i.get('format_id') or '') in ('duel_series', 'list') or re.search(r'\bswaps?\b', i.get('caption') or '', re.I))]
+            if len(sw) > 1: E.append(f'G-20261221-MSL-YT-3 MSL YouTube {d}: {sw} from the swap/duel/list family (max 1 a day; fill with a movement riser re-cut)')
+    return E, W
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     if '--queue' in args:
@@ -252,4 +299,7 @@ if __name__ == '__main__':
     if '--queue' in args:
         for e in daily_caps(items): print('ERROR', e); bad += 1
         for e in d108_checks(q, frm): print('ERROR', e); bad += 1
+        gE, gW = growth_checks(q, frm)
+        for e in gE: print('ERROR', e); bad += 1
+        for w in gW: print('warn ', w)
     sys.exit(1 if bad else 0)

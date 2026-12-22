@@ -3283,3 +3283,45 @@ marketing-team and Gadget Garage tasks David added Dec 21 also draw on it), prod
 
 ### Decision Desk note for the 19:41 production 2026-12-22 (D-114 (5))
 - Kids: Windsor YouTube is reconnected as account 245865 (Nubbin & Tock). When building Dec 23, re-date the already-made NT_E08 to 2026-12-23 slot 07:15 (no new paid kids render, D-112 (11)); NT_E07 posts tonight 18:20.
+
+## Growth Council directives for the 19:41 production (approved items, Growth Council run 2026-12-22 17:46 ET)
+Approved 2026-12-21 by the CEO (T-03 / D-110), applied from the **Dec 23 build** (tonight's 19:41). D-109, D-110, D-112, D-114 win over every line.
+Every brief keeps hook_id/emotion/interaction_ask/perfection_check (D-086). Full text: system/growth/reports/2026-12-21/cg-*.md; status: approved.md.
+**Gate change tonight (qa_check --queue, from Dec 23):** ERROR MSL TT repeat guard (same foods/habits >= 75% within 7 d), ERROR > 1 swap/duel/list post a day on MSL YT,
+ERROR "DM us" in a GBL FB caption; warn GBL IG duel without "Send this to ...", warn Snack Duel TT caption without "Follow for Snack Duel #N+1 tomorrow".
+**Sprint finding:** the Dec 20/21 briefs did not reach the Dec 22 files (YT got 4 swap lists, GBL TT files are 20 s not 9-10 s, IG captions lack the own-list reward
+and send line). Production reads THIS block item by item and ticks it in the ledger.
+- **MSL IG:** 19:24 ET = standing DOUBLE DOWN (reorder remake of the best riser of the last 48 h, order + frame-1 question only; remake only originals >= 72 h old
+  where possible); top 2 risers DhK5QbRhvc9 / DhNeQIfqkbf as Trial Reels with a fresh hook overlay (new file) (MSL-IG-1). Persistent top card from second 3 of every
+  duel: "Comment 1 or 2 -> we DM you this exact list, free" (MSL-IG-2). Countdown cover: cartoon-brain frame, big "#N", "Snack Duel", brand v2, set on every upload
+  (MSL-IG-3). Dec 23 TEST slot: "Twelve nights of bad sleep. Nobody asked what my evenings look like." inside the duel shell, no age label (MSL-IG-4). 12:24 ET slot
+  carries the countdown or riser remake for 3 days; under 300 at 24 h all 3 days -> CEO moves it to 21:00 ET (MSL-IG-5).
+- **MSL FB:** X22 chain Dec 24-27 at 12:2x-13:2x UTC, one change a day; HARBOR's read: the repeat that KEPT the four swaps (D20_FA20 4,813) beat the one with new
+  swaps (256): keep the swaps, change hook/order/background; chain stops after two days in a row under 500 at 24 h (MSL-FB-1). Dec 26 TEST = FB cross-post of the
+  SPY-20261221-3 MSL IG recreate only if the IG lane renders it inside the MSL-IG-2 rules (MSL-FB-4).
+- **MSL TT:** Dec 23-28 2 of 3 slots = "12 Snack Duels of Christmas #N" 10 s TikTok cut (both foods on frame 1 with 1/2 labels, payoff by s 4, end card "Snack Duel
+  #N+1 tomorrow · Follow"); no 20-23 s 4-swap lists on TT (MSL-TT-1). Dec 23 (or first free 13:22 ET) 61+ s item = adopt_next 0g "Not lazy. Just tired?" 5 rounds
+  7 AM -> 10 PM, locked cast only (Joan + Ray, cast.md age labels on screen only, no "Mia") (MSL-TT-2).
+- **MSL YT:** max 1 swap/duel/list a day (qa ERROR); 10:20 slot Dec 23-24 = no-host G5 double down of 4GXr2Y65N_c (crunch swap), one change each, body-only,
+  1/2/3 ask, AI flag (MSL-YT-2). Dec 23 10:20 = SPY-20261221-2 recreate "Started at 63 / Never looked back" with a locked cast age label, shot from behind/wide,
+  no speech, no host to camera (MSL-YT-4). No movement file for a slot -> 0-credit re-cut of an own movement riser, never the IG/FB swap cross-post (MSL-YT-3).
+- **GBL IG:** duel-only to Dec 27 at 08:20/13:20/20:20 ET, 20:20 test closed (keep) (GBL-IG-3). "1"/"2" triggers show ON in money_path.csv since Dec 20 (AURORA); the
+  caption may keep "Comment 1 or 2 ... free 7-Day Soft-Brow Checklist" only after the DM test from an account that never commented passes; until then the ask is
+  "Comment BROWS" (GBL-IG-1, Brain change). One follow line: "Follow for a 10-second brow fix every day" (GBL-IG-4). Dec 28 TEST: hairline duel, habit only, no
+  powder product/name/price/link; HAIRLINE only if in KEYWORDS_LIVE (GBL-IG-5). Every duel caption carries a warm "Send this to the friend who ..." line (GBL-IG-2).
+- **GBL TT:** every GBL TT duel Dec 23-28: last caption line + end card "Comment 1 or 2: tomorrow's 10-second video shows the fix for your pick 👇"; next day opens
+  "Yesterday's duel: 1 or 2?" (0 comments -> "Yesterday's duel: here's why 2 wins"; never an invented vote) (GBL-TT-1). Dec 23-24 riser layer: 10 s recreate of
+  7720293916033043725, hook "Shaky hands, uneven brows?", habit only, no product (GBL-TT-2). TikTok files are the 9-10 s cut, not the 20 s IG file; 20-23 s files are
+  judged against 7721407111304924429 (23.3% full / 11.6 s, own_risers.json) (GBL-TT-4).
+- **GBL FB:** duel-only Dec 23-28, all 3 slots duel cross-posts; GBL_F03 goes to TT only (GBL-FB-1). Caption ends "Team 1 or Team 2? Comment 1 or 2 here 👇" +
+  "Free 7-Day Soft-Brow Checklist: comment BROWS on our Instagram @glowandbrowlab"; Story text the same, never "DM us" (GBL-FB-2). Follow line only "Follow for a
+  10-second brow fix every day" (GBL-FB-5). 21:13 review: GBL_D21_FA21 collapse confirmed (10 impr at ~35 h): log file/length/first frame/hash vs the IG/TT file and
+  the last 7 days of GBL FB; next GBL FB slot gets a fresh export (new cover_offset_ms + first-frame text) (GBL-FB-4).
+- **Flags for the posting runs / Decision Desk tonight:** (1) Dec 22 missed slots: no GBL IG or GBL FB post and no MSL IG post went out on Dec 22 ET through ~18:00
+  (MSL_W22 + MSL_R09D22 still "pending"; Mac offline overnight); no MSL YT post Dec 22. (2) Buffer post 6b2affaee4cc67a486c7d8f6, an 8-image GBL "FREE GUIDE: Brow
+  Rescue" carousel due Dec 23 03:15 UTC, has no brief in the repo and breaks GBL-FB-1 (duel-only), G-20261213-GBL-FB-1 (no carousels), the GBL TT list stop and the
+  D-112 (10) follow line: move it to draft (never delete) before 03:15 UTC. (3) A second off-topic Coastalkey text post on the MSL FB Page (Dec 22 05:41 UTC,
+  _1165029623108639), posted directly on Facebook ~00:40 ET: trace the job, no deletion until its owner is known (G-20261221-MSL-FB-2 was rejected for that reason).
+- **Browser results today (Chrome):** CEC-FB-3 DONE (3 caption edits), GBL-YT-2 DONE (channel visible + searchable, E01 not found by topic), DAVID-FB-4 DONE (Kit 0).
+  BLOCKED: GBL-FB-3 Featured (extension disconnected on the Page switch), CEC-FB-4 (Content Rewards sign-in). The extension was disconnected at ~23:35 UTC; Chrome
+  Facebook may be left acting as the Glow & Brow Lab Page: the next Chrome run checks the active profile first and switches back to David.
