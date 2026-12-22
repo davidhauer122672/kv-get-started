@@ -954,6 +954,292 @@
    "d076": "pass",
    "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line.",
    "rank": 9
+  },
+  {
+   "id": "SPY-20261222-1",
+   "url": "https://www.instagram.com/reel/Dg_sZ8pMwga/",
+   "creator": "marcus.steele.coach (AI content, 203K followers)",
+   "bucket": "Health Short Form (energy / active aging, 60s male host)",
+   "posted": "2026-12-16",
+   "length_s": 15,
+   "hook_text": "'68.' (bold white, centre) over shirtless silver-haired man filming a selfie in a lit night rooftop pool",
+   "hook_spoken": "(no speech; music only)",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "host 60s, shirtless, wet, in a rooftop pool at night, city lights and palms behind, holds the phone selfie-style and smiles at camera",
+     "framing": "handheld selfie, arm-length, slight tilt, low angle",
+     "text": "'68.' bold white, centre of frame",
+     "spoken": "(music)"
+    },
+    {
+     "t": "2.5-5.5",
+     "seen": "host turns, looks over shoulder at the skyline, splashes",
+     "framing": "handheld selfie, wider",
+     "text": "adds line 2 under it: 'My wife went to bed at 9 😴'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "5.5-8.5",
+     "seen": "host faces camera, grins, gestures at the water",
+     "framing": "handheld selfie, waist-up",
+     "text": "adds line 3: 'I went for a swim 🤩'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "8.5-15",
+     "seen": "host laughs, wipes face, points at camera on the last beat",
+     "framing": "handheld selfie, waist-up, small dance moves",
+     "text": "adds line 4: 'Still want nights like this?' (white) + line 5 'Comment ENERGY ⚡' (yellow); all 5 lines stay to the end",
+     "spoken": "(music)"
+    }
+   ],
+   "script": [
+    "(text) 68.",
+    "(text) My wife went to bed at 9 😴",
+    "(text) I went for a swim 🤩",
+    "(text) Still want nights like this?",
+    "(text) Comment ENERGY ⚡"
+   ],
+   "caption": "'My wife went to bed at 9. 😴 / So I went for a swim… alone. 😂🌙 / Look, I'm not saying every couple should be up at midnight... I'm saying you should have the energy to choose. / Most people my age a...' (story -> lesson -> keyword)",
+   "sales_tactic": "keyword ENERGY (DM funnel to his program); the lesson in caption (\"have the energy to choose\")",
+   "psych_trigger": "humour + envy (the partner asleep, he is out living), age-defiance, identification (60s)",
+   "pain": "feeling too tired for anything after 9 pm",
+   "solution": "energy to choose your evening (implied: his routine)",
+   "emotion": "humour, pride, envy",
+   "interaction_ask": "comment ENERGY + question 'Still want nights like this?'",
+   "music": "trending track (platform library; use a licensed track)",
+   "text_style": "white bold rounded sans with soft shadow, centred stack mid-lower frame; CTA line yellow",
+   "cut_rhythm": "one continuous take, text lines added at ~0 / 2.5 / 5.5 / 8.5 s",
+   "our_version": "Ray or another labeled male cast member (different race/look, 60s), different night pool or a lit dock/beach; same 5 lines and timings ('68.' label only, never in caption/speech); caption: 'My wife went to bed at 9. So I went for a swim... alone. Not saying every couple should be up at midnight. Saying you should have the energy to choose. Comment ENERGY and I'll send the free 5-minute evening routine.' Keyword ENERGY (live).",
+   "script_status": "complete (text-only reel)",
+   "views": 683787,
+   "likes": 33300,
+   "comments": 1712,
+   "shares": 12765,
+   "ig_seen_dec22": {
+    "likes": 33300,
+    "comments": 1712,
+    "reposts": 765,
+    "sends": 12000
+   },
+   "vh": {
+    "views": 683787,
+    "likes": 25553,
+    "comments": 1249,
+    "outlier": "36x"
+   },
+   "interaction_score": 80155,
+   "is_per_1k": 117.2,
+   "comments_per_1k": 2.5,
+   "d076": "pass",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line.",
+   "source": "spy 2026-12-22 (7-day sweep)",
+   "rank": 10
+  },
+  {
+   "id": "SPY-20261222-2",
+   "url": "https://www.instagram.com/reel/DhNSj7GsfKz/",
+   "creator": "marcus.steele.coach (AI content, 203K followers)",
+   "bucket": "Health Short Form (energy / active aging, 60s male host)",
+   "posted": "2026-12-21",
+   "length_s": 15,
+   "hook_text": "'68.' (bold white, centre) over shirtless silver-haired man dancing toward a selfie camera in a brick loft",
+   "hook_spoken": "(no speech; music 'Rm6 · TFOO')",
+   "beats": [
+    {
+     "t": "0-1.5",
+     "seen": "host 60s, shirtless, leans into a selfie, arm reaching to the lens, brick loft with tall window and plant",
+     "framing": "handheld selfie, very close, low angle",
+     "text": "'68.' bold white centre",
+     "spoken": "(music)"
+    },
+    {
+     "t": "1.5-4.5",
+     "seen": "host pulls back, sings along, mock-shocked face",
+     "framing": "handheld selfie, chest-up",
+     "text": "adds: 'Told to act my age 🙄'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "4.5-8.5",
+     "seen": "host dances, hands clap and wave in front of the lens",
+     "framing": "propped/selfie, waist-up",
+     "text": "adds: 'So I did 🤩'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "8.5-15",
+     "seen": "host keeps dancing, eyes closed grin, turns his back on the last beat",
+     "framing": "waist-up, static",
+     "text": "adds: 'Want this energy at 68?' (white) + 'Comment ENERGY ⚡' (yellow); all lines stay",
+     "spoken": "(music)"
+    }
+   ],
+   "script": [
+    "(text) 68.",
+    "(text) Told to act my age 🙄",
+    "(text) So I did 🤩",
+    "(text) Want this energy at 68?",
+    "(text) Comment ENERGY ⚡"
+   ],
+   "caption": "'Finish this sentence for me 👇 / \"At your age, you should…\" / I've heard them all: \"…slow down.\" 🐢 \"…be careful.\" ⚠️ \"…take it easy.\" \"…act your age.\" 🙄 / My answer is always the same. 😏🕺 / What's the ...' (fill-in-the-blank comment bait)",
+   "sales_tactic": "keyword ENERGY (DM) + fill-in-the-blank comment bait in caption",
+   "psych_trigger": "defiance of an age stereotype, identification, open loop (\"my answer is always the same\")",
+   "pain": "being told to slow down / act your age",
+   "solution": "energy and joy at any age (his routine)",
+   "emotion": "defiance, joy, humour",
+   "interaction_ask": "comment ENERGY + finish the sentence 'At your age, you should...'",
+   "music": "'Rm6 · TFOO' trending track (use a licensed equivalent)",
+   "text_style": "white bold rounded sans, centred stack; CTA line yellow",
+   "cut_rhythm": "one continuous take, lines added at ~0 / 1.5 / 4.5 / 8.5 s",
+   "our_version": "Labeled cast member (man or woman, different race/look, 60s), different loft/living room; same lines and timings ('68.' on-screen label only; 'Want this energy at 68?' stays on-screen, never spoken/captioned). Caption keeps the fill-in-the-blank list word for word, ends 'Comment ENERGY and I'll send the free 5-minute morning routine.'",
+   "script_status": "complete (text-only reel)",
+   "views": 422582,
+   "likes": 18400,
+   "comments": 1036,
+   "shares": 4187,
+   "ig_seen_dec22": {
+    "likes": 18400,
+    "comments": 1036,
+    "reposts": 438,
+    "sends": 3749
+   },
+   "vh": {
+    "views": 422582,
+    "likes": 17110,
+    "comments": 952,
+    "outlier": "20.8x"
+   },
+   "interaction_score": 36141,
+   "is_per_1k": 85.5,
+   "comments_per_1k": 2.45,
+   "d076": "pass",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line.",
+   "source": "spy 2026-12-22 (7-day sweep)",
+   "rank": 11
+  },
+  {
+   "id": "SPY-20261222-3",
+   "url": "https://www.instagram.com/reel/DhJ7Qi5Mf8K/",
+   "creator": "marcus.steele.coach (AI content, 203K followers)",
+   "bucket": "Health Short Form (energy / morning routine, 60s male host)",
+   "posted": "2026-12-21",
+   "length_s": 15,
+   "hook_text": "'68.' (bold white, centre) over shirtless man filming a selfie waist-deep in the sea at sunrise",
+   "hook_spoken": "(no speech; music 'Rm6 · TFOO')",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "host 60s waist-deep in the ocean at sunrise, reaching toward the lens, beach and pastel sky behind",
+     "framing": "handheld selfie, close, low angle",
+     "text": "'68.' bold white centre",
+     "spoken": "(music)"
+    },
+    {
+     "t": "5-15",
+     "seen": "host stands in the surf, talks/sings to camera, small hand gestures, wet hair",
+     "framing": "propped/selfie, waist-up",
+     "text": "adds: 'Sunrise swim 🌅'",
+     "spoken": "(music)"
+    }
+   ],
+   "script": [
+    "(text) 68.",
+    "(text) Sunrise swim 🌅"
+   ],
+   "caption": "'📊 Morning report, age 68: / 🕕 Time: 6:02am / 🌅 Sunrise: right on schedule / 🌊 Water: 64°F, a little cold / 😴 People still asleep: most of them / ⚡ My energy: 100% / 😂 Dignity: optional / Every morning, the ...' (emoji report list)",
+   "sales_tactic": "caption list + keyword in caption (DM)",
+   "psych_trigger": "humour, routine envy, identification",
+   "pain": "low-energy mornings",
+   "solution": "a simple sunrise habit",
+   "emotion": "humour, pride",
+   "interaction_ask": "comment ENERGY (caption)",
+   "music": "'Rm6 · TFOO' trending track (use a licensed equivalent)",
+   "text_style": "white bold rounded sans, centred",
+   "cut_rhythm": "two takes, cut at ~5 s",
+   "our_version": "Labeled cast (different race/look), different beach or lake at sunrise; same 2 lines. Caption 'Morning report:' (NO age in caption, D-112(1)) with the same emoji list; ends 'Comment ENERGY for the free 5-minute morning routine.'",
+   "script_status": "complete (text-only reel)",
+   "views": 136490,
+   "likes": 7574,
+   "comments": 538,
+   "shares": 1392,
+   "ig_seen_dec22": {
+    "likes": 7574,
+    "comments": 538,
+    "reposts": 237,
+    "sends": 1155
+   },
+   "vh": {
+    "views": 136490,
+    "likes": 7416,
+    "comments": 529,
+    "outlier": "6.7x"
+   },
+   "interaction_score": 14440,
+   "is_per_1k": 105.8,
+   "comments_per_1k": 3.94,
+   "d076": "pass",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line.",
+   "source": "spy 2026-12-22 (7-day sweep)",
+   "rank": 12
+  },
+  {
+   "id": "SPY-20261222-4",
+   "url": "https://www.instagram.com/reel/DhBZTYySRKi/",
+   "creator": "youthwithamy (AI content, 3.7K followers)",
+   "bucket": "Health Short Form (mobility / balance 50+)",
+   "posted": "2026-12-16",
+   "length_s": 6,
+   "hook_text": "'This muscle is why people trip. Nobody trains it ↓' (white bold, 2 lines, centre) over a woman 50s standing against a wall",
+   "hook_spoken": "(no speech; 'Richy Mitch & the Coal Miners - Evergreen')",
+   "beats": [
+    {
+     "t": "0-6 (loop)",
+     "seen": "woman 50s, dark bob, navy tank and leggings, barefoot, back and heels against a white wall in a sunny room with wood floor; lifts toes up and lowers (tibialis raise) on repeat",
+     "framing": "side-on full body, static, eye level",
+     "text": "'This muscle is why / people trip. / Nobody trains it ↓' white bold centred, whole clip",
+     "spoken": "(music)"
+    }
+   ],
+   "script": [
+    "(text) This muscle is why people trip. Nobody trains it ↓"
+   ],
+   "caption": "'Everyone trains calves. Almost nobody trains the front of the shin. 🦶 / That muscle lifts your toes when you walk. When it's weak, your toe catches on the carpet — and that's a huge share of falls at ...' (explainer + how-to)",
+   "sales_tactic": "save/send explainer (no keyword); follow for more",
+   "psych_trigger": "curiosity gap (\"this muscle\"), warning, \"nobody does this\"",
+   "pain": "tripping / catching a toe",
+   "solution": "wall toe raises",
+   "emotion": "surprise, worry -> relief",
+   "interaction_ask": "save + send (we add comment STEADY)",
+   "music": "'Evergreen' (use a licensed equivalent)",
+   "text_style": "white bold sans, black outline, centred",
+   "cut_rhythm": "one 6 s loop, no cuts",
+   "our_version": "Labeled cast woman 50s (different race/look), different bright room, same side-on wall shot and toe-raise loop, same 3-line text. Caption: 'Everyone trains calves. Almost nobody trains the front of the shin. That muscle helps lift your toes when you walk. Try 10 slow wall toe raises. Comment STEADY for the free 3-move balance routine.' (fall statistic dropped, 6.2).",
+   "script_status": "complete (text-only reel)",
+   "views": 208613,
+   "likes": 2065,
+   "comments": 347,
+   "shares": 590,
+   "ig_seen_dec22": {
+    "likes": 2065,
+    "comments": 347,
+    "reposts": 21,
+    "sends": 569
+   },
+   "vh": {
+    "views": 208613,
+    "likes": 2031,
+    "comments": 341,
+    "outlier": "562x"
+   },
+   "interaction_score": 5570,
+   "is_per_1k": 26.7,
+   "comments_per_1k": 1.66,
+   "d076": "pass",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file posted, voice, audio or face. D-109: no product/affiliate line in the feed; the feed offer is the FREE routine for the keyword, the product only in the DM. D-112(1): age only as an on-screen label, never in the caption or a spoken line.",
+   "source": "spy 2026-12-22 (7-day sweep)",
+   "rank": 13
   }
  ],
  "shortfall": "GBL: 1 new reference (VH-1222-G1). Beauty bucket's 37 passers are already packed, ken.remedie celebrity reels, giveaways, or 2-minute Target product hauls. VH-1222-M9 (1976 / turning 50) also fits GBL Facebook. GBL IG is duel-only to Dec 27 (D-112(8)); fill other GBL test slots from refs/2026-12-20.json (VH-1220-G1..G4). MSL: 9 packs (8 + 1 TOP reserve). No pure sleep reference passes again.",
@@ -1000,5 +1286,6 @@
   "Long (2 min+) Target/drugstore product hauls in the Beauty bucket: pass D-076 but conflict with D-109.",
   "@live_longer_lab / @animated.health talking-head animations: 4th day cold.",
   "Pure sleep topics: still no D-076 passer in Mind & Sleep Lab or Health Short Form (sleep only as a list item)."
- ]
+ ],
+ "spy_append": "Spy 2026-12-22 (7-day ViralHunter sweep + IG breakdowns) appended SPY-20261222-1..4 to MSL (ranks 10-13). SPY-20261222-1/-2/-3 are one creator template ('68.' + stacked lines + yellow Comment ENERGY): use as the MSL double-down. GBL: no new pass."
 }

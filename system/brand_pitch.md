@@ -177,6 +177,17 @@ keyword-DM rate + best brow/duel reel. Status: DRAFT (vet reviews/billing compla
 Why: a mascara brand paying 6 months on sale-window urgency ("Prime Day sale ending right now") = an easy-eyes product for the GBL 40+
 audience, no conflict with Solae (brows). Angle: GBL "easy eyes after 50" reel (smudge-proof wear test on a labeled cast member, AI label,
 paid-partnership label), their claims only. Page: GBL IG/FB. Status: DRAFT (vet reviews, Amazon-seller status and a real contact; no send).
+### True Sea Moss Health (sea moss gel, MSL) - ad running 222 d (since May 14 2026, Meta Ad Library Dec 22)
+Why: a wellness food brand paying for one video creative for 7 months = steady budget for a 50+ health audience; a food product, not a
+pill. Angle: MSL "my morning routine" reel with a labeled AI host (AI label + paid-partnership label), their own approved wording only, never
+our health claims; product only in the DM/caption per D-109 rules for paid partnerships. Page: MSL IG/FB. Proof: 222 d active.
+Status: DRAFT (vet reviews/billing complaints, a real partnerships contact and their claims first; no send, no rates - David decides).
+### Seen and not pitched (Dec 22)
+- BrowPro (294 d, 8+ ads): stays HOLD (billing complaints, Dec 13 vetting). Neurolyfe (289 d): already drafted above.
+- Jacob Nash (267 d, cortisol/body-fat claims), VitaWild (217 d, GLP-1 framing), Botanique Paris (112 d, micro-needle eye patch), The Skin Report
+  (28 d): medical/claim-led -> never partner (Part 6.1). We Heart Nutrition (344 d): political-figure creator ads -> not pitched.
+  Attaboy (75 d x3) already in the Dec 15 intel. Story niches: Build/Property ads not read today (Chrome dropped).
+
 ### Seen and not pitched (Dec 21)
 - Together Through Menopause (187 d, x2): menopause/medical framing -> never partner (Part 6.1); hook format only (SPY-20261221-8).
 - Tradesman Nutrition (166 d, x4): supplement aimed at blue-collar workers; supplement claims -> HOLD, not drafted (and no paid partnership on

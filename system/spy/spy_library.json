@@ -688,6 +688,98 @@
    "line": "SPY-20261221-X1 | intel (not top 10) | ViralHunter 7 d: 3,970 videos read via the feed API (Beauty 371, Health Short Form 1,727, Mind & Sleep Lab 240, Calm Evening Club 131); 122 pass D-076, only 6 new in our niches at >= 3x (4 opened on Instagram and packed). GBL: no new beauty reference passes D-076 (best new: browlyn_co Dg7BhkYNuAG 8x, 265 comments < 300); CEC bucket: none pass. Meta ads also seen: Facelove mascara 180 d x3 ('Prime Day sale ending right now'), MoxieLash 142-393 d, Healira roots powder 76 d, Tradesman Nutrition 166 d x4 ('most supplements are made for gym bros' -> niche framing), Avantera 82 d x8, Superior Plumbing FL 152 d ('most people wait longer than they should, then a small problem gets expensive'), Dantzler Group 87 d ('Anyone can build it. We build it right.'), V 3 Capital Group 46 d (commercial property management), The Glow Up 30 d x7 (insult hook 'you look older than she does': never copied, 6.6). TikTok search 'brow stamp over 50': top result 704 views (no D-076 pass; search cards show no counts). YouTube Shorts and TikTok Creative Center: not read (Chrome connection dropped twice mid-run).",
    "status": "fresh",
    "stale": false
+  },
+  {
+   "id": "SPY-20261222-1",
+   "captured": "2026-12-22",
+   "source": "viralhunter+instagram",
+   "line": "SPY-20261222-1 | MSL health (PROMISING, near TOP) | ViralHunter IG: marcus.steele.coach instagram.com/reel/Dg_sZ8pMwga (6d, AI content, 36x) | 33.3K likes / 1,712 comments / 12K sends + 765 reposts on 684K = 2.50 comments/1k, IS 80,155 (117/1k) | hook TYPE: age label + funny confession ('68.' / 'My wife went to bed at 9' / 'I went for a swim' / 'Still want nights like this?') | structure: 15 s, one handheld selfie shot of a shirtless 60s man in a lit night rooftop pool, 4 stacked white lines build at 0 / 2.5 / 5.5 / 8.5 s, CTA line yellow 'Comment ENERGY' | CTA: keyword + question | our version: Ray (or other labeled male cast, different look) in a different night pool or ocean dock, same four lines, keyword ENERGY -> free 5-minute evening energy routine | hook_id SPY-20261222-1 | emotion humour, pride, envy | ask comment ENERGY + 'still want nights like this?' | MSL IG/FB/TT/YT | PROMISING (2nd hit of this template in 2 days: SPY-20261221-2)",
+   "status": "fresh",
+   "stale": false,
+   "reference_pack": "system/viral/refs/2026-12-22.json#SPY-20261222-1"
+  },
+  {
+   "id": "SPY-20261222-2",
+   "captured": "2026-12-22",
+   "source": "viralhunter+instagram",
+   "line": "SPY-20261222-2 | MSL health | ViralHunter IG: marcus.steele.coach instagram.com/reel/DhNSj7GsfKz (1d, AI content, 21x) | 18.4K likes / 1,036 comments / 3,749 sends + 438 reposts on 423K in ~24 h = 2.45 comments/1k, IS 36,141 (85.5/1k) | hook TYPE: age label + defiance ('68.' / 'Told to act my age' / 'So I did') + fill-in-the-blank caption ('Finish this sentence: \"At your age, you should...\"') | structure: 15 s, one handheld selfie dance in a brick loft, 4 stacked white lines at 0 / 1.5 / 4.5 / 8.5 s, yellow 'Comment ENERGY' | CTA: keyword + fill-in-the-blank comment bait | our version: labeled cast man or woman (different look), different loft/living room, same lines; caption keeps the fill-in-the-blank | hook_id SPY-20261222-2 | emotion defiance, joy, humour | ask comment ENERGY + finish the sentence | MSL IG/FB/TT/YT | PROMISING",
+   "status": "fresh",
+   "stale": false,
+   "reference_pack": "system/viral/refs/2026-12-22.json#SPY-20261222-2"
+  },
+  {
+   "id": "SPY-20261222-3",
+   "captured": "2026-12-22",
+   "source": "viralhunter+instagram",
+   "line": "SPY-20261222-3 | MSL health | ViralHunter IG: marcus.steele.coach instagram.com/reel/DhJ7Qi5Mf8K (1d, AI content, 7x) | 7,574 likes / 538 comments / 1,155 sends + 237 reposts on 136K = 3.94 comments/1k, IS 14,440 (106/1k) | hook TYPE: age label + 'morning report' list in caption ('68.' / 'Sunrise swim') | structure: 15 s, one handheld selfie shot waist-deep in the sea at sunrise, 2 white lines | CTA: caption list + keyword | our version: labeled cast (different look), different beach/lake at sunrise, caption keeps the emoji 'Morning report' list (time, sunrise, water, people still asleep, energy, dignity: optional) | hook_id SPY-20261222-3 | emotion humour, pride | ask comment ENERGY | MSL IG/FB/TT/YT | PROMISING",
+   "status": "fresh",
+   "stale": false,
+   "reference_pack": "system/viral/refs/2026-12-22.json#SPY-20261222-3"
+  },
+  {
+   "id": "SPY-20261222-4",
+   "captured": "2026-12-22",
+   "source": "viralhunter+instagram",
+   "line": "SPY-20261222-4 | MSL health (mobility) | ViralHunter IG: youthwithamy instagram.com/reel/DhBZTYySRKi (6d, AI content, 562x on a 3.7K account) | 2,065 likes / 347 comments / 569 sends + 21 reposts on 209K = 1.66 comments/1k, IS 5,570 (26.7/1k) | hook TYPE: warning + nobody-does-this ('This muscle is why people trip. Nobody trains it') | structure: 6 s loop, one side-on full-body shot of a woman 50s against a wall doing toe raises, 2-line centred white text with a down arrow | CTA: caption explainer (save/send) | our version: labeled cast woman (different look), different bright room, same line and loop; the fall line becomes 'helps lift your toes when you walk' (6.2, no fall-statistic claim); keyword STEADY -> free 3-move balance routine | hook_id SPY-20261222-4 | emotion surprise, worry -> relief | ask save + comment STEADY | MSL IG/FB/TT/YT | standard (huge outlier, cheapest render: 6 s, one shot)",
+   "status": "fresh",
+   "stale": false,
+   "reference_pack": "system/viral/refs/2026-12-22.json#SPY-20261222-4"
+  },
+  {
+   "id": "SPY-20261222-5",
+   "captured": "2026-12-22",
+   "source": "viralhunter",
+   "line": "SPY-20261222-5 | STORY studio (Building Coastalkey) | ViralHunter IG: rebecca.builds instagram.com/reel/DhKTXDSBcol (2d, 97x; not opened) | 849 likes / 1,485 comments on 296K = 5.01 comments/1k, IS 8,274 (27.9/1k, VH counts) | hook TYPE: screen-demo + keyword ('Comment 2027 if you want to learn how to build this' - dashboards/operating systems built with Claude) | structure: desktop screen tour, caption carries the keyword | CTA: keyword comment -> course funnel | our version: David's Story frame 'This is the dashboard that runs my 3 faceless pages while I'm on a jobsite' -> one screen frame -> reply BUILD for the free one-page setup list; no income claims | hook_id SPY-20261222-5 | emotion curiosity, ambition | ask reply BUILD | David Story | PROMISING (same creator's earlier '2027' reel was 29.8 comments/1k, SPY-20261219-X1)",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261222-6",
+   "captured": "2026-12-22",
+   "source": "viralhunter",
+   "line": "SPY-20261222-6 | STORY studio (Building Coastalkey) | ViralHunter IG: withninarose instagram.com/reel/DhJA7pQTxor (3d, 23x; not opened) | 69.7K likes / 562 comments on 1.06M = 0.53 comments/1k, IS 72,486 (68.5/1k, VH counts) | hook TYPE: AI holiday story ('No returns' Santa gag) + 'Want to learn how to create videos like this? Comment STORYTELLING' | structure: short AI-generated story clip, method offer in caption | CTA: keyword -> method DM | our version: Building Coastalkey 'Christmas behind the scenes: one AI clip from my studio' + 'Reply STORY and I'll show you how it's made' | hook_id SPY-20261222-6 | emotion delight, curiosity | ask reply STORY | David Story | TOP (>= 1M views)",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261222-7",
+   "captured": "2026-12-22",
+   "source": "meta_ads",
+   "line": "SPY-20261222-7 | GBL beauty (ad) | Meta Ad Library: BrowPro (browpro.co) | active 294 d (since Mar 3 2026), the same creative 'Get perfect, flawless brows every single time' in 8+ live ads (Mar 3, Mar 17, Mar 18, Sep 1x, Sep 26, Oct 16, Nov 3 0:51, Nov 10 BF) | hook (paraphrase): perfect brows every single time -> stencil demo | offer: standing 'SEMI-ANNUAL 50% OFF SALE' / Black Friday 50% off | CTA: Shop now | our version: GBL brow-stencil demo with labeled cast inside the D-112(8) duel shell until Dec 27, keyword BROWS (free 10-second brow fix), no sale talk in our feed | hook_id SPY-20261222-7 | emotion relief, confidence | ask comment BROWS | GBL IG/FB/TT | ad longevity (brand stays HOLD: billing complaints)",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261222-8",
+   "captured": "2026-12-22",
+   "source": "meta_ads",
+   "line": "SPY-20261222-8 | MSL hook format (ad) | Meta Ad Library: Neurolyfe (shopneurolyfe.com) | active 289 d (since Mar 8 2026) | hook (paraphrase): 'Can't fall asleep? I think we have the solution...' -> natural sleep gummies | CTA: Order now | our version: MSL text reel 'Can't fall asleep? Try this before you reach for anything.' -> 3-step wind-down (lights low, same time, screen away) -> keyword WINDDOWN for the free routine; no product, no claims (D-109) | hook_id SPY-20261222-8 | emotion frustration -> relief | ask comment WINDDOWN | MSL IG/FB | ad longevity",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261222-9",
+   "captured": "2026-12-22",
+   "source": "meta_ads",
+   "line": "SPY-20261222-9 | MSL hook format (ad) | Meta Ad Library: Jacob Nash | active 267 d (since Mar 30 2026), 1 creative in 2 ads | hook (paraphrase): 'Stop blaming X. That's Y.' myth-bust (his body-fat/cortisol claims are NEVER copied, 6.1) | CTA: learn more | our version: myth-bust shape only: 'Stop blaming your pillow. It's your last hour before bed.' -> 3 evening habits -> WINDDOWN | hook_id SPY-20261222-9 | emotion surprise -> relief | ask comment WINDDOWN | MSL IG/FB | ad longevity",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261222-10",
+   "captured": "2026-12-22",
+   "source": "meta_ads",
+   "line": "SPY-20261222-10 | MSL hook format (ad) | Meta Ad Library: ZzzQuil (PURE Zzzs + Magnesium) | active 8 d, 1 creative in 4 ads (re-use = proven) | hook (paraphrase): 'Put the remote in the fridge again? Bad sleep leaves receipts.' (funny foggy-morning moment) | CTA: shop | our version: MSL humour reel 'Put your keys in the fridge again? That's not age. That's last night.' -> wind-down checklist; no product | hook_id SPY-20261222-10 | emotion humour, recognition | ask comment WINDDOWN | MSL IG/FB | creative re-use",
+   "status": "fresh",
+   "stale": false
+  },
+  {
+   "id": "SPY-20261222-X1",
+   "captured": "2026-12-22",
+   "source": "viralhunter",
+   "line": "SPY-20261222-X1 | intel (not top 10) | ViralHunter 7 d: 3,623 videos read (Beauty 334, Health Short Form 1,651, Mind & Sleep Lab 213, Calm Evening Club 129, Make Money Online 1,296); 53 pass D-076, 31 new. Not used: jiyuskin giveaway (24.8 comments/1k = giveaway entries, not intent), ken.remedie QUEEN/TEA (product-link reels), mr.highlevel_ 'Comment High Level' (claim-led) and 'Comment Amen' (faith bait), ashley.atchison.wellness 58.8 comments/1k (Hashimoto's recipe, condition-led: not our lane), baddieinbiz 12.4M (likes-only, 0.10 comments/1k: reach only), by.shlabu Kling 4.5 (tool hype), daisyfacelessai (faceless AI music page, 757x, 0.34 comments/1k: watch as a Building Coastalkey peer). Meta also seen: Botanique Paris hooded-eye micro-infusion 112 d and The Skin Report 28 d (medical framing, never copied), Doresty brow stamp kit (Nov 4, 48 d), True Sea Moss Health 222 d, We Heart Nutrition creator unboxing 344 d, Attaboy 8-in-1 75 d x3 ('Most supplements pick one thing'), Natrol Ultra Sleep Magnesium 21 d x2 ('Shorter days, longer nights'), Hiya kids sleep 29 d x2, VitaWild GLP-1 electrolytes 217 d (multi-version). Not reached: Build/Property Meta keywords, TikTok, YouTube Shorts, TikTok Creative Center (Chrome dropped).",
+   "status": "fresh",
+   "stale": false
   }
  ]
 }

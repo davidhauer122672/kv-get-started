@@ -332,17 +332,21 @@ How it shows up:
   OWN). If its voiced set is not ready by 14:00 ET, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set instead
   (approved G-20261221-DAVID-FB-5), and if no voice is available at all use the silent-frame fallback (G-20261221-DAVID-FB-1): same frames,
   on-screen text only, no voiceover. Keep frames on local owner topics only (G-20261221-DAVID-FB-3). No prices, rates, financing, tax or legal advice.
-- Build Smart (tonight, Mon Dec 21), NEW Dec 21 spy hook: frame 1 "Collecting 4 estimates for your remodel? Here's how a construction PM compares
-  them." Frame 2 the three things to line up in plain words (same scope written down, same materials named, what each bid leaves out); frame 3
-  credentials card; last frame the CHECKLIST reply ask. Proof: TAMKO Roofing Strong Alliance ad running 153 d ("homeowners are collecting more
-  estimates, comparing more options"), siblings 144 d and 112 d (SPY-20261221-10). Alt: the wait-too-long hook ("Most people wait too long on a
-  small leak. Here's when it turns into a big bill.", Superior Plumbing FL 152 d).
-- Next Property Playbook day, NEW Dec 21 spy hook: frame 1 "Renting your shop or office on the Treasure Coast? Here's when owning starts to make
-  sense." Frame 2 ONE plain check (how long you plan to stay + how the building is built); frame 3 CAM credential card; last frame "Thinking about
-  it? Reply OWN and tell me what you run." No prices, rates, financing or tax advice. Proof: Bartley Realty flex-suite ad 317 d ("Tired of
-  renting? ... own"), V 3 Capital Group commercial management 46 d (SPY-20261221-7). Christmas Day set stays calm (no ask).
-- Building Coastalkey (Wed Dec 23) unchanged: "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" list frame (SPY-20261218-6); reply-ask proof
-  "Comment 2027 if you want to learn how to build this" 29.8 comments/1k (SPY-20261219-X1). No income claims.
+- Spy refresh Dec 22 (SPY-20261222; Build/Property Meta keywords not run today, Chrome dropped): today's best Story hooks below.
+- Property Playbook (TONIGHT Tue Dec 22, kept per CEO T-11): frame 1 "Renting your shop or office on the Treasure Coast? Here's when owning
+  starts to make sense." Frame 2 ONE plain check (how long you plan to stay + how the building is built); frame 3 CAM credential card; last frame
+  "Thinking about it? Reply OWN and tell me what you run." No prices, rates, financing or tax advice. Proof: Bartley Realty flex-suite ad 317 d
+  (SPY-20261221-7). Fallback stays the rendered Dec 21 Build Smart "Collecting 4 estimates" set (G-20261221-DAVID-FB-5).
+- Building Coastalkey (Wed Dec 23): keep the "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" list frame (SPY-20261218-6). NEW last-frame ask from
+  today's proof: one screen frame "This is the dashboard that runs my 3 faceless pages while I'm on a jobsite." + "Reply BUILD and I'll send the
+  one-page setup list." Proof: rebecca.builds "Comment 2027 if you want to learn how to build this" 1,485 comments on 296K = 5.0 comments/1k, 97x
+  (SPY-20261222-5); withninarose AI holiday story + "Comment STORYTELLING, I'll send you my method" 1.06M views (SPY-20261222-6). No income claims.
+- Next free Build Smart day (Mon Dec 28; Thu Dec 24 stays the approved stacked hook G-20261220-DAVID-FB-4), NEW fill-in-the-blank hook: frame 1
+  "Finish this sentence: 'Before you start a remodel, always...'" Frame 2 David's answer in plain words ("...get the scope written down before
+  anyone quotes it."); frame 3 credentials card; last frame "Reply with yours, or reply CHECKLIST for my free build order." Proof (format
+  transfer): marcus.steele.coach "Finish this sentence: 'At your age, you should...'" 1,036 comments in 24 h, 2.45 comments/1k (SPY-20261222-2).
+  Property alt for the next Property day: "Finish this sentence: 'Before you buy a Florida condo, always...'" (answer: read the association's
+  reserve and inspection papers first; no legal/insurance advice).
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
   Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends
