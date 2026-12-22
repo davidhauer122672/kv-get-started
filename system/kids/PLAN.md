@@ -46,7 +46,7 @@ Rules:
   Private (none deleted; checked in Studio, 21 of 21 rows). Only Nubbin & Tock episodes are public from here on.
 
 ## YouTube comments are OFF on this channel (Dec 17)
-The channel (Windsor youtube account 166686) is Made for Kids, so YouTube disables comments on every video. Never request
+The channel (Windsor youtube account 245865; was 166686 until Dec 22) is Made for Kids, so YouTube disables comments on every video. Never request
 comment fields or comment actions (commentThreads, reply/moderate/delete comment) for it: YouTube answers 403
 commentsDisabled, Windsor reports that as an "authentication error" and sets the account inactive (sign_in_again), which
 cuts off the kids scoreboard. Read only views, watch time, average view duration and subscribers.

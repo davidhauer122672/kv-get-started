@@ -13276,7 +13276,7 @@
   "category": "kids",
   "funnel": "top",
   "format": "video",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "slot": "18:20",
   "platforms": {
    "youtube": "pending"
@@ -13297,7 +13297,8 @@
    "2026-12-20 20:23 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again), err:windsor-signin. Left pending for the Chrome route or a Windsor YouTube reconnect",
    "2026-12-20 21:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect",
    "2026-12-20 22:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect. 0 replies (IG/FB last 48 h: only page first comments, no fan comments)",
-   "2026-12-20 23:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect."
+   "2026-12-20 23:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect.",
+   "2026-12-22 Decision Desk: Windsor YouTube reconnected as account 245865 (Nubbin & Tock; 166686 retired); re-dated per G-20261221-GBL-YT-4 (one episode a day, morning/evening slot test)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
@@ -14676,8 +14677,8 @@
   "category": "kids",
   "funnel": "top",
   "format": "video",
-  "date": "2026-12-21",
-  "slot": "18:20",
+  "date": "2026-12-23",
+  "slot": "07:15",
   "platforms": {
    "youtube": "pending"
   },
@@ -14697,7 +14698,8 @@
    "2026-12-21 20:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 21:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 22:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
-   "2026-12-21 23:23 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect"
+   "2026-12-21 23:23 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
+   "2026-12-22 Decision Desk: Windsor YouTube reconnected as account 245865 (Nubbin & Tock; 166686 retired); re-dated per G-20261221-GBL-YT-4 (one episode a day, morning/evening slot test)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
