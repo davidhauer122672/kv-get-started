@@ -13285,7 +13285,7 @@
   "date": "2026-12-22",
   "slot": "18:20",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b2a463f62e8666bf3963bfc"
   },
   "is_ai_generated": true,
   "ai_host": false,
@@ -13304,7 +13304,8 @@
    "2026-12-20 21:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect",
    "2026-12-20 22:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect. 0 replies (IG/FB last 48 h: only page first comments, no fan comments)",
    "2026-12-20 23:24 ET posting run: qa_check PASS, kids rules OK; Windsor upload_video refused again: account 166686 not available (inactive, sign_in_again; only youtube 166690 configured), err:windsor-signin. Not uploaded through any other account or Buffer. Left pending for the Chrome route or a Windsor YouTube reconnect.",
-   "2026-12-22 Decision Desk: Windsor YouTube reconnected as account 245865 (Nubbin & Tock; 166686 retired); re-dated per G-20261221-GBL-YT-4 (one episode a day, morning/evening slot test)"
+   "2026-12-22 Decision Desk: Windsor YouTube reconnected as account 245865 (Nubbin & Tock; 166686 retired); re-dated per G-20261221-GBL-YT-4 (one episode a day, morning/evening slot test)",
+   "2026-12-22 18:23 ET posting run: Buffer post 6b2a463f62e8666bf3963bfc sent 2026-12-22 23:22 UTC (YouTube I86nYwe3DLk, madeForKids true, isAiGenerated true, public); recorded ok:buffer. Not uploaded by this run. NT_E08 Buffer post 6b2a463f62e8666bf3963bfe still scheduled for 2026-12-23 18:22 ET. GBL/MSL: before 7:15/8:15 PM ET, nothing published. 0 replies (only page first comments on IG; no FB comments last 48 h)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
