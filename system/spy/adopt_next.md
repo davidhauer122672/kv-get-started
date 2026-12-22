@@ -15,6 +15,14 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0j. (added 2026-12-22 09:20 UTC, score 11/12) MSL TikTok "Too tired to say no?" / "2026 you or 2027 you? 1 or 2" calm duel, 62 s (5 rounds,
+   calendar flips 2026 -> 2027) or 20-23 s (3 rounds). Build for the MSL TikTok slot right after 0h. Dec 26-31 fits the New Year hook best (D-092 (5)).
+   Joan labelled "Joan, 63 · AI character", no spoken age (P-022). Our own moments: 10-line excuse text vs "Can't make it, have fun!",
+   phone on pillow vs charging in kitchen, third party this week vs one party home by 9, ceiling light at 10 PM vs lamp only, scrolling
+   what everyone thinks vs a 10-min walk. Habits only, no claims, no product (D-109). "Comment 1 or 2" from second 2.
+   Proof: genxhealthsuccess "Nobody told me 50 would feel this calm" 935.8K, 99x+, 3.2% eng, 3 d (ViralHunter).
+   Brief: system/spy/tiktok_trends/2026-12-22.md (Run 09:20 UTC, #1).
+   Note 09:20 UTC: the Dec 21 23:24 UTC MSL slot ran another snack list, so 0h (below) is still unbuilt and it is still first; window closes Dec 25.
 0h. (added 2026-12-21 18:16 UTC, score 11/12; hook upgraded 21:16 UTC, 10/12) BUILD FIRST: the Dec 21 18:24 UTC MSL TikTok slot ran another
    snack swap list (0% full watch) instead of 0g, and MSL lists are at 0-4% full watch on 4 of the last 5. Frame-1 hook now
    "Christmas burnout?" / "Rush or rest: 1 or 2? 🎄" (pain point on frame 1, QA note (a)). Rounds = rush vs rest: 3 errands vs one
