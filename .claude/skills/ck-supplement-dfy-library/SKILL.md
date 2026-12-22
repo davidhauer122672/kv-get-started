@@ -1,6 +1,6 @@
 ---
 name: ck-supplement-dfy-library
-description: Coastalkey bank of proven health/wellness reel formats from the course's NAD+ and Creatine DFY script libraries (SRC-018, Dec 13 2026; 34 references checked live Dec 18). Use when picking a Mind & Sleep Lab or Glow & Brow Lab reference to recreate, writing a habit-list caption, or building NAD+ or creatine posts.
+description: Coastalkey bank of proven health/wellness reel formats from the course's NAD+ and Creatine DFY script libraries (SRC-018, Dec 13 2026; 34 references checked live Dec 18) and the Dec 20 batch (SRC-023: New Year 2027, couples, men). Use when picking a Mind & Sleep Lab or Glow & Brow Lab reference to recreate, writing a habit-list caption, or building NAD+ or creatine posts.
 ---
 
 # Supplement DFY library (SRC-018, D-103)
@@ -55,3 +55,24 @@ Most sales came from middle-funnel posts like this, not from product reels.
 Crop long references to their best 7-10 s unless the length is the point (exercise lists, walk + moves). Hook text
 dead center in the safe zone (Compendium 4.4). Space the caption with a blank line between items: a clumped caption
 is unreadable on a phone. Post from the phone app or set 9:16 on desktop (Instagram desktop defaults to 1:1).
+
+## Dec 20 batch (SRC-023, D-115)
+Pack: `system/viral/refs/health_dfy_src023.json` (76 refs: NAD+ Skincare 22, Energy 16, Couples 3, Mobility 5, Men 3,
+New Year 2027 9; Creatine Strength 17 + New Year 12, the rest shared with NAD+; one MOF recipe example). 12 passed the
+interaction gate into formats_library (ids `SRC023-*`; TOP/USE today: SKIN13, SKIN18, ENER1, NEW7).
+What is new in this batch:
+- **New Year 2027 (seasonal, Dec 26 - Jan 10 only):** "2027 is coming", "my 2027 mantra", "N things to do for your
+  body in 2027 (at [AGE])", "the only goal-setting exercise for 2027", "new alarm clock for 2027", "last days of an
+  empty gym before Jan 1". Top = mood clip + caption question; middle = a long numbered list in the caption with our
+  keyword item; bottom = morning-routine story. Use them in the page's TEST slot (D-109 C), no extra videos.
+- **Couples split / "he said" quote** (bottom): partner's doubt line ("you're just tired, it's normal at our age"),
+  then what she changed. Built with a 2-image reference (ck-genjutsu-craft couples).
+- **Men** (MSL male cast only): "I was [AGE-10] 10 years ago", "what discipline does at [AGE]".
+- **Skin doubt/pain hooks** (GBL): money-spent-on-serums before/after, "too pretty to look this tired", "forgotten
+  what [AGE] looks like without Botox". The course keyword is GLOW; ours stays RADIANT (DM only, D-112 (9)).
+- **Strength (creatine)**: farmer carries over months, "behind every strong woman over 50", dumbbells by the stairs.
+- **MOF recipe + habit list**: a simple skin-food recipe in the caption plus "I'm [AGE], 7 habits I never skip";
+  fits GBL only when the recipe is about the page's own problem (coach rule 13).
+Not used (floor): menopause-symptom relief hooks, symptom lists, surgeon/dentist/clinic "credential" accounts, timed
+result promises ("feel it in 2 weeks"). Under D-109 B the feed caption keeps the habit list and the FREE offer; the
+product story moves into the keyword DM.

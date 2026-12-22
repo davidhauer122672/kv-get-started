@@ -1,6 +1,6 @@
 ---
 name: ck-community-coach-rules
-description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
+description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026, SRC-023 Dec 22 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
 ---
 
 # Community coach rules (SRC-019, D-105)
@@ -30,6 +30,11 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 13. (SRC-022) Topic matches the offer: a video whose topic pulls viewers for a different problem (for example a recipe
     video on a page whose DM product is about bloating or stress) brings the wrong viewers. Do not repeat that topic;
     keep every video on the problem the page's keyword offer solves (section 4, content-product congruency).
+
+14. (SRC-023) Promise only what the DM sends: if the keyword line names a free "blueprint", "routine" or "checklist",
+    the keyword DM must send exactly that item by that name. A promised freebie that never arrives kills trust and sales.
+15. (SRC-023) On-screen text is white with a black outline (CapCut preset), "Read caption" sits just under the hook
+    block, the video is generated in 9:16 (a 16:9 render leaves black bars), and exercise-list videos get a backing audio track.
 
 ## 1b. Coach notes Dec 20 (SRC-021)
 - New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine
