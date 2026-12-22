@@ -14709,5 +14709,1760 @@
   "caption": "Tock's bells go ding-ding... uh oh, they wake up a tiny snow owl napping on the branch! So Nubbin hums a soft lullaby, Tock rocks gently like a slow clock, and the little owl drifts right back to sleep. Shhh, sweet dreams! 🦉\nNubbin & Tock: short, funny cartoons for kids, toddlers and preschoolers. A cozy new episode every day. Subscribe so you never miss an adventure.\nAI-generated cartoon: original characters made with AI tools and directed by our studio.\n#kidscartoon #cartoonforkids #toddlers #nubbinandtock",
   "packet": "NT_E08",
   "brain": "approved 2026-12-21 (morning plan re-check: Part 11 gates, qa_check PASS 22/22 incl. D-108 slot floor, D-108.7 comment reward, D-109 no-product, D-112 spoken-age; Desk 2026-12-20 checks: GBL IG duel-only, no RADIANT on GBL IG; prior: approved 2026-12-20 production)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_W21 (1,276 IG views day 1, 8.9x) + MSL_W20 (1,653, 11.6x): kitchen-raid snack duel PROVEN on MSL IG/FB (scoreboard 2026-12-21)",
+  "emotion": "humor",
+  "length_s": 20.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "grazing on holiday cookies and sweets late at night, then lying awake wired",
+  "solution": "4 lighter late picks shown as the better choice: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of nachos",
+  "psych_trigger": "self-scoring vote (identification + small win), countdown series curiosity (#9 tomorrow, 12 Snack Duels of Christmas)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "MSL_W22",
+  "remake_of": "MSL_W21",
+  "perfection_check": "3 stills each of the IG file, the shared FB/YT file and the 10 s TikTok countdown cut checked (0.1/10/19 s): hook on frame 1 in the D-023 safe zone, swap bars one line below the characters, AI label under the hook, end card with the ask + follow reason in the last 3 s, no cut-off text; 1 new Higgsfield matchup (cookie tin/clementines e95b9e6d from still 76c1283d) + 3 banked raw clips (21cc676a, 96e50e18, c5f03a90); no alcohol in any matchup (MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_W21",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_W21, IG reel posted 2026-12-21; family twin MSL_W20 1,653 IG and MSL_X22_FA19 5,073 FB)",
+   "views": 1276,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: MSL_W21 1,276 views in day 1 (8.9x the 143 page median); MSL_W20 1,653 (11.6x)",
+   "length_s": 20.0,
+   "hook_text": "'Kitchen raid at midnight?' white bold on a dark rounded box upper-middle, series line under it, small AI line; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two pink cartoon brains at a night kitchen table: LEFT wired with the heavy snack, RIGHT calm with the lighter one",
+     "text": "hook box + swap bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2, same table",
+     "text": "swap bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "swap bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "swap bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video; one 'Swap N: X for Y' bar per 5 s; last 3 s end card with the comment ask and follow reason.",
+   "sales_tactic": "self-scoring vote (comment 1 or 2) for a free 7-Night Wind-Down Checklist by DM (IG), countdown follow; no product in the feed (D-109)"
+  },
+  "id": "MSL_W22",
+  "channel": "instagram",
+  "slot": "07:20",
+  "credits": 6,
+  "caption": "Holiday cookie raid at 10 PM? 🍪\n12 Snack Duels of Christmas, #8. Four late-night swaps our cartoon brains made: clementine slices instead of a tin of frosted cookies, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, and apple slices instead of cheesy nachos.\nTeam 1 or Team 2? Comment 1 or 2 and we'll DM you our free 7-Night Wind-Down Checklist 👇\nFollow Mind & Sleep Lab: duel #9 tomorrow, a new bedtime swap every night\nAI-generated video.\n#christmassnacks #bedtimesnack #over50 #sleeptips\nGeneral education, not medical advice.",
+  "first_comment": "Holiday cookie raid at 10 PM? 🍪 Cookie tin or clementines at your house? Comment 1 or 2 and we'll send you the free 7-Night Wind-Down Checklist. Follow so the DM reaches you 🌙",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Night Wind-Down Checklist by DM (D-108.7)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22_up.mp4",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_W21 (1,276 IG views day 1, 8.9x) + MSL_W20 (1,653, 11.6x): kitchen-raid snack duel PROVEN on MSL IG/FB (scoreboard 2026-12-21)",
+  "emotion": "humor",
+  "length_s": 20.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "grazing on holiday cookies and sweets late at night, then lying awake wired",
+  "solution": "4 lighter late picks shown as the better choice: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of nachos",
+  "psych_trigger": "self-scoring vote (identification + small win), countdown series curiosity (#9 tomorrow, 12 Snack Duels of Christmas)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "MSL_W22",
+  "remake_of": "MSL_W21",
+  "perfection_check": "3 stills each of the IG file, the shared FB/YT file and the 10 s TikTok countdown cut checked (0.1/10/19 s): hook on frame 1 in the D-023 safe zone, swap bars one line below the characters, AI label under the hook, end card with the ask + follow reason in the last 3 s, no cut-off text; 1 new Higgsfield matchup (cookie tin/clementines e95b9e6d from still 76c1283d) + 3 banked raw clips (21cc676a, 96e50e18, c5f03a90); no alcohol in any matchup (MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_W21",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_W21, IG reel posted 2026-12-21; family twin MSL_W20 1,653 IG and MSL_X22_FA19 5,073 FB)",
+   "views": 1276,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: MSL_W21 1,276 views in day 1 (8.9x the 143 page median); MSL_W20 1,653 (11.6x)",
+   "length_s": 20.0,
+   "hook_text": "'Kitchen raid at midnight?' white bold on a dark rounded box upper-middle, series line under it, small AI line; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two pink cartoon brains at a night kitchen table: LEFT wired with the heavy snack, RIGHT calm with the lighter one",
+     "text": "hook box + swap bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2, same table",
+     "text": "swap bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "swap bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "swap bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video; one 'Swap N: X for Y' bar per 5 s; last 3 s end card with the comment ask and follow reason.",
+   "sales_tactic": "self-scoring vote (comment 1 or 2) for a free 7-Night Wind-Down Checklist by DM (IG), countdown follow; no product in the feed (D-109)"
+  },
+  "id": "MSL_W22_FA22",
+  "channel": "facebook",
+  "slot": "13:20",
+  "credits": 0,
+  "crosspost_of": "MSL_W22",
+  "caption": "Holiday cookie raid at 10 PM? 🍪\n12 Snack Duels of Christmas, #8: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of cheesy nachos.\nWhich swap would be hardest at your house? Tell us below 👇\nFollow Mind & Sleep Lab: a new bedtime swap every night\nFree 7-night wind-down list: comment WINDDOWN on our Instagram @mindandsleep.lab\nAI-generated video.\n#christmassnacks #bedtimehabits #over50women\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: which swap is hardest (FB has no DM route; WINDDOWN pointer to IG, MSL-FB-5)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22x_up.mp4",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_W21 (1,276 IG views day 1, 8.9x) + MSL_W20 (1,653, 11.6x): kitchen-raid snack duel PROVEN on MSL IG/FB (scoreboard 2026-12-21)",
+  "emotion": "humor",
+  "length_s": 10.0,
+  "beats": [
+   "0-5",
+   "5-10"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "grazing on holiday cookies and sweets late at night, then lying awake wired",
+  "solution": "4 lighter late picks shown as the better choice: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of nachos",
+  "psych_trigger": "self-scoring vote (identification + small win), countdown series curiosity (#9 tomorrow, 12 Snack Duels of Christmas)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "MSL_W22",
+  "remake_of": "MSL_W21",
+  "perfection_check": "3 stills each of the IG file, the shared FB/YT file and the 10 s TikTok countdown cut checked (0.1/10/19 s): hook on frame 1 in the D-023 safe zone, swap bars one line below the characters, AI label under the hook, end card with the ask + follow reason in the last 3 s, no cut-off text; 1 new Higgsfield matchup (cookie tin/clementines e95b9e6d from still 76c1283d) + 3 banked raw clips (21cc676a, 96e50e18, c5f03a90); no alcohol in any matchup (MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_W21",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_W21, IG reel posted 2026-12-21; family twin MSL_W20 1,653 IG and MSL_X22_FA19 5,073 FB)",
+   "views": 1276,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: MSL_W21 1,276 views in day 1 (8.9x the 143 page median); MSL_W20 1,653 (11.6x)",
+   "length_s": 20.0,
+   "hook_text": "'Kitchen raid at midnight?' white bold on a dark rounded box upper-middle, series line under it, small AI line; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two pink cartoon brains at a night kitchen table: LEFT wired with the heavy snack, RIGHT calm with the lighter one",
+     "text": "hook box + swap bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2, same table",
+     "text": "swap bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "swap bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "swap bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video; one 'Swap N: X for Y' bar per 5 s; last 3 s end card with the comment ask and follow reason.",
+   "sales_tactic": "self-scoring vote (comment 1 or 2) for a free 7-Night Wind-Down Checklist by DM (IG), countdown follow; no product in the feed (D-109)"
+  },
+  "id": "MSL_W22_TI22",
+  "channel": "tiktok",
+  "slot": "18:20",
+  "credits": 0,
+  "crosspost_of": "MSL_W22",
+  "caption": "holiday cookie raid at 10 PM? 🍪 Snack Duel of Christmas #8: 1 = the cookie tin, 2 = clementines. then marshmallow cocoa or warm milk. 1 or 2? #9 tomorrow. AI-generated video. #christmassnacks #sleeptok #over50 General education, not medical advice.",
+  "caption_tiktok": "holiday cookie raid at 10 PM? 🍪 Snack Duel of Christmas #8: 1 = the cookie tin, 2 = clementines. then marshmallow cocoa or warm milk. 1 or 2? #9 tomorrow. AI-generated video. #christmassnacks #sleeptok #over50 General education, not medical advice. Follow for Snack Duel #9 tomorrow 🌙",
+  "interaction_ask": "comment: 1 or 2",
+  "tt_note": "G-20261221-MSL-TT-1 (Brain change): 10 s numbered countdown cut of the same episode, first 2 duels",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22t_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22t_up.mp4",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_W21 (1,276 IG views day 1, 8.9x) + MSL_W20 (1,653, 11.6x): kitchen-raid snack duel PROVEN on MSL IG/FB (scoreboard 2026-12-21)",
+  "emotion": "humor",
+  "length_s": 20.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "grazing on holiday cookies and sweets late at night, then lying awake wired",
+  "solution": "4 lighter late picks shown as the better choice: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of nachos",
+  "psych_trigger": "self-scoring vote (identification + small win), countdown series curiosity (#9 tomorrow, 12 Snack Duels of Christmas)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "MSL_W22",
+  "remake_of": "MSL_W21",
+  "perfection_check": "3 stills each of the IG file, the shared FB/YT file and the 10 s TikTok countdown cut checked (0.1/10/19 s): hook on frame 1 in the D-023 safe zone, swap bars one line below the characters, AI label under the hook, end card with the ask + follow reason in the last 3 s, no cut-off text; 1 new Higgsfield matchup (cookie tin/clementines e95b9e6d from still 76c1283d) + 3 banked raw clips (21cc676a, 96e50e18, c5f03a90); no alcohol in any matchup (MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_W21",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_W21, IG reel posted 2026-12-21; family twin MSL_W20 1,653 IG and MSL_X22_FA19 5,073 FB)",
+   "views": 1276,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: MSL_W21 1,276 views in day 1 (8.9x the 143 page median); MSL_W20 1,653 (11.6x)",
+   "length_s": 20.0,
+   "hook_text": "'Kitchen raid at midnight?' white bold on a dark rounded box upper-middle, series line under it, small AI line; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two pink cartoon brains at a night kitchen table: LEFT wired with the heavy snack, RIGHT calm with the lighter one",
+     "text": "hook box + swap bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2, same table",
+     "text": "swap bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "swap bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "swap bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video; one 'Swap N: X for Y' bar per 5 s; last 3 s end card with the comment ask and follow reason.",
+   "sales_tactic": "self-scoring vote (comment 1 or 2) for a free 7-Night Wind-Down Checklist by DM (IG), countdown follow; no product in the feed (D-109)"
+  },
+  "id": "MSL_W22_YO22",
+  "channel": "youtube",
+  "slot": "10:20",
+  "credits": 0,
+  "crosspost_of": "MSL_W22",
+  "title": "Holiday cookie raid at 10 PM? 4 bedtime snack swaps 🍪 #shorts",
+  "caption": "Holiday cookie raid at 10 PM? Four bedtime snack swaps from our cartoon brains: clementine slices, warm milk, walnuts and apple slices. Which one is hardest for you? Tell us in the comments and subscribe for a new bedtime swap every night.\nAI-generated video.\n#shorts #christmassnacks #sleeptips\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: which swap is hardest + subscribe",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22x_up.mp4",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_D20 (IG 1,370, 9.6x) + MSL_D20_FA20 (FB 4,808, 31.6x): X22 fridge-raid chain, MSL-FB-1 double down",
+  "emotion": "humor",
+  "length_s": 15.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "raiding the fridge right before bed and lying awake heavy",
+  "solution": "3 lighter picks shown as the better choice: a banana instead of ice cream, pumpkin seeds instead of sour gummies, warm oats instead of spicy wings",
+  "psych_trigger": "self-scoring vote (identification + small win) on a proven riser",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "MSL_D20",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked (0.1/7.5/14 s): new hook box covers the blurred old hook band, old swap bars and old end card blurred out, no old text peeks out, end card in the last 3 s; ONE change vs MSL_D20 = new hook + order 2-1-4 (leftover first frame of the old file trimmed); the wine/cherry-juice swap cut out (no alcohol, MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_D20",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_D20; Facebook twin MSL_D20_FA20 4,808 views)",
+   "views": 4808,
+   "comments": 0,
+   "likes": 0,
+   "riser_proof": "Windsor Dec 21: MSL_D20_FA20 4,808 FB views (31.6x the 152 page median), MSL_D20 IG 1,370 (9.6x)",
+   "length_s": 15.0,
+   "hook_text": "'Fridge raid before bed?' white bold box upper-middle + '4 swaps: which is hardest?'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "brains at the night table, swap A",
+     "text": "hook + swap bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap B",
+     "text": "swap bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap C + end card",
+     "text": "swap bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one swap bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 vote for the free 7-Night Wind-Down Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "MSL_D22",
+  "channel": "instagram",
+  "slot": "19:20",
+  "credits": 0,
+  "caption": "Fridge raid right before bed again? 🍌\nThe 3 lighter picks, reshuffled: a banana instead of a bowl of ice cream, pumpkin seeds instead of sour gummies, and warm oats instead of spicy wings.\nTeam 1 or Team 2? Comment 1 or 2 and we'll DM you our free 7-Night Wind-Down Checklist 👇\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#fridgeraid #eveningsnack #over50 #sleeptips\nGeneral education, not medical advice.",
+  "first_comment": "Fridge raid right before bed? 🍌 Ice cream or a banana at your house? Comment 1 or 2 and we'll send you the free 7-Night Wind-Down Checklist. Follow so the DM reaches you 🌙",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Night Wind-Down Checklist by DM (D-108.7)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22_up.mp4",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_D20 (IG 1,370, 9.6x) + MSL_D20_FA20 (FB 4,808, 31.6x): X22 fridge-raid chain, MSL-FB-1 double down",
+  "emotion": "humor",
+  "length_s": 15.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "raiding the fridge right before bed and lying awake heavy",
+  "solution": "3 lighter picks shown as the better choice: a banana instead of ice cream, pumpkin seeds instead of sour gummies, warm oats instead of spicy wings",
+  "psych_trigger": "self-scoring vote (identification + small win) on a proven riser",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "MSL_D20",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked (0.1/7.5/14 s): new hook box covers the blurred old hook band, old swap bars and old end card blurred out, no old text peeks out, end card in the last 3 s; ONE change vs MSL_D20 = new hook + order 2-1-4 (leftover first frame of the old file trimmed); the wine/cherry-juice swap cut out (no alcohol, MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_D20",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_D20; Facebook twin MSL_D20_FA20 4,808 views)",
+   "views": 4808,
+   "comments": 0,
+   "likes": 0,
+   "riser_proof": "Windsor Dec 21: MSL_D20_FA20 4,808 FB views (31.6x the 152 page median), MSL_D20 IG 1,370 (9.6x)",
+   "length_s": 15.0,
+   "hook_text": "'Fridge raid before bed?' white bold box upper-middle + '4 swaps: which is hardest?'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "brains at the night table, swap A",
+     "text": "hook + swap bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap B",
+     "text": "swap bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap C + end card",
+     "text": "swap bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one swap bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 vote for the free 7-Night Wind-Down Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "MSL_D22_FA22",
+  "channel": "facebook",
+  "slot": "07:20",
+  "credits": 0,
+  "crosspost_of": "MSL_D22",
+  "caption": "Fridge raid right before bed again? 🍌\nThree lighter picks: a banana over ice cream, pumpkin seeds over sour gummies, warm oats over spicy wings.\nWhich one could you actually stick to? Tell us below 👇\nFollow Mind & Sleep Lab for a new bedtime swap every night\nFree 7-night wind-down list: comment WINDDOWN on our Instagram @mindandsleep.lab\nAI-generated video.\n#fridgeraid #bedtimehabits #over50women\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: which swap you could stick to (FB has no DM route; WINDDOWN pointer to IG, MSL-FB-5)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22x_up.mp4",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_D20 (IG 1,370, 9.6x) + MSL_D20_FA20 (FB 4,808, 31.6x): X22 fridge-raid chain, MSL-FB-1 double down",
+  "emotion": "humor",
+  "length_s": 10.0,
+  "beats": [
+   "0-5",
+   "5-10"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "raiding the fridge right before bed and lying awake heavy",
+  "solution": "3 lighter picks shown as the better choice: a banana instead of ice cream, pumpkin seeds instead of sour gummies, warm oats instead of spicy wings",
+  "psych_trigger": "self-scoring vote (identification + small win) on a proven riser",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "MSL_D20",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked (0.1/7.5/14 s): new hook box covers the blurred old hook band, old swap bars and old end card blurred out, no old text peeks out, end card in the last 3 s; ONE change vs MSL_D20 = new hook + order 2-1-4 (leftover first frame of the old file trimmed); the wine/cherry-juice swap cut out (no alcohol, MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_D20",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_D20; Facebook twin MSL_D20_FA20 4,808 views)",
+   "views": 4808,
+   "comments": 0,
+   "likes": 0,
+   "riser_proof": "Windsor Dec 21: MSL_D20_FA20 4,808 FB views (31.6x the 152 page median), MSL_D20 IG 1,370 (9.6x)",
+   "length_s": 15.0,
+   "hook_text": "'Fridge raid before bed?' white bold box upper-middle + '4 swaps: which is hardest?'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "brains at the night table, swap A",
+     "text": "hook + swap bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap B",
+     "text": "swap bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap C + end card",
+     "text": "swap bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one swap bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 vote for the free 7-Night Wind-Down Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "MSL_D22_TI22",
+  "channel": "tiktok",
+  "slot": "13:20",
+  "credits": 0,
+  "crosspost_of": "MSL_D22",
+  "caption": "fridge raid right before bed? 🍌 bedtime snack duel: 1 = ice cream, 2 = a banana. then sour gummies or pumpkin seeds. 1 or 2? AI-generated video. #fridgeraid #sleeptok #over50 General education, not medical advice.",
+  "caption_tiktok": "fridge raid right before bed? 🍌 bedtime snack duel: 1 = ice cream, 2 = a banana. then sour gummies or pumpkin seeds. 1 or 2? AI-generated video. #fridgeraid #sleeptok #over50 General education, not medical advice. Follow for a new snack duel every night 🌙",
+  "interaction_ask": "comment: 1 or 2",
+  "tt_note": "G-20261221-MSL-TT-1 (Brain change): 10 s numbered duel cut of the same video, first 2 duels",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22t_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22t_up.mp4",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser MSL_R09 (IG 1,416, 9.9x): bedtime-drink duel",
+  "emotion": "humor",
+  "length_s": 15.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "still wired and buzzing at bedtime after late drinks",
+  "solution": "3 calmer evening drinks shown as the better choice: a warm caffeine-free mug instead of cola, chamomile instead of late coffee, tart cherries instead of an energy drink",
+  "psych_trigger": "pick-the-brain self-identification + small win",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "MSL_R09",
+  "id": "MSL_R09D22",
+  "channel": "instagram",
+  "slot": "12:20",
+  "credits": 0,
+  "perfection_check": "3 stills checked (0.1/7.5/14 s): new hook covers the blurred old hook, old bars and old end card blurred, end card with the reward in the last 3 s; ONE change vs MSL_R09 = new hook + order 3-1-2; red-wine swap and old pizza outro cut (no alcohol, MSL-IG-1)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_R09",
+   "url": "https://www.instagram.com/mindandsleep.lab/ (own riser MSL_R09, IG Dec 12)",
+   "views": 1416,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG 14-day pull Dec 21: 1,416 views, 9.9x the MSL IG median",
+   "length_s": 15.0,
+   "hook_text": "'Still buzzing at bedtime?' + 'Pick the brain that looks like you'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "drink swap A",
+     "text": "hook + bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "drink swap B",
+     "text": "bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "drink swap C + end card",
+     "text": "bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Night Wind-Down Checklist by DM; no product (D-109)"
+  },
+  "caption": "Wired at bedtime again? ☕\nPick the brain that looks like you: a warm caffeine-free mug instead of cola, chamomile instead of a late coffee, and tart cherries instead of an energy drink.\nTeam 1 or Team 2? Comment 1 or 2 and we'll DM you our free 7-Night Wind-Down Checklist 👇\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#eveningroutine #bedtimehabits #over50 #sleeptips\nGeneral education, not medical advice.",
+  "first_comment": "Wired at bedtime? ☕ Cola or a warm mug at your house? Comment 1 or 2 and we'll send you the free 7-Night Wind-Down Checklist. Follow so the DM reaches you 🌙",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Night Wind-Down Checklist by DM (D-108.7)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R22_d22_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R22_d22_up.mp4",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "VH-1218-M9",
+  "hook_id": "VH-1218-M9 (330K views, 8.3K comments, 51x; D-109 TEST lane, Flow manifest 2026-12-22)",
+  "emotion": "hope",
+  "length_s": 13.0,
+  "beats": [
+   "0-1",
+   "1-12",
+   "12-13"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta",
+   "facts"
+  ],
+  "cast": "Joan",
+  "packet": "MSL_F14",
+  "lane": "B",
+  "tier": "A",
+  "pain": "on the couch by 4 PM with heavy legs and no energy",
+  "solution": "a 12-minute low-impact living-room routine (side steps, knee lifts with arm punches, marching) plus morning light, water first and a set bedtime, listed in the caption",
+  "psych_trigger": "identification with the 4 PM slump + easy-start hope (low impact, start today)",
+  "perfection_check": "3 stills checked (0.1/6.5/12 s): label block in the lower third clear of Joan (head at ~y 480), AI label, end card + (read caption) in the last 3 s; 2 Flow takes trimmed 6.5 + 6.5 s = 13 s (reference length), last 1.5 s of take 2 (smile to camera) cut so no host-to-camera moment on YT (Part 6.4); Veo audio muted under the soft bed; Joan never states her age (label only, D-112.1)",
+  "reference": {
+   "url": "https://www.instagram.com/reel/Dgs6WTbBtSR/",
+   "views": 329665,
+   "comments": 8279,
+   "likes": 7691,
+   "length_s": 13,
+   "hook_text": "'I'm 62' big white bold top + 5-line white block lower third over a silver-haired woman doing low-impact cardio (we use an AI cast label 'Joan, 58 (AI)', never a first-person age)",
+   "beats": [
+    {
+     "t": "0-1",
+     "seen": "woman fixes hair, starts the routine",
+     "text": "label + lower-third block"
+    },
+    {
+     "t": "1-12",
+     "seen": "low-impact cardio: side steps, knee lifts with arm punches, marching",
+     "text": "same"
+    },
+    {
+     "t": "12-13",
+     "seen": "finishes",
+     "text": "(read caption)"
+    }
+   ],
+   "script": "No spoken lines. On-screen label + lower-third block, (read caption) at the end.",
+   "sales_tactic": "free-value prize by keyword in the source; ours: comment question only on FB/TT/YT (no product, D-109)"
+  },
+  "id": "MSL_F14",
+  "channel": "facebook",
+  "slot": "20:20",
+  "credits": 20,
+  "caption": "Couch by 4 PM, legs heavy, energy gone? 🛋️\nJoan's 12-minute living-room routine, low impact, no equipment:\n1. Side steps with arm swings\n2. Knee lifts with a soft arm punch\n3. Marching in place\nGo at your own pace and keep one hand near a chair if you need it.\nPlus 3 habits: morning light by a window, a glass of water before coffee, the same bedtime every night.\nWhat gets you off the couch at 4 PM? Tell us below 👇\nFollow Mind & Sleep Lab for one easy move a day\nFree 7-night wind-down list: comment WINDDOWN on our Instagram @mindandsleep.lab\nAI-generated video. Joan is an AI character.\n#over50fitness #lowimpactworkout #energyhabits\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: what gets you off the couch at 4 PM (FB has no DM route; WINDDOWN pointer to IG)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T22_d22x_up.mp4",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "VH-1218-M9",
+  "hook_id": "VH-1218-M9 (330K views, 8.3K comments, 51x; D-109 TEST lane, Flow manifest 2026-12-22)",
+  "emotion": "hope",
+  "length_s": 13.0,
+  "beats": [
+   "0-1",
+   "1-12",
+   "12-13"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta",
+   "facts"
+  ],
+  "cast": "Joan",
+  "packet": "MSL_F14",
+  "lane": "B",
+  "tier": "A",
+  "pain": "on the couch by 4 PM with heavy legs and no energy",
+  "solution": "a 12-minute low-impact living-room routine (side steps, knee lifts with arm punches, marching) plus morning light, water first and a set bedtime, listed in the caption",
+  "psych_trigger": "identification with the 4 PM slump + easy-start hope (low impact, start today)",
+  "perfection_check": "3 stills checked (0.1/6.5/12 s): label block in the lower third clear of Joan (head at ~y 480), AI label, end card + (read caption) in the last 3 s; 2 Flow takes trimmed 6.5 + 6.5 s = 13 s (reference length), last 1.5 s of take 2 (smile to camera) cut so no host-to-camera moment on YT (Part 6.4); Veo audio muted under the soft bed; Joan never states her age (label only, D-112.1)",
+  "reference": {
+   "url": "https://www.instagram.com/reel/Dgs6WTbBtSR/",
+   "views": 329665,
+   "comments": 8279,
+   "likes": 7691,
+   "length_s": 13,
+   "hook_text": "'I'm 62' big white bold top + 5-line white block lower third over a silver-haired woman doing low-impact cardio (we use an AI cast label 'Joan, 58 (AI)', never a first-person age)",
+   "beats": [
+    {
+     "t": "0-1",
+     "seen": "woman fixes hair, starts the routine",
+     "text": "label + lower-third block"
+    },
+    {
+     "t": "1-12",
+     "seen": "low-impact cardio: side steps, knee lifts with arm punches, marching",
+     "text": "same"
+    },
+    {
+     "t": "12-13",
+     "seen": "finishes",
+     "text": "(read caption)"
+    }
+   ],
+   "script": "No spoken lines. On-screen label + lower-third block, (read caption) at the end.",
+   "sales_tactic": "free-value prize by keyword in the source; ours: comment question only on FB/TT/YT (no product, D-109)"
+  },
+  "id": "MSL_F14_TI22",
+  "channel": "tiktok",
+  "slot": "09:20",
+  "credits": 0,
+  "crosspost_of": "MSL_F14",
+  "caption": "couch by 4 PM, legs heavy? 🛋️ 12 low-impact minutes in the living room: side steps, knee lifts with a soft punch, marching. Your own pace. What gets you moving at 4 PM? AI-generated video. Joan is an AI character. #over50fitness #lowimpactworkout #energyhabits General education, not medical advice.",
+  "caption_tiktok": "couch by 4 PM, legs heavy? 🛋️ 12 low-impact minutes in the living room: side steps, knee lifts with a soft punch, marching. Your own pace. What gets you moving at 4 PM? AI-generated video. Joan is an AI character. #over50fitness #lowimpactworkout #energyhabits General education, not medical advice. Follow for one easy move a day 💪",
+  "interaction_ask": "comment: what gets you moving at 4 PM",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T22_d22x_up.mp4",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "VH-1218-M9",
+  "hook_id": "VH-1218-M9 (330K views, 8.3K comments, 51x; D-109 TEST lane, Flow manifest 2026-12-22)",
+  "emotion": "hope",
+  "length_s": 13.0,
+  "beats": [
+   "0-1",
+   "1-12",
+   "12-13"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta",
+   "facts"
+  ],
+  "cast": "Joan",
+  "packet": "MSL_F14",
+  "lane": "B",
+  "tier": "A",
+  "pain": "on the couch by 4 PM with heavy legs and no energy",
+  "solution": "a 12-minute low-impact living-room routine (side steps, knee lifts with arm punches, marching) plus morning light, water first and a set bedtime, listed in the caption",
+  "psych_trigger": "identification with the 4 PM slump + easy-start hope (low impact, start today)",
+  "perfection_check": "3 stills checked (0.1/6.5/12 s): label block in the lower third clear of Joan (head at ~y 480), AI label, end card + (read caption) in the last 3 s; 2 Flow takes trimmed 6.5 + 6.5 s = 13 s (reference length), last 1.5 s of take 2 (smile to camera) cut so no host-to-camera moment on YT (Part 6.4); Veo audio muted under the soft bed; Joan never states her age (label only, D-112.1)",
+  "reference": {
+   "url": "https://www.instagram.com/reel/Dgs6WTbBtSR/",
+   "views": 329665,
+   "comments": 8279,
+   "likes": 7691,
+   "length_s": 13,
+   "hook_text": "'I'm 62' big white bold top + 5-line white block lower third over a silver-haired woman doing low-impact cardio (we use an AI cast label 'Joan, 58 (AI)', never a first-person age)",
+   "beats": [
+    {
+     "t": "0-1",
+     "seen": "woman fixes hair, starts the routine",
+     "text": "label + lower-third block"
+    },
+    {
+     "t": "1-12",
+     "seen": "low-impact cardio: side steps, knee lifts with arm punches, marching",
+     "text": "same"
+    },
+    {
+     "t": "12-13",
+     "seen": "finishes",
+     "text": "(read caption)"
+    }
+   ],
+   "script": "No spoken lines. On-screen label + lower-third block, (read caption) at the end.",
+   "sales_tactic": "free-value prize by keyword in the source; ours: comment question only on FB/TT/YT (no product, D-109)"
+  },
+  "id": "MSL_F14_YO22",
+  "channel": "youtube",
+  "slot": "21:20",
+  "credits": 0,
+  "crosspost_of": "MSL_F14",
+  "title": "Couch by 4 PM? 12 low-impact minutes after 50 #shorts",
+  "caption": "Couch by 4 PM, legs heavy? A 12-minute low-impact living-room routine: side steps with arm swings, knee lifts with a soft punch, marching in place, at your own pace. What gets you moving in the afternoon? Tell us below and subscribe for one easy move a day.\nAI-generated video. Joan is an AI character.\n#shorts #over50fitness #lowimpactworkout\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: what gets you moving + subscribe",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T22_d22x_up.mp4",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "MSL",
+  "category": "health",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "T17",
+  "hook_id": "own YT movement Short MSL_R35 (floor get-up, Dec 15; MSL-YT-1: movement/defiance earned every YT sub this window)",
+  "emotion": "hope",
+  "length_s": 8.0,
+  "beats": [
+   "0-4.5",
+   "4.5-8"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "cast": "Ray",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "MSL_R35",
+  "legacy_format": true,
+  "pain": "struggling to get up off the floor",
+  "solution": "roll to your side, come up to one knee, hand on knee, stand",
+  "psych_trigger": "identification + quick-win confidence",
+  "reference": {
+   "own_riser": true,
+   "item_id": "MSL_R35",
+   "url": "https://www.youtube.com/@mindandsleeplab (own Short MSL_R35 \"How to get up off the floor after 50\", Dec 15)",
+   "views": 164,
+   "comments": 0,
+   "likes": 0,
+   "riser_proof": "Growth Council MSL YT read Dec 20: 164 views at 151% average viewed (highest retention of the window); floor/movement Shorts earned the channel subs (MSL-YT-1)",
+   "length_s": 9.0,
+   "hook_text": "'Problem: getting up off the floor' white bold box upper-middle + AI line; frame 1",
+   "beats": [
+    {
+     "t": "0-4.5",
+     "seen": "Ray lying on the living-room rug, struggling",
+     "text": "hook"
+    },
+    {
+     "t": "4.5-9",
+     "seen": "Ray on one knee, hand on knee, starts to stand",
+     "text": "step line + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, the step line, end card with the question and subscribe line.",
+   "sales_tactic": "comment question + subscribe (no DM route on YT, no product)"
+  },
+  "id": "MSL_M22",
+  "channel": "youtube",
+  "slot": "14:20",
+  "credits": 0,
+  "perfection_check": "3 stills checked (0.1/2/7.5 s): old hook band blurred the whole way, old step bar and old end card blurred only in the second shot, new hook box on frame 1, AI label, end card with the question + subscribe line in the last 3 s; cut ends at 8.0 s once Ray stands (no talking, no line to camera, Part 6.4); one change vs MSL_R35 = new hook + shorter cut",
+  "caption": "Hard to get up off the floor? The easy way: roll onto your side, come up to one knee, put a hand on that knee, and stand. Slow is fine, and a chair nearby helps. What feels harder than it used to? Tell us below and subscribe for one easy move a day.\nAI-generated video. Ray is an AI character.\n#shorts #over50fitness #mobility\nGeneral education, not medical advice.",
+  "title": "Hard to get up off the floor? The easy way after 50 #shorts",
+  "interaction_ask": "comment: what feels harder than it used to + subscribe",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_M22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_M22_d22x_up.mp4",
+  "platforms": {
+   "youtube": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser GBL_A02 (38,622 IG, 28.3x) duel series; GBL IG duel_series PROVEN (median 1,546 vs page 1,367)",
+  "emotion": "humor",
+  "length_s": 20.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows look dry and frizzy in the dry heated air of winter",
+  "solution": "gentler winter habits: a small humidifier instead of sitting in the heater blast, a normal mirror instead of a magnifying mirror, brushing up with a spoolie instead of combing flat, a satin pillowcase instead of rough cotton",
+  "psych_trigger": "self-scoring vote + series curiosity (Brow Habit Choices)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "GBL_W22",
+  "remake_of": "GBL_A02",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: hook on frame 1 in the D-023 safe zone, swap bars below the characters, AI label, end card with the ask + follow promise in the last 3 s, no cut-off text; 1 new Higgsfield matchup (heater/humidifier 428d52aa from still c310282c) + 3 banked raw clips (0b980d08, 967c8610, ae93b4e7)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_A02",
+   "url": "https://www.instagram.com/glowandbrowlab/ (own riser GBL_A02, Brow Habit Choices part 2, 38,622 views)",
+   "views": 38622,
+   "comments": 15,
+   "likes": 600,
+   "riser_proof": "Windsor IG Dec 21: 38,622 views, 28.3x the GBL IG median",
+   "length_s": 20.0,
+   "hook_text": "'Brow Habit Choices, part N: <pain>?' white bold box upper-middle; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two cartoon brows: LEFT harsh habit, RIGHT soft habit",
+     "text": "hook + bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2",
+     "text": "bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "GBL_W22",
+  "channel": "instagram",
+  "slot": "08:20",
+  "credits": 6,
+  "caption": "Brow Habit Choices, part 11: brows dry and frizzy all winter? ❄️\nThe better picks: a little humidifier instead of sitting in the heater blast, a normal mirror instead of the magnifying one, brushing up with a spoolie instead of combing flat, and a satin pillowcase instead of rough cotton.\nTeam 1 or Team 2? Comment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist 👇\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #browduel #winterbeauty",
+  "first_comment": "Brows dry all winter? Heater blast or humidifier at your house? Comment 1 or 2 and we'll send you the free 7-Day Soft-Brow Checklist. Hit follow so the DM lands 💕",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108.7)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_W22_d22_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_W22_d22_up.mp4",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser GBL_A02 (38,622 IG, 28.3x) duel series; GBL IG duel_series PROVEN (median 1,546 vs page 1,367)",
+  "emotion": "humor",
+  "length_s": 20.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows look dry and frizzy in the dry heated air of winter",
+  "solution": "gentler winter habits: a small humidifier instead of sitting in the heater blast, a normal mirror instead of a magnifying mirror, brushing up with a spoolie instead of combing flat, a satin pillowcase instead of rough cotton",
+  "psych_trigger": "self-scoring vote + series curiosity (Brow Habit Choices)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "GBL_W22",
+  "remake_of": "GBL_A02",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: hook on frame 1 in the D-023 safe zone, swap bars below the characters, AI label, end card with the ask + follow promise in the last 3 s, no cut-off text; 1 new Higgsfield matchup (heater/humidifier 428d52aa from still c310282c) + 3 banked raw clips (0b980d08, 967c8610, ae93b4e7)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_A02",
+   "url": "https://www.instagram.com/glowandbrowlab/ (own riser GBL_A02, Brow Habit Choices part 2, 38,622 views)",
+   "views": 38622,
+   "comments": 15,
+   "likes": 600,
+   "riser_proof": "Windsor IG Dec 21: 38,622 views, 28.3x the GBL IG median",
+   "length_s": 20.0,
+   "hook_text": "'Brow Habit Choices, part N: <pain>?' white bold box upper-middle; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two cartoon brows: LEFT harsh habit, RIGHT soft habit",
+     "text": "hook + bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2",
+     "text": "bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "GBL_W22_FA22",
+  "channel": "facebook",
+  "slot": "19:20",
+  "credits": 0,
+  "crosspost_of": "GBL_W22",
+  "caption": "Brows dry and frizzy all winter? ❄️\nThe softer picks: a little humidifier instead of the heater blast, a normal mirror instead of a magnifying one, brushing up with a spoolie, and a satin pillowcase.\nTeam 1 or Team 2? Tell us below 👇\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #winterbeauty",
+  "interaction_ask": "comment: team 1 or team 2 (FB has no DM route)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_W22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_W22_d22x_up.mp4",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own riser GBL_A02 (38,622 IG, 28.3x) duel series; GBL IG duel_series PROVEN (median 1,546 vs page 1,367)",
+  "emotion": "humor",
+  "length_s": 10.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows look dry and frizzy in the dry heated air of winter",
+  "solution": "gentler winter habits: a small humidifier instead of sitting in the heater blast, a normal mirror instead of a magnifying mirror, brushing up with a spoolie instead of combing flat, a satin pillowcase instead of rough cotton",
+  "psych_trigger": "self-scoring vote + series curiosity (Brow Habit Choices)",
+  "lane": "D",
+  "tier": "A",
+  "packet": "GBL_W22",
+  "remake_of": "GBL_A02",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: hook on frame 1 in the D-023 safe zone, swap bars below the characters, AI label, end card with the ask + follow promise in the last 3 s, no cut-off text; 1 new Higgsfield matchup (heater/humidifier 428d52aa from still c310282c) + 3 banked raw clips (0b980d08, 967c8610, ae93b4e7)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_A02",
+   "url": "https://www.instagram.com/glowandbrowlab/ (own riser GBL_A02, Brow Habit Choices part 2, 38,622 views)",
+   "views": 38622,
+   "comments": 15,
+   "likes": 600,
+   "riser_proof": "Windsor IG Dec 21: 38,622 views, 28.3x the GBL IG median",
+   "length_s": 20.0,
+   "hook_text": "'Brow Habit Choices, part N: <pain>?' white bold box upper-middle; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "two cartoon brows: LEFT harsh habit, RIGHT soft habit",
+     "text": "hook + bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2",
+     "text": "bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "GBL_W22_TI22",
+  "channel": "tiktok",
+  "slot": "14:20",
+  "credits": 0,
+  "crosspost_of": "GBL_W22",
+  "caption": "brows dry and frizzy all winter? ❄️ humidifier and a normal mirror vs the heater blast and a magnifying mirror. Team 1 or Team 2? AI-generated video. #browtips #over50beauty #browtok",
+  "caption_tiktok": "brows dry and frizzy all winter? ❄️ humidifier and a normal mirror vs the heater blast and a magnifying mirror. Team 1 or Team 2? AI-generated video. #browtips #over50beauty #browtok Follow for a 10-second brow fix every day 💕",
+  "interaction_ask": "comment: team 1 or team 2",
+  "tt_note": "GBL-TT-1: separate 10 s TikTok cut (first 2 swaps) of the same episode",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_W22_d22t_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_W22_d22t_up.mp4",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own post GBL_R34_IG19 (2,004 IG views Dec 19, best GBL IG post of the week; A01 duel family PROVEN)",
+  "emotion": "humor",
+  "length_s": 15.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows looking harsh and drawn-on in photos",
+  "solution": "softer picks: lukewarm water instead of a steamy blast, a blended front instead of a blocky edge, a soft brown pencil instead of black",
+  "psych_trigger": "self-scoring vote on a proven post",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "GBL_R34_IG19",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: old hook, bars and end card blurred, new hook box on frame 1, AI label, end card in the last 3 s; ONE change vs GBL_R34_IG19 = new hook + order 3-1-2 (sun/SPF outro dropped)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_R34_IG19",
+   "url": "https://www.instagram.com/glowandbrowlab/ (own post GBL_R34_IG19, Dec 19)",
+   "views": 2004,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: 2,004 views, 1.5x the GBL IG median and the best GBL IG post of the week (no undoubled GBL riser >= 3x in the last 72 h)",
+   "length_s": 15.0,
+   "hook_text": "'Brows looking drawn-on lately?' + 'Harsh habit vs soft habit'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "swap A",
+     "text": "hook + bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap B",
+     "text": "bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap C + end card",
+     "text": "bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "GBL_D22",
+  "channel": "instagram",
+  "slot": "13:20",
+  "credits": 0,
+  "caption": "Brows looking harsh in holiday photos? 📸\nThree softer swaps: lukewarm water instead of a steamy blast, a blended front instead of a blocky edge, and a soft brown pencil instead of black.\nTeam 1 or Team 2? Comment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist 👇\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #holidaymakeup #browduel",
+  "first_comment": "Brows looking harsh in photos? Black pencil or soft brown at your house? Comment 1 or 2 and we'll send you the free 7-Day Soft-Brow Checklist 💕",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108.7)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D22_d22_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D22_d22_up.mp4",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own post GBL_R34_IG19 (2,004 IG views Dec 19, best GBL IG post of the week; A01 duel family PROVEN)",
+  "emotion": "humor",
+  "length_s": 15.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows looking harsh and drawn-on in photos",
+  "solution": "softer picks: lukewarm water instead of a steamy blast, a blended front instead of a blocky edge, a soft brown pencil instead of black",
+  "psych_trigger": "self-scoring vote on a proven post",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "GBL_R34_IG19",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: old hook, bars and end card blurred, new hook box on frame 1, AI label, end card in the last 3 s; ONE change vs GBL_R34_IG19 = new hook + order 3-1-2 (sun/SPF outro dropped)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_R34_IG19",
+   "url": "https://www.instagram.com/glowandbrowlab/ (own post GBL_R34_IG19, Dec 19)",
+   "views": 2004,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: 2,004 views, 1.5x the GBL IG median and the best GBL IG post of the week (no undoubled GBL riser >= 3x in the last 72 h)",
+   "length_s": 15.0,
+   "hook_text": "'Brows looking drawn-on lately?' + 'Harsh habit vs soft habit'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "swap A",
+     "text": "hook + bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap B",
+     "text": "bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap C + end card",
+     "text": "bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "GBL_D22_FA22",
+  "channel": "facebook",
+  "slot": "07:20",
+  "credits": 0,
+  "crosspost_of": "GBL_D22",
+  "caption": "Brows looking harsh in holiday photos? 📸\nLukewarm water over a steamy blast, a blended front over a blocky edge, a soft brown pencil over black.\nWhich habit is yours? Team 1 or Team 2, tell us below 👇\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #holidaymakeup",
+  "interaction_ask": "comment: team 1 or team 2 (FB has no DM route)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D22_d22x_up.mp4",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "own post GBL_R34_IG19 (2,004 IG views Dec 19, best GBL IG post of the week; A01 duel family PROVEN)",
+  "emotion": "humor",
+  "length_s": 10.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "brows looking harsh and drawn-on in photos",
+  "solution": "softer picks: lukewarm water instead of a steamy blast, a blended front instead of a blocky edge, a soft brown pencil instead of black",
+  "psych_trigger": "self-scoring vote on a proven post",
+  "lane": "E",
+  "tier": "A",
+  "remake_of": "GBL_R34_IG19",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: old hook, bars and end card blurred, new hook box on frame 1, AI label, end card in the last 3 s; ONE change vs GBL_R34_IG19 = new hook + order 3-1-2 (sun/SPF outro dropped)",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_R34_IG19",
+   "url": "https://www.instagram.com/glowandbrowlab/ (own post GBL_R34_IG19, Dec 19)",
+   "views": 2004,
+   "comments": 1,
+   "likes": 1,
+   "riser_proof": "Windsor IG Dec 21: 2,004 views, 1.5x the GBL IG median and the best GBL IG post of the week (no undoubled GBL riser >= 3x in the last 72 h)",
+   "length_s": 15.0,
+   "hook_text": "'Brows looking drawn-on lately?' + 'Harsh habit vs soft habit'; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "swap A",
+     "text": "hook + bar"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap B",
+     "text": "bar"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap C + end card",
+     "text": "bar + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM (IG); no product (D-109)"
+  },
+  "id": "GBL_D22_TI22",
+  "channel": "tiktok",
+  "slot": "21:20",
+  "credits": 0,
+  "crosspost_of": "GBL_D22",
+  "caption": "brows looking harsh in photos? 📸 lukewarm water and a blended front vs a steamy blast and a blocky edge. Team 1 or Team 2? AI-generated video. #browtips #over50beauty #browtok",
+  "caption_tiktok": "brows looking harsh in photos? 📸 lukewarm water and a blended front vs a steamy blast and a blocky edge. Team 1 or Team 2? AI-generated video. #browtips #over50beauty #browtok Follow for a 10-second brow fix every day 💕",
+  "interaction_ask": "comment: team 1 or team 2",
+  "tt_note": "GBL-TT-1: separate 10 s TikTok cut (first 2 swaps)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D22_d22t_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D22_d22t_up.mp4",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "A01",
+  "hook_id": "TEST (D-109 C.3) inside the A01 duel shell: Christmas holiday-duel hook from TikTok trend watch 2026-12-21 (GBL 10/12, adopt_next)",
+  "emotion": "humor",
+  "length_s": 20.0,
+  "beats": [
+   "0-5",
+   "5-10",
+   "10-15",
+   "15-20"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta"
+  ],
+  "pain": "patchy, frizzy brows showing up in holiday photos",
+  "solution": "4 soft swaps before the party: a dab of moisturizer instead of scratching flakes, a face mask kept below the brows, cool eye pads instead of rubbing tired eyes, a cool setting instead of a hot blast",
+  "psych_trigger": "holiday-photo moment (timely) + self-scoring vote",
+  "lane": "E",
+  "tier": "A",
+  "test": "holiday-photo hook in the duel shell (variable = hook)",
+  "id": "GBL_T22",
+  "channel": "instagram",
+  "slot": "20:20",
+  "credits": 0,
+  "perfection_check": "3 stills checked (0.1/10/19 s): hook on frame 1 in the safe zone, 2-line bars fit inside the frame, AI label, end card with the reward in the last 3 s; 4 banked raw clips (e02b4fca, 6e61a9fd, fb3966a2, ef9d514e) in a new episode order, 0 credits",
+  "reference": {
+   "own_riser": true,
+   "item_id": "GBL_A02",
+   "url": "https://www.instagram.com/glowandbrowlab/ (duel shell of own riser GBL_A02, 38,622 views)",
+   "views": 38622,
+   "comments": 15,
+   "likes": 600,
+   "riser_proof": "GBL_A02 38,622 IG views (28.3x); hook idea from system/spy/tiktok_trends/2026-12-21.md Christmas holiday duels (GBL 10/12)",
+   "length_s": 20.0,
+   "hook_text": "pain question in a white bold box upper-middle + series line; frame 1",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "swap 1",
+     "text": "hook + bar 1"
+    },
+    {
+     "t": "5-10",
+     "seen": "swap 2",
+     "text": "bar 2"
+    },
+    {
+     "t": "10-15",
+     "seen": "swap 3",
+     "text": "bar 3"
+    },
+    {
+     "t": "15-20",
+     "seen": "swap 4 + end card",
+     "text": "bar 4 + end card"
+    }
+   ],
+   "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
+   "sales_tactic": "comment 1 or 2 for the free 7-Day Soft-Brow Checklist by DM; no product (D-109)"
+  },
+  "caption": "Holiday photos showing patchy brows? 🎄\n4 soft swaps before the party: a dab of moisturizer instead of scratching at flakes, the face mask kept below your brows, cool eye pads instead of rubbing tired eyes, and the cool setting instead of a hot blast.\nTeam 1 or Team 2? Comment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist 👇\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #holidaybeauty #browduel",
+  "first_comment": "Holiday photos coming up? 🎄 Which habit is yours, 1 or 2? Comment and we'll send you the free 7-Day Soft-Brow Checklist 💕",
+  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108.7)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T22_d22_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T22_d22_up.mp4",
+  "platforms": {
+   "instagram": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "SPY-20261216-4",
+  "hook_id": "SPY-20261216-4 (855K views, 1,216 comments, 52x; D-109 TEST lane, Flow manifest 2026-12-22, carried footage)",
+  "emotion": "curiosity",
+  "length_s": 18.4,
+  "beats": [
+   "0-7",
+   "7-15",
+   "15-18.4"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta",
+   "facts"
+  ],
+  "cast": "Marisol",
+  "packet": "GBL_F03",
+  "lane": "B",
+  "tier": "A",
+  "pain": "face and brows look tired and older than she feels",
+  "solution": "a short daily glow routine (sunscreen, brush brows up, a minute of moisturizer massage, water and a walk) listed in the caption",
+  "psych_trigger": "open loop (what is her routine?) + read-caption curiosity",
+  "perfection_check": "3 stills checked (0.1/9/17 s): top line in the sky clear of her face, AI label, end question + (read caption) in the last 3 s; 2 Flow takes slowed to 1.15x (no frame freeze) and joined to 18.4 s (reference 18.8 s); Veo audio muted under the soft bed; Marisol never states her age (label only, D-112.1); test post on GBL FB (other family LOSING: max 1, this is it)",
+  "reference": {
+   "url": "https://www.instagram.com/p/Dg9BaUSxW2m/",
+   "views": 855000,
+   "comments": 1216,
+   "likes": 32336,
+   "length_s": 18.8,
+   "hook_text": "age label on frame 1 + 'people keep asking my secret' open loop over a handheld selfie on the move",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "selfie walk, age label",
+     "text": "top line + read caption"
+    },
+    {
+     "t": "7-15",
+     "seen": "selfie walk continues, laughs",
+     "text": "same"
+    },
+    {
+     "t": "15-18.8",
+     "seen": "close, smile",
+     "text": "comment ask"
+    }
+   ],
+   "script": "No voice. Fixed top line, read-caption cue, routine in the caption, question CTA.",
+   "sales_tactic": "comment keyword for the routine in the source; ours: comment question only on FB/TT (no product, D-109)"
+  },
+  "id": "GBL_F03",
+  "channel": "facebook",
+  "slot": "12:20",
+  "credits": 0,
+  "caption": "Brows and skin looking tired lately? ☀️\nMarisol's 5-minute routine:\n1. Sunscreen every morning, even in winter\n2. Brush brows up with a clean spoolie\n3. One minute of gentle moisturizer massage\n4. A big glass of water first thing\n5. A 10-minute walk outside\nWould you have guessed it only takes 5 minutes? Tell us below 👇\nFollow for a 10-second brow fix every day\nAI-generated video. Marisol is an AI character.\n#over50beauty #browtips #morningroutine",
+  "interaction_ask": "comment: would you have guessed 5 minutes (FB has no DM route)",
+  "credits_note": "Flow footage paid Dec 19 (10, Dec 19 ledger); 0 new credits",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T22_d22x_up.mp4",
+  "platforms": {
+   "facebook": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
+ },
+ {
+  "page": "GBL",
+  "category": "beauty",
+  "funnel": "top",
+  "format": "video",
+  "date": "2026-12-22",
+  "is_ai_generated": true,
+  "ai_host": false,
+  "ad": false,
+  "affiliate": false,
+  "keyword": null,
+  "test_arm": "copy",
+  "cover_offset_ms": 1000,
+  "format_id": "SPY-20261216-4",
+  "hook_id": "SPY-20261216-4 (855K views, 1,216 comments, 52x; D-109 TEST lane, Flow manifest 2026-12-22, carried footage)",
+  "emotion": "curiosity",
+  "length_s": 18.4,
+  "beats": [
+   "0-7",
+   "7-15",
+   "15-18.4"
+  ],
+  "copy_changes": [
+   "avatar",
+   "background",
+   "cta",
+   "facts"
+  ],
+  "cast": "Marisol",
+  "packet": "GBL_F03",
+  "lane": "B",
+  "tier": "A",
+  "pain": "face and brows look tired and older than she feels",
+  "solution": "a short daily glow routine (sunscreen, brush brows up, a minute of moisturizer massage, water and a walk) listed in the caption",
+  "psych_trigger": "open loop (what is her routine?) + read-caption curiosity",
+  "perfection_check": "3 stills checked (0.1/9/17 s): top line in the sky clear of her face, AI label, end question + (read caption) in the last 3 s; 2 Flow takes slowed to 1.15x (no frame freeze) and joined to 18.4 s (reference 18.8 s); Veo audio muted under the soft bed; Marisol never states her age (label only, D-112.1); test post on GBL FB (other family LOSING: max 1, this is it)",
+  "reference": {
+   "url": "https://www.instagram.com/p/Dg9BaUSxW2m/",
+   "views": 855000,
+   "comments": 1216,
+   "likes": 32336,
+   "length_s": 18.8,
+   "hook_text": "age label on frame 1 + 'people keep asking my secret' open loop over a handheld selfie on the move",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "selfie walk, age label",
+     "text": "top line + read caption"
+    },
+    {
+     "t": "7-15",
+     "seen": "selfie walk continues, laughs",
+     "text": "same"
+    },
+    {
+     "t": "15-18.8",
+     "seen": "close, smile",
+     "text": "comment ask"
+    }
+   ],
+   "script": "No voice. Fixed top line, read-caption cue, routine in the caption, question CTA.",
+   "sales_tactic": "comment keyword for the routine in the source; ours: comment question only on FB/TT (no product, D-109)"
+  },
+  "id": "GBL_F03_TI22",
+  "channel": "tiktok",
+  "slot": "10:20",
+  "credits": 0,
+  "crosspost_of": "GBL_F03",
+  "caption": "brows and skin looking tired lately? ☀️ the 5-minute routine: sunscreen, brows brushed up, 1 minute of moisturizer massage, water first, a 10-minute walk. Would you have guessed 5 minutes? AI-generated video. Marisol is an AI character. #over50beauty #browtips #morningroutine",
+  "caption_tiktok": "brows and skin looking tired lately? ☀️ the 5-minute routine: sunscreen, brows brushed up, 1 minute of moisturizer massage, water first, a 10-minute walk. Would you have guessed 5 minutes? AI-generated video. Marisol is an AI character. #over50beauty #browtips #morningroutine Follow for a 10-second brow fix every day 💕",
+  "interaction_ask": "comment: would you have guessed 5 minutes",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T22_d22x_up.mp4",
+  "platforms": {
+   "tiktok": "pending"
+  },
+  "history": [
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+  ],
+  "brain": "approved 2026-12-21 (production 19:41: Part 11 gates, prompt audit PASS on paid packets, 3 stills checked per file, qa_check --queue PASS)"
  }
 ]

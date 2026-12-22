@@ -3161,3 +3161,38 @@ Every brief keeps hook_id/emotion/interaction_ask/perfection_check (D-086). Full
   (DAVID-FB-3); Thu Dec 24 Build Smart frame 1 = "Treasure Coast homeowner? POV: you hired a ..." stacked call-out (DAVID-FB-4).
 - **Browser results today (Chrome):** MSL-YT-4 DONE (pinned comment on 5 Shorts). BLOCKED: MSL FB Featured swap (web picker = 6 newest posts only),
   GTA #ad reels hide (web menu = Edit/Delete only), MSL/GBL TikTok pins (Chrome TikTok = @gta6moments_ck only, no web switch).
+
+## Production 2026-12-21 19:41 ET for Dec 22 (D-109 locked model; cloud, unattended, no browser)
+**SCOREBOARD** (Windsor instagram 77 rows + facebook_organic 79 rows + tiktok_organic 76 rows, last_14dT, read ~00:40 UTC Dec 22; TikTok per-video views still 0,
+account totals only: GBL 5,850, MSL 5,121, GTA 2,963): raw in system/metrics/raw/2026-12-21_{ig,fb,tt}.json, `viral_scoreboard.py --write`.
+PROVEN: GBL IG duel_series (median 1,546 vs page 1,367), GBL FB duel_series (190 vs 164), MSL IG duel_series (526 vs 143) + other, MSL FB duel_series (198 vs 152) + host_story (184).
+LOSING: GBL IG d100_recreate (125) + other, GBL FB other/host_story, MSL FB host_product.
+**NEW RISERS:** MSL_D20 (IG 1,370, 9.6x; its FB twin D20_FA20 4,808, 31.6x), MSL_W21 (IG 1,276 in day 1, 8.9x). No new GBL riser >= 3x (best of the week GBL_R34_IG19 2,004).
+**Flag:** an off-page text post sits on the MSL Facebook page (102648042679059_1163950299883238, Dec 21 05:53 UTC, "Coastalkey is focused on pairing browser location
+verification with timestamped inspection photos...", 3 views): not from the queue; left for the next Chrome run / Decision Desk (no browser here, nothing deleted).
+**Credits:** Higgsfield balance read 153.59 at the start of this run (morning plan read 511.3): 357.7 spent 15:03-21:34 UTC Dec 21 outside the logged runs (MAGI-2,
+Seed Audio, Nano Banana, Grok Lite 15 s Nubbin & Tock-style clips, ElevenLabs Music). Pace for Dec 22-31 is now ~14.2/day, so tonight used 12 (1 new matchup per page).
+**Dec 22 grid (21 adult posts, every account >= 2 h apart; kids 0 by D-112 (11)):**
+| video | type | IG | FB | TT | YT | credits | brief (hook_id / emotion / ask + reward / pain -> solution / length) |
+|---|---|---|---|---|---|---|---|
+| MSL_W22 | winner: 12 Snack Duels of Christmas #8 (MSL-IG-1/-5) | 07:20 | 13:20 | 18:20 (10 s countdown cut) | 10:20 | 6 | own risers W21/W20 / humor / IG "Comment 1 or 2" -> free 7-Night Wind-Down Checklist, FB WINDDOWN pointer, TT/YT question / late holiday cookie grazing -> clementines, warm milk, walnuts, apples / 20 s (ref 20 s) |
+| MSL_D22 | double down of MSL_D20 (X22 chain, MSL-FB-1; one change: hook + order 2-1-4, wine pair cut) | 19:20 | 07:20 | 13:20 (10 s duel cut) | - | 0 | D20 4,808 FB / humor / same reward ladder / fridge raid -> banana, seeds, oats / 15 s |
+| MSL_F14 | TEST: Flow VH-1218-M9 Joan living-room cardio (manifest) | - (MSL-IG-2) | 20:20 | 09:20 | 21:20 | 0 tonight (Flow 20 paid Dec 21) | 330K ref / hope / question / couch by 4 PM -> 12-min low-impact routine / 13 s (ref 13 s), smile-to-camera tail cut |
+| MSL_R09D22 | MSL IG slot: R09 re-cut (hook + order 3-1-2, wine cut) | 12:20 | - | - | - | 0 | R09 1,416 IG / humor / free checklist / wired at bedtime -> calm drinks / 15 s |
+| MSL_M22 | MSL YT slot: R35 floor-move re-cut (MSL-YT-1: max 1 duel on YT) | - | - | - | 14:20 | 0 | R35 151% viewed / hope / question + subscribe / hard to get up off the floor -> roll, knee, stand / 8 s |
+| GBL_W22 | winner: Brow Habit Choices part 11 | 08:20 | 19:20 | 14:20 (10 s cut, GBL-TT-1) | - | 6 | A02 38.6K / humor / IG free 7-Day Soft-Brow Checklist, FB/TT team question / dry heated air -> humidifier, mirror, spoolie, satin / 20 s |
+| GBL_D22 | double down of GBL_R34_IG19 (no GBL riser undoubled in 72 h; hook + order 3-1-2) | 13:20 | 07:20 | 21:20 (10 s cut) | - | 0 | R34_IG19 2,004 / humor / same / harsh brows in photos -> lukewarm, blended, soft brown / 15 s |
+| GBL_T22 | IG TEST inside the duel shell (GBL-IG-1): holiday-photo hook, 4 banked clips | 20:20 | - | - | - | 0 | trend watch Christmas duels GBL 10/12 / humor / free checklist / patchy brows in holiday photos -> 4 soft swaps / 20 s |
+| GBL_F03 | TEST: Flow SPY-20261216-4 Marisol boardwalk selfie (carried footage) | - (D-112 8/9) | 12:20 | 10:20 | - | 0 (Flow paid Dec 19) | 855K ref / curiosity / question / tired brows and skin -> 5-minute routine in the caption / 18.4 s (2 takes at 1.15x, ref 18.8 s) |
+IG files end on the reward line; FB/TT/YT files end on a plain question (FB carries the WINDDOWN Instagram pointer, MSL-FB-5). No #ad, product, affiliate or link anywhere (D-109).
+**Prompt gate (D-072):** packets MSL_W22, GBL_W22 PASS; credit guard OK on 4 submits, 0 retakes. **QA (D-086):** 3 stills per file checked; fixed before queueing: MSL_M22 old end card
+ghosted through (blur moved to the second shot only, cut to 8 s), MSL_R22 blur band too thin for ffmpeg (widened), MSL_D22 old file's first frame showed the wings shot (trimmed 0.2 s),
+MSL_W22 TikTok bar wrapped into the end card (shortened to one line), F14 cut to the reference 13 s, F03 stretched to 18.4 s to match the reference.
+`qa_check --queue --from 2026-12-22` 21/21 PASS, 0 errors (checked once without approval stamps so the D-100 reference gate ran; slot floor 3/3 on all 7 channels). formats_check --write; compendium in sync.
+**Kids:** no NT_E09 render tonight (D-112 (11), GBL-YT-3: no paid Nubbin & Tock renders while YouTube uploads fail; NT_E06-E08 still unposted, Buffer route per GBL-YT-1).
+### Higgsfield generation log 2026-12-22 (production Dec 21 19:41; every prompt PASS-stamped, D-072)
+| item | model | prompt (short) | outputs | credits |
+|---|---|---|---|---|
+| MSL_W22 | gpt_image_2_6 x1 (style ref 93755aa0) + grok lite 5 s x1 | cookie tin + candy canes vs clementine slices, Christmas tree | 76c1283d; e95b9e6d | 1 + 5 |
+| GBL_W22 | gpt_image_2_6 x1 (style ref 0fe1b493) + grok lite 5 s x1 | heater blast vs little humidifier, garland | c310282c; 428d52aa | 1 + 5 |
+**Total 12 (balance 153.59 -> 141.59).** Banked raw clips reused (0): 21cc676a, 96e50e18, c5f03a90, 0b980d08, 967c8610, ae93b4e7, e02b4fca, 6e61a9fd, fb3966a2, ef9d514e.
