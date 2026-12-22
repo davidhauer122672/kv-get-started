@@ -1,0 +1,51 @@
+{
+  "_about": "G5 / D-108.2 double-down briefs named by the evening review 2026-12-21 for Dec 23 (ck-ana-remake log): (1) MSL FB native double down 'Fridge raid at midnight, part 4' on the D20/X22 chassis, (2) MSL_W21 one-change remake. Written by the improvement shift 2026-12-22 03 ET (ck-ana-remake -> ck-cre-script-mgr + ck-cre-hook-writer). Brief only: nothing rendered, queued or spent. Production 19:41 Dec 22 decides, writes the prompt packet (D-072 gate) for anything rendered, and runs qa_check / prompt_audit / caption_scan as usual.",
+  "credit_note": "Higgsfield is OVER PACE (evening review 2026-12-21: 141.59 left = ~14.2/day for Dec 22-31; P-036 at the Decision Desk). Remake (2) is a 0-credit local re-cut of footage we already own, so it goes first. Remake (1) needs 4 new matchups (~24 credits as stills + grok lite 5 s clips); build it only if the day's ledger pace allows after P-036 is decided, otherwise carry it to the next day with room.",
+  "remake_2_W21_recut": {
+    "priority": 1,
+    "credits": 0,
+    "source": {
+      "item_id": "MSL_W21",
+      "file": "v/MSL_W21_d21_up.mp4",
+      "riser_proof": "evening review 2026-12-21: MSL_W21 1,276 IG views at ~9 h (8.9x the MSL IG median); family twins MSL_W20 1,653 IG (11.6x), MSL_X22_FA19 5,073 FB (33.4x); duel_series PROVEN on MSL IG (scoreboard 2026-12-21, median 526 / 9.0 s watch)",
+      "measured_by": "ffprobe 20.04 s, 1080x1920, 30 fps; scene cuts at 5.03 / 10.03 / 15.03 s (ffmpeg scene score 0.12-0.26), end-card change at 17.03 s inside swap 4; stills at 0.5/5/9/13/19 s checked this shift",
+      "beats": [
+        {"t": "0-5.03", "seen": "two pink cartoon brains at a night kitchen table, fairy lights, moon window: LEFT slurping instant noodles, RIGHT happy with plain toast", "text": "hook box 'Kitchen raid at midnight?' + 'Bedtime snack duel #7' + AI line (upper-middle); bottom bar 'Swap 1: noodles for plain toast'"},
+        {"t": "5.03-10.03", "seen": "LEFT sugary cereal bowl, loops scattered; RIGHT small yogurt", "text": "bottom bar 'Swap 2: sugary cereal for yogurt'"},
+        {"t": "10.03-15.03", "seen": "LEFT cheesy nachos; RIGHT apple slices", "text": "bottom bar 'Swap 3: nachos for apple slices'"},
+        {"t": "15.03-20.04", "seen": "bedroom: LEFT squinting under the big ceiling light, RIGHT cheering by a small lamp; end card from 17.03 s", "text": "bottom bar 'Swap 4: big light for a small lamp' + 'Comment 1 or 2: free wind-down list / Follow for a new swap every night'"}
+      ]
+    },
+    "one_change": "D-106 one change = matchup order 3-1-4-2 plus a new hook (same chain that made MSL_D20 from X22: 9.6x IG, 31.6x FB). Keep characters, sets, motion, text style, positions and the 20.0 s length.",
+    "cut_plan": "segments [10.03-15.03] [0-5.03] [15.03-17.03] [5.03-10.03] [17.03-20.04]: the bedroom swap moves to third, the end card stays last so the reward line still closes the video. Re-burn the hook band with hook_reoverlay.py (blur the old box, new 2-line block in the same upper-middle zone) and re-label the 4 bottom bars in their new order ('Swap 1: nachos for apple slices', 'Swap 2: noodles for plain toast', 'Swap 3: big light for a small lamp', 'Swap 4: sugary cereal for yogurt') with the same blur-band method, so the numbers read 1-2-3-4. The W21 end card (from 17.03 s) carries the IG reward line; the TikTok/YouTube/Facebook files swap it with end_card_swap.py for a plain comment question + the follow line. Check stills at 0.3 / 5.5 / 10.5 / 12 / 16 / 19.5 s for no freeze, no cut-off text, AI line present.",
+    "hook": {"line_1": "Still in the kitchen at midnight?", "line_2": "Bedtime snack duel", "cover_offset_ms": 1000, "note": "pain first, no emoji on screen (D-020/D-023); 'duel #7' dropped so the series number does not clash with the 12 Snack Duels of Christmas count"},
+    "rules_to_carry": [
+      "pain: late-night snacking keeps you up; solution: the 4 lighter swaps shown inside the video (D-072); psych_trigger: self-scoring vote + series curiosity; emotion: humor",
+      "IG caption: comment ask names the reward ('Comment 1 or 2 and we'll DM you the free 7-Night Wind-Down Checklist', D-108.7); FB caption: a plain question + Instagram WINDDOWN pointer; TikTok caption_tiktok: no keyword, no Instagram/Facebook pointer (D-077, D-112(3)); YouTube: no keyword",
+      "follow line contains 'a new bedtime swap every night' (D-083); AI-generated in caption + on screen; 'General education, not medical advice.' last line",
+      "no product, #ad, affiliate wording or link anywhere in the feed (D-109 B)",
+      "new caption wording on every channel; run caption_scan --only-pending and qa_check --queue before queueing (D-021); the W21 caption lines ('Kitchen raid at midnight?', 'Bedtime snack duel #7. Four late-night swaps our cartoon brains made') must not be reused",
+      "never the same file twice on one channel (D-112(5)): this is a new file, but do not place it on MSL IG within 7 days of W21 unless the scoreboard keeps duel_series PROVEN there"
+    ]
+  },
+  "remake_1_fridge_raid_part4": {
+    "priority": 2,
+    "credits": "about 24 Higgsfield (4 x still + grok lite 5 s), only inside the day's pace",
+    "source": {
+      "item_id": "MSL_D20_FA20",
+      "riser_proof": "evening review 2026-12-21: 4,808 MSL FB views (31.6x the 152 page median); chain X22_FA19 5,073 FB (33.4x); MSL FB cross-post lesson 5 of 5 (knowledge.md 2026-12-21)",
+      "chassis": "MSL_D20 beat sheet: 20.0 s, 4 x 5 s matchups at the night kitchen table, hook box upper-middle, one 'X vs Y' bar per matchup, end card last 3 s (IG file: reward line; FB/TT file: plain comment question via end_card_swap.py)"
+    },
+    "hook": {"line_1": "Hungry again at midnight?", "line_2": "Fridge raid, part 4", "cover_offset_ms": 1000},
+    "pairs_already_used_msl_since_dec_9": ["noodles/plain toast", "sugary cereal/small yogurt", "cheesy nachos/apple slices", "big light/small lamp", "ice cream/banana", "sour gummies/pumpkin seeds", "spicy wings/warm oats", "wine/tart cherry juice", "marshmallow cocoa/warm milk", "salty pretzels/walnuts", "greasy chips/popcorn", "salty chips/almonds", "candy bar/kiwi", "cookie tin/clementine slices", "late coffee/chamomile or caffeine-free tea", "cola/warm caffeine-free mug", "energy drink/tart cherries", "cake/berries", "cold pizza/toast", "news feed or scroll/paper book"],
+    "new_pairs_proposed": [
+      {"bar": "Cheese puffs vs a rice cake", "seen": "LEFT orange-dusted fingers in a big bag of cheese puffs; RIGHT calm, one plain rice cake on a small plate"},
+      {"bar": "Leftover pie vs pear slices", "seen": "LEFT a thick slab of leftover holiday pie; RIGHT a fanned sliced pear"},
+      {"bar": "Fried chicken vs a boiled egg", "seen": "LEFT a greasy drumstick from the takeout box; RIGHT a peeled hard-boiled egg, cut in half"},
+      {"bar": "Second eggnog vs a glass of water", "seen": "LEFT reaching for a second big mug of eggnog; RIGHT a tall glass of water with a lemon slice"}
+    ],
+    "dedupe_note": "none of the 4 proposed pairs is in pairs_already_used (queue captions Dec 9-22 parsed this shift); holiday pie/eggnog fit the Christmas window to Dec 25, no sale prices",
+    "wording_guard": "swaps only, no promised effect on sleep, weight or blood sugar (Part 6.1); 'lighter' and 'calmer' are fine; never 'healthy' as a claim about a person",
+    "channels": "MSL facebook first (native file, D-109 D), then MSL instagram / tiktok / youtube as separate files with per-platform captions and end cards"
+  }
+}

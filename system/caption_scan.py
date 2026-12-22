@@ -21,7 +21,11 @@ REQUIRED = (re.compile(r'ai[- ]generated', re.I), re.compile(r'general education
             re.compile(r'a molecule every cell uses to turn food into energy', re.I),
             re.compile(r'skin cells use nad\+ for energy and everyday repair work', re.I),
             re.compile(r'a mineral used in hundreds of body processes', re.I),
-            re.compile(r'stamp, press, done', re.I))
+            re.compile(r'stamp, press, done', re.I),
+            # Page follow promises repeat by rule (D-083 follow reason; D-112(10) GBL line is fixed word for word):
+            # 275 of 279 hits on Dec 22 were these lines, hiding the real collisions (shift 2026-12-22 03 ET)
+            re.compile(r'^follow\b.*(a new bedtime swap every night|10-second brow fix every day|'
+                       r'30-second brow fix a day|a calm evening idea every night)', re.I))
 
 
 def lines(item):

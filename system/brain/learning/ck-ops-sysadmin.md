@@ -19,3 +19,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-12 (improvement shift 00 ET): caption_scan.py drops URLs before comparing lines (advisory script, no gate changed). Result: two CTAs that shared only the disclosed link fell from 0.94 to about 0.84. Candidate lesson: none (1 item).
 - 2026-12-14 (Monday grading, morning plan): grade A. runner success 154/154.
 - 2026-12-21 (Monday grading, morning plan): grade B. runner success 143/146 = 97.9% (failures = Windsor YouTube sign-in); 0 run-log entries.
+- 2026-12-22 (improvement shift 03:13 ET): caption_scan.py skips the page follow-promise lines (D-083 follow reason; D-112(10) GBL line fixed word for word), like the other rule-required lines; advisory script, no gate changed. Result: Dec 22 scan 298 -> 20 hits before rewording (275 of the 298 were follow promises), so the real collisions were visible and fixed (0 after). Candidate lesson: none.
