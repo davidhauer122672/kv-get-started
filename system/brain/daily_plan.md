@@ -72,6 +72,7 @@ NAD+ GLOW angle (RADIANT), alternating by day, CEC magnesium (UNWIND).
 | 2026-12-21 (morning plan 07:44) | 22 queued and Brain-approved: 21 adult = the full D-109 grid (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each; 6 page videos W21/D21/T21 x 2 pages, all A01 duel family) + NT_E08 kids; CEC/GTA FB 0 of 3 (D-091); mix 21 top / 0 middle / 0 bottom (+1 kids); 2 posted at 07:22 (MSL_W21 IG, GBL_D21_FA21 FB) | 0 since the Dec 20 production (Higgsfield balance **511.3** ultra, read this run); Flow not reachable from the cloud run | Higgsfield **2,488.7 of 3,000** | on pace: 511.3 left = ~46.5/day for Dec 21-31; Desk 2026-12-20: no new paid kids renders while YouTube uploads fail (saves ~16/day: tonight's build <= 30 + double downs at 0) | NT_E06/E07/E08 uploads blocked by Windsor YouTube 166686 (blocked.md) |
 | 2026-12-21 (production 19:41, Dec 22 build) | Dec 22: 21 of 21 D-109 adult posts queued and Brain-approved (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each); 6 page videos + 2 slot fills: MSL_W22 12 Snack Duels of Christmas #8, MSL_D22 D20/X22 double down, MSL_F14 Flow test (FB/TT/YT), MSL_R22 R09 re-cut (MSL IG slot), MSL_M22 R35 movement re-cut (MSL YT slot, MSL-YT-1); GBL_W22 Brow Habit Choices part 11, GBL_D22 R34_IG19 double down, GBL_T22 holiday-photo test in the duel shell (GBL IG), GBL_F03 Flow test (FB/TT); kids 0 (D-112.11: no paid NT render while YouTube uploads fail) | **12** Higgsfield (balance read 153.59 at the start -> **141.59** ultra): **MSL 6** (MSL_W22: 1 still + 1 x 5 s grok lite); **GBL 6** (GBL_W22: 1 still + 1 x 5 s); **kids 0**; 0-credit: MSL_D22, MSL_R22, MSL_M22, GBL_D22, GBL_T22 (re-cuts / banked clips), MSL_F14 + GBL_F03 (Flow footage paid Dec 19/21) | Higgsfield **2,858.4 of 3,000** month to date | **OVER PACE: 357.7 credits were spent 15:03-21:34 UTC Dec 21 outside the production/morning ledger rows (MAGI-2 x7 = 175, Seed Audio x15 ~35, Nano Banana x15 + Nano Banana 3 x3 ~17, Grok Lite 15 s x6 + 9 s + 11 s = 110, GPT Image x8, ElevenLabs Music x2 ~14; Higgsfield transactions)**; 141.59 left = ~14.2/day for Dec 22-31, so tonight held to 12 (1 new matchup per page) | Flow 0 tonight (browser-only; manifest items F14/F03 queued) |
 | 2026-12-21 (evening review 21:13) | Dec 21 close: 21 of 21 adult posts out + 4 Stories; NT_E08 NOT uploaded (E06-E08 pending); RISERS MSL_D20_FA20 (FB 4,808, 31.6x), MSL_W21 (IG 1,276, 8.9x at ~9 h); no follower drop (GBL IG +1 to 36, GBL FB first follower, MSL YT 7) | 0 tonight (day total: Higgsfield **12** ledger = production for Dec 22: tier A 12 (MSL 6 + GBL 6) / B 0 / C 0 / kids 0, **plus 357.7 off-ledger** 15:03-21:34 UTC; Flow 0) | Higgsfield **2,858.4 of 3,000** (balance 141.59 ultra, production read) | **OVER PACE**: 141.59 left = ~14.2/day for Dec 22-31 (plan ~50/day) | P-035 (YT AI flag), P-036 (off-ledger spend), kids #8 WAIT to the Decision Desk |
+| 2026-12-22 (morning plan 07:45) | 22 queued and Brain-approved: 21 adult = the full D-109 grid (MSL IG/FB/TT/YT 3 each, GBL IG/FB/TT 3 each; 6 page videos MSL W22/D22/F14 + GBL W22/D22/F03, slot fills MSL_R09D22, MSL_M22, GBL_T22) + NT_E07 kids 18:20 (Windsor YouTube 245865, D-114 (5)); CEC/GTA FB 0 of 3 (D-091); mix 21 top / 0 middle / 0 bottom (+1 kids); 07:20 slot (MSL_W22 IG, MSL_D22_FA22, GBL_D22_FA22) still pending at 07:45 (posting run committed NT_E06 only at 07:23) | 0 since the Dec 21 production (Higgsfield balance **141.59** ultra, read this run via Higgsfield_AI balance); Flow not reachable from the cloud run | Higgsfield **2,858.4 of 3,000** | on the D-114 (2) pace: 141.59 left = ~14.2/day for Dec 22-31 (MSL 6 / GBL 6 / kids 0 / GTA 0 / reserve 2); tonight's Dec 23 build <= 14, 0-credit double downs first; 60-credit floor | kids #8 WAIT; nothing waiting on David |
 
 ### Flow generation log 2026-12-19 (Dec 20 lane B; project "Coastalkey Content", account davidhauer122672 PRO; Brain-approved under D-034/D-109)
 | # | item / shot | model + settings | prompt (short) | outputs | credits | Flow balance after |
@@ -212,6 +213,55 @@ Dec 12 slots taken by this run (19:41 production: do not fill them again): **CEC
 | V8 | MSL_F01 S1 retake (the one retake) | Veo 3.1 Lite, Frames, 9:16, x1 | static camera, she stays in place, soft room tone | 1 | 10 | used; balance after all shots **980** |
 All used shots upscaled to 1080p free, downloaded to the Mac (Downloads), joined with `system/flow23.py` (new pipeline renderer kind `flow23`: 3 shots trimmed 7.83 + 7.83 + 7.34 = 23.0 s, timed centered text, AI label throughout, closing question card). First-try usable rate: 5 of 6 (83%).
 Dec 11 slots taken by this run (19:41 production: do not fill them again): **MSL youtube 10:20 top** (MSL_F02), **MSL facebook 18:20 top** (MSL_F01). Dec 11 now has 25 open slots.
+
+## Morning plan 2026-12-22 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain)
+Run 07:45 ET, cloud, unattended (Tuesday: no Monday grading). Health: media pulled clean (head 413de72); `compendium_check.py` in sync (v2.5, 0 fixes,
+D-114 already recorded by the Desk; no new approvals to record); inbox empty (README only: no new source, 0 questions for the CEO); Higgsfield 141.59
+ultra (0 used since the Dec 21 production); Flow not reachable from the cloud run; Windsor YouTube 245865 live (NT_E06 posted 07:23, hbrOjvd-5UI).
+**Decision Desk 2026-12-22 (carried out today):** D-114 (1) P-035: posting runs log the isAiGenerated value Buffer get_post returns on the 3 MSL Shorts
+today (MSL_W22_YO22 10:20, MSL_M22 14:20, MSL_F14_YO22 21:20); Studio flag on 13 MSL Shorts + one edit_post test go to the CEO T-16 Chrome run.
+(2) P-036: Higgsfield to the T-05 split, ~14/day, 60-credit floor, 0-credit work first: today's queue cost 12 (built last night), tonight's Dec 23 build <= 14.
+(3) account identity: MSL/GBL stay Coastalkey pages; no Coastalkey item targets the GTA TikTok or YouTube 242291 (checked: today's 22 items post only to
+MSL/GBL channels and NT 245865). (4) sign-in items to the CEO morning Chrome run (sign-in card only). (5) NT route 245865: NT_E07 queued 18:20 today,
+NT_E08 re-dated Dec 23 07:15 by tonight's production; old GBL adult videos on the kids channel unlisted by the next CEO T-07 run. Kids #8 GBL TikTok: WAIT.
+D-112 standing: GBL IG 3/3 duel shell today (GBL_W22 part 11, GBL_D22 R34 double down, GBL_T22 test inside the duel shell) = PASS; RADIANT/skin on GBL IG 0 = PASS.
+**Grid rule today:** Compendium v2.5 D-109: 3 videos per page, each natively on every channel of its page = **21 adult posts** + 1 Nubbin & Tock;
+GTA 6 clips 0 of 3 (D-091; GTA task disabled Dec 21). No #ad/product/affiliate/links in MSL/GBL feed; only feed offer = 1/2 comment for a free checklist (D-108.7).
+Formats (`formats_check --write`): usable TOP beauty 18, health_msl 31, health_cec 1, animated_comparison 3, transplant 7, nad_dfy 5, longform 3;
+no section at 0; 0 usable entries ViralHunter-cold (35 cold-marked entries are all already unusable); expiring by Dec 23: VH-1220-G1, N510 (unused).
+Today's format_ids all usable TOP: A01 (own duel risers, PROVEN), VH-1218-M9 (MSL_F14 test, expires Dec 29), SPY-20261216-4 (GBL_F03 test), T17 (MSL_M22 R35 re-cut,
+own riser; legacy warn only), NT-series kids. Long form (D-024): 0.
+**Grid today (all 21 adult slots filled by the Dec 21 production; hook = centered, pain point first, D-020/D-023):**
+| slot | page channel funnel | item | format_id | cast | hook (pain first) |
+|---|---|---|---|---|---|
+| 07:20 | MSL IG top | MSL_W22 (winner: 12 Snack Duels of Christmas #8) | A01 | cartoon snacks/brains | "Holiday cookie raid at 10 PM?" |
+| 07:20 | MSL FB top | MSL_D22_FA22 (D20 double down) | A01 | cartoon snacks | "Standing at the open fridge right before bed?" |
+| 07:20 | GBL FB top | GBL_D22_FA22 (R34_IG19 double down) | A01 | cartoon brows | "Holiday photos making your brows look harsh?" |
+| 08:20 | GBL IG top | GBL_W22 (Brow Habit Choices part 11) | A01 | cartoon brows | "Brows dry and frizzy all winter?" |
+| 09:20 | MSL TT top | MSL_F14_TI22 (TEST, Flow) | VH-1218-M9 | Joan | "Couch by 4 PM, legs heavy?" |
+| 10:20 | MSL YT top | MSL_W22_YO22 | A01 | cartoon snacks | "Holiday cookie raid at 10 PM?" |
+| 10:20 | GBL TT top | GBL_F03_TI22 (TEST, Flow) | SPY-20261216-4 | Marisol | "Brows and skin looking tired lately?" |
+| 12:20 | MSL IG top | MSL_R09D22 (R09 re-cut) | A01 | cartoon drinks | "Wired at bedtime again?" |
+| 12:20 | GBL FB top | GBL_F03 (TEST) | SPY-20261216-4 | Marisol | "Brows and skin looking tired lately?" |
+| 13:20 | MSL FB top | MSL_W22_FA22 | A01 | cartoon snacks | "Raiding the holiday cookie tin at 10 PM?" |
+| 13:20 | MSL TT top | MSL_D22_TI22 | A01 | cartoon snacks | "Fridge raid right before bed?" |
+| 13:20 | GBL IG top | GBL_D22 | A01 | cartoon brows | "Brows looking harsh in holiday photos?" |
+| 14:20 | MSL YT top | MSL_M22 (R35 floor-move re-cut) | T17 | Ray | "Hard to get up off the floor?" |
+| 14:20 | GBL TT top | GBL_W22_TI22 | A01 | cartoon brows | "Brows dry and frizzy all winter?" |
+| 18:20 | MSL TT top | MSL_W22_TI22 (10 s countdown cut) | A01 | cartoon snacks | "Holiday cookie raid at 10 PM?" |
+| 18:20 | NT YT (kids) | NT_E07 (Windsor 245865) | NT-series | Nubbin & Tock | - |
+| 19:20 | MSL IG top | MSL_D22 | A01 | cartoon snacks | "Fridge raid right before bed again?" |
+| 19:20 | GBL FB top | GBL_W22_FA22 | A01 | cartoon brows | "Brows dry and frizzy all winter?" |
+| 20:20 | MSL FB top | MSL_F14 (TEST) | VH-1218-M9 | Joan | "Couch by 4 PM, legs heavy, energy gone?" |
+| 20:20 | GBL IG top | GBL_T22 (TEST in duel shell) | A01 | cartoon brows | "Holiday photos showing patchy brows?" |
+| 21:20 | MSL YT top | MSL_F14_YO22 | VH-1218-M9 | Joan | "Couch by 4 PM, legs heavy?" |
+| 21:20 | GBL TT top | GBL_D22_TI22 | A01 | cartoon brows | "Brows looking harsh in photos?" |
+Every account >= 2 h apart (min gap 4 h); one channel per item; 3 per channel on all 7 adult channels; same file never twice on one channel; no Linda (D-109).
+**Queued 22: 21 of 21 adult + NT_E07.** Posts per channel: MSL IG 3, FB 3, TT 3, YT 3; GBL IG 3, FB 3, TT 3; NT YT 1; CEC FB 0. Mix 21 top / 0 middle / 0 bottom (+1 kids).
+**Approvals (`qa_check --queue`, 22/22 PASS, warns only: first_comment written by the posting run; legacy T17 on MSL_M22):** all 22 re-stamped "approved 2026-12-22
+(morning plan re-check)"; holds 0; no funnel tag fixes needed. Note: the 07:20 slot (3 items) was still pending at 07:45; the next posting run picks them up.
+**Credit ledger:** row added above (Higgsfield 2,858.4 of 3,000; 141.59 left = ~14.2/day to Dec 31 under D-114 (2)).
+**Governance:** "Waiting on David" empty after the Dec 22 Desk; 0 new P-rows this run. JL1 report fires 13:43 UTC today (verdict to tonight's Desk).
 
 ## Morning plan 2026-12-21 (ck-ops-lead -> ck-int-comp-mgr -> ck-str-plan-mgr + ck-str-calendar -> ck-str-funnel -> ck-qac-lead -> Brain; Monday: ck-ana-lead -> Brain grading)
 Run 07:44 ET, cloud, unattended (Monday: bot grading D-029). Health: media pulled clean (head 335f546); `compendium_check.py` in sync (v2.3, 0 fixes,

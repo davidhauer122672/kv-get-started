@@ -63,3 +63,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-21 (Monday grading, morning plan): grade B. 0 platform strikes; end-card gaps on 9 cross-posts were self-caught before their slots, not at the production gate.
 - 2026-12-21 (morning plan 07:44 ET): qa_check --queue 22/22 PASS with the D-112 spoken-age gate live (warns: first_comment by posting run); 0 holds. Candidate lesson: none.
 - 2026-12-22 (improvement shift 03:13 ET): qa_check --queue 21/21 PASS before and after the caption polish (warns: first_comment by posting run on FB/TT/YT; legacy T17 on MSL_M22); all 21 Dec 22 video files present, lengths match length_s; GBL_F03 and MSL_F14 frames match their captions (labels on screen, AI line); compendium in sync. Candidate lesson: none.
+- 2026-12-22 (morning plan 07:45 ET): qa_check --queue 22/22 PASS (warns: first_comment by posting run; legacy T17 on MSL_M22); 0 holds; 0 funnel fixes. Candidate lesson: none.
