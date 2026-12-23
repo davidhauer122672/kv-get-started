@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.7, 2026-12-22) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.8, 2026-12-23) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -61,6 +61,14 @@
 >    purchases, typing passwords or codes, creating accounts, signing contracts, agreeing fees, rates, prices or splits,
 >    tax or bank forms. They never stop a run: the task skips that one step, finishes everything else, and adds ONE
 >    deduped line to system/ceo/blocked.md (pushed once when first seen).
+
+> **D-117 LOWER-VOLUME WEEK (David, Dec 22 2026, by his own scheduled-task changes; wins over D-109 D volume and D-108.3
+> slot floor until Dec 27).** Production 19:41 and Flow lane B are OFF; the posting runner posts 6 PM-6 AM ET only, at most
+> **1 feed post per MSL/GBL channel per night** (IG/FB/TT/YT) through Dec 27, from the approved unpublished queue (winner
+> format first) or a Marketing team post booked on that channel (D-116 (2): a booked Marketing team post holds the night;
+> never 2 feed posts a night; Marketing team posts are never edited, moved or deleted). From Dec 28 David's Marketing team
+> runs the MSL/GBL feeds. Stories, Nubbin & Tock (1/day) and DM/reply runs continue. The morning plan plans the night, not
+> the 21-slot grid; 0 new renders, so no Higgsfield spend in Coastalkey ledger rows (D-114 (2), D-116 (1)).
 
 > **D-112 DECISION DESK 2026-12-20 (Digital CEO under D-110; governance.md has the full row).** (1) No AI character states
 > her/his own age in a caption or spoken line (qa_check + prompt_audit block it from Dec 21; ages are on-screen labels).
@@ -534,6 +542,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 2.8 | 2026-12-23 | D-117: David's Dec 22 lower-volume week recorded (production + Flow lane B off; 1 feed post per MSL/GBL channel per night 6 PM-6 AM ET to Dec 27; Marketing team feeds from Dec 28) | David, Dec 22 (scheduled-task changes), recorded by the morning plan |
 | 2.7 | 2026-12-22 | D-116: Decision Desk Dec 22 night: P-037 ledger-row rule, P-038 carousel measurement with Marketing-team guard, UNWIND paused (Part 8), GTA/CEC Page dormant hold, "Remove from profile grid" as the IG web hide, JL1 closed (Joan/Linda alternate, JL2 tags), kids #9 WAIT | Digital CEO under D-110, Dec 22 |
 | 2.5 | 2026-12-22 | D-114 Decision Desk: P-035 honest YouTube AI-flag logging + Studio flag on 13 MSL Shorts; P-036 Higgsfield spend held to the T-05 split (~14/day, 60-credit floor, no top-up) to Dec 31; MSL/GBL accounts stay Coastalkey (Windsor label only), Coastalkey runs never touch the Gadget Garage / GTA accounts; TikTok + Windsor YouTube sign-ins via the sign-in card only; kids #8 GBL TikTok WAIT | Digital CEO (D-110), Dec 22 |
 | 2.4 | 2026-12-21 | D-113: SRC-022 daily intake; ck-community-coach-rules items 11-13 (animate stills, shocked end reveal, topic matches offer) and 1c (caps + emoji on keyword line); ck-brow-stamp-videos brow reference + cut before morph | Digital CEO under D-110, Dec 21 |

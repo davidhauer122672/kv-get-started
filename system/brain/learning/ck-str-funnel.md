@@ -32,3 +32,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-21 (Monday grading, morning plan): grade A. 0 non-live keywords offered; D-109 feed scan 0 #ad/affiliate/links every day.
 - 2026-12-21 (morning plan 07:44 ET): Dec 21 offers: 1/2 free-checklist comment rewards only; 0 #ad/affiliate/links in feed; RADIANT off GBL IG (Desk GBL-IG-3); mix 21 top / 0 middle / 0 bottom. Candidate lesson: none.
 - 2026-12-22 (morning plan 07:45 ET): Dec 22 offers: 1/2 free-checklist comment rewards only; 0 #ad/affiliate/links in feed; RADIANT off GBL IG; mix 21 top / 0 middle / 0 bottom. Candidate lesson: none.
+- 2026-12-23 (morning plan 07:43 ET): Dec 23 offers: free-checklist comment rewards only (GBL duel set, MSL_M22); 0 #ad/affiliate/links in Coastalkey feed items; UNWIND paused. Candidate lesson: none.

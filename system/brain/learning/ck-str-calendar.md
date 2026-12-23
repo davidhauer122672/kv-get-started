@@ -30,3 +30,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-21 (Monday grading, morning plan): grade B. queue spacing 100% (>= 2 h, 3 per channel); the Dec 17 MSL FB duplicate (outside the queue) was not caught by the calendar check.
 - 2026-12-21 (morning plan 07:44 ET): Dec 21 slots checked: every account >= 2 h apart, one channel per item, 3 per channel on all 7 adult channels; GBL IG 3/3 duel-family (Desk GBL-IG-1). Candidate lesson: none.
 - 2026-12-22 (morning plan 07:45 ET): Dec 22 slots checked: every account >= 2 h apart (min 4 h), one channel per item, 3 per channel on all 7 adult channels; GBL IG 3/3 duel shell (D-112 (8)); NT_E07 18:20 on Windsor 245865 (D-114 (5)). Candidate lesson: none.
+- 2026-12-23 (morning plan 07:43 ET): night slots: Marketing team 18:15 ET (MSL IG/FB/TT), NT_E08 18:22 ET; leftover duels inside 6 PM-6 AM ET; leftover order after tonight recorded in daily_plan. Candidate lesson: none.

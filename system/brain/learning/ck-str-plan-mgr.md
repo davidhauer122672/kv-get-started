@@ -71,3 +71,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-21 (Monday grading, morning plan): grade B. plan ready every morning; 21/21 D-109 grid Dec 19-21; Dec 18 11/27 (D-100 recreates short) and MSL_F10 Flow raw orphaned.
 - 2026-12-21 (morning plan 07:44 ET): Dec 21 D-109 grid: 21/21 adult + NT_E08 filled by the Dec 20 production (W21 winners, D21 double downs, T21 riser re-cuts in the TEST slots at 0 credits). Candidate lesson: none.
 - 2026-12-22 (morning plan 07:45 ET): Dec 22 D-109 grid 21/21 adult + NT_E07 filled by the Dec 21 production (W22 winners, D22 double downs, F14/F03 Flow tests, R09/R35/T22 slot fills at 0 credits). Candidate lesson: none.
+- 2026-12-23 (morning plan 07:43 ET): D-117 night plan instead of the 21-slot grid: 7 feed posts (MSL IG/FB/TT = Marketing team Sleep Diary carousel; MSL YT MSL_M22; GBL IG/FB/TT GBL_W22 set) + NT_E08. Candidate lesson: read Buffer bookings before picking leftovers.
