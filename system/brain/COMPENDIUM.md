@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.6, 2026-12-22) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.7, 2026-12-22) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -322,7 +322,7 @@ starts #ad, carries the doctor line and the FDA line, ends with the education li
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
 | GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
-| CEC | UNWIND | calm evening checklist + disclosed magnesium link | live (Meta, Messenger) |
+| CEC | UNWIND | calm evening checklist + disclosed magnesium link | PAUSED Dec 22 (D-116 (3)): Page is GTA 6 Moments / dormant hold; not offered; Meta toggle paused by T-16 |
 | MSL | STRONG | free 5-Minute Strength Routine, then (on YES) the disclosed ArtNaturals Creatine Gummies link | live (EverSell, Instagram; D-085) |
 Checklist standard (D-031, SRC-006): every keyword checklist is named in the MAGIC shape (number + interval + goal + who,
 e.g. "The 7-Night Wind-Down Checklist for Women Over 50") and ends with an easy way to ask for more ("week 2"), sent
@@ -534,6 +534,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 2.7 | 2026-12-22 | D-116: Decision Desk Dec 22 night: P-037 ledger-row rule, P-038 carousel measurement with Marketing-team guard, UNWIND paused (Part 8), GTA/CEC Page dormant hold, "Remove from profile grid" as the IG web hide, JL1 closed (Joan/Linda alternate, JL2 tags), kids #9 WAIT | Digital CEO under D-110, Dec 22 |
 | 2.5 | 2026-12-22 | D-114 Decision Desk: P-035 honest YouTube AI-flag logging + Studio flag on 13 MSL Shorts; P-036 Higgsfield spend held to the T-05 split (~14/day, 60-credit floor, no top-up) to Dec 31; MSL/GBL accounts stay Coastalkey (Windsor label only), Coastalkey runs never touch the Gadget Garage / GTA accounts; TikTok + Windsor YouTube sign-ins via the sign-in card only; kids #8 GBL TikTok WAIT | Digital CEO (D-110), Dec 22 |
 | 2.4 | 2026-12-21 | D-113: SRC-022 daily intake; ck-community-coach-rules items 11-13 (animate stills, shocked end reveal, topic matches offer) and 1c (caps + emoji on keyword line); ck-brow-stamp-videos brow reference + cut before morph | Digital CEO under D-110, Dec 21 |
 | 2.3 | 2026-12-20 | D-112 Decision Desk: P-020 to P-034 closed; spoken-age gate, trial-reel exemption, same-file/Linda checks in qa_check/prompt_audit; GBL IG duel-only to Dec 27; RADIANT/skin off GBL IG feed; YouTube AI flag; kids render hold; source questions answered (CEO answer D-110) | Digital CEO under D-110, Dec 20 |

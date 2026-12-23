@@ -241,3 +241,4 @@ GBL TikTok stays the weakest real candidate (0 followers lifetime; duels hold 6.
   on its day, Dec 22 18:22 ET; NT_E08 scheduled Dec 23). Otherwise WAIT.
 - **Recommendation: WAIT** (rule 2 not met; and the GBL TikTok feed is being handed to the Marketing team on Dec 28: re-judge after Dec 28).
 - **Coloring-book gate (D-089):** 0 subscribers, 0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
+- 2026-12-22 Decision Desk: proposal #9 (GBL TikTok, Dec 23) = **WAIT** (rule 2 not met). D-116 (7).

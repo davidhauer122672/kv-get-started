@@ -21,7 +21,7 @@ import json, os, re, sys, hashlib, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STAMPS = os.path.join(HERE, 'prompt_audit', 'stamps')
-LIVE_KEYWORDS = {'BROWS', 'RADIANT', 'HAIRLINE', 'NAILPEN', 'ENERGY', 'WINDDOWN', 'UNWIND', 'STRONG', 'YOUTH'}
+LIVE_KEYWORDS = {'BROWS', 'RADIANT', 'HAIRLINE', 'NAILPEN', 'ENERGY', 'WINDDOWN', 'STRONG', 'YOUTH'}  # UNWIND paused Dec 22 (D-116 (3))
 PER_SECOND = {'seedance_2_5': 3}
 COST = {'veo-3.1-lite': 10, 'omni-1.2-flash': 24, 'nano-banana-3': 0, 'grok_video_v15_lite': 5, 'genjutsu': 30,
         'wan-2.5-speak': 9, 'gpt_image_2_6': 0.75}
