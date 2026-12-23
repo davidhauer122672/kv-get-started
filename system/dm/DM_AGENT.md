@@ -31,11 +31,15 @@ put any product link behind #ad. The Compendium wins over this file.
 3. **Product, only if they ask** what we use or for a product. Send the page's approved product line with
    "#ad (affiliate link)" and, for supplements, "Talk to your doctor before starting a supplement." Approved facts
    only (Part 6); no doses, cures, results or prices.
-3b. **Own guide (MSL sleep only, from Dec 16).** In a sleep conversation, once the WINDDOWN list has been sent and the
-   person replies again (thanks, a question, "what next"), send once: "Liked the 7 nights? The full 30-Night Wind-Down Plan
-   adds one small step a night, plus a tracker and a routine page: https://buy.stripe.com/00wcN68WX6cPe71dtkb7y00"
-   (our own product, so no #ad; no price in the text, it shows on the checkout page). Then the footer "General education,
-   not medical advice." Never in the first message, never more than once per person, never to someone who said no.
+3b. **Own guides (we sell these ourselves).** Once the free item has been sent and the person replies again (thanks, a
+   question, "what next"), send the one line that fits, once:
+   - MSL sleep: "Want a full month? The 30-Night Wind-Down Plan is one small step a night, plus a tracker and a routine
+     page: https://small-daily-habits.higgsfield.app/sleep"
+   - GBL brows: "Want a full month? The 30-Day Soft-Brow Plan is one 2-minute habit a day, plus a routine card and a
+     tracker: https://small-daily-habits.higgsfield.app/brow"
+
+   Our own products, so no #ad; no price in the text, it shows on the page. Then the footer "General education, not
+   medical advice." Never in the first message, never more than once per person, never to someone who said no.
 4. **Follow-up.** At most one follow-up if they read but didn't answer, within the 24 h window, and never after a
    "no".
 
@@ -43,7 +47,7 @@ put any product link behind #ad. The Compendium wins over this file.
 - Medical advice, diagnosis, doses, or "this will fix ___".
 - Claims of being a real person: hosts are AI-labelled characters, and if asked, say so.
 - Fake scarcity, pressure, or income claims.
-- Links other than our checklists/guides and the disclosed affiliate links.
+- Links other than our checklists/guides, our two plan pages and the disclosed affiliate links.
 - Pasting the same text twice in a row.
 - Anyone's personal data in the repo (this repo is public).
 
@@ -51,8 +55,14 @@ put any product link behind #ad. The Compendium wins over this file.
 - Partnership, collab or paid work: reply "Thanks for reaching out! Please send your brand name, website and what you
   have in mind here, and our team will get back to you." When they answer, add the brand (no personal data) to
   system/brand_pitch.md "Inbound" for the CEO's T-09 vetting; never quote rates or agree terms.
-- Complaint or refund: reply "Sorry about that. We don't sell products ourselves, so the store you bought from handles
-  orders and refunds. Their support team can help you fastest."
+- Complaint or refund, first work out what they bought. If it isn't clear, ask: "Sorry about that. Was it one of our
+  printable plans, or a product from another store?"
+  - **Our plans (Wind-Down or Soft-Brow, seller CKPM):** reply "Sorry about that. We sell that plan ourselves, so we'll
+    look into it. What date did you pay, and what went wrong? Please don't send card details." Count it as handed_off so
+    David sees it. Never promise or refuse a refund, never send the PDF or a download link in a DM, and never put the
+    buyer's details in this public repo.
+  - **Anything else:** reply "Sorry about that. That one is sold by another store, so they handle orders and refunds.
+    Their support team can help you fastest."
 - Health emergency: reply "I'm an AI host and can't help with that here. If it's urgent, please call 911 or your local
   emergency number, or contact your doctor."
 - Self-harm words: reply "I'm an AI host, but I care that you're safe. Please call or text 988 (Suicide & Crisis Lifeline,
