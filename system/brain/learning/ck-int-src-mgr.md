@@ -14,3 +14,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 - 2026-12-14 (Monday grading, morning plan): grade B. no duplicate re-upload found, but 0 run-log entries this week to evidence the inventory.
 - 2026-12-21 (Monday grading, morning plan): grade B. no duplicate re-upload found; 0 run-log entries to evidence the inventory.
+- 2026-12-23 (improvement shift 03:13 ET): known_index dedupe of refs/2026-12-22.json: 18 IG shortcodes, 16 KNOWN, 2 NEW (Dgsp9ZiTua_, DguAJ8szI6_), both in the pack's rejected list, so correctly not in the library; 0 duplicates re-uploaded. Candidate lesson: none.

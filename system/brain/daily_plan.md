@@ -3338,3 +3338,18 @@ IG 1,303 / 9.6 s; GBL_T21 1,717 / 13.0 s; FAIL GBL_D21_FA21 9 impr, MSL_D21/T21 
 **Tests:** no running A/B; SOUND1 ends with 0 sound posts (verdict not run); MSL_F13 Flow test 0 of 3 -> stays TEST.
 **G5 (0 credits, from the unpublished approved Dec 22 queue):** MSL_D22_FA22 and MSL_W22 first on their channels' next nights; MSL_V03Y re-cut for MSL YT.
 **Proposals to the Decision Desk:** P-037 (43.05 off-ledger Higgsfield credits, balance 98.54), P-038 (24 h judge of the Marketing team carousels), kids #9 GBL TikTok WAIT.
+## Improvement shift 2026-12-23 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:24 UTC, 50 min before start)
+Queue has no Dec 23+ items (production 19:41 off; Marketing team carousels hold the MSL/GBL feed nights), so the polish went to the 21 approved unposted Dec 22
+items that D-116 (2) can move into a Dec 23-27 night when a carousel reads under half the duel median.
+1. Fix (ck-cre-caption-writer, Part 8 + coach rule 14): GBL IG GBL_W22/GBL_D22/GBL_T22 promised a DM for "Comment 1 or 2", and that trigger has not passed its DM
+   test (money_path.csv Dec 20; G-20261222-GBL-IG-3 open). The vote stays ("Comment 1 or 2 for your pick"); the DM reward now uses the live keyword "BROWS"
+   (GBL-IG-1 Brain change), plus a warm "Send this to the friend who ..." line (GBL-IG-2); first comments reworded.
+2. Polish (ck-cre-caption-writer): GBL FB GBL_W22_FA22/GBL_D22_FA22 end with the approved GBL-FB-2 lines ("Team 1 or Team 2? Comment 1 or 2 here 👇" + "Free
+   7-Day Soft-Brow Checklist: comment BROWS on our Instagram @glowandbrowlab"); "Tell us below" removed.
+3. Polish (ck-cre-caption-writer, G-20261222-MSL-IG-2 caption/first-comment only): MSL IG MSL_W22/MSL_D22/MSL_R09D22 add a fill-in ask (after 9 PM my kitchen ___ /
+   right before bed, my fridge ___ / at 10 PM my brain ___); DM reward via the live "WINDDOWN" (no MSL "1"/"2" trigger on record; the "exact list" reward waits on one).
+4. Research (ck-int-comp-mgr): formats_check --write: usable TOP beauty 20, health_msl 33, health_cec 1, animated 3, transplant 7, nad_dfy 5, longform 3.
+5. Research (ck-int-src-mgr) + QA (ck-qac-lead): refs/2026-12-22.json 16/18 KNOWN, 2 NEW are rejected entries (not added); qa_check 22/22 PASS; Dec 23 re-date
+   simulation: no new BLOCK, 3 GBL-IG-2 warns cleared; caption_scan: only the fixed GBL-FB-2 line repeats; compendium in sync.
+For the evening review: the end cards of these files still show "Comment 1 or 2 for our free ... Checklist" on screen (caption and video now differ until the DM test
+passes); the approved G-20261222-GBL-FB-2 qa_check warning is not built yet (gate code is outside this shift).
