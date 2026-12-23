@@ -58,3 +58,12 @@ channels reconnected in Buffer through Facebook Login: a sign-in, logged once in
 changes nothing (no holds, all IG slots stay on Buffer/Windsor). Dec 23 verdict = "not run: 0 sound posts" (no win, no loss); the
 verdict run writes no Waiting-on-David row. If the reconnect happens before Dec 23, the sound task may run the Buffer audio arm on
 1 IG slot per page per day as designed.
+
+## Verdict (2026-12-23)
+**Not run: 0 sound posts (no win, no loss).** Over Dec 16-22, no Instagram reel on either channel went out with an in-app
+sound. instagram.com has no sound picker (Dec 16). Under D-110 the Drive/phone option was not used. Buffer's Instagram
+audio needs @mindandsleep.lab and @glowandbrowlab reconnected through Facebook Login (system/ceo/blocked.md, Dec 20 row),
+and that never happened. All 3 daily IG slots per page stayed on Buffer/Windsor, so there is no sound arm to compare with
+the control and no Windsor pull was made. Per the Dec 20 CEO decision (D-110) this verdict adds no Waiting-on-David row.
+The sound question stays open: if the two channels are reconnected in Buffer, a new test can run the Buffer audio arm
+(1 IG slot per page per day, same 2x-views win line) under a new decision.
