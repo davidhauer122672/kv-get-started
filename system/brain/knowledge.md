@@ -264,3 +264,20 @@ WATCH (not a lesson)
 - 2026-12-21 · FB distribution failure again: GBL_D21_FA21 7 impressions at ~9 h (12:26 UTC), like MSL_JA19F / GBL_X19_FA19 on Dec 19.
 - 2026-12-21 · YouTube AI flag: Buffer shows isAiGenerated false on MSL_D20_YO20, W21_YO21, T21_YO21 although the posting runs logged 'true checked' (P-035).
 - 2026-12-21 · Keyword comments 0 on every channel (11th day); MSL DM reads failed all day (Windsor 20-message limit).
+
+## Evening review 2026-12-22 (21:13 ET; Windsor IG/FB 14-day (plan cache ~25 h), TikTok 14-day (per-video views 0 = data gap, 5th night), YouTube unreadable (Windsor daily quota used up); Buffer for YouTube/NT/Stories)
+PROVEN
+- (none tonight: a lower-volume day with 1 Coastalkey adult feed post gives no new evidence)
+HELD
+- 2026-12-22 · On MSL YouTube a Linda movement Short (MSL_V03Y 'Back sore after crunches?', 968 views / 7 likes) beats every duel Short (0-15 views,
+  n=10, Dec 19-22, Buffer). n=1: re-judge after one 0-credit re-cut (ck-ana-remake brief 3).
+- 2026-12-21 · TikTok watch splits by page on the same duel chassis (GBL 6.5-8.8 s vs MSL 3.2-6.4 s): still HELD, per-video views still unreadable.
+REJECTED
+- 2026-12-22 · 'MSL_F13 Flow TEST format can become a winner format': 0 of 3 reads beat the page median (IG 131 / 4.0 s, FB 186 = 1.0x, TT 0 likes,
+  YT 8); stays TEST, no more slots for it under D-109 C.
+WATCH (not a lesson)
+- 2026-12-22 · David's lower-volume change: 1 feed post per MSL/GBL channel per night to Dec 27; tonight all 6 IG/FB/TT slots went to Marketing team
+  carousels (8-image "FREE GUIDE"), a format that read 0-51 views on 12 of 12 posts on Dec 11 (P-014): 24 h read due Dec 23 (P-038).
+- 2026-12-22 · 43.05 Higgsfield credits spent with production off (P-037); balance 98.54.
+- 2026-12-22 · CEC/GTA FB page got 2 posts with empty text at 23:26 UTC (GTA clips disabled Dec 21; not in queue.json).
+- 2026-12-22 · Keyword comments 0 on every channel (12th day).

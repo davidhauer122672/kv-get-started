@@ -212,3 +212,32 @@ candidates. GBL Facebook left the bottom tonight (first follower). GBL TikTok is
 - **Recommendation: WAIT** (rules 2 and 3 not met). Fix the upload route first: Buffer channel 6b1712765ead0a865d4b0e11 (G-20261220-GBL-YT-1,
   approved, not used by the posting run) or the Studio Chrome route (G-20261221-GBL-YT-1).
 - **Coloring-book gate (D-089):** 0 subscribers, 0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
+
+## 2026-12-22 evening review -> proposal for Dec 23: Glow & Brow Lab TikTok (9th night), recommendation WAIT (Decision Desk decides tonight, D-110)
+Ranking, last 7 days (Dec 16-22; Windsor IG/FB 14-day pulls (cache ~25 h), TikTok 14-day account views halved, YouTube last readable
+subscriber_count (Windsor YouTube quota used up tonight); follows = net follower change Dec 15 -> Dec 22 rows; keyword DMs = 0 on every channel;
+CEC left out, D-091 GTA page):
+| channel | views 7d | follows (net) | keyword DMs | follows + DMs per 1k |
+|---|---|---|---|---|
+| MSL YouTube | ~1,400 (Buffer; MSL_V03Y 968) | +5 (2 -> 7, last readable Dec 21) | 0 | ~3.6 |
+| MSL Facebook | 12,587 impr | +13 (65 -> 78; FB rows restate, soft) | 0 | ~1.0 |
+| GBL Facebook | 2,201 impr | +1 (0 -> 1) | 0 | 0.45 |
+| MSL TikTok | ~2,500 (per-video views unreadable) | 0 (2 -> 2) | 0 | 0.00 |
+| **GBL TikTok** | **~3,250 (per-video views unreadable)** | **0 (0 ever)** | **0** | **0.00** |
+| GBL Instagram | 20,174 | -1 (37 -> 36) | 0 | -0.05 |
+| MSL Instagram | 7,729 | -1 (91 -> 90) | 0 | -0.13 |
+MSL IG and GBL IG are tier A (PROVEN duel series, all own risers) and score low only through one lost follower each: not candidates.
+GBL TikTok stays the weakest real candidate (0 followers lifetime; duels hold 6.5-8.8 s watch, 1-13 likes).
+- **Three numbers (GBL TT):** 0 followers (net 0), 0 follows per 1,000 views, 0 keyword DMs / clicks per 1,000 views (7 days).
+- **Would change:** daily GBL TikTok posts become Nubbin & Tock re-cuts aimed at parents ("family cartoon"; TikTok has no under-13 users), own
+  title card and caption; one bio line "Now: Nubbin & Tock, a cozy family cartoon every day" + AI line. **Would keep:** name, handle, picture,
+  every old post.
+- **Risk:** ~0 money (0 sales ever). The cartoon is still unproven (E01-E05 0 views at the last read; E06/E07 0 at upload; no read tonight).
+  New tonight: David's Dec 22 change (1 feed post per channel per night to Dec 27, Marketing team owns the MSL/GBL feeds from Dec 28) means a
+  conversion now would collide with the Marketing team hand-over of this very channel.
+- **Evidence rule (convert is right when ALL hold):** (1) GBL TT 7-day follows + DMs per 1k = 0 on >= 2,000 views (MET: 0 on ~3,250);
+  (2) at least one Nubbin & Tock episode reads >= 100 views or the channel gains >= 1 subscriber in a readable read (NOT MET: no readable
+  read; last reads 0); (3) the kids upload route works (an episode uploaded on its day) (MET for the first time: NT_E07 went out through Buffer
+  on its day, Dec 22 18:22 ET; NT_E08 scheduled Dec 23). Otherwise WAIT.
+- **Recommendation: WAIT** (rule 2 not met; and the GBL TikTok feed is being handed to the Marketing team on Dec 28: re-judge after Dec 28).
+- **Coloring-book gate (D-089):** 0 subscribers, 0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.

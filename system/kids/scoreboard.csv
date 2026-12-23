@@ -24,3 +24,7 @@ date,channel,code,item,views,avg_view_duration_s,subs_gained,likes,comments,note
 2026-12-21,NT youtube,NT_E08,Dec 21 episode (Made for Kids),,,,,,NOT POSTED: posting runs 18:22/19:22/20:22 ET err:windsor-signin (Windsor youtube 166686 sign_in_again); E06 + E07 + E08 now pending (3 missed days); Buffer route (G-20261220-GBL-YT-1) not used by the posting run
 2026-12-21,NT youtube,NT_E01-E05,channel read (Buffer 6b1712765ead0a865d4b0e11),0,,0,0,0,"Buffer metrics (updated 2026-12-21 02:55 UTC): E01-E05 0 views, 0 likes each; 2 drafts in Buffer for Dec 22 (counting stars, peekaboo boxes), not scheduled"
 2026-12-21,converted re-cuts,,none,,,,,,no D-090 changeover decided (Desk 2026-12-20: WAIT GBL Facebook)
+2026-12-22,NT youtube,NT_E06,Mitten Mix-Up (Made for Kids; uploaded by hand by David 09:42 UTC),0,,,0,0,"Buffer network read 09:43 UTC (at upload); Windsor YouTube quota used up tonight, no fresh read"
+2026-12-22,NT youtube,NT_E07,Cocoa Cloud Hat (Made for Kids; Buffer 6b2a463f62e8666bf3963bfc 23:22 UTC),0,,,0,0,"Buffer read at send (~0 h); first episode uploaded by the automated route since Dec 18"
+2026-12-22,NT youtube,NT_E01-E05,channel read,,,,,,"no fresh read: Windsor YouTube API quota used up (245865); last Buffer read Dec 21: E01-E05 0 views"
+2026-12-22,converted re-cuts,,none,,,,,,no D-090 changeover decided (Desk 2026-12-22: WAIT GBL TikTok)
