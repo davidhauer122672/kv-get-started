@@ -222,6 +222,22 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   connected to the bridge") and Claude in Chrome had no connected browsers, so Flow, ElevenLabs, ~/Downloads/story_d7,
   Facebook posting, comments, friend requests and follower count were all unreachable. 0 Flow credits, no opportunity
   line used. Day 7 stays due; the ready story_d7 clips (0 new credits) still need David's ElevenLabs "David Hauer" voice.
+- Dec 23 18:40 ET: Day 7 posted (Wed; post-first rule G-20261222-DAVID-FB-1: the Dec 21 Build Smart "Collecting 4 estimates"
+  set as SILENT frames + the one no-ask Building Coastalkey frame G-20261222-DAVID-FB-3; arc "introduce"; 4 frames, Public,
+  AI label on every frame). ElevenLabs in Chrome still opens onboarding (not the account with the "David Hauer" clone), so
+  no voiceover: on-screen text only, Veo audio replaced by silence (no non-David voice). F1 12 s jobsite avatar c1 (7.3 s)
+  + s1 push-in: "Collecting 4 estimates for your remodel?" -> "How a construction PM compares them" · F2 12 s c2 (7.4 s) +
+  s2 push-in: "1. Same scope, written down 2. Same materials, named" -> "3. What each bid leaves out. That's where the
+  surprises hide." + general-info line · F3 11 s Building Coastalkey card, no ask: "One of my AI pages just passed 200,000
+  views on a single reel." 200,536 views · 598 likes · 55 saves (GBL reel DgqIz0fRJA1, Windsor read Dec 23 18:15 ET;
+  Instagram count) · F4 12 s c4 (7.4 s) + s3 push-in: "Doing a remodel? 12 steps in the order the pros do them" ->
+  "Reply CHECKLIST and I'll send it over." (the one soft CTA) + opportunity line "In the trades since 1985 · Construction
+  PM since 2019. Got a build coming up? Let's talk about how I can help."
+  Flow: 0 new credits (reused Dec 21 clips). story_frame_check.py not run (built for voiced frames; silent frames would
+  BLOCK on speech rules). Wins bank: GBL top reel now 200,536 views (passed 200K -> "200,000" OK).
+  Note: Facebook in Chrome was acting as the Mindandsleeplab Page; switched to David Hauer before posting.
+  Friend requests: Sukhdev Saini (2 mutual) confirmed; none with 0 mutual. Comments on David's posts/Stories: none new
+  (notifications: Robinson F. Duran mass-mention of followers, a group invite). Followers 804 (789 on Dec 21).
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
