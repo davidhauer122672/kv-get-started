@@ -76,3 +76,4 @@ system/brand/GBL_rate_card.md, prices await David), Stripe Payment Links for exi
 No account numbers are kept in this repo.
 
 | 2026-12-21 (evening, ran 2026-12-22 04:2x ET) | all | counts vs thresholds (Brain evening review followers.csv): MSL IG 90, GBL IG 36, MSL FB 78, GBL FB 1, GTA FB 1, MSL TT 2, GBL TT 0, MSL YT 7, NT YT unreadable (Windsor 166686 sign_in_again), Threads = MSL account, LinkedIn not connected | nothing newly unlocked; no enrollment possible; no new escalation |
+| 2026-12-22 (evening) | all | counts unchanged (Brain evening review followers.csv): MSL IG 90, GBL IG 36, MSL FB 78, GBL FB 1, GTA FB 1, MSL TT 2, GBL TT 0, MSL YT 7 (Dec 21; YouTube unreadable today, Windsor quota), Threads = MSL account, LinkedIn not connected; no program threshold reached, nothing to enroll; MSL FB monetization read-only check approved (G-20261222-MSL-FB-4) for the next Chrome run | nothing | CEO T-17 |

@@ -337,6 +337,11 @@ How it shows up:
   OWN). If its voiced set is not ready by 14:00 ET, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set instead
   (approved G-20261221-DAVID-FB-5), and if no voice is available at all use the silent-frame fallback (G-20261221-DAVID-FB-1): same frames,
   on-screen text only, no voiceover. Keep frames on local owner topics only (G-20261221-DAVID-FB-3). No prices, rates, financing, tax or legal advice.
+- Wed Dec 23 NEXT RUN (CEO T-11, set 2026-12-22 21:4x ET; Dec 22 was the eighth miss, Mac bridge and Chrome offline): post-first rule
+  (G-20261222-DAVID-FB-1): the first time Chrome answers, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set as
+  silent frames (on-screen text only, AI label on rendered clips), then add ONE Building Coastalkey frame with no ask (G-20261222-DAVID-FB-3;
+  the "Reply BUILD" frame moves to Wed Dec 30, only if net follows are positive). The Property Playbook OWN set moves to the next free
+  day, Tue Dec 29. No prices, rates, financing, tax or legal advice.
 - Spy refresh Dec 22 (SPY-20261222; Build/Property Meta keywords not run today, Chrome dropped): today's best Story hooks below.
 - Property Playbook (TONIGHT Tue Dec 22, kept per CEO T-11): frame 1 "Renting your shop or office on the Treasure Coast? Here's when owning
   starts to make sense." Frame 2 ONE plain check (how long you plan to stay + how the building is built); frame 3 CAM credential card; last frame
