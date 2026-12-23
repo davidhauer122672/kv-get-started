@@ -3367,3 +3367,29 @@ passes); the approved G-20261222-GBL-FB-2 qa_check warning is not built yet (gat
 | GBL | facebook | GBL_W22_FA22 | top | A01 | duel cast | "Brows dry and frizzy all winter?" | same file, per-platform caption |
 | GBL | tiktok | GBL_W22_TI22 | top | A01 | duel cast | "brows dry and frizzy all winter?" | no IG/FB pointer (D-112 (3)) |
 | NT | youtube | NT_E08 (Buffer 6b2a463f62e8666bf3963bfe, 18:22 ET) | kids | ck-kids-skits | Nubbin & Tock | snow owl lullaby | already booked: posting runner must not upload it again via Windsor (D-112 (6) check) |
+
+## Growth Council directives (approved items, Growth Council run 2026-12-23 17:27 ET)
+Approved 2026-12-22 by the CEO (T-03 / D-110). D-109, D-110, D-112, D-114, D-116, D-117 win over every line (lower-volume week: 1 feed post per MSL/GBL
+channel per night, 6 PM-6 AM ET, booked Marketing team posts hold the night, 0 new renders). Status per item: system/growth/approved.md.
+**Gate change tonight (qa_check --queue):** ERROR G-20261222-GBL-TT-1 = a GBL TT duel or double-down file over 12 s is held (swap only to an existing 9-10 s cut
+of the same episode, never a new render); warn "D-108 comment reward GBL FB" = a GBL FB duel caption without "Team 1 or Team 2? ... Comment 1 or 2" AND
+"comment BROWS on our Instagram" (G-20261222-GBL-FB-2). The queued GBL TT cuts (GBL_W22_TI22, GBL_D22_TI22) are 10 s and pass.
+- **MSL YT (MSL-YT-1):** Dec 23-25 the one nightly MSL YT slot is a no-host movement Short or a 0-credit re-cut of an own no-host riser (4GXr2Y65N_c,
+  1Kw3n2iBM_o); AI flag on, read back after posting. Never a host to camera (Hx55rtXW308, isNkdtx36i0, BmFbTazd9qs unlisted tonight under MSL-YT-4).
+- **MSL YT (MSL-YT-2):** every new MSL YT Short: description line 1 "Finish this sentence: After 50, I still ___ 👇"; pinned channel comment with the same line
+  in the next YouTube Studio Chrome run (Windsor cannot post or pin a top-level comment); on-screen last 2 s only when renders resume.
+- **MSL IG (MSL-IG-2):** done in the 03:13 shift (fill-in ask + WINDDOWN reward on MSL_W22/D22/R09D22 captions and first comments); keep on every duel caption.
+- **MSL IG (MSL-IG-3):** a reorder remake runs only from an original at least 72 h old; rule waits for production/Marketing renders.
+- **MSL TT (MSL-TT-3):** 21:13 review: a format family with 2 posts both under the page median reach AND 0 follows loses its TT slot on the next build
+  (refill from the numbered duel or a riser double down); log the kill in the review.
+- **GBL FB (GBL-FB-3):** evening slot A/B Dec 23-27, 1 post a night: 21:2x ET on Dec 23, 25, 27; 19:2x ET on Dec 24, 26; same duel family; 24 h impressions
+  logged per slot; verdict in the Dec 28 review (Marketing team owns the feed from Dec 28). A booked Marketing team post holds the night (D-116 (2)).
+- **David FB Stories (DAVID-FB-1, DAVID-FB-3):** the first time Chrome answers each day, post the ready silent Story set first; voice later. Wed Dec 23 = one
+  "Building Coastalkey" frame, no ask; the "Reply BUILD" frame waits for Wed Dec 30 and runs only if net follows Dec 23-29 are positive.
+- **David FB snapshot (DAVID-FB-4):** open the Professional dashboard from the header insights icon, after confirming the active profile is David's
+  (david.hauer.311); if Chrome is acting as a Page, switch back first; counts only into system/metrics/david_fb_<date>.json.
+- **Kit (DAVID-FB-2), read 2026-12-23 ~17:40 ET:** Remodel Build Order landing page loads (form + "Subscribe"); billing: Creator Monthly trial, "ends in 5 days",
+  "subscription will cancel at the end of the trial" (auto-downgrade to free, no click needed); 0/1,000 subscribers. Re-check the page and the confirmation-email
+  download on Dec 29 after the downgrade. No upgrade click, no plan change.
+- **MSL FB (MSL-FB-2) trace:** owner of the 00:40-00:55 ET off-brand Coastalkey text posts = the "bundlesocial" business integration on the Page (removed by
+  David's own task Dec 23 06:18 ET); his "Check for new Coastalkey post" task reads the Page Dec 24 06:30 UTC. Coastalkey runs touch nothing there.

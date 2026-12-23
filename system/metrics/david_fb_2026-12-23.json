@@ -1,0 +1,19 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "COMPASS nightly snapshot attempt, read-only Chrome, 2026-12-23 ~17:50 ET",
+  "item": "G-20261222-DAVID-FB-4; G-20261221-DAVID-FB-2",
+  "note": "Counts only. NO READ: active profile not David. facebook.com home (own new tab, closed after) showed Facebook acting as the Page 'GTA 6 Moments' ('What's on your mind, GTA 6 Moments?'). No switch made (David's Page contact-info task 18:02 ET and Producer 18:33 ET use this Chrome). Dashboard not opened. Last known: 800 followers end of Dec 20. No David FB Story row for Dec 23 in posts_log.csv at read time.",
+  "date": "2026-12-23",
+  "followers_total": null,
+  "follows_7d": null,
+  "unfollows_7d": null,
+  "net_follows_7d": null,
+  "views_7d": null,
+  "views_prior_7d": null,
+  "reach_7d": null,
+  "reach_prior_7d": null,
+  "story_frame_views": null,
+  "profile_visits_7d": null,
+  "posts": null,
+  "kit_checklist_signups": 0
+}

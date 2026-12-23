@@ -274,6 +274,14 @@ def growth_checks(q, frm):
                 W.append(f"G-20261221-MSL-TT-3 follow line {i.get('id')} {d}: Snack Duel caption should end 'Follow for Snack Duel #N+1 tomorrow'")
         if p == 'GBL' and c == 'facebook' and re.search(r'\bDM us\b', cap, re.I):
             E.append(f"G-20261221-GBL-FB-2 {i.get('id')} {d}: 'DM us' on GBL Facebook (use 'comment BROWS on our Instagram @glowandbrowlab')")
+        if d >= '2026-12-23' and p == 'GBL' and c == 'tiktok' and ((family and family(cap, i.get('format_id') or '') == 'duel_series') or i.get('remake_of')):
+            try: ln = float(i.get('length_s') or 0)
+            except Exception: ln = 0
+            if ln > 12:  # G-20261222-GBL-TT-1: hold; swap only to an existing 9-10 s cut of the same episode, never a new render
+                E.append(f"G-20261222-GBL-TT-1 hold {i.get('id')} {d}: GBL TT duel/double-down file is {ln:g} s (> 12 s); swap to an existing 9-10 s cut of the same episode or hold")
+        if d >= '2026-12-23' and p == 'GBL' and c == 'facebook' and family and family(cap, i.get('format_id') or '') == 'duel_series' \
+                and not (re.search(r'Team 1 or Team 2\?', cap) and re.search(r'BROWS on our Instagram', cap, re.I)):
+            W.append(f"D-108 comment reward GBL FB {i.get('id')} {d}: duel caption needs 'Team 1 or Team 2? Comment 1 or 2 here' + 'comment BROWS on our Instagram @glowandbrowlab' (G-20261222-GBL-FB-2)")
         if p == 'GBL' and c == 'instagram' and family and family(cap, i.get('format_id') or '') == 'duel_series' and not re.search(r'\bSend this to\b', cap, re.I):
             W.append(f"G-20261221-GBL-IG-2 send line {i.get('id')} {d}: GBL IG duel without a warm 'Send this to ...' line")
     if family:

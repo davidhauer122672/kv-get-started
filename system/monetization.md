@@ -78,3 +78,8 @@ No account numbers are kept in this repo.
 
 | 2026-12-21 (evening, ran 2026-12-22 04:2x ET) | all | counts vs thresholds (Brain evening review followers.csv): MSL IG 90, GBL IG 36, MSL FB 78, GBL FB 1, GTA FB 1, MSL TT 2, GBL TT 0, MSL YT 7, NT YT unreadable (Windsor 166686 sign_in_again), Threads = MSL account, LinkedIn not connected | nothing newly unlocked; no enrollment possible; no new escalation |
 | 2026-12-22 (evening) | all | counts unchanged (Brain evening review followers.csv): MSL IG 90, GBL IG 36, MSL FB 78, GBL FB 1, GTA FB 1, MSL TT 2, GBL TT 0, MSL YT 7 (Dec 21; YouTube unreadable today, Windsor quota), Threads = MSL account, LinkedIn not connected; no program threshold reached, nothing to enroll; MSL FB monetization read-only check approved (G-20261222-MSL-FB-4) for the next Chrome run | nothing | CEO T-17 |
+
+## MSL Facebook Page monetization read (G-20261222-MSL-FB-4, Growth Council 2026-12-23 ~17:45 ET, read only)
+Meta Business Suite > Monetization, asset 102648042679059 (Mind & Sleep Lab): **"Your Page is active and earning"** (content monetization on).
+Programs to set up: Stars (needs 500 followers for 30 consecutive days; Page at 78 followers Dec 22, gap 422), Subscriptions (needs 5,000 followers; gap 4,922).
+Stretch targets: followers 78 -> 150 by Jan 6 and 500 by ~Feb 15 (Stars clock starts then). No sign-up, no form, no terms clicked.
