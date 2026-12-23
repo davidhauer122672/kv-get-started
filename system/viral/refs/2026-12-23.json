@@ -1,7 +1,179 @@
 {
  "date": "2026-12-23",
- "source": "ck-spy Dec 23 (ViralHunter 7-day feed API)",
+ "source": "ViralHunter feed API (David's Chrome, read-only GETs, sort=outlier, days=21, bucketId) + Instagram reels watched in full (frame sheets of the whole reel, burned-caption band every 0.5 s on talking reels), live IG counts Dec 23 ~23:00 UTC",
+ "method_note": "Buckets read: Beauty 1,387 videos / 38 pass D-076; Health Short Form 4,200 read by outlier / 108 pass; Mind & Sleep Lab 727 / 13 pass; Calm Evening Club 394 / 1 pass. Most passers already packed Dec 17-22. Ranked by ViralHunter comments per 1,000 views. IS = likes + 5 comments + 3 (reposts + sends) from IG where seen, else VH likes/comments.",
  "GBL": [
+  {
+   "id": "VH-1223-G1",
+   "rank": 1,
+   "url": "https://www.instagram.com/reel/DhJUqeyuGA7/",
+   "creator": "agelesswithgrace (AI content)",
+   "bucket": "GBL",
+   "posted": "2026-12-19",
+   "views": 122005,
+   "likes": 791,
+   "comments": 310,
+   "shares": 0,
+   "vh": {
+    "views": 122005,
+    "likes": 772,
+    "comments": 307,
+    "outlier": "23x"
+   },
+   "ig_seen_dec23": {
+    "likes": 791,
+    "comments": 310
+   },
+   "outlier": "23x",
+   "comments_per_1k": 2.52,
+   "interaction_score": 2341,
+   "is_per_1k": 19.2,
+   "d076": "pass",
+   "length_s": 6.1,
+   "hook_text": "'I'm 65' (big white bold sans) / 'If you're between 35-70 / start these 7 habits / before it's too late' (small white, 3 lines) centred lower third, over a blonde woman ~60 in a blue robe in a bright bathroom",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-0.7",
+     "seen": "blonde bob woman ~60, pale blue bathrobe, hand in hair, soft smile, marble bathroom with plant behind",
+     "framing": "medium close-up chest-up, static, eye level",
+     "text": "lower third: 'I'm 65' + 3-line subhead",
+     "spoken": ""
+    },
+    {
+     "t": "0.8-3.7",
+     "seen": "raises a frozen (frosted) roller/stone to her cheek and rolls under the eye and cheekbone",
+     "framing": "same",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "3.8-6.1",
+     "seen": "keeps rolling, eyes close, relaxed",
+     "framing": "same",
+     "text": "+ small '(read caption)' under the subhead",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) I'm 65",
+    "(on-screen) If you're between 35-70 start these 7 habits before it's too late",
+    "(on-screen) (read caption)"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "hook ('I'm 65. These are the 7 habits that genuinely shifted my skin after 50') -> one-line reason + 'number 2 is the one i'd never skip' -> 7 emoji habits (frozen cucumber roll, NAD+ with link, creatine gummies with keyword, water, protein, same bedtime, daily walk) -> 'None of this is luck or genetics' -> 'Comment POWER' or link in bio -> follow first",
+   "sales_tactic": "keyword POWER -> product DM (NAD+, creatine) + link in bio; 'number 2 is the one' open loop",
+   "psych_trigger": "identification (age range call-out 35-70), urgency ('before it's too late'), curiosity to caption",
+   "pain": "skin changing after 50 / puffiness",
+   "solution": "cold-roll ritual shown at 0.8 s + 7 habits in caption",
+   "music": "soft trending audio",
+   "text_style": "white bold sans big age line; small regular white subhead; centred lower third",
+   "cut_rhythm": "one continuous shot 6 s loop",
+   "emotion": "calm, curiosity",
+   "interaction_ask": "comment RADIANT",
+   "keyword": "RADIANT",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "GBL (FB/TT first): labeled cast woman 60s (different race/look), different bright bathroom, blue robe swapped for another soft robe; same cold-roller under-eye shot and 'I'm [age]' + 'If you're between 35-70 start these 7 habits before it's too late' + '(read caption)'; caption 7 habits rewritten with approved facts (no 'cellular energy nearly half gone' claim); keyword RADIANT",
+   "hook_id": "VH-1223-G1",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-G2",
+   "rank": 2,
+   "url": "https://www.instagram.com/reel/Dg2r2N3xlNi/",
+   "creator": "jenniferwellnesslife (USA)",
+   "bucket": "GBL",
+   "posted": "2026-12-12",
+   "views": 947586,
+   "likes": 35300,
+   "comments": 810,
+   "shares": 9276,
+   "vh": {
+    "views": 947586,
+    "likes": 22958,
+    "comments": 569,
+    "outlier": "78.5x"
+   },
+   "ig_seen_dec23": {
+    "likes": 35300,
+    "comments": 810,
+    "reposts": 571,
+    "sends": 8705
+   },
+   "outlier": "78.5x",
+   "comments_per_1k": 0.6,
+   "interaction_score": 67178,
+   "is_per_1k": 70.9,
+   "d076": "pass",
+   "length_s": 17,
+   "hook_text": "'\"Mom, you're 52. Dress your age...\"' (white bold sans, black outline, centre-middle) over an empty hallway door that opens",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-2.0",
+     "seen": "white panelled hallway, closed door; door opens and woman ~50 in pink floral nightgown, slippers and big pink hair rollers, glasses, shuffles out",
+     "framing": "wide, static tripod, full body",
+     "text": "centre: '\"Mom, you're 52. Dress your age...\"'",
+     "spoken": ""
+    },
+    {
+     "t": "2.1-7.4",
+     "seen": "she walks up close to camera, peers over glasses, wags finger 'no', taps temple, deadpan face",
+     "framing": "pushes to close-up as she approaches the lens, static camera",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "7.5-10.6",
+     "seen": "turns and walks back into the room, closes door",
+     "framing": "medium -> wide",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "10.7-17",
+     "seen": "door swings open: same woman glammed (long sleek brown hair, full makeup, brown one-shoulder playsuit, gold jewellery, designer tote) struts out, arm up, laughs, twirls, walks back in",
+     "framing": "wide, static, full body",
+     "text": "'I am, sweetheart.' centre + small 'Read Caption 👇' below",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) \"Mom, you're 52. Dress your age...\"",
+    "(on-screen) I am, sweetheart.",
+    "(on-screen) Read Caption 👇"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "dialogue hook repeated -> 'Here are 4 habits that help me feel confident at 52 (SAVE THIS)' -> 4 emoji habits (NAD+ with link in bio, lift + walk, SPF face/neck/chest/hands, wind down/phone away) -> free 'Ageless Blueprint' -> 'Comment GLOW and I'll DM it to you' -> follow first / check Requests",
+   "sales_tactic": "keyword GLOW -> free blueprint DM (lead magnet); product link in bio (NAD+); SAVE ask; 'Read Caption' bridge",
+   "psych_trigger": "defiance of age norms, before/after transformation surprise, humour, identification (mum 50+ talked down to)",
+   "pain": "being told to 'dress your age' / feeling frumpy",
+   "solution": "glam reveal (10.7 s) + 4 confidence habits in caption",
+   "music": "upbeat trending track, no voice",
+   "text_style": "white bold sans with thin black outline, centred middle; small 'Read Caption 👇' with emoji",
+   "cut_rhythm": "2 shots: 10.6 s 'before' (walk-to-lens close-up) + 6.4 s 'after' reveal through the same door",
+   "emotion": "humour, pride",
+   "interaction_ask": "comment RADIANT",
+   "keyword": "RADIANT",
+   "tier": "TOP",
+   "comment_magnet": false,
+   "our_version": "GBL (FB/TT first; GBL IG duel-only to Dec 27, D-112(8)): labeled cast woman 50s (different race/look); different hallway door; same rollers + nightgown 'before' walk-to-lens, same door reveal to glam outfit; text '\"Mom, you're [age]. Dress your age...\"' -> 'I am, sweetheart.' -> 'Read Caption'; caption 4 confidence habits (SPF, brows/makeup step, wind-down) with approved facts only; keyword RADIANT -> 7-day glow checklist, product only in DM",
+   "hook_id": "VH-1223-G2",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
   {
    "id": "SPY-20261223-5",
    "url": "https://www.instagram.com/p/DhJio8fRStT/",
@@ -22,58 +194,967 @@
    "hook_spoken": null,
    "beats": [],
    "script": [],
-   "pack_status": "PARTIAL: ViralHunter counts + caption opening only. Beats, full script, text style and length NOT captured: Chrome disconnected at ~11:50 UTC Dec 23 before the reel could be opened. The 19:41 run must open the reel and complete beats/script (ck-viral-recreate 2) before rendering; qa_check blocks it otherwise.",
+   "pack_status": "HOLD: opened Dec 23 22:55 UTC: 131 s Jiyu product-routine haul (cold style, D-109). Do not render; use VH-1223-G1/G2 or VH-1222-G1.",
    "our_version": "GBL FB/TT only (skin family off the GBL IG feed, D-112(9)): labeled cast woman 50+ (different look), different bathroom; 'prep before makeup' steps with no product or brand; keyword PREP -> free 5-step makeup prep checklist; no 'anti-aging' claim (6.1)",
    "emotion": "curiosity, confidence",
    "interaction_ask": "comment PREP",
    "keyword": "PREP",
    "channels": "GBL FB/TT",
-   "tier": "PROMISING",
+   "tier": "HOLD (cold)",
    "hook_id": "SPY-20261223-5",
    "copy_changes": [
     "avatar",
     "background",
     "facts",
     "cta"
-   ]
-  },
+   ],
+   "rank_note": "spy PARTIAL pack (07:00 run); ranked after today's complete VH-1223 packs"
+  }
+ ],
+ "MSL": [
   {
-   "id": "SPY-20261223-8",
-   "url": "https://www.instagram.com/p/DhJUqeyuGA7/",
-   "creator": "agelesswithgrace (53K followers)",
-   "bucket": "Health Short Form",
-   "posted": "2026-12-19",
-   "views": 122005,
-   "likes": 772,
-   "comments": 307,
-   "outlier": "23x",
-   "comments_per_1k": 2.52,
-   "interaction_score": 2307,
-   "is_per_1k": 18.9,
-   "caption_open": "'I'm 65. These are the 7 habits that genuinely shifted my skin after 50'",
-   "hook_type": "age label + numbered habit list",
-   "length_s": null,
-   "hook_text": null,
-   "hook_spoken": null,
-   "beats": [],
-   "script": [],
-   "pack_status": "PARTIAL: ViralHunter counts + caption opening only. Beats, full script, text style and length NOT captured: Chrome disconnected at ~11:50 UTC Dec 23 before the reel could be opened. The 19:41 run must open the reel and complete beats/script (ck-viral-recreate 2) before rendering; qa_check blocks it otherwise.",
-   "our_version": "GBL FB/TT: labeled cast woman (different look), age as on-screen label only (D-112(1)); 7 everyday makeup/brow habits (no skin-result claims); keyword BROWS -> free 10-second brow fix",
-   "emotion": "identification, hope",
-   "interaction_ask": "save + comment BROWS",
-   "keyword": "BROWS",
-   "channels": "GBL FB/TT",
-   "tier": "PROMISING",
-   "hook_id": "SPY-20261223-8",
+   "id": "VH-1223-M1",
+   "rank": 1,
+   "url": "https://www.instagram.com/reel/Dg-LtzNp-Nm/",
+   "creator": "ashley.atchison.wellness (real creator)",
+   "bucket": "MSL",
+   "posted": "2026-12-15",
+   "views": 29648,
+   "likes": 518,
+   "comments": 1780,
+   "shares": 126,
+   "vh": {
+    "views": 29648,
+    "likes": 503,
+    "comments": 1742,
+    "outlier": "1.4x"
+   },
+   "ig_seen_dec23": {
+    "likes": 518,
+    "comments": 1780,
+    "reposts": 2,
+    "sends": 124
+   },
+   "outlier": "1.4x",
+   "comments_per_1k": 58.76,
+   "interaction_score": 9796,
+   "is_per_1k": 330.4,
+   "d076": "pass",
+   "length_s": 11.1,
+   "hook_text": "'POV: you have Hashimotos but love Christmas treats, so you make a recipe that's packed with protein and won't send you into a flare 🎄' (white serif-ish, 5 lines, centre-lower, held to 8.2 s)",
+   "hook_spoken": "(no speech; Deck The Halls jazz)",
+   "beats": [
+    {
+     "t": "0-1.3",
+     "seen": "blonde woman ~40, 'Mrs Claus' sweatshirt, white kitchen, holds up a cereal box to camera",
+     "framing": "medium, static tripod, counter-height",
+     "text": "POV block centre-lower",
+     "spoken": ""
+    },
+    {
+     "t": "1.4-3.4",
+     "seen": "pours chocolate cereal into a measuring jug, then into a big red bowl",
+     "framing": "same",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "3.5-6.9",
+     "seen": "pours melted peanut-butter/chocolate from a jug and a pan; close-up of the chocolate swirl; stirs",
+     "framing": "medium -> overhead close-up of bowl",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "7.0-8.2",
+     "seen": "spatula folds coated cereal in the red bowl",
+     "framing": "overhead close-up",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "8.3-11.1",
+     "seen": "powdered sugar tipped in, tossed until white-coated 'puppy chow' bites",
+     "framing": "overhead close-up",
+     "text": "'Comment CHOW / for this recipe' (larger white serif, centre)",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) POV: you have Hashimotos but love Christmas treats, so you make a recipe that's packed with protein and won't send you into a flare 🎄",
+    "(on-screen) Comment CHOW for this recipe"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "identity call-out ('Hashis girlie, you don't have to skip the Christmas treats') -> 'Comment CHOW for this recipe' -> ingredient swap explained (brand cereal, protein powder, coconut oil) -> 'Let me know what you think if you make it'",
+   "sales_tactic": "keyword CHOW -> recipe in DM; brand tag for the cereal (affiliate-style product placement)",
+   "psych_trigger": "identification (condition group), relief ('you don't have to skip'), seasonal craving",
+   "pain": "having to skip Christmas treats",
+   "solution": "a swapped holiday treat recipe, made on screen",
+   "music": "Deck The Halls (Jazz), Global Genius",
+   "text_style": "white serif-like font, centred lower-middle, 5-line POV block; CTA larger 2 lines",
+   "cut_rhythm": "8 cuts in 11 s (~1.4 s), tripod medium shots then overhead close-ups",
+   "emotion": "relief, craving",
+   "interaction_ask": "comment WINDDOWN",
+   "keyword": "WINDDOWN",
+   "tier": "TOP bottom-only (comment magnet)",
+   "comment_magnet": true,
+   "our_version": "MSL bottom slot only (comment magnet, D-012): labeled cast woman, different kitchen, same 'POV: you love Christmas treats but...' block and 8-cut overhead build; drop the Hashimoto's/flare claim (6.1) -> 'POV: you're over 50 and love Christmas treats, so you make one packed with protein'; keyword per live list; no brand tag",
+   "hook_id": "VH-1223-M1",
    "copy_changes": [
     "avatar",
     "background",
     "facts",
     "cta"
-   ]
-  }
- ],
- "MSL": [
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M2",
+   "rank": 2,
+   "url": "https://www.instagram.com/reel/Dg5DYEuRA4g/",
+   "creator": "realmenopause (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-13",
+   "views": 71046,
+   "likes": 2166,
+   "comments": 1496,
+   "shares": 1869,
+   "vh": {
+    "views": 71046,
+    "likes": 1594,
+    "comments": 956,
+    "outlier": "10.8x"
+   },
+   "ig_seen_dec23": {
+    "likes": 2166,
+    "comments": 1496,
+    "reposts": 113,
+    "sends": 1756
+   },
+   "outlier": "10.8x",
+   "comments_per_1k": 13.46,
+   "interaction_score": 15253,
+   "is_per_1k": 214.7,
+   "d076": "pass",
+   "length_s": 45,
+   "hook_text": "silver pixie-cut woman ~60, glasses, navy track jacket, tips a whole tub of hummus into a steaming pot in a Christmas kitchen; caption 'Did you know' appears at 0.2 s",
+   "hook_spoken": "Did you know if you pour a whole tub of hummus into hot broth,",
+   "beats": [
+    {
+     "t": "0-4.9",
+     "seen": "woman at stove tips hummus tub into a pot of broth",
+     "framing": "medium close, eye level, Christmas tree bokeh behind",
+     "text": "word-by-word captions mid-frame (white sans, italic serif accent words)",
+     "spoken": "Did you know if you pour a whole tub of hummus into hot broth,"
+    },
+    {
+     "t": "5.0-7.1",
+     "seen": "whisk turns it creamy",
+     "framing": "overhead close-up of pot",
+     "text": "'whisk it, and it turns into cream?'",
+     "spoken": "whisk it, and it turns into cream?"
+    },
+    {
+     "t": "7.2-12.9",
+     "seen": "shredded rotisserie chicken added from a board; orzo poured; two handfuls of spinach dropped in; lemon squeezed",
+     "framing": "close-ups at pot",
+     "text": "'Add a pound of shredded rotisserie chicken, a cup of orzo, two big handfuls of spinach, and a squeeze of lemon,'",
+     "spoken": "Add a pound of shredded rotisserie chicken, a cup of orzo, two big handfuls of spinach, and a squeeze of lemon,"
+    },
+    {
+     "t": "13.0-14.9",
+     "seen": "soup simmering",
+     "framing": "overhead close-up",
+     "text": "'and let it simmer for 10 minutes.'",
+     "spoken": "and let it simmer for 10 minutes."
+    },
+    {
+     "t": "15.0-21.0",
+     "seen": "she ladles thick soup, lifts ladle to show it",
+     "framing": "medium close at stove",
+     "text": "'You get a thick, creamy soup that tastes exactly like lemon chicken orzo soup, and there's not a drop of cream in it.'",
+     "spoken": "You get a thick, creamy soup that tastes exactly like lemon chicken orzo soup, and there's not a drop of cream in it."
+    },
+    {
+     "t": "21.1-24.0",
+     "seen": "holds a steaming bowl up to camera",
+     "framing": "medium, bowl in foreground",
+     "text": "'Over 30 grams of protein a bowl, and it's done in 20 minutes.'",
+     "spoken": "Over 30 grams of protein a bowl, and it's done in 20 minutes."
+    },
+    {
+     "t": "24.1-31.9",
+     "seen": "counter line-up: rotisserie chicken in dome, hummus tub, bag of baby spinach; she points at each",
+     "framing": "medium wide, ingredients foreground",
+     "text": "'The chicken feeds your muscles, the chickpeas in that hummus are loaded with fiber so it keeps you full for hours, and the spinach costs you almost zero calories.'",
+     "spoken": "The chicken feeds your muscles, the chickpeas in that hummus are loaded with fiber so it keeps you full for hours, and the spinach costs you almost zero calories."
+    },
+    {
+     "t": "32.0-36.4",
+     "seen": "new shot: hallway with Christmas wreath, she holds the bowl and talks to camera",
+     "framing": "medium, eye level, static",
+     "text": "'I share real recipes like this that help you lose weight in menopause nobody ever taught you.'",
+     "spoken": "I share real recipes like this that help you lose weight in menopause nobody ever taught you."
+    },
+    {
+     "t": "36.5-45",
+     "seen": "eats a spoonful, smiles",
+     "framing": "medium close",
+     "text": "'Comment yes if you want recipes like this, and make sure you follow me because I post videos like this every day.'",
+     "spoken": "Comment yes if you want recipes like this, and make sure you follow me because I post videos like this every day."
+    }
+   ],
+   "script": [
+    "Did you know if you pour a whole tub of hummus into hot broth, whisk it, and it turns into cream?",
+    "Add a pound of shredded rotisserie chicken, a cup of orzo, two big handfuls of spinach, and a squeeze of lemon, and let it simmer for 10 minutes.",
+    "You get a thick, creamy soup that tastes exactly like lemon chicken orzo soup, and there's not a drop of cream in it.",
+    "Over 30 grams of protein a bowl, and it's done in 20 minutes.",
+    "The chicken feeds your muscles, the chickpeas in that hummus are loaded with fiber so it keeps you full for hours, and the spinach costs you almost zero calories.",
+    "I share real recipes like this that help you lose weight in menopause nobody ever taught you.",
+    "Comment yes if you want recipes like this, and make sure you follow me because I post videos like this every day."
+   ],
+   "script_status": "complete from burned captions every 0.5 s; 3 words partly hidden (in menopause / I post) read from context",
+   "caption": "one line 'Comment \"yes\" and I'll send it to you!' + hashtags only",
+   "sales_tactic": "spoken keyword CTA YES -> DM (recipes/programme) + follow ask; caption is only the keyword line",
+   "psych_trigger": "curiosity hack ('Did you know if you...'), surprise (hummus = cream), protein number, identification (menopause)",
+   "pain": "wanting creamy comfort food without cream / weight in menopause",
+   "solution": "20-minute high-protein soup made on screen; payoff at 15 s",
+   "music": "voiceover with soft background track",
+   "text_style": "word-by-word captions mid-frame, white sans with italic serif emphasis words",
+   "cut_rhythm": "~14 cuts in 45 s (~3 s); cooking close-ups 0-21 s, then host talks to camera with bowl",
+   "emotion": "surprise, curiosity",
+   "interaction_ask": "comment STRONG",
+   "keyword": "STRONG",
+   "tier": "TOP bottom-only (comment magnet)",
+   "comment_magnet": true,
+   "our_version": "MSL bottom slot only (comment magnet, D-012): labeled cast woman 60s (different race/look), different holiday kitchen + hallway; same 'Did you know if you...' hook, same shot order and word-by-word captions; keep recipe lines; replace 'help you lose weight in menopause' and 'keeps you full for hours' with approved facts (6.2); spoken CTA 'Comment STRONG...' -> free routine",
+   "hook_id": "VH-1223-M2",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M3",
+   "rank": 3,
+   "url": "https://www.instagram.com/reel/Dg1YJLggOTO/",
+   "creator": "marcus.steele.coach (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-12",
+   "views": 220532,
+   "likes": 15500,
+   "comments": 781,
+   "shares": 13286,
+   "vh": {
+    "views": 220532,
+    "likes": 10664,
+    "comments": 593,
+    "outlier": "11.6x"
+   },
+   "ig_seen_dec23": {
+    "likes": 15500,
+    "comments": 781,
+    "reposts": 386,
+    "sends": 12900
+   },
+   "outlier": "11.6x",
+   "comments_per_1k": 2.69,
+   "interaction_score": 59263,
+   "is_per_1k": 268.7,
+   "d076": "pass",
+   "length_s": 15,
+   "hook_text": "'68.' (big white bold, centre) over silver-haired fit man stepping into a lit rooftop pool at night",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-2.7",
+     "seen": "handheld selfie: man wades into rooftop pool at night, grins, points at camera",
+     "framing": "handheld selfie, medium close, moving",
+     "text": "centre '68.'",
+     "spoken": ""
+    },
+    {
+     "t": "2.8-4.6",
+     "seen": "turns his back pointing at the skyline, then turns to camera with finger-guns",
+     "framing": "medium, handheld",
+     "text": "+ 'It's 11pm.'",
+     "spoken": ""
+    },
+    {
+     "t": "4.7-15",
+     "seen": "stands waist-deep facing camera, hands together at chest, smiling, small sways",
+     "framing": "medium waist-up, static",
+     "text": "+ 'Most guys my age / are asleep 😂'",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) 68.",
+    "(on-screen) It's 11pm.",
+    "(on-screen) Most guys my age are asleep 😂"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "hook line ('It's 11pm and most guys my age are asleep. I'm in the pool.') -> 'Not because I don't sleep. I sleep great.' -> 'How (SAVE THIS)' 4 emoji habits (strength 3-4x/week, move all day, protein every meal, 7-8 h sleep no phone in bed) -> 'still done by 8pm' -> NAD+ explainer -> Amazon stars bullets -> 'Comment ENERGY and I'll send it to you' -> follow first -> motto",
+   "sales_tactic": "keyword ENERGY -> DM product link; SAVE list; follow-first",
+   "psych_trigger": "surprise, contrast with peers ('most guys my age'), aspiration, humour",
+   "pain": "tired by dinner / done by 8pm",
+   "solution": "4 daily habits incl. 7-8 h sleep (caption) + energy shown on screen",
+   "music": "upbeat licensed track, no voice",
+   "text_style": "white bold rounded sans centred mid-frame, stacked lines, emoji",
+   "cut_rhythm": "one continuous handheld shot 15 s; text lines at 2.8 / 4.7 s",
+   "emotion": "delight, curiosity",
+   "interaction_ask": "comment WINDDOWN",
+   "keyword": "WINDDOWN",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast man 60s, different night pool; same 3-line stack; caption keeps 'Not because I don't sleep. I sleep great.' + 4 habits incl. 7-8 h sleep / no phone in bed; keyword WINDDOWN -> 7-Night Wind-Down Checklist (product only in DM)",
+   "hook_id": "VH-1223-M3",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M4",
+   "rank": 4,
+   "url": "https://www.instagram.com/reel/Dg6X_IBA17v/",
+   "creator": "marcus.steele.coach (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-14",
+   "views": 2094263,
+   "likes": 103000,
+   "comments": 7164,
+   "shares": 64739,
+   "vh": {
+    "views": 2094263,
+    "likes": 78361,
+    "comments": 5482,
+    "outlier": "110.4x"
+   },
+   "ig_seen_dec23": {
+    "likes": 103000,
+    "comments": 7164,
+    "reposts": 2239,
+    "sends": 62500
+   },
+   "outlier": "110.4x",
+   "comments_per_1k": 2.62,
+   "interaction_score": 333037,
+   "is_per_1k": 159.0,
+   "d076": "pass",
+   "length_s": 14.7,
+   "hook_text": "'68.' (big white bold, centre chest height) over a silver-haired fit man ~60s walking shirtless into a rooftop pool at night, city skyline",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-2.4",
+     "seen": "selfie-style handheld: man steps down into lit rooftop pool at night, grins and gestures at camera",
+     "framing": "handheld selfie, medium close, slight tilt, moving",
+     "text": "centre '68.'",
+     "spoken": ""
+    },
+    {
+     "t": "2.5-4.2",
+     "seen": "he turns away pointing at the skyline, then back to camera smiling, waist-deep in water",
+     "framing": "medium, handheld settles",
+     "text": "+ 'It's 11pm 🌙' under '68.'",
+     "spoken": ""
+    },
+    {
+     "t": "4.3-8.5",
+     "seen": "stands in pool facing camera, taps his watch, shrugs playfully",
+     "framing": "medium waist-up, static",
+     "text": "+ 'Bedtime? Not tonight 😏'",
+     "spoken": ""
+    },
+    {
+     "t": "8.6-14.7",
+     "seen": "same, points to camera, finger raised 'one more lap'",
+     "framing": "same",
+     "text": "+ 'Want the energy / to do this?' and 'Comment ENERGY ⚡' (ENERGY in lime green)",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) 68.",
+    "(on-screen) It's 11pm 🌙",
+    "(on-screen) Bedtime? Not tonight 😏",
+    "(on-screen) Want the energy to do this? Comment ENERGY ⚡"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "funny 2-line hook ('My doctor said get more rest. So I rest... between laps.') -> permission line -> pain ('running on empty by dinner') -> what is NAD+ explainer -> 'That's why I take Liposomal NAD+' -> 3 star/benefit bullets (Amazon rating) -> 'Want the energy to do this? Comment ENERGY and I'll send it to you' -> 'Follow me first so it doesn't land in your hidden requests' -> motto -> hashtags",
+   "sales_tactic": "keyword ENERGY -> DM product link (NAD+); follow-first ask; social proof (Amazon stars)",
+   "psych_trigger": "surprise (68 + 11pm pool), aspiration, humour, curiosity, identification for 60+",
+   "pain": "running on empty by dinner; told to slow down at your age",
+   "solution": "energy to enjoy the night (shown from frame 1); product only in caption/DM",
+   "music": "upbeat licensed track, no voice",
+   "text_style": "white bold rounded sans centred mid-frame, stacked lines; emoji; keyword in lime green",
+   "cut_rhythm": "one continuous handheld shot, ~15 s; text lines stack at 2.5 / 4.3 / 8.6 s",
+   "emotion": "delight, aspiration",
+   "interaction_ask": "comment STRONG",
+   "keyword": "STRONG",
+   "tier": "TOP",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast man 60s (different race/look), different night setting (lit hotel/backyard pool); same handheld walk-in, '68.'-style age label, '11pm' + 'Bedtime? Not tonight' stack, CTA 'Want the energy to do this? Comment STRONG' -> free 5-Minute Strength Routine; caption: habits only, no NAD+/product lines in feed (D-109), approved facts only (6.2)",
+   "hook_id": "VH-1223-M4",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M5",
+   "rank": 5,
+   "url": "https://www.instagram.com/reel/DhGscZWK36n/",
+   "creator": "midlifehormoneresets (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-18",
+   "views": 131972,
+   "likes": 1409,
+   "comments": 324,
+   "shares": 344,
+   "vh": {
+    "views": 131972,
+    "likes": 1387,
+    "comments": 316,
+    "outlier": "13.9x"
+   },
+   "ig_seen_dec23": {
+    "likes": 1409,
+    "comments": 324,
+    "reposts": 19,
+    "sends": 325
+   },
+   "outlier": "13.9x",
+   "comments_per_1k": 2.39,
+   "interaction_score": 4061,
+   "is_per_1k": 30.8,
+   "d076": "pass",
+   "length_s": 6.2,
+   "hook_text": "I'm 61 / A grandma. This simple squat / Movement. Will completely / Change how you view / Your mobility. Give it 2 weeks 👇 (white bold sans with black shadow, centre-middle, held whole video) + 'Comment \"ENERGY\" 👇' smaller below",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-2.7",
+     "seen": "blonde woman ~60, burgundy tee, grey leggings, barefoot on polished floor, hands on a window sill under a wall AC unit, sinks into a deep wide squat/lean and rises onto toes (heel lift), repeating",
+     "framing": "wide, low angle from floor, static tripod, whole body + high ceiling with downlights",
+     "text": "centre: hook block 5 lines + 'Comment \"ENERGY\"' below",
+     "spoken": ""
+    },
+    {
+     "t": "2.8-6.2",
+     "seen": "same move continues, no cut",
+     "framing": "same",
+     "text": "+ inset at top: 3 anatomy figures with glutes / core / thighs-calves highlighted red (white box, top centre)",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) I'm 61. A grandma. This simple squat movement will completely change how you view your mobility. Give it 2 weeks.",
+    "(on-screen) Comment \"ENERGY\""
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "CAPS benefit headline -> 1 line 'strong after 40' -> 2 moves with sets x reps -> what it works -> 'Save this combo' -> keyword CTA 'Comment ENERGY and I'll share exactly what I take to help me stay energized...' -> hashtags",
+   "sales_tactic": "keyword comment ENERGY -> DM with the product she takes (supplement link); save ask",
+   "psych_trigger": "identification (age + 'grandma'), challenge/time-box ('Give it 2 weeks'), curiosity (what she takes)",
+   "pain": "stiff, limited mobility after 60",
+   "solution": "one simple squat + heel-lift movement done daily (shown from 0 s)",
+   "music": "trending/licensed track (no voice)",
+   "text_style": "white bold sans, black drop shadow, centred mid-frame, sentence-case lines with capitalised line starts; emoji pointer",
+   "cut_rhythm": "one continuous shot 6 s loop; anatomy inset pops at 2.8 s",
+   "emotion": "hope, determination",
+   "interaction_ask": "comment WINDDOWN or STRONG",
+   "keyword": "WINDDOWN or STRONG",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast woman 60s (different race/look), different tiled living room with a window sill; same low static floor angle, same squat + heel-lift lean, same 5-line centred text with our age label only on screen; anatomy inset at 2.8 s; keyword STRONG -> free 5-Minute Strength Routine (D-085, max 1/day) or ENERGY not offered (legacy) - product only in DM (D-109)",
+   "hook_id": "VH-1223-M5",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M6",
+   "rank": 6,
+   "url": "https://www.instagram.com/reel/Dgtb4y2xvZ9/",
+   "creator": "agelessangelaglow (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-09",
+   "views": 260330,
+   "likes": 7111,
+   "comments": 588,
+   "shares": 0,
+   "vh": {
+    "views": 260330,
+    "likes": 7111,
+    "comments": 588,
+    "outlier": "42.5x"
+   },
+   "ig_seen_dec23": null,
+   "outlier": "42.5x",
+   "comments_per_1k": 2.26,
+   "interaction_score": 10051,
+   "is_per_1k": 38.6,
+   "d076": "pass",
+   "length_s": 26.2,
+   "hook_text": "'Me:69' (top-left over her) + 'Husband: 72' (over him) + 'POV: Growing Old Together' (centre) — white bold sans with shadow, over a couple dancing in a big white kitchen",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-3.2",
+     "seen": "woman ~65 (blonde braided updo, white tee, wide jeans, barefoot) dances toward camera; husband ~70 (white vest, jeans, white trainers) at the counter eating from a bowl",
+     "framing": "wide full body, static tripod low, kitchen downlights",
+     "text": "labels 'Me:69', 'Husband: 72', centre 'POV: Growing Old Together'",
+     "spoken": ""
+    },
+    {
+     "t": "3.3-6.4",
+     "seen": "she dances in place, he grooves while eating",
+     "framing": "same",
+     "text": "+ 'Still dancing / Still having fun.'",
+     "spoken": ""
+    },
+    {
+     "t": "6.5-19.6",
+     "seen": "both dance in sync, she spins, steps back and forth",
+     "framing": "same",
+     "text": "line swaps to 'Still not slowing down.'",
+     "spoken": ""
+    },
+    {
+     "t": "19.7-26.2",
+     "seen": "he dances toward camera with the bowl; she dances behind",
+     "framing": "same, he fills frame",
+     "text": "labels drop; 'Want to know / what keeps us going? 😏😏 / Comment \"ENERGY\"'",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) Me: 69 / Husband: 72",
+    "(on-screen) POV: Growing Old Together",
+    "(on-screen) Still dancing. Still having fun.",
+    "(on-screen) Still not slowing down.",
+    "(on-screen) Want to know what keeps us going? Comment \"ENERGY\""
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "scene line ('At 69, if my favorite song comes on and my husband is in the kitchen, I'm dancing') -> 'too tired to enjoy the small moments' pain -> short list of moments -> 'Not trying to be younger' -> basics (movement, strength, protein, good sleep, recovery) -> NAD+ explainer -> 'Comment ENERGY and I'll send you the exact NAD+ supplement we use'",
+   "sales_tactic": "keyword ENERGY -> product DM",
+   "psych_trigger": "couple aspiration, joy, identification (age labels), curiosity ('what keeps us going?')",
+   "pain": "too tired to enjoy small moments",
+   "solution": "energy shown as dancing from 0 s; habits in caption",
+   "music": "upbeat licensed dance track",
+   "text_style": "white bold sans with shadow; name/age labels over each person; centred POV line; CTA lower centre",
+   "cut_rhythm": "one continuous static shot 26 s; text changes at 3.3 / 6.5 / 19.7 s",
+   "emotion": "joy, warmth",
+   "interaction_ask": "comment WINDDOWN",
+   "keyword": "WINDDOWN",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast couple 65-70 (different race/look), different big kitchen; same labels 'Me: [age] / Husband: [age]', 'POV: Growing Old Together', 'Still dancing...' sequence; CTA 'Want to know what keeps us going? Comment WINDDOWN'; habits caption (sleep, protein, movement), product only in DM",
+   "hook_id": "VH-1223-M6",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M7",
+   "rank": 7,
+   "url": "https://www.instagram.com/reel/Dg2smQtoPmt/",
+   "creator": "kati.magyar.glow (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-12",
+   "views": 236285,
+   "likes": 3967,
+   "comments": 576,
+   "shares": 2358,
+   "vh": {
+    "views": 236285,
+    "likes": 3464,
+    "comments": 503,
+    "outlier": "83.5x"
+   },
+   "ig_seen_dec23": {
+    "likes": 3967,
+    "comments": 576,
+    "reposts": 130,
+    "sends": 2228
+   },
+   "outlier": "83.5x",
+   "comments_per_1k": 2.13,
+   "interaction_score": 13921,
+   "is_per_1k": 58.9,
+   "d076": "pass",
+   "length_s": 28.6,
+   "hook_text": "woman ~50 (curly auburn hair, pink top) leans into frame over a speckled bowl with a boiled potato and an avocado, fork in hand, mouth open mid-sentence; first caption word appears at 0.6 s",
+   "hook_spoken": "Did you know that if you mash boiled potato with avocado,",
+   "beats": [
+    {
+     "t": "0-1.7",
+     "seen": "woman leans in over bowl on an outdoor brick-wall counter, fork pressing a peeled potato beside a half avocado",
+     "framing": "close, slightly high angle, static",
+     "text": "word-by-word captions upper-middle (white sans + italic serif accent words)",
+     "spoken": "Did you know that"
+    },
+    {
+     "t": "1.8-4.3",
+     "seen": "fork mashes potato and avocado together",
+     "framing": "overhead close-up of bowl",
+     "text": "'if you mash / boiled potato / with avocado,'",
+     "spoken": "if you mash boiled potato with avocado,"
+    },
+    {
+     "t": "4.4-8.7",
+     "seen": "two eggs cracked in, Greek yogurt spooned in, baking powder and salt sprinkled",
+     "framing": "overhead close-up",
+     "text": "'Add eggs, / Greek yogurt, / baking powder, and salt,'",
+     "spoken": "add eggs, Greek yogurt, baking powder, and salt,"
+    },
+    {
+     "t": "8.8-11.5",
+     "seen": "wooden spoon mixes to a smooth green batter",
+     "framing": "close-up",
+     "text": "'and mix everything together / smooth.'",
+     "spoken": "and mix everything together smooth."
+    },
+    {
+     "t": "11.6-14.2",
+     "seen": "hands shape round buns on a parchment-lined tray",
+     "framing": "close, angled",
+     "text": "'Then shape the mixture into buns,'",
+     "spoken": "Then shape the mixture into buns,"
+    },
+    {
+     "t": "14.3-18.0",
+     "seen": "pastry brush coats bun tops with egg yolk; sesame seeds sprinkled",
+     "framing": "macro close-up",
+     "text": "'brush the tops with egg yolk, / sprinkle on some sesame seeds,'",
+     "spoken": "brush the tops with egg yolk, sprinkle on some sesame seeds,"
+    },
+    {
+     "t": "18.1-19.7",
+     "seen": "tray slides into a dark oven",
+     "framing": "oven interior",
+     "text": "'and bake until golden.'",
+     "spoken": "and bake until golden."
+    },
+    {
+     "t": "19.8-25.2",
+     "seen": "hands tear open a golden bun showing the soft crumb",
+     "framing": "macro close-up",
+     "text": "'You get incredibly soft, fluffy avocado potato buns.'",
+     "spoken": "You get incredibly soft, fluffy avocado potato buns."
+    },
+    {
+     "t": "25.3-28.6",
+     "seen": "stack of finished sesame buns on a plate, woman's pink top blurred behind",
+     "framing": "medium close, static",
+     "text": "'no flour.' then 'Comment YES and for more healthy recipes'",
+     "spoken": "No flour. Comment YES for more healthy recipes."
+    }
+   ],
+   "script": [
+    "Did you know that if you mash boiled potato with avocado,",
+    "add eggs, Greek yogurt, baking powder, and salt,",
+    "and mix everything together smooth.",
+    "Then shape the mixture into buns,",
+    "brush the tops with egg yolk, sprinkle on some sesame seeds,",
+    "and bake until golden.",
+    "You get incredibly soft, fluffy avocado potato buns.",
+    "No flour.",
+    "Comment YES for more healthy recipes."
+   ],
+   "script_status": "complete",
+   "caption": "'Comment YES for the link to my top wellness recommendation for women 50+...' -> follow first -> RECIPE TITLE in caps -> ingredients list -> numbered method with safety note -> 'Save this recipe for later!'",
+   "sales_tactic": "keyword YES -> product link DM (wellness recommendation); spoken CTA is 'more healthy recipes' (soft), caption CTA sells; save ask",
+   "psych_trigger": "curiosity ('Did you know that if you...'), surprising swap (no flour), satisfying process",
+   "pain": "wanting bread without flour (implied)",
+   "solution": "2-ingredient-base buns made on screen, payoff at 19.8 s",
+   "music": "voiceover over soft background track",
+   "text_style": "word-by-word captions, white sans with key words in italic serif, upper-middle of frame",
+   "cut_rhythm": "~15 cuts in 28.6 s (~1.9 s), mostly overhead/macro food shots; host only in shot 1 and blurred at end",
+   "emotion": "curiosity, satisfaction",
+   "interaction_ask": "comment STRONG",
+   "keyword": "STRONG",
+   "tier": "TOP",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast woman 50s (different race/look), different outdoor counter; same 'Did you know that if you mash...' voiceover, same 15 overhead/macro beats and caption style; caption recipe kept, product line moved to DM (D-109); keyword per live list",
+   "hook_id": "VH-1223-M7",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M8",
+   "rank": 8,
+   "url": "https://www.instagram.com/reel/DggSJW9TI74/",
+   "creator": "we.rise.inspired (AI content)",
+   "bucket": "MSL",
+   "posted": "2026-12-03",
+   "views": 187649,
+   "likes": 8675,
+   "comments": 344,
+   "shares": 0,
+   "vh": {
+    "views": 187649,
+    "likes": 8675,
+    "comments": 344,
+    "outlier": "58.4x"
+   },
+   "ig_seen_dec23": null,
+   "outlier": "58.4x",
+   "comments_per_1k": 1.83,
+   "interaction_score": 10395,
+   "is_per_1k": 55.4,
+   "d076": "pass",
+   "length_s": 10.1,
+   "hook_text": "'61.' (big white bold, centre) over a silver-haired man in a black blazer seated front row at a dark fashion-show/event audience, looking at his phone",
+   "hook_spoken": "(no speech; Roxette - The Look)",
+   "beats": [
+    {
+     "t": "0-1.8",
+     "seen": "man ~60, wavy grey-brown hair, beard, black tee + blazer, seated in a crowded dark audience, scrolling phone, serious",
+     "framing": "medium, static, eye level, shallow focus crowd behind",
+     "text": "centre '61.'",
+     "spoken": ""
+    },
+    {
+     "t": "1.9-3.7",
+     "seen": "same, slight look up",
+     "framing": "same",
+     "text": "+ 'AND STILL GOT / THAT SPARK! 😎🔥' (small caps)",
+     "spoken": ""
+    },
+    {
+     "t": "3.8-5.6",
+     "seen": "same",
+     "framing": "same",
+     "text": "+ 'FADE AWAY??'",
+     "spoken": ""
+    },
+    {
+     "t": "5.7-6.8",
+     "seen": "lifts eyes to camera",
+     "framing": "same",
+     "text": "+ 'I'M JUST GETTING / STARTED! 💪⚡'",
+     "spoken": ""
+    },
+    {
+     "t": "6.9-10.1",
+     "seen": "breaks into a broad grin at camera, holds it",
+     "framing": "same",
+     "text": "+ '👇WANT TO KNOW HOW? / CHECK THE CAPTION! 👀'",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) 61.",
+    "(on-screen) AND STILL GOT THAT SPARK! 😎🔥",
+    "(on-screen) FADE AWAY??",
+    "(on-screen) I'M JUST GETTING STARTED! 💪⚡",
+    "(on-screen) WANT TO KNOW HOW? CHECK THE CAPTION! 👀"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "CAPS defiance hook ('61. AND THEY EXPECTED ME TO FADE INTO THE BACKGROUND? NOT A CHANCE!') -> address 'brothers across the USA' -> 5 CAPS-label habits (STRENGTH, MOVEMENT, NUTRITION, LIFESTYLE, RECOVERY/sleep) -> 'one more thing... NAD+' hedged explainer -> 'I'M NOT TRYING TO BE 30 AGAIN' -> 'AMERICAN MEN OVER 50 - CURIOUS...?' -> 'COMMENT ENERGY AND I'LL SEND YOU THE PRODUCT LINK'",
+   "sales_tactic": "keyword ENERGY -> product link DM; 'check the caption' bridge",
+   "psych_trigger": "defiance of ageing stereotype, identification (men over 50, USA), stacked-line reveal suspense, smile payoff",
+   "pain": "expected to fade into the background after 60",
+   "solution": "5 lifestyle pillars incl. sleep/recovery (caption)",
+   "music": "Roxette - The Look (licensed)",
+   "text_style": "white bold sans: huge age number, then small ALL-CAPS lines stacking below, emoji; centred",
+   "cut_rhythm": "one continuous shot 10 s; a new text line every ~1.5-2 s; grin at 6.9 s",
+   "emotion": "defiance, pride",
+   "interaction_ask": "comment STRONG",
+   "keyword": "STRONG",
+   "tier": "TOP",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast man 60s (different race/look) in a different dark event/theatre audience; same huge age number + 4 stacked ALL-CAPS lines every ~1.5-2 s, grin at 6.9 s, 'WANT TO KNOW HOW? CHECK THE CAPTION'; caption 5 CAPS pillars incl. RECOVERY sleep; keyword STRONG (no NAD+ in feed, D-109)",
+   "hook_id": "VH-1223-M8",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M9",
+   "rank": 9,
+   "url": "https://www.instagram.com/reel/Dgykv1_trYZ/",
+   "creator": "andreaschreiber (real creator, 51, Tennessee)",
+   "bucket": "MSL",
+   "posted": "2026-12-11",
+   "views": 540920,
+   "likes": 9213,
+   "comments": 1508,
+   "shares": 1788,
+   "vh": {
+    "views": 540920,
+    "likes": 6627,
+    "comments": 989,
+    "outlier": "228.2x"
+   },
+   "ig_seen_dec23": {
+    "likes": 9213,
+    "comments": 1508,
+    "reposts": 267,
+    "sends": 1521
+   },
+   "outlier": "228.2x",
+   "comments_per_1k": 1.83,
+   "interaction_score": 22117,
+   "is_per_1k": 40.9,
+   "d076": "pass",
+   "length_s": 11.1,
+   "hook_text": "'I'm 51' (big white bold) / 'Here's 7 things I'd / tell you at 46' (smaller white) centred over a woman driving a vintage truck",
+   "hook_spoken": "(no speech; she sings/mouths along to the track)",
+   "beats": [
+    {
+     "t": "0-4.7",
+     "seen": "woman ~50, long dark hair, trucker cap, grey cardigan, drives a vintage truck down a sunny country lane, glances sideways out the window, relaxed",
+     "framing": "passenger-seat side angle, medium, slight handheld",
+     "text": "centre: 'I'm 51' + 'Here's 7 things I'd tell you at 46' (held whole video)",
+     "spoken": ""
+    },
+    {
+     "t": "4.8-8.9",
+     "seen": "she turns to camera, mouths/sings along, waves a hand loosely, back to the road",
+     "framing": "same",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "9.0-11.1",
+     "seen": "looks at camera with a soft knowing smile, then back to the road (loop point)",
+     "framing": "same",
+     "text": "same",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) I'm 51. Here's 7 things I'd tell you at 46.",
+    "(caption carries the 7 lines; #1: 'You're not tired because you're lazy. You're tired because you've been carrying everyone since 1998.')"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "repeat hook -> 7 numbered one-line truths (tired, too late, body asking for a new deal, one hour a day, 'I'm fine') -> 'Which one did you need today?' -> 'Send this to a woman who is 46 and tired of waiting.' -> 'Comment LIST and follow me so I can DM you my 30 habits' -> sign-off + 'New here?' bio paragraph -> hashtags",
+   "sales_tactic": "keyword LIST -> free 30-habit list in DM (lead magnet) + follow; share ask ('Send this to a woman who is 46'); comment-question ('Which one did you need?')",
+   "psych_trigger": "identification (age, 'carrying everyone'), older-sister authority, relief ('not lazy'), shareability",
+   "pain": "tired all the time, feeling it's too late, carrying everyone",
+   "solution": "permission + simple realignment habits (in caption/DM)",
+   "music": "licensed vocal song she mouths along to",
+   "text_style": "white bold condensed sans: big 'I'm 51', smaller 2-line subhead, centred lower-middle, soft shadow",
+   "cut_rhythm": "one continuous shot, 11 s loop",
+   "emotion": "relief, recognition",
+   "interaction_ask": "comment WINDDOWN",
+   "keyword": "WINDDOWN",
+   "tier": "TOP",
+   "comment_magnet": false,
+   "our_version": "MSL (also GBL FB): labeled cast woman ~50 (different race/look) driving an old truck on a different country road, cap + cardigan; same 2-tier text 'I'm [age] / Here's 7 things I'd tell you at [age-5]'; caption 7 one-line truths rewritten as our energy/sleep habits (no claims), share ask kept, keyword WINDDOWN -> free checklist; age only as on-screen label (D-112(1))",
+   "hook_id": "VH-1223-M9",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1223-M10",
+   "rank": 10,
+   "url": "https://www.instagram.com/reel/Dgq9RcnBxmn/",
+   "creator": "glowwithgracewellness (AI-generated profile)",
+   "bucket": "MSL",
+   "posted": "2026-12-08",
+   "views": 520323,
+   "likes": 15500,
+   "comments": 389,
+   "shares": 3775,
+   "vh": {
+    "views": 520323,
+    "likes": 14960,
+    "comments": 380,
+    "outlier": "96.1x"
+   },
+   "ig_seen_dec23": {
+    "likes": 15500,
+    "comments": 389,
+    "reposts": 576,
+    "sends": 3199
+   },
+   "outlier": "96.1x",
+   "comments_per_1k": 0.73,
+   "interaction_score": 28770,
+   "is_per_1k": 55.3,
+   "d076": "pass",
+   "length_s": 10.9,
+   "hook_text": "'I'm 63' (big white bold, top centre) + 'No time to workout? / DO THIS' (small white bold, centre-lower) over a woman seated on a chair in a dark living-room gym",
+   "hook_spoken": "(no speech; music)",
+   "beats": [
+    {
+     "t": "0-4.7",
+     "seen": "brunette woman ~60, sage-green zip tracksuit, white trainers, seated on a black chair, does seated marches with alternating arm punches/raises, smiling",
+     "framing": "wide full body, static, eye level; dark wall, plants, wood slats, rug",
+     "text": "top 'I'm 63'; lower 'No time to workout? DO THIS' (held throughout)",
+     "spoken": ""
+    },
+    {
+     "t": "4.8-10.9",
+     "seen": "slows, laughs, tucks hair behind ear, relaxed sit (loop point)",
+     "framing": "same",
+     "text": "same",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) I'm 63",
+    "(on-screen) No time to workout? DO THIS"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from frame sheets)",
+   "caption": "soft habit line -> NAD+ explainer, hedged ('research still developing') -> 'Want to know which NAD+ supplement I use? Comment START and I'll send you the details' -> hashtags",
+   "sales_tactic": "keyword START -> product details DM",
+   "psych_trigger": "identification (age), objection-killer ('No time?'), easy imitation",
+   "pain": "no time / energy to work out",
+   "solution": "seated chair moves shown from 0 s",
+   "music": "upbeat trending track",
+   "text_style": "white bold sans with shadow: big age line top, small 2-line instruction lower centre",
+   "cut_rhythm": "one continuous shot 11 s loop",
+   "emotion": "ease, encouragement",
+   "interaction_ask": "comment STRONG",
+   "keyword": "STRONG",
+   "tier": "TOP",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled cast woman 60s (different race/look), different home-gym corner; same seated chair marches, 'I'm [age]' + 'No time to workout? DO THIS'; keyword STRONG -> free 5-Minute Strength Routine",
+   "hook_id": "VH-1223-M10",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
   {
    "id": "SPY-20261223-1",
    "url": "https://www.instagram.com/p/DhHGXMchHOv/",
@@ -107,7 +1188,8 @@
     "background",
     "facts",
     "cta"
-   ]
+   ],
+   "rank_note": "spy PARTIAL pack (07:00 run); ranked after today's complete VH-1223 packs"
   },
   {
    "id": "SPY-20261223-4",
@@ -142,42 +1224,8 @@
     "background",
     "facts",
     "cta"
-   ]
-  },
-  {
-   "id": "SPY-20261223-6",
-   "url": "https://www.instagram.com/p/DhGscZWK36n/",
-   "creator": "midlifehormoneresets (95K followers)",
-   "bucket": "Health Short Form",
-   "posted": "2026-12-18",
-   "views": 131972,
-   "likes": 1387,
-   "comments": 316,
-   "outlier": "14x",
-   "comments_per_1k": 2.39,
-   "interaction_score": 2967,
-   "is_per_1k": 22.5,
-   "caption_open": "'TWO MOVES WORTH ADDING TO YOUR ROUTINE! / Staying strong after 40...'",
-   "hook_type": "2-move list ('two moves worth adding')",
-   "length_s": null,
-   "hook_text": null,
-   "hook_spoken": null,
-   "beats": [],
-   "script": [],
-   "pack_status": "PARTIAL: ViralHunter counts + caption opening only. Beats, full script, text style and length NOT captured: Chrome disconnected at ~11:50 UTC Dec 23 before the reel could be opened. The 19:41 run must open the reel and complete beats/script (ck-viral-recreate 2) before rendering; qa_check blocks it otherwise.",
-   "our_version": "Labeled cast woman (different look), different bright room, same 2 moves in order; keyword STEADY -> free 3-move routine; claim lines become 'you'll feel it working' (6.1)",
-   "emotion": "that's-doable, relief",
-   "interaction_ask": "save + comment STEADY",
-   "keyword": "STEADY",
-   "channels": "MSL IG/FB/TT/YT",
-   "tier": "PROMISING",
-   "hook_id": "SPY-20261223-6",
-   "copy_changes": [
-    "avatar",
-    "background",
-    "facts",
-    "cta"
-   ]
+   ],
+   "rank_note": "spy PARTIAL pack (07:00 run); ranked after today's complete VH-1223 packs"
   },
   {
    "id": "SPY-20261223-7",
@@ -212,7 +1260,8 @@
     "background",
     "facts",
     "cta"
-   ]
+   ],
+   "rank_note": "spy PARTIAL pack (07:00 run); ranked after today's complete VH-1223 packs"
   },
   {
    "id": "SPY-20261223-9",
@@ -247,8 +1296,52 @@
     "background",
     "facts",
     "cta"
-   ]
+   ],
+   "rank_note": "spy PARTIAL pack (07:00 run); ranked after today's complete VH-1223 packs"
   }
  ],
- "spy_append": "Spy 2026-12-23 appended SPY-20261223-5/-8 (GBL) and -1/-3/-6/-7/-9 (MSL) as PARTIAL packs (counts + caption only; Chrome dropped before reels were opened). Complete beats/script before rendering. Best: SPY-20261223-4 (TOP, 62x) and -1 (57.9 IS/1k)."
+ "shortfall": "GBL: 2 new complete packs (target 8). Every other new Beauty-bucket passer is a 2-min+ product haul (cold, D-109) or a ken.remedie celebrity reel; today's spy partials DhJio8fRStT (131 s Jiyu routine haul) stays PARTIAL and should not be rendered. Fill GBL slots from VH-1222-G1 and VH-1220-G1..G4; GBL Facebook can also take VH-1223-M9 (andrea truck) and VH-1223-M6 (dancing couple). MSL: 10 complete (8 + 2 reserve).",
+ "rejected": [
+  {
+   "url": "https://www.instagram.com/reel/DgnreEARJ32/",
+   "why": "147 s Trader Joe's skincare haul duet (health.is.strength, profanity in hook): 2-min haul, cold/D-109"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgv2CoosEzr/",
+   "why": "168 s product routine duet: 2-min haul"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhJTFqQMq_h/",
+   "why": "155 s product routine duet: 2-min haul"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgtrPNQBgxh/",
+   "why": "134 s skincare swaps haul at 64: 2-min haul"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgn-zweuQm-/",
+   "why": "118 s Target dupes haul: 2-min haul"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhJio8fRStT/",
+   "why": "131 s Jiyu 'PREP' routine (today's spy partial): 2-min haul, do not render"
+  }
+ ],
+ "cold_styles": [
+  "2-min+ beauty product hauls (Trader Joe's/Target/Jiyu routine duets, 118-168 s): every new Beauty-bucket D-076 passer today (DgnreEARJ32, Dgv2CoosEzr, DhJTFqQMq_h, DgtrPNQBgxh, Dgn-zweuQm-, DhJio8fRStT) is one; conflicts with D-109 and D-032-style short recreates: hold.",
+  "Celebrity-face synthetic remedy reels (ken.remedie): 17 D-076 passers in Beauty bucket, still not recreatable.",
+  "Giveaway posts (allie__elizabeth, jiyuskin, glowforyourskins): comment magnets by contest mechanics, not a format.",
+  "@live_longer_lab / @animated.health talking-head animations: 5th day cold.",
+  "Pure sleep topics: still no D-076 passer; sleep only as a caption list item (Dg1YJLggOTO 'I sleep great', DggSJW9TI74 RECOVERY)."
+ ],
+ "hot_families": [
+  "Age-number text stack over a joyful 'still doing it' scene (marcus pool x2, we.rise 61., angela couple, andrea truck): 5 of 10 MSL packs; keyword ENERGY-style CTA in caption.",
+  "'Did you know if you...' recipe voiceover with word-by-word captions (kati buns, realmenopause soup): highest comments/1k among talking packs.",
+  "Before/after door reveal (jenniferwellnesslife 'Dress your age'): 78x, best GBL style today."
+ ],
+ "spy_append": "Spy 2026-12-23 appended SPY-20261223-5/-8 (GBL) and -1/-3/-6/-7/-9 (MSL) as PARTIAL packs (counts + caption only; Chrome dropped before reels were opened). Complete beats/script before rendering. Best: SPY-20261223-4 (TOP, 62x) and -1 (57.9 IS/1k).",
+ "superseded": [
+  "SPY-20261223-8 (DhJUqeyuGA7) -> completed as VH-1223-G1",
+  "SPY-20261223-6 (DhGscZWK36n) -> completed as VH-1223-M5"
+ ]
 }
