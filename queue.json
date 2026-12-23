@@ -14706,7 +14706,8 @@
    "2026-12-21 21:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 22:24 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
    "2026-12-21 23:23 ET posting run: Windsor youtube account 166686 still inactive (sign_in_again); not uploaded via any other account or Buffer; left pending, err:windsor-signin, for the Chrome route or a Windsor reconnect",
-   "2026-12-22 Decision Desk: Windsor YouTube reconnected as 245865; tonight's 19:41 production re-dates this item to 2026-12-23 07:15 when it builds Dec 23 (G-20261221-GBL-YT-4; dating it now would trip the Dec 23 slot-floor check before production runs)"
+   "2026-12-22 Decision Desk: Windsor YouTube reconnected as 245865; tonight's 19:41 production re-dates this item to 2026-12-23 07:15 when it builds Dec 23 (G-20261221-GBL-YT-4; dating it now would trip the Dec 23 slot-floor check before production runs)",
+   "2026-12-22 19:23 ET posting run: GBL IG/FB/TT blocked by scheduled Marketing team Buffer posts (22:15 ET), nothing published; MSL turn is 20:15 ET (not reached). NT_E08 Buffer post still scheduled for 2026-12-23 18:22 ET, not touched. 0 replies (only page first comments on IG; no FB comments last 48 h)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
@@ -15807,7 +15808,8 @@
    "instagram": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-22 19:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (Brow Rescue guide, due 22:15 ET; IG 6b2affade4cc67a486c7d8f4, FB 6b2affaee4cc67a486c7d8f7, TT 6b2affaee4cc67a486c7d8f6), so nothing published on GBL tonight; left pending for a later night"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15895,7 +15897,8 @@
    "facebook": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-22 19:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (Brow Rescue guide, due 22:15 ET; IG 6b2affade4cc67a486c7d8f4, FB 6b2affaee4cc67a486c7d8f7, TT 6b2affaee4cc67a486c7d8f6), so nothing published on GBL tonight; left pending for a later night"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15985,7 +15988,8 @@
    "tiktok": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-22 19:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (Brow Rescue guide, due 22:15 ET; IG 6b2affade4cc67a486c7d8f4, FB 6b2affaee4cc67a486c7d8f7, TT 6b2affaee4cc67a486c7d8f6), so nothing published on GBL tonight; left pending for a later night"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
