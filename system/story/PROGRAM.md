@@ -342,21 +342,20 @@ How it shows up:
   silent frames (on-screen text only, AI label on rendered clips), then add ONE Building Coastalkey frame with no ask (G-20261222-DAVID-FB-3;
   the "Reply BUILD" frame moves to Wed Dec 30, only if net follows are positive). The Property Playbook OWN set moves to the next free
   day, Tue Dec 29. No prices, rates, financing, tax or legal advice.
-- Spy refresh Dec 22 (SPY-20261222; Build/Property Meta keywords not run today, Chrome dropped): today's best Story hooks below.
-- Property Playbook (TONIGHT Tue Dec 22, kept per CEO T-11): frame 1 "Renting your shop or office on the Treasure Coast? Here's when owning
-  starts to make sense." Frame 2 ONE plain check (how long you plan to stay + how the building is built); frame 3 CAM credential card; last frame
-  "Thinking about it? Reply OWN and tell me what you run." No prices, rates, financing or tax advice. Proof: Bartley Realty flex-suite ad 317 d
-  (SPY-20261221-7). Fallback stays the rendered Dec 21 Build Smart "Collecting 4 estimates" set (G-20261221-DAVID-FB-5).
-- Building Coastalkey (Wed Dec 23): keep the "BUILDING AN AI STUDIO AT CHRISTMAS, DEFINED" list frame (SPY-20261218-6). NEW last-frame ask from
-  today's proof: one screen frame "This is the dashboard that runs my 3 faceless pages while I'm on a jobsite." + "Reply BUILD and I'll send the
-  one-page setup list." Proof: rebecca.builds "Comment 2027 if you want to learn how to build this" 1,485 comments on 296K = 5.0 comments/1k, 97x
-  (SPY-20261222-5); withninarose AI holiday story + "Comment STORYTELLING, I'll send you my method" 1.06M views (SPY-20261222-6). No income claims.
-- Next free Build Smart day (Mon Dec 28; Thu Dec 24 stays the approved stacked hook G-20261220-DAVID-FB-4), NEW fill-in-the-blank hook: frame 1
-  "Finish this sentence: 'Before you start a remodel, always...'" Frame 2 David's answer in plain words ("...get the scope written down before
-  anyone quotes it."); frame 3 credentials card; last frame "Reply with yours, or reply CHECKLIST for my free build order." Proof (format
-  transfer): marcus.steele.coach "Finish this sentence: 'At your age, you should...'" 1,036 comments in 24 h, 2.45 comments/1k (SPY-20261222-2).
-  Property alt for the next Property day: "Finish this sentence: 'Before you buy a Florida condo, always...'" (answer: read the association's
-  reserve and inspection papers first; no legal/insurance advice).
+- Spy refresh Dec 23 (SPY-20261223; ViralHunter only: Chrome dropped before Meta Ad Library, so no Build/Property ad proof today): best Story hooks below.
+- Building Coastalkey (TONIGHT Wed Dec 23, the ONE no-ask frame under G-20261222-DAVID-FB-3): screen frame "This is the one screen I edit 21 videos
+  a day from." + AI label. No reply ask tonight. Proof: imanoubou "Comment EDITOR and I'll send you the editor I use" 456 comments on 72K =
+  6.3 comments/1k, 57 IS/1k (SPY-20261223-2). On the Wed Dec 30 set (only if net follows are positive) the ask becomes "Reply EDITOR and I'll tell
+  you what I use." No affiliate, no income claims.
+- Building Coastalkey alt (next free Building Coastalkey day): frame 1 "How I tell Claude what my pages should look like." -> one screen frame of
+  the brief -> last frame "Reply PROMPTS for my one-page brief." Proof: mobileeditingclub "How to build a creative direction with Claude" 2,167
+  comments (comment magnet, views unverified, SPY-20261223-10).
+- Next free Build Smart day (Mon Dec 28; Thu Dec 24 stays the approved stacked hook G-20261220-DAVID-FB-4), kept from Dec 22: frame 1 "Finish this
+  sentence: 'Before you start a remodel, always...'" Frame 2 David's answer ("...get the scope written down before anyone quotes it."); frame 3
+  credentials card; last frame "Reply with yours, or reply CHECKLIST for my free build order." Proof re-confirmed Dec 23: the marcus.steele.coach
+  fill-in-the-blank and one-line-answer template has 5 reels in this week's ViralHunter passers (SPY-20261222-2). New one-number option for the
+  same day: "How many quotes did you get before your last remodel? Comment the number." (format transfer from mr.highlevel_ "Let me know your
+  score" 1,818 comments, SPY-20261223-7). No prices, rates, financing, tax or legal advice.
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
   Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends
