@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.8, 2026-12-23) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.9, 2026-12-23) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -542,6 +542,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 2.9 | 2026-12-23 | D-118: SRC-024 daily intake; Dec 23 NAD+ long-form DFY batch (interview / pre-hook swaps / never-ever, 4 SRC024-NAD-* refs) under D-109 B; ck-community-coach-rules items 16-17 (AI hashtags, one keyword line) | Digital CEO under D-110, Dec 23 |
 | 2.8 | 2026-12-23 | D-117: David's Dec 22 lower-volume week recorded (production + Flow lane B off; 1 feed post per MSL/GBL channel per night 6 PM-6 AM ET to Dec 27; Marketing team feeds from Dec 28) | David, Dec 22 (scheduled-task changes), recorded by the morning plan |
 | 2.7 | 2026-12-22 | D-116: Decision Desk Dec 22 night: P-037 ledger-row rule, P-038 carousel measurement with Marketing-team guard, UNWIND paused (Part 8), GTA/CEC Page dormant hold, "Remove from profile grid" as the IG web hide, JL1 closed (Joan/Linda alternate, JL2 tags), kids #9 WAIT | Digital CEO under D-110, Dec 22 |
 | 2.5 | 2026-12-22 | D-114 Decision Desk: P-035 honest YouTube AI-flag logging + Studio flag on 13 MSL Shorts; P-036 Higgsfield spend held to the T-05 split (~14/day, 60-credit floor, no top-up) to Dec 31; MSL/GBL accounts stay Coastalkey (Windsor label only), Coastalkey runs never touch the Gadget Garage / GTA accounts; TikTok + Windsor YouTube sign-ins via the sign-in card only; kids #8 GBL TikTok WAIT | Digital CEO (D-110), Dec 22 |

@@ -1,5 +1,5 @@
 {
- "content-innovation": "2026-12-22",
+ "content-innovation": "2026-12-23T22:37",
  "announcements-16f568": "2026-12-18",
  "claude-skills": "2026-12-18",
  "weekly-testimonials": "2026-12-21",
@@ -7,8 +7,8 @@
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18",
- "health-content-reviews": "2026-12-22",
- "beauty-content-reviews": "2026-12-22",
+ "health-content-reviews": "2026-12-23",
+ "beauty-content-reviews": "2026-12-23",
  "other-content-reviews": "2026-12-18",
  "wins": "2026-12-20",
  "general-questions-v": "2026-12-20",
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-22T23:05Z",
-  "result": "SRC-023: Dec 20 NAD+/Creatine DFY batch (76 refs, 12 gated SRC023-*, New Year 2027 seasonal), MOF recipe feedback post, testimonial (dup); 5 newest coach Looms gave rules 14-15 -> D-115",
-  "coach_looms_checked_through": "2026-12-22T22:02Z",
-  "src": "SRC-023"
+  "at": "2026-12-23T23:20Z",
+  "result": "SRC-024: Dec 23 NAD+ long-form DFY batch (3 formats x 3 versions, 4 gated SRC024-NAD-* refs); skill-setup doc dup; 5 newest coach Looms gave rules 16-17 -> D-118",
+  "coach_looms_checked_through": "2026-12-23T16:17Z",
+  "src": "SRC-024"
  }
 }

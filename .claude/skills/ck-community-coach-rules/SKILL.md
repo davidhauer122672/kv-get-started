@@ -35,6 +35,10 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
     the keyword DM must send exactly that item by that name. A promised freebie that never arrives kills trust and sales.
 15. (SRC-023) On-screen text is white with a black outline (CapCut preset), "Read caption" sits just under the hook
     block, the video is generated in 9:16 (a 16:9 render leaves black bars), and exercise-list videos get a backing audio track.
+16. (SRC-024) Hashtags: never post without them. Exactly 5 on Instagram: #syntheticperformer and #syntheticinfluencer
+    (the new AI disclosure tags) plus 3 audience/place tags (for example #usa, #over50, #womenover50); AI label on too.
+17. (SRC-024) One keyword line is enough when the product item is already the last line of the caption list; add the
+    second line under the item only when the item sits in the middle (refines rule 2).
 
 ## 1b. Coach notes Dec 20 (SRC-021)
 - New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine

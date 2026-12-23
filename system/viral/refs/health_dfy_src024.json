@@ -1,0 +1,71 @@
+{
+ "source": "SRC-024: course 'DFY Long Form Health Scripts (Dec 23)' NAD+ batch, posted Dec 23 2026 22:36 UTC: one script doc (3 formats x 3 versions) + walkthrough Loom. Stats from Instagram og:description read Dec 23. No course script text stored; hook shapes in our own words.",
+ "course_keyword": "ENERGY",
+ "our_keyword": "ENERGY (MSL, DM only under D-109 B)",
+ "refs": [
+  {
+   "id": "SRC024-NAD-INTERVIEW1",
+   "fmt": "A",
+   "account": "kimmy.kbeauty",
+   "url": "https://www.instagram.com/p/Dg3K9T-tB6X/",
+   "posted": "2026-12-12",
+   "age_days": 11,
+   "likes": 33000,
+   "comments": 15000,
+   "hook_shape": "street interview: 'how long have you two been together?' -> 'that's my son' -> big age reveal -> 'what's your secret?'",
+   "page": "MSL",
+   "alt_page": "GBL (skin version, keyword RADIANT)",
+   "format": "Interview age reveal -> aisle picks",
+   "length_s": "long form (~60-150 s)",
+   "funnel": "bottom"
+  },
+  {
+   "id": "SRC024-NAD-INTERVIEW2",
+   "fmt": "A",
+   "account": "sebastian.skinsecrets",
+   "url": "https://www.instagram.com/reel/DhGo-3QyMc3/",
+   "posted": "2026-12-18",
+   "age_days": 5,
+   "likes": 5895,
+   "comments": 564,
+   "hook_shape": "street interview age reveal, male host version (partner looks his age-gap opposite)",
+   "page": "MSL",
+   "alt_page": "GBL",
+   "format": "Interview age reveal -> aisle picks",
+   "length_s": "long form (~60-150 s)",
+   "funnel": "bottom"
+  },
+  {
+   "id": "SRC024-NAD-PREHOOK1",
+   "fmt": "B",
+   "account": "health_with_renee",
+   "url": "https://www.instagram.com/p/Dg05Im_tf-V/",
+   "posted": "2026-12-11",
+   "age_days": 12,
+   "likes": 1924,
+   "comments": 692,
+   "hook_shape": "someone else's one-line brag about the host (what they would give up for her) -> host steps in -> cheap swaps in the aisle -> best for last",
+   "page": "MSL",
+   "alt_page": "",
+   "format": "Pre-hook brag -> cheap swaps -> best for last",
+   "length_s": "long form (~60-150 s)",
+   "funnel": "bottom"
+  },
+  {
+   "id": "SRC024-NAD-NEVEREVER1",
+   "fmt": "C",
+   "account": "the.pittie.rescue.dad",
+   "url": "https://www.instagram.com/p/Dgv6skslaCH/",
+   "posted": "2026-12-09",
+   "age_days": 14,
+   "likes": 4021,
+   "comments": 315,
+   "hook_shape": "'never ever ...' with the item destroyed on each line (shredder), then 'instead, grab ...' swaps, one item saved for last",
+   "page": "MSL",
+   "alt_page": "format only (pet niche)",
+   "format": "Never ever (shredder) -> swaps -> just one",
+   "length_s": "long form (~60-150 s)",
+   "funnel": "bottom"
+  }
+ ]
+}

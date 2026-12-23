@@ -76,3 +76,31 @@ What is new in this batch:
 Not used (floor): menopause-symptom relief hooks, symptom lists, surgeon/dentist/clinic "credential" accounts, timed
 result promises ("feel it in 2 weeks"). Under D-109 B the feed caption keeps the habit list and the FREE offer; the
 product story moves into the keyword DM.
+
+## Dec 23 long-form batch (SRC-024, D-118)
+Pack: `system/viral/refs/health_dfy_src024.json` (4 refs, all pass the interaction gate, ids `SRC024-NAD-*` in
+formats_library nad_dfy). The course sent one NAD+ doc with 3 long-form formats and 3 versions each (9 test videos),
+keyword ENERGY (our MSL keyword already). Make order: A1 first, then B1 and C1, then the 2s and 3s.
+- **A. Interview age reveal (MSL; GBL skin version with RADIANT):** off-camera interviewer with a handheld mic asks the
+  pair how long they have been together; the younger person says it is their parent (A1 son, A2 daughter) or the pair
+  is a big age gap couple (A3); the age is said and shown big; "what's your secret?" -> hard cut to the store aisle,
+  a short "never pay for..." run, then numbered picks with the price on screen, the last pick saved for over-50s.
+  Same outfit outside and inside. Later pairs: "sisters" who are parent and daughter, a 60s couple taken for newlyweds.
+- **B. Pre-hook brag + cheap swaps (MSL):** a close-up of someone else's one-line brag about the host (B1 partner,
+  B2 another woman, B3 best friend in a warehouse store), the host steps in laughing, then "instead of the pricey X,
+  grab Y" swaps with both prices on screen, "I saved the best for last".
+- **C. Never ever (MSL):** "never ever buy..." lines with a plain, unbranded bottle destroyed on each line (C1 shredder
+  in the store, C2 shredder in the kitchen, C3 tossed out of the cart); first one inside the first second, ~3 s each;
+  crossed-out items stay in a top corner; then the "instead" picks and "just one" for the last item.
+- **Test method:** post the starting version first; once it gets views, change ONE thing (the pair, the pre-hook
+  person or the destroy action), log version + views for each post. A "Growth version" of each ends on "Follow for
+  more over-fifty tips" with no keyword (top funnel).
+- **Labels:** AI label on; #syntheticperformer and #syntheticinfluencer on Instagram (coach rule 16).
+How we apply it (D-109 B and the floor win over the course doc):
+- Feed: the picks are generic categories (magnesium, a 50+ multivitamin, D3/K2, frozen spinach, store coffee) and the
+  last item is "one bottle I don't skip" with a FREE checklist offer on the keyword; the product name, #ad, the price
+  comparison against an IV drip, "cheaper on Amazon" and any link stay in the ENERGY DM only.
+- No real store or brand logos generated on screen (stores are generic "big box" aisles, bottles unbranded); no
+  swearing (the course bleeps it; we drop it); no "skincare specialist" or any job title; no cure/treat/prevent,
+  no "reverse aging", no timed results. Sleep and energy lines stay as personal feelings ("I notice..."), never promises.
+
