@@ -1,11 +1,486 @@
 {
  "date": "2026-12-24",
- "source": "ViralHunter feed API (David's Chrome, read-only GETs, sort=outlier, days=7, all 3,916 feed videos) + Instagram reels opened and sampled (burned captions every ~1 s), live IG counts Dec 24 ~18:30 UTC",
- "method_note": "3,916 read, 107 pass D-076, 82 not already in the library/refs; only 23 of those are >= 3x outliers with sane view counts. Ranked by IS per 1,000 views (IS = likes + 5 comments + 3 (reposts + sends) where IG was opened).",
+ "source": "ViralHunter feed API (David's Chrome, read-only GETs, sort=outlier, days=21, all 13,134 feed videos; buckets list now only Mind & Sleep Lab + Calm Evening Club) + Instagram reels watched in full (frame sheet of the whole reel + burned-caption band every 0.5-0.75 s), live IG counts Dec 24 ~23:00-00:30 UTC. Spy run (days=7) packs kept below.",
+ "method_note": "21-day read: 13,134 videos, 399 pass D-076, 290 not already in refs/library. Topic-filtered to 50+ beauty (brows/skin/makeup/hair) and sleep/energy/mobility/food. Ranked by VH comments per 1,000 views with a selling-CTA preference (keyword DM > link > engagement-only); views are VH (IG hides views), likes/comments/shares are live IG (shares = reposts + sends). IS = likes + 5 comments + 3 shares.",
  "GBL": [
   {
+   "id": "VH-1224-G2",
+   "url": "https://www.instagram.com/reel/Dg_-49yTLQu/",
+   "creator": "quickhair.in (brand page, India)",
+   "posted": "2026-12-16",
+   "vh": {
+    "views": 1750734,
+    "likes": 20495,
+    "comments": 2842,
+    "outlier": "575.1x"
+   },
+   "ig_seen_dec24": {
+    "likes": 33500,
+    "comments": 4508,
+    "reposts": 2289,
+    "sends": 50800
+   },
+   "length_s": 12.7,
+   "hook_text": "'Mujhe bhi yeh chahiye 😭🎀' ('I want this too') static top-centre over a man holding up a boxed hair brush while hands reach for it",
+   "hook_spoken": "(no speech; trending audio)",
+   "beats": [
+    {
+     "t": "0-1.4",
+     "seen": "young man on a bed holds the boxed heated hair brush to camera; two hands reach in from the bottom of frame (POV 'I want it')",
+     "framing": "medium, static",
+     "text": "one static line top-centre, white bold sans + emoji, whole video",
+     "spoken": ""
+    },
+    {
+     "t": "1.5-4.4",
+     "seen": "unboxing on a desk: box, brush lifted out",
+     "framing": "overhead close",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "4.5-6",
+     "seen": "young woman with frizzy hair brushes it in a mirror selfie",
+     "framing": "mirror selfie medium",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "6-10",
+     "seen": "POV in a busy mall: brush runs through a stranger's frizzy long hair from behind; hair goes sleek",
+     "framing": "POV close behind",
+     "text": "same + 'Link in bio' small white lower-centre from 8 s",
+     "spoken": ""
+    },
+    {
+     "t": "10-11",
+     "seen": "stranger turns around, shocked face",
+     "framing": "close",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "11-12.7",
+     "seen": "brush through a second woman's hair at a shop counter; shop assistant's jaw-drop to camera",
+     "framing": "POV medium",
+     "text": "same",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) Mujhe bhi yeh chahiye 😭🎀",
+    "(on-screen) Link in bio"
+   ],
+   "script_status": "complete (text-only reel; on-screen lines read from 0.5 s frame sheet)",
+   "caption": "'Check story for link 🔗 For the frizzy hair girl 😭🎀 Link in bio 🔗'",
+   "sales_tactic": "product (heated brush) via story/bio link; social-proof reactions",
+   "psych_trigger": "desire/FOMO ('I want this too'), before/after in seconds, strangers' surprise = social proof",
+   "pain": "frizzy hair",
+   "solution": "one pass with the brush, smooth at 8 s",
+   "music": "trending audio",
+   "text_style": "single white bold sans line + emoji, top-centre, black shadow",
+   "cut_rhythm": "6 shots in 12.7 s (~2 s)",
+   "flags": [
+    "product ad + Hindi + under-30 cast: copy the SHELL only (D-109: no product in our feed)"
+   ],
+   "our_version": "GBL (FB/TT first): labeled cast woman 55-65; one-line top text 'Every woman over 50 wants this 😭🎀'; our 10-second brow/frizz routine as the 'thing', onlookers' jaw-drop beats kept; DM keyword for the free routine; tier TOP (575x, >= 1M views).",
+   "bucket": "GBL",
+   "views": 1750734,
+   "likes": 33500,
+   "comments": 4508,
+   "shares": 53089,
+   "outlier": "575.1x",
+   "comments_per_1k": 1.62,
+   "comments_per_1k_ig_count": 2.57,
+   "interaction_score": 215307,
+   "is_per_1k": 123.0,
+   "d076": "pass",
+   "tier": "top",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 1
+  },
+  {
+   "id": "VH-1224-G3",
+   "url": "https://www.instagram.com/reel/DgkZOLQvhY0/",
+   "creator": "quickhair.in (brand page, India)",
+   "posted": "2026-12-05",
+   "vh": {
+    "views": 836177,
+    "likes": 6323,
+    "comments": 810,
+    "outlier": "275.5x"
+   },
+   "ig_seen_dec24": {
+    "likes": 8431,
+    "comments": 1305,
+    "reposts": 533,
+    "sends": 4666
+   },
+   "length_s": 15.0,
+   "hook_text": "'Every Indian girl must have this 😍' static top-centre over a salon row of stylists blow-drying hair",
+   "hook_spoken": "(no speech; trending audio)",
+   "beats": [
+    {
+     "t": "0-4.4",
+     "seen": "salon: row of male stylists blow-drying women's long hair at styling chairs (the slow/expensive way)",
+     "framing": "wide, static, from behind the chairs",
+     "text": "static line top-centre, white bold sans, black outline + emoji",
+     "spoken": ""
+    },
+    {
+     "t": "4.5-7",
+     "seen": "outdoors on grass: hands open a pink compact case at waist height",
+     "framing": "close",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "7-8.9",
+     "seen": "pulls out the mini heated brush",
+     "framing": "close",
+     "text": "same + 'Link in bio' small lower-centre from 7 s",
+     "spoken": ""
+    },
+    {
+     "t": "9-10.4",
+     "seen": "shows the case and button",
+     "framing": "close",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "10.5-11.4",
+     "seen": "woman brushes long straight hair on a path",
+     "framing": "medium",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "11.5-13",
+     "seen": "in a car seat, brushes her hair (on the go)",
+     "framing": "close",
+     "text": "same",
+     "spoken": ""
+    },
+    {
+     "t": "13-15",
+     "seen": "POV brushing a woman's curly hair in an event crowd",
+     "framing": "POV close",
+     "text": "same",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) Every Indian girl must have this 😍",
+    "(on-screen) Link in bio"
+   ],
+   "script_status": "complete (text-only reel)",
+   "caption": "'Comment \"quick hair\" for link 🔗 link in bio'",
+   "sales_tactic": "keyword 'quick hair' -> product link in DM + bio link",
+   "psych_trigger": "identity call-out ('every ... girl'), convenience vs salon, social proof",
+   "pain": "salon time/cost for smooth hair",
+   "solution": "pocket brush used anywhere, from 10.5 s",
+   "music": "trending audio",
+   "text_style": "single white bold sans line with black outline + emoji, top-centre",
+   "cut_rhythm": "7 shots in 15 s (~2 s)",
+   "flags": [
+    "product ad: shell only (D-109)"
+   ],
+   "our_version": "GBL: 'Every woman over 50 must know this 😍' + salon-vs-at-home 10-second brow routine montage (bathroom, car, outdoors); keyword DM for the free routine. TOP tier (275x).",
+   "bucket": "GBL",
+   "views": 836177,
+   "likes": 8431,
+   "comments": 1305,
+   "shares": 5199,
+   "outlier": "275.5x",
+   "comments_per_1k": 0.97,
+   "comments_per_1k_ig_count": 1.56,
+   "interaction_score": 30553,
+   "is_per_1k": 36.5,
+   "d076": "pass",
+   "tier": "top",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 2
+  },
+  {
+   "id": "VH-1224-G4",
+   "url": "https://www.instagram.com/reel/DgiLbzdsVvc/",
+   "creator": "glowwith.jennypark (AI content account)",
+   "posted": "2026-12-04",
+   "vh": {
+    "views": 464402,
+    "likes": 12178,
+    "comments": 522,
+    "outlier": "30.1x"
+   },
+   "ig_seen_dec24": {
+    "likes": 17000,
+    "comments": 810,
+    "reposts": 136,
+    "sends": 85
+   },
+   "length_s": 23.1,
+   "hook_text": "'I'm 56 / My son is 21' top-centre over a mother and son starting a hip-hop routine at a graffiti wall",
+   "hook_spoken": "(no speech; trending hip-hop audio)",
+   "beats": [
+    {
+     "t": "0-5.5",
+     "seen": "mother (long hair, black crop top, ripped baggy black trousers) and son (black cap, black hoodie, grey cargo) groove side by side, graffiti wall, blue sky",
+     "framing": "full-body wide, low angle, static tripod, one continuous shot",
+     "text": "top-centre white bold sans + shadow, 2 lines: 'I'm 56 / My son is 21'",
+     "spoken": ""
+    },
+    {
+     "t": "5.5-11.5",
+     "seen": "synced routine",
+     "framing": "same",
+     "text": "'He said I'd never learn / his dance.'",
+     "spoken": ""
+    },
+    {
+     "t": "11.5-17",
+     "seen": "she out-dances him: hair flips, big arm moves",
+     "framing": "same",
+     "text": "'Took me one afternoon.'",
+     "spoken": ""
+    },
+    {
+     "t": "17-23.1",
+     "seen": "freestyle finish",
+     "framing": "same",
+     "text": "'Want to know where / I get my energy from? // Comment ENERGY ⚡' (ENERGY in yellow)",
+     "spoken": ""
+    }
+   ],
+   "script": [
+    "(on-screen) I'm 56 / My son is 21",
+    "(on-screen) He said I'd never learn his dance.",
+    "(on-screen) Took me one afternoon.",
+    "(on-screen) Want to know where I get my energy from? Comment ENERGY ⚡"
+   ],
+   "script_status": "complete (text-only reel; read from frame sheet)",
+   "caption": "age + son line -> 'Took me one afternoon 😏' -> 'I'm not going to pretend that's down to a supplement. It's down to showing up and being willing to look ridiculous' -> comment ENERGY",
+   "sales_tactic": "keyword ENERGY -> wellness pick in DM",
+   "psych_trigger": "age-defying surprise, generational challenge, identification (50+ mums), curiosity CTA",
+   "pain": "being written off at 50+",
+   "solution": "she nails the routine by 11.5 s",
+   "music": "trending hip-hop audio",
+   "text_style": "white bold sans with dark shadow, top-centre, 2 lines; CTA keyword in yellow",
+   "cut_rhythm": "one continuous 23 s shot; text changes at 5.5 / 11.5 / 17 s",
+   "flags": [
+    "D-112(1): age only on screen; our caption never says 'I'm 56' in first person"
+   ],
+   "our_version": "GBL: labeled cast mother 55-65 of a different race/look + adult son, different outdoor wall; same 4 text cards; last card 'Want to know how my brows stay this full? Comment BROWS'. Dec 23 hot family (age-number text stack over a joyful scene).",
+   "bucket": "GBL",
+   "views": 464402,
+   "likes": 17000,
+   "comments": 810,
+   "shares": 221,
+   "outlier": "30.1x",
+   "comments_per_1k": 1.12,
+   "comments_per_1k_ig_count": 1.74,
+   "interaction_score": 21713,
+   "is_per_1k": 46.8,
+   "d076": "pass",
+   "tier": "standard",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 3
+  },
+  {
+   "id": "VH-1224-G5",
+   "url": "https://www.instagram.com/reel/DgjWhebhNDp/",
+   "creator": "itsgloria.glow",
+   "posted": "2026-12-05",
+   "vh": {
+    "views": 18918,
+    "likes": 533,
+    "comments": 346,
+    "outlier": "4.3x"
+   },
+   "ig_seen_dec24": {
+    "likes": 672,
+    "comments": 483,
+    "reposts": 26,
+    "sends": 214
+   },
+   "length_s": 90.2,
+   "hook_text": "'Cheap finds from Dollar [Tree] that's just [as good], if not better, than the luxury [brands]' over a selfie outside a dollar store in the rain",
+   "hook_spoken": "Cheap finds from Dollar [Tree] that's just [as good], if not better, than the luxury [brands].",
+   "beats": [
+    {
+     "t": "0-2.3",
+     "seen": "blonde woman ~55, olive knit polo, sunglasses on collar, selfie outside a dollar store, rainy car park",
+     "framing": "selfie medium",
+     "text": "word-by-word large white bold sans + white italic serif keywords, lower-centre",
+     "spoken": "Cheap finds from Dollar [Tree]..."
+    },
+    {
+     "t": "2.3-9",
+     "seen": "walks to the door (camera turned to store front/door)",
+     "framing": "POV walking",
+     "text": "'that's just [as good], if not better, than the luxury' / 'And if you're [...] you're gonna [want to save this] list.'",
+     "spoken": "that's just as good, if not better, than the luxury brands. And if you're [into skincare] you're gonna [want to] save [this] list."
+    },
+    {
+     "t": "9.5-45",
+     "seen": "in the aisle: four hand-held product close-ups, ~8 s each, each 'luxury $X vs $1.25' (serum, cream, night cream, peptide serum)",
+     "framing": "hand-held close, shelf behind",
+     "text": "brand names + prices in italic serif",
+     "spoken": "(4 brand-vs-dupe comparisons, each ends '$1.25.')"
+    },
+    {
+     "t": "46-82",
+     "seen": "selfie in the beauty aisle holding a pink tube (overnight collagen mask), explains",
+     "framing": "selfie medium",
+     "text": "'I saved the best one for last.' ... 'Peel it off in the morning, your face is plump, tight, and bouncy'",
+     "spoken": "I saved the best one for last. The luxury overnight collagen masks are $150, $180 ... Peel it off in the morning, your face is plump, tight, and bouncy, and you look like you get facials every week, and it's a fraction of the price."
+    },
+    {
+     "t": "82-90.2",
+     "seen": "selfie outside the store again, CTA",
+     "framing": "selfie medium",
+     "text": "'Comment dollar and I'll send link to [brand] collagen' / 'Just make sure you're following me and check the direct messages.'",
+     "spoken": "If you wanna try it I don't think you'll regret it. Comment DOLLAR and I'll send you the link. Just make sure you're following me and check the direct messages."
+    }
+   ],
+   "script": [
+    "Cheap finds from Dollar [Tree] that's just [as good], if not better, than the luxury [brands].",
+    "And if you're [into skincare] you're gonna [want to] save [this] list.",
+    "[4 x 'You love (luxury brand)? It's $X. (Dupe) has the same (ingredients) ... $1.25.']",
+    "I saved the best one for last.",
+    "The luxury overnight collagen [masks] are $150, $180, and the reason [they work] ... Collagen only [works] if it's held against the skin for [hours], and a cream dries off in one.",
+    "[The mask] sets into a thin film [on your] skin and holds collagen [and] turmeric to your face [for] hours while you sleep.",
+    "Peel it off in the morning, your face is plump, tight, and bouncy, and you look [like you get] facials every week, and it's a fraction of [the price].",
+    "If you wanna [try it] I don't think you'll regret [it].",
+    "Comment DOLLAR and I'll send [you the] link. Just make sure you're following me and check the direct messages."
+   ],
+   "script_status": "near-complete from burned captions sampled every 1.1 s (brand names generalised in brackets)",
+   "caption": "'Comment DOLLAR and I'll send you the link directly to your inbox. Or shop through the LINK IN MY BIO.'",
+   "sales_tactic": "price-anchor dupe list -> 'best for last' product -> keyword DOLLAR -> affiliate link in DM",
+   "psych_trigger": "savings/insider list, price anchoring, 'saved the best for last' open loop",
+   "pain": "paying luxury prices",
+   "solution": "$1.25 swaps, best one revealed at 46 s",
+   "music": "none / room sound under voiceover",
+   "text_style": "word-by-word large white bold sans + white italic serif keywords, lower-centre",
+   "cut_rhythm": "~12 shots in 90 s; 8 s per product",
+   "flags": [
+    "names 6 brands (D-109 free advertising) and runs 90 s: copy only an unbranded 'pricey vs cheap swap' shell",
+    "skin-plumping claims -> approved facts"
+   ],
+   "our_version": "GBL (low priority): labeled cast woman 55-65; 3 unbranded 'pricey habit vs free habit' brow swaps in 25 s; keyword DM for the free checklist.",
+   "bucket": "GBL",
+   "views": 18918,
+   "likes": 672,
+   "comments": 483,
+   "shares": 240,
+   "outlier": "4.3x",
+   "comments_per_1k": 18.29,
+   "comments_per_1k_ig_count": 25.53,
+   "interaction_score": 3807,
+   "is_per_1k": 201.2,
+   "d076": "pass",
+   "tier": "standard",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 4
+  },
+  {
+   "id": "VH-1224-G6",
+   "url": "https://www.instagram.com/reel/Dg78LK5BjoX/",
+   "creator": "shereeneidriss (real board-certified dermatologist)",
+   "posted": "2026-12-14",
+   "vh": {
+    "views": 675514,
+    "likes": 8324,
+    "comments": 434,
+    "outlier": "4.3x"
+   },
+   "ig_seen_dec24": {
+    "likes": 9280,
+    "comments": 503,
+    "reposts": 107,
+    "sends": 2413
+   },
+   "length_s": 80.3,
+   "hook_text": "stitch: another creator's text-heavy reel ('I'm 39 ... I've put Vaseline on my face every night...') split-screen, then 'Okay, but here's where I [disagree]'",
+   "hook_spoken": "Okay, but here's where I [disagree]...",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "stitched clip: 39-year-old woman's text reel on top half",
+     "framing": "split screen",
+     "text": "her on-screen text block",
+     "spoken": ""
+    },
+    {
+     "t": "4-33",
+     "seen": "derm in satin pyjamas, bathroom mirror backdrop, holds a petroleum-jelly tub, talks",
+     "framing": "handheld selfie talking head",
+     "text": "small yellow-box black captions centre, 3-5 words",
+     "spoken": "Okay, but here's where I [disagree] ... something [many of] us have become so [obsessed with]: injecting collagen, slurping [collagen], [putting] it on our face ... forgotten the importance [of the skin] barrier to minimize [water loss]."
+    },
+    {
+     "t": "33-42",
+     "seen": "sun -> collagen emoji graphic; numbered tips",
+     "framing": "same + emoji overlay",
+     "text": "same",
+     "spoken": "Number one, easy breezy: protect what your mama gave you because the sun [breaks down] collagen over time. Two, use a retinoid at night as often as your [skin tolerates] ... consistency."
+    },
+    {
+     "t": "42-61",
+     "seen": "nights off retinoid: thin layer of the jelly, zinc cream",
+     "framing": "same",
+     "text": "same",
+     "spoken": "And on the nights when [you skip the] retinoid, let us focus [on the barrier] ... thin layer of Vaseline ... favorite, diaper rash [cream] because zinc oxide ... can help calm any [irritation] ... seal the deal."
+    },
+    {
+     "t": "61-80.3",
+     "seen": "jar close-up, then talking, question CTA",
+     "framing": "close / selfie",
+     "text": "same",
+     "spoken": "... hydration is very different than ... a lot of people are scared of a retinol and want to know in the [comments]..."
+    }
+   ],
+   "script": [
+    "Okay, but here's where I [disagree] ...",
+    "[...] injecting collagen, slurping [collagen], [putting] it on our face [...] forgotten the importance [of the skin] barrier [...]",
+    "So, if you are looking [to age] well without spending a [fortune] ... as a board-certified [dermatologist]:",
+    "Number one, easy breezy: protect what your mama gave you because the sun [breaks down] collagen over time.",
+    "Two, use a retinoid at night as often as your [skin tolerates] ... consistency.",
+    "And on the nights when [you skip the] retinoid, let us focus [on the barrier]: a thin layer of Vaseline ... diaper rash [cream] because zinc oxide ... can help calm any [irritation] ... seal the deal.",
+    "[...] a lot of people are scared of a retinol and want to know in the [comments] [...]"
+   ],
+   "script_status": "PARTIAL (lines read from 2 s frame sheet; 80 s unscripted talk)",
+   "caption": "'RETINOL: Do we love it or do we hate it? What's your experience with it, and what do you want to learn more about? There are no stupid questions. PillowtalkDerm is back: ask away'",
+   "sales_tactic": "question CTA (comments as Q&A), authority; no keyword",
+   "psych_trigger": "authority correction of a viral claim (stitch), numbered tips, 'no stupid questions' invitation",
+   "pain": "spending on collagen products that don't help",
+   "solution": "sun protection + retinoid + barrier, from 33 s",
+   "music": "none",
+   "text_style": "yellow-box black sans captions, centre, 3-5 words",
+   "cut_rhythm": "talking head, jump cuts every ~2 s",
+   "flags": [
+    "real credentials cannot be copied (no invented credentials)",
+    "under-50 skew, 80 s: low fit"
+   ],
+   "our_version": "GBL (low priority): stitch-and-correct shell only, uncredentialed 'here's what I'd do instead' + our free brow checklist keyword.",
+   "bucket": "GBL",
+   "views": 675514,
+   "likes": 9280,
+   "comments": 503,
+   "shares": 2520,
+   "outlier": "4.3x",
+   "comments_per_1k": 0.64,
+   "comments_per_1k_ig_count": 0.74,
+   "interaction_score": 19355,
+   "is_per_1k": 28.7,
+   "d076": "pass",
+   "tier": "standard",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 5
+  },
+  {
    "id": "VH-1224-G1",
-   "rank": 1,
+   "rank": 6,
    "url": "https://www.instagram.com/reel/DhFiqWXyqfS/",
    "creator": "mayabryant.wellness (AI content, #partner)",
    "bucket": "GBL",
@@ -105,8 +580,975 @@
  ],
  "MSL": [
   {
+   "id": "VH-1224-M4",
+   "url": "https://www.instagram.com/reel/DgsSQSzuNlf/",
+   "creator": "liangsvitality (AI content account)",
+   "posted": "2026-12-08",
+   "vh": {
+    "views": 36190,
+    "likes": 1238,
+    "comments": 3251,
+    "outlier": "1.3x"
+   },
+   "ig_seen_dec24": {
+    "likes": 1786,
+    "comments": 4653,
+    "reposts": 49,
+    "sends": 1097
+   },
+   "length_s": 43.7,
+   "hook_text": "word-by-word caption 'How old were you when you...' over a couple pouring orange sauce on crispy chicken (key word 'orange' in white italic serif)",
+   "hook_spoken": "How old were you when you [first tried] orange chicken?",
+   "beats": [
+    {
+     "t": "0-2",
+     "seen": "East Asian man ~55 (glasses, olive shirt) and blonde woman ~50 (glasses, striped shirt) pour orange sauce from a saucepan into a skillet of crispy chicken",
+     "framing": "medium two-shot, counter height, static",
+     "text": "word-by-word white bold sans, centre; 'orange' white italic serif",
+     "spoken": "How old were you when you [first tried] orange"
+    },
+    {
+     "t": "2-4",
+     "seen": "macro: glossy sauce coating crispy chicken in the pan",
+     "framing": "extreme close, static",
+     "text": "'orange sauce makes' / 'chicken?'",
+     "spoken": "...chicken?"
+    },
+    {
+     "t": "4-8.4",
+     "seen": "woman tosses raw thighs with cornstarch in a glass bowl",
+     "framing": "chest-down medium close",
+     "text": "'Toss a pound and a half of thighs in two spoons' / 'cornstarch.'",
+     "spoken": "Toss a pound and a half of thighs in two spoons [of] cornstarch."
+    },
+    {
+     "t": "8.5-10",
+     "seen": "hands lay the pieces on a wire rack tray",
+     "framing": "close, slightly overhead",
+     "text": "'Lay them on one tray,'",
+     "spoken": "Lay them on one tray,"
+    },
+    {
+     "t": "10-13.4",
+     "seen": "tray goes into the oven, oven door",
+     "framing": "close on oven",
+     "text": "'bake at 425 for 20 minutes,'",
+     "spoken": "bake at 425 for 20 minutes,"
+    },
+    {
+     "t": "13.5-18",
+     "seen": "whisking orange juice sauce in a small pot on a gas hob, half orange beside it",
+     "framing": "close",
+     "text": "'then simmer three quarters of a cup of orange juice with three spoons of'",
+     "spoken": "then simmer three quarters of a cup of orange juice with three spoons of [soy]"
+    },
+    {
+     "t": "18-20",
+     "seen": "sauce pours from the whisk",
+     "framing": "close",
+     "text": "'sauce, garlic and ginger' / 'glossy.'",
+     "spoken": "sauce, garlic and ginger. Glossy."
+    },
+    {
+     "t": "20-23.4",
+     "seen": "couple tastes with chopsticks from a bowl",
+     "framing": "medium two-shot",
+     "text": "'And it tastes just like takeout' / 'chicken,'",
+     "spoken": "And it tastes just like takeout chicken,"
+    },
+    {
+     "t": "23.5-27",
+     "seen": "macro: chopsticks hold sticky chicken, sesame and scallion",
+     "framing": "extreme close",
+     "text": "'sticky and crispy' / 'with zero deep frying and no' / 'sugar.'",
+     "spoken": "sticky and crispy, with zero deep frying and no [added] sugar."
+    },
+    {
+     "t": "27-33",
+     "seen": "two-shot eating, man talks",
+     "framing": "medium two-shot",
+     "text": "'The fresh ginger and garlic' / 'for your gut and without the fryer' / 'it sits light in your stomach instead of heavy.'",
+     "spoken": "The fresh ginger and garlic [are kind] for your gut, and without the fryer it sits light in your stomach instead of heavy."
+    },
+    {
+     "t": "33-36",
+     "seen": "man close-up, woman beside",
+     "framing": "medium close",
+     "text": "'Liang used to order this every Friday.' / 'Now he swears his is'",
+     "spoken": "Liang used to order this every Friday. Now he swears his is [better]."
+    },
+    {
+     "t": "36-43.7",
+     "seen": "woman holds the bowl, man with chopsticks, both to camera",
+     "framing": "medium two-shot",
+     "text": "'Comment ORANGE and we'll send this recipe and a few more takeout swaps straight to your messages.' / 'Just follow us first so it reaches you.'",
+     "spoken": "Comment ORANGE and we'll send this recipe and a few more takeout swaps straight to your messages. Just follow us first so it reaches you."
+    }
+   ],
+   "script": [
+    "How old were you when you [first tried] orange chicken?",
+    "Toss a pound and a half of thighs in two spoons [of] cornstarch.",
+    "Lay them on one tray, bake at 425 for 20 minutes,",
+    "then simmer three quarters of a cup of orange juice with three spoons of [soy] sauce, garlic and ginger.",
+    "Glossy.",
+    "And it tastes just like takeout chicken, sticky and crispy, with zero deep frying and no [added] sugar.",
+    "The fresh ginger and garlic [are kind] for your gut, and without the fryer it sits light in your stomach instead of heavy.",
+    "Liang used to order this every Friday. Now he swears his is [better].",
+    "Comment ORANGE and we'll send this recipe and a few more takeout swaps straight to your messages.",
+    "Just follow us first so it reaches you."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 0.5 s ([brackets] = words between samples)",
+   "caption": "keyword first: 'Comment ORANGE and we'll send you the exact recipe for this no-fry orange chicken alongside our free Vitality Blueprint, with more takeout swaps inside' + hashtags",
+   "sales_tactic": "keyword ORANGE -> recipe + free lead magnet ('Vitality Blueprint') in DM; follow-first gate",
+   "psych_trigger": "nostalgia question hook, craving, relief (takeout taste without the fryer), couple social proof ('he swears his is better')",
+   "pain": "takeout cravings that sit heavy in your stomach",
+   "solution": "baked no-fry version made on screen, tasted at 20 s",
+   "music": "soft upbeat acoustic bed under voiceover",
+   "text_style": "word-by-word white bold sans centre, keywords in white italic serif; no box",
+   "cut_rhythm": "12 shots in 44 s (~3.6 s); process close-ups alternate with the couple two-shot",
+   "our_version": "MSL: labeled cast couple 55-65 of a different race/look, a different home kitchen; same recipe beats and lines (protein/gut lines as approved facts); keyword WINDDOWN-style recipe DM ('Comment ORANGE and we'll DM the recipe + free 7-day swap list').",
+   "bucket": "MSL",
+   "views": 36190,
+   "likes": 1786,
+   "comments": 4653,
+   "shares": 1146,
+   "outlier": "1.3x",
+   "comments_per_1k": 89.83,
+   "comments_per_1k_ig_count": 128.57,
+   "interaction_score": 28489,
+   "is_per_1k": 787.2,
+   "d076": "pass",
+   "tier": "standard",
+   "flags": [],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 1
+  },
+  {
+   "id": "VH-1224-M5",
+   "url": "https://www.instagram.com/reel/Dgm5f9LSQac/",
+   "creator": "itsshelby.beauty (AI content account; food page despite the handle)",
+   "posted": "2026-12-06",
+   "vh": {
+    "views": 33386,
+    "likes": 907,
+    "comments": 1289,
+    "outlier": "1.8x"
+   },
+   "ig_seen_dec24": {
+    "likes": 1407,
+    "comments": 2065,
+    "reposts": 25,
+    "sends": 956
+   },
+   "length_s": 41.7,
+   "hook_text": "'Stop going to the drive-thru for burgers. Make this instead.' word-by-word over a woman pulling apart a cheesy smash-burger taco",
+   "hook_spoken": "Stop going to the drive-thru for burgers. Make this instead.",
+   "beats": [
+    {
+     "t": "0-3.5",
+     "seen": "blonde woman ~50, pink tee, Christmas kitchen (wreath window, open shelves) holds up a cheesy smash-burger taco and pulls it apart",
+     "framing": "chest-up medium, static",
+     "text": "word-by-word white bold sans chest height; 'drive-thru','burgers' italic serif",
+     "spoken": "Stop going to the drive-thru for burgers. Make this instead."
+    },
+    {
+     "t": "3.6-8.3",
+     "seen": "ball of beef on a tortilla in cast iron, smashed with a spatula",
+     "framing": "overhead close",
+     "text": "'Put a ball of ground beef' / 'pan, lay a tortilla on' / 'and smash'",
+     "spoken": "Put a ball of ground beef [in a hot] pan, lay a tortilla on and smash."
+    },
+    {
+     "t": "8.4-11",
+     "seen": "woman talks; flip; cheddar slice",
+     "framing": "medium / overhead close",
+     "text": "'Give it three minutes' / 'crispy, then flip it and' / 'cheddar.'",
+     "spoken": "Give it three minutes [until] crispy, then flip it and [add] cheddar."
+    },
+    {
+     "t": "11.3-15",
+     "seen": "woman stirs yogurt sauce in a white bowl, pickle jar",
+     "framing": "medium",
+     "text": "'Stir Greek yogurt, mustard,' / 'and a splash of pickle juice into a quick burger sauce.'",
+     "spoken": "Stir Greek yogurt, mustard, and a splash of pickle juice into a quick burger sauce."
+    },
+    {
+     "t": "15.6-18",
+     "seen": "pickles and sauce on the taco on a board, folded",
+     "framing": "overhead close",
+     "text": "'Add a few pickles and the sauce' / 'fold'",
+     "spoken": "Add a few pickles and the sauce, fold."
+    },
+    {
+     "t": "18.6-24",
+     "seen": "woman with a plate of 4 tacos",
+     "framing": "chest-up medium",
+     "text": "'You end up with a crispy burger that tastes just like the drive-thru with about 20 grams of protein each.'",
+     "spoken": "You end up with a crispy burger that tastes just like the drive-thru with about 20 grams of protein each."
+    },
+    {
+     "t": "24-30",
+     "seen": "spoonful of sauce held to camera",
+     "framing": "close",
+     "text": "'The Greek yogurt sauce has live cultures that feed your gut, and all that protein keeps you full for hours.'",
+     "spoken": "The Greek yogurt sauce has live cultures that feed your gut, and all that protein keeps you full for hours."
+    },
+    {
+     "t": "30.6-41.7",
+     "seen": "holds the plate up to the lens",
+     "framing": "chest-up, plate foreground",
+     "text": "'This is my Friday night burger now, and it's on the table in 20 minutes.' / 'If you want the full recipe and the rest of my easy swaps, just comment GUIDE.' / 'Make sure you're following me first I can send it to you.'",
+     "spoken": "This is my Friday night burger now, and it's on the table in 20 minutes. If you want the full recipe and the rest of my easy swaps, just comment GUIDE. Make sure you're following me first so I can send it to you."
+    }
+   ],
+   "script": [
+    "Stop going to the drive-thru for burgers. Make this instead.",
+    "Put a ball of ground beef [in a hot] pan, lay a tortilla on and smash.",
+    "Give it three minutes [until] crispy, then flip it and [add] cheddar.",
+    "Stir Greek yogurt, mustard, and a splash of pickle juice into a quick burger sauce.",
+    "Add a few pickles and the sauce, fold.",
+    "You end up with a crispy burger that tastes just like the drive-thru with about 20 grams of protein each.",
+    "The Greek yogurt sauce has live cultures that feed your gut, and all that protein keeps you full for hours.",
+    "This is my Friday night burger now, and it's on the table in 20 minutes.",
+    "If you want the full recipe and the rest of my easy swaps, just comment GUIDE.",
+    "Make sure you're following me first so I can send it to you."
+   ],
+   "script_status": "complete from burned captions sampled every 0.6 s",
+   "caption": "'Comment GUIDE and I'll send over the exact recipe and the burger sauce, plus my free Health Guide with more easy dinner swaps inside' + #over50-style hashtags",
+   "sales_tactic": "keyword GUIDE -> recipe + free Health Guide (lead magnet) in DM; follow-first gate",
+   "psych_trigger": "'Stop ...' pattern interrupt, craving, relief (drive-thru taste, more protein), routine identity ('my Friday night burger')",
+   "pain": "drive-thru habit",
+   "solution": "15-min smash-burger taco built on screen, plated at 18 s",
+   "music": "light acoustic bed",
+   "text_style": "word-by-word white bold sans + white italic serif keywords, chest height",
+   "cut_rhythm": "~10 shots in 42 s; overhead process shots then a long plate-to-camera talk",
+   "our_version": "MSL: labeled cast woman 55-65 of a different race/look, different festive kitchen; same build and lines; protein number checked against the recipe; keyword recipe DM.",
+   "bucket": "MSL",
+   "views": 33386,
+   "likes": 1407,
+   "comments": 2065,
+   "shares": 981,
+   "outlier": "1.8x",
+   "comments_per_1k": 38.61,
+   "comments_per_1k_ig_count": 61.85,
+   "interaction_score": 14675,
+   "is_per_1k": 439.6,
+   "d076": "pass",
+   "tier": "standard",
+   "flags": [],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 2
+  },
+  {
+   "id": "VH-1224-M6",
+   "url": "https://www.instagram.com/reel/Dg-6HYGTLgl/",
+   "creator": "itscharles.health (AI content account, verified)",
+   "posted": "2026-12-15",
+   "vh": {
+    "views": 46858,
+    "likes": 1069,
+    "comments": 1124,
+    "outlier": "1.1x"
+   },
+   "ig_seen_dec24": {
+    "likes": 1816,
+    "comments": 1946,
+    "reposts": 46,
+    "sends": 1159
+   },
+   "length_s": 50.0,
+   "hook_text": "'Did you know if you pour a whole pouch of instant mashed potatoes into hot chicken bone broth...' (oversized white italic serif keywords)",
+   "hook_spoken": "Did you know if you pour a whole pouch of instant mashed potatoes into hot chicken bone broth, whisk it and it turns into cream?",
+   "beats": [
+    {
+     "t": "0-1.3",
+     "seen": "grey-haired man ~58, navy tee, leans into frame holding an instant-mash pouch over a steel pot",
+     "framing": "close, wide-angle, selfie height",
+     "text": "'Did you know if you pour a whole'",
+     "spoken": "Did you know if you pour a whole"
+    },
+    {
+     "t": "1.3-5",
+     "seen": "flakes pour into broth",
+     "framing": "overhead close",
+     "text": "'pouch of instant mashed potatoes' / 'into hot chicken bone broth,'",
+     "spoken": "pouch of instant mashed potatoes into hot chicken bone broth,"
+    },
+    {
+     "t": "5-7.5",
+     "seen": "man whisks; broth turns creamy",
+     "framing": "medium -> overhead close",
+     "text": "'whisk it and it turns into cream.'",
+     "spoken": "whisk it and it turns into cream."
+    },
+    {
+     "t": "7.7-10",
+     "seen": "shredded chicken tipped in from a bowl",
+     "framing": "overhead close",
+     "text": "'Add a pound of shredded rotisserie chicken,'",
+     "spoken": "Add a pound of shredded rotisserie chicken,"
+    },
+    {
+     "t": "10.5-13.5",
+     "seen": "big handful of cheddar, then spinach",
+     "framing": "overhead close",
+     "text": "'a big handful of sharp cheddar,' / 'two big hands of spinach,'",
+     "spoken": "a big handful of sharp cheddar, two big hands of spinach,"
+    },
+    {
+     "t": "14-17",
+     "seen": "pinch of garlic powder, simmer",
+     "framing": "overhead close",
+     "text": "'and a pinch of garlic powder' / 'and let it simmer for 10 minutes.'",
+     "spoken": "and a pinch of garlic powder and let it simmer for 10 minutes."
+    },
+    {
+     "t": "17.1-25",
+     "seen": "man holds a white bowl of loaded soup to camera, white kitchen with Christmas tree behind",
+     "framing": "chest-up, bowl fills lower half, static",
+     "text": "'You get a thick velvety soup' / 'tastes just like Chili's Loaded Baked Potato Soup here in America' / 'without a single drop of cream or white flour.'",
+     "spoken": "You get a thick velvety soup that tastes just like Chili's Loaded Baked Potato Soup here in America without a single drop of cream or white flour."
+    },
+    {
+     "t": "25-41",
+     "seen": "same, talks",
+     "framing": "same",
+     "text": "'Over 30 grams of protein in one warm bowl' / 'and because there's no [cream] or flour sitting in your stomach, it digests easy and [won't leave] you bloated at [night].' / 'The chicken feeds your muscles, the potatoes are packed with potassium your body needs, and the spinach costs [you] almost zero calories.'",
+     "spoken": "Over 30 grams of protein in one warm bowl, and because there's no heavy cream or flour sitting in your stomach, it digests easy and won't leave you bloated at night. The chicken feeds your muscles, the potatoes are packed with potassium your body needs, and the spinach costs you almost zero calories."
+    },
+    {
+     "t": "41-50",
+     "seen": "same, CTA",
+     "framing": "same",
+     "text": "'Comment soup down below' / 'I'll send you my upgraded [gut]-friendly version of this recipe.' / 'Way tastier on your stomach.' / 'Make sure you follow me [so I] can reach you.'",
+     "spoken": "Comment SOUP down below. I'll send you my upgraded gut-friendly version of this recipe. Way tastier on your stomach. Make sure you follow me so I can reach you."
+    }
+   ],
+   "script": [
+    "Did you know if you pour a whole pouch of instant mashed potatoes into hot chicken bone broth, whisk it and it turns into cream?",
+    "Add a pound of shredded rotisserie chicken, a big handful of sharp cheddar, two big hands of spinach, and a pinch of garlic powder and let it simmer for 10 minutes.",
+    "You get a thick velvety soup that tastes just like Chili's Loaded Baked Potato Soup here in America without a single drop of cream or white flour.",
+    "Over 30 grams of protein in one warm bowl, and because there's no [heavy cream] or flour sitting in your stomach, it digests easy and [won't leave] you bloated at [night].",
+    "The chicken feeds your muscles, the potatoes are packed with potassium your body needs, and the spinach costs [you] almost zero calories.",
+    "Comment SOUP down below. I'll send you my upgraded [gut]-friendly version of this recipe.",
+    "Way tastier on your stomach. Make sure you follow me [so I] can reach you."
+   ],
+   "script_status": "complete from burned captions sampled every 0.7 s",
+   "caption": "sensory promise ('Thick, velvety soup that tastes just like [chain] loaded baked potato soup - without a single drop of heavy cream or white flour sitting heavy in your stomach at night') -> 'Comment SOUP below and I'll...'",
+   "sales_tactic": "keyword SOUP -> upgraded recipe in DM; follow-first gate",
+   "psych_trigger": "'Did you know if you...' curiosity hack, comfort food craving, relief (no heaviness at night)",
+   "pain": "heavy, bloating comfort food at night",
+   "solution": "one-pot hack shown, bowl held up at 17 s",
+   "music": "warm acoustic bed",
+   "text_style": "word-by-word large white sans + oversized white italic serif keywords, centre-lower over food",
+   "cut_rhythm": "9 process cuts in 17 s (~1.9 s), then one 33 s talking hold with the bowl",
+   "our_version": "MSL: labeled cast man 55-65 of a different race/look, different kitchen; restaurant name swapped for 'the restaurant one'; protein/potassium lines checked as approved facts; keyword SOUP -> free recipe DM. 'Did you know if you...' = Dec 23 hot family.",
+   "bucket": "MSL",
+   "views": 46858,
+   "likes": 1816,
+   "comments": 1946,
+   "shares": 1205,
+   "outlier": "1.1x",
+   "comments_per_1k": 23.99,
+   "comments_per_1k_ig_count": 41.53,
+   "interaction_score": 15161,
+   "is_per_1k": 323.6,
+   "d076": "pass",
+   "tier": "standard",
+   "flags": [],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 3
+  },
+  {
+   "id": "VH-1224-M7",
+   "url": "https://www.instagram.com/reel/DgvH8o2Ihjo/",
+   "creator": "susan.healthy",
+   "posted": "2026-12-09",
+   "vh": {
+    "views": 216411,
+    "likes": 4818,
+    "comments": 2340,
+    "outlier": "5.3x"
+   },
+   "ig_seen_dec24": {
+    "likes": 17700,
+    "comments": 10200,
+    "reposts": 138,
+    "sends": 4380
+   },
+   "length_s": 49.2,
+   "hook_text": "'Did you know if you dump a whole tub of cottage cheese...' over a woman holding the tub above a pot of tomatoes",
+   "hook_spoken": "Did you know if you dump a whole tub of cottage cheese into a pot of tomatoes...",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "woman ~35, navy polka-dot bandana, glasses, blue tee, leans into a wide-angle lens holding a tub of cottage cheese over a pot of tomatoes; dumps it in",
+     "framing": "close, wide-angle, slightly high",
+     "text": "word-by-word white bold sans lower third; keywords larger",
+     "spoken": "Did you know if you dump a whole tub of cottage cheese"
+    },
+    {
+     "t": "4-8.5",
+     "seen": "pot: cottage cheese mound, garlic cloves, broth pour, salt",
+     "framing": "overhead close",
+     "text": "'pot of tomatoes, add two' / 'of garlic,' / 'broth, and a pinch' / 'salt,'",
+     "spoken": "[into a] pot of tomatoes, add two [cloves] of garlic, broth, and a pinch [of] salt,"
+    },
+    {
+     "t": "9-11.5",
+     "seen": "stick blender in the pot until smooth",
+     "framing": "overhead close",
+     "text": "'blend it right in the pot until it's smooth,'",
+     "spoken": "blend it right in the pot until it's smooth,"
+    },
+    {
+     "t": "12-14",
+     "seen": "simmering orange soup, wooden spoon stir",
+     "framing": "close",
+     "text": "'and let it simmer for 10 minutes,'",
+     "spoken": "and let it simmer for 10 minutes,"
+    },
+    {
+     "t": "14.3-18.5",
+     "seen": "ladle pours soup into a white bowl",
+     "framing": "close",
+     "text": "'you end up with a creamy [tomato] soup that tastes just like the one you grew up with,'",
+     "spoken": "you end up with a creamy tomato soup that tastes just like the one you grew up with,"
+    },
+    {
+     "t": "18.8-21",
+     "seen": "woman holds the bowl to the lens",
+     "framing": "close",
+     "text": "'with no cream in it at all?'",
+     "spoken": "with no cream in it at all?"
+    },
+    {
+     "t": "21-27",
+     "seen": "holds up a tin of classic tomato soup; spoons sugar and a scoop of flour beside it (comparison props)",
+     "framing": "close, props foreground",
+     "text": "'One can of the classic tomato soup has about five teaspoons of added sugar, and there's flour in it too.'",
+     "spoken": "One can of the classic tomato soup has about five teaspoons of added sugar, and there's flour in it too."
+    },
+    {
+     "t": "27-33.5",
+     "seen": "bowl to lens again",
+     "framing": "close",
+     "text": "'This one has none of that and about three times the protein, so it keeps you full for hours and it sits light in your stomach.'",
+     "spoken": "This one has none of that and about three times the protein, so it keeps you full for hours and it sits light in your stomach."
+    },
+    {
+     "t": "33.8-49.2",
+     "seen": "holds up her printed recipe book ('The Happy Gut Protocol') to the lens",
+     "framing": "close, book foreground",
+     "text": "'Swaps like this are exactly [what] my Happy Gut Protocol is built [on]' / '50 gut-friendly recipes with no flour and no refined [sugar], plus a seven-day [plan] shopping lists already done.' / 'Comment the word soup' / 'Just make sure you're following me first, otherwise [it can't] reach [you].'",
+     "spoken": "Swaps like this are exactly what my Happy Gut Protocol is built on: 50 gut-friendly recipes with no flour and no refined sugar, plus a seven-day plan with shopping lists already done. Comment the word SOUP and I'll send it. Just make sure you're following me first, otherwise it can't reach you."
+    }
+   ],
+   "script": [
+    "Did you know if you dump a whole tub of cottage cheese [into a] pot of tomatoes, add two [cloves] of garlic, broth, and a pinch [of] salt, blend it right in the pot until it's smooth, and let it simmer for 10 minutes, you end up with a creamy [tomato] soup that tastes just like the one you grew up with, with no cream in it at all?",
+    "One can of the classic tomato soup has about five teaspoons of added sugar, and there's flour in it too.",
+    "This one has none of that and about three times the protein, so it keeps you full for hours and it sits light in your stomach.",
+    "Swaps like this are exactly [what] my Happy Gut Protocol is built [on]: 50 gut-friendly recipes with no flour and no refined [sugar], plus a seven-day [plan with] shopping lists already done.",
+    "Comment the word SOUP [and I'll] send [it].",
+    "Just make sure you're following me first, otherwise [it can't] reach [you]."
+   ],
+   "script_status": "complete from burned captions sampled every 0.75 s",
+   "caption": "'Comment soup and I'll send you my full recipe book with the 7-day debloat plan and the shopping lists already written'",
+   "sales_tactic": "keyword SOUP -> own digital recipe book (7-day plan) in DM; can-vs-homemade comparison props (before/after)",
+   "psych_trigger": "'Did you know if you...' curiosity, nostalgia ('the one you grew up with'), surprise (hidden sugar in the can), relief",
+   "pain": "canned comfort food hiding sugar and flour; feeling heavy",
+   "solution": "5-ingredient blender soup, poured at 14 s",
+   "music": "upbeat acoustic bed",
+   "text_style": "word-by-word white bold sans, oversized keywords, lower third",
+   "cut_rhythm": "~9 shots in 49 s; fast process cuts to 18 s, then prop comparison and a long book hold",
+   "our_version": "MSL: labeled cast woman 55-65 of a different race/look, different kitchen; can line kept as a hedged general fact ('many canned soups add sugar and flour'); our free 7-day swap checklist replaces the paid book in the DM (D-109). IG count 10.2K comments = biggest comment magnet today.",
+   "bucket": "MSL",
+   "views": 216411,
+   "likes": 17700,
+   "comments": 10200,
+   "shares": 4518,
+   "outlier": "5.3x",
+   "comments_per_1k": 10.81,
+   "comments_per_1k_ig_count": 47.13,
+   "interaction_score": 82254,
+   "is_per_1k": 380.1,
+   "d076": "pass",
+   "tier": "standard",
+   "flags": [],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 4
+  },
+  {
+   "id": "VH-1224-M8",
+   "url": "https://www.instagram.com/reel/DgpfksWRHdP/",
+   "creator": "kenjilifejapan (AI content account)",
+   "posted": "2026-12-07",
+   "vh": {
+    "views": 1171683,
+    "likes": 39257,
+    "comments": 11669,
+    "outlier": "9.5x"
+   },
+   "ig_seen_dec24": {
+    "likes": 62200,
+    "comments": 18500,
+    "reposts": 1398,
+    "sends": 47100
+   },
+   "length_s": 65.8,
+   "hook_text": "'[Most] Japanese people [won't tell] you that.' word-by-word over a man spooning cottage cheese from a tub, cosy Christmas kitchen",
+   "hook_spoken": "[Most] Japanese people [won't tell] you that. If you spoon a tub of cottage cheese into a blender...",
+   "beats": [
+    {
+     "t": "0-3.5",
+     "seen": "Japanese man ~55, glasses, pink patterned shirt, wood Christmas kitchen (tree, wreaths, stockings), holds a tub of cottage cheese and spoons it",
+     "framing": "chest-up, selfie distance",
+     "text": "word-by-word white bold sans + white italic serif keywords, lower-middle",
+     "spoken": "[Most] Japanese people [won't tell] you that."
+    },
+    {
+     "t": "3.5-6",
+     "seen": "spoons cheese into a blender jar",
+     "framing": "close",
+     "text": "'If you spoon a [tub of cottage] cheese into a blender,'",
+     "spoken": "If you spoon a tub of cottage cheese into a blender,"
+    },
+    {
+     "t": "6.3-9.5",
+     "seen": "cracks two eggs, olive oil pour",
+     "framing": "close over the jar",
+     "text": "'crack in two eggs,' / 'of olive oil,'",
+     "spoken": "crack in two eggs, [a splash] of olive oil,"
+    },
+    {
+     "t": "10-11.5",
+     "seen": "blends completely smooth",
+     "framing": "jar close",
+     "text": "'completely smooth.'",
+     "spoken": "[blend until] completely smooth."
+    },
+    {
+     "t": "11.9-17",
+     "seen": "scoops batter, mounds on a parchment tray, smooths with a spoon",
+     "framing": "medium -> close",
+     "text": "'Then scoop little [mounds onto a] lined tray, smooth [them] with a spoon,'",
+     "spoken": "Then scoop little mounds onto a lined tray, smooth them with a spoon,"
+    },
+    {
+     "t": "17.5-22",
+     "seen": "slides tray into the oven, oven window",
+     "framing": "medium / close",
+     "text": "'bake at 375 degrees for 25 minutes.'",
+     "spoken": "and bake at 375 degrees for 25 minutes."
+    },
+    {
+     "t": "22-26.5",
+     "seen": "golden puffed cloud breads on the tray",
+     "framing": "close",
+     "text": "'You get fluffy cloud bread that puff up tall and golden.'",
+     "spoken": "You get fluffy cloud bread that puffs up tall and golden."
+    },
+    {
+     "t": "26.9-32",
+     "seen": "pulls one apart, airy inside",
+     "framing": "macro",
+     "text": "'Pull one apart, and it is soft and airy inside, just [like] bread.'",
+     "spoken": "Pull one apart, and it is soft and airy inside, just like bread."
+    },
+    {
+     "t": "32.5-40",
+     "seen": "holds a bun, talks; ingredient line-up on the counter (tub, oil, eggs, buns)",
+     "framing": "close / tabletop",
+     "text": "'Zero flour and around five grams of protein in every one.' / 'High in protein, low in [carbs], and made with just a [handful] of ingredients.'",
+     "spoken": "Zero flour and around five grams of protein in every one. High in protein, low in carbs, and made with just a handful of ingredients."
+    },
+    {
+     "t": "40-48",
+     "seen": "torn bun macro",
+     "framing": "macro",
+     "text": "'In Japan, we have long [believed] that the lightest foods are often the most nourishing.' / 'Cloud bread fits that philosophy perfectly.'",
+     "spoken": "In Japan, we have long believed that the lightest foods are often the most nourishing. Cloud bread fits that philosophy perfectly."
+    },
+    {
+     "t": "48-65.8",
+     "seen": "man torso, points at the camera",
+     "framing": "chest close",
+     "text": "'That is exactly the kind of recipe you will find in my cookbook.' / 'Over 50 simple Japanese recipes, all built around real ingredients, designed to keep you full, satisfied, and feeling best every [day].' / 'You can find it by clicking link on my profile page' / 'or comment yes, and I will [send] it straight to your inbox.'",
+     "spoken": "That is exactly the kind of recipe you will find in my cookbook. Over 50 simple Japanese recipes, all built around real ingredients, designed to keep you full, satisfied, and feeling your best every day. You can find it by clicking the link on my profile page, or comment yes, and I will send it straight to your inbox."
+    }
+   ],
+   "script": [
+    "[Most] Japanese people [won't tell] you that.",
+    "If you spoon a [tub of cottage] cheese into a blender, crack in two eggs, [a splash] of olive oil, [blend until] completely smooth.",
+    "Then scoop little [mounds onto a] lined tray, smooth [them] with a spoon, [and] bake at 375 degrees for 25 minutes.",
+    "You get fluffy cloud bread that puff[s] up tall and golden.",
+    "Pull one apart, and it is soft and airy inside, just [like] bread.",
+    "Zero flour and around five grams of protein in every one.",
+    "High in protein, low in [carbs], and made with just a [handful] of ingredients.",
+    "In Japan, we have long [believed] that the lightest foods are often the most nourishing. Cloud bread fits that philosophy perfectly.",
+    "That is exactly the kind of recipe you will find in my cookbook.",
+    "Over 50 simple Japanese recipes, all built around real ingredients, designed to keep you full, satisfied, and feeling [your] best every [day].",
+    "You can find it by clicking [the] link on my profile page, or comment yes, and I will [send] it straight to your inbox."
+   ],
+   "script_status": "complete from burned captions sampled every 0.7 s",
+   "caption": "hashtags only ('#unitedstates #recipes')",
+   "sales_tactic": "own cookbook via bio link OR comment YES -> DM; cultural-authority frame",
+   "psych_trigger": "secret/insider hook, cultural authority ('In Japan we...'), surprise (bread with zero flour), satisfying tear-apart macro",
+   "pain": "missing bread while cutting flour",
+   "solution": "3-ingredient cloud bread, pulled apart at 27 s",
+   "music": "gentle piano/acoustic bed",
+   "text_style": "word-by-word white bold sans + oversized white italic serif keywords, lower-middle",
+   "cut_rhythm": "~11 shots in 66 s; process to 26 s, then macro tear and long talk/CTA",
+   "our_version": "MSL: labeled cast man 55-65 of a different race/look (not presented as Japanese), different cosy kitchen; drop the 'Japanese people won't tell you' nationality frame for 'Nobody tells you this after 50'; keyword -> free recipe DM. TOP tier (>= 1M views); highest absolute comments today (18.5K on IG).",
+   "bucket": "MSL",
+   "views": 1171683,
+   "likes": 62200,
+   "comments": 18500,
+   "shares": 48498,
+   "outlier": "9.5x",
+   "comments_per_1k": 9.96,
+   "comments_per_1k_ig_count": 15.79,
+   "interaction_score": 300194,
+   "is_per_1k": 256.2,
+   "d076": "pass",
+   "tier": "top",
+   "flags": [],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 5
+  },
+  {
+   "id": "VH-1224-M9",
+   "url": "https://www.instagram.com/reel/DgiBAo9REui/",
+   "creator": "nutrition.is.greatness",
+   "posted": "2026-12-04",
+   "vh": {
+    "views": 38999,
+    "likes": 1802,
+    "comments": 661,
+    "outlier": "1.0x"
+   },
+   "ig_seen_dec24": {
+    "likes": 2172,
+    "comments": 853,
+    "reposts": 41,
+    "sends": 649
+   },
+   "length_s": 28.5,
+   "hook_text": "'Put cinnamon on pineapple and just watch what happens.' over a man shaking cinnamon onto pineapple chunks in his palm",
+   "hook_spoken": "Put cinnamon on pineapple and just watch what happens.",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "man ~50, red cap, grey quarter-zip, leans into the lens holding pineapple chunks in his palm, shakes a cinnamon jar on them",
+     "framing": "extreme close, wide-angle, face top half",
+     "text": "word-by-word white bold sans + white italic serif, centre",
+     "spoken": "Put cinnamon on pineapple and just watch what happens."
+    },
+    {
+     "t": "3-6.6",
+     "seen": "same, talks",
+     "framing": "same",
+     "text": "'They don't want you to know' / 'because half their customers would disappear'",
+     "spoken": "They don't want you to know because half their customers would disappear."
+    },
+    {
+     "t": "6.6-11",
+     "seen": "blender jar: pineapple cups, teaspoon cinnamon, half a lemon, water",
+     "framing": "overhead close",
+     "text": "'Take two cups of pineapple, a teaspoon of cinnamon, half a lemon, and a water.'",
+     "spoken": "Take two cups of pineapple, a teaspoon of cinnamon, half a lemon, and a [cup of] water."
+    },
+    {
+     "t": "11.4-13.5",
+     "seen": "hand on the blender lid, blends",
+     "framing": "medium close",
+     "text": "'Blend everything together until it's nice and smooth.'",
+     "spoken": "Blend everything together until it's nice and smooth."
+    },
+    {
+     "t": "13.8-21",
+     "seen": "holds a glass of creamy drink with a pineapple wedge, navy kitchen, leans in",
+     "framing": "chest-up",
+     "text": "'This drink hits your insides like a reset button you never knew existed.' / 'It calms inflammation, detoxes the [body] and keeps your cholesterol'",
+     "spoken": "This drink hits your insides like a reset button you never knew existed. It calms inflammation, detoxes the body and keeps your cholesterol [in check]."
+    },
+    {
+     "t": "21-28.5",
+     "seen": "closer selfie angle, glass forward",
+     "framing": "close",
+     "text": "'I post real recipes that boost health in ways nobody ever taught' / 'Comment yes if you [want more] like this, and [follow] so you don't miss the next one.'",
+     "spoken": "I post real recipes that boost health in ways nobody ever taught. Comment yes if you want more like this, and follow so you don't miss the next one."
+    }
+   ],
+   "script": [
+    "Put cinnamon on pineapple and just watch what happens.",
+    "They don't want you to know because half their customers would disappear.",
+    "Take two cups of pineapple, a teaspoon of cinnamon, half a lemon, and a [cup of] water.",
+    "Blend everything together until it's nice and smooth.",
+    "This drink hits your insides like a reset button you never knew existed.",
+    "It calms inflammation, detoxes the [body] and keeps your cholesterol [in check].",
+    "I post real recipes that boost health in ways nobody ever taught.",
+    "Comment yes if you [want more] like this, and [follow] so you don't miss the next one."
+   ],
+   "script_status": "complete from burned captions sampled every 0.6 s",
+   "caption": "'Comment YES if you want more videos like this' + #health #usa",
+   "sales_tactic": "engagement keyword YES (no DM offer named) + follow",
+   "psych_trigger": "'just watch what happens' curiosity, conspiracy/forbidden-knowledge line, reset metaphor",
+   "pain": "feeling sluggish/inflamed (implied)",
+   "solution": "3-ingredient blender drink, shown at 14 s",
+   "music": "upbeat bed",
+   "text_style": "word-by-word white bold sans + white italic serif, centre",
+   "cut_rhythm": "6 shots in 28.5 s; extreme-close hook hold 6.6 s",
+   "flags": [
+    "'They don't want you to know' conspiracy line: drop (Compendium health floor)",
+    "inflammation/detox/cholesterol claims: replace with approved facts",
+    "CTA names no reward: ours names the free recipe card (D-108.7)"
+   ],
+   "our_version": "MSL: labeled cast man 55-65 of a different race/look, different kitchen; hook kept ('Put cinnamon on pineapple and just watch what happens'), line 2 becomes 'Most people never try this'; claims swapped for approved facts; keyword -> free drink recipe card.",
+   "bucket": "MSL",
+   "views": 38999,
+   "likes": 2172,
+   "comments": 853,
+   "shares": 690,
+   "outlier": "1.0x",
+   "comments_per_1k": 16.95,
+   "comments_per_1k_ig_count": 21.87,
+   "interaction_score": 8507,
+   "is_per_1k": 218.1,
+   "d076": "pass",
+   "tier": "standard",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 6
+  },
+  {
+   "id": "VH-1224-M10",
+   "url": "https://www.instagram.com/reel/DhJkp7qy2bo/",
+   "creator": "mayabryant.wellness (AI content account)",
+   "posted": "2026-12-20",
+   "vh": {
+    "views": 33771,
+    "likes": 1052,
+    "comments": 390,
+    "outlier": "2.7x"
+   },
+   "ig_seen_dec24": {
+    "likes": 1104,
+    "comments": 414,
+    "reposts": 37,
+    "sends": 598
+   },
+   "length_s": 59.5,
+   "hook_text": "'A French chef taught me to never squeeze a lemon.' over a woman holding a boiled lemon in tongs above a pot",
+   "hook_spoken": "A French chef taught me to never squeeze a lemon. Instead, you boil lemons for one hour, skin [and all].",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "brunette woman ~40, glasses, purple cap, black leather jacket, holds a lemon in tongs over a pot of boiling lemons",
+     "framing": "chest-up, white/navy kitchen, static",
+     "text": "word-by-word white sans + white italic serif keywords, chest height",
+     "spoken": "A French chef taught me to never squeeze a lemon. Instead, you boil lemons for one hour, skin [and all]."
+    },
+    {
+     "t": "7-9.6",
+     "seen": "cuts the lemons on a board; knife pulls the seeds out",
+     "framing": "torso / close",
+     "text": "'Then cut them open.' / 'Pull out the seeds'",
+     "spoken": "Then cut them open. Pull out the seeds"
+    },
+    {
+     "t": "9.8-14.5",
+     "seen": "lemons go in the blender; she peers through the empty jar at camera (gag)",
+     "framing": "medium close",
+     "text": "'throw them in' / 'Now your family's [going] to think you lost your mind,' / 'but wait for it, baby.'",
+     "spoken": "[and] throw them in. Now your family's going to think you lost your mind, but wait for it, baby."
+    },
+    {
+     "t": "14.7-16.5",
+     "seen": "blends to a thick yellow paste",
+     "framing": "close",
+     "text": "'Blend it until it turns into thick yellow'",
+     "spoken": "Blend it until it turns into [a] thick yellow [paste]."
+    },
+    {
+     "t": "16.8-25.9",
+     "seen": "bowl: four eggs, almond flour, honey, vanilla, baking powder",
+     "framing": "overhead close",
+     "text": "'Then add in four eggs, two cups of almond, three-quarters honey, one teaspoon of vanilla, and one teaspoon baking powder.'",
+     "spoken": "Then add in four eggs, two cups of almond [flour], three-quarters [cup] honey, one teaspoon of vanilla, and one teaspoon baking powder."
+    },
+    {
+     "t": "26.6-31.5",
+     "seen": "batter into a lined loaf tin; oven mitts, bake",
+     "framing": "close / medium",
+     "text": "'Mix it.' / 'Pour it into a lined loaf' / 'and bake it at 350 for 55 minutes.'",
+     "spoken": "Mix it. Pour it into a lined loaf [pan] and bake it at 350 for 55 minutes."
+    },
+    {
+     "t": "32-35",
+     "seen": "brushes warm honey on the loaf",
+     "framing": "close",
+     "text": "'Brush some warm honey on top like the bakeries Paris'",
+     "spoken": "Brush some warm honey on top like the bakeries [in] Paris."
+    },
+    {
+     "t": "35.7-48",
+     "seen": "holds the cut loaf to camera",
+     "framing": "chest-up, loaf foreground",
+     "text": "'You get a soft, moist lemon cake with no wheat, no butter, and no white' / 'And no, it doesn't taste bitter.' / 'The boiling takes that right out.'",
+     "spoken": "You get a soft, moist lemon cake with no wheat, no butter, and no white [sugar]. And no, it doesn't taste bitter. The boiling takes that right out."
+    },
+    {
+     "t": "45.5-59.5",
+     "seen": "same, talks, CTA",
+     "framing": "same",
+     "text": "'Lemon peel is full of a fiber called pectin that feeds good bacteria in your' / 'so you wake up light instead of bloated.' / 'If you're from the US, comment yes if recipes like this' / 'sure you follow me because post videos like this'",
+     "spoken": "Lemon peel is full of a fiber called pectin that feeds good bacteria in your [gut], so you wake up light instead of bloated. If you're from the US, comment yes if [you want more] recipes like this, [and make] sure you follow me because [I] post videos like this [every day]."
+    }
+   ],
+   "script": [
+    "A French chef taught me to never squeeze a lemon.",
+    "Instead, you boil lemons for one hour, skin [and all].",
+    "Then cut them open. Pull out the seeds [and] throw them in [a blender].",
+    "Now your family's going to think you lost your mind, but wait for it, baby.",
+    "Blend it until it turns into [a] thick yellow [paste].",
+    "Then add in four eggs, two cups of almond [flour], three-quarters [cup] honey, one teaspoon of vanilla, and one teaspoon baking powder.",
+    "Mix it. Pour it into a lined loaf [pan] and bake it at 350 for 55 minutes.",
+    "Brush some warm honey on top like the bakeries [in] Paris.",
+    "You get a soft, moist lemon cake with no wheat, no butter, and no white [sugar].",
+    "And no, it doesn't taste bitter. The boiling takes that right out.",
+    "Lemon peel is full of a fiber called pectin that feeds good bacteria in your [gut], so you wake up light instead of bloated.",
+    "If you're from the US, comment yes if [you want more] recipes like this, [and make] sure you follow me because [I] post videos like this [every day]."
+   ],
+   "script_status": "complete from burned captions sampled every 0.7 s",
+   "caption": "'Trust me this is the best lemon cake you'll ever taste. Comment yes for more recipes like this' #usa #health",
+   "sales_tactic": "engagement keyword yes + follow (no DM reward named)",
+   "psych_trigger": "authority anecdote ('a French chef taught me'), counter-intuitive method, humour beat (family thinks you lost your mind), relief (no bitterness)",
+   "pain": "giving up cake; bloating",
+   "solution": "whole-lemon flourless cake, cut loaf at 36 s",
+   "music": "light jazzy bed",
+   "text_style": "word-by-word white sans + white italic serif keywords, chest height",
+   "cut_rhythm": "~12 shots in 60 s; gag beat at 10-14 s",
+   "our_version": "MSL: labeled cast woman 55-65 of a different race/look, different kitchen; drop the cap; pectin line as a hedged general fact; CTA names the free recipe card.",
+   "bucket": "MSL",
+   "views": 33771,
+   "likes": 1104,
+   "comments": 414,
+   "shares": 635,
+   "outlier": "2.7x",
+   "comments_per_1k": 11.55,
+   "comments_per_1k_ig_count": 12.26,
+   "interaction_score": 5079,
+   "is_per_1k": 150.4,
+   "d076": "pass",
+   "tier": "standard",
+   "flags": [],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 7
+  },
+  {
+   "id": "VH-1224-M11",
+   "url": "https://www.instagram.com/reel/DgoCcaPse5S/",
+   "creator": "health.is.strength",
+   "posted": "2026-12-06",
+   "vh": {
+    "views": 190941,
+    "likes": 7552,
+    "comments": 1429,
+    "outlier": "4.2x"
+   },
+   "ig_seen_dec24": {
+    "likes": 12100,
+    "comments": 2610,
+    "reposts": 285,
+    "sends": 6702
+   },
+   "length_s": 29.0,
+   "hook_text": "'There's no cream in this Alfredo.' over a man twirling fettuccine Alfredo and holding up a can of white beans",
+   "hook_spoken": "There's no cream in this Alfredo. It's a can of white beans.",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "Black man ~35, cap, black tee, chain, leans into a wide lens twirling fettuccine Alfredo on a fork, holds up a can of cannellini beans beside it, modern kitchen",
+     "framing": "close, wide-angle",
+     "text": "word-by-word white bold sans + white italic serif keywords, lower-middle",
+     "spoken": "There's no cream in this Alfredo. It's a can of white beans."
+    },
+    {
+     "t": "6-9",
+     "seen": "beans drained in a sieve, dropped into hot chicken broth with garlic",
+     "framing": "close / overhead",
+     "text": "'Drain them and drop them into' / 'hot chicken broth with two' / 'cloves.'",
+     "spoken": "Drain them and drop them into hot chicken broth with two [garlic] cloves."
+    },
+    {
+     "t": "9-12",
+     "seen": "simmer; stick blender in the pot",
+     "framing": "medium / close",
+     "text": "'Let it simmer five minutes,' / 'then blend it right in the pot until it's silky.'",
+     "spoken": "Let it simmer five minutes, then blend it right in the pot until it's silky."
+    },
+    {
+     "t": "12.6-15.5",
+     "seen": "stirs in parmesan, black pepper",
+     "framing": "close on pot",
+     "text": "'Now stir in a big handful of Parmesan' / 'and a little black'",
+     "spoken": "Now stir in a big handful of Parmesan and a little black [pepper]."
+    },
+    {
+     "t": "15.6-22.5",
+     "seen": "pours the silky sauce over fettuccine in a bowl",
+     "framing": "slow pour close",
+     "text": "'Pour it over your pasta and' / 'how thick it gets.' / 'It tastes just like the Olive Garden one, and it's in 15'",
+     "spoken": "Pour it over your pasta and [watch] how thick it gets. It tastes just like the Olive Garden one, and it's [done] in 15 [minutes]."
+    },
+    {
+     "t": "23-29",
+     "seen": "man with the bowl twirling the fork",
+     "framing": "chest-up",
+     "text": "'Comment yes if you want more recipes like this,' / 'and make sure you follow me' / 'so you don't miss a single one.'",
+     "spoken": "Comment yes if you want more recipes like this, and make sure you follow me so you don't miss a single one."
+    }
+   ],
+   "script": [
+    "There's no cream in this Alfredo. It's a can of white beans.",
+    "Drain them and drop them into hot chicken broth with two [garlic] cloves.",
+    "Let it simmer five minutes, then blend it right in the pot until it's silky.",
+    "Now stir in a big handful of Parmesan and a little black [pepper].",
+    "Pour it over your pasta and [watch] how thick it gets.",
+    "It tastes just like the Olive Garden one, and it's [done] in 15 [minutes].",
+    "Comment yes if you want more recipes like this, and make sure you follow me so you don't miss a single one."
+   ],
+   "script_status": "complete from burned captions sampled every 0.6 s",
+   "caption": "'comment YES for more recipes like this' #usa #health",
+   "sales_tactic": "engagement keyword YES + follow (sibling posts carry #ad affiliate tags)",
+   "psych_trigger": "surprise reveal in line 1 (the can), craving, relief (restaurant taste, no cream)",
+   "pain": "cream-heavy pasta",
+   "solution": "bean sauce blended in 15 min, poured at 15.6 s",
+   "music": "upbeat bed",
+   "text_style": "word-by-word white bold sans + white italic serif keywords, lower-middle",
+   "cut_rhythm": "6 beats in 29 s, ~1 s process cuts",
+   "flags": [
+    "names a restaurant chain and shows a branded can: swap to 'the restaurant one' and an unbranded can"
+   ],
+   "our_version": "MSL: labeled cast man 55-65 of a different race/look, different kitchen; same reveal and pour; CTA names the free recipe card.",
+   "bucket": "MSL",
+   "views": 190941,
+   "likes": 12100,
+   "comments": 2610,
+   "shares": 6987,
+   "outlier": "4.2x",
+   "comments_per_1k": 7.48,
+   "comments_per_1k_ig_count": 13.67,
+   "interaction_score": 46111,
+   "is_per_1k": 241.5,
+   "d076": "pass",
+   "tier": "standard",
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); brand/creator names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-112(1): age only as an on-screen label. D-117: production is off to Dec 27; these feed the Dec 28+ queue.",
+   "rank": 8
+  },
+  {
    "id": "VH-1224-M1",
-   "rank": 1,
+   "rank": 9,
    "url": "https://www.instagram.com/reel/DhOKSxIMYvv/",
    "creator": "kenjilifejapan (AI content account)",
    "bucket": "MSL",
@@ -187,7 +1629,7 @@
   },
   {
    "id": "VH-1224-M2",
-   "rank": 2,
+   "rank": 10,
    "url": "https://www.instagram.com/reel/DhISdMvOLvY/",
    "creator": "liangsvitality (AI content account)",
    "bucket": "MSL",
@@ -315,7 +1757,7 @@
   },
   {
    "id": "VH-1224-M3",
-   "rank": 3,
+   "rank": 11,
    "url": "https://www.instagram.com/p/DhOsNOIIOdV/",
    "creator": "susan.healthy",
    "bucket": "MSL",
@@ -364,14 +1806,52 @@
    "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
   }
  ],
- "shortfall": "GBL: 1 new pack (partial). No new organic brow winner again; brow-stamp YouTube Shorts this month top out at 30K views (no D-076 pass). Keep the duel shell and VH-1220/1222 packs. MSL: 2 usable (M1 partial, M2 near-complete) + 1 partial. Production 19:41 is OFF to Dec 27 (D-117), so complete the partials before the next render day.",
+ "shortfall": "GBL: 5 new packs (4 complete, 1 partial) + spy G1 partial; target 8 not met: every other new beauty passer is a product ad, a 2-min+ haul/tutorial, a giveaway or a celebrity remedy. MSL: 8 new complete packs (+3 spy). Production 19:41 is OFF to Dec 27 (D-117); use from Dec 28. Best today: MSL VH-1224-M4 liangsvitality ORANGE (89.8 comments/1k VH, 4,653 IG comments) and VH-1224-M8 kenjilifejapan cloud bread (TOP, 1.17M views, 18.5K IG comments); GBL VH-1224-G2 quickhair shell (575x, 50.8K sends).",
  "rejected": [
   "officialcrownelle, theheeleraser, baddieinbiz, itsvivia.ai, soraunni: product ads/entertainment, comments < 0.3/1k",
   "miriamlewistarot x6: tarot 'watch the story' engagement bait, <= 1.2x except one 5.2x - off niche",
   "glowforyourskins, jiyuskin: giveaway entries",
   "imanoubou x7: tool-affiliate keyword reels (pattern already logged SPY-20261223-2)",
   "drwillcole, mobileeditingclub x2: VH views == likes (bad view data)",
-  "kitchenvibeco2026: 1.48 comments/1k, kitchen tips off niche"
+  "kitchenvibeco2026: 1.48 comments/1k, kitchen tips off niche",
+  {
+   "url": "https://www.instagram.com/reel/Dg56BRvsMvd/",
+   "why": "itscooperwellness 'cleanse the parasites' (olive oil + hydrogen peroxide in the belly button, fake worms; 2,094 IG comments): unsafe health misinformation, never recreate"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg0TamOSqzL/",
+   "why": "silver_sistah1970 150 s sponsored wig install (531 comments): 2-min+ tutorial, cold"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhArrlfybdq/",
+   "why": "itsshelby.beauty dip (29.8/1k): same creator/template as VH-1224-M5, kept one"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgfYB4puGXR/",
+   "why": "liangsvitality bark (49.8/1k): same creator/template as VH-1224-M4, kept one"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhLErQMpK4y/",
+   "why": "drvondawright (real MD) breakfast/protein: real credentials, reserve only"
+  },
+  "wellnesseverydayhealth / motion.creates.life #syntheticperformer #ad reels: paid affiliate ads (D-109)",
+  "imanoubou x20, rebecca.builds, by.shlabu, therealbrianmark, mobileeditingclub: AI-tool/biz affiliate keyword reels, off niche",
+  "miriamlewistarot x12: tarot engagement bait; glowforyourskins, mrskatiecarlson, allie__elizabeth, jiyuskin: giveaways",
+  "ken.remedie x8: celebrity-face synthetic remedy reels (still not recreatable)",
+  "kellyhomemade_ menopause powder x4: same format as library DguBRdABsiZ (already packed)"
  ],
- "spy_append": "Spy 2026-12-24 appended SPY-20261224-1/-3/-5 (MSL) and -4 (GBL)."
+ "spy_append": "Spy 2026-12-24 appended SPY-20261224-1/-3/-5 (MSL) and -4 (GBL).",
+ "cold_styles": [
+  "2-min+ beauty hauls/tutorials (wig install 150 s, product-routine duets): 4th day, hold (D-026, D-109).",
+  "Engagement-only 'comment YES for more' CTAs: big reach but no DM reward; our versions always name the free reward (D-108.7).",
+  "Detox/parasite 'cleanse' remedy reels (itscooperwellness): high comments, unsafe claims: never.",
+  "Celebrity-face remedy reels (ken.remedie), giveaways, tarot: still cold/not formats.",
+  "Pure sleep topics: still no D-076 passer in 21 days."
+ ],
+ "hot_families": [
+  "AI-host recipe swap with word-by-word captions + 'Comment KEYWORD... follow me first so it reaches you' (liangsvitality, itsshelby, itscharles, susan.healthy, kenjilifejapan): 6 of 8 MSL packs; 1-18.5K comments each.",
+  "'Did you know if you...' one-pot hack opener (itscharles, susan.healthy): carries from Dec 23.",
+  "Product-demo shell with one static top line + strangers' reactions (quickhair x2): best GBL reach (275-575x); copy the shell, not the product.",
+  "Age-number text stack over a joyful scene (glowwith.jennypark mother/son dance): still working (30x)."
+ ]
 }
