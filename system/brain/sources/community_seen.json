@@ -1,5 +1,5 @@
 {
- "content-innovation": "2026-12-23T22:37",
+ "content-innovation": "2026-12-24T19:18",
  "announcements-16f568": "2026-12-18",
  "claude-skills": "2026-12-18",
  "weekly-testimonials": "2026-12-21",
@@ -7,11 +7,11 @@
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18",
- "health-content-reviews": "2026-12-23",
- "beauty-content-reviews": "2026-12-23",
+ "health-content-reviews": "2026-12-24",
+ "beauty-content-reviews": "2026-12-24",
  "other-content-reviews": "2026-12-18",
- "wins": "2026-12-20",
- "general-questions-v": "2026-12-20",
+ "wins": "2026-12-24",
+ "general-questions-v": "2026-12-24",
  "_note": "SRC-019 sweep Dec 18 2026; daily task trig_019aYsXkUHPGquo797rhoyRG reads posts newer than these dates",
  "coverage_pass_2026-12-18": {
   "posts": 13136,
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-23T23:20Z",
-  "result": "SRC-024: Dec 23 NAD+ long-form DFY batch (3 formats x 3 versions, 4 gated SRC024-NAD-* refs); skill-setup doc dup; 5 newest coach Looms gave rules 16-17 -> D-118",
-  "coach_looms_checked_through": "2026-12-23T16:17Z",
-  "src": "SRC-024"
+  "at": "2026-12-24T19:50Z",
+  "result": "quiet: 27 spaces (none new); content-innovation Dec 24 post is a member question (no lesson, no links); 5 newest coach Looms (Dec 24 18:37-18:42Z) repeat rules 1, 14 and D-108.7 (keyword in quotes, comment CTA naming the reward), prefer Genjutsu over Flow (already SRC-020; D-119 credit floor keeps Flow), drop a caption AI mention (not adopted: AI label always). No SRC written.",
+  "coach_looms_checked_through": "2026-12-24T18:42Z",
+  "src": "none"
  }
 }
