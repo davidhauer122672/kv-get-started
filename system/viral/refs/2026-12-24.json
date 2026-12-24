@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-24",
+ "source": "ViralHunter feed API (David's Chrome, read-only GETs, sort=outlier, days=7, all 3,916 feed videos) + Instagram reels opened and sampled (burned captions every ~1 s), live IG counts Dec 24 ~18:30 UTC",
+ "method_note": "3,916 read, 107 pass D-076, 82 not already in the library/refs; only 23 of those are >= 3x outliers with sane view counts. Ranked by IS per 1,000 views (IS = likes + 5 comments + 3 (reposts + sends) where IG was opened).",
+ "GBL": [
+  {
+   "id": "VH-1224-G1",
+   "rank": 1,
+   "url": "https://www.instagram.com/reel/DhFiqWXyqfS/",
+   "creator": "mayabryant.wellness (AI content, #partner)",
+   "bucket": "GBL",
+   "posted": "2026-12-18",
+   "views": 178402,
+   "likes": 1456,
+   "comments": 815,
+   "shares": 2061,
+   "vh": {
+    "views": 178402,
+    "likes": 1368,
+    "comments": 750,
+    "outlier": "14.1x"
+   },
+   "ig_seen_dec24": {
+    "likes": 1456,
+    "comments": 815,
+    "reposts": 54,
+    "sends": 2007
+   },
+   "outlier": "14.1x",
+   "comments_per_1k": 4.57,
+   "interaction_score": 11714,
+   "is_per_1k": 65.7,
+   "d076": "pass",
+   "length_s": 166.8,
+   "hook_text": "'Never ever put coconut oil on your face.' (white italic serif 'Never' + white sans, word-by-word, centre)",
+   "hook_spoken": "Never ever put coconut oil on your face.",
+   "beats": [
+    {
+     "t": "0-0.5",
+     "seen": "woman ~40, purple cap, glasses, black leather jacket, warehouse-store aisle; holds a jar of coconut oil over an industrial shredder",
+     "framing": "medium, handheld, top-down to the shredder",
+     "text": "'Never' centre",
+     "spoken": "Never"
+    },
+    {
+     "t": "0.5-2.7",
+     "seen": "she drops the jar into the shredder; it is crushed",
+     "framing": "same",
+     "text": "'Never ever put coconut oil on your face.'",
+     "spoken": "Never ever put coconut oil on your face."
+    },
+    {
+     "t": "2.7-~20",
+     "seen": "more 'never' items into the shredder (e.g. face wipes)",
+     "framing": "same",
+     "text": "'Never ...' per item",
+     "spoken": "never-list (not fully captured)"
+    },
+    {
+     "t": "~20-35",
+     "seen": "talking head walking the holiday-decorated aisle",
+     "framing": "medium selfie",
+     "text": "'So let [me] ... make you cancel ...', 'Come on'",
+     "spoken": "(bridge: what to buy instead)"
+    },
+    {
+     "t": "~35-166",
+     "seen": "hand holds up each 'buy this instead' product to camera in the aisle",
+     "framing": "close-up product",
+     "text": "'... creams, get retinol', 'but all it ...'",
+     "spoken": "buy-instead list (not fully captured)"
+    }
+   ],
+   "script": [
+    "Never ever put coconut oil on your face.",
+    "[more 'never' items, not captured]",
+    "So let me ... [bridge]",
+    "... creams, get retinol ... [buy-instead list, not captured]"
+   ],
+   "script_status": "PARTIAL (hook, first 3 s and structure; 167 s product list not transcribed)",
+   "caption": "'#sereneherbs #partner / \"Glow\" for the recipe I use' (keyword GLOW, brand partner)",
+   "sales_tactic": "shock 'never' + shredder destruction -> 'buy this instead' list -> keyword GLOW -> recipe/product DM",
+   "psych_trigger": "fear of a mistake, pattern interrupt (shredder), authority ('never ever')",
+   "pain": "using the wrong thing on your face/skin",
+   "solution": "the swap shown right after",
+   "music": "voice + light bed",
+   "text_style": "white, italic serif first word + sans words, centre, word-by-word",
+   "cut_rhythm": "fast first 3 s (shred), then 3-5 s talking/product beats",
+   "emotion": "shock, then relief",
+   "interaction_ask": "comment BROWS for the 10-second brow fix",
+   "keyword": "BROWS",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "GBL IG (brows, D-112(9) keeps skin off IG): labeled cast woman 50+ (different race/look, cap + jacket), different store/workshop backdrop, shredder open; 'Never ever use a black pencil on grey brows' -> shred an unbranded dark pencil; 2 more brow 'nevers' (over-plucked tail, one hard line); bridge 'Do this instead' -> stamp-and-blend 10-second fix; keyword BROWS. Cut to 25-35 s (our page median watch is ~9 s). Skin version for GBL FB/TT only. Never name or shred a real brand.",
+   "hook_id": "VH-1224-G1",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta",
+    "length"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  }
+ ],
+ "MSL": [
+  {
+   "id": "VH-1224-M1",
+   "rank": 1,
+   "url": "https://www.instagram.com/reel/DhOKSxIMYvv/",
+   "creator": "kenjilifejapan (AI content account)",
+   "bucket": "MSL",
+   "posted": "2026-12-21",
+   "views": 527085,
+   "likes": 17600,
+   "comments": 4126,
+   "shares": 10222,
+   "vh": {
+    "views": 527085,
+    "likes": 16250,
+    "comments": 3642,
+    "outlier": "4x"
+   },
+   "ig_seen_dec24": {
+    "likes": "17.6K",
+    "comments": 4126,
+    "reposts": 222,
+    "sends": "10K"
+   },
+   "outlier": "4x",
+   "comments_per_1k": 7.83,
+   "interaction_score": 68896,
+   "is_per_1k": 130.7,
+   "d076": "pass",
+   "length_s": 53.8,
+   "hook_text": "'Japanese people will ...' (white sans + italic serif accent word, lower-middle, word-by-word burned captions)",
+   "hook_spoken": "Japanese people will ... (cultural-authority opener while prepping raw shrimp)",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "bald Asian man ~55, glasses, navy apron, white Christmas kitchen (garland, tree), lays raw shrimp in a white baking dish; lemon + oil glass on counter",
+     "framing": "medium, static, counter height, host centred",
+     "text": "none yet",
+     "spoken": "(lead-in)"
+    },
+    {
+     "t": "2.5-6",
+     "seen": "same, hand on shrimp, looks to camera",
+     "framing": "same",
+     "text": "'Japanese people will' word-by-word, lower-middle",
+     "spoken": "Japanese people will ..."
+    },
+    {
+     "t": "6-53.8",
+     "seen": "recipe steps (not captured: video buffered slowly)",
+     "framing": "medium + hands close-ups",
+     "text": "word-by-word captions",
+     "spoken": "not captured"
+    }
+   ],
+   "script": [
+    "Japanese people will ... (rest not captured)"
+   ],
+   "script_status": "PARTIAL (hook and set only; the 19:41 production run is OFF to Dec 27 under D-117, complete before rendering)",
+   "caption": "hashtags only (#unitedstates #recipes): no keyword, no link; the comments come from the cultural claim itself",
+   "sales_tactic": "none in caption (audience build); sibling reel DhJIMcHNzfh 650K / 1,858 comments same pattern",
+   "psych_trigger": "authority of another culture ('Japanese people will'), curiosity gap, holiday warmth",
+   "pain": "not captured",
+   "solution": "recipe shown",
+   "music": "soft background (not checked)",
+   "text_style": "white bold sans with one italic serif accent word, lower-middle, 2 lines",
+   "cut_rhythm": "slow, long takes",
+   "emotion": "curiosity, warmth",
+   "interaction_ask": "comment their version / keyword YES for the evening recipe card",
+   "keyword": "YES",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled male cast (different race/look, same 50s-60s band, apron), different holiday kitchen; open on 'At night, a lot of older Japanese families eat light: here's the bowl' only if it is a cooking fact, never a health claim; one simple light evening dish; caption 'Comment YES for the 3-ingredient evening recipe card'",
+   "hook_id": "VH-1224-M1",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1224-M2",
+   "rank": 2,
+   "url": "https://www.instagram.com/reel/DhISdMvOLvY/",
+   "creator": "liangsvitality (AI content account)",
+   "bucket": "MSL",
+   "posted": "2026-12-19",
+   "views": 117887,
+   "likes": 3059,
+   "comments": 1955,
+   "shares": 2301,
+   "vh": {
+    "views": 117887,
+    "likes": 2078,
+    "comments": 1230,
+    "outlier": "4.3x"
+   },
+   "ig_seen_dec24": {
+    "likes": 3059,
+    "comments": 1955,
+    "reposts": 153,
+    "sends": 2148
+   },
+   "outlier": "4.3x",
+   "comments_per_1k": 16.58,
+   "interaction_score": 19737,
+   "is_per_1k": 167.4,
+   "d076": "pass",
+   "length_s": 41,
+   "hook_text": "'In China, we rub castor oil under our arms' (white bold sans + italic serif accent words 'China', 'castor', centre-lower)",
+   "hook_spoken": "In China, we rub castor oil under our arms",
+   "beats": [
+    {
+     "t": "0-2.5",
+     "seen": "Asian man ~60, glasses, grey henley, holds a raised mannequin arm; gold pins mark armpit points; amber oil bottle front-left",
+     "framing": "close medium, static",
+     "text": "'In China, / we rub castor / under our arms' centre-lower",
+     "spoken": "In China, we rub castor oil under our arms."
+    },
+    {
+     "t": "2.5-6",
+     "seen": "mannequin head in profile, dotted line jaw-to-ear, his oily fingers rub behind the ear and along the jaw",
+     "framing": "close-up",
+     "text": "'Rub it behind your ears and along your jawline.'",
+     "spoken": "Rub it behind your ears and along your jawline."
+    },
+    {
+     "t": "6-9",
+     "seen": "mannequin leg; then he drips oil from a pipette into a glass bowl",
+     "framing": "close-up",
+     "text": "'Rub it behind your knees and watch what happens to your whole [body] overnight.'",
+     "spoken": "Rub it behind your knees and watch what happens to your whole body overnight."
+    },
+    {
+     "t": "9-14",
+     "seen": "mannequin torso with gold lines, he points; hands spread in the oil bowl",
+     "framing": "medium",
+     "text": "'Your lymph nodes sit all [over], not just in one place.'",
+     "spoken": "(claim line - never copied)"
+    },
+    {
+     "t": "14-24",
+     "seen": "talking head, hands at chest",
+     "framing": "medium",
+     "text": "'... helping with bloating and your immune system.'",
+     "spoken": "(claim line - never copied)"
+    },
+    {
+     "t": "24-28",
+     "seen": "mannequin head, rubs jaw",
+     "framing": "close-up",
+     "text": "'Behind your ears and along your jawline, ... puffiness.'",
+     "spoken": "(claim line - never copied)"
+    },
+    {
+     "t": "28-32",
+     "seen": "mannequin knee",
+     "framing": "close-up",
+     "text": "'Behind your knees, ... heavy feeling in your legs.'",
+     "spoken": "(claim line - never copied)"
+    },
+    {
+     "t": "32-36",
+     "seen": "mannequin armpit",
+     "framing": "close-up",
+     "text": "'Under your arms, it ... the buildup and odor that deodorant only covers up.'",
+     "spoken": "(claim line - never copied)"
+    },
+    {
+     "t": "36-41",
+     "seen": "holds amber bottle to camera, then hands folded",
+     "framing": "medium",
+     "text": "'If I could only keep one [thing] before bed, ...' -> 'Comment ...'",
+     "spoken": "If I could only keep one before bed ... Comment OIL."
+    }
+   ],
+   "script": [
+    "In China, we rub castor oil under our arms.",
+    "Rub it behind your ears and along your jawline.",
+    "Rub it behind your knees and watch what happens to your whole body overnight.",
+    "[4 claim lines: lymph nodes / bloating and immune system / puffiness / heavy legs / odor - NEVER copied, 6.1]",
+    "If I could only keep one [thing] before bed, [it's this].",
+    "Comment OIL [and I'll send you my routine]."
+   ],
+   "script_status": "near-complete from burned captions sampled every ~1 s (bracketed words inferred); claim lines deliberately not carried",
+   "caption": "'Comment OIL and I'll send you my castor oil routine alongside my free Vitality Blueprint, with more remedies and recipes inside' + #castoroil #lymphaticdrainage #naturalremedies #bedtimeroutine",
+   "sales_tactic": "keyword OIL -> free routine + free 'blueprint' lead magnet (email/DM funnel)",
+   "psych_trigger": "cultural authority ('In China, we...'), curiosity ('watch what happens overnight'), scarcity of choice ('if I could only keep one')",
+   "pain": "puffy face, heavy legs, bloating (their claims; ours: tense jaw and shoulders at night)",
+   "solution": "3-spot bedtime rub shown on a mannequin",
+   "music": "none / voice only",
+   "text_style": "white bold sans, one italic serif accent word per line, centre-lower, word-by-word",
+   "cut_rhythm": "1.5-4 s cuts between mannequin parts and talking head",
+   "emotion": "curiosity, calm",
+   "interaction_ask": "comment WINDDOWN",
+   "keyword": "WINDDOWN",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "MSL: labeled older male cast (different race/look), different warm kitchen, same mannequin + pin props and pacing; script becomes a relaxing 3-spot bedtime self-massage (behind the ears, along the jaw, back of the neck) with plain lotion, 'it just feels calming' only, no lymph/bloating/immune/odor claims; 'If I could only keep one thing before bed, it's these 2 minutes'; keyword WINDDOWN -> free 3-step wind-down",
+   "hook_id": "VH-1224-M2",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "facts",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  },
+  {
+   "id": "VH-1224-M3",
+   "rank": 3,
+   "url": "https://www.instagram.com/p/DhOsNOIIOdV/",
+   "creator": "susan.healthy",
+   "bucket": "MSL",
+   "posted": "2026-12-21",
+   "views": 208667,
+   "likes": 6668,
+   "comments": 1028,
+   "shares": null,
+   "vh": {
+    "views": 208667,
+    "likes": 6668,
+    "comments": 1028,
+    "outlier": "4.7x"
+   },
+   "outlier": "4.7x",
+   "comments_per_1k": 4.93,
+   "interaction_score": 11808,
+   "is_per_1k": 56.6,
+   "d076": "pass",
+   "length_s": null,
+   "hook_text": "not captured (reel not opened)",
+   "hook_spoken": "not captured",
+   "beats": [],
+   "script": [],
+   "script_status": "PARTIAL (counts + caption only)",
+   "caption": "'Comment buns for my recipe book'",
+   "sales_tactic": "keyword -> recipe book (lead magnet)",
+   "psych_trigger": "comfort food, free gift",
+   "pain": "n/a",
+   "solution": "recipe",
+   "music": "n/a",
+   "text_style": "n/a",
+   "cut_rhythm": "n/a",
+   "emotion": "comfort",
+   "interaction_ask": "comment keyword for the recipe",
+   "keyword": "YES",
+   "tier": "PROMISING",
+   "comment_magnet": false,
+   "our_version": "open and complete before use; MSL evening recipe demo, keyword YES",
+   "hook_id": "VH-1224-M3",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "cta"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); never their footage file, voice or face. D-109: no product/affiliate line in our feed; free checklist/routine for the keyword, product only in the DM. D-112(1): age only as on-screen label."
+  }
+ ],
+ "shortfall": "GBL: 1 new pack (partial). No new organic brow winner again; brow-stamp YouTube Shorts this month top out at 30K views (no D-076 pass). Keep the duel shell and VH-1220/1222 packs. MSL: 2 usable (M1 partial, M2 near-complete) + 1 partial. Production 19:41 is OFF to Dec 27 (D-117), so complete the partials before the next render day.",
+ "rejected": [
+  "officialcrownelle, theheeleraser, baddieinbiz, itsvivia.ai, soraunni: product ads/entertainment, comments < 0.3/1k",
+  "miriamlewistarot x6: tarot 'watch the story' engagement bait, <= 1.2x except one 5.2x - off niche",
+  "glowforyourskins, jiyuskin: giveaway entries",
+  "imanoubou x7: tool-affiliate keyword reels (pattern already logged SPY-20261223-2)",
+  "drwillcole, mobileeditingclub x2: VH views == likes (bad view data)",
+  "kitchenvibeco2026: 1.48 comments/1k, kitchen tips off niche"
+ ],
+ "spy_append": "Spy 2026-12-24 appended SPY-20261224-1/-3/-5 (MSL) and -4 (GBL)."
+}

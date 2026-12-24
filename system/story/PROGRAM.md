@@ -379,20 +379,22 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   recorded lines -> music_bed.m4a with on-screen text; unmute the live Story and confirm sound before logging "posted". Christmas Eve: warm,
   short, no offer beyond CHECKLIST. Fri Dec 25 stays the calm Property Playbook set with no offer line. Switch Facebook to David's profile only
   when no other task is mid-run in that Chrome (G-20261223-DAVID-FB-1); switch back after. No prices, rates, financing, tax or legal advice.
-- Spy refresh Dec 23 (SPY-20261223; ViralHunter only: Chrome dropped before Meta Ad Library, so no Build/Property ad proof today): best Story hooks below.
-- Building Coastalkey (TONIGHT Wed Dec 23, the ONE no-ask frame under G-20261222-DAVID-FB-3): screen frame "This is the one screen I edit 21 videos
-  a day from." + AI label. No reply ask tonight. Proof: imanoubou "Comment EDITOR and I'll send you the editor I use" 456 comments on 72K =
-  6.3 comments/1k, 57 IS/1k (SPY-20261223-2). On the Wed Dec 30 set (only if net follows are positive) the ask becomes "Reply EDITOR and I'll tell
-  you what I use." No affiliate, no income claims.
-- Building Coastalkey alt (next free Building Coastalkey day): frame 1 "How I tell Claude what my pages should look like." -> one screen frame of
-  the brief -> last frame "Reply PROMPTS for my one-page brief." Proof: mobileeditingclub "How to build a creative direction with Claude" 2,167
-  comments (comment magnet, views unverified, SPY-20261223-10).
-- Next free Build Smart day (Mon Dec 28; Thu Dec 24 stays the approved stacked hook G-20261220-DAVID-FB-4), kept from Dec 22: frame 1 "Finish this
-  sentence: 'Before you start a remodel, always...'" Frame 2 David's answer ("...get the scope written down before anyone quotes it."); frame 3
-  credentials card; last frame "Reply with yours, or reply CHECKLIST for my free build order." Proof re-confirmed Dec 23: the marcus.steele.coach
-  fill-in-the-blank and one-line-answer template has 5 reels in this week's ViralHunter passers (SPY-20261222-2). New one-number option for the
-  same day: "How many quotes did you get before your last remodel? Comment the number." (format transfer from mr.highlevel_ "Let me know your
-  score" 1,818 comments, SPY-20261223-7). No prices, rates, financing, tax or legal advice.
+- Spy refresh Dec 24 (SPY-20261224; ViralHunter + Instagram + Meta Ad Library 8/8, first full ads read since Dec 20): best Story hooks below.
+  Tonight (Thu Dec 24) stays the approved stacked hook G-20261220-DAVID-FB-4 and Fri Dec 25 the calm Property Playbook set with no offer line.
+- Building Coastalkey (Wed Dec 30 set; the ask only if net follows are positive, else the same frames with no ask, G-20261222-DAVID-FB-3): frame 1
+  "I don't film my pages. Claude writes every prompt; I pick." -> one screen frame of the prompt list + AI label -> last frame "Reply STUDIO and I'll
+  show you the brief." Proof: mila_miru_ "I filmed one video on my sofa... the rooms and light were made with Claude and Seedance" + SNAP keyword,
+  1,821 comments on 37K = 49 comments/1k, 361 IS/1k (SPY-20261224-2). Alt kept: "This is the one screen I edit 21 videos a day from." / Reply EDITOR
+  (SPY-20261223-2). No affiliate, no income claims.
+- Build Smart (next free Build Smart day, Mon Dec 28): frame 1 "Thinking about big tile in your shower? Read this first." -> 2 how-to frames (floor
+  slope to the drain; a flat, waterproofed wall before any tile; who checks it before the tile goes up) -> credentials card -> last frame "Reply
+  CHECKLIST for my free build order." Proof: Brevard Tile ad "Thinking about large format tile in your shower? Read this first" active 308 d; Custom
+  Pools by Design "POV: You hired us to build your dream pool" active 973 d (SPY-20261224-9). Alt kept: "Finish this sentence: 'Before you start a
+  remodel, always...'" (SPY-20261222-2). No prices, rates, financing, tax or legal advice.
+- Property Playbook (Tue Dec 29 with or after the OWN set; never Dec 25): frame 1 "Outgrown the house but love the street?" -> "Build, add on or
+  move: the 3 questions I'd ask first." (lot and setbacks, what the street sells for, how long you'll stay) -> last frame "Reply STAY and I'll send
+  the 3 questions." Proof: Cooney Homes FL "You've outgrown the house. But you love the neighborhood." active 145 d; Elite Home Staging "Does staging
+  really work?" active 136 d (SPY-20261224-10). No prices, financing, tax or legal advice.
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
   Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends

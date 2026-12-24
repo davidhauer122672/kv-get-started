@@ -166,6 +166,24 @@ only; no skin-result promises. Page: GBL IG/FB. Status: DRAFT (vet contact and c
 - Botanique Paris (micro-infusion, 106 d), Elite MD (mini facelift, 367 d), GroundingWell (98 d, "heal your body"): medical/
   procedure claims -> never partner (Part 6.1). Ozco Goods (482 d) and Sringe (232 d): supplement-style claims -> HOLD, not drafted.
 
+## Pitch drafts - Dec 24 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Boldify (getboldify.com, Hairline Powder, GBL) - creator-whitelisted ad (susan.hale24 with Boldify) in 2 ads running 142 d
+Why: the brand pays a 50+ creator to front its ad for almost 5 months = a standing creator budget for exactly our GBL audience.
+Angle: GBL FB/TT "30-second hairline fix" demo by a labeled AI host (AI label + paid-partnership label), their approved wording only.
+Page: GBL FB/TT (and IG once the duel-only week ends). Proof: Meta Ad Library Dec 24, 142 d active, creator partnership format.
+Status: DRAFT (vet reviews/billing complaints, a real partnerships contact, and whether they accept AI-host creators; no send, no rates - David decides).
+### Nordbeauty (nordbeauty.store, Dab & Go root cover, GBL) - video ad running 71 d
+Why: grey-root cover for women 50+ is our GBL buyer; 71 d means the ad pays. Angle: "Tired of grey roots? 10-second dab" demo, labeled AI host.
+Page: GBL FB/TT. Proof: Meta Ad Library Dec 24, 71 d. Status: DRAFT (store-front brand: vet company details, reviews and returns first; no send, no rates).
+### Healira (healira.com, root/grey/thinning cover, GBL) - video ad running 79 d
+Why: same buyer and same product type as Boldify; a second option if Boldify does not take AI creators. Angle and page as above.
+Proof: Meta Ad Library Dec 14 (69 d) and Dec 24 (79 d), still running. Status: DRAFT (vet first; no send, no rates).
+### Seen and not pitched (Dec 24)
+- Mazenzo BrowStamp (51 d, "30,000+ customers" claim) and Doresty (50 d): under 60 d; Doresty stays HOLD (Dec 13 vetting). BrowPro (296 d): HOLD (billing complaints).
+- Viqzes (99 d): already drafted Dec 14 (HOLD pending vetting). Botanique Paris / The Skin Report (micro-needle eye patch, "clinically proven"): never partner (6.1).
+- SP Nutrition "This Magnesium Changed Everything" (143 d, star-rating testimonial copy): claim/testimonial-led -> not pitched. Keeps (Rx hair loss): medical -> no.
+- Build/Property advertisers (Custom Pools by Design 973 d, Brevard Tile 308 d, Cooney Homes 145 d, Elite Home Staging 136 d, Bartley Realty 320 d): Story proof only, no paid partnership on David's personal Story.
+
 ## Pitch drafts - Dec 21 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
 ### Prime Prometics (primeprometics.com, Instant Coverage Hairline Powder, GBL) - one creative in 3 ads running 180 d, plus a 26 d creative in 2 ads
 Why: a hairline-powder brand paying 6 months on an objection-first hook ("yes, it's expensive; yes, it works") aimed at thinning roots and
