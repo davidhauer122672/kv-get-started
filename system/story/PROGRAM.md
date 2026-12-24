@@ -238,6 +238,9 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   Note: Facebook in Chrome was acting as the Mindandsleeplab Page; switched to David Hauer before posting.
   Friend requests: Sukhdev Saini (2 mutual) confirmed; none with 0 mutual. Comments on David's posts/Stories: none new
   (notifications: Robinson F. Duran mass-mention of followers, a group invite). Followers 804 (789 on Dec 21).
+- Dec 23 21:57-22:03 ET: Day 7 set reposted WITH SOUND (David: "The newest my story has no sound. Fix that"). Same 4 frames,
+  David's earlier recorded lines + the owned music bed, Public, AI label on; sound confirmed on the live Story. 0 credits.
+  Chrome dropped the connection on uploads of 2.4 MB and up; copies of about 1 MB went through (3 of 4 at 720p).
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
