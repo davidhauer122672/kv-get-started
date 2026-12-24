@@ -281,3 +281,17 @@ WATCH (not a lesson)
 - 2026-12-22 · 43.05 Higgsfield credits spent with production off (P-037); balance 98.54.
 - 2026-12-22 · CEC/GTA FB page got 2 posts with empty text at 23:26 UTC (GTA clips disabled Dec 21; not in queue.json).
 - 2026-12-22 · Keyword comments 0 on every channel (12th day).
+
+## Evening review 2026-12-23 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h), TikTok 14-day (per-video views 0 = data gap, 6th night), YouTube unreadable (Windsor quota; NT account sign_in_again); Buffer for 30 posts)
+PROVEN
+- 2026-12-23 · Carousels / "FREE GUIDE" static posts lose to reels on every MSL/GBL channel: 18 of 18 at 0-121 views (12 on Dec 11, P-014; 6 Marketing team
+  carousels Dec 22 at ~23 h: IG 1 and 5, FB 3 and 4, TT 65 and 121) vs duel reels on the same channels (MSL IG 544, GBL IG 1,536, MSL FB 240, GBL FB 189 medians).
+  Use: feed slots go to reels; a free guide is offered inside a reel's comment ask, not posted as a carousel.
+HELD
+- 2026-12-22 · MSL YouTube movement Short (MSL_V03Y 968) vs duel Shorts: still n=1 (YouTube unreadable tonight).
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2026-12-23 · Marketing team booked 4 MSL IG, 3 GBL IG and 3-4 FB/TT posts in one night (Buffer); its 10 PM snack swap reel read MSL IG 176 / 6 s at ~2 h.
+- 2026-12-23 · Higgsfield balance 60.14 (18.10 more off-ledger since the morning plan; 4th day): floor reached (P-040).
+- 2026-12-23 · Keyword comments 0 on every channel (13th day); TikTok per-video views 0 (6th night); YouTube unreadable 2nd night.

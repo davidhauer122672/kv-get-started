@@ -242,3 +242,27 @@ GBL TikTok stays the weakest real candidate (0 followers lifetime; duels hold 6.
 - **Recommendation: WAIT** (rule 2 not met; and the GBL TikTok feed is being handed to the Marketing team on Dec 28: re-judge after Dec 28).
 - **Coloring-book gate (D-089):** 0 subscribers, 0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
 - 2026-12-22 Decision Desk: proposal #9 (GBL TikTok, Dec 23) = **WAIT** (rule 2 not met). D-116 (7).
+
+
+## 2026-12-23 evening review -> proposal for Dec 24: Glow & Brow Lab TikTok (10th night), recommendation WAIT (Decision Desk decides tonight, D-110)
+Ranking, last 7 days (Dec 17-23; Windsor IG/FB 14-day pulls (cache ~24 h), TikTok 14-day account views halved, YouTube unreadable tonight
+(Windsor quota used up; NT account 245865 sign_in_again); follows = net follower change Dec 16 -> Dec 23 rows; keyword DMs 0 on every channel; CEC dormant):
+| channel | views 7d | follows (net) | keyword DMs | follows + DMs per 1k |
+|---|---|---|---|---|
+| MSL YouTube | ~1,400 (Buffer) | +5 (last readable Dec 21) | 0 | ~3.6 |
+| MSL Facebook | ~11,500 impr | +13 (soft; FB rows restate) | 0 | ~1.1 |
+| GBL Facebook | ~1,700 impr | +1 | 0 | ~0.6 |
+| MSL TikTok | ~2,200 | 0 | 0 | 0.00 |
+| **GBL TikTok** | **~3,190** | **0 (0 ever)** | **0** | **0.00** |
+| GBL Instagram | ~19,000 | -1 | 0 | -0.05 |
+| MSL Instagram | ~7,000 | -1 | 0 | -0.14 |
+MSL IG / GBL IG stay tier A (PROVEN duel series; one lost follower each): not candidates. GBL TikTok stays the weakest real candidate.
+- **Three numbers (GBL TT):** 0 followers (net 0), 0 follows per 1,000 views, 0 keyword DMs / clicks per 1,000 views.
+- **Would change:** daily GBL TikTok posts become Nubbin & Tock re-cuts for parents; one bio line + AI line. **Would keep:** name, handle, picture, old posts.
+- **Risk:** ~0 money (0 sales ever); the cartoon is still unproven (every readable episode 0 views: E01-E07, E09 0 at ~15 h); the GBL TikTok feed
+  passes to David's Marketing team on Dec 28 and the Marketing team already books 2-3 GBL TikTok posts a night (Dec 23), so a conversion collides with it.
+- **Evidence rule (convert is right when ALL hold):** (1) GBL TT 7-day follows + DMs per 1k = 0 on >= 2,000 views (MET); (2) at least one Nubbin & Tock
+  episode reads >= 100 views or the channel gains >= 1 subscriber in a readable read (NOT MET); (3) the kids upload route works (MET: NT_E09 went out via
+  Buffer on its day). Otherwise WAIT.
+- **Recommendation: WAIT** (rule 2 not met; re-judge after the Dec 28 Marketing team hand-over, as the Desk ruled Dec 22).
+- **Coloring-book gate (D-089):** 0 readable subscribers, 0 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
