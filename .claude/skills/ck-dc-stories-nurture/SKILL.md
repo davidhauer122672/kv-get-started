@@ -13,7 +13,8 @@ only existing assets (feed videos, frames, text cards). Route: Windsor `instagra
 2. One tip frame reusing that post's text (9:16, centred, inside the safe zone).
 3. One selling frame: approved-fact line + DM keyword ("Comment/DM ENERGY", "DM BROWS") or a **link sticker** with
    custom text ("Shop the stamp"); true urgency only (Part 7); carries #ad and the required lines.
-Frames ~7 s without sound; if audio is used, keep it quiet so the text reads.
+Frames ~7 s, always with sound (David, Dec 23 2026: no silent Stories): the post's own audio, else `system/story/music_bed.m4a`.
+`python3 system/story_sound_check.py FILE` must PASS before posting.
 
 ## 100K follow-up (course conversion rule)
 The day a feed post passes 100K views, post 2 follow-up Stories on that page: (a) "this blew up, here's what I use"

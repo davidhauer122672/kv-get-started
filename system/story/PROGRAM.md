@@ -343,6 +343,17 @@ How it shows up:
   I'll send the link." + the Kit Remodel Build Order link) and pins it for 2 weeks (log the old Dec 13 pin first). The Dec 13 draft email
   to Alex about the bio change: SEND from the RT inbox by the next CRE lead-desk run that can reach it (informational only, no fees).
 
+## Standing rule: no silent Story, ever (David, Dec 23 2026: "The newest my story has no sound. Fix that")
+This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent part of the post-first rule (G-20261222-DAVID-FB-1).
+- Before posting, run `python3 system/story_sound_check.py FRAME...` on the exact files to upload. BLOCK = do not post them.
+- Voice order: (1) David's ElevenLabs "David Hauer" voice; (2) if that account is not open in Chrome, David's own already
+  recorded lines from earlier sets (~/Downloads/story_d*), where the line fits the frame; (3) the owned music bed
+  `system/story/music_bed.m4a` with on-screen text. Never replace the audio with silence and never use another voice as David's.
+- `story_frame_check.py` still applies to voiced frames.
+- After posting, open the live Story, unmute it and confirm the sound plays before logging "posted".
+- ElevenLabs: Chrome was on a new, empty account on Dec 23. The right one lists the "David Hauer"
+  voice (Dec 13, Starter plan); which login it uses is not confirmed. Do not ask David to sign in each day: use steps 2 and 3.
+
 ## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
 - Schedule (kept from CEO T-11, Dec 20): Mon Dec 21 = Build Smart; the Day 7 AMA moves to Sat Dec 26 (answers ride in the Wed Dec 30 Building
   Coastalkey set); Thu Dec 24 Build Smart frame 1 stays the approved stacked hook (G-20261220-DAVID-FB-4, "Treasure Coast homeowner? POV: you
@@ -351,11 +362,11 @@ How it shows up:
 - Tue Dec 22 NEXT RUN (CEO T-11, set 2026-12-22 04:3x ET after the Dec 21 run rendered Day 7 clips but did not post: ElevenLabs signed out):
   post the Property Playbook set below ("Renting your shop or office on the Treasure Coast? Here's when owning starts to make sense.", reply
   OWN). If its voiced set is not ready by 14:00 ET, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set instead
-  (approved G-20261221-DAVID-FB-5), and if no voice is available at all use the silent-frame fallback (G-20261221-DAVID-FB-1): same frames,
-  on-screen text only, no voiceover. Keep frames on local owner topics only (G-20261221-DAVID-FB-3). No prices, rates, financing, tax or legal advice.
+  (approved G-20261221-DAVID-FB-5), and if no voice is available at all use the same frames with on-screen text and the music bed
+  (never silent, see the standing rule above). Keep frames on local owner topics only (G-20261221-DAVID-FB-3). No prices, rates, financing, tax or legal advice.
 - Wed Dec 23 NEXT RUN (CEO T-11, set 2026-12-22 21:4x ET; Dec 22 was the eighth miss, Mac bridge and Chrome offline): post-first rule
-  (G-20261222-DAVID-FB-1): the first time Chrome answers, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set as
-  silent frames (on-screen text only, AI label on rendered clips), then add ONE Building Coastalkey frame with no ask (G-20261222-DAVID-FB-3;
+  (G-20261222-DAVID-FB-1): the first time Chrome answers, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set
+  with sound (standing rule above; on-screen text, AI label on rendered clips), then add ONE Building Coastalkey frame with no ask (G-20261222-DAVID-FB-3;
   the "Reply BUILD" frame moves to Wed Dec 30, only if net follows are positive). The Property Playbook OWN set moves to the next free
   day, Tue Dec 29. No prices, rates, financing, tax or legal advice.
 - Spy refresh Dec 23 (SPY-20261223; ViralHunter only: Chrome dropped before Meta Ad Library, so no Build/Property ad proof today): best Story hooks below.

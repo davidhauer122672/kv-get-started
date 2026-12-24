@@ -3384,7 +3384,7 @@ of the same episode, never a new render); warn "D-108 comment reward GBL FB" = a
   (refill from the numbered duel or a riser double down); log the kill in the review.
 - **GBL FB (GBL-FB-3):** evening slot A/B Dec 23-27, 1 post a night: 21:2x ET on Dec 23, 25, 27; 19:2x ET on Dec 24, 26; same duel family; 24 h impressions
   logged per slot; verdict in the Dec 28 review (Marketing team owns the feed from Dec 28). A booked Marketing team post holds the night (D-116 (2)).
-- **David FB Stories (DAVID-FB-1, DAVID-FB-3):** the first time Chrome answers each day, post the ready silent Story set first; voice later. Wed Dec 23 = one
+- **David FB Stories (DAVID-FB-1, DAVID-FB-3):** the first time Chrome answers each day, post the ready Story set first, always with sound (recorded voice or music bed; story_sound_check.py must PASS; David Dec 23: no silent Stories). Wed Dec 23 = one
   "Building Coastalkey" frame, no ask; the "Reply BUILD" frame waits for Wed Dec 30 and runs only if net follows Dec 23-29 are positive.
 - **David FB snapshot (DAVID-FB-4):** open the Professional dashboard from the header insights icon, after confirming the active profile is David's
   (david.hauer.311); if Chrome is acting as a Page, switch back first; counts only into system/metrics/david_fb_<date>.json.
