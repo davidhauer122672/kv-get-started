@@ -26,7 +26,7 @@ D100 = '2026-12-18'  # D-100 (David Dec 17 1:31 AM): every MSL/GBL video is a cl
 D109 = '2026-12-19'  # D-109 locked creation model (David Dec 18 8:24 PM): viral videos only, no product/#ad/affiliate in MSL/GBL feed posts; one video per page cross-posted to every channel
 D086 = '2026-12-15'  # D-086 hook/emotion/interaction/perfection fields required on new items
 EMOTIONS = {'curiosity', 'surprise', 'relief', 'humor', 'nostalgia', 'belonging', 'pride', 'hope', 'satisfaction'}  # positive pulls only; no fear-mongering or shame
-KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'WINDDOWN', 'RADIANT', 'STRONG', 'YOUTH'}  # UNWIND paused Dec 22 (D-116 (3), CEC = GTA page, dormant);  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
+KEYWORDS_LIVE = {'BROWS', 'ENERGY', 'RADIANT', 'STRONG', 'YOUTH'}  # UNWIND paused Dec 22 (D-116 (3), CEC = GTA page, dormant); WINDDOWN retired as a feed offer Dec 23 (D-119 (6));  # system/checklists/README.md DM automation status (WINDDOWN EverSell IG, UNWIND Meta FB: LIVE Dec 7); SLEEP and CALM-for-CEC not live; RADIANT (GBL NAD+ GLOW angle) LIVE Dec 8; GLOW itself is never offered
 
 def _num(v):
     s = str(v or '0').replace(',', '').strip().upper()

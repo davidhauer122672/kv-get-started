@@ -21,7 +21,10 @@ put any product link behind #ad. The Compendium wins over this file.
    question, e.g. "Thanks for writing! What's the one thing you're struggling with most right now: sleep, energy or
    strength?" (brows/skin on GBL).
 2. **Match.** From their answer, send the ONE free item that fits. Links come from `system/checklists/urls.json`:
-   - MSL sleep → WINDDOWN list
+   - MSL sleep → the free 1-week sleep diary (D-119 (6), Desk Dec 23): "Here's the free sleep diary: it's a post on our
+     profile, save it or screenshot it." The WINDDOWN 7-Night checklist is retired (David Dec 23: the 7-Night Plan is paid).
+     Anyone who comments or DMs WINDDOWN (older first comments still offer "the free 7-night list") gets this same free
+     sleep diary line, never the paid plan as the promised freebie.
    - MSL energy → ENERGY list
    - SA50 strength → STRONG routine (when live)
    - GBL brows → BROWS checklist

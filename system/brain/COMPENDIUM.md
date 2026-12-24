@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v2.9, 2026-12-23) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.0, 2026-12-23) — LIVING DOCUMENT
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -324,7 +324,7 @@ starts #ad, carries the doctor line and the FDA line, ends with the education li
 ## Part 8. Keywords and DM automation
 | page | keyword | sends | status |
 |---|---|---|---|
-| MSL | WINDDOWN | 7-night wind-down list + disclosed NAD+ link | live (EverSell, Instagram) |
+| MSL | WINDDOWN | 7-night wind-down list + disclosed NAD+ link | RETIRED as a feed offer Dec 23 (David: the 7-Night Plan is paid): no new WINDDOWN ask in Coastalkey copy; the DM agent answers WINDDOWN and sleep DMs with the free 1-week sleep diary (D-119 (6)); old first comments stay up; EverSell flow is David's account |
 | MSL | ENERGY | NAD+ link (older trigger) | live, legacy |
 | GBL | BROWS | Solae link (+ 7-day brow checklist) | live (EverSell, Instagram) |
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
@@ -542,6 +542,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.0 | 2026-12-23 | D-119: Decision Desk Dec 23 night: P-039 Marketing team scorecard to Dec 28 (measurement only), P-040 Higgsfield floor reached (0 Coastalkey generations to the reset), CEC-FB-3 re-scope only after the re-theme is logged, Marketing FREE GUIDE wording left to David's team audit, SOUND1 closed (not run), MSL-IG-2 sleep-diary reword applied and 7 held MSL entries released (R09D22 held for an end-card re-cut), WINDDOWN retired as a feed offer (Part 8), kids #10 WAIT | Digital CEO under D-110, Dec 23 |
 | 2.9 | 2026-12-23 | D-118: SRC-024 daily intake; Dec 23 NAD+ long-form DFY batch (interview / pre-hook swaps / never-ever, 4 SRC024-NAD-* refs) under D-109 B; ck-community-coach-rules items 16-17 (AI hashtags, one keyword line) | Digital CEO under D-110, Dec 23 |
 | 2.8 | 2026-12-23 | D-117: David's Dec 22 lower-volume week recorded (production + Flow lane B off; 1 feed post per MSL/GBL channel per night 6 PM-6 AM ET to Dec 27; Marketing team feeds from Dec 28) | David, Dec 22 (scheduled-task changes), recorded by the morning plan |
 | 2.7 | 2026-12-22 | D-116: Decision Desk Dec 22 night: P-037 ledger-row rule, P-038 carousel measurement with Marketing-team guard, UNWIND paused (Part 8), GTA/CEC Page dormant hold, "Remove from profile grid" as the IG web hide, JL1 closed (Joan/Linda alternate, JL2 tags), kids #9 WAIT | Digital CEO under D-110, Dec 22 |

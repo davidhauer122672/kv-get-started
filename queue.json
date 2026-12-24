@@ -14826,18 +14826,19 @@
   "channel": "instagram",
   "slot": "07:20",
   "credits": 6,
-  "caption": "Holiday cookie raid at 10 PM? 🍪\n12 Snack Duels of Christmas, #8. Four late-night swaps our cartoon brains made: clementine slices instead of a tin of frosted cookies, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, and apple slices instead of cheesy nachos.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: after 9 PM my kitchen ___ 👇\nWant all 7 nights? Comment \"WINDDOWN\" 🎁 and we'll DM you our free 7-Night Wind-Down Checklist\nFollow Mind & Sleep Lab: duel #9 tomorrow, a new bedtime swap every night\nAI-generated video.\n#christmassnacks #bedtimesnack #over50 #sleeptips\nGeneral education, not medical advice.",
-  "first_comment": "Holiday cookie raid at 10 PM? 🍪 Cookie tin or clementines, 1 or 2? For a full week of calmer evenings, comment \"WINDDOWN\" and we'll send you the free 7-Night Wind-Down Checklist. Follow so the DM reaches you 🌙",
-  "interaction_ask": "comment: 1 or 2, reward = free 7-Night Wind-Down Checklist by DM (D-108.7)",
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22_up.mp4",
+  "caption": "Holiday cookie raid at 10 PM? 🍪\n12 Snack Duels of Christmas, #8. Four late-night swaps our cartoon brains made: clementine slices instead of a tin of frosted cookies, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, and apple slices instead of cheesy nachos.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: after 9 PM my kitchen ___ 👇\nWhich swap would you keep, 1 or 2? Comment your pick and we'll DM you our free 1-week sleep diary.\nFollow Mind & Sleep Lab: a new bedtime swap every night\nAI-generated video.\n#christmassnacks #bedtimesnack #over50 #sleeptips\nGeneral education, not medical advice.",
+  "first_comment": "Holiday cookie raid at 10 PM? 🍪 Cookie tin or clementines, 1 or 2? Comment your pick and we'll DM you our free 1-week sleep diary. Follow so the DM reaches you 🌙",
+  "interaction_ask": "comment: 1 or 2, reward = free 1-week sleep diary by DM (D-108.7, D-119 (6))",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22x_up.mp4",
   "platforms": {
-   "instagram": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "instagram": "pending"
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
    "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night",
-   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending"
+   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); IG file swapped to the d22x cut (end card \"Which swap is hardest for you?\"; the d22 IG end card says \"free wind-down list\", which no DM sends now); released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -14917,17 +14918,18 @@
   "slot": "13:20",
   "credits": 0,
   "crosspost_of": "MSL_W22",
-  "caption": "Raiding the holiday cookie tin at 10 PM? 🍪\n12 Snack Duels of Christmas, #8: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of cheesy nachos.\nCookie tin or clementines: which one wins at your house after dinner? Tell us below 👇\nFollow Mind & Sleep Lab: a new bedtime swap every night\nGrab the free wind-down checklist over on Instagram: just comment WINDDOWN at @mindandsleep.lab\nAI-generated video.\n#christmassnacks #bedtimehabits #over50women\nGeneral education, not medical advice.",
-  "interaction_ask": "comment: which swap is hardest (FB has no DM route; WINDDOWN pointer to IG, MSL-FB-5)",
+  "caption": "Raiding the holiday cookie tin at 10 PM? 🍪\n12 Snack Duels of Christmas, #8: clementine slices instead of a cookie tin, warm milk instead of marshmallow cocoa, walnuts instead of salty pretzels, apple slices instead of cheesy nachos.\nCookie tin or clementines: which one wins at your house after dinner? Tell us below 👇\nFollow Mind & Sleep Lab: a new bedtime swap every night\nWhich swap would you keep, 1 or 2? Our free 1-week sleep diary is on our Page: save it tonight.\nAI-generated video.\n#christmassnacks #bedtimehabits #over50women\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: which swap you would keep (FB has no DM route; sleep diary is a Page post, D-119 (6))",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22x_up.mp4",
   "platforms": {
-   "facebook": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "facebook": "pending"
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
    "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night",
-   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending"
+   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15005,19 +15007,20 @@
   "slot": "18:20",
   "credits": 0,
   "crosspost_of": "MSL_W22",
-  "caption": "holiday cookie raid at 10 PM? 🍪 Snack Duel of Christmas #8: 1 = the cookie tin, 2 = clementines. then marshmallow cocoa or warm milk. 1 or 2? #9 tomorrow. AI-generated video. #christmassnacks #sleeptok #over50 General education, not medical advice.",
-  "caption_tiktok": "holiday cookie raid at 10 PM? 🍪 Snack Duel of Christmas #8: 1 = the cookie tin, 2 = clementines. then marshmallow cocoa or warm milk. 1 or 2? #9 tomorrow. AI-generated video. #christmassnacks #sleeptok #over50 General education, not medical advice. Follow for Snack Duel #9 tomorrow 🌙",
+  "caption": "holiday cookie raid at 10 PM? 🍪 Snack Duel of Christmas #8: 1 = the cookie tin, 2 = clementines. then marshmallow cocoa or warm milk. 1 or 2? AI-generated video. #christmassnacks #sleeptok #over50 General education, not medical advice.",
+  "caption_tiktok": "holiday cookie raid at 10 PM? 🍪 Snack Duel of Christmas #8: 1 = the cookie tin, 2 = clementines. then marshmallow cocoa or warm milk. 1 or 2? AI-generated video. #christmassnacks #sleeptok #over50 General education, not medical advice. Follow for a new snack duel every night 🌙",
   "interaction_ask": "comment: 1 or 2",
   "tt_note": "G-20261221-MSL-TT-1 (Brain change): 10 s numbered countdown cut of the same episode, first 2 duels",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_W22_d22t_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_W22_d22t_up.mp4",
   "platforms": {
-   "tiktok": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "tiktok": "pending"
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
    "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night",
-   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending"
+   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); TT copy had no WINDDOWN; dropped the stale \"#9 tomorrow\"; released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15179,16 +15182,17 @@
   "channel": "instagram",
   "slot": "19:20",
   "credits": 0,
-  "caption": "Fridge raid right before bed again? 🍌\nThe 3 lighter picks, reshuffled: a banana instead of a bowl of ice cream, pumpkin seeds instead of sour gummies, and warm oats instead of spicy wings.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: right before bed, my fridge ___ 👇\nComment \"WINDDOWN\" 🎁 for our free 7-Night Wind-Down Checklist, sent straight to your DMs\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#fridgeraid #eveningsnack #over50 #sleeptips\nGeneral education, not medical advice.",
-  "first_comment": "Ice cream or a banana at your house, 1 or 2? 🍌 Comment \"WINDDOWN\" and the free 7-Night Wind-Down Checklist lands in your DMs. Follow first so it gets to you 🌙",
-  "interaction_ask": "comment: 1 or 2, reward = free 7-Night Wind-Down Checklist by DM (D-108.7)",
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22_up.mp4",
+  "caption": "Fridge raid right before bed again? 🍌\nThe 3 lighter picks, reshuffled: a banana instead of a bowl of ice cream, pumpkin seeds instead of sour gummies, and warm oats instead of spicy wings.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: right before bed, my fridge ___ 👇\nWhich swap would you keep, 1 or 2? Comment your pick and we'll DM you our free 1-week sleep diary.\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#fridgeraid #eveningsnack #over50 #sleeptips\nGeneral education, not medical advice.",
+  "first_comment": "Ice cream or a banana at your house, 1 or 2? 🍌 Comment your pick and we'll DM you our free 1-week sleep diary. Follow first so it gets to you 🌙",
+  "interaction_ask": "comment: 1 or 2, reward = free 1-week sleep diary by DM (D-108.7, D-119 (6))",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22x_up.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22x_up.mp4",
   "platforms": {
-   "instagram": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "instagram": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); IG file swapped to the d22x cut (end card without \"free wind-down list\"); released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15261,15 +15265,16 @@
   "slot": "07:20",
   "credits": 0,
   "crosspost_of": "MSL_D22",
-  "caption": "Standing at the open fridge right before bed? 🍌\nThree lighter picks: a banana over ice cream, pumpkin seeds over sour gummies, warm oats over spicy wings.\nWhich one could you actually stick to? Tell us below 👇\nFollow Mind & Sleep Lab for a new bedtime swap every night\nOur free 7-Night Wind-Down Checklist lives on Instagram: comment WINDDOWN at @mindandsleep.lab and it lands in your DMs\nAI-generated video.\n#fridgeraid #bedtimehabits #over50women\nGeneral education, not medical advice.",
-  "interaction_ask": "comment: which swap you could stick to (FB has no DM route; WINDDOWN pointer to IG, MSL-FB-5)",
+  "caption": "Standing at the open fridge right before bed? 🍌\nThree lighter picks: a banana over ice cream, pumpkin seeds over sour gummies, warm oats over spicy wings.\nWhich one could you actually stick to? Tell us below 👇\nFollow Mind & Sleep Lab for a new bedtime swap every night\nWhich swap would you keep, 1 or 2? Our free 1-week sleep diary is on our Page: save it tonight.\nAI-generated video.\n#fridgeraid #bedtimehabits #over50women\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: which swap you could stick to (FB has no DM route; sleep diary is a Page post, D-119 (6))",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22x_up.mp4",
   "platforms": {
-   "facebook": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "facebook": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15348,10 +15353,11 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_D22_d22t_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_D22_d22t_up.mp4",
   "platforms": {
-   "tiktok": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "tiktok": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); TT copy had no WINDDOWN; released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15423,16 +15429,17 @@
    "script": "No voice. Hook box whole video, one bar per 5 s, end card last 3 s.",
    "sales_tactic": "comment 1 or 2 for the free 7-Night Wind-Down Checklist by DM; no product (D-109)"
   },
-  "caption": "Wired at bedtime again? ☕\nPick the brain that looks like you: a warm caffeine-free mug instead of cola, chamomile instead of a late coffee, and tart cherries instead of an energy drink.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: at 10 PM my brain ___ 👇\nType \"WINDDOWN\" below 🎁 and we'll DM you our free 7-Night Wind-Down Checklist\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#eveningroutine #bedtimehabits #over50 #sleeptips\nGeneral education, not medical advice.",
-  "first_comment": "Still buzzing at 10 PM? ☕ 1 = the cola, 2 = a warm caffeine-free mug. Comment \"WINDDOWN\" for the free 7-Night Wind-Down Checklist by DM (follow first so it lands) 🌙",
-  "interaction_ask": "comment: 1 or 2, reward = free 7-Night Wind-Down Checklist by DM (D-108.7)",
+  "caption": "Wired at bedtime again? ☕\nPick the brain that looks like you: a warm caffeine-free mug instead of cola, chamomile instead of a late coffee, and tart cherries instead of an energy drink.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: at 10 PM my brain ___ 👇\nWhich swap would you keep, 1 or 2? Comment your pick and we'll DM you our free 1-week sleep diary.\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#eveningroutine #bedtimehabits #over50 #sleeptips\nGeneral education, not medical advice.",
+  "first_comment": "Still buzzing at 10 PM? ☕ 1 = the cola, 2 = a warm caffeine-free mug. Comment your pick and we'll DM you our free 1-week sleep diary (follow first so it lands) 🌙",
+  "interaction_ask": "comment: 1 or 2, reward = free 1-week sleep diary by DM (D-108.7, D-119 (6))",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R22_d22_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R22_d22_up.mp4",
   "platforms": {
-   "instagram": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "instagram": "hold: Decision Desk 2026-12-23 D-119 (6): captions reworded, but the only file (MSL_R22_d22_up) ends on an on-screen \"free wind-down list\" card; release after a 0-credit end-card re-cut (production/improvement shift) to \"Comment 1 or 2 for the free sleep diary\""
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); still HELD: on-screen end card needs a 0-credit re-cut"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15503,15 +15510,16 @@
   "channel": "facebook",
   "slot": "20:20",
   "credits": 20,
-  "caption": "Couch by 4 PM, legs heavy, energy gone? 🛋️\nJoan's 12-minute living-room routine, low impact, no equipment:\n1. Side steps with arm swings\n2. Knee lifts with a soft arm punch\n3. Marching in place\nGo at your own pace and keep one hand near a chair if you need it.\nPlus 3 habits: morning light by a window, a glass of water before coffee, the same bedtime every night.\nWhat gets you off the couch at 4 PM? Tell us below 👇\nFollow Mind & Sleep Lab: tomorrow brings another 12-minute living-room move\nEvenings next? The free wind-down list is one comment away: WINDDOWN on @mindandsleep.lab (Instagram)\nAI-generated video. Joan is an AI character.\n#over50fitness #lowimpactworkout #energyhabits\nGeneral education, not medical advice.",
-  "interaction_ask": "comment: what gets you off the couch at 4 PM (FB has no DM route; WINDDOWN pointer to IG)",
+  "caption": "Couch by 4 PM, legs heavy, energy gone? 🛋️\nJoan's 12-minute living-room routine, low impact, no equipment:\n1. Side steps with arm swings\n2. Knee lifts with a soft arm punch\n3. Marching in place\nGo at your own pace and keep one hand near a chair if you need it.\nPlus 3 habits: morning light by a window, a glass of water before coffee, the same bedtime every night.\nWhat gets you off the couch at 4 PM? Tell us below 👇\nFollow Mind & Sleep Lab: tomorrow brings another 12-minute living-room move\nEvenings next? Our free 1-week sleep diary is on our Page: save it tonight.\nAI-generated video. Joan is an AI character.\n#over50fitness #lowimpactworkout #energyhabits\nGeneral education, not medical advice.",
+  "interaction_ask": "comment: what gets you off the couch at 4 PM (FB has no DM route; sleep diary is a Page post, D-119 (6))",
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T22_d22x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T22_d22x_up.mp4",
   "platforms": {
-   "facebook": "hold: CEO T-07 2026-12-23 free WINDDOWN/7-Night offer retired (David Dec 23 paid-plan rule); release to pending after G-20261223-MSL-IG-2 reword"
+   "facebook": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); released to pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
