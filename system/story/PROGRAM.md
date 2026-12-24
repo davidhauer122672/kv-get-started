@@ -241,6 +241,24 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
 - Dec 23 21:57-22:03 ET: Day 7 set reposted WITH SOUND (David: "The newest my story has no sound. Fix that"). Same 4 frames,
   David's earlier recorded lines + the owned music bed, Public, AI label on; sound confirmed on the live Story. 0 credits.
   Chrome dropped the connection on uploads of 2.4 MB and up; copies of about 1 MB went through (3 of 4 at 720p).
+- Dec 24 18:35 ET: Day 8 posted (Thu, Build Smart, arc "introduce"; approved stacked hook G-20261220-DAVID-FB-4; Christmas Eve,
+  no offer beyond CHECKLIST; 4 frames, Public, AI label on every frame, sound confirmed on the live Story: unmuted, audio decoding).
+  ElevenLabs in Chrome still opens onboarding (no "David Hauer" voice) -> voice order step 2: David's own recorded lines from
+  story_d2 (vc1, vc2, f3_vo) and story_d5 (vc_c4), each on the clip it was voiced for (lip sync kept), owned music bed under.
+  F1 10.5 s d2 c1 (7.0 s) + s1 push-in: "Treasure Coast homeowner? POV: you hired a construction PM..." -> "...before you add
+  on or gut a condo, we lock THIS in first." (voice: "Treasure Coast homeowners: before you add on or gut a condo, lock this in
+  first.") · F2 10.5 s d2 c2 (7.4 s) + s2 push-in: "STEP 1 Permits + inspection schedule: set BEFORE demo day." -> "Miss one
+  inspection and you could be opening up finished walls." + general-info line · F3 15 s credentials card (trades since 1985,
+  Construction PM since 2019, OSHA 30, FL CAM, EPA stormwater inspector, beach-condo renos to ~$2.5M builds), f3_vo at 1.03x +
+  opportunity line "Got a project like this planned for 2027? Always open to working together." · F4 10.5 s d5 c4 (7.4 s) + s3
+  push-in: "Doing a remodel? 12 steps in the order the pros do them" -> "Reply CHECKLIST and I'll send it over." (the one soft
+  CTA) + "Merry Christmas Eve from the Treasure Coast".
+  Checks: story_sound_check.py PASS x4 (mean -18.1/-17.7/-19.0/-18.3 dB); story_frame_check.py PASS x4 (10.5/10.5/15.0/10.5 s).
+  Files ~/Downloads/story_d8 (sF1-sF4, ~1-1.4 MB each). Flow: 0 credits (no new clips; Flow MCP awaiting sign-in).
+  Friend requests: none pending. Comments on David's posts/Stories: none new (notifications: page reels, a GBL follow).
+  Messenger behind the chat-restore PIN (not entered); previews show no CHECKLIST reply (unread: Ember Pasquini "How are you
+  doing", personal). Followers 808 (804 on Dec 23). Facebook was acting as The Catch After 50; switched to David for posting,
+  then back.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
