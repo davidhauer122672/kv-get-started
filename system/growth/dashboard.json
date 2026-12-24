@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-23T22:50:03+00:00",
+ "updated": "2026-12-24T21:31:28+00:00",
  "channels": [
   {
    "agent": "cg-msl-ig",
    "channel": "MSL Instagram",
    "followers": 90,
-   "views_7d": 7777,
-   "views_prev_7d": 9394,
-   "top_post": "snack duel #6 DhK5QbRhvc9 1,655 views"
+   "views_7d": 8284,
+   "views_prev_7d": 9274,
+   "top_post": "Marketing reel DhT3XzZhUOA 1,155 views (our best: duel DhK5QbRhvc9 1,656)"
   },
   {
    "agent": "cg-msl-tt",
    "channel": "MSL TikTok",
    "followers": 2,
-   "views_7d": 2322,
-   "views_prev_7d": 3280,
-   "top_post": "Snack Duel #5 7720448875785358606 326 reach"
+   "views_7d": 2055,
+   "views_prev_7d": 3243,
+   "top_post": "Snack Duel #5 326 reach"
   },
   {
    "agent": "cg-msl-fb",
    "channel": "MSL Facebook",
    "followers": 78,
-   "views_7d": 12612,
-   "views_prev_7d": 2590,
-   "top_post": "MSL_X22_FA19 'Kitchen raid at 10 PM again?' 5,114 viewers"
+   "views_7d": 12251,
+   "views_prev_7d": 2945,
+   "top_post": "X22 swap duel 5,114 viewers"
   },
   {
    "agent": "cg-msl-yt",
    "channel": "MSL YouTube",
    "followers": 7,
-   "views_7d": 4492,
-   "views_prev_7d": 3390,
-   "top_post": "4GXr2Y65N_c 968 views (top public)"
+   "views_7d": 4129,
+   "views_prev_7d": 3657,
+   "top_post": "4GXr2Y65N_c 972 views"
   },
   {
    "agent": "cg-gbl-ig",
    "channel": "GBL Instagram",
    "followers": 36,
-   "views_7d": 20804,
-   "views_prev_7d": 68134,
-   "top_post": "DhBPPzsqGli 3,353 views"
+   "views_7d": 16199,
+   "views_prev_7d": 51176,
+   "top_post": null
   },
   {
    "agent": "cg-gbl-tt",
    "channel": "GBL TikTok",
    "followers": 0,
-   "views_7d": 3484,
-   "views_prev_7d": 3411,
-   "top_post": "7720062370726333727 'pluck it or let it grow?' 331 reach"
+   "views_7d": 3282,
+   "views_prev_7d": 3423,
+   "top_post": "7720062370726333727 331 reach"
   },
   {
    "agent": "cg-gbl-fb",
    "channel": "GBL Facebook",
-   "followers": 1,
-   "views_7d": 2534,
-   "views_prev_7d": 2950,
-   "top_post": "'Brows looking drawn on lately?' duel Dec 17 233 impr"
+   "followers": 2,
+   "views_7d": 2060,
+   "views_prev_7d": 3041,
+   "top_post": "duels 221-233 impressions"
   },
   {
    "agent": "cg-gbl-yt",
@@ -63,19 +63,19 @@
    "followers": null,
    "views_7d": null,
    "views_prev_7d": null,
-   "top_post": "legacy 'too old for a red sweater' 137 lifetime (Buffer); NT episodes 0"
+   "top_post": "E01 Sneeze Cookie 2 views"
   },
   {
    "agent": "cg-cec-fb",
-   "channel": "GTA 6 Moments / CEC Facebook",
+   "channel": "GTA/CEC Facebook",
    "followers": 1,
-   "views_7d": 273,
-   "views_prev_7d": 1380,
-   "top_post": "Dec 17 GTA reel 246 impr"
+   "views_7d": 35,
+   "views_prev_7d": 1311,
+   "top_post": null
   },
   {
    "agent": "cg-david-fb",
-   "channel": "David FB profile",
+   "channel": "David Facebook profile",
    "followers": null,
    "views_7d": null,
    "views_prev_7d": null,
@@ -84,340 +84,300 @@
  ],
  "proposals": [
   {
-   "id": "G-20261223-CEC-FB-1",
-   "agent": "cg-cec-fb",
-   "lane": "BRAND & IMAGE (input for David's Marketing team)",
-   "action": "Add a read-only note to the Marketing team hand-off (no Page or Buffer edit by any Coastalkey run): (a) their Dec 29 8 PM ET carousel is still status DRAFT in Buffer, so it will not publish unless they queue it; (b) all 6 images have empty ",
-   "target": "target: Marketing team has the 4 facts before Dec 29; 0 Coastalkey touches on the Page",
-   "status": "BRAIN-OK (note only; no Page or Buffer edit, D-116 (2)/(4))"
-  },
-  {
-   "id": "G-20261223-CEC-FB-2",
+   "id": "G-20261224-CEC-FB-1",
    "agent": "cg-cec-fb",
    "lane": "GROWTH (BOLD, measurement only)",
-   "action": "Freeze today's Page baseline as the \"The Catch\" day-0 and measure the re-theme from its first post: 1 follower, 273 impr / 7 d, 0 follows since Dec 10, 0 reactions/clicks on 15 posts; from the first Catch post EMBER's daily scoreboard repor",
-   "target": "target: baseline row logged Dec 23; first Catch-post read within 24 h of publish",
-   "status": "BRAIN-OK (measurement only)"
+   "action": "Book the first \"The Catch\" launch read now: if the Marketing team queues their carousel for 2026-12-30 01:00 UTC, EMBER reads Windsor post + page rows at +24 h (Dec 31 ~01:00 UTC) and +72 h and reports against the frozen day-0 (1 follower, 273 impr / 7 d): pos",
+   "target": "target: +24 h and +72 h reads logged in EMBER's reports; 0 Page touches",
+   "status": "BRAIN-OK (measurement only; dormant hold stands)"
   },
   {
-   "id": "G-20261223-CEC-FB-3",
+   "id": "G-20261224-CEC-FB-2",
    "agent": "cg-cec-fb",
-   "lane": "DEVELOPMENT (for when David lifts the hold)",
-   "action": "Once the re-theme is logged done: re-scope this agent from \"Calm Evening Club / GTA 6 Moments\" to \"The Catch After 50\" (retire GTA metrics and the Calm Evening Club label in the agent file), and offer the Marketing team the 50+ hook type fr",
-   "target": "target: agent re-scoped within 24 h of the hold lifting; format offered, not imposed",
-   "status": "BRAIN-CHANGE: draft the agent re-scope in build_growth.py only after reports/log.md logs the re-theme done; new channel identity = David's direction (Part 0.3) · DAVID-ONLY (executive: channel re-scope)"
+   "lane": "BRAND & IMAGE (input for David's Marketing team)",
+   "action": "Append one dated status line to the existing read-only hand-off note system/growth/handoff/cec_fb.md: \"Dec 24 21:25 UTC: Buffer item 6b2b070ca7f3c175859e2f7c still status draft (will not publish Dec 29 8 PM ET unless queued); alt text still empty on 6/6 images",
+   "target": "target: Marketing team has a current status line before Dec 29; 0 Coastalkey touches",
+   "status": "BRAIN-OK (read-only note in handoff/cec_fb.md)"
   },
   {
-   "id": "G-20261223-DAVID-FB-1",
+   "id": "G-20261224-CEC-FB-3",
+   "agent": "cg-cec-fb",
+   "lane": "DEVELOPMENT (input only, for the Marketing team)",
+   "action": "Add to the hand-off note, as an offer they may ignore: the age call-out hook TYPE proven on our 50+ audience (SPY-20261224-7, 50 d ad; SPY-20261224-X1, 237K in 11 d) for a later Catch post, in our own words and without a fake first-person story, e.g. \"Over 50?",
+   "target": "target: format offered once in the note, not imposed",
+   "status": "BRAIN-OK (input only; own words, no invented first-person story, no fear bait)"
+  },
+  {
+   "id": "G-20261224-DAVID-FB-1",
    "agent": "cg-david-fb",
    "lane": "GROWTH (BOLD)",
-   "action": "Profile hand-back rule: every Chrome run that switches Facebook to a Page (GTA 6 Moments, the MSL/GBL/CEC Page tasks, the Page contact-info task) switches back to David's profile (facebook.com/david.hauer.311) as its LAST step and logs \"act",
-   "target": "David Story 6 of 6 days Dec 24-29; non-null snapshot 6 of 6; follows back to >= 4/day",
-   "status": "BRAIN-CHANGE: rule binds Coastalkey runs only (David's own scheduled tasks are never edited); the Story run switches to David only when no other task is mid-run in that Chrome (D-110 (4))"
+   "action": "Follower-count identity check: every Coastalkey Chrome run that reads or posts for David first opens facebook.com/professional_dashboard/profile_insights/audience/ and goes on only if Total followers is >= 700 (David: 800 on Dec 20). Otherwise it logs \"identit",
+   "target": "David identity confirmed and a non-null snapshot 6 of 6 days Dec 25-30; the last task that left Chrome on another identity named in the logs by Dec 26",
+   "status": "BRAIN-OK (read check before any David read/post; hand-back rule stays)"
   },
   {
-   "id": "G-20261223-DAVID-FB-2",
-   "agent": "cg-david-fb",
-   "lane": "REVENUE",
-   "action": "Move the CHECKLIST verdict date from fixed Dec 28 to \"5 full days after the pinned post goes live\" (G-20261220-DAVID-FB-2), and post the pin in the same David-profile Chrome window as the first Story (pin first, Story second: one switch, tw",
-   "target": "pin live by Dec 25; kit_checklist_signups >= 3 within 5 days of the pin",
-   "status": "BRAIN-OK"
-  },
-  {
-   "id": "G-20261223-DAVID-FB-3",
+   "id": "G-20261224-DAVID-FB-2",
    "agent": "cg-david-fb",
    "lane": "DEVELOPMENT",
-   "action": "Answer the competitor move on Wed Dec 30 if the gate passes: the conditional ask frame uses the spy-proven \"Reply EDITOR and I'll tell you what I use\" (SPY-20261223-2, 6.32 comments/1k on 72K) instead of \"Reply BUILD\". It runs only if net f",
-   "target": ">= 5 EDITOR replies on Dec 30; unfollows that day not above the 7 d average",
-   "status": "BRAIN-OK (gate kept; plain tool names, no links, no income claims)"
+   "action": "Settle the Dec 30 keyword: change approved G-20261223-DAVID-FB-3 from \"Reply EDITOR\" to \"Reply STUDIO and I'll show you the brief\", which PROGRAM.md already lists as the main ask. The net-follows > 0 gate stays, there is no ask if the snapshot is null, and the",
+   "target": ">= 5 STUDIO replies Dec 30 if the gate passes; unfollows that day not above the 7 d average",
+   "status": "BRAIN-CHANGE: STUDIO only if PROGRAM.md and the spy row confirm the 49/1k figure; the net-follows gate, AI label and no-links/no-income-claims rules stay"
   },
   {
-   "id": "G-20261223-DAVID-FB-4",
+   "id": "G-20261224-DAVID-FB-3",
+   "agent": "cg-david-fb",
+   "lane": "REVENUE",
+   "action": "Count CHECKLIST replies without Messenger: when the Story run is on David's profile after posting tonight's set (and on each later ask night), it opens the live Story's viewer sheet read-only at about +4 h. It logs viewers and the number of replies or reaction",
+   "target": "a reply count logged for 100% of ask nights from Dec 24; >= 3 CHECKLIST replies on Dec 24",
+   "status": "BRAIN-OK (read-only viewer sheet; no Messenger)"
+  },
+  {
+   "id": "G-20261224-DAVID-FB-4",
    "agent": "cg-david-fb",
    "lane": "BRAND & IMAGE",
-   "action": "Tonight's no-ask Building Coastalkey frame uses the spy hook line only (\"This is the one screen I edit 21 videos a day from.\") on one screen frame. If it misses tonight, it is NOT carried to Thu: Thu Dec 24 stays Build Smart (missed-day rul",
-   "target": "F1 >= 18 at 4.5 h if posted",
-   "status": "BRAIN-OK"
+   "action": "Log the Dec 23 Story: add the missing posts_log.csv row (FB_STORY, Day 7, posted 18:40 ET silent, plus the re-post with sound when David's session confirms it). Then F1-F4 views can be graded at the next David read",
+   "target": "row present by Dec 25; Dec 23 F1 graded at the next valid read",
+   "status": "BRAIN-OK (log row only; real times only)"
   },
   {
-   "id": "G-20261223-GBL-FB-1",
+   "id": "G-20261224-GBL-FB-1",
    "agent": "cg-gbl-fb",
    "lane": "GROWTH (BOLD)",
-   "action": "Make every one of the 4 remaining D-117 nights (Dec 24-27) a duel night: the posting runner fills the single GBL FB feed slot from the approved unposted duel queue (GBL_D22_FA22 first, then any rendered GBL duel not yet on FB, same file nev",
-   "target": "4 of 4 nights posted as duels; >= 800 page impr Dec 24-27 (stretch 1,000) vs 290 Dec 21-23; follows >= 1 (stretch 3)",
-   "status": "BRAIN-OK (the draft-vs-booked reading of D-116 (2) is a Decision Desk ruling tonight; never touch Marketing drafts)"
+   "action": "Two guards for the last 3 D-117 nights: (a) TONIGHT the posting runner does NOT post GBL_D22_FA22 on FB, because the Marketing post 6b2d81c6799bc4be8f3a52fd is scheduled Dec 25 02:15 and holds the night (D-116 (2), never 2 feed posts a night); (b) Dec 25-27 th",
+   "target": "0 nights with 2 GBL FB feed posts Dec 24-27; >= 1 duel out Dec 25 night with >= 190 unique at 24 h (stretch 230); follows 3 by Dec 28 (stretch 4)",
+   "status": "BRAIN-OK (booked Marketing post holds the night; re-read Buffer 30 min before)"
   },
   {
-   "id": "G-20261223-GBL-FB-2",
+   "id": "G-20261224-GBL-FB-2",
+   "agent": "cg-gbl-fb",
+   "lane": "BRAND & IMAGE",
+   "action": "Amend the G-20261223-GBL-FB-4 result in approved.md: Buffer 6b2b21d0df7e69e734a3b233 = GBL_S1222 (Coastalkey Story run, 23:52 UTC per posts_log), not an ownerless native post. Because it is ours, the Story run uses the approved text from G-20261221-GBL-FB-2(a)",
+   "target": "approved.md row corrected Dec 24; 3 of 3 GBL FB Stories Dec 25-27 carry the IG BROWS line + AI line; first FB-sourced BROWS comment on IG by Jan 4",
+   "status": "BRAIN-OK (record corrected in approved.md tonight; Story text swap 0 credits; verify on-screen AI label)"
+  },
+  {
+   "id": "G-20261224-GBL-FB-3",
    "agent": "cg-gbl-fb",
    "lane": "REVENUE (input for Marketing team, Dec 28+)",
-   "action": "Hand David's Marketing team a 1-page GBL FB data card (system/growth/handoff/gbl_fb_marketing_inputs.md, written by the Brain; their Buffer drafts are never edited): (1) format results on this Page (duels median 190 vs carousels 4-23, lists",
-   "target": "Marketing team receives the card by Dec 27; their first Dec 28+ GBL FB week >= 1,300 impr (stretch 2,000); first FB-sourced BROWS comment on IG by Jan 4",
-   "status": "BRAIN-CHANGE: one shared folder system/growth/handoff/<channel>.md for every Marketing team input note; input only"
+   "action": "Add 3 lines to system/growth/handoff/gbl_fb.md (input only, their posts never edited): (1) two feed posts in one night split reach: Dec 23 night 135 vs 11; (2) their captions say the paid 30-Day Soft-Brow Plan and the free 7-day guide are \"linked on our Page\"/",
+   "target": "Marketing team has the card by Dec 27; their first week (Dec 28 - Jan 3) >= 1,300 impr (stretch 2,000), 1 feed post a night",
+   "status": "BRAIN-OK (input only; their posts never edited)"
   },
   {
-   "id": "G-20261223-GBL-FB-3",
-   "agent": "cg-gbl-fb",
-   "lane": "DEVELOPMENT",
-   "action": "Score the A/B on unique viewers at 24 h with a fixed table in ck-ana-experiments: Dec 23 (21:2x), Dec 24 (19:2x), Dec 25 (21:2x), Dec 26 (19:2x), Dec 27 (21:2x), each row = post id, slot, part N, 24 h unique, follows; nights where a Marketi",
-   "target": "table complete Dec 28; winner >= 200 unique at 24 h (stretch 250) handed to the Marketing team in FB-2",
-   "status": "BRAIN-OK"
-  },
-  {
-   "id": "G-20261223-GBL-FB-4",
-   "agent": "cg-gbl-fb",
-   "lane": "BRAND & IMAGE",
-   "action": "Trace-only: name the owner of the captionless 11 s video sent \"via network\" to the GBL FB channel Dec 22 23:51 UTC (Buffer 6b2b21d0df7e69e734a3b233) and confirm it is a Story with the AI label on-screen; if it is a feed reel with no AI-gene",
-   "target": "owner + post type logged by Dec 24; 0 unlabeled AI items on the Page",
-   "status": "BRAIN-CHANGE: trace only; a caption edit only if the post is Coastalkey-owned (Marketing posts are never edited, D-116 (2))"
-  },
-  {
-   "id": "G-20261223-GBL-IG-1",
+   "id": "G-20261224-GBL-IG-1",
    "agent": "cg-gbl-ig",
    "lane": "GROWTH (BOLD)",
-   "action": "Run P-038 at 24 h (22:15 ET tonight) for GBL IG, as written. If no Marketing team post is booked on GBL IG tonight, give tonight's single slot to the best approved unpublished duel (GBL_D22, else GBL_W22) at 20:20 ET, and move the Brow Resc",
-   "target": ">= 1,300 views at 24 h on tonight's duel (stretch 2,000), and Dec 23-24 daily views back above 1,500",
-   "status": "BRAIN-CHANGE: drop \"move the Brow Rescue carousel to Stories\" (Marketing posts are never moved or re-used, D-116 (2)); the rest stands"
+   "action": "Tonight's GBL IG night is held: Buffer shows a Marketing team Reel booked on GBL IG, 6b2d81c617c09749fe1c5730 \"Brows gone by lunch?\" (16 s), due 21:15 ET Dec 24, created 15:34 ET, i.e. after the 07:43 ET morning read that said \"no Marketing post tonight\". So G",
+   "target": "0 nights with 2 GBL IG feed posts Dec 24-27; >= 1 duel posted Dec 25-27 with >= 1,300 views at 24 h (stretch 2,000) and that day back above 1,500 views",
+   "status": "BRAIN-OK (1 feed post/night; Buffer read 18:00 ET; unscheduled-draft nights wait for the Desk)"
   },
   {
-   "id": "G-20261223-GBL-IG-2",
-   "agent": "cg-gbl-ig",
-   "lane": "DEVELOPMENT (input for the Marketing team, Dec 28+)",
-   "action": "Give David's Marketing team a 1-page \"GBL IG what works\" evidence pack as input, not a Coastalkey plan: (a) the A01 two-side duel shell is the only proven feed format (last 8 duels 1,300-2,004, median ~1,576); (b) non-duels on this page ran",
-   "target": "the team's first GBL IG week holds >= 1,000 median views per post (stretch: matches the 1,576 duel median)",
-   "status": "BRAIN-CHANGE: file at system/growth/handoff/gbl_ig.md; input only"
-  },
-  {
-   "id": "G-20261223-GBL-IG-3",
+   "id": "G-20261224-GBL-IG-2",
    "agent": "cg-gbl-ig",
    "lane": "GROWTH",
-   "action": "For the queued duels that post Dec 24-27, apply the two approved caption lines that never shipped, as caption-only edits before posting (0 renders): \"Send this to the friend who still over-plucks\" and, on 2 of them, \"Save this for tomorrow'",
-   "target": ">= 1 share/1k on Dec 24-27 duels (stretch 2/1k); >= 2 saves/1k on the 2 save-line posts",
-   "status": "BRAIN-OK (caption-only, own queued items)"
+   "action": "Caption-only, no render: on the Dec 25 duel (GBL_W22), make caption line 1 the spy-proven time-stamp hook \"Brows frizzy by 7:42 AM? ❄️\" in our own words (the on-screen hook stays as rendered); keep the send line and the save line from GBL-IG-3",
+   "target": "GBL_W22 >= 1,600 views at 24 h (above the 1,597 duel median; stretch 2,100 = part 7)",
+   "status": "BRAIN-CHANGE: own-words time-stamp hook on caption line 1 only; no copied competitor line; on-screen hook unchanged"
   },
   {
-   "id": "G-20261223-GBL-IG-4",
+   "id": "G-20261224-GBL-IG-3",
    "agent": "cg-gbl-ig",
-   "lane": "BRAND & IMAGE",
-   "action": "Use \"Remove from profile grid\" (the D-116 IG web hide, reversible, nothing deleted) on the off-format GBL IG posts that ran 75-149. In Dec 16-22 that is 6 posts: RADIANT Dg_ahoUBvWg 122, DhEkNZKh5jm 75 and DhHI7SKQWtz (Linda) 125; DhJtxQrRp",
-   "target": "profile follow rate up from ~0 to >= 0.5 follows/1k views by Dec 30",
-   "status": "BRAIN-OK (reversible \"Remove from profile grid\", Coastalkey posts only, log each shortcode; owner CEO morning T-16 Chrome run)"
+   "lane": "DEVELOPMENT (input for the Marketing team, Dec 28+)",
+   "action": "Add a dated P-039 scorecard block to system/growth/handoff/gbl_ig.md, input only, no edit to any Marketing post: Dec 23 night = 3 Marketing feed posts on GBL IG in 3 h (00:31, 02:15, 03:15 UTC); Reels DhT616Psmv7 121 and DhUG1RBBEQC 179 at ~16-19 h, FEED DhUNv",
+   "target": "the team's first GBL IG week holds >= 1,000 median views per post (stretch 1,597)",
+   "status": "BRAIN-OK (input only)"
   },
   {
-   "id": "G-20261223-GBL-IG-5",
+   "id": "G-20261224-GBL-IG-4",
    "agent": "cg-gbl-ig",
    "lane": "REVENUE",
-   "action": "On the daily GBL Story re-share of last night's duel (Stories continue under D-117), add Instagram's native poll sticker \"Team 1 / Team 2\" next to the existing \"DM us BROWS\" line. Every vote is a tap with no typing, and a story reply opens ",
-   "target": ">= 5 poll votes per story and the first BROWS/1/2 DM by Dec 27 (stretch 3 DMs)",
-   "status": "BRAIN-OK (Story sticker in the browser run, else skip and log)"
+   "action": "Caption-only, on the Dec 26 duel (GBL_D22, if that night is open): replace \"Comment 1 or 2 and we'll DM you our free 7-Day Soft-Brow Checklist\" with one keyword line \"Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist\" (BROWS is the live EverSel",
+   "target": ">= 1 organic comment and the first BROWS trigger DM from the Dec 26 duel by Dec 28 (stretch 3 DMs)",
+   "status": "BRAIN-CHANGE: one ask only (BROWS) after money_path confirms the BROWS trigger sends the free checklist; keep the AI label and follow line"
   },
   {
-   "id": "G-20261223-GBL-TT-1",
+   "id": "G-20261224-GBL-TT-1",
    "agent": "cg-gbl-tt",
    "lane": "GROWTH (BOLD)",
-   "action": "Judge the Marketing team 'FREE GUIDE: 7 days' carousel (7722332813047106830) at its P-038 24 h read (Dec 24 03:17 UTC) against half the duel median (89 reach). If it is under 89, the Dec 24 GBL TT night goes to the 10 s duel GBL_D22_TI22 fr",
-   "target": "carousel < 89 reach -> Dec 24 duel >= 178 reach and >= 27% full in 24 h; stretch: first follow by Dec 26",
-   "status": "BRAIN-OK (P-038 swap inside D-116 (2), 0 credits)"
+   "action": "Keep the two queued 10 s duels (GBL_D22_TI22, then GBL_W22_TI22, captions now opening 'Type 1 or 2 👇 which one is you?') ready for the only open nights left before the Dec 28 handover. The posting runner reads Buffer channel 6b16f7165ead0a865d48e80b at 18:00 E",
+   "target": "1 duel aired by Dec 27: 178+ reach, 27%+ full, 1+ comment in 24 h; stretch: first follow",
+   "status": "BRAIN-OK (0 credits; booked Marketing post holds the night)"
   },
   {
-   "id": "G-20261223-GBL-TT-2",
+   "id": "G-20261224-GBL-TT-2",
    "agent": "cg-gbl-tt",
-   "lane": "DEVELOPMENT (Dec 28+ input for David's Marketing team)",
-   "action": "Write a one-page 'GBL TikTok what works' handoff in system/growth/handoff/gbl_tt_marketing.md for the Marketing team (input, not a Coastalkey production order): 8-10 s; pain-first frame-1 text in the eye zone; duel shell (1 = harsh habit, 2",
-   "target": "Marketing team GBL TT median full-watch rate >= 25% in Dec 28-Jan 3 (now ~13.5% on Dec 21-22 20 s files); stretch: 10 followers by Jan 3",
-   "status": "BRAIN-OK"
+   "lane": "DEVELOPMENT",
+   "action": "Ask the Decision Desk for one ruling before Dec 26 18:00 ET: does an unscheduled Marketing draft whose dueAt falls on a night (6b298e3871a504c4314e6d82 Dec 27 02:15 UTC, 6b298e39451c73fc3362e47f Dec 28 02:15 UTC) hold that night? The daily plan lists this as o",
+   "target": "ruling logged by Dec 26 so that no night is double-posted or left empty",
+   "status": "BRAIN-OK (to the Decision Desk; default hold and log)"
   },
   {
-   "id": "G-20261223-GBL-TT-3",
+   "id": "G-20261224-GBL-TT-3",
    "agent": "cg-gbl-tt",
-   "lane": "BRAND & IMAGE",
-   "action": "Flag, never edit: the 3 Marketing team GBL TikTok drafts in Buffer (6b298e384e287f72e3d49797 'strays' 10 s, Dec 28 02:15 UTC; 6b298e3871a504c4314e6d82 'pencil too dark' 8 s, Dec 26 02:15 UTC; 6b298e39451c73fc3362e47f 'magnifying mirror' 10 ",
-   "target": "the team chooses to use the promise line; one comparable follows/1k read after Dec 28",
-   "status": "BRAIN-OK (flag only)"
+   "lane": "DEVELOPMENT (measurement)",
+   "action": "P-038 rule fix for TikTok carousels and Marketing posts whose reach comes back blank (Windsor null, Buffer 0): read again at 48 h; if reach is still blank, judge on full-watch rate against the page median (~13.5%) plus likes, and record \"reach: no data\" rather",
+   "target": "every P-038 TT read from Dec 25 carries a verdict built from measured fields",
+   "status": "BRAIN-CHANGE: a P-038 amendment is governance: Decision Desk decides; meanwhile log \"reach: no data\", never views as reach"
   },
   {
-   "id": "G-20261223-GBL-TT-4",
+   "id": "G-20261224-GBL-TT-4",
    "agent": "cg-gbl-tt",
-   "lane": "GROWTH (comments, gate 2)",
-   "action": "0 comments on 18 GBL TT videos despite the 'Team 1 or Team 2?' end line: move the vote to caption line 1 on the approved unposted GBL TT cuts (GBL_W22_TI22 tonight if the posting run has not sent it, GBL_D22_TI22 next): 'Type 1 or 2 👇 which",
-   "target": ">= 1 comment on the next 2 GBL TT posts (stretch: 3 comments/1k = ~1 per 300 views)",
-   "status": "BRAIN-OK (caption only; no IG/FB pointer, D-112 (3))"
+   "lane": "REVENUE / BRAND (input for David's Marketing team from Dec 28, never an edit)",
+   "action": "Add one measured line to system/growth/handoff/gbl_tt.md: \"Dec 23-24: 3 Marketing posts carried 'Free 7-day brow guide on our profile'. The profile has no link until 1,000 followers. Profile views were 0 on Dec 22 and 0 on Dec 23, and follows are 0. The carous",
+   "target": "team's Dec 28-Jan 3 GBL TT median full watch 25% or more; stretch: 10 followers by Jan 3",
+   "status": "BRAIN-OK (input only, measured line)"
   },
   {
-   "id": "G-20261223-GBL-YT-1",
+   "id": "G-20261224-GBL-YT-1",
    "agent": "cg-gbl-yt",
    "lane": "BRAND & IMAGE (compliance, AI label)",
-   "action": "Restore the YouTube AI flag on the Coastalkey-posted E07 (I86nYwe3DLk) in a browser run: YouTube Studio > Details > \"Altered or synthetic content: Yes\". Then re-read get_post and log the value (P-035). The Kids Studio's Snowball (ioBc6mhLve",
-   "target": "100% of live NT Shorts flagged AI within 48 h; 0 unflagged by Dec 27",
-   "status": "BRAIN-OK (compliance, Part 6.3; Studio browser run; Snowball = one Desk line to the Kids Studio owner)"
+   "action": "Amend P-035 so the post-send AI-label check reads **YouTube Studio > Details > AI use** (read only), not Buffer get_post isAiGenerated. Buffer's after-send value is logged only as a note. First use: a read-only Studio check of Peekaboo Colors after it goes out",
+   "target": "100% of live NT Shorts verified \"Yes\" in Studio within 24 h of send; 0 false alarms",
+   "status": "BRAIN-CHANGE: P-035 amendment goes to the Decision Desk; the read-only Studio check of Peekaboo runs tonight regardless"
   },
   {
-   "id": "G-20261223-GBL-YT-2",
+   "id": "G-20261224-GBL-YT-2",
    "agent": "cg-gbl-yt",
-   "lane": "GROWTH (BOLD, channel identity reset)",
-   "action": "Finish T-07 now: set the 3 legacy Glow & Brow Lab beauty Shorts on the NT channel to unlisted (\"red sweater\", \"brow powder everywhere\", \"brow pencil too dark\"), not deleted, so the Made-for-Kids channel shows and is served as one kids ident",
-   "target": "First NT Short off 0 views by Dec 30; stretch: 100 NT views/week. The legacy views lost (~20/day) are not NT audience",
-   "status": "BRAIN-OK (unlist, never delete; D-114 (5))"
+   "lane": "GROWTH (BOLD, channel decision gate)",
+   "action": "Set a dated go/no-go gate for the NT channel. If the NT Shorts total is under **50 lifetime views on Dec 31** (Buffer), counting E01-E07, Snowball, Peekaboo, Shadow and Lost Tick, the Decision Desk weighs two options. Option one: a fresh kids-only channel with",
+   "target": "≥50 NT views by Dec 31; stretch: 200 NT views/week and the first NT subscriber",
+   "status": "BRAIN-OK DAVID-ONLY (a fresh channel = new account; executive call)"
   },
   {
-   "id": "G-20261223-GBL-YT-3",
+   "id": "G-20261224-GBL-YT-3",
    "agent": "cg-gbl-yt",
-   "lane": "GROWTH (discoverability)",
-   "action": "Run the approved YT-2 retitle through YouTube Studio instead of Windsor (Windsor is down). Apply the Kids Studio's own \"topic + Learn X",
-   "target": "Nubbin & Tock\", \"Wobbly Snowman ⛄ Learn to Dance",
-   "status": "BRAIN-OK (Studio; old titles logged first; madeForKids unchanged)"
+   "lane": "DEVELOPMENT (natural test, no edits)",
+   "action": "Log Peekaboo Colors as test cell A in the kids scoreboard: \"Learn X\" search title, 41 s, notify on. Log E07 Cocoa Cloud Hat as cell B: story title, 15 s, notify off. Log Snowball as cell C: \"Learn Sizes\" title. Read Buffer views at 72 h and 7 d. Send the resul",
+   "target": "Cell A > cell B at 7 d; stretch: Peekaboo ≥25 views at 7 d",
+   "status": "BRAIN-OK (natural test, no edits; FYI to the Kids Studio)"
   },
   {
-   "id": "G-20261223-GBL-YT-4",
-   "agent": "cg-gbl-yt",
-   "lane": "DEVELOPMENT (ownership, no double-booking)",
-   "action": "Coastalkey books no new NT slots from today, because the Kids Studio owns the calendar. The only Coastalkey booking left is E08 (Dec 29 23:22 UTC). At 18:00 ET on Dec 29 the posting run reads the NT channel for Dec 29 ET. If any Kids Studio",
-   "target": "0 double-booked ET days through Jan 5; 0 Coastalkey edits to Kids Studio posts",
-   "status": "BRAIN-OK"
-  },
-  {
-   "id": "G-20261223-GBL-YT-5",
+   "id": "G-20261224-GBL-YT-4",
    "agent": "cg-gbl-yt",
    "lane": "GROWTH (measurement)",
-   "action": "Make Buffer the official NT view source until Windsor is back. The daily kids scoreboard row reads list_posts includeMetrics for channel 6b1712765ead0a865d4b0e11 and logs lifetime views per post plus the day-over-day delta. Windsor 245865 i",
-   "target": "A scoreboard number every day (no blanks) from Dec 24",
-   "status": "BRAIN-OK"
+   "action": "Write one blocked.md line for the Windsor YouTube reconnect. **255388 (glow-brow-lab) now shows inactive: sign_in_again**, and 245865 is gone. Reconnect only through the sign-in card. After reconnecting, map the id to the channel before any read (one channel-t",
+   "target": "A daily-window views/subscribers read (7 d vs prior 7) back by Dec 28",
+   "status": "BRAIN-OK DAVID-ONLY (credentials: Windsor reconnect via sign-in card only; one blocked.md line)"
   },
   {
-   "id": "G-20261223-MSL-FB-1",
+   "id": "G-20261224-MSL-FB-1",
    "agent": "cg-msl-fb",
    "lane": "GROWTH (BOLD)",
-   "action": "Dec 24 night (the first night with no Marketing team post booked on MSL FB in Buffer as of 22:50 UTC), the posting runner gives the single MSL FB slot to the approved unpublished MSL_D22_FA22 (X22 double down, 0 credits) at 20:24 ET (01:24 ",
-   "target": ">= 500 viewers at 24 h, stretch 4,800 (double down #1 level), +3 followers",
-   "status": "BRAIN-OK"
+   "action": "Last Coastalkey MSL FB slot before the handover: MSL_D22_FA22 (X22 double down, approved, 0 credits) moves to the Dec 26 night at 20:24 ET (Dec 27 01:24 UTC), the only night Dec 24-27 with no Marketing team post scheduled in Buffer as of 21:25 UTC (Dec 24 and ",
+   "target": ">= 500 viewers at 24 h, stretch 4,800 (double down #1 level), +3 followers (flat 5 days at 78)",
+   "status": "BRAIN-OK (Dec 26 only if still unbooked at the 18:00 ET Buffer read)"
   },
   {
-   "id": "G-20261223-MSL-FB-2",
+   "id": "G-20261224-MSL-FB-2",
    "agent": "cg-msl-fb",
-   "lane": "BRAND & IMAGE / REVENUE",
-   "action": "Paid-product guard for Coastalkey copy only: qa_check --queue warns 'paid Plan' when an MSL caption, first comment or DM line has \"free\" within 40 characters of \"Wind-Down Plan\"; our free reward keeps the name \"7-Night Wind-Down Checklist\" ",
-   "target": "0 Coastalkey items that call the Plan free; DM content confirmed by Dec 25",
-   "status": "BRAIN-CHANGE: merged into G-20261223-MSL-TT-2 (one qa_check ERROR \"paid Plan called free\"; the DM read stays here)"
+   "lane": "DEVELOPMENT (input for David's Marketing team, P-039)",
+   "action": "The Brain adds a dated \"Dec 23-24 first reads\" section to system/growth/handoff/msl_fb.md with the Marketing team's own MSL FB numbers so far: \"10 PM snack, swapped\" 189 viewers (their best), coffee timing 107, FREE PRINTABLE carousel 1, FREE GUIDE carousel re",
+   "target": "section added by Dec 26; stretch: Marketing team's first-week FB median >= 200",
+   "status": "BRAIN-OK (input only)"
   },
   {
-   "id": "G-20261223-MSL-FB-3",
+   "id": "G-20261224-MSL-FB-3",
    "agent": "cg-msl-fb",
    "lane": "REVENUE",
-   "action": "Since the Page is \"active and earning\", the next CEO T-16 Chrome run adds a read-only line to system/monetization.md with the MSL Page's earnings figure (Business Suite > Monetization, Dec 1-23 and last 7 d), no settings, no forms, no Page ",
-   "target": "first payout number by Dec 28; stretch: payout per 1k viewers for the X22 riser week",
-   "status": "BRAIN-OK (read only)"
+   "action": "The DM agent logs, read-only, the count of MSL FB Messenger DMs Dec 24-27 that ask for the sleep diary or mention sleep, and how many got the free 1-week sleep diary answer (D-119 (6)), in system/metrics/ as the Page's first keyword-DM number",
+   "target": "one logged number by Dec 27 (any value, 0 included); stretch >= 5 diary DMs answered",
+   "status": "BRAIN-OK (read-only count by the DM agent)"
   },
   {
-   "id": "G-20261223-MSL-FB-4",
-   "agent": "cg-msl-fb",
-   "lane": "DEVELOPMENT (input for David's Marketing team, Dec 28+)",
-   "action": "The Brain writes a one-page \"MSL Facebook: what our data says\" input note for David's Marketing team by Dec 27 (no instructions, no Coastalkey production): late-night snack-swap duel = the only FB riser (5,114 / 4,815 viewers); a double dow",
-   "target": "note filed by Dec 27; stretch: Marketing team's first-week FB median >= 200 (our Dec 16-22 median)",
-   "status": "BRAIN-CHANGE: file at system/growth/handoff/msl_fb.md; input only"
-  },
-  {
-   "id": "G-20261223-MSL-IG-1",
+   "id": "G-20261224-MSL-IG-1",
    "agent": "cg-msl-ig",
    "lane": "GROWTH (BOLD)",
-   "action": "Use the 4 open MSL IG nights through Dec 27 for the 3 approved leftover duels, posted at 19:2x ET. Order: MSL_D22 (Dec 24), MSL_R09D22 (Dec 25), MSL_W22 (Dec 26). Each runs only if no Marketing team post is booked on MSL IG that night (D-11",
-   "target": "target: Dec 24-27 views 3,000+ (vs 24 for Dec 22-23); stretch 7 d views back over 7,777 by Dec 29 and +3 followers",
-   "status": "BRAIN-OK (only after MSL-IG-2 is applied to each caption)"
+   "action": "Re-date the 2 releasable leftover duels to the only 2 open MSL IG nights: MSL_W22 Dec 26 19:2x ET, MSL_D22 Dec 27 19:2x ET (D22 moves to last because it is a fridge-raid duel and the Marketing team's own \"Fridge raid at 11 PM?\" reel runs Dec 25: this gives 48 ",
+   "target": "target: 2,000+ views across Dec 26-27 (each ≥ the 292 duel median, stretch ≥ 1,000 each); 7 d views ≥ 8,284 by Dec 29; +3 followers",
+   "status": "BRAIN-OK (replaces the Dec 23 dates; R09D22 stays held; Buffer read 18:00 ET first)"
   },
   {
-   "id": "G-20261223-MSL-IG-2",
+   "id": "G-20261224-MSL-IG-2",
    "agent": "cg-msl-ig",
-   "lane": "REVENUE (compliance first)",
-   "action": "Before any of W22, D22 or R09D22 posts, change the reward line in each caption, first comment and interaction_ask. Remove \"the free 7-Night Wind-Down Checklist\". Replace it with the video's own swap list: \"Comment WINDDOWN and we DM you the",
-   "target": "target: 0 posts or DMs that call the 7-Night plan free; first audience comment + first WINDDOWN DM by Dec 29",
-   "status": "BRAIN-OK (compliance first: paid Plan never called free)"
+   "lane": "DEVELOPMENT (input for David's Marketing team)",
+   "action": "Add a dated \"Dec 23 night, measured\" section to system/growth/handoff/msl_ig.md, numbers only and no edits to any team post: (a) their 14 s swap list reel DhT3XzZhUOA = 1,155 views / 1,023 reach / 2 saves / 7.11 s avg watch; (b) on the same night their 72 s ta",
+   "target": "target: the team's Dec 28-Jan 3 MSL IG average views per post ≥ 500 (vs 302 = 1,207 / 4 on Dec 23)",
+   "status": "BRAIN-OK (numbers only)"
   },
   {
-   "id": "G-20261223-MSL-IG-3",
+   "id": "G-20261224-MSL-IG-3",
+   "agent": "cg-msl-ig",
+   "lane": "REVENUE (honesty check)",
+   "action": "Read-only check in the next CEO morning Chrome run (no edits): does the @mindandsleep.lab bio / link actually deliver the \"Free 1-week sleep diary on our profile\" that 5 of the 7 Marketing team captions in Buffer (Dec 23-28) promise, and that our reworded duel",
+   "target": "target: diary reachable in ≤ 2 taps by Dec 28; first diary DM or link tap logged by Jan 3",
+   "status": "BRAIN-OK (read-only; flag a mismatch, no edit)"
+  },
+  {
+   "id": "G-20261224-MSL-IG-4",
+   "agent": "cg-msl-ig",
+   "lane": "GROWTH (Stories, 0 renders)",
+   "action": "Dec 24-27 Stories (they continue under D-117): one \"Left or right tonight?\" poll Story a night, built from an existing still of a top duel (DhK5QbRhvc9, DhEdQdJPn9G, DhMLtNhhwYX, DhNeQIfqkbf; one each, already-made frames, no new generation), with a link stick",
+   "target": "target: ≥ 10 poll votes per Story; ≥ 1 sticker tap per night; +2 followers by Dec 28",
+   "status": "BRAIN-OK (existing stills only, AI label on each Story, no Marketing post reshared)"
+  },
+  {
+   "id": "G-20261224-MSL-IG-5",
    "agent": "cg-msl-ig",
    "lane": "BRAND & IMAGE",
-   "action": "P-038 24 h verdict for the MSL IG Marketing carousel, logged now: Buffer shows 1 view / 1 reach / 0 saves at ~17 h, against the P-038 line of 205. It fails. Log it in governance P-038, and the Dec 24 read decides. Coastalkey does not edit, ",
-   "target": "target: P-038 row closed with numbers Dec 24; David's decision on the free-guide wording before Dec 28",
-   "status": "BRAIN-OK (log only; no touch of Marketing posts) · DAVID-ONLY (his team's live carousels call the paid 7-Night Plan \"FREE GUIDE\": his call whether they edit or hide them)"
+   "action": "Before Dec 28, propose to David (Ask-only; Coastalkey does nothing on the profile without his OK, because the team takes over the feed) that the 3 pinned slots show the 3 best food duels: DhK5QbRhvc9 (1,656), DhEdQdJPn9G (1,444), DhMLtNhhwYX (1,370). The Chrom",
+   "target": "target: pins live by Dec 28 if David says yes; profile visit -> follow rate measured from Windsor in the Jan 3 read",
+   "status": "BRAIN-CHANGE: CEO decides under D-110 (not a question for David); reversible; read and log current pins first"
   },
   {
-   "id": "G-20261223-MSL-IG-4",
-   "agent": "cg-msl-ig",
-   "lane": "DEVELOPMENT (input for David's Marketing team, Dec 28+)",
-   "action": "Write a one-page \"MSL IG what works\" handoff in system/growth/handoff_msl_ig.md as input for the team, not a Coastalkey production plan. It covers: (1) the food duel / swap reel (Team 1 vs Team 2, 4 swaps, 26-36% skip) as the proven chassis",
-   "target": "target: handoff read by the team before Dec 28; first team reel in the duel shell at 1,000+ views in 24 h",
-   "status": "BRAIN-CHANGE: file at system/growth/handoff/msl_ig.md; input only"
-  },
-  {
-   "id": "G-20261223-MSL-IG-5",
-   "agent": "cg-msl-ig",
-   "lane": "BRAND & IMAGE",
-   "action": "Make sure the approved G-20261222-MSL-IG-4 grid hide (7 #ad reels, \"Remove from profile grid\", reversible, never delete) runs in the Dec 24 morning CEO T-16 Chrome run, before the holiday traffic, and logs each shortcode in system/ops/befor",
-   "target": "target: 0 #ad reels visible on the grid by Dec 24 noon; +5 followers Dec 24-30",
-   "status": "BRAIN-OK (already approved; scheduling nudge)"
-  },
-  {
-   "id": "G-20261223-MSL-TT-1",
+   "id": "G-20261224-MSL-TT-1",
    "agent": "cg-msl-tt",
    "lane": "GROWTH (BOLD)",
-   "action": "Dec 24-27: on any night when no Marketing team post is booked on MSL TikTok, the single MSL TT slot (6 PM-6 AM ET, about 20:24 ET, our best slot: #5 posted 01:24 UTC) goes to the Brain-approved, already-rendered numbered duels that never ra",
-   "target": "each duel >= 97 reach and >= 4.55 s avg at 48 h; stretch 300 reach + 1 follow; Dec 16-22 to Dec 23-29 views back to >= 2,322",
-   "status": "BRAIN-OK (read the last 10 posts first, D-112 (6))"
+   "action": "Dec 26 ET is the only open MSL TT night left in the D-117 week (Buffer: nothing booked between Dec 26 00:00 UTC and the Dec 28 00:00 UTC Marketing draft). Give it to the rendered, approved, never-on-TT \"12 Snack Duels of Christmas #8\" (MSL_W22 TikTok cut) at ~",
+   "target": "#8 >= 97 reach and >= 4.55 s at 48 h; stretch 300 reach + 1 follow; Dec 24-30 views >= 2,055",
+   "status": "BRAIN-OK (W22 TT cut Dec 26; repeat guard respected)"
   },
   {
-   "id": "G-20261223-MSL-TT-2",
+   "id": "G-20261224-MSL-TT-2",
    "agent": "cg-msl-tt",
-   "lane": "BRAND & IMAGE + REVENUE",
-   "action": "Protect the paid 7-Night Wind-Down Plan. (a) Coastalkey side: qa_check --queue + prompt_audit ERROR \"paid Plan called free\" on any MSL caption, first comment, overlay text or DM that puts \"free\"/\"FREE\" in the same line as \"Wind-Down Plan\". ",
-   "target": "0 Coastalkey captions with \"free\" + \"Wind-Down Plan\" from Dec 24; David knows about the live carousel within 1 day",
-   "status": "BRAIN-OK (a: qa_check + prompt_audit ERROR; b: report only, see MSL-IG-3)"
+   "lane": "DEVELOPMENT (input for the Marketing team, Dec 28+)",
+   "action": "Fill the open \"24 h line\" in system/growth/handoff/msl_tt.md with today's real reads, as input only: Marketing team TT formats so far by avg watch: 14.2 s swap video 5.53 s / 8.8% full / 2 likes (the only one above the 4.55 s page median); 72.3 s talking video",
+   "target": "Marketing team has the numbers before its first Dec 28 post; stretch: its Dec 28-Jan 3 posts beat 97 reach / 4.55 s",
+   "status": "BRAIN-OK (input only)"
   },
   {
-   "id": "G-20261223-MSL-TT-3",
+   "id": "G-20261224-MSL-TT-3",
    "agent": "cg-msl-tt",
-   "lane": "DEVELOPMENT (input for David's Marketing team, Dec 28+)",
-   "action": "Write one evidence brief, system/growth/handoff/msl_tt_marketing_inputs.md, that the Marketing team can use or ignore. It holds: page medians (97 reach / 4.55 s), the winner (10 s numbered duel, 326 reach), the follows source (63 s duel at ",
-   "target": "Marketing team has the brief before its first Dec 28 MSL TT post; stretch: its first 7 days beat median 97 reach and 0.86 follows/1k",
-   "status": "BRAIN-CHANGE: file at system/growth/handoff/msl_tt.md; input only"
+   "lane": "BRAND & IMAGE (FYI only)",
+   "action": "One FYI line to David, no Coastalkey action: on Dec 23 ET the Marketing team put 3 posts on MSL TT in one night (18:15 carousel, 19:00 video, 20:45 video) during the D-117 1-post-a-night week, and the Dec 22 \"FREE GUIDE: The 7-Night Wind-Down Plan\" carousel is",
+   "target": "David knows within 1 day; day-0 baseline used in the Dec 28+ judgment",
+   "status": "BRAIN-CHANGE: FYI line only; the FREE GUIDE carousel is already ruled David's team's (D-119 (4)); baseline frozen"
   },
   {
-   "id": "G-20261223-MSL-YT-1",
+   "id": "G-20261224-MSL-YT-1",
    "agent": "cg-msl-yt",
-   "lane": "GROWTH (BOLD)",
-   "action": "Dec 23-27 nightly MSL YT slot: no swap/duel/list file on YouTube at all (an empty YT night beats a 1-5-view list); the slot takes only an approved unpublished no-host movement item (tonight MSL_M22 if Ray's body never faces/speaks to camera",
-   "target": "0 list posts on YT Dec 23-27; 7 d views >= 4,000 on public-only videos (stretch 6,000); MSL_M22 >= 300 views / >= 110% in 48 h",
-   "status": "BRAIN-OK (MSL_M22 posts only if its packet shows no face/speech to camera, else skip; Part 6.4)"
+   "lane": "BRAND & IMAGE (BOLD, 6.4 fix)",
+   "action": "Unlist the Dec 24 01:24 UTC Joan Short (MSL_F14_YO22, Buffer 6b2c74473bd26f9f130ea66b) the same way as the Dec 21 pass (read its video id in Windsor first, privacy -> unlisted, before state to system/ops/before_edit/), and add one hard skip to the posting runn",
+   "target": "0 AI-host items public on MSL YT by Dec 25; 0 host sends Dec 24-27",
+   "status": "BRAIN-OK (Part 6.4 compliance first: unlist after reading the id, before state logged; runner skip of cast-named/AI-character YT captions)"
   },
   {
-   "id": "G-20261223-MSL-YT-2",
-   "agent": "cg-msl-yt",
-   "lane": "DEVELOPMENT (input for David's Marketing team, \"One Move\" Dec 28-Jan 10)",
-   "action": "Hand the team a one-page \"One Move\" spec built from our own YT winners: one easy move, side-on full body, nobody talking/looking to camera, 8-20 s, loop ending; title formula \"[body problem] after 50? One slow move\" (the 3 top public Shorts",
-   "target": "team's first 7 Shorts avg >= 300 views and >= 110% viewed (stretch 1,000); +5 subs by Jan 3",
-   "status": "BRAIN-CHANGE: file at system/growth/handoff/msl_yt.md; input only"
-  },
-  {
-   "id": "G-20261223-MSL-YT-3",
-   "agent": "cg-msl-yt",
-   "lane": "GROWTH (comments)",
-   "action": "Retire the 1/2/3 pinned ask for good; offer the Marketing team a test-yourself line for \"One Move\" descriptions/pinned comment: \"How many slow reps can you do in 30 seconds? Comment your number 👇 Stop if anything hurts.\" (number answer = on",
-   "target": "first audience comment on MSL YT by Jan 1; >= 10 by Jan 10",
-   "status": "BRAIN-OK (safety line kept; reply within 24 h)"
-  },
-  {
-   "id": "G-20261223-MSL-YT-4",
+   "id": "G-20261224-MSL-YT-2",
    "agent": "cg-msl-yt",
    "lane": "BRAND & IMAGE",
-   "action": "Make \"One Move a Day After 50\" the series home before Dec 28: read its items first (Windsor), add 4GXr2Y65N_c, 1Kw3n2iBM_o, xi3mdIYXU44 if missing (no-host only, reversible, before state to system/ops/before_edit/), and tell the Marketing t",
-   "target": "playlist = 4+ no-host movement Shorts by Dec 27; playlist starts > 0 in Dec 28-Jan 3",
-   "status": "BRAIN-OK (reversible playlist adds, before state logged)"
+   "action": "Remove the unlisted AI-host Shorts oUByyph3etg and JtFWtFfK3X0 from \"One Move a Day After 50\" (PLSj9jagi2Aak) so the series home is no-host only before the Marketing team starts adding Shorts Dec 28; before state already logged (before_edit/msl_yt_playlist_202",
+   "target": "playlist = 6 no-host items by Dec 26; playlist starts > 0 Dec 28-Jan 3",
+   "status": "BRAIN-OK (reversible; before state logged)"
   },
   {
-   "id": "G-20261223-MSL-YT-5",
+   "id": "G-20261224-MSL-YT-3",
    "agent": "cg-msl-yt",
-   "lane": "REVENUE (YPP path, input for Dec 28+)",
-   "action": "Close the long form on our side (retire G-20261222-MSL-YT-5: no file, no renders); hand the YPP path to the Marketing team as one line in the handoff: after 7 \"One Move\" Shorts, a 3-6 min \"7 Easy Moves After 50\" compilation built only from ",
-   "target": "long form live by Jan 10; >= 150 watch-min in its first 7 d",
-   "status": "BRAIN-OK (retires G-20261222-MSL-YT-5 on our side)"
+   "lane": "GROWTH",
+   "action": "Respect the Marketing booking: their YT posts at Dec 25 00:00 UTC and Dec 26 00:00 UTC hold the Dec 24 and Dec 25 ET nights (D-117 cap 1/night), so MSL_M22 moves to Dec 26 ET (or Dec 27 ET), only if no Marketing post is booked then; never a second YT post on a",
+   "target": "1 YT post per night Dec 24-27; MSL_M22 >= 300 views / >= 110% viewed in 48 h",
+   "status": "BRAIN-OK (never 2 YT posts a night)"
+  },
+  {
+   "id": "G-20261224-MSL-YT-4",
+   "agent": "cg-msl-yt",
+   "lane": "DEVELOPMENT (measurement, input for the Marketing team)",
+   "action": "Read the 2 Marketing \"One Move\" Shorts at 24 h and 48 h in Windsor (views, % viewed, subs, comments by non-@mindandsleeplab authors) and add the numbers to system/growth/handoff/msl_yt.md as the Dec 28 baseline next to our refs (4GXr2Y65N_c 972 / 124%, 1Kw3n2i",
+   "target": "both Shorts read by Dec 27; >= 1 at >= 300 views (stretch 1,000); first audience comment by Jan 1",
+   "status": "BRAIN-OK (read-only; replies under Part 9)"
   }
  ]
 }
