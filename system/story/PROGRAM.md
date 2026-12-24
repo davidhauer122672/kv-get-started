@@ -369,6 +369,13 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   with sound (standing rule above; on-screen text, AI label on rendered clips), then add ONE Building Coastalkey frame with no ask (G-20261222-DAVID-FB-3;
   the "Reply BUILD" frame moves to Wed Dec 30, only if net follows are positive). The Property Playbook OWN set moves to the next free
   day, Tue Dec 29. No prices, rates, financing, tax or legal advice.
+- Thu Dec 24 NEXT RUN (CEO T-11, set 2026-12-23 21:4x ET; Dec 23 Day 7 posted silent at 18:40 ET, David's own session is re-posting those 4 frames
+  with sound tonight): Build Smart set, frame 1 = the approved stacked hook (G-20261220-DAVID-FB-4) "Treasure Coast homeowner? POV: you hired a
+  construction PM...", then 2 short how-to frames and the last frame "Reply CHECKLIST and I'll send it over." (the one soft CTA) + the opportunity
+  line. NO SILENT FRAMES (standing rule above): run story_sound_check.py before posting; voice order David's ElevenLabs voice -> his earlier
+  recorded lines -> music_bed.m4a with on-screen text; unmute the live Story and confirm sound before logging "posted". Christmas Eve: warm,
+  short, no offer beyond CHECKLIST. Fri Dec 25 stays the calm Property Playbook set with no offer line. Switch Facebook to David's profile only
+  when no other task is mid-run in that Chrome (G-20261223-DAVID-FB-1); switch back after. No prices, rates, financing, tax or legal advice.
 - Spy refresh Dec 23 (SPY-20261223; ViralHunter only: Chrome dropped before Meta Ad Library, so no Build/Property ad proof today): best Story hooks below.
 - Building Coastalkey (TONIGHT Wed Dec 23, the ONE no-ask frame under G-20261222-DAVID-FB-3): screen frame "This is the one screen I edit 21 videos
   a day from." + AI label. No reply ask tonight. Proof: imanoubou "Comment EDITOR and I'll send you the editor I use" 456 comments on 72K =

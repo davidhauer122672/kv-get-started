@@ -83,3 +83,4 @@ No account numbers are kept in this repo.
 Meta Business Suite > Monetization, asset 102648042679059 (Mind & Sleep Lab): **"Your Page is active and earning"** (content monetization on).
 Programs to set up: Stars (needs 500 followers for 30 consecutive days; Page at 78 followers Dec 22, gap 422), Subscriptions (needs 5,000 followers; gap 4,922).
 Stretch targets: followers 78 -> 150 by Jan 6 and 500 by ~Feb 15 (Stars clock starts then). No sign-up, no form, no terms clicked.
+| 2026-12-23 (evening) | all | counts unchanged (Brain evening review followers.csv): MSL IG 90, GBL IG 36, MSL FB 78 (Page 'active and earning'; Stars gap 422 followers, Subscriptions gap 4,922), GBL FB 1, CEC FB 1 (dormant), MSL TT 2, GBL TT 0, MSL YT 7, NT YT unreadable; Threads = MSL account; LinkedIn not connected. Windsor youtube now lists 166690, 242291 and 255388 (glow-brow-lab, new; 245865 gone) | nothing newly unlocked; nothing to enroll; no new escalation | CEO T-17 |

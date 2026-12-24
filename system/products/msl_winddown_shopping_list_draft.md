@@ -1,4 +1,5 @@
 # MSL "7-Evening Wind-Down Shopping List" - DRAFT (T-10, CEO, 2026-12-17)
+**ON HOLD 2026-12-23 (CEO T-10): tied to the retired free WINDDOWN checklist (David Dec 23 paid-plan rule); see msl_sleep_diary_ladder.md.**
 Status: content draft only. Free add-on page to the live WINDDOWN DM ("The 7-Night Wind-Down Checklist for Women Over 50"),
 one step in front of the $9 30-Night Wind-Down Plan. Nothing here is posted, priced, linked or sent. Adding it to the
 EverSell WINDDOWN DM is David's step (DM automation change); the DM agent offers it only after David says go.

@@ -30,3 +30,7 @@ G-20261223-GBL-YT-4 | DEVELOPMENT (ownership, no double-booking) | Coastalkey bo
 G-20261223-GBL-YT-5 | GROWTH (measurement) | Make Buffer the official NT view source until Windsor is back. The daily kids scoreboard row reads list_posts includeMetrics for channel 6b1712765ead0a865d4b0e11 and logs lifetime views per post plus the day-over-day delta. Windsor 245865 is reconnected only through the sign-in card. The read is never swapped to 242291 or 166690 without an id-to-channel check. Fields are views/minutes/subscribers only, never comment fields. | Windsor get_data 22:47 UTC: "245865 not available"; configured accounts 242291 and 166690 only | A scoreboard number every day (no blanks) from Dec 24 | S | low | D-114 (5), D-110 (4), agent file comments rule | ck-brain kids scoreboard run | STATUS: BRAIN-OK
 
 Ask of David: none (D-110). The Windsor 245865 reconnect goes through the sign-in card / blocked.md once.
+
+CEO T-03 2026-12-23 (evening): G-20261223-GBL-YT-2 REJECTED: already done: CEO morning T-07 Dec 22 found the legacy GBL beauty videos on the NT channel already Private (stricter than unlisted, D-114 (5))
+
+CEO T-03 2026-12-23 (evening): G-20261223-GBL-YT-3 REJECTED: the Kids Studio (David's own task) owns the Nubbin & Tock channel and calendar from Dec 23 (GBL-YT-4); Coastalkey does not retitle its videos

@@ -19,3 +19,5 @@ G-20261223-DAVID-FB-3 | DEVELOPMENT | Answer the competitor move on Wed Dec 30 i
 G-20261223-DAVID-FB-4 | BRAND & IMAGE | Tonight's no-ask Building Coastalkey frame uses the spy hook line only ("This is the one screen I edit 21 videos a day from.") on one screen frame. If it misses tonight, it is NOT carried to Thu: Thu Dec 24 stays Build Smart (missed-day rule, local topics first) | One frame, no ask, own words. Keeps the studio angle without adding an ask on a churn week. Avoids pushing a studio frame into a local-owner day | F1 >= 18 at 4.5 h if posted | low | none | Part 3, Part 4 | daily Story task | STATUS: BRAIN-OK
 
 Ask of David: none (D-110). FYI: at ~17:50 ET Facebook in Chrome was acting as the "GTA 6 Moments" Page. Until a run switches back to your profile, no David Story, pin or dashboard read can happen (G-20261223-DAVID-FB-1 fixes this).
+
+CEO T-03 2026-12-23 (evening): G-20261223-DAVID-FB-4 REJECTED: expired: the Dec 23 Story posted at 18:40 ET with the 200K-views card as its Coastalkey frame; the proposal says not to carry it to Thu
