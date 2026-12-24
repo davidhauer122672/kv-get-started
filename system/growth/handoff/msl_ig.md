@@ -1,0 +1,14 @@
+# MSL Instagram: what works
+
+Input for David's Marketing team (from Dec 28 the team runs the MSL/GBL feeds, D-117). Use it or ignore it: these are Coastalkey's own measured results, not instructions. Coastalkey never edits, moves or deletes Marketing team posts or Buffer drafts (D-116 (2)).
+Rules that bind any post on these pages: AI label on every post; the 7-Night Wind-Down Plan is a paid product and is never called free; no cure/treat/prevent claims; AI characters state no age in captions or speech (on-screen labels only); TikTok captions never point to Instagram/Facebook.
+
+Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20261223-MSL-IG-4 (APPROVED 2026-12-23, CEO, T-03). Numbers are as read on Dec 23 in system/growth/reports/2026-12-23/.
+
+## G-20261223-MSL-IG-4
+
+**What we found / what we offer:** Write a one-page "MSL IG what works" handoff in system/growth/handoff_msl_ig.md as input for the team, not a Coastalkey production plan. It covers: (1) the food duel / swap reel (Team 1 vs Team 2, 4 swaps, 26-36% skip) as the proven chassis; (2) posting at 19:24 ET and 07:24 ET (top 5 posts), not 12:24 ET (DhOAahku9_L 136); (3) re-run a reel only once the original is at least 72 h old (95% vs 8%); (4) the fill-in caption line and the WINDDOWN keyword (own swap list); (5) what failed: AI host to camera / age-label recreates (8-115 views), #ad product reels (30-77), static guide carousel (1 view at 17 h); (6) one hook to test from today's spy file: the test-yourself challenge (SPY-20261223-7, 2.14 comments/1k on 848K), as "Can you name 3 drinks with no caffeine after 6 PM?" inside the duel shell, with no health claim
+
+**Evidence:** why: from Dec 28 the team owns the feed. Our 10 days of numbers are the only evidence of what moves this account. Without a handoff they start from 90 followers and zero data
+
+**What it should move:** target: handoff read by the team before Dec 28; first team reel in the duel shell at 1,000+ views in 24 h

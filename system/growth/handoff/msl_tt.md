@@ -1,0 +1,14 @@
+# MSL TikTok: evidence brief
+
+Input for David's Marketing team (from Dec 28 the team runs the MSL/GBL feeds, D-117). Use it or ignore it: these are Coastalkey's own measured results, not instructions. Coastalkey never edits, moves or deletes Marketing team posts or Buffer drafts (D-116 (2)).
+Rules that bind any post on these pages: AI label on every post; the 7-Night Wind-Down Plan is a paid product and is never called free; no cure/treat/prevent claims; AI characters state no age in captions or speech (on-screen labels only); TikTok captions never point to Instagram/Facebook.
+
+Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20261223-MSL-TT-3 (APPROVED 2026-12-23, CEO, T-03). Numbers are as read on Dec 23 in system/growth/reports/2026-12-23/.
+
+## G-20261223-MSL-TT-3
+
+**What we found / what we offer:** Write one evidence brief, system/growth/handoff/msl_tt_marketing_inputs.md, that the Marketing team can use or ignore. It holds: page medians (97 reach / 4.55 s), the winner (10 s numbered duel, 326 reach), the follows source (63 s duel at ~13:24 ET, 7.5 s avg, 1 follow), the losers (20-23 s 4-swap lists: 231 reach at best but 0 follows on all of them; 8-9 s host swaps; 68 s round lists; carousels 1.8 s so far), the best slot (~20:24 ET), the TT rules (no IG/FB pointer, AI label, age on screen only, no WORD/link, Plan never called free) and the 2 unbuilt ideas as briefs (SPY-20261222-2 "Told to act my age / So I did" + fill-in-the-blank caption; SPY-20261223-4 "I don't train to look younger..." caps manifesto; 0j "2026 you or 2027 you" duel). After the Dec 24 P-038 read, add a 24 h line for the Dec 22 Plan and Dec 23 Diary carousels.
+
+**Evidence:** From Dec 28 the Marketing team runs the MSL feeds (D-117). The page has 2 followers after ~3 weeks, and 18 posts of format data would be lost if no one hands them over
+
+**What it should move:** Marketing team has the brief before its first Dec 28 MSL TT post; stretch: its first 7 days beat median 97 reach and 0.86 follows/1k

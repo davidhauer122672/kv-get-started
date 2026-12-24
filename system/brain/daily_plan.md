@@ -3439,3 +3439,18 @@ Queued tonight: 7 of 7 MSL/GBL channel-nights + 1 NT. 0 slots empty. Stories con
 Credit ledger 2026-12-24 (morning plan): Higgsfield 0 (balance 60.14 = floor, D-119 (2)); Flow 0; all 8 items already rendered. Month on pace: 0 Coastalkey spend to the January reset.
 Formats (formats_check --write): usable TOP beauty 20, health_msl 42, health_cec 1, animated_comparison 3, transplant 7, nad_dfy 4, longform 3; no section at 0; no usable ViralHunter-cold format. Tonight uses A01 + T17, both USE.
 To the Decision Desk: P-041 (does an undated/dated Marketing Buffer draft hold a night?).
+
+## Growth Council directives (approved 2026-12-23 by the CEO, T-03; written by the Growth Council run 2026-12-24 16:17 ET)
+Standing for the posting runner, Story run and Chrome runs through Dec 27 unless an end date is given. Inside D-117 (1 feed post per MSL/GBL channel per night, 6 PM-6 AM ET; a booked Marketing team post holds the night; Marketing posts/drafts never edited, D-116 (2)) and every Part 6 gate. Source: system/growth/approved.md.
+- **MSL IG (MSL-IG-1):** open nights only, 19:2x ET: MSL_D22 Dec 24, MSL_R09D22 Dec 25 (stays HELD until its 0-credit end-card re-cut, D-119 (6)), MSL_W22 Dec 26. Skip any night with a Marketing team post booked on MSL IG.
+- **MSL FB (MSL-FB-1):** Dec 24: MSL_D22_FA22 (reworded, released by the Desk) at ~20:2x ET, only if no Marketing team post is booked on MSL FB.
+- **MSL TT (MSL-TT-1):** Dec 24-27, open nights only, ~20:24 ET: approved already-rendered numbered duels, reworded items only (MSL_D22_TI22 first). Read the channel's last 10 posts first (D-112 (6)).
+- **MSL YT (MSL-YT-1):** no swap/duel/list file on YouTube; only an approved no-host movement item, else leave the night empty.
+- **GBL FB (GBL-FB-1):** every open night a duel: GBL_D22_FA22 first, then GBL_W22_FA22; a scheduled Marketing team post holds the night; whether an unscheduled Marketing draft holds it is still open for the Decision Desk (no ruling logged as of Dec 24), so on such a night hold and log.
+- **GBL IG (GBL-IG-3):** GBL_W22 / GBL_D22 captions now carry the send line + "Save this for tomorrow's mirror 📌" (queue edited, caption only).
+- **GBL IG Story (GBL-IG-5):** add the native "Team 1 / Team 2" poll sticker beside "DM us BROWS" on the daily duel re-share if the Story route supports stickers; otherwise skip and log "poll sticker: route unsupported".
+- **GBL TT (GBL-TT-1):** if the Marketing 'FREE GUIDE: 7 days' carousel (7722332813047106830) read under 89 reach at 24 h, the Dec 24 GBL TT night goes to GBL_D22_TI22 (10 s duel, 0 credits) unless a Marketing post is scheduled. **GBL-TT-4:** GBL_W22_TI22 / GBL_D22_TI22 captions now open "Type 1 or 2 👇 which one is you?" (queue edited).
+- **Nubbin & Tock (GBL-YT-4 / GBL-YT-5):** no new Coastalkey NT bookings; only E08 (Dec 29 23:22 UTC), read the NT channel at 18:00 ET Dec 29 first. The kids scoreboard reads views from Buffer list_posts includeMetrics (channel 6b1712765ead0a865d4b0e11), lifetime + day-over-day, while Windsor NT is unreadable.
+- **Chrome hand-back (DAVID-FB-1):** every Coastalkey Chrome run that switches Facebook to a Page switches back to David's profile (facebook.com/david.hauer.311) as its LAST step.
+- **David FB (DAVID-FB-2 / -3):** pin first, Story second in the same David-profile window; CHECKLIST verdict = 5 full days after the pin goes live. Dec 30 only, if the gate passes: ask frame "Reply EDITOR and I'll tell you what I use" (plain tool names, no links, no income claims).
+- **GTA/CEC (CEC-FB-2):** day-0 baseline frozen for "The Catch After 50" re-theme: 1 follower, 273 impressions / 7 d, 0 follows since Dec 10, 0 reactions/clicks on 15 posts (Dec 23). Dormant hold stands (D-116 (4)); measure only from the first Catch post.

@@ -1,0 +1,14 @@
+# GTA/CEC (The Catch After 50) Facebook: read-only notes
+
+Input for David's Marketing team (from Dec 28 the team runs the MSL/GBL feeds, D-117). Use it or ignore it: these are Coastalkey's own measured results, not instructions. Coastalkey never edits, moves or deletes Marketing team posts or Buffer drafts (D-116 (2)).
+Rules that bind any post on these pages: AI label on every post; the 7-Night Wind-Down Plan is a paid product and is never called free; no cure/treat/prevent claims; AI characters state no age in captions or speech (on-screen labels only); TikTok captions never point to Instagram/Facebook.
+
+Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20261223-CEC-FB-1 (APPROVED 2026-12-23, CEO, T-03). Numbers are as read on Dec 23 in system/growth/reports/2026-12-23/.
+
+## G-20261223-CEC-FB-1
+
+**What we found / what we offer:** Add a read-only note to the Marketing team hand-off (no Page or Buffer edit by any Coastalkey run): (a) their Dec 29 8 PM ET carousel is still status DRAFT in Buffer, so it will not publish unless they queue it; (b) all 6 images have empty alt text (for a 50+ scam-safety audience, alt text = screen readers + FB accessibility); (c) the Page still carries 34 GTA reels + 3 edited magnesium reels that a new "The Catch" follower will see on the grid; (d) the 2 empty-caption items of Dec 22 23:26 UTC are theirs, so Coastalkey logs count 0 Coastalkey posts
+
+**Evidence:** why (evidence): Buffer read today (status draft, altText ""), Windsor post rows Dec 9-23
+
+**What it should move:** target: Marketing team has the 4 facts before Dec 29; 0 Coastalkey touches on the Page

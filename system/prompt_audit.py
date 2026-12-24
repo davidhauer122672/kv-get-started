@@ -97,6 +97,8 @@ def audit(p):
                 fix.append(f'clip {n}: prompt does not hold the scripted line word for word (put it in quotes: She says: "...")')
         if line and SPOKEN_AGE.search(line):  # P-022 (CEO, D-110 -> D-112): no self-stated age in a spoken line
             block.append(f'clip {n} line: AI character states her/his own age ("{SPOKEN_AGE.search(line).group(0)}"); on-screen label only')
+        if re.search(r'wind[- ]?down plan', f"{line}\n{c.get('on_screen') or ''}", re.I) and any(re.search(r'\bfree\b', x, re.I) and re.search(r'wind[- ]?down plan', x, re.I) for x in (line, c.get('on_screen') or '')):
+            block.append(f'clip {n}: paid Plan called free ("free" with "Wind-Down Plan"; G-20261223-MSL-TT-2)')
         for rx, why in BLOCK_TERMS:
             for field, txt in (('line', line), ('on_screen', c.get('on_screen', '')), ('prompt', prompt)):
                 if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')

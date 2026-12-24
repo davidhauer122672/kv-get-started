@@ -34,6 +34,15 @@ def _num(v):
     try: return float(s.rstrip('KM')) * mult
     except ValueError: return 0
 
+PAID_PLAN = re.compile(r'wind[- ]?down plan', re.I)
+
+def paid_plan_free(text):
+    """True when 'free' shares a line with 'Wind-Down Plan' or sits within 40 characters of it (G-20261223-MSL-TT-2)."""
+    for line in (text or '').splitlines():
+        for m in PAID_PLAN.finditer(line):
+            if re.search(r'\bfree\b', line, re.I) or re.search(r'\bfree\b', line[max(0, m.start() - 40):m.end() + 40], re.I): return True
+    return False
+
 def check(it):
     E, W = [], []
     cap = it.get('caption', '') or ''
@@ -107,6 +116,9 @@ def check(it):
         ttcap = it.get('caption_tiktok') or cap
         if re.search(r'instagram|\bIG\b|facebook|on our (ig|insta)', ttcap, re.I): E.append('D-077: TikTok caption sends viewers off TikTok')
         if not re.search(r'follow', ttcap, re.I): E.append('D-077: TikTok caption needs a follow line')
+    # G-20261223-MSL-TT-2 (+MSL-FB-2 merged; CEO T-03): the 7-Night Wind-Down Plan is a paid product (David, Dec 23); Coastalkey copy never calls it free
+    if page in ('MSL', 'sleep') and str(it.get('date', '')) >= '2026-12-24' and paid_plan_free(' \n'.join(str(it.get(k) or '') for k in ('caption', 'caption_tiktok', 'first_comment', 'first_comment_fb', 'interaction_ask', 'overlay', 'on_screen', 'dm'))):
+        E.append('paid Plan called free: "free" in the same line as / within 40 characters of "Wind-Down Plan" (the free DM item is the "7-Night Wind-Down Checklist")')
     if not it.get('first_comment') and page != 'CEC': W.append('no first_comment (posting run will write one)')
     if it.get('format') != 'carousel' and not it.get('video_url'): E.append('missing video_url')
     if it.get('format') == 'carousel' and len(it.get('images') or []) != 5: E.append('carousel needs 5 images')
