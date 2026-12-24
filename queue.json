@@ -14746,7 +14746,8 @@
    "2026-12-24 11:22 ET run: outside posting hours (6 AM-6 PM ET), nothing published. NT_E08 stays pending (Buffer, Dec 29); NT Buffer 6b299c4d715798936f7ce905 scheduled 18:22 ET Dec 24. 0 replies (IG only page prompt comment; no FB comments in last 48 h)",
    "2026-12-24 12:22 ET run: outside posting hours (6 AM-6 PM ET), nothing published. NT_E08 stays pending (Buffer, Dec 29); NT Buffer 6b299c4d715798936f7ce905 scheduled 18:22 ET Dec 24. 0 replies (IG only page prompt comment; no FB, TikTok or YouTube comments in last 48 h)",
    "2026-12-24 13:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. NT_E08 stays pending (Buffer 6b2a463f62e8666bf3963bfe scheduled 2026-12-29 18:22 ET, not touched). 0 replies (IG only page prompt comment; no FB or TikTok comments in last 48 h)",
-   "2026-12-24 14:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. NT_E08 stays pending (Buffer 6b2a463f62e8666bf3963bfe scheduled 2026-12-29 18:22 ET, not touched). 0 replies (IG only page prompt comment; no FB, TikTok or YouTube comments in last 48 h)"
+   "2026-12-24 14:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. NT_E08 stays pending (Buffer 6b2a463f62e8666bf3963bfe scheduled 2026-12-29 18:22 ET, not touched). 0 replies (IG only page prompt comment; no FB, TikTok or YouTube comments in last 48 h)",
+   "2026-12-24 15:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. NT_E08 stays pending (Buffer 6b2a463f62e8666bf3963bfe scheduled 2026-12-29 18:22 ET, not touched). 0 replies (IG only page prompt comment; no FB, TikTok or YouTube comments in last 48 h)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
