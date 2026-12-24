@@ -24,7 +24,7 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    "came for a candle / left with eyebrows" 239.4K 39.8x, both 1 d (ViralHunter). Our GBL duels hold 9-20% full watch; the Dec 23
    free-guide carousels held 0-0.8%. Brief: tiktok_trends/2026-12-23.md (Run 22:40 UTC, #2).
 
-0k. (added 2026-12-22 22:50 UTC, score 11/12) BUILD FIRST = 0h, upgraded. MSL TikTok "Christmas burnout?" / "Couch or lights walk? 1 or 2 🎄"
+0k. (added 2026-12-22 22:50 UTC, score 11/12; proof re-confirmed Dec 24 18:20 UTC: ariel.lee.glow "asleep on the couch by 8pm" 633.5K + 441.5K 99x+ 2 d and wellness.deborah.hayes Christmas street-lights walk 166.2K 99x+ 6 d, so open on the couch-vs-lights-walk round; LAST DAY Dec 25) BUILD FIRST = 0h, upgraded. MSL TikTok "Christmas burnout?" / "Couch or lights walk? 1 or 2 🎄"
    rush-or-rest duel, 62 s (6 rounds: the 3 best from 0h + couch scroll after dinner vs 10-min walk to see the street lights, 2nd dessert at
    9 PM vs tea + tree lights only, "one more" movie at 11 PM vs lights off by 10 with a paper book) or 20 s (3 rounds). Must post Dec 23-25.
    Joan labelled "Joan, 63 · AI character", no spoken age (P-022), no new cast. Habits only, no claims, no product (D-109). "Comment 1 or 2" from s2.
