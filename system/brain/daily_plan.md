@@ -3420,3 +3420,22 @@ Queue has no Dec 24+ items (D-117 week); the work went to the 19 approved unpost
    repeat (sleep-diary IG/FB lines, GBL-FB-2); compendium in sync.
 For the evening review: the sleep-diary IG ask is word for word on MSL_W22, MSL_D22 and MSL_R09D22; if two post inside 7 days, a second approved wording in
 msl_sleep_diary_ladder.md would avoid a D-021 near-repeat.
+
+
+## Night plan 2026-12-24 (morning plan 07:43 ET; D-117: 1 feed post per MSL/GBL channel, 6 PM-6 AM ET)
+Buffer read 12:46 UTC: no Marketing team post or draft due tonight on any MSL/GBL channel; only NT "Peekaboo Colors" (6b299c4d715798936f7ce905, YT 23:22 UTC).
+One episode per page, cross-posted (D-109 C): MSL = the X22 fridge-raid double down (MSL_D22 family) + MSL_M22 movement on YT; GBL = Brow Habit Choices part 11 (W22) on IG/TT + D22 on FB.
+| page | channel | item | funnel | format_id | cast | hook (pain first, centered) | note |
+|---|---|---|---|---|---|---|---|
+| MSL | instagram | MSL_D22 | top | A01 (TOP) | duel cast | "Fridge raid right before bed again?" | G-20261223-MSL-IG-1 order (D22 Dec 24, R09D22 Dec 25, W22 Dec 26); 19:2x ET; sleep-diary ask (D-119 (6)) |
+| MSL | facebook | MSL_D22_FA22 | top | A01 | duel cast | "Standing at the open fridge right before bed?" | G-20261223-MSL-FB-1 (Dec 24 only, no Marketing post booked) |
+| MSL | tiktok | MSL_D22_TI22 | top | A01 | duel cast | "fridge raid right before bed?" | G-20261223-MSL-TT-1: 10 s numbered duel ~20:24 ET; read last 10 posts first (D-112 (6)) |
+| MSL | youtube | MSL_M22 | top | T17 (TOP, fresh) | Ray (no host to camera) | "Hard to get up off the floor?" | G-20261223-MSL-YT-1: no-host movement only; carried from Dec 23 (runner sent MSL_F14_YO22 instead); AI flag read back (D-114 (1)) |
+| GBL | instagram | GBL_W22 | top | A01 (TOP) | duel cast | "Brows dry and frizzy all winter?" | carried from Dec 23 (Marketing post held that night); BROWS end card (d22_br file); GBL-IG-3 save line at post time on 2 of Dec 24-27 duels |
+| GBL | facebook | GBL_D22_FA22 | top | A01 | duel cast | "Holiday photos making your brows look harsh?" | G-20261223-GBL-FB-1 order; 19:2x ET (GBL-FB-3 A/B) |
+| GBL | tiktok | GBL_W22_TI22 | top | A01 | duel cast | "brows dry and frizzy all winter?" | 10 s (GBL-TT-1 12 s gate); no IG/FB pointer (D-112 (3)) |
+| NT | youtube | Peekaboo Colors (Buffer 6b299c4d715798936f7ce905, 18:22 ET) | kids | ck-kids-skits | Nubbin & Tock | "Knock knock! Three wiggly boxes" | already booked in Buffer: no second upload via Windsor |
+Queued tonight: 7 of 7 MSL/GBL channel-nights + 1 NT. 0 slots empty. Stories continue (Thu = Build Smart stacked hook, with sound).
+Credit ledger 2026-12-24 (morning plan): Higgsfield 0 (balance 60.14 = floor, D-119 (2)); Flow 0; all 8 items already rendered. Month on pace: 0 Coastalkey spend to the January reset.
+Formats (formats_check --write): usable TOP beauty 20, health_msl 42, health_cec 1, animated_comparison 3, transplant 7, nad_dfy 4, longform 3; no section at 0; no usable ViralHunter-cold format. Tonight uses A01 + T17, both USE.
+To the Decision Desk: P-041 (does an undated/dated Marketing Buffer draft hold a night?).
