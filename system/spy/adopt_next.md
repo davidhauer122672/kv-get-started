@@ -15,7 +15,7 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
-0l. (added 2026-12-23 22:40 UTC, score 10/12) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
+0l. (added 2026-12-23 22:40 UTC, score 10/12; re-scored 11/12 Dec 24 03:25 UTC: 3rd errand outlier thebrowshortcut "went in for shampoo" 62.8K 10.4x 1 d) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
    20-23 s, next GBL TikTok slot (Dec 24). Absorbs 0i (same Christmas window, stronger proof): when built, delete 0i too. Builds alongside 0k
    (0k is MSL, this is GBL). Dee labelled "Dee · AI character". Team 1: window light, spoolie, 3 soft-brown strokes, clear gel, out in 10 s.
    Team 2: hat pulled low, black pencil in the car visor mirror, tweezers at a red light. Round 3: checkout selfie, soft vs harsh line.
