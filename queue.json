@@ -14718,17 +14718,18 @@
    "2026-12-23 03:22 ET posting run: nothing published. MSL and GBL IG/FB/TT channels already hold Marketing team posts sent tonight; MSL YT 1/1 done; no new NT item due; NT_E08 Buffer post still scheduled for 2026-12-23 18:22 ET, not touched. Seen in Buffer, not from this runner and not in queue.json: NT channel post 6b2b457226d3a0dbe562507e 'Small, Big, BIGGEST Snowball' (created 22:52 ET, scheduled 2026-12-23 05:45 ET), not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
    "2026-12-23 04:22 ET posting run: nothing published. Buffer re-check: MSL and GBL IG/FB/TT channels already hold Marketing team posts sent tonight; MSL YT 1/1 done; no new NT item due; NT_E08 still scheduled for 2026-12-23 18:22 ET, not touched; NT post 6b2b457226d3a0dbe562507e (not from this runner) still scheduled 05:45 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
    "2026-12-23 05:22 ET posting run: nothing published. Buffer re-check: MSL and GBL IG/FB/TT channels already hold Marketing team posts sent tonight; MSL YT 1/1 done; no new NT item due; NT_E07 already recorded ok; NT_E08 still scheduled for 2026-12-23 18:22 ET, not touched; NT post 6b2b457226d3a0dbe562507e (not from this runner) still scheduled 05:45 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 06:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 07:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 08:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 09:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 10:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 11:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 12:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 13:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 14:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 18:22 ET posting run: nothing published. NT_E08 Buffer post 6b2a463f62e8666bf3963bfe is no longer due 2026-12-23 18:22 ET: it is now scheduled for 2026-12-29 18:22 ET (moved by another task; Dec 23 already has the 05:45 ET Small, Big, BIGGEST Snowball short sent), not touched, stays pending. No new NT item due. GBL turn 19:15 ET and MSL turn 20:15 ET not reached. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
-    "2026-12-23 19:22 ET posting run: nothing published. GBL turn: Marketing team Buffer posts scheduled tonight on GBL Instagram (00:30, 02:15, 03:15 UTC), GBL Facebook (00:30, 02:15 UTC) and GBL TikTok (00:30, 02:15 UTC), so GBL_W22 / GBL_W22_FA22 / GBL_W22_TI22 stay pending (Marketing team first). MSL turn 20:15 ET not reached. NT_E08 stays pending (Buffer, Dec 29), no new NT item. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)"
+   "2026-12-23 06:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 07:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 08:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG only page first comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 09:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 10:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 11:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 12:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 13:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 14:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published; NT_E06 and NT_E07 already recorded ok; NT_E08 Buffer post scheduled 2026-12-23 18:22 ET, not touched. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 18:22 ET posting run: nothing published. NT_E08 Buffer post 6b2a463f62e8666bf3963bfe is no longer due 2026-12-23 18:22 ET: it is now scheduled for 2026-12-29 18:22 ET (moved by another task; Dec 23 already has the 05:45 ET Small, Big, BIGGEST Snowball short sent), not touched, stays pending. No new NT item due. GBL turn 19:15 ET and MSL turn 20:15 ET not reached. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 19:22 ET posting run: nothing published. GBL turn: Marketing team Buffer posts scheduled tonight on GBL Instagram (00:30, 02:15, 03:15 UTC), GBL Facebook (00:30, 02:15 UTC) and GBL TikTok (00:30, 02:15 UTC), so GBL_W22 / GBL_W22_FA22 / GBL_W22_TI22 stay pending (Marketing team first). MSL turn 20:15 ET not reached. NT_E08 stays pending (Buffer, Dec 29), no new NT item. 0 replies (IG and YouTube only page prompt comments; no FB or TikTok comments in last 48 h)",
+   "2026-12-23 20:22 ET posting run: 1 published. MSL turn: MSL IG/FB/TT blocked by Marketing team Buffer posts tonight; MSL YT got MSL_F14_YO22 (Buffer 6b2c74473bd26f9f130ea66b). NT_E08 stays pending (Buffer, Dec 29), Dec 23 already has an NT video, no new NT item. 0 replies (IG only page prompt comments; no FB comments in last 48 h)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
@@ -14834,7 +14835,8 @@
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night"
+   "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night",
+   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -14923,7 +14925,8 @@
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night"
+   "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night",
+   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15012,7 +15015,8 @@
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night"
+   "2026-12-22 20:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (7-Night Wind-Down Plan guide, due 22:15 ET; IG 6b2b065aa30292cd832e8a46, FB 6b2b065ca30292cd832e8a48, TT 6b2b065b26d3a0dbe54a1be4), so nothing published on this MSL channel tonight; left pending for a later night",
+   "2026-12-23 20:23 ET posting run: Marketing team first check: Buffer has Marketing team posts on this channel inside tonight's posting night (MSL IG/FB/TT: 1-Week Sleep Diary 23:15 UTC sent, 10 PM snack swap 00:00 UTC sent, caffeine video 01:45 UTC scheduled), so nothing published here tonight; left pending"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15665,10 +15669,11 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_T22_d22x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_T22_d22x_up.mp4",
   "platforms": {
-   "youtube": "pending"
+   "youtube": "ok:buffer:6b2c74473bd26f9f130ea66b"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-23 20:24 ET posting run: youtube short sent 2026-12-24 01:24 UTC via Buffer (post 6b2c74473bd26f9f130ea66b, asset 6b2c743e2b17905d139d6392, AI flag on, madeForKids false, public, thumb 1000 ms); lower-volume night 1/1 on MSL YT (no Marketing team post on MSL YT tonight); qa_check PASS; 3 stills checked, no Wind-Down offer"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
