@@ -34,9 +34,9 @@ put any product link behind #ad. The Compendium wins over this file.
 3b. **Own guides (we sell these ourselves).** Once the free item has been sent and the person replies again (thanks, a
    question, "what next"), send the one line that fits, once:
    - MSL sleep: "Want a full month? The 30-Night Wind-Down Plan is one small step a night, plus a tracker and a routine
-     page: https://small-daily-habits.higgsfield.app/sleep"
+     page: https://small-daily-habits.higgsfield.app/sleep?utm_source=mind_sleep_dm"
    - GBL brows: "Want a full month? The 30-Day Soft-Brow Plan is one small step a day, with a brow map, a practice page
-     and a fix-it page: https://small-daily-habits.higgsfield.app/brow"
+     and a fix-it page: https://small-daily-habits.higgsfield.app/brow?utm_source=glow_brow_dm"
 
    Our own products, so no #ad; no price in the text, it shows on the page. Then the footer "General education, not
    medical advice." Never in the first message, never more than once per person, never to someone who said no.
