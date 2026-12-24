@@ -35,3 +35,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (production 19:41, Dec 19 items): Muscle-map band reused from our own MSL_V01 edit via pixel-aligned overlay (same take). Candidate lesson: none.
 - 2026-12-21 (Monday grading, morning plan): grade A. on-brand 100%.
+- 2026-12-24 (improvement shift 03:13 ET): end_card_swap.py now takes 2 or more card lines (band must be lines x 65 + 36 px), so a keyword line and the follow promise fit one card; 2-line calls work as before. Used on 3 GBL IG duel files (4 lines) and MSL_R09D22 (3 lines). Candidate lesson: none.

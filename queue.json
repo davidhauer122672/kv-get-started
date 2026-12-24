@@ -15403,7 +15403,7 @@
   "channel": "instagram",
   "slot": "12:20",
   "credits": 0,
-  "perfection_check": "3 stills checked (0.1/7.5/14 s): new hook covers the blurred old hook, old bars and old end card blurred, end card with the reward in the last 3 s; ONE change vs MSL_R09 = new hook + order 3-1-2; red-wine swap and old pizza outro cut (no alcohol, MSL-IG-1)",
+  "perfection_check": "3 stills checked (0.1/7.5/14 s): new hook covers the blurred old hook, old bars and old end card blurred, end card with the reward in the last 3 s; ONE change vs MSL_R09 = new hook + order 3-1-2; red-wine swap and old pizza outro cut (no alcohol, MSL-IG-1) | Dec 24 re-cut (end_card_swap.py, 0 credits): end card from 12.0 s now \"Comment 1 or 2 for the free sleep diary\" (the msl_sleep_diary_ladder.md on-screen line) + \"Follow for a new swap every night\" (old \"free wind-down list\" card blurred out, D-119 (6)); stills 11.9/12.1/14.9 s checked, 15.0 s, audio untouched",
   "reference": {
    "own_riser": true,
    "item_id": "MSL_R09",
@@ -15437,14 +15437,15 @@
   "caption": "Wired at bedtime again? ☕\nPick the brain that looks like you: a warm caffeine-free mug instead of cola, chamomile instead of a late coffee, and tart cherries instead of an energy drink.\nTeam 1 or Team 2? Comment 1 or 2, or finish this sentence: at 10 PM my brain ___ 👇\nWhich swap would you keep, 1 or 2? Comment your pick and we'll DM you our free 1-week sleep diary.\nFollow Mind & Sleep Lab for a new bedtime swap every night\nAI-generated video.\n#eveningroutine #bedtimehabits #over50 #sleeptips\nGeneral education, not medical advice.",
   "first_comment": "Still buzzing at 10 PM? ☕ 1 = the cola, 2 = a warm caffeine-free mug. Comment your pick and we'll DM you our free 1-week sleep diary (follow first so it lands) 🌙",
   "interaction_ask": "comment: 1 or 2, reward = free 1-week sleep diary by DM (D-108.7, D-119 (6))",
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R22_d22_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R22_d22_up.mp4",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_R22_d22_sd.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/MSL_R22_d22_sd.mp4",
   "platforms": {
-   "instagram": "hold: Decision Desk 2026-12-23 D-119 (6): captions reworded, but the only file (MSL_R22_d22_up) ends on an on-screen \"free wind-down list\" card; release after a 0-credit end-card re-cut (production/improvement shift) to \"Comment 1 or 2 for the free sleep diary\""
+   "instagram": "pending"
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); still HELD: on-screen end card needs a 0-credit re-cut"
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); still HELD: on-screen end card needs a 0-credit re-cut",
+   "2026-12-24 03:13 ET improvement shift (Brain, cloud, 0 credits): end-card re-cut to the sleep-diary reward per D-119 (6) -> MSL_R22_d22_sd.mp4; hold released (pending), as the Decision Desk wrote"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15803,7 +15804,7 @@
   "tier": "A",
   "packet": "GBL_W22",
   "remake_of": "GBL_A02",
-  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: hook on frame 1 in the D-023 safe zone, swap bars below the characters, AI label, end card with the ask + follow promise in the last 3 s, no cut-off text; 1 new Higgsfield matchup (heater/humidifier 428d52aa from still c310282c) + 3 banked raw clips (0b980d08, 967c8610, ae93b4e7)",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: hook on frame 1 in the D-023 safe zone, swap bars below the characters, AI label, end card with the ask + follow promise in the last 3 s, no cut-off text; 1 new Higgsfield matchup (heater/humidifier 428d52aa from still c310282c) + 3 banked raw clips (0b980d08, 967c8610, ae93b4e7) | Dec 24 re-cut (end_card_swap.py, 0 credits): end card from 17.0 s now \"Comment BROWS for our free / 7-Day Soft-Brow Checklist / Follow for a 10-second / brow fix every day\" so screen = caption (live keyword BROWS; the 1/2 trigger has no passed DM test); stills checked before/at/after the swap, length and audio unchanged",
   "reference": {
    "own_riser": true,
    "item_id": "GBL_A02",
@@ -15845,15 +15846,16 @@
   "credits": 6,
   "caption": "Brow Habit Choices, part 11: brows dry and frizzy all winter? ❄️\nThe better picks: a little humidifier instead of sitting in the heater blast, a normal mirror instead of the magnifying one, brushing up with a spoolie instead of combing flat, and a satin pillowcase instead of rough cotton.\nTeam 1 or Team 2? Comment 1 or 2 for your pick 👇\nWant the full routine? Comment \"BROWS\" 🎁 and we'll DM you our free 7-Day Soft-Brow Checklist\nSend this to the friend who parks her chair right in front of the heater\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browduel #over50beauty #browcare #wintermakeup",
   "first_comment": "Brows dry all winter? Heater blast or humidifier at your house, 1 or 2? Comment \"BROWS\" and we'll send you the free 7-Day Soft-Brow Checklist. Follow first so the DM lands 💕",
-  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108.7)",
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_W22_d22_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_W22_d22_up.mp4",
+  "interaction_ask": "comment: 1 or 2 for the vote; reward = free 7-Day Soft-Brow Checklist by DM for the live keyword BROWS (D-108.7, Part 8)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_W22_d22_br.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_W22_d22_br.mp4",
   "platforms": {
    "instagram": "pending"
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-22 19:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (Brow Rescue guide, due 22:15 ET; IG 6b2affade4cc67a486c7d8f4, FB 6b2affaee4cc67a486c7d8f7, TT 6b2affaee4cc67a486c7d8f6), so nothing published on GBL tonight; left pending for a later night"
+   "2026-12-22 19:23 ET posting run: Marketing team first check: Buffer has a scheduled Marketing team post on this channel inside tonight's posting night (Brow Rescue guide, due 22:15 ET; IG 6b2affade4cc67a486c7d8f4, FB 6b2affaee4cc67a486c7d8f7, TT 6b2affaee4cc67a486c7d8f6), so nothing published on GBL tonight; left pending for a later night",
+   "2026-12-24 03:13 ET improvement shift (Brain, cloud, 0 credits): on-screen end card matched to the caption (BROWS) -> GBL_W22_d22_br.mp4 (old file GBL_W22_d22_up.mp4 kept)"
   ],
   "brain": "approved 2026-12-23 (morning plan: tonight's D-117 night pick for GBL IG, no Marketing team post booked on that channel per Buffer read 12:45 UTC; Part 11 gates re-checked, qa_check --queue --from 2026-12-22 22/22 PASS; prior: approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21))"
  },
@@ -16070,7 +16072,7 @@
   "lane": "E",
   "tier": "A",
   "remake_of": "GBL_R34_IG19",
-  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: old hook, bars and end card blurred, new hook box on frame 1, AI label, end card in the last 3 s; ONE change vs GBL_R34_IG19 = new hook + order 3-1-2 (sun/SPF outro dropped)",
+  "perfection_check": "3 stills each of the IG, FB and 10 s TikTok files checked: old hook, bars and end card blurred, new hook box on frame 1, AI label, end card in the last 3 s; ONE change vs GBL_R34_IG19 = new hook + order 3-1-2 (sun/SPF outro dropped) | Dec 24 re-cut (end_card_swap.py, 0 credits): end card from 12.0 s now \"Comment BROWS for our free / 7-Day Soft-Brow Checklist / Follow for a 10-second / brow fix every day\" so screen = caption (live keyword BROWS; the 1/2 trigger has no passed DM test); stills checked before/at/after the swap, length and audio unchanged",
   "reference": {
    "own_riser": true,
    "item_id": "GBL_R34_IG19",
@@ -16107,14 +16109,15 @@
   "credits": 0,
   "caption": "Brows looking harsh in holiday photos? 📸\nThree softer swaps: lukewarm water instead of a steamy blast, a blended front instead of a blocky edge, and a soft brown pencil instead of black.\nTeam 1 or Team 2? Comment 1 or 2 for your pick 👇\nComment \"BROWS\" 🎁 and the free 7-Day Soft-Brow Checklist lands in your DMs\nSend this to the friend who is in charge of the holiday group photo\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #holidaymakeup #browduel",
   "first_comment": "Black pencil or soft brown at your house, 1 or 2? Want the full 7 days? Comment \"BROWS\" and we'll DM you the free Soft-Brow Checklist 💕",
-  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108.7)",
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D22_d22_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D22_d22_up.mp4",
+  "interaction_ask": "comment: 1 or 2 for the vote; reward = free 7-Day Soft-Brow Checklist by DM for the live keyword BROWS (D-108.7, Part 8)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_D22_d22_br.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_D22_d22_br.mp4",
   "platforms": {
    "instagram": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-24 03:13 ET improvement shift (Brain, cloud, 0 credits): on-screen end card matched to the caption (BROWS) -> GBL_D22_d22_br.mp4 (old file GBL_D22_d22_up.mp4 kept)"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -16320,7 +16323,7 @@
   "channel": "instagram",
   "slot": "20:20",
   "credits": 0,
-  "perfection_check": "3 stills checked (0.1/10/19 s): hook on frame 1 in the safe zone, 2-line bars fit inside the frame, AI label, end card with the reward in the last 3 s; 4 banked raw clips (e02b4fca, 6e61a9fd, fb3966a2, ef9d514e) in a new episode order, 0 credits",
+  "perfection_check": "3 stills checked (0.1/10/19 s): hook on frame 1 in the safe zone, 2-line bars fit inside the frame, AI label, end card with the reward in the last 3 s; 4 banked raw clips (e02b4fca, 6e61a9fd, fb3966a2, ef9d514e) in a new episode order, 0 credits | Dec 24 re-cut (end_card_swap.py, 0 credits): end card from 17.0 s now \"Comment BROWS for our free / 7-Day Soft-Brow Checklist / Follow for a 10-second / brow fix every day\" so screen = caption (live keyword BROWS; the 1/2 trigger has no passed DM test); stills checked before/at/after the swap, length and audio unchanged",
   "reference": {
    "own_riser": true,
    "item_id": "GBL_A02",
@@ -16358,14 +16361,15 @@
   },
   "caption": "Holiday photos showing patchy brows? 🎄\n4 soft swaps before the party: a dab of moisturizer instead of scratching at flakes, the face mask kept below your brows, cool eye pads instead of rubbing tired eyes, and the cool setting instead of a hot blast.\nTeam 1 or Team 2? Comment 1 or 2 for your pick 👇\nType \"BROWS\" below 🎁 and we'll DM you our free 7-Day Soft-Brow Checklist before the party\nSend this to the friend who always rubs her eyes when she is tired\nFollow for a 10-second brow fix every day\nAI-generated video.\n#browtips #over50beauty #holidaybeauty #browduel",
   "first_comment": "Holiday photos coming up? 🎄 Which habit is yours, 1 or 2? Comment \"BROWS\" and the free 7-Day Soft-Brow Checklist goes straight to your DMs 💕",
-  "interaction_ask": "comment: 1 or 2, reward = free 7-Day Soft-Brow Checklist by DM (D-108.7)",
-  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T22_d22_up.mp4",
-  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T22_d22_up.mp4",
+  "interaction_ask": "comment: 1 or 2 for the vote; reward = free 7-Day Soft-Brow Checklist by DM for the live keyword BROWS (D-108.7, Part 8)",
+  "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T22_d22_br.mp4",
+  "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T22_d22_br.mp4",
   "platforms": {
    "instagram": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-24 03:13 ET improvement shift (Brain, cloud, 0 credits): on-screen end card matched to the caption (BROWS) -> GBL_T22_d22_br.mp4 (old file GBL_T22_d22_up.mp4 kept)"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },

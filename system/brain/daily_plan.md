@@ -3405,3 +3405,18 @@ MSL/NT YT unreadable. Follows per 1k: 0.0 on MSL IG (178 views tonight, all Mark
 **P-038:** all 6 Marketing team carousels UNDER (IG 1/5, FB 3/4, TT 65/121). **Tests:** no running A/B (ab_score 0 pairs).
 **G5 (0 credits, approved unpublished queue):** MSL_D22_FA22, MSL_W22, GBL_W22/GBL_D22, MSL_V03Y re-cut on the first free channel-night.
 **Proposals to the Decision Desk:** P-039 (Marketing team scorecard for Dec 28), P-040 (Higgsfield floor reached), kids #10 GBL TikTok WAIT.
+
+## Improvement shift 2026-12-24 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:25 UTC, 49 min before start)
+Queue has no Dec 24+ items (D-117 week); the work went to the 19 approved unposted Dec 22 items the posting runner can move into a free night.
+1. Fix (ck-pro-editor, D-119 (6) hold): MSL_R09D22 end card re-cut, 0 credits (`end_card_swap.py`, from 12.0 s): "free wind-down list" replaced by
+   "Comment 1 or 2 for the / free sleep diary / Follow for a new swap every night" -> v/MSL_R22_d22_sd.mp4; hold released to `pending` as the Desk wrote.
+2. Polish (ck-pro-editor + ck-pro-graphics): GBL IG GBL_W22 / GBL_D22 / GBL_T22 end cards now match their BROWS captions ("Comment BROWS for our free /
+   7-Day Soft-Brow Checklist / Follow for a 10-second / brow fix every day") -> v/*_d22_br.mp4; closes the Dec 23 shift's screen-vs-caption note.
+   FB and TT cuts unchanged (no DM promise on screen). Old files kept; stills before/at/after each swap checked; lengths and audio unchanged.
+3. Asset (ck-pro-graphics): `end_card_swap.py` takes 2+ lines (band = lines x 65 + 36 px); 2-line calls unchanged.
+4. Research (ck-int-comp-mgr): formats_check --write: usable TOP beauty 20, health_msl 42, health_cec 1, animated 3, transplant 7, nad_dfy 4, longform 3.
+   No refs pack newer than Dec 22 (deduped yesterday).
+5. QA (ck-qac-lead): qa_check --from 2026-12-22 22/22 PASS; the 19 pending items re-dated to Dec 24: 0 BLOCK; caption_scan: only the template ask lines
+   repeat (sleep-diary IG/FB lines, GBL-FB-2); compendium in sync.
+For the evening review: the sleep-diary IG ask is word for word on MSL_W22, MSL_D22 and MSL_R09D22; if two post inside 7 days, a second approved wording in
+msl_sleep_diary_ladder.md would avoid a D-021 near-repeat.

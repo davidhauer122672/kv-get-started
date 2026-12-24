@@ -9,20 +9,23 @@ Blurs the band y0-y1 from T onward (same background, no hard box edge) and draws
 Find T and the band with frame stills (or a band-diff scan); re-check frames before/at/after T before queueing.
 Each line must fit 880 px (about 30 characters at 50 px).
 
-usage: python3 system/end_card_swap.py IN.mp4 OUT.mp4 T Y0 Y1 "Line 1" "Line 2"
+usage: python3 system/end_card_swap.py IN.mp4 OUT.mp4 T Y0 Y1 "Line 1" "Line 2" ["Line 3" ...]
+(2 lines as before; extra lines added 2026-12-24 so a keyword line and the follow promise fit one card;
+ the band Y0-Y1 must be taller than the card: lines x 65 px + 36.)
 First used: improvement shift 2026-12-19 (GBL_R34_IG19, MSL_R14_IG19, GBL_R67, X19/X22/JA19I cross-posts).
 """
 import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
-src, out, t0, y0, y1, l1, l2 = sys.argv[1:8]
+src, out, t0, y0, y1 = sys.argv[1:6]; lines = sys.argv[6:]
+assert len(lines) >= 2, 'need at least 2 lines'
 t0=float(t0); y0=int(y0); y1=int(y1)
 FONT='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 W,H=1080,1920
 im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
-f=ImageFont.truetype(FONT,50); lines=[l1,l2]
+f=ImageFont.truetype(FONT,50)
 ws=[d.textlength(t,font=f) for t in lines]; mw=max(ws)
 assert mw<=W-200, ('too wide',mw)
-lh=int(50*1.3); bh=lh*2+36; by=(y0+y1)//2-bh//2
+lh=int(50*1.3); bh=lh*len(lines)+36; by=(y0+y1)//2-bh//2
 d.rounded_rectangle(((W-mw)/2-30,by,(W+mw)/2+30,by+bh),radius=22,fill=(25,20,25,190))
 y=by+16
 for t,w in zip(lines,ws):
