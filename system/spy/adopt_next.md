@@ -23,7 +23,7 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    Proof (pattern only, never her lines or footage): agelessnora aging-humor "getting off the couch" reel 124.3K, 71.5x, 14 h (ViralHunter).
    Brief: tiktok_trends/2026-12-25.md (Run 15:15 UTC, #1).
 
-0l. (Dec 25 03:15 UTC: the store-run window is over, so build it for Dec 26 as "Boxing Day sales run?" / "Brows done in 10 s? 1 or 2", 16-20 s, 9/12; added 2026-12-23 22:40 UTC, score 10/12; re-scored 11/12 Dec 24 03:25 UTC: 3rd errand outlier thebrowshortcut "went in for shampoo" 62.8K 10.4x 1 d) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
+0l. (Dec 25 23:35 UTC: re-scored 10/12; bella_browsbeauty errand/stamp outlier 704.6K 80.3x 3 d, and our 'Brows gone by lunch?' 16 s duel now 14.1% full watch, so cut 0l to 16 s on that structure. Dec 25 03:15 UTC: the store-run window is over, so build it for Dec 26 as "Boxing Day sales run?" / "Brows done in 10 s? 1 or 2", 16-20 s, 9/12; added 2026-12-23 22:40 UTC, score 10/12; re-scored 11/12 Dec 24 03:25 UTC: 3rd errand outlier thebrowshortcut "went in for shampoo" 62.8K 10.4x 1 d) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
    20-23 s, next GBL TikTok slot (Dec 24). Absorbs 0i (same Christmas window, stronger proof): when built, delete 0i too. Builds alongside 0k
    (0k is MSL, this is GBL). Dee labelled "Dee · AI character". Team 1: window light, spoolie, 3 soft-brown strokes, clear gel, out in 10 s.
    Team 2: hat pulled low, black pencil in the car visor mirror, tweezers at a red light. Round 3: checkout selfie, soft vs harsh line.
