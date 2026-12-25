@@ -12,3 +12,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 **Evidence:** From Dec 28 the Marketing team runs the MSL feeds (D-117). The page has 2 followers after ~3 weeks, and 18 posts of format data would be lost if no one hands them over
 
 **What it should move:** Marketing team has the brief before its first Dec 28 MSL TT post; stretch: its first 7 days beat median 97 reach and 0.86 follows/1k
+
+## Hand-over note for David's Marketing team (Decision Desk 2026-12-24, D-120 (2); input only)
+- Your 10 PM snack-swap REEL ("Your 10 PM snack, swapped", Dec 23 19:00 ET) is the format that works on Mind & Sleep Lab: IG ~1,155 views / 7.1 s avg at ~26 h (2.8x our MSL IG duel bar 409, 8.6x the page median), FB 201, TikTok 183 / 5.5 s (best MSL TikTok read this week). Keep it, on more nights.
+- Carousels and statics lose on every channel: 0 of 10 above half the bar (system/metrics/marketing_team_scorecard.md).
+- Coastalkey only measures; it does not edit, move or delete any Marketing team post.

@@ -12,3 +12,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 **Evidence:** From Dec 28 the Marketing team runs the MSL feed (D-117); our 3 weeks of FB data is the cheapest lift we can hand over
 
 **What it should move:** note filed by Dec 27; stretch: Marketing team's first-week FB median >= 200 (our Dec 16-22 median)
+
+## Hand-over note for David's Marketing team (Decision Desk 2026-12-24, D-120 (2); input only)
+- Your 10 PM snack-swap REEL ("Your 10 PM snack, swapped", Dec 23 19:00 ET) is the format that works on Mind & Sleep Lab: IG ~1,155 views / 7.1 s avg at ~26 h (2.8x our MSL IG duel bar 409, 8.6x the page median), FB 201, TikTok 183 / 5.5 s (best MSL TikTok read this week). Keep it, on more nights.
+- Carousels and statics lose on every channel: 0 of 10 above half the bar (system/metrics/marketing_team_scorecard.md).
+- Coastalkey only measures; it does not edit, move or delete any Marketing team post.
