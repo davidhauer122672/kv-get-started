@@ -3465,3 +3465,30 @@ MSL YT 7 (0) · NT YT unreadable. Follows per 1k: 0.0 everywhere except GBL FB ~
 **3-day (Dec 21):** WINNER MSL_W21 IG 1,304 / 9.6 s (9.7x); FAIL GBL_D21_FA21 9. **24 h (Dec 23):** MSL_F14_YO22 83 (YT); Marketing snack-swap reel IG 1,155 (OVER the 409 bar).
 **Tests:** no running A/B (ab_score 0 pairs). **G5 (0 credits):** MSL_D22 / MSL_W22 / MSL_D22_FA22 / GBL_W22 / GBL_D22 / MSL_V03Y re-cut on the first free channel-night.
 **Proposals to the Decision Desk:** P-042 (hand-over note: keep the snack-swap reel, drop carousels), kids #11 GBL TikTok WAIT.
+
+
+## Night plan 2026-12-25 (morning plan 07:43 ET; D-117: 1 feed post per MSL/GBL channel, 6 PM-6 AM ET)
+Buffer read 12:46 UTC (Dec 25 23:00 - Dec 26 11:00 UTC): every MSL/GBL channel-night is held by a SCHEDULED Marketing team post (D-116 (2)):
+MSL IG 6b2d81c5780f48bf2a823222, MSL FB 6b2d81c5a2e9933895075392, MSL TT 6b2d81c69b795f9a8dc3b8ae ("Fridge raid at 11 PM?", 00:00 UTC Dec 26);
+MSL YT 6b2d81c861e424a9f8b85692 ("stand up without your hands", 00:00 UTC); GBL IG 6b2da69661e424a9f8c45a83, GBL FB 6b2da69717c09749fe289d98,
+GBL TT 6b2da6a9bc1a406ff0ccbbe3 ("The pencil mistake", Brow Rescue Day 2, 02:15 UTC). NT: 6b299c4dbbee64b4564e664b (Achoo stars, YT 23:22 UTC) already booked.
+| page | channel | item | funnel | format_id | cast | hook (pain first, centered) | note |
+|---|---|---|---|---|---|---|---|
+| MSL | instagram | HOLD (Marketing reel 00:00 UTC) | - | - | - | - | MSL_R09D22/W22/D22 stay pending; G-20261224-MSL-IG-1 |
+| MSL | facebook | HOLD (Marketing 00:00 UTC) | - | - | - | - | MSL_D22_FA22 stays pending |
+| MSL | tiktok | HOLD (Marketing 00:00 UTC) | - | - | - | - | MSL_W22_TI22 stays pending |
+| MSL | youtube | HOLD (Marketing Short 00:00 UTC) | - | - | - | - | MSL_M22 stays pending (G-20261224-MSL-YT-3) |
+| GBL | instagram | HOLD (Marketing 02:15 UTC) | - | - | - | - | GBL_W22 (GBL-IG-2 caption hook) waits for an open night |
+| GBL | facebook | HOLD (Marketing 02:15 UTC) | - | - | - | - | GBL_D22_FA22 waits (G-20261224-GBL-FB-1 guard) |
+| GBL | tiktok | HOLD (Marketing 02:15 UTC) | - | - | - | - | GBL_D22_TI22 waits (G-20261224-GBL-TT-1) |
+| NT | youtube | Achoo stars (Buffer 6b299c4dbbee64b4564e664b, 18:22 ET) | kids | ck-kids-skits | Nubbin & Tock | "Achoo! Three sleepy stars fly off" | already booked: no second upload |
+Queued tonight: 0 Coastalkey feed posts (7 of 7 channel-nights held by Marketing team posts) + 1 NT. Stories continue (Fri = calm Property Playbook set on David FB, no ask; MSL/GBL poll Stories per G-20261224-MSL-IG-4).
+Look-ahead, Buffer read 12:46 UTC for Dec 26 night (Dec 26 23:00 - Dec 27 11:00 UTC): Marketing now SCHEDULED on MSL IG/FB/TT ("Next episode in 5...", 00:00 UTC Dec 27:
+6b2da697a2e9933895137877, 6b2da6979b795f9a8dd04f9e, 6b2da6a9bc1a406ff0ccbbe4) and DATED DRAFTS on GBL IG/FB/TT ("pencil too dark", 02:15 UTC Dec 27), which hold
+the night under D-120 (1). So the Dec 26 picks G-20261224-MSL-IG-1 (W22), MSL-FB-1 (D22_FA22) and MSL-TT-1 (W22 TT) would be held; only MSL YT looks open (MSL_M22,
+MSL-YT-3). The posting runner re-reads Buffer at post time (D-116 (2)); tomorrow's morning plan confirms.
+Credit ledger 2026-12-25 (morning plan): Higgsfield 0 (floor, D-119 (2)); Flow 0; 0 renders. Month on pace: 0 Coastalkey spend to the January reset.
+Formats (formats_check --write): usable TOP beauty 21, health_msl 48, health_cec 1, animated_comparison 3, transplant 7, nad_dfy 4, longform 3; no section at 0; 0 usable ViralHunter-cold. LF-B/D/F expire Dec 29.
+QA: qa_check --queue (today) 0 items; --from 2026-12-22 22/22 PASS (warns only). No approve/hold change (no item dated today; tonight posts nothing of ours).
+D-120 carried out today: (1) dated Marketing drafts hold a night (applied to the Dec 26 GBL look-ahead); (3) evening review logs blank reach as "reach: no data" + 48 h re-read; (4) AI-label check reads YouTube Studio AI use; (5) Dec 31 NT 50-view read booked for the evening review; (6) kids #11 WAIT.
+Compendium v3.1 in sync (0 fixes). Inbox empty (0 sources). Not Monday (no grading). Nothing new to the Decision Desk.
