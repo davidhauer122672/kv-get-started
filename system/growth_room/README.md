@@ -16,5 +16,7 @@ Develop KPIs and skills that will achieve monetization."
 | LESSONS.md | what was studied, what we took, what we rejected | the session | production, skills |
 | TESTS.md | running tests, one change at a time, with a verdict date | the session | everyone |
 
+**Not connected yet:** the other teams do not read ORDERS.md until their own tasks are told to. That waits for David's OK.
+
 **Rules.** Posting proof beats activity: a task is DONE only with a post link, a live setting or a changed number. The
 Compendium wins on compliance. This repo is public: no personal data, no course text, no private links.

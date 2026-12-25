@@ -4,7 +4,7 @@
 | G1 | US cue + send/question captions on the next swap posts | Growth Room | Dec 25 | 4, 7, 10 | edited Buffer posts, 24 h read | IN TEST (T1) |
 | G2 | Replace talking-host long videos with multi-round swaps | Marketing Producer | Dec 26 run | 3 | 2 posts live | OPEN |
 | G3 | Stop carousels on both pages; use the slot for a swap reel or leave it empty | Marketing Daily manager | Dec 26 | 3 | no carousel booked | OPEN |
-| G4 | Page Stories running again (source posts now include Marketing videos) | Stories bot | Dec 25 6:47 PM | 7, 8 | 4 Story rows in posts_log.csv | FIX SENT |
+| G4 | Page Stories running again (source posts now include Marketing videos) | Stories bot | Dec 25 6:47 PM | 7, 8 | 4 Story rows in posts_log.csv | PROPOSED: needs a change to the Stories task (likely cause: it only accepts videos listed in queue.json, and Coastalkey has posted none since Dec 23) |
 | G5 | US city in bio + US setting in profile text, MSL and GBL | CEO morning run (T-16) | Dec 26 | 10 | bio read back live | OPEN |
 | G6 | Read country, age and gender for the 5 biggest reels per page | CEO morning run | Dec 27 | 10 | numbers in LESSONS.md | OPEN |
 | G7 | Highlights: Start Here, Routines, Our Plans (honest, AI label, no fake reviews) | Stories bot + CEO | Dec 29 | 1, 8 | 3 Highlights live | OPEN |
