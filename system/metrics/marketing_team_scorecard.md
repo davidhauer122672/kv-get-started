@@ -1,0 +1,42 @@
+# Marketing team scorecard (D-119 (1), measurement only, through Dec 27, for the Dec 28 hand-over)
+
+Every Marketing team MSL/GBL feed post, read at ~24 h (or latest read), against the PROVEN duel medians set by D-119:
+MSL IG 409, GBL IG 1,536, MSL FB 230, GBL FB 176 (TikTok / YouTube: no duel bar in D-119; shown for reference).
+Coastalkey runs never edit, move or delete these posts. Source per row: system/metrics/<date>.json (codes MKT_*).
+Verdict: OVER = at or above the duel median; NEAR = 50-99 %; UNDER = below half.
+
+## Read 2026-12-24 (evening review 21:13 ET; Windsor IG/FB cache ~24 h for older days, Buffer includeMetrics)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 22 22:15 | MKT_MSL_K1222_IN | carousel (7-Night plan) | MSL IG | 1 | - | 0 | ~48 | 409 | UNDER |
+| Dec 22 22:15 | MKT_MSL_K1222_FA | carousel | MSL FB | 3 | - | - | ~48 | 230 | UNDER |
+| Dec 22 22:15 | MKT_MSL_K1222_TI | carousel | MSL TT | 65 | 1.8 | - | ~48 | - | - |
+| Dec 22 22:15 | MKT_GBL_K1222_IN | carousel (Brow Rescue) | GBL IG | 5 (Windsor 11) | - | 0 | ~48 | 1,536 | UNDER |
+| Dec 22 22:15 | MKT_GBL_K1222_FA | carousel | GBL FB | 4 | - | - | ~48 | 176 | UNDER |
+| Dec 22 22:15 | MKT_GBL_K1222_TI | carousel | GBL TT | 121 | 3.6 | - | ~48 | - | - |
+| Dec 23 18:15 | MKT_MSL_SD1223_IN | carousel (Sleep Diary) | MSL IG | 2 | - | 0 | ~27 | 409 | UNDER |
+| Dec 23 18:15 | MKT_MSL_SD1223_FA | carousel | MSL FB | 0 | - | - | ~27 | 230 | UNDER |
+| Dec 23 18:15 | MKT_MSL_SD1223_TI | carousel | MSL TT | 65 | 1.4 | - | ~27 | - | - |
+| Dec 23 19:00 | MKT_MSL_SN1223_IN | **reel (10 PM snack swap)** | MSL IG | **1,155** (Windsor 1,159) | 7.1 | - | ~26 | 409 | **OVER (2.8x; 8.6x page median 134)** |
+| Dec 23 19:00 | MKT_MSL_SN1223_FA | reel | MSL FB | 201 | - | - | ~26 | 230 | NEAR (0.87x) |
+| Dec 23 19:00 | MKT_MSL_SN1223_TI | reel | MSL TT | 183 | 5.5 | - | ~26 | - | best MSL TT read this week |
+| Dec 23 19:30 | MKT_GBL_OP1223_IN | reel (Over-plucked) | GBL IG | 121 | 7.7 | - | ~26 | 1,536 | UNDER |
+| Dec 23 19:30 | MKT_GBL_OP1223_FA | reel | GBL FB | 109 | - | - | ~26 | 176 | NEAR (0.62x) |
+| Dec 23 19:30 | MKT_GBL_OP1223_TI | reel | GBL TT | 70 | 3.4 | - | ~26 | - | - |
+| Dec 23 20:45 | MKT_MSL_CF1223_IN | reel (3 o'clock coffee) | MSL IG | 49 (Windsor 55) | 3.9 | - | ~25 | 409 | UNDER |
+| Dec 23 20:45 | MKT_MSL_CF1223_FA | reel | MSL FB | 1 (Windsor 107) | - | - | ~25 | 230 | NEAR on Windsor (0.47x) |
+| Dec 23 20:45 | MKT_MSL_CF1223_TI | reel | MSL TT | 65 | 1.8 | - | ~25 | - | - |
+| Dec 23 21:15 | MKT_GBL_SB1223_IN | reel (Same brows) | GBL IG | 178 (Windsor 194) | 7.1 | - | ~24 | 1,536 | UNDER |
+| Dec 23 21:15 | MKT_GBL_SB1223_FA | reel | GBL FB | 1 (Windsor 10) | - | - | ~24 | 176 | UNDER |
+| Dec 23 21:15 | MKT_GBL_SB1223_TI | reel | GBL TT | 89 | 4.8 | - | ~24 | - | - |
+| Dec 23 22:15 | MKT_MSL_3A1223_IN | static (3 AM) | MSL IG | 2 | - | 0 | ~23 | 409 | UNDER |
+| Dec 23 22:15 | MKT_GBL_TT1223_IN | static (Thin tails) | GBL IG | 7 | - | 0 | ~23 | 1,536 | UNDER |
+| Dec 24 19:00 | MKT_MSL_RM1224_* | reel (room light) | MSL IG / FB / TT | 120 / 61 / 27 | 7.4 / - / 3.2 | - | ~2 | 409 / 230 | judge Dec 25 |
+| Dec 24 19:00 | MKT_MSL_PK1224_YO | Short (plank) | MSL YT | 0 | - | - | ~2 | - | judge Dec 25 |
+| Dec 24 19:30 | MKT_GBL_DK1224_* | reel (Drew too dark) | GBL IG / FB / TT | 112 / 0 / 0 | 7.5 / - / - | - | ~2 | 1,536 / 176 | judge Dec 25 |
+| Dec 24 20:45 | MKT_MSL_HF1224_* | (House full) | MSL IG / FB / TT | 1 / 0 / 0 | - | - | ~1 | 409 / 230 | judge Dec 25 |
+| Dec 24 21:15 | MKT_GBL_BL1224_* | (Brows gone by lunch) | GBL IG / FB / TT | sending / 0 / sending | - | - | 0 | 1,536 / 176 | judge Dec 25 |
+
+**Running tally (judged posts, IG/FB only):** 1 OVER (MSL snack swap reel IG), 3 NEAR (all reels on FB), 16 UNDER. Carousels and statics: 0 of 10 above half the bar.
+Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at night) that our MSL duel risers use.
+**For the hand-over:** the swap reel is the Marketing team format to keep on MSL; carousels and statics lose on every channel (P-014 history, 18 of 18 before this week).

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "risers": [
   {
    "page": "MSL",
@@ -9,8 +9,8 @@
    "family": "duel_series",
    "hook": "kitchen raid at 10 pm again? \ud83c\udf4c four late-night swaps our car",
    "posted": "2026-12-19",
-   "views": 5098,
-   "x_median": 27.7,
+   "views": 5114,
+   "x_median": 27.8,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -36,7 +36,7 @@
    "hook": "hungry again at 10 pm? \ud83c\udf4c",
    "posted": "2026-12-20",
    "views": 1655,
-   "x_median": 12.2,
+   "x_median": 12.3,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -49,7 +49,7 @@
    "hook": "snacking on the sofa after 9 pm? \ud83d\udecb\ufe0f",
    "posted": "2026-12-13",
    "views": 1474,
-   "x_median": 10.8,
+   "x_median": 11.0,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -62,7 +62,7 @@
    "hook": "kitchen raid at 10 pm again? \ud83c\udf4c",
    "posted": "2026-12-18",
    "views": 1444,
-   "x_median": 10.6,
+   "x_median": 10.7,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -75,7 +75,7 @@
    "hook": "still buzzing at bedtime? \u2615",
    "posted": "2026-12-12",
    "views": 1416,
-   "x_median": 10.4,
+   "x_median": 10.5,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -88,7 +88,7 @@
    "hook": "7 foods for happy lungs \ud83e\udec1\u2728",
    "posted": "2026-12-12",
    "views": 1381,
-   "x_median": 10.2,
+   "x_median": 10.3,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -101,20 +101,20 @@
    "hook": "fridge raid before bed? \ud83c\udf4c",
    "posted": "2026-12-21",
    "views": 1370,
-   "x_median": 10.1,
+   "x_median": 10.2,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
    "page": "MSL",
    "platform": "instagram",
-   "queue_id": "MSL_RM_A02c",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "kitchen raid every night? \ud83c\udf70",
-   "posted": "2026-12-11",
-   "views": 1354,
-   "x_median": 10.0,
+   "queue_id": null,
+   "format_id": "",
+   "family": "other",
+   "hook": "puffy ankles by evening? foods to keep stocked \ud83e\uddb5\ud83c\udf4c",
+   "posted": "2026-12-12",
+   "views": 1299,
+   "x_median": 9.7,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -127,7 +127,7 @@
    "hook": "kitchen raid at midnight? \ud83c\udf5c",
    "posted": "2026-12-21",
    "views": 1304,
-   "x_median": 9.6,
+   "x_median": 9.7,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -137,11 +137,11 @@
    "queue_id": null,
    "format_id": "",
    "family": "other",
-   "hook": "puffy ankles by evening? foods to keep stocked \ud83e\uddb5\ud83c\udf4c",
-   "posted": "2026-12-12",
-   "views": 1298,
-   "x_median": 9.5,
-   "comments": 1,
+   "hook": "your 10 pm snack, swapped \ud83c\udf19 hot wings for oatmeal. chips for",
+   "posted": "2026-12-24",
+   "views": 1159,
+   "x_median": 8.6,
+   "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
@@ -153,7 +153,7 @@
    "hook": "over-plucked one brow again? \ud83e\udee3",
    "posted": "2026-12-12",
    "views": 4645,
-   "x_median": 3.5,
+   "x_median": 3.6,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },

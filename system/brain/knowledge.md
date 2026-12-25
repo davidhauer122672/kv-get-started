@@ -295,3 +295,16 @@ WATCH (not a lesson)
 - 2026-12-23 · Marketing team booked 4 MSL IG, 3 GBL IG and 3-4 FB/TT posts in one night (Buffer); its 10 PM snack swap reel read MSL IG 176 / 6 s at ~2 h.
 - 2026-12-23 · Higgsfield balance 60.14 (18.10 more off-ledger since the morning plan; 4th day): floor reached (P-040).
 - 2026-12-23 · Keyword comments 0 on every channel (13th day); TikTok per-video views 0 (6th night); YouTube unreadable 2nd night.
+
+## Evening review 2026-12-24 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h), TikTok 14-day (per-video views 0 = data gap, 7th night), YouTube MSL readable (rows to Dec 22), NT unreadable; Buffer for 34 posts)
+PROVEN
+- (none new) · 2026-12-23 carousel lesson strengthened: Marketing team carousels + statics now 10 of 10 under half the duel bar at ~24-48 h (28 of 28 lifetime incl. P-014).
+HELD
+- 2026-12-24 · Night food-swap reels win on MSL IG regardless of maker: own duel risers (W20 1,655, W21 1,304, X22 1,444) and the Marketing team's snack-swap reel (1,159 / 7.1 s, 8.6x) vs their other MSL reels 1-120. n=1 outside our duel chassis; promote if a 2nd Marketing swap reel clears 409.
+- 2026-12-22 · MSL YouTube movement Short (MSL_V03Y 968) vs duel Shorts: still n=1 (MSL_F14_YO22 movement cross-post 83 at 24 h supports it weakly).
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2026-12-24 · New IG account the.catch.after.50 appears in Windsor (0 followers, 1 post 114 views): Marketing team CEC re-theme (D-119 (3)); not a Coastalkey channel.
+- 2026-12-24 · Higgsfield balance 54.94 (5.20 more off-ledger; below the 60 floor). Coastalkey 0 (D-119 (2)).
+- 2026-12-24 · Keyword comments 0 on every channel (14th day); keyword DMs 0 (dm_log: MSL 1 conversation, no keyword).
