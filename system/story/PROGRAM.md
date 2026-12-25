@@ -259,6 +259,24 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   Messenger behind the chat-restore PIN (not entered); previews show no CHECKLIST reply (unread: Ember Pasquini "How are you
   doing", personal). Followers 808 (804 on Dec 23). Facebook was acting as The Catch After 50; switched to David for posting,
   then back.
+- Dec 25 18:30 ET: Day 9 posted (Fri, Florida Property Playbook, Christmas Day calm set per the Dec 25 brief, arc "introduce"; no offer
+  line, no ask; 4 frames, Public, AI label on every frame, sound confirmed on the live Story: unmuted, audio decoding on all 4).
+  ElevenLabs in Chrome still opens onboarding (no "David Hauer" voice) -> voice order steps 3 and 2: F1 11 s still of the
+  renovated beach-condo set (d3 c1 first frame, smiling, mouth closed) slow push-in + music bed: "Merry Christmas from the
+  Treasure Coast." -> "Wishing you a calm, happy day with the people you love." · F2 12 s condo still (day6 c1 first frame)
+  push-in + music bed: "Outgrown the house but love the street?" -> "Build, add on or move? 3 questions I'd ask first." · F3
+  12 s card + music bed: 1. Lot and setbacks: what can you actually build there? 2. What homes on your street sell for
+  3. How long you plan to stay + "General education, not legal, tax or financial advice..." + brokerage line (FL Real Estate
+  Sales Associate, R.T Commercial Real Estate, LLC) · F4 15 s credentials card (trades since 1985, Construction PM since 2019,
+  OSHA 30, FL CAM, FL RE Sales Associate with R.T Commercial Real Estate, LLC, beach-condo renos to ~$2.5M builds) with
+  David's own recorded line story_d3/f3_vo (Dec 15, same card) + music bed under + opportunity line "Thinking about building
+  or adding on in 2027? Always glad to see how we can work together."
+  Checks: story_sound_check.py PASS x4 (mean -19.8/-20.0/-19.8/-19.1 dB); story_frame_check.py PASS F4 (15.0 s; F1-F3 are
+  music-bed frames, speech rules n/a). Files ~/Downloads/story_d9 (F1-F4, 0.9-1.7 MB). Flow: 0 credits (no voice for new clips).
+  Dec 24 Story viewer sheet (read-only): 16 viewers on F1 (14 new), reactions William Shipley (love), Jose Tabalba (like);
+  CHECKLIST replies: none visible (Messenger still behind the chat-restore PIN, not entered; previews are personal greetings).
+  Friend requests: none pending. Comments on David's posts/Stories: none new (notifications: page reel follows only).
+  Followers 810 (808 on Dec 24). Facebook was acting as The Catch After 50; switched to David for posting, then back.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
