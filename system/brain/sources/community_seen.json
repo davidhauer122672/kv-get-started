@@ -7,7 +7,7 @@
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18",
- "health-content-reviews": "2026-12-24",
+ "health-content-reviews": "2026-12-25",
  "beauty-content-reviews": "2026-12-24",
  "other-content-reviews": "2026-12-18",
  "wins": "2026-12-24",
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-24T19:50Z",
-  "result": "quiet: 27 spaces (none new); content-innovation Dec 24 post is a member question (no lesson, no links); 5 newest coach Looms (Dec 24 18:37-18:42Z) repeat rules 1, 14 and D-108.7 (keyword in quotes, comment CTA naming the reward), prefer Genjutsu over Flow (already SRC-020; D-119 credit floor keeps Flow), drop a caption AI mention (not adopted: AI label always). No SRC written.",
-  "coach_looms_checked_through": "2026-12-24T18:42Z",
+  "at": "2026-12-25T23:40Z",
+  "result": "quiet: 27 spaces (none new); lesson spaces have no post after their seen dates (content-innovation newest is still the Dec 24 19:18 member question); new posts only in member spaces (start-here intros, wins, general questions, reviews). 14 new coach Looms since Dec 24 18:42Z; 5 newest transcribed (Dec 25 14:23-17:49Z): repeat rules 1, 4, 8 and 1b (keyword in quotes, add the one CTA, keep text from being cut, real product shot on a named item), stronger shock/curiosity hooks (already in ck-vs-hooks/D-020), follow the reference structure closely, drop a caption AI mention (not adopted: AI label always), one-off 'mix in energy/movement formats' (covered by D-109 C slot 3), and a reference that used an 'I'm a skincare specialist' line (not adopted: no invented credentials). No SRC written.",
+  "coach_looms_checked_through": "2026-12-25T17:49Z",
   "src": "none"
  }
 }
