@@ -12,3 +12,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 **Evidence:** From Dec 28 the team runs the feed (D-117). Without our numbers they start from zero, and the page has already shown that leaving the duel format costs about 90% of views
 
 **What it should move:** the team's first GBL IG week holds >= 1,000 median views per post (stretch: matches the 1,576 duel median)
+
+## P-039 scorecard block, Dec 23 night (G-20261224-GBL-IG-3, input only, no edit to any Marketing post)
+- Dec 23 night = 3 Marketing feed posts on GBL IG in 3 h (00:31, 02:15, 03:15 UTC Dec 24).
+- Reels DhT616Psmv7 121 and DhUG1RBBEQC 179 views at ~16-19 h; FEED DhUNvJFoJ4x 7; carousel DhRo_ymDQra 11 at ~42 h. 0 comments on all 4 (no seeded comment). Coastalkey duel median: 1,597.
+- Two ad-proven hook TYPES for your own tests (SPY-20261224-6/-7): time-stamped morning struggle; "45+" age confession shown as an on-screen label (no AI character states her own age, D-112 (1)). Own words only.

@@ -20,3 +20,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 **Evidence:** Buffer list_posts Dec 23: 3 drafts, created Dec 21 20:38 UTC, not from a repo task; lengths 8-10 s fit the winner range; money_path gate (4) = bio link at 1,000 followers
 
 **What it should move:** the team chooses to use the promise line; one comparable follows/1k read after Dec 28
+
+## Measured line, Dec 23-24 (G-20261224-GBL-TT-4, input only)
+- 3 Marketing posts carried "Free 7-day brow guide on our profile". The profile has no link until 1,000 followers. Profile views were 0 on Dec 22 and 0 on Dec 23; follows 0. The carousel read 121 views / 0.74% full / 0 likes at 22 h, against 9-10 s duels at 27.5-33% full.
+- One hook TYPE for your duel shell (SPY-20261224-6, active ad 99 d): a set morning time + a two-choice question, e.g. "Brows by 8 AM: sisters or strangers? 1 or 2" (our cast and words; reach: no data where Windsor is blank, P-038 as amended D-120 (3)).

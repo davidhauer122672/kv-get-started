@@ -12,3 +12,6 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 **Evidence:** why (evidence): Buffer read today (status draft, altText ""), Windsor post rows Dec 9-23
 
 **What it should move:** target: Marketing team has the 4 facts before Dec 29; 0 Coastalkey touches on the Page
+
+## Status line (G-20261224-CEC-FB-2, approved Dec 24 CEO T-03; written Dec 25 Growth Council run)
+- Dec 24 21:25 UTC: Buffer item 6b2b070ca7f3c175859e2f7c still status draft (will not publish Dec 29 8 PM ET unless queued); alt text still empty on 6/6 images. No Page or Buffer edit by any Coastalkey run.

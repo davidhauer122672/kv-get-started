@@ -17,3 +17,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Your 10 PM snack-swap REEL ("Your 10 PM snack, swapped", Dec 23 19:00 ET) is the format that works on Mind & Sleep Lab: IG ~1,155 views / 7.1 s avg at ~26 h (2.8x our MSL IG duel bar 409, 8.6x the page median), FB 201, TikTok 183 / 5.5 s (best MSL TikTok read this week). Keep it, on more nights.
 - Carousels and statics lose on every channel: 0 of 10 above half the bar (system/metrics/marketing_team_scorecard.md).
 - Coastalkey only measures; it does not edit, move or delete any Marketing team post.
+
+## Dec 23-24 first reads (G-20261224-MSL-FB-2, numbers only)
+- "10 PM snack, swapped" 189 viewers (your best); coffee timing 107; FREE PRINTABLE carousel 1; FREE GUIDE carousel reach 2.
+- 3 feed posts on the Dec 23 night (23:15, 00:00, 01:45 UTC): swap-duel posts are the only ones near the Coastalkey 200 median.
+- Dec 25 "Fridge raid at 11 PM?" (00:00 UTC Dec 26): 24 h read pending; added by the next run once Windsor shows it.

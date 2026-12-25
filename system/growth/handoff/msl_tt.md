@@ -17,3 +17,9 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Your 10 PM snack-swap REEL ("Your 10 PM snack, swapped", Dec 23 19:00 ET) is the format that works on Mind & Sleep Lab: IG ~1,155 views / 7.1 s avg at ~26 h (2.8x our MSL IG duel bar 409, 8.6x the page median), FB 201, TikTok 183 / 5.5 s (best MSL TikTok read this week). Keep it, on more nights.
 - Carousels and statics lose on every channel: 0 of 10 above half the bar (system/metrics/marketing_team_scorecard.md).
 - Coastalkey only measures; it does not edit, move or delete any Marketing team post.
+
+## 24 h line (G-20261224-MSL-TT-2, Windsor reads, input only)
+- Your TT formats so far by avg watch: 14.2 s swap video 5.53 s / 8.8% full / 2 likes (the only one above the 4.55 s page median); 72.3 s talking video 1.77 s; carousels 1.8 s (Plan) and 1.4 s (Diary). 0 comments, 0 shares, 0 follows on all 4. Page views 172 (Dec 22), 89 (Dec 23).
+- On this page short (10-16 s) videos hold viewers; carousels and 60 s+ talking videos do not.
+- 48 h reach re-read: due Dec 26 (next run adds it).
+- Day-0 baseline for the Dec 28+ scorecard (G-20261224-MSL-TT-3): 2 followers, 2,055 views Dec 17-23, 5 profile views, 0.97 follows/1k, median 97 reach / 4.55 s.

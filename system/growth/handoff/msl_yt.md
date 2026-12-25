@@ -32,3 +32,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 ## Playlist
 
 Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab channel (Windsor youtube 166690 reads its id as PLSj9jagi2Aak, likely shortened; open the playlist in Studio for the full id). Add each new "One Move" Short to it the day it posts. On Dec 24 it holds 9 videos incl. 4GXr2Y65N_c, 1Kw3n2iBM_o and xi3mdIYXU44.
+
+## Dec 25 updates (Growth Council)
+- G-20261224-MSL-YT-2 DONE: AI-host Shorts oUByyph3etg and JtFWtFfK3X0 removed from "One Move a Day After 50" (PLSj9jagi2Aak) via Windsor youtube 166690, Dec 25 ~23:35 UTC; videos untouched (still unlisted). Playlist now 6 no-host items. Before state: system/ops/before_edit/msl_yt_playlist_2026-12-24.md.
+- G-20261224-MSL-YT-4: your 2 "One Move" Shorts (Dec 25 / Dec 26 00:00 UTC) are not in Windsor yet (newest row UU_bGoFlXCE, Dec 24). Baseline refs (proposal read Dec 24): 4GXr2Y65N_c 972 / 124%, 1Kw3n2iBM_o 277 / 137%. 24 h / 48 h reads added when they appear.

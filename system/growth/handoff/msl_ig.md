@@ -17,3 +17,9 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Your 10 PM snack-swap REEL ("Your 10 PM snack, swapped", Dec 23 19:00 ET) is the format that works on Mind & Sleep Lab: IG ~1,155 views / 7.1 s avg at ~26 h (2.8x our MSL IG duel bar 409, 8.6x the page median), FB 201, TikTok 183 / 5.5 s (best MSL TikTok read this week). Keep it, on more nights.
 - Carousels and statics lose on every channel: 0 of 10 above half the bar (system/metrics/marketing_team_scorecard.md).
 - Coastalkey only measures; it does not edit, move or delete any Marketing team post.
+
+## Dec 23 night, measured (G-20261224-MSL-IG-2, numbers only, no edits to any team post)
+- (a) 14 s swap list reel DhT3XzZhUOA = 1,155 views / 1,023 reach / 2 saves / 7.11 s avg watch.
+- (b) Same night: 72 s talking explainer 49 views (3.93 s avg watch); 2 carousels 2 and 1 views.
+- (c) 4 feed posts in one night on a 90-follower account: the first reel took 96% of the night's views (1,155 of 1,207).
+- (d) Suggestion only: short (15 s or less) swap list reels, one feed post a night, 19:00-19:30 ET.
