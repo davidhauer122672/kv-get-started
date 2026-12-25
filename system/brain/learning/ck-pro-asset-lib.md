@@ -36,3 +36,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (production 19:41, Dec 19 items): Hosted 9 upload copies (all < 3.8 MB) and queued 9; fb_links added the Solae link to GBL_R67. Candidate lesson: none.
 - 2026-12-21 (Monday grading, morning plan): grade A. 0 broken links; every queued item has video_url + jsDelivr alt.
+- 2026-12-25 (improvement shift 03:13 ET): hosting check of the 19 pending approved items (Dec 22 duels, backup for the D-117 nights to Dec 27): 19/19 video_url files present in v/ on media (3.4-5.8 MB), every item has a jsDelivr video_url_alt. Result: 0 missing files. Candidate lesson: none.

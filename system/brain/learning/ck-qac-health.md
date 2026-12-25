@@ -49,3 +49,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (production 19:41, Dec 19 items): Creatine wording = the 2 approved lines only; NAD+ approved fact on JA19F; no dose/price/result. Candidate lesson: none.
 - 2026-12-21 (Monday grading, morning plan): grade A. 0 claim violations shipped.
+- 2026-12-25 (improvement shift 03:13 ET): claim scan of the 19 pending items' caption/caption_tiktok/first_comment fields (cure/treat/prevent/clinically/boost/helps sleep/doses/prices/#ad/links/first-person use/spoken ages): 0 hits. Result: 0 compliance flags. Candidate lesson: none.

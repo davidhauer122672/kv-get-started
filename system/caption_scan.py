@@ -25,7 +25,15 @@ REQUIRED = (re.compile(r'ai[- ]generated', re.I), re.compile(r'general education
             # Page follow promises repeat by rule (D-083 follow reason; D-112(10) GBL line is fixed word for word):
             # 275 of 279 hits on Dec 22 were these lines, hiding the real collisions (shift 2026-12-22 03 ET)
             re.compile(r'^follow\b.*(a new bedtime swap every night|10-second brow fix every day|'
-                       r'30-second brow fix a day|a calm evening idea every night)', re.I))
+                       r'30-second brow fix a day|a calm evening idea every night)', re.I),
+            # Approved template lines that repeat word for word by rule (improvement shift 2026-12-25 03 ET; 22 of 22
+            # hits on the pending Dec 22 duels were these): MSL sleep-diary IG/FB asks (system/products/
+            # msl_sleep_diary_ladder.md, D-119 (6)), the GBL FB BROWS pointer (G-20261221-GBL-FB-2, qa_check warns
+            # without it) and the GBL IG save line (G-20261223-GBL-IG-3).
+            re.compile(r"^which swap would you keep, 1 or 2\? (comment your pick and we'll dm you|our free 1-week "
+                       r"sleep diary is on our page)", re.I),
+            re.compile(r'^free 7-day soft-brow checklist: comment brows on our instagram', re.I),
+            re.compile(r"^save this for tomorrow('s| morning's) mirror", re.I))
 
 
 def lines(item):
