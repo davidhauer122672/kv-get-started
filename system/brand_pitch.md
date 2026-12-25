@@ -212,6 +212,21 @@ Status: DRAFT (vet reviews/billing complaints, a real partnerships contact and t
   David's personal Story). TAMKO, Superior Plumbing, Dantzler, Bartley Realty, V 3 Capital: Story proof only.
 - The Glow Up (30 d x7): insult hook ("you look older than she does") -> never copied (6.6), not pitched.
 
+## Pitch drafts - Dec 25 2026 (ck-spy, brands with ads >= 60 days; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Eqqualberry-Global (NAD+ Peptide Booster Serum and NAD+ neck cream, GBL) - video ad running 80 d (since Oct 6 2026) + creator-whitelisted ad (Albinasglam) 71 d
+Why: a NAD+ skin brand paying for one creative for almost 3 months and paying creators to front it = budget for creator content aimed at the GBL
+RADIANT (NAD+ GLOW) lane, women 40+. Angle: GBL "my 10-second evening routine" reel with a labeled AI host (AI label + paid-partnership label);
+only their own approved wording plus our D-016 GLOW fact; their "makes my skin forget what wrinkles are" line and any anti-aging claim are never
+used (6.1); product only in the DM/caption per D-109 rules for paid partnerships. Page: GBL IG/FB. Proof: GBL IG keyword-DM rate (RADIANT) + best
+duel reel; Meta Ad Library 80 d / 71 d. Status: DRAFT (vet reviews, billing complaints, a real partnerships contact and their claims first; no
+send, no rates - David decides).
+### Seen and not pitched (Dec 25)
+- Prime Prometics (184 d), Healira, Nordbeauty, Boldify, Neurolyfe, True Sea Moss: already drafted (Dec 21-24). BrowPro (297 d): HOLD (billing complaints).
+- Robert Love NMN (251 d, 'threatening letter' controversy), Jacob Nash (270 d, cortisol), Saeskyn ('skin stops producing NAD+ at 25', 94 d), Botanique
+  Paris / The Skin Report, Elite MD, Keeps: claim-led or medical -> never partner (6.1). Zen Balance (56 d), Copenrain (50 d), Natrol (24 d): under 60 d.
+- Wainscoting AZ (387 d), Bulldog (92 d), Hanson RE (284 d), KD Prime (233 d), Therealfund (207 d), My Contractor's License (167 d): Story proof only,
+  no paid partnership on David's personal Story.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

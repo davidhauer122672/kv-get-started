@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-25",
+ "source": "ck-spy daily run 2026-12-25 (ViralHunter feed API 7 d via David's Chrome, read-only GETs; Instagram reels opened for live counts and frames; Meta Ad Library US/active/video/by impressions)",
+ "method_note": "D-076 interaction-qualified; IS = likes + 5 comments + 3 (reposts + sends) with live IG counts; ranked by IS per 1,000 views. GBL has no new organic reference passing D-076 this week; GBL list holds proven-ad references (partial packs).",
+ "GBL": [
+  {
+   "id": "SPY-20261225-4",
+   "url": "https://www.facebook.com/ads/library/ (q=hairline powder, advertiser Copenrain Shop)",
+   "creator": "Copenrain Shop (Meta ad)",
+   "posted": "2026-11-05",
+   "days_running": 50,
+   "hook_text": "'Tired of a widening hairline or thinning spots that make you avoid the mirror?'",
+   "script": [
+    "💇‍♀️ Tired of a widening hairline or thinning spots that make you avoid the mirror? 😩",
+    "You've tried colored sprays that sweat off, powders that cak[e]... (rest of ad body not read)"
+   ],
+   "script_status": "partial (ad body first 2 lines; video not opened)",
+   "sales_tactic": "pain question -> failed alternatives -> product -> Shop now",
+   "psych_trigger": "identification (avoid the mirror), frustration with what failed",
+   "pain": "avoiding the mirror",
+   "solution": "one-step cover",
+   "our_version": "GBL IG/FB/TT: labeled cast woman 60+ (different look), different bathroom: 'Tired of sparse brows that make you skip the mirror?' -> 'You've tried pencils that smudge and powders that go patchy' -> stamp, press, done (fuller-looking brows in seconds) -> 'Comment BROWS and we'll DM you the free 10-second brow fix' (TikTok: no keyword, D-077). AI-generated demo label.",
+   "tier": "PROVEN (ad >= 30 d)",
+   "rank": 1
+  },
+  {
+   "id": "SPY-20261225-5",
+   "url": "https://www.facebook.com/ads/library/ (q=NAD+, advertiser Eqqualberry-Global / Albinasglam)",
+   "creator": "Eqqualberry-Global (Meta ads; creator Albinasglam whitelisted)",
+   "posted": "2026-10-06",
+   "days_running": 80,
+   "hook_text": "'Meet the serum that makes my skin forget what wrinkles are' (creator ad, 71 d)",
+   "script": [
+    "Meet the serum that makes my skin forget what wrinkles are 🧬💓",
+    "@eqqualberry_global NAD+ Peptide Booster Serum (rest not read)"
+   ],
+   "script_status": "partial (ad copy only)",
+   "sales_tactic": "creator first-person reveal 'meet the ...' -> product",
+   "psych_trigger": "playful personification, curiosity",
+   "pain": "looking older",
+   "solution": "one product",
+   "our_version": "GBL IG duel shell or single demo: 'Meet the 10-second trick that makes my brows forget they ever went grey' -> stamp demo (approved fact only: stamp, press, done; fuller-looking brows in seconds) -> 'Comment BROWS and we'll DM you the free 10-second brow fix'. Never the wrinkle claim; no NAD+ skin claim beyond the D-016 GLOW fact.",
+   "tier": "PROVEN (ad >= 60 d)",
+   "rank": 2
+  }
+ ],
+ "MSL": [
+  {
+   "id": "SPY-20261225-1",
+   "url": "https://www.instagram.com/reel/DhTFXUuoHXh/",
+   "creator": "margaretwellness (AI content account)",
+   "posted": "2026-12-23",
+   "vh": {
+    "views": 1916688,
+    "likes": 28743,
+    "comments": 747,
+    "outlier": "378.5x"
+   },
+   "ig_seen_dec25": {
+    "likes": 41000,
+    "comments": 1458,
+    "reposts": 631,
+    "sends": 4234
+   },
+   "length_s": 11.0,
+   "hook_text": "age labels across the top, white bold sans with a soft shadow: 'Me 59 | Mom 82 | Sis 63 | Dad 80' over four older family members dancing on a street of pastel townhouse doors with Christmas wreaths",
+   "hook_spoken": "(no voice; music only)",
+   "beats": [
+    {
+     "t": "0-2",
+     "seen": "4 adults (woman ~59 silver hair, mother ~82 white bob, sister ~63, father ~80) in all-white outfits start a line dance on a pavement in front of pink townhouse doors with wreaths and string lights",
+     "framing": "wide, static, full bodies, camera at chest height",
+     "text": "top band, 4 labels in a row: 'Me 59' 'Mom 82' 'Sis 63' 'Dad 80' (name small, age big), stays the whole video",
+     "spoken": "(music)"
+    },
+    {
+     "t": "2-3.5",
+     "seen": "they keep dancing, dad points and claps",
+     "framing": "same wide",
+     "text": "centre, white bold sans with shadow: 'There's nothing like getting the original 4 back together.'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "3.5-5.5",
+     "seen": "camera tracks slightly as they move past a mint door",
+     "framing": "wide, slow lateral move",
+     "text": "line 2 added under line 1: 'This is how we're all walking into 2027 🎉'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "5.5-9",
+     "seen": "they spin and laugh, pastel doors change pink -> mint",
+     "framing": "wide lateral",
+     "text": "line 3 added: 'A year ago, none of us had the energy for this'",
+     "spoken": "(music)"
+    },
+    {
+     "t": "9-11",
+     "seen": "dance continues, loop point",
+     "framing": "wide",
+     "text": "line 4 added, lighter weight: 'Read Caption 👇'",
+     "spoken": "(music)"
+    }
+   ],
+   "script": [
+    "(no spoken lines; on-screen text in order) Me 59 / Mom 82 / Sis 63 / Dad 80",
+    "There's nothing like getting the original 4 back together.",
+    "This is how we're all walking into 2027 🎉",
+    "A year ago, none of us had the energy for this",
+    "Read Caption 👇"
+   ],
+   "script_status": "complete (no voice; all 4 text lines and the label row read from frames at 0.2/3.5/6.5/9.5 s)",
+   "caption": "'Comment ENERGY and I'll send you the NAD+ in number 5' + 'Follow me first so it doesn't land in your hidden requests' -> '59, 63, 80 and 82, and this is how we're walking into 2027' -> joke line about Mom and Dad -> 'Our 5 family rules for 2027:' numbered list (walk after dinner, water before coffee, protein at breakfast, in bed by 10 phones in the kitchen, #5 the product with a one-line fact) -> 'You don't need a whole new life in January. Pick 2 and start this week.' -> 'Which 2 are you picking? Tell me below' -> 'send this to the person you're dancing into 2027 with' -> keyword repeat -> #ad + 4 hashtags",
+   "sales_tactic": "keyword DM (ENERGY) for item 5 of a free list; follow-first line; share ask; the product is only item 5 of 5 habits",
+   "psych_trigger": "identification and surprise (ages 59-82 dancing), belonging (the original 4), New Year fresh start, curiosity (Read Caption), easy win (pick 2)",
+   "pain": "feeling too old or too tired for fun with family (the 'none of us had the energy' line)",
+   "solution": "5 small family habits for 2027, pick 2",
+   "music": "licensed pop hit (Michael Jackson 'You Rock My World' on IG); we use a platform-licensed upbeat track",
+   "text_style": "white bold sans, soft drop shadow, centred stacked lines that accumulate; label row at top with small name over big age",
+   "cut_rhythm": "one continuous take (or 2 invisible cuts), 11 s loop",
+   "our_version": "MSL: 4 labeled AI cast (different race/look, same age band 59-82 as on-screen labels only, D-112(1)), all-white outfits, a different street (Florida porch row or palm-lined sidewalk) with holiday wreaths; same 4 text lines except line 3 (implied product outcome) -> 'A year ago we promised we'd dance at the next one'. Caption: same 5-rule shape, rule 5 = 'Ask your doctor before any new supplement' (no product, D-109 B); ask: 'Which 2 are you picking? Comment ENERGY and we'll DM you our free 5 family rules card' (+ follow-first line). AI label on.",
+   "bucket": "ViralHunter MSL feed (7 d)",
+   "views": 1916688,
+   "likes": 41000,
+   "comments": 1458,
+   "shares": 4865,
+   "outlier": "378.5x",
+   "comments_per_1k": 0.76,
+   "interaction_score": 62885,
+   "is_per_1k": 32.8,
+   "d076": "pass (comments 1,458 >= 300, likes 41K, IS 32.8/1k)",
+   "tier": "TOP (>= 1M views and >= 50x)",
+   "flags": [
+    "the 'energy' line is an implied supplement outcome: replaced",
+    "product line in caption: removed for MSL feed (D-109 B)"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "SPY-20261225-2",
+   "url": "https://www.instagram.com/reel/DhG3wpJNZq9/",
+   "creator": "kenjilifejapan (AI content account)",
+   "posted": "2026-12-18",
+   "vh": {
+    "views": 280625,
+    "likes": 10556,
+    "comments": 3692,
+    "outlier": "2.1x"
+   },
+   "ig_seen_dec25": {
+    "likes": 11400,
+    "comments": 4013,
+    "reposts": 175,
+    "sends": 5414
+   },
+   "length_s": 55.0,
+   "hook_text": "word-by-word captions over an East Asian man ~60 (glasses, denim shirt) holding a spoon of cornstarch over a bowl of raw chicken: 'Japanese people will never...' ('people' white italic serif accent)",
+   "hook_spoken": "Japanese people will never [tell] you that...",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host at holiday kitchen counter, spoon of cornstarch over glass bowl of raw thigh pieces, talks to lens",
+     "framing": "medium close, eye level, static",
+     "text": "word-by-word white bold sans centre-low, one accent word in white italic serif",
+     "spoken": "Japanese people will never [tell] you that"
+    },
+    {
+     "t": "3-7",
+     "seen": "cornstarch dropped on the chicken, bowl tossed",
+     "framing": "close on bowl",
+     "text": "'if you toss' 'a pound and a half of chicken thighs' ('chicken' italic)",
+     "spoken": "if you toss a pound and a half of chicken thighs"
+    },
+    {
+     "t": "5.5-7.5",
+     "seen": "host holds the coated bowl up to camera",
+     "framing": "medium close",
+     "text": "'in two spoons of cornstarch' ('spoons' italic)",
+     "spoken": "in two spoons of cornstarch,"
+    },
+    {
+     "t": "7.5-11",
+     "seen": "hands lay pieces on a lined tray, tray into oven, hand turns the dial",
+     "framing": "close, slightly overhead -> oven close",
+     "text": "'lay them on one [tray]' 'and bake at 425 degrees' ('bake' italic)",
+     "spoken": "lay them on one [tray] and bake at 425 degrees [for 20] minutes,"
+    },
+    {
+     "t": "11-19",
+     "seen": "orange juice poured into a steel pan on a gas hob, soy sauce, garlic and ginger added",
+     "framing": "close overhead",
+     "text": "'minutes,' 'of a cup of orange' 'spoons of soy sauce,' 'garlic, and ginger'",
+     "spoken": "then simmer [three quarters] of a cup of orange [juice with three] spoons of soy sauce, garlic and ginger"
+    },
+    {
+     "t": "19-25",
+     "seen": "host holds a white bowl of glossy orange chicken with sesame, scallion, orange zest",
+     "framing": "medium -> macro",
+     "text": "'glossy,' 'you get something' 'orange' 'with'",
+     "spoken": "[until] glossy, you get something [that tastes like takeout] orange [chicken] with"
+    },
+    {
+     "t": "25-33",
+     "seen": "host talks, steam off the bowl, ginger and garlic on board",
+     "framing": "medium, then table close",
+     "text": "'added sugar.' 'good'",
+     "spoken": "[zero deep frying and no] added sugar. [The ginger and garlic are] good [for you]..."
+    },
+    {
+     "t": "33-40",
+     "seen": "tray with the bowl, rice, lemon slices; host behind it",
+     "framing": "medium",
+     "text": "'In Japan,' 'have long been'",
+     "spoken": "In Japan, [we] have long been [making takeout at home]."
+    },
+    {
+     "t": "40-48",
+     "seen": "ingredients laid out on a board (chicken, juice, soy, ginger, garlic, orange)",
+     "framing": "overhead table",
+     "text": "'That is what my cookbook' 'recipes made with' 'favorite takeout'",
+     "spoken": "That is what my cookbook [is]: recipes made with [real food that taste like your] favorite takeout."
+    },
+    {
+     "t": "48-55",
+     "seen": "host holds the bowl to camera, smiles",
+     "framing": "medium close",
+     "text": "'link on my profile' 'or comment yes, and I'",
+     "spoken": "[Grab it at the] link on my profile, or comment yes, and I['ll send it to you]."
+    }
+   ],
+   "script": [
+    "Japanese people will never [tell] you that if you toss a pound and a half of chicken thighs in two spoons of cornstarch,",
+    "lay them on one [tray] and bake at 425 degrees [for 20] minutes,",
+    "then simmer [three quarters] of a cup of orange [juice with three] spoons of soy sauce, garlic and ginger [until] glossy,",
+    "you get something [that tastes like takeout] orange [chicken] with [zero deep frying and no] added sugar.",
+    "[The ginger and garlic are] good [...]",
+    "In Japan, [we] have long been [...].",
+    "That is what my cookbook [is]: recipes made with [...] favorite takeout [...].",
+    "[Grab it at the] link on my profile, or comment yes, and I['ll send it]."
+   ],
+   "script_status": "partial: sampled ~1 s to 11 s then every 2-3 s; bracketed words inferred from the sibling pack VH-1224-M4 (same recipe and wording)",
+   "caption": "hashtags only (#unitedstates #recipes); CTA is spoken + burned in (cookbook link in profile or comment yes)",
+   "sales_tactic": "paid cookbook: link in profile or engagement keyword 'yes' for a DM",
+   "psych_trigger": "cultural authority + secret ('will never tell you'), craving, relief (no frying, no added sugar)",
+   "pain": "takeout you love but feel heavy after",
+   "solution": "baked version at home in 3 steps",
+   "music": "soft acoustic bed under voice",
+   "text_style": "word-by-word white bold sans centre-low, one italic serif accent word per line",
+   "cut_rhythm": "1.5-4 s cuts, 12 shots",
+   "our_version": "MSL: labeled male cast ~60 (different race/look), different holiday kitchen, same baked orange chicken beats (cooking facts only; drop 'good for your gut' type lines), opener 'Takeout cooks will never tell you that...' (no culture claim we can't stand behind); end ask with named reward and no unlive keyword: 'Which takeout should I remake next? Tell me below and the most-asked recipe goes up tomorrow' + follow line. No cookbook, no link (D-109 B).",
+   "bucket": "ViralHunter MSL feed (7 d)",
+   "views": 280625,
+   "likes": 11400,
+   "comments": 4013,
+   "shares": 5589,
+   "outlier": "2.1x",
+   "comments_per_1k": 14.3,
+   "interaction_score": 48232,
+   "is_per_1k": 171.9,
+   "d076": "pass",
+   "tier": "PROMISING",
+   "flags": [
+    "near-duplicate recipe of VH-1224-M4; use as the second variation only",
+    "'yes' is not a live keyword: use the question ask"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "SPY-20261225-3",
+   "url": "https://www.instagram.com/reel/DhPziX_SYjz/",
+   "creator": "mayabryant.wellness (AI content account)",
+   "posted": "2026-12-22",
+   "vh": {
+    "views": 325782,
+    "likes": 3641,
+    "comments": 442,
+    "outlier": "25.1x"
+   },
+   "ig_seen_dec25": {
+    "likes": 3664,
+    "comments": 444,
+    "reposts": 122,
+    "sends": 3186
+   },
+   "length_s": 29.5,
+   "hook_text": "woman ~40 (glasses, purple cap, leather jacket) by a high-rise window holds an ice cube to her neck: 'Put an ice...' ('ice' italic serif)",
+   "hook_spoken": "Put an ice [cube on the little dip on your neck]...",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "talking head, ice cube at the neck dip",
+     "framing": "medium close",
+     "text": "word-by-word white sans, italic accent",
+     "spoken": "Put an ice [cube on the little dip on your neck]"
+    },
+    {
+     "t": "3-6",
+     "seen": "same, counting gesture",
+     "framing": "medium close",
+     "text": "'for 30 [seconds]'",
+     "spoken": "for 30 [seconds]..."
+    },
+    {
+     "t": "6-9",
+     "seen": "finger raised, leans in",
+     "framing": "close",
+     "text": "'because a healed patient...'",
+     "spoken": "because a healed patient [...]"
+    }
+   ],
+   "script": [
+    "Put an ice [cube on the little dip on your neck]",
+    "for 30 [seconds]",
+    "because a healed patient [...]",
+    "(rest not read: health-claim narration)"
+   ],
+   "script_status": "partial (3 frames); claim-led narration not transcribed on purpose",
+   "caption": "'An ice cube on the little dip on your neck and watch what happens'",
+   "sales_tactic": "none in caption (follow growth)",
+   "psych_trigger": "curiosity ('watch what happens'), insider authority",
+   "pain": "stress / feeling wired",
+   "solution": "30-second cold touch",
+   "music": "none (voice)",
+   "text_style": "word-by-word white sans with italic serif accent",
+   "cut_rhythm": "single take talking head",
+   "our_version": "MSL TEST only: 'Hold something cold at your neck for 30 seconds and notice how it feels' - sensation words only (cool, refreshing); never nerve, healing, anxiety or patient claims. Labeled cast woman 50s, different look and room. Ask: 'Tried it? Tell me how it felt below'.",
+   "bucket": "ViralHunter MSL feed (7 d)",
+   "views": 325782,
+   "likes": 3664,
+   "comments": 444,
+   "shares": 3308,
+   "outlier": "25.1x",
+   "comments_per_1k": 1.36,
+   "interaction_score": 15808,
+   "is_per_1k": 48.5,
+   "d076": "pass",
+   "tier": "TEST (claim-led reference)",
+   "flags": [
+    "claims never copied (6.1)"
+   ],
+   "rank": 3
+  }
+ ],
+ "spy_append": "Spy 2026-12-25 added SPY-20261225-1/-2/-3 (MSL) and -4/-5 (GBL, ad references, partial). Production 19:41 is OFF to Dec 27 (D-117): use from Dec 28."
+}

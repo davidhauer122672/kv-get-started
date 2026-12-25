@@ -404,22 +404,20 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   NO SILENT FRAMES (story_sound_check.py first; voice order as Dec 24). Read the Dec 24 Story viewer sheet read-only at the start and log
   viewers + CHECKLIST replies (G-20261224-DAVID-FB-3). Switch Facebook to David only when Chrome is free; switch back after. No prices, rates,
   financing, tax or legal advice.
-- Spy refresh Dec 24 (SPY-20261224; ViralHunter + Instagram + Meta Ad Library 8/8, first full ads read since Dec 20): best Story hooks below.
-  Tonight (Thu Dec 24) stays the approved stacked hook G-20261220-DAVID-FB-4 and Fri Dec 25 the calm Property Playbook set with no offer line.
-- Building Coastalkey (Wed Dec 30 set; the ask only if net follows are positive, else the same frames with no ask, G-20261222-DAVID-FB-3): frame 1
-  "I don't film my pages. Claude writes every prompt; I pick." -> one screen frame of the prompt list + AI label -> last frame "Reply STUDIO and I'll
-  show you the brief." Proof: mila_miru_ "I filmed one video on my sofa... the rooms and light were made with Claude and Seedance" + SNAP keyword,
-  1,821 comments on 37K = 49 comments/1k, 361 IS/1k (SPY-20261224-2). Alt kept: "This is the one screen I edit 21 videos a day from." / Reply EDITOR
-  (SPY-20261223-2). No affiliate, no income claims.
-- Build Smart (next free Build Smart day, Mon Dec 28): frame 1 "Thinking about big tile in your shower? Read this first." -> 2 how-to frames (floor
-  slope to the drain; a flat, waterproofed wall before any tile; who checks it before the tile goes up) -> credentials card -> last frame "Reply
-  CHECKLIST for my free build order." Proof: Brevard Tile ad "Thinking about large format tile in your shower? Read this first" active 308 d; Custom
-  Pools by Design "POV: You hired us to build your dream pool" active 973 d (SPY-20261224-9). Alt kept: "Finish this sentence: 'Before you start a
-  remodel, always...'" (SPY-20261222-2). No prices, rates, financing, tax or legal advice.
-- Property Playbook (Tue Dec 29 with or after the OWN set; never Dec 25): frame 1 "Outgrown the house but love the street?" -> "Build, add on or
-  move: the 3 questions I'd ask first." (lot and setbacks, what the street sells for, how long you'll stay) -> last frame "Reply STAY and I'll send
-  the 3 questions." Proof: Cooney Homes FL "You've outgrown the house. But you love the neighborhood." active 145 d; Elite Home Staging "Does staging
-  really work?" active 136 d (SPY-20261224-10). No prices, financing, tax or legal advice.
+- Spy refresh Dec 25 (SPY-20261225; ViralHunter + Instagram + Meta Ad Library 7/8): best Story hooks below. Tonight (Fri Dec 25) stays the
+  calm Property Playbook set above with no offer line and no ask; optional swap for frame 2 only (no ask): "Florida building is in my roots: 20
+  years of jobsites taught me which houses age well." (Hanson Real Estate Group "Real Estate - It's in our Roots!" active 284 d; KD Prime 233 d;
+  Therealfund 207 d, SPY-20261225-7). Building Coastalkey (Wed Dec 30) keeps the SPY-20261224-2 brief (Reply STUDIO; no new studio proof today).
+- Build Smart (Mon Dec 28): frame 1 "Treasure Coast homeowners planning a kitchen remodel in 2027: 3 things to lock before demo day." -> 2 how-to
+  frames (scope in writing; permit pulled before demo; cabinet and window lead times ordered first) -> credentials card -> last frame "Reply
+  CHECKLIST for my free build order." Proof: Wainscoting AZ local remodel ad active 387 d; Bulldog Kitchen & Bath "East Valley homeowners, if you're
+  considering a kitchen or bathroom remodel..." active 92 d (SPY-20261225-8). Alt frame 1: "When your kitchen is torn apart, the clock is ticking.
+  The 3 calls a superintendent makes on day one." (RogerThat CR, 1 creative in 2 ads, 78 d, SPY-20261225-9). No prices, rates, financing, tax or legal advice.
+- Property Playbook (Tue Dec 29, with or after the OWN set): frame 1 "Do you really have to renovate before you sell?" -> "What I'd fix, and what
+  I'd leave: safety, roof and water first; paint and finishes last; ask an agent what your street expects." -> last frame "Reply FIX and I'll send
+  my fix-or-leave list." Proof: TN HomeBuyers "Who says you need to clean, fix and stage your house before you can sell it?" active 73 d
+  (SPY-20261225-6). Carry-over alt: the STAY set (SPY-20261224-10). No prices, offers, financing, tax or legal advice.
+
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
   Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends
