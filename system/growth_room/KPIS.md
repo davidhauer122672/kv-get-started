@@ -1,0 +1,25 @@
+# Growth Room KPIs
+Baseline = 7 days to Dec 25 2026 (kpi.csv). Checkpoints follow the running 10K campaign (600 by Jan 19, 2,000 by Feb 16).
+
+| # | KPI | Baseline | Target Jan 8 | Target Jan 19 | Why it leads to money |
+|---|---|---|---|---|---|
+| 1 | Total followers (MSL + GBL + The Catch, all channels) | 216 | 300 | 600 | every payout program has a follower gate |
+| 2 | Net new followers per 7 days | 17 | 60 | 200 | 600 by Jan 19 needs about 15 a day; we are at about 2 |
+| 3 | IG reels that reach 1,000 views, per 7 days | 13 of 26 judged | 60% of reels | 70% | reach engine |
+| 4 | IG saves + shares per 1,000 views | 0.85 | 3 | 5 | shares are what push a reel past its first test audience |
+| 5 | FB follows per 1,000 plays | 0.75 | 1.5 | 3 | Facebook is the only page set gaining followers |
+| 6 | Median 3-second skip rate (IG) | 36% | 32% | 28% | hook quality |
+| 7 | Viewer comments + keyword DMs per 7 days | 0 | 10 | 40 | DMs are the sales path |
+| 8 | Real sales-page visits per 7 days | 0 | 25 | 100 | no visits, no sales |
+| 9 | Sales (own plans, affiliate) | 0 confirmed | first sale | 5 | the goal |
+| 10 | US women share of viewers | unknown | measured | 60% | US buyers are who our links serve |
+
+## Money gates, nearest first (checked Dec 25 2026)
+1. **First sale of our own plan.** No gate. Needs visits (KPI 8).
+2. **Facebook Stars, MSL Page:** 500 followers held 30 days in a row. Now 78, gap 422.
+3. **YouTube fan funding and Shopping:** 500 subscribers + 3M Shorts views in 90 days (or 3,000 watch hours). MSL now 7.
+4. **TikTok Creator Rewards:** 10,000 followers + 100,000 views in 30 days, videos of 1 minute or more.
+5. **YouTube ad share:** 1,000 subscribers + 10M Shorts views in 90 days; doubles to 20M on Feb 1 2027.
+6. **Facebook Content Monetization:** by invitation, no public number. Fast Track needs 20,000 on another platform.
+
+These are targets, not promises. A KPI that stays flat for 7 days gets a new test, not a new excuse.
