@@ -1,0 +1,20 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "COMPASS nightly snapshot attempt, read-only Chrome, 2026-12-25 ~18:33 ET",
+  "item": "G-20261224-DAVID-FB-1; G-20261222-DAVID-FB-4; G-20261221-DAVID-FB-2",
+  "note": "Counts only. identity: not David (1 followers). Own new tab opened facebook.com/professional_dashboard/profile_insights/audience/: Audience overview Nov 27-Dec 24 showed Total followers 1, Follows 1, Unfollows 0, Net follows 1, Visits 2 (same 1-follower identity as Dec 24). Below the >= 700 gate, so no David read; no identity switch; nothing clicked; own tab closed. Not from this read (Story run log in system/story/PROGRAM.md): followers 808 Dec 24, 810 Dec 25; Dec 24 Story F1 16 viewers, 2 reactions; Day 9 posted 18:30 ET; that run reports switching back to 'The Catch After 50' after posting.",
+  "date": "2026-12-25",
+  "identity_check": "not David (1 followers)",
+  "followers_total": null,
+  "follows_7d": null,
+  "unfollows_7d": null,
+  "net_follows_7d": null,
+  "views_7d": null,
+  "views_prior_7d": null,
+  "reach_7d": null,
+  "reach_prior_7d": null,
+  "story_frame_views": null,
+  "profile_visits_7d": null,
+  "posts": null,
+  "kit_checklist_signups": null
+}
