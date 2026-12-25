@@ -15,6 +15,14 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
+0m. (added 2026-12-25 15:15 UTC, score 11/12; MSL, next MSL TikTok slot today Dec 25 evening, else Dec 26 before 0j) MSL TikTok "Couch got you stuck?" / "Groan up or glide up? 1 or 2"
+   left/right duel, 16-20 s, 3 rounds (the length of our 8.8-10.9% full-watch posts). Joan labelled "Joan, 63 · AI character", no spoken age (P-022), no new cast.
+   R1 after the big dinner: Team 1 sinks back and hauls up on the armrest with a cartoon creak; Team 2 scoots to the edge, feet under knees, leans forward, stands.
+   R2 wrapping paper on the floor: bend from the waist vs hold the chair and bend the knees. R3 car exit: twist one leg out vs swing both legs out together.
+   Habits only, no claims (no falls/pain talk), no product (D-109). "Comment 1 or 2" from s2 + follow line + AI label.
+   Proof (pattern only, never her lines or footage): agelessnora aging-humor "getting off the couch" reel 124.3K, 71.5x, 14 h (ViralHunter).
+   Brief: tiktok_trends/2026-12-25.md (Run 15:15 UTC, #1).
+
 0l. (Dec 25 03:15 UTC: the store-run window is over, so build it for Dec 26 as "Boxing Day sales run?" / "Brows done in 10 s? 1 or 2", 16-20 s, 9/12; added 2026-12-23 22:40 UTC, score 10/12; re-scored 11/12 Dec 24 03:25 UTC: 3rd errand outlier thebrowshortcut "went in for shampoo" 62.8K 10.4x 1 d) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
    20-23 s, next GBL TikTok slot (Dec 24). Absorbs 0i (same Christmas window, stronger proof): when built, delete 0i too. Builds alongside 0k
    (0k is MSL, this is GBL). Dee labelled "Dee · AI character". Team 1: window light, spoolie, 3 soft-brown strokes, clear gel, out in 10 s.
@@ -24,7 +32,7 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    "came for a candle / left with eyebrows" 239.4K 39.8x, both 1 d (ViralHunter). Our GBL duels hold 9-20% full watch; the Dec 23
    free-guide carousels held 0-0.8%. Brief: tiktok_trends/2026-12-23.md (Run 22:40 UTC, #2).
 
-0k. (added 2026-12-22 22:50 UTC, score 11/12; proof re-confirmed Dec 24 18:20 UTC: ariel.lee.glow "asleep on the couch by 8pm" 633.5K + 441.5K 99x+ 2 d and wellness.deborah.hayes Christmas street-lights walk 166.2K 99x+ 6 d, so open on the couch-vs-lights-walk round; LAST DAY Dec 25) BUILD FIRST = 0h, upgraded. MSL TikTok "Christmas burnout?" / "Couch or lights walk? 1 or 2 🎄"
+0k. (EXPIRED Dec 25 15:15 UTC: the Dec 23-25 window closed at 6 AM ET Dec 25; delete 0k and 0h unless already built) (added 2026-12-22 22:50 UTC, score 11/12; proof re-confirmed Dec 24 18:20 UTC: ariel.lee.glow "asleep on the couch by 8pm" 633.5K + 441.5K 99x+ 2 d and wellness.deborah.hayes Christmas street-lights walk 166.2K 99x+ 6 d, so open on the couch-vs-lights-walk round; LAST DAY Dec 25) BUILD FIRST = 0h, upgraded. MSL TikTok "Christmas burnout?" / "Couch or lights walk? 1 or 2 🎄"
    rush-or-rest duel, 62 s (6 rounds: the 3 best from 0h + couch scroll after dinner vs 10-min walk to see the street lights, 2nd dessert at
    9 PM vs tea + tree lights only, "one more" movie at 11 PM vs lights off by 10 with a paper book) or 20 s (3 rounds). Must post Dec 23-25.
    Joan labelled "Joan, 63 · AI character", no spoken age (P-022), no new cast. Habits only, no claims, no product (D-109). "Comment 1 or 2" from s2.
@@ -32,7 +40,7 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    post this week. Our data: duels 9-23% full watch vs lists 0-6%, so do not ship this as a list. Brief: tiktok_trends/2026-12-22.md (Run 22:50 UTC, #1).
    When built, delete 0h too.
 
-0j. (added 2026-12-22 09:20 UTC, score 11/12; proof up Dec 25 03:15 UTC: margaretwellness "walking into 2027" 1.9M 99x+ 1 d, pattern only; top MSL item from Dec 26) MSL TikTok "Too tired to say no?" / "2026 you or 2027 you? 1 or 2" calm duel, 62 s (5 rounds,
+0j. (added 2026-12-22 09:20 UTC, score 11/12; proof up Dec 25 15:15 UTC: msfrankiebennett anti-resolution "no reinventing myself every January" 99.6K 94.9x 3 d, pattern only, line-2 option "No new you. Just five small swaps."; proof up Dec 25 03:15 UTC: margaretwellness "walking into 2027" 1.9M 99x+ 1 d, pattern only; top MSL item from Dec 26) MSL TikTok "Too tired to say no?" / "2026 you or 2027 you? 1 or 2" calm duel, 62 s (5 rounds,
    calendar flips 2026 -> 2027) or 20-23 s (3 rounds). Build for the MSL TikTok slot right after 0h. Dec 26-31 fits the New Year hook best (D-092 (5)).
    Joan labelled "Joan, 63 · AI character", no spoken age (P-022). Our own moments: 10-line excuse text vs "Can't make it, have fun!",
    phone on pillow vs charging in kitchen, third party this week vs one party home by 9, ceiling light at 10 PM vs lamp only, scrolling
