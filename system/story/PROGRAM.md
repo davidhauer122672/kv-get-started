@@ -397,6 +397,13 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   recorded lines -> music_bed.m4a with on-screen text; unmute the live Story and confirm sound before logging "posted". Christmas Eve: warm,
   short, no offer beyond CHECKLIST. Fri Dec 25 stays the calm Property Playbook set with no offer line. Switch Facebook to David's profile only
   when no other task is mid-run in that Chrome (G-20261223-DAVID-FB-1); switch back after. No prices, rates, financing, tax or legal advice.
+- Fri Dec 25 NEXT RUN (CEO T-11, set 2026-12-24 21:5x ET; Day 8 posted 18:35 ET with sound, CHECKLIST ask, 0 replies visible in previews):
+  Christmas Day = the calm Property Playbook set with NO offer line and no ask: frame 1 "Merry Christmas from the Treasure Coast." -> 2 short
+  frames from the STAY set wording without the reply line ("Outgrown the house but love the street? Build, add on or move: 3 questions I'd
+  ask first: lot and setbacks, what the street sells for, how long you'll stay.") -> credentials card with the opportunity line (max 1/day).
+  NO SILENT FRAMES (story_sound_check.py first; voice order as Dec 24). Read the Dec 24 Story viewer sheet read-only at the start and log
+  viewers + CHECKLIST replies (G-20261224-DAVID-FB-3). Switch Facebook to David only when Chrome is free; switch back after. No prices, rates,
+  financing, tax or legal advice.
 - Spy refresh Dec 24 (SPY-20261224; ViralHunter + Instagram + Meta Ad Library 8/8, first full ads read since Dec 20): best Story hooks below.
   Tonight (Thu Dec 24) stays the approved stacked hook G-20261220-DAVID-FB-4 and Fri Dec 25 the calm Property Playbook set with no offer line.
 - Building Coastalkey (Wed Dec 30 set; the ask only if net follows are positive, else the same frames with no ask, G-20261222-DAVID-FB-3): frame 1
