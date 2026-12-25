@@ -15,7 +15,7 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
-0l. (added 2026-12-23 22:40 UTC, score 10/12; re-scored 11/12 Dec 24 03:25 UTC: 3rd errand outlier thebrowshortcut "went in for shampoo" 62.8K 10.4x 1 d) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
+0l. (Dec 25 03:15 UTC: the store-run window is over, so build it for Dec 26 as "Boxing Day sales run?" / "Brows done in 10 s? 1 or 2", 16-20 s, 9/12; added 2026-12-23 22:40 UTC, score 10/12; re-scored 11/12 Dec 24 03:25 UTC: 3rd errand outlier thebrowshortcut "went in for shampoo" 62.8K 10.4x 1 d) GBL TikTok "Last-minute store run?" / "Brows done in 10 s? 1 or 2 🎄" Team 1 or 2 duel,
    20-23 s, next GBL TikTok slot (Dec 24). Absorbs 0i (same Christmas window, stronger proof): when built, delete 0i too. Builds alongside 0k
    (0k is MSL, this is GBL). Dee labelled "Dee · AI character". Team 1: window light, spoolie, 3 soft-brown strokes, clear gel, out in 10 s.
    Team 2: hat pulled low, black pencil in the car visor mirror, tweezers at a red light. Round 3: checkout selfie, soft vs harsh line.
@@ -32,7 +32,7 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    post this week. Our data: duels 9-23% full watch vs lists 0-6%, so do not ship this as a list. Brief: tiktok_trends/2026-12-22.md (Run 22:50 UTC, #1).
    When built, delete 0h too.
 
-0j. (added 2026-12-22 09:20 UTC, score 11/12) MSL TikTok "Too tired to say no?" / "2026 you or 2027 you? 1 or 2" calm duel, 62 s (5 rounds,
+0j. (added 2026-12-22 09:20 UTC, score 11/12; proof up Dec 25 03:15 UTC: margaretwellness "walking into 2027" 1.9M 99x+ 1 d, pattern only; top MSL item from Dec 26) MSL TikTok "Too tired to say no?" / "2026 you or 2027 you? 1 or 2" calm duel, 62 s (5 rounds,
    calendar flips 2026 -> 2027) or 20-23 s (3 rounds). Build for the MSL TikTok slot right after 0h. Dec 26-31 fits the New Year hook best (D-092 (5)).
    Joan labelled "Joan, 63 · AI character", no spoken age (P-022). Our own moments: 10-line excuse text vs "Can't make it, have fun!",
    phone on pillow vs charging in kitchen, third party this week vs one party home by 9, ceiling light at 10 PM vs lamp only, scrolling
