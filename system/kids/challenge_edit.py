@@ -68,7 +68,7 @@ def whoosh():
 for i in range(1,6): put(whoosh(),st[i]-.14,.22)
 w=np.array(wts[4]);tt=st[4]+np.concatenate([[0],np.cumsum(w/w.sum()*(L[4]+.05))])
 for j in range(3): put(ding(880),tt[j],.16)
-for m,dl in((1047,0),(1319,.09),(1568,.18),(2093,.27)): put(ding(m),st[5]+dl,.06)
+for m,dl in((1047,0),(1319,.09),(1568,.18),(2093,.27)): put(ding(m),st[5]-.42+dl*.8,.10)
 sf.write('mix.wav',np.tanh(mix*1.05),SR)
 # video
 segs=[x for s in S for x in s]; inp=[];fc='';
@@ -81,5 +81,5 @@ for i,(c,s,e) in enumerate(segs):
 fc+=''.join(f'[v{i}][a{i}]' for i in range(len(segs)))+f"concat=n={len(segs)}:v=1:a=1[b][ba];"; p='b'
 for j,(f,s,e) in enumerate(ev):
     fc+=f"[{p}][{6+j}:v]overlay=0:0:enable='between(t,{s:.3f},{e-.001:.3f})'[x{j}];"; p=f'x{j}'
-fc+=f"[ba]volume=0.42[ba2];[{6+len(ev)}:a]aformat=channel_layouts=stereo[mm];[ba2][mm]amix=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=8,aresample={SR}[out]"
+fc+=f"[ba]volume='if(gte(t,{st[5]-.05:.2f}),0.10,0.36)':eval=frame[ba2];[{6+len(ev)}:a]aformat=channel_layouts=stereo[mm];[ba2][mm]amix=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=8,aresample={SR}[out]"
 sp.run(['ffmpeg','-y','-v','error',*inp,'-filter_complex',fc,'-map',f'[{p}]','-map','[out]','-t',str(T),'-c:v','libx264','-preset','medium','-crf','20','-maxrate','7M','-bufsize','14M','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart','NT_CH01.mp4'],check=True)
