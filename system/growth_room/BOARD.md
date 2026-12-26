@@ -4,7 +4,7 @@
 | G1 | US cue + send/question captions on the next swap posts | Growth Room | Dec 25 | 4, 7, 10 | edited Buffer posts, 24 h read | IN TEST (T1). Dec 25: 1 of 4 Marketing videos carried the cue (the only true duel) |
 | G2 | Replace talking-host long videos with multi-round swaps | Marketing Producer | Dec 26 run | 3 | 2 posts live | OPEN. Not carried out Dec 25: both long videos opened split-screen, then became how-to lessons. Two finished reels supplied Dec 26 (handoff/GR01_swap12_reels.md) |
 | G3 | Stop carousels on both pages; use the slot for a swap reel or leave it empty | Marketing Daily manager | Dec 26 | 3 | no carousel booked | DONE Dec 26: Buffer shows no carousel posted the night of Dec 25 and none booked or drafted to Dec 28 |
-| G4 | Page Stories running again (source posts now include Marketing videos) | Stories bot | Dec 25 6:47 PM | 7, 8 | 4 Story rows in posts_log.csv | PROPOSED, still not running: no MSL/GBL Story row since Dec 22. Needs a change to the Stories task (likely cause: it only accepts videos listed in queue.json, and Coastalkey has posted no Instagram or Facebook video since Dec 23) |
+| G4 | Page Stories running again | Stories bot | Dec 26 6:47 PM | 7, 8 | 4 Story rows in posts_log.csv | READY, NOT LIVE. The Stories task change waits for David's OK. Buffer-hosted Marketing videos cannot be downloaded from the cloud workspace (403), so the plan is: when no recent match exists, reuse the page's best swap of the last 30 days whose file is in v/. Trial builds Dec 26 passed the sound and still checks (MSL_R18, GBL_R50), 0 credits |
 | G5 | US city in bio + US setting in profile text, MSL and GBL | CEO morning run (T-16) | Dec 26 | 10 | bio read back live | OPEN |
 | G6 | Read country, age and gender for the 5 biggest reels per page | CEO morning run | Dec 27 | 10 | numbers in LESSONS.md | BLOCKED until 100 followers: Meta hides country, age and gender under 100 (read Dec 26 in Business Suite; the web reel insights show none). MSL Instagram is at 91. The phone app may show it per reel |
 | G7 | Highlights: Start Here, Routines, Our Plans (honest, AI label, no fake reviews) | Stories bot + CEO | Dec 29 | 1, 8 | 3 Highlights live | OPEN |
@@ -16,5 +16,5 @@
 | G13 | One duel that destroys the "wrong" item in the first 3 s | Marketing Producer | Dec 29 | 6, 7 | post live | OPEN |
 
 ## For David (rule changes; nothing waits on these)
-- **Orders are not connected.** No other team's task reads ORDERS.md, so they are carried out only by chance. The change: one line in the Marketing Daily manager, Producer, Publisher and Stories tasks: "Read system/growth_room/ORDERS.md first."
-- **T4 (post near 5:40 AM) can be dropped.** Evening duels work: 6 of the 8 true duels posted in the evening since Dec 19 passed 1,000 views.
+- **Orders are not connected.** David said yes on Dec 25, but the Marketing tasks belong to another project thread and cannot be changed from outside it. The line to add there: "Read system/growth_room/ORDERS.md first."
+- **T4 (post near 5:40 AM):** David approved it Dec 25, but it cannot start: only the Marketing Publisher can carry it out (see above). Evidence since then is against it: 6 of the 8 true duels posted in the evening since Dec 19 passed 1,000 views.

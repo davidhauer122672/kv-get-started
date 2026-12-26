@@ -17,7 +17,13 @@ Develop KPIs and skills that will achieve monetization."
 | TESTS.md | running tests, one change at a time, with a verdict date | the session | everyone |
 | handoff/ | finished pieces another team can use as they are | the session | the team named in ORDERS.md |
 
-**Not connected yet:** the other teams do not read ORDERS.md until their own tasks are told to. That waits for David's OK.
+**Not connected yet:** the other teams do not read ORDERS.md until their own tasks are told to. David said yes on Dec 25;
+the Marketing tasks can only be changed inside their own project, so this is still open.
+
+**Hours (David, Dec 25):** a task that needs his computer, browser or Wi-Fi runs only 6 PM to 6 AM ET. Cloud tasks run at any hour.
+Night order from Dec 26: trend watch 7:13 PM, ViralHunter 7:37, Growth Council 8:17, trend watch 10:13, TikTok growth 10:53,
+lesson intake 12:17 AM, Growth Room 1:04, trend watch 2:13, course watch 2:41 (Thu), improvement shift 3:13, Spy 3:43, Brain plan 4:23,
+CEO morning 5:07. CRE lead desk: hourly at :22, 6 PM to 5 AM.
 
 **Rules.** Posting proof beats activity: a task is DONE only with a post link, a live setting or a changed number. The
 Compendium wins on compliance. This repo is public: no personal data, no course text, no private links.

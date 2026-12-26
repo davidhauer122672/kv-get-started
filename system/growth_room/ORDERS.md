@@ -13,6 +13,6 @@ Facebook plan link: 0 link clicks recorded. So views are not the hole. The step 
 - **Audit:** last 2 seconds = one follow reason, no second offer on the same card. On TikTok drop "free ... on our profile" (no link there yet).
 - **Daily manager:** carousels stay off (none ran last night, none booked). Offers, prices, times and number of posts stay as they are.
 - **Community / DM agent:** nothing to answer last night (0 viewer comments). First reply within one run when one comes.
-- **Stories bot:** use the "Fridge raid at 11 PM?" duel as the source. Log a line even if nothing posts (last Story row for MSL/GBL: Dec 22).
+- **Stories bot:** Marketing videos cannot be downloaded from Buffer; use a proven swap whose file is in `v/` (tested: MSL_R18, GBL_R50). Log a line even if nothing posts (last Story row for MSL/GBL: Dec 22).
 - **CEO morning run:** G5 (US place in both bios). G6 changed: country data is locked until a page has 100 followers; MSL Instagram has 91.
 - **Trend watch:** look for duels where the "wrong" item gets destroyed in the first 3 seconds (see LESSONS session 2).
