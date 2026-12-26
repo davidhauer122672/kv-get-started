@@ -43,3 +43,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 
 - 2026-12-18 (production 19:41, Dec 19 items): Windsor instagram 70 rows (14 d incl. today, cache); TikTok/FB/YT not re-read (evening-review read stands). Candidate lesson: none new.
 - 2026-12-21 (Monday grading, morning plan): grade A. metrics snapshot daily (13 in 7 days); 0 mislabels.
+- 2026-12-26 (improvement shift 03:13 ET, G-20261225-MSL-YT-2): Buffer metrics for the 2 Marketing MSL YT Shorts: plank 4UD1U7HzKV0 153 views / 3 likes / 0 comments at ~19 h; sit-to-stand 4YeO3LJ8zpU reach: no data (metrics read 4 min after posting); Windsor youtube 166690 Dec 24-26: 0 per-video rows. Written to system/growth/handoff/msl_yt.md. Candidate lesson: none.

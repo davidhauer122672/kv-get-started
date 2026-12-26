@@ -3523,3 +3523,19 @@ Follows per 1k: MSL IG 0.8, GBL IG 0.4, MSL YT 4.2, others 0.0. Keyword comments
 **Tests:** no running A/B (ab_score 0 pairs); kids test cells 72 h reads due Dec 26-27. **G5 (0 credits):** MSL_W22 / MSL_D22_FA22 / GBL_W22 / GBL_D22 / MSL_M22 on the first free channel-night (Growth Council order).
 **Not Sunday:** no money-path check (next Dec 27).
 **Proposals to the Decision Desk:** P-043 (GBL hand-over note: keep the quick-fix step reel), kids #12 GBL TikTok WAIT.
+
+## Improvement shift 2026-12-26 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:24 UTC, 50 min before start)
+Queue has no Dec 26+ items (D-117 week); the work went to tonight's one open channel-night, proof hygiene and the Dec 28 hand-over.
+1. Polish/plan (ck-dis-pub-mgr, Buffer read 08:15 UTC): **Dec 26 night** MSL IG/FB/TT held by SCHEDULED Marketing "Next episode in 5..." (00:00 UTC Dec 27),
+   GBL IG/FB/TT held by DATED Marketing drafts "pencil too dark" (02:15 UTC, D-120 (1)); **MSL YT open** -> MSL_M22 only. **Dec 27 night**: MSL IG/FB/TT dated drafts
+   "Stop trying to fall asleep" (00:00 UTC Dec 28) and GBL IG/FB/TT "magnifying mirror" (02:15 UTC) hold; MSL YT open with no pending YT item (re-cut declined, G-20261225-MSL-YT-1).
+   NT booked both nights (6b2b4572..., 6b2b4573...). The runner re-reads Buffer at post time as usual.
+2. QA (ck-qac-lead): MSL_M22 re-checked (8.01 s, stills 0.1/2/7.5 s: hook frame 1, AI label, end card; raw URL 200; caption 0.06 similar to the Dec 26 Marketing sit-to-stand Short, different move).
+3. Asset (ck-pro-asset-lib): `system/growth/unposted_inventory.py --check` -> `system/growth/handoff/unposted_files.md`: 19 approved unposted items for the hand-over; 19/19 raw URLs 200
+   (jsDelivr unreachable from the cloud proxy, read n/a). 6 carry holiday/Christmas wording (MSL_W22 x3, GBL_D22, GBL_D22_FA22, GBL_T22): flagged to re-caption after the holidays.
+4. Research (ck-int-comp-mgr): formats_check --write: usable TOP beauty 24, health_msl 54, health_cec 1, animated 3, transplant 7, nad_dfy 3, longform 3. Dedupe scan: 8 reels entered
+   twice in the same section (SPY + VH ids); 4 double-counted as USE, so unique usable beauty 23, health_msl 51; SPY-20261217-6 vs VH-20261223-M2 = same reel, two tiers. No entry edited.
+5. Measurement (ck-ana-mgr, G-20261225-MSL-YT-2): Marketing plank Short 153 views / 3 likes / 0 comments at ~19 h (Buffer); sit-to-stand reach: no data; Windsor YT rows still 0. In handoff/msl_yt.md.
+For the evening review: (a) the Growth Council's Dec 26 picks MSL_W22 (IG/TT) say "holiday cookie raid"/"Snack Duels of Christmas": held by Marketing anyway, but post-Christmas they read stale;
+(b) candidate lessons from ck-pro-asset-lib (jsDelivr n/a in cloud runs) and ck-int-comp-mgr (known_index before every library add); (c) optional formats_check fix: count usable by unique reel.
+qa_check --queue: 0 items today, --from 2026-12-22 22/22 PASS; compendium in sync. 0 credits.

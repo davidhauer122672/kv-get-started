@@ -36,3 +36,8 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 ## Dec 25 updates (Growth Council)
 - G-20261224-MSL-YT-2 DONE: AI-host Shorts oUByyph3etg and JtFWtFfK3X0 removed from "One Move a Day After 50" (PLSj9jagi2Aak) via Windsor youtube 166690, Dec 25 ~23:35 UTC; videos untouched (still unlisted). Playlist now 6 no-host items. Before state: system/ops/before_edit/msl_yt_playlist_2026-12-24.md.
 - G-20261224-MSL-YT-4: your 2 "One Move" Shorts (Dec 25 / Dec 26 00:00 UTC) are not in Windsor yet (newest row UU_bGoFlXCE, Dec 24). Baseline refs (proposal read Dec 24): 4GXr2Y65N_c 972 / 124%, 1Kw3n2iBM_o 277 / 137%. 24 h / 48 h reads added when they appear.
+
+## Dec 26 update (improvement shift 03:13 ET, G-20261225-MSL-YT-2: Buffer read while Windsor rows lag)
+- Your "Hate crunches? high plank with slow knees" Short (Buffer 6b2d81c761e424a9f8b85690, youtube.com/shorts/4UD1U7HzKV0, sent Dec 25 00:00 UTC, 8.9 s): **153 views, 3 likes, 0 comments** at ~19 h (Buffer metrics Dec 25 18:54 UTC). Under the baseline refs 4GXr2Y65N_c 972 and 1Kw3n2iBM_o 277 so far; % viewed and subs not in Buffer.
+- Your "Can you stand up without your hands?" Short (6b2d81c861e424a9f8b85692, youtube.com/shorts/4YeO3LJ8zpU, sent Dec 26 00:01 UTC, 9.4 s): reach: no data (Buffer metrics last refreshed 4 min after posting); re-read at 24 h / 48 h.
+- Windsor youtube 166690 per-video rows Dec 24-26: still 0 rows (lag). Both posts show `isAiGenerated: false` in Buffer (a note only; the AI-label check reads YouTube Studio, D-120 (4)); both captions say "AI-generated video".
