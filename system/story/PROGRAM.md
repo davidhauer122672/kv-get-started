@@ -422,6 +422,15 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   NO SILENT FRAMES (story_sound_check.py first; voice order as Dec 24). Read the Dec 24 Story viewer sheet read-only at the start and log
   viewers + CHECKLIST replies (G-20261224-DAVID-FB-3). Switch Facebook to David only when Chrome is free; switch back after. No prices, rates,
   financing, tax or legal advice.
+- Sat Dec 26 NEXT RUN (CEO T-11, set 2026-12-25 21:4x ET; Day 9 posted 18:30 ET with sound, calm Christmas set, no ask; Dec 24 sheet
+  16 viewers / 0 CHECKLIST replies; followers 810): Florida Property Playbook "roots" set, arc "introduce", NO ask (G-20261225-DAVID-FB-4 as
+  changed by the Brain; SPY-20261225-7 hook type, own words): frame 1 "Florida building is in my roots: in the trades since 1985, and a
+  construction PM since 2019." -> 2 short frames on what to look at before you buy or build (block vs frame, roof age, where the water drains;
+  general info only, no insurance or inspection advice) -> credentials card with the opportunity line (max 1/day). Credential numbers only as
+  already logged above; no new claim. NO SILENT FRAMES (story_sound_check.py first; voice order as Dec 24). Before switching back, take the David
+  dashboard snapshot (G-20261225-DAVID-FB-1). Read the Dec 25 viewer sheet read-only and log it. Target: F1 >= 20 viewers. Next asks: CHECKLIST
+  only on Mon Dec 28 (one live keyword to Dec 31, G-20261225-DAVID-FB-3); Tue Dec 29 FIX frame becomes no-ask ("ask an agent what your street
+  expects"). No prices, rates, financing, tax or legal advice.
 - Spy refresh Dec 25 (SPY-20261225; ViralHunter + Instagram + Meta Ad Library 7/8): best Story hooks below. Tonight (Fri Dec 25) stays the
   calm Property Playbook set above with no offer line and no ask; optional swap for frame 2 only (no ask): "Florida building is in my roots: 20
   years of jobsites taught me which houses age well." (Hanson Real Estate Group "Real Estate - It's in our Roots!" active 284 d; KD Prime 233 d;
