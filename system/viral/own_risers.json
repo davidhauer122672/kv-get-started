@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "risers": [
   {
    "page": "MSL",
@@ -10,7 +10,7 @@
    "hook": "kitchen raid at 10 pm again? \ud83c\udf4c four late-night swaps our car",
    "posted": "2026-12-19",
    "views": 5114,
-   "x_median": 27.8,
+   "x_median": 27.9,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -28,6 +28,19 @@
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
+   "page": "GBL",
+   "platform": "facebook",
+   "queue_id": null,
+   "format_id": "",
+   "family": "other",
+   "hook": "brows gone by lunch? \ud83e\udd0e blot your cream first, use light stro",
+   "posted": "2026-12-25",
+   "views": 2508,
+   "x_median": 19.8,
+   "comments": 0,
+   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+  },
+  {
    "page": "MSL",
    "platform": "instagram",
    "queue_id": "MSL_W20",
@@ -35,8 +48,8 @@
    "family": "duel_series",
    "hook": "hungry again at 10 pm? \ud83c\udf4c",
    "posted": "2026-12-20",
-   "views": 1655,
-   "x_median": 12.3,
+   "views": 1656,
+   "x_median": 12.5,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -49,7 +62,7 @@
    "hook": "snacking on the sofa after 9 pm? \ud83d\udecb\ufe0f",
    "posted": "2026-12-13",
    "views": 1474,
-   "x_median": 11.0,
+   "x_median": 11.1,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -62,33 +75,7 @@
    "hook": "kitchen raid at 10 pm again? \ud83c\udf4c",
    "posted": "2026-12-18",
    "views": 1444,
-   "x_median": 10.7,
-   "comments": 1,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "MSL",
-   "platform": "instagram",
-   "queue_id": "MSL_R09",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "still buzzing at bedtime? \u2615",
-   "posted": "2026-12-12",
-   "views": 1416,
-   "x_median": 10.5,
-   "comments": 1,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "MSL",
-   "platform": "instagram",
-   "queue_id": null,
-   "format_id": "",
-   "family": "list",
-   "hook": "7 foods for happy lungs \ud83e\udec1\u2728",
-   "posted": "2026-12-12",
-   "views": 1381,
-   "x_median": 10.3,
+   "x_median": 10.9,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -101,21 +88,8 @@
    "hook": "fridge raid before bed? \ud83c\udf4c",
    "posted": "2026-12-21",
    "views": 1370,
-   "x_median": 10.2,
+   "x_median": 10.3,
    "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "MSL",
-   "platform": "instagram",
-   "queue_id": null,
-   "format_id": "",
-   "family": "other",
-   "hook": "puffy ankles by evening? foods to keep stocked \ud83e\uddb5\ud83c\udf4c",
-   "posted": "2026-12-12",
-   "views": 1299,
-   "x_median": 9.7,
-   "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
@@ -127,7 +101,7 @@
    "hook": "kitchen raid at midnight? \ud83c\udf5c",
    "posted": "2026-12-21",
    "views": 1304,
-   "x_median": 9.7,
+   "x_median": 9.8,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -139,22 +113,9 @@
    "family": "other",
    "hook": "your 10 pm snack, swapped \ud83c\udf19 hot wings for oatmeal. chips for",
    "posted": "2026-12-24",
-   "views": 1159,
-   "x_median": 8.6,
+   "views": 1162,
+   "x_median": 8.7,
    "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "GBL",
-   "platform": "instagram",
-   "queue_id": "GBL_R15",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "over-plucked one brow again? \ud83e\udee3",
-   "posted": "2026-12-12",
-   "views": 4645,
-   "x_median": 3.6,
-   "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {

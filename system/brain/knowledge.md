@@ -308,3 +308,17 @@ WATCH (not a lesson)
 - 2026-12-24 · New IG account the.catch.after.50 appears in Windsor (0 followers, 1 post 114 views): Marketing team CEC re-theme (D-119 (3)); not a Coastalkey channel.
 - 2026-12-24 · Higgsfield balance 54.94 (5.20 more off-ledger; below the 60 floor). Coastalkey 0 (D-119 (2)).
 - 2026-12-24 · Keyword comments 0 on every channel (14th day); keyword DMs 0 (dm_log: MSL 1 conversation, no keyword).
+
+## Evening review 2026-12-25 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h), TikTok 14-day (per-video views 0 = data gap, 8th night), YouTube MSL readable (rows to Dec 23), NT unreadable; Buffer for 61 posts)
+PROVEN
+- (none new) · carousel/static lesson extended: 0 of 12 Marketing carousels/statics above half the duel bar (Dec 24 statics 0 and 13 views).
+HELD
+- 2026-12-25 · GBL quick-fix step reels with a morning pain hook ('Brows gone by lunch?': blot, light strokes, pat dry, gel) reach far past the page on GBL FB (2,506 reach, 19.8x page median) and clear the GBL IG duel bar (1,614 / 10.2 s). n=1; promote if a 2nd GBL step reel clears the GBL FB bar 176 and GBL IG 1,536.
+- 2026-12-24 · Night food-swap reels win on MSL IG whoever makes them: still n=1 outside the duel chassis (Dec 25 Fridge raid reel 149-244 at ~2 h; judge Dec 26).
+- 2026-12-22 · MSL YouTube movement Short (MSL_V03Y 968) vs duel Shorts: MSL_F14_YO22 movement cross-post now 230 at ~49 h and the Marketing plank Short 153 at ~26 h vs duel Short MSL_W22_YO22 1 at ~73 h: supports it (n=3 movement vs duel 0-15); promote at the next 7-day read if it holds.
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2026-12-25 · Facebook page_follows rows restate within the day (MSL 79 -> 78, GBL 3 -> 2 on the next row): log the latest row only, never a loss.
+- 2026-12-25 · Higgsfield balance 49.34 (5.60 more off-ledger; 10.66 below the 60 floor). Coastalkey 0 (D-119 (2)).
+- 2026-12-25 · Keyword comments 0 on every channel (15th day); keyword DMs 0 (dm_log).

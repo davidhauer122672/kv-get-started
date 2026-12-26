@@ -40,3 +40,32 @@ Verdict: OVER = at or above the duel median; NEAR = 50-99 %; UNDER = below half.
 **Running tally (judged posts, IG/FB only):** 1 OVER (MSL snack swap reel IG), 3 NEAR (all reels on FB), 16 UNDER. Carousels and statics: 0 of 10 above half the bar.
 Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at night) that our MSL duel risers use.
 **For the hand-over:** the swap reel is the Marketing team format to keep on MSL; carousels and statics lose on every channel (P-014 history, 18 of 18 before this week).
+
+
+## Read 2026-12-25 (evening review 21:13 ET; Buffer includeMetrics, Windsor IG/FB cache ~24 h)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 23 19:00 | MKT_MSL_SN1223_IN | reel (10 PM snack swap) | MSL IG | 1,161 | 7.1 | - | ~50 | 409 | OVER (held) |
+| Dec 24 19:00 | MKT_MSL_RM1224_IN | reel (room light) | MSL IG | 121 | 7.4 | - | ~26 | 409 | UNDER |
+| Dec 24 19:00 | MKT_MSL_RM1224_FA | reel | MSL FB | 307 reach (345 impr) | - | - | ~26 | 230 | **OVER (1.33x)** |
+| Dec 24 19:00 | MKT_MSL_RM1224_TI | reel | MSL TT | 170 | 5.7 | - | ~26 | - | 2nd best MSL TT this week |
+| Dec 24 19:00 | MKT_MSL_PK1224_YO | Short (plank) | MSL YT | 153 | - | - | ~26 | - | - |
+| Dec 24 19:30 | MKT_GBL_DK1224_IN | reel (Drew too dark) | GBL IG | 1,097 | 10.1 | - | ~26 | 1,536 | NEAR (0.71x) |
+| Dec 24 19:30 | MKT_GBL_DK1224_FA | reel | GBL FB | 8 | - | - | ~26 | 176 | UNDER |
+| Dec 24 19:30 | MKT_GBL_DK1224_TI | reel | GBL TT | 66 | 8.7 | - | ~26 | - | - |
+| Dec 24 20:45 | MKT_MSL_HF1224_IN | reel (House full) | MSL IG | 108 | 6.7 | - | ~25 | 409 | UNDER |
+| Dec 24 20:45 | MKT_MSL_HF1224_FA | reel | MSL FB | 226 reach | - | - | ~25 | 230 | NEAR (0.98x) |
+| Dec 24 20:45 | MKT_MSL_HF1224_TI | reel | MSL TT | 59 | 3.2 | - | ~25 | - | - |
+| Dec 24 21:15 | MKT_GBL_BL1224_IN | **reel (Brows gone by lunch)** | GBL IG | **1,614** | 10.2 | - | ~24 | 1,536 | **OVER (1.05x)** |
+| Dec 24 21:15 | MKT_GBL_BL1224_FA | **reel** | GBL FB | **2,506 reach (3,110 impr, 3 clicks)** | - | - | ~24 | 176 | **OVER (14.2x; 19.8x page median; best GBL FB post ever)** |
+| Dec 24 21:15 | MKT_GBL_BL1224_TI | reel | GBL TT | 164 | 7.9 | - | ~24 | - | best GBL TT this week |
+| Dec 24 22:15 | MKT_MSL_HG1224_IN | static (Hungry at 10 PM) | MSL IG | 0 | - | 0 | ~23 | 409 | UNDER |
+| Dec 24 22:15 | MKT_GBL_WP1224_IN | static (Would you pluck) | GBL IG | 13 | - | 0 | ~23 | 1,536 | UNDER |
+| Dec 25 19:00 | MKT_MSL_FR1225_* | reel (Fridge raid at 11 PM) | MSL IG / FB / TT | 149 (Windsor 244) / 9 / 0 | 7.1 / - / - | - | ~2 | 409 / 230 | judge Dec 26 |
+| Dec 25 19:00 | MKT_MSL_SU1225_YO | Short (stand up) | MSL YT | 0 | - | - | ~2 | - | judge Dec 26 |
+| Dec 25 19:30 | MKT_GBL_MD1225_* | reel (Mom vs daughter) | GBL IG / FB / TT | 31 / 2 / 0 | 2.8 / - / - | - | ~2 | 1,536 / 176 | judge Dec 26 |
+| Dec 25 20:45 | MKT_MSL_BD1225_* | reel (Big dinner) | MSL IG / FB / TT | - / 0 / 0 | - | - | ~1 | 409 / 230 | judge Dec 26 |
+| Dec 25 21:15 | MKT_GBL_PM1225_* | (The pencil mistake) | GBL IG / FB / TT | scheduled 02:15 UTC | - | - | 0 | 1,536 / 176 | judge Dec 26 |
+
+**Running tally (judged posts, IG/FB only):** 4 OVER, 5 NEAR, 21 UNDER. All 4 OVER are reels; carousels and statics 0 of 12 above half the bar.
+**For the hand-over:** MSL keeps the swap reel (D-120 (2)); GBL's winner is the quick-fix step reel "Brows gone by lunch?" (GBL FB 2,506 reach, GBL IG over the duel bar) -> P-043.
