@@ -12,3 +12,6 @@
 | CH04 | Tiny, big, GIANT snowman | a snowman taller than the trees | each round must be bigger | 1 inch, 1 house, 1 mountain | the 1-inch one: it fits in a pocket and comes home with them |
 
 **Read at 24 h and 72 h.** Fewer than 100 views at 72 h on two challenge episodes means YouTube is not showing the channel; then the fix is the channel, not the script.
+
+**Posted:** booked in Buffer for Dec 26 2026 6:22 PM ET (video v/NT_CH01b.mp4). "What's That Shadow?" (Buffer 6b2b4572a30292cd8346206b) moved from Dec 26 to Dec 30 6:22 PM ET, on David's Dec 26 order to fix the worst channel. Still one video a day.
+**Format rule (David, Dec 26):** copy the winning format closely; write our own script; our own characters. No re-used scripts, clips or real people.

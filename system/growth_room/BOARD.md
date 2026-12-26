@@ -14,6 +14,7 @@
 | G11 | Put our plan link first in both Instagram bios (today the only tappable link goes to an affiliate product) | David, phone app, about 1 minute per page | Dec 26 | 8, 9 | both links read back live | OPEN, steps in handoff/instagram_plan_link.md. No bot can do it: Instagram allows link edits only on mobile |
 | G12 | Post the two finished 12-round duels in the long slots | Marketing Producer / Publisher | Dec 27 | 2, 3, 7 | 2 post links | OPEN |
 | G13 | One duel that destroys the "wrong" item in the first 3 s | Marketing Producer | Dec 29 | 6, 7 | post live | OPEN |
+| G14 | Read CH01 "Pancake Mountain" (Nubbin & Tock, first challenge format) at 24 h and 72 h against the old 0-1 views | Growth Room | Dec 27 and Dec 29 | 3 | public view count in LESSONS.md | OPEN, booked Dec 26 6:22 PM. Plan and next 3 episodes: system/kids/episodes/CH01_pancake_mountain.md |
 
 ## For David (rule changes; nothing waits on these)
 - **Orders are not connected.** David said yes on Dec 25, but the Marketing tasks belong to another project thread and cannot be changed from outside it. The line to add there: "Read system/growth_room/ORDERS.md first."
