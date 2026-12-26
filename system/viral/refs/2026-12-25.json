@@ -1,8 +1,472 @@
 {
  "date": "2026-12-25",
- "source": "ck-spy daily run 2026-12-25 (ViralHunter feed API 7 d via David's Chrome, read-only GETs; Instagram reels opened for live counts and frames; Meta Ad Library US/active/video/by impressions)",
- "method_note": "D-076 interaction-qualified; IS = likes + 5 comments + 3 (reposts + sends) with live IG counts; ranked by IS per 1,000 views. GBL has no new organic reference passing D-076 this week; GBL list holds proven-ad references (partial packs).",
+ "source": "ViralHunter feed API (David's Chrome, read-only GETs, sort=outlier, days=21, all 12,974 feed videos) + Instagram reels watched in full (frame sheet of the whole reel, burned captions every 1-1.5 s; 0.5 s on 6 s reels), live IG counts Dec 25 ~23:40-01:30 UTC. Spy run (days=7) packs kept below.",
+ "method_note": "21-day read: 12,974 videos, 436 pass D-076 (395 with views), 191 not already in refs/library/spy after dedupe and off-niche removal (tarot, AI-tools, business, giveaways). Topic-filtered to 50+ beauty and sleep/energy/mobility/food. Ranked by VH comments per 1,000 views with selling-CTA preference. IS = likes + 5 comments + 3 (reposts + sends), live IG counts. Spy packs (SPY-20261225-*) kept after the VH packs.",
  "GBL": [
+  {
+   "id": "VH-1225-G3",
+   "url": "https://www.instagram.com/reel/Dg0YuqahfkD/",
+   "creator": "nutrition.is.greatness (#syntheticperformer #sereneherbspartner #ad)",
+   "posted": "2026-12-11",
+   "vh": {
+    "views": 181530,
+    "likes": 1357,
+    "comments": 1800,
+    "outlier": "4.6x"
+   },
+   "length_s": 148.8,
+   "hook_text": "street interview at a Times Square Xmas tree: 'You're...' / 'I'm a skincare specialist' (skincare italic serif) over a 50ish man in a red cap with a blonde woman and an interviewer's mic",
+   "hook_spoken": "[Interviewer: What do you do?] ... I'm a skincare specialist.",
+   "beats": [
+    {
+     "t": "0-12",
+     "seen": "man ~50 (red cap, grey coat, stubble) and blonde woman ~45 interviewed at a Times Square Xmas tree and rink; interviewer's mic from the left",
+     "framing": "medium two-shot, handheld",
+     "text": "word-by-word white bold sans centre, key word white italic serif",
+     "spoken": "You're... I'm a skincare specialist. Let me [tell you]..."
+    },
+    {
+     "t": "13-18",
+     "seen": "selfie outside a store; inserts: lip-filler faces (13 s), lash-extension macro (16 s)",
+     "framing": "selfie medium + split inserts",
+     "text": "'never ever get lip filler,' / 'and never ever get lash extensions.'",
+     "spoken": "never ever get lip filler, and never ever get lash extensions,"
+    },
+    {
+     "t": "19-25",
+     "seen": "walks into a drugstore, Xmas aisles",
+     "framing": "walking selfie",
+     "text": "'that work even better' / 'and I've been doing'",
+     "spoken": "[there are cheap drugstore things] that work even better, and I've been doing [this for years],"
+    },
+    {
+     "t": "26-45",
+     "seen": "holds a blue tin of moisturiser to camera",
+     "framing": "selfie medium",
+     "text": "'so trust me, especially' / 'dewy skin that looks like' / 'The blue tin.' / 'and the base is almost the same' / '6 dollars, nobody'",
+     "spoken": "so trust me, especially [for] dewy skin... The blue tin... and the base is almost the same [as the luxury jar]... 6 dollars, nobody [knows]."
+    },
+    {
+     "t": "52-70",
+     "seen": "retinoid gel tube, then a CoQ10 jar cream",
+     "framing": "selfie medium",
+     "text": "'but it's a retinoid the same' / 'a week, and in six' / 'firm and' / 'shelf forever, and it's got CoQ10' / 'of after 40, morning and'",
+     "spoken": "but it's a retinoid the same [as prescription]... a week, and in six [weeks]... firm and [smooth]... it's got CoQ10... after 40, morning and [night]."
+    },
+    {
+     "t": "71-91",
+     "seen": "lactic-acid body lotion bottle",
+     "framing": "selfie medium",
+     "text": "'If you want' / 'you need this lotion.' / 'That's what they use for crappy' / 'that thin.' / 'Now, this' / 'You can have a full face of' / 'it ruins'",
+     "spoken": "If you want [smooth skin] you need this lotion. That's what they use for crappy [skin]... Now, this... you can have a full face of [product and] it ruins [nothing if]..."
+    },
+    {
+     "t": "94-100",
+     "seen": "walks the aisle, points",
+     "framing": "walking selfie",
+     "text": "'Most' / 'the skin'",
+     "spoken": "Most [skin problems start inside]... the skin..."
+    },
+    {
+     "t": "100-138",
+     "seen": "holds the sponsor's rainbow-label herbal tonic bottle",
+     "framing": "selfie medium",
+     "text": "'Turmeric, soursop' / 'and sea moss all in one bottle.' / 'leaf go after the inflammation' / 'into your blood so it actually' / 'what gives your face' / 'inside, not on top' / 'Give it a few' / 'and those dark' / 'this one specifically'",
+     "spoken": "to get a [glow]... turmeric, soursop and sea moss all in one bottle... [the] leaf go after the inflammation... into your blood so it actually [works]... what gives your face [glow] [comes from] inside, not on top. Give it a few [weeks] and those dark [spots]... this one specifically."
+    }
+   ],
+   "script_status": "PARTIAL: frames sampled every 3.25 s on a 149 s ad; bracketed words are gaps",
+   "caption": "'#syntheticperformer #sereneherbspartner #ad / Comment “GLOW” for the full routine👇🙏🌿 / #health #usa'",
+   "cta": "comment GLOW -> DM routine + sponsor tonic",
+   "sales_tactic": "authority ('skincare specialist') + cheap drugstore swaps as value, sponsor product reveal at 100 s; keyword DM",
+   "psych_trigger": "street-interview age/occupation surprise, 'never ever' warnings, money saving ($6 vs luxury), inside-out glow",
+   "pain": "expensive treatments (fillers, lash extensions) and dull skin",
+   "solution": "$6 drugstore picks shown one by one, then 'glow from inside'",
+   "sound": "original voiceover, street ambience",
+   "text_style": "word-by-word white bold sans centre, key words white italic serif",
+   "cut_rhythm": "3-20 s per product, long selfie talk",
+   "emotion": "insider trust / thrift",
+   "family": "AI 'skincare specialist' street interview -> drugstore picks -> tonic (sereneherbs GLOW family: 4 reels, 1.8-3.0k comments each)",
+   "flags": [
+    "149 s: 2-min+ is cold for us (D-026); copy the shell (street-interview hook + 3 drugstore picks + keyword) as a 45-60 s cut",
+    "sponsor product and its claims never in our feed (D-109); brand names off; cap logo off"
+   ],
+   "views": 181530,
+   "likes": 1788,
+   "comments": 2436,
+   "shares": 2201,
+   "ig_seen_dec25": {
+    "likes": 1788,
+    "comments": 2436,
+    "reposts": 87,
+    "sends": 2114
+   },
+   "script": [
+    "You're... I'm a skincare specialist. Let me [tell you]...",
+    "never ever get lip filler, and never ever get lash extensions,",
+    "[there are cheap drugstore things] that work even better, and I've been doing [this for years],",
+    "so trust me, especially [for] dewy skin... The blue tin... and the base is almost the same [as the luxury jar]... 6 dollars, nobody [knows].",
+    "but it's a retinoid the same [as prescription]... a week, and in six [weeks]... firm and [smooth]... it's got CoQ10... after 40, morning and [night].",
+    "If you want [smooth skin] you need this lotion. That's what they use for crappy [skin]... Now, this... you can have a full face of [product and] it ruins [nothing if]...",
+    "Most [skin problems start inside]... the skin...",
+    "to get a [glow]... turmeric, soursop and sea moss all in one bottle... [the] leaf go after the inflammation... into your blood so it actually [works]... what gives your face [glow] [comes from] inside, not on top. Give it a few [weeks] and those dark [spots]... this one specifically."
+   ],
+   "c_per_1k_vh": 9.92,
+   "interaction_score": 20571,
+   "is_per_1k": 113.3,
+   "d076": "pass",
+   "page": "GBL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 1
+  },
+  {
+   "id": "VH-1225-G4",
+   "url": "https://www.instagram.com/reel/DhBhTFJhBXA/",
+   "creator": "wellnesseverydayhealth (#syntheticperformer #sereneherbspartner #ad)",
+   "posted": "2026-12-16",
+   "vh": {
+    "views": 203667,
+    "likes": 2134,
+    "comments": 1799,
+    "outlier": "2.7x"
+   },
+   "length_s": 150.9,
+   "hook_text": "night street interview on a lit Xmas shopping street: 'Together?' / 'do not ever say that' / 'Wait, you're that old?' (old italic serif)",
+   "hook_spoken": "[Interviewer: How long have you two been] together? ... Wait, you're that old? ... I'm a skincare [specialist].",
+   "beats": [
+    {
+     "t": "0-12",
+     "seen": "man ~50 (grey beard, backwards white cap, black suit and tie) with brunette woman ~30 (black dress, fur) on a lit Xmas shopping street at night; gloved interviewer mic from the right",
+     "framing": "medium two-shot, handheld",
+     "text": "word-by-word white bold sans centre, key word italic serif",
+     "spoken": "Together? ... do not ever say that. Wait, you're that old? I'm a skincare [specialist]..."
+    },
+    {
+     "t": "12-150.9",
+     "seen": "same template as VH-1225-G3 (drugstore picks -> sponsor tonic -> GLOW)",
+     "framing": "selfie medium in store",
+     "text": "word-by-word captions",
+     "spoken": "(not sampled; template matches G3)"
+    }
+   ],
+   "script_status": "PARTIAL: only the first 16 s sampled (template identical to G3)",
+   "caption": "'#syntheticperformer #sereneherbspartner #ad / Comment “GLOW” for the full routine👇🙏🌿 / #health #usa'",
+   "cta": "comment GLOW",
+   "sales_tactic": "as G3",
+   "psych_trigger": "age-gap shock ('you're that old?'), authority",
+   "pain": "as G3",
+   "solution": "as G3",
+   "sound": "voiceover + street ambience",
+   "text_style": "as G3",
+   "cut_rhythm": "as G3",
+   "emotion": "surprise",
+   "family": "sereneherbs GLOW street interview (same as G3); DgxthhDBBsX and Dgu7YA8BbRv are more cuts of it",
+   "flags": [
+    "150 s: shell only, 45-60 s; no age-gap romance angle for our cast"
+   ],
+   "views": 203667,
+   "likes": 3735,
+   "comments": 2977,
+   "shares": 2858,
+   "ig_seen_dec25": {
+    "likes": 3735,
+    "comments": 2977,
+    "reposts": 132,
+    "sends": 2726
+   },
+   "script": [
+    "Together? ... do not ever say that. Wait, you're that old? I'm a skincare [specialist]...",
+    "(not sampled; template matches G3)"
+   ],
+   "c_per_1k_vh": 8.83,
+   "interaction_score": 27194,
+   "is_per_1k": 133.5,
+   "d076": "pass",
+   "page": "GBL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 2
+  },
+  {
+   "id": "VH-1225-G5",
+   "url": "https://www.instagram.com/reel/DgoeoScBCWZ/",
+   "creator": "kellyhomemade_",
+   "posted": "2026-12-06",
+   "vh": {
+    "views": 92106,
+    "likes": 1952,
+    "comments": 651,
+    "outlier": "66.1x"
+   },
+   "length_s": 47.7,
+   "hook_text": "white label box 'In what year did you discover... 👀' over a 50ish blonde woman holding a jar of seed powder against a seed-texture background",
+   "hook_spoken": "In what year did you discover [that if you blend] flax seeds, sesame seeds, pumpkin seeds...",
+   "beats": [
+    {
+     "t": "0-2",
+     "seen": "blonde woman ~50 (sage blouse) holds a jar of beige powder; background is a collage of flax, sesame, pumpkin, sunflower and chia seeds",
+     "framing": "medium, composited",
+     "text": "white rounded label box centre, black text: 'In what year did you discover... 👀'",
+     "spoken": "In what year did you discover [that if you blend]"
+    },
+    {
+     "t": "2.5-9",
+     "seen": "pink-nailed hands pour each seed into a blender cup, golden-hour light; blitz to powder",
+     "framing": "close",
+     "text": "small white subtitles lower-middle: 'Flax seeds, sesame seeds,' / 'pumpkin seeds, sunflower seeds,' / 'and chia seeds, then grind them into a fine powder,'",
+     "spoken": "flax seeds, sesame seeds, pumpkin seeds, sunflower seeds and chia seeds, then grind them into a fine powder,"
+    },
+    {
+     "t": "10-14",
+     "seen": "pours into a Ball jar; jar beside small bowls of seeds",
+     "framing": "close",
+     "text": "'you get the Menopause Magic Powder.' / 'It's packed with natural phytoestrogens,' / 'magnesium, and Calcium.'",
+     "spoken": "you get the Menopause Magic Powder. It's packed with natural phytoestrogens, [fiber, omega-3,] magnesium and calcium,"
+    },
+    {
+     "t": "15-21",
+     "seen": "spoons it over fruit, yogurt with blueberries, a salad",
+     "framing": "close",
+     "text": "'which is like a natural HRT.' / 'To stop hot flashes and excessive sweating,' / 'improve mood and relaxation,' / 'relieve itchy body and brain fog,'",
+     "spoken": "which is like a natural HRT. To stop hot flashes and excessive sweating, improve mood and relaxation, relieve itchy body and brain fog,"
+    },
+    {
+     "t": "22.5-24",
+     "seen": "woman in her kitchen spoons from the jar",
+     "framing": "medium",
+     "text": "'and help you stay asleep during perimenopause.'",
+     "spoken": "and help you stay asleep during perimenopause."
+    },
+    {
+     "t": "25-29",
+     "seen": "pink pen flips a printed recipe page",
+     "framing": "close top-down",
+     "text": "'Here it is with your ingredients, instructions,' / 'cautions, and dosage recommendations.'",
+     "spoken": "Here it is with your ingredients, instructions, cautions and dosage recommendations."
+    },
+    {
+     "t": "30-41",
+     "seen": "flips glossy 'Apothecary Shelf' pages",
+     "framing": "close",
+     "text": "'This book has 187 natural remedies' / 'and recipes to support your estrogen and hormone balance.' / 'I really wish every woman over 40 knew about this book.' / 'Most are really easy to make using ingredients you probably already have at home.'",
+     "spoken": "This book has 187 natural remedies and recipes to support your estrogen and hormone balance. I really wish every woman over 40 knew about this book. Most are really easy to make using ingredients you probably already have at home."
+    },
+    {
+     "t": "42.5-47.7",
+     "seen": "book cover close, pen",
+     "framing": "close",
+     "text": "'This is the ... apothecary book comment book,' / 'and I'll send you the link if you want a copy before it sells out.'",
+     "spoken": "This is the [book's name]. Comment [BOOK] and I'll send you the link if you want a copy before it sells out."
+    }
+   ],
+   "caption": "'Menopause Magic Powder at home ✨ #womenover40 #naturalremedies #naturalsupplements #perimenopause #menopause'",
+   "cta": "spoken: comment [BOOK] -> DM link to paid ebook",
+   "sales_tactic": "product reveal (ebook) at 25 s; keyword DM",
+   "psych_trigger": "'In what year did you discover' curiosity, women-40+ identification, kitchen-remedy relief",
+   "pain": "hot flashes, sweats, brain fog, broken sleep in (peri)menopause",
+   "solution": "seed powder made in 10 s, sprinkled on food",
+   "sound": "calm voiceover, soft music",
+   "text_style": "hook in white label box; small white subtitles lower-middle",
+   "cut_rhythm": "1-2 s ASMR pours, 5-11 s page flips",
+   "emotion": "relief / discovery",
+   "family": "kitchen remedy + ebook reveal (cold for claims)",
+   "flags": [
+    "unsafe claims ('natural HRT', 'stop hot flashes'): approved facts only (6.2) or skip",
+    "'before it sells out' = scarcity, banned (D-096)",
+    "paid ebook -> our FREE guide (D-109)"
+   ],
+   "views": 92106,
+   "likes": 2022,
+   "comments": 674,
+   "shares": 1750,
+   "ig_seen_dec25": {
+    "likes": 2022,
+    "comments": 674,
+    "reposts": 99,
+    "sends": 1651
+   },
+   "script": [
+    "In what year did you discover [that if you blend]",
+    "flax seeds, sesame seeds, pumpkin seeds, sunflower seeds and chia seeds, then grind them into a fine powder,",
+    "you get the Menopause Magic Powder. It's packed with natural phytoestrogens, [fiber, omega-3,] magnesium and calcium,",
+    "which is like a natural HRT. To stop hot flashes and excessive sweating, improve mood and relaxation, relieve itchy body and brain fog,",
+    "and help you stay asleep during perimenopause.",
+    "Here it is with your ingredients, instructions, cautions and dosage recommendations.",
+    "This book has 187 natural remedies and recipes to support your estrogen and hormone balance. I really wish every woman over 40 knew about this book. Most are really easy to make using ingredients you probably already have at home.",
+    "This is the [book's name]. Comment [BOOK] and I'll send you the link if you want a copy before it sells out."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 7.07,
+   "interaction_score": 10642,
+   "is_per_1k": 115.5,
+   "d076": "pass",
+   "page": "GBL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 3
+  },
+  {
+   "id": "VH-1225-G1",
+   "url": "https://www.instagram.com/reel/DglMu6ovyTC/",
+   "creator": "ageless.couple",
+   "posted": "2026-12-05",
+   "vh": {
+    "views": 357939,
+    "likes": 3930,
+    "comments": 577,
+    "outlier": "47.8x"
+   },
+   "length_s": 6.1,
+   "hook_text": "'SMALL HABITS THAT SLOW AGING (BIG TIME)' + a 15-line list, static from frame 1, over a darkened clip of a grey-haired woman in sunglasses in a car",
+   "hook_spoken": "(no voice; text wall, music)",
+   "beats": [
+    {
+     "t": "0-6.1",
+     "seen": "woman ~60s (grey hair in a bun, sunglasses, cream blazer) sits in a car with a hand on her head, barely moving; footage darkened",
+     "framing": "medium close, static, low light",
+     "text": "white condensed sans centred: caps title 'SMALL HABITS THAT SLOW AGING (BIG TIME)', list 1-15, footer 'Comment \"AGING\" and I'll send you my FREE printable Ageless Guide.'",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(on-screen text only) SMALL HABITS THAT SLOW AGING (BIG TIME)",
+    "1. Sleep on your back",
+    "2. Drink bone broth weekly",
+    "3. Eat one Brazil nut daily",
+    "4. Walk barefoot on grass",
+    "5. Add Greek yogurt to breakfast",
+    "6. Stop using straws",
+    "7. Sleep on silk pillowcases",
+    "8. Cold rinse your face",
+    "9. Chew each bite 20 times",
+    "10. Add cinnamon to your coffee",
+    "11. Get morning sunlight on face",
+    "12. Eat berries every morning",
+    "13. Tongue on roof of mouth",
+    "14. Massage your face daily",
+    "15. Smile at yourself in mirror",
+    "Comment \"AGING\" and I'll send you my FREE printable Ageless Guide."
+   ],
+   "caption": "'Comment “AGING” and I’ll send you my FREE printable Ageless Guide. ❤️'",
+   "cta": "comment AGING -> FREE printable guide",
+   "sales_tactic": "free lead-magnet keyword (exactly our D-109 model); save/share list",
+   "psych_trigger": "'small habits, big time' easy win, list completeness (save bait), pause-to-read loop (6 s re-watches)",
+   "pain": "looking older than you feel",
+   "solution": "15 small daily habits, all on screen in frame 1",
+   "sound": "trending music",
+   "text_style": "white condensed sans, centred block on darkened footage, title caps",
+   "cut_rhythm": "single 6 s shot (rewatch loop)",
+   "emotion": "hope / easy win",
+   "family": "6 s text-wall habit list (B12/S3 family, hot again)",
+   "flags": [
+    "drop or reword unsupported items (Brazil nut, barefoot grass) to approved facts; keep 15-line structure"
+   ],
+   "views": 357939,
+   "likes": 4498,
+   "comments": 787,
+   "shares": 1636,
+   "ig_seen_dec25": {
+    "likes": 4498,
+    "comments": 787,
+    "reposts": 153,
+    "sends": 1483
+   },
+   "script_status": "no voice: on-screen text in full",
+   "c_per_1k_vh": 1.61,
+   "interaction_score": 13341,
+   "is_per_1k": 37.3,
+   "d076": "pass",
+   "page": "GBL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 4
+  },
+  {
+   "id": "VH-1225-G2",
+   "url": "https://www.instagram.com/reel/DhQOZgAx2mx/",
+   "creator": "agelesswithgrace (AI content account)",
+   "posted": "2026-12-22",
+   "vh": {
+    "views": 450583,
+    "likes": 2196,
+    "comments": 453,
+    "outlier": "83.8x"
+   },
+   "length_s": 6.1,
+   "hook_text": "big white 'I'm 65' + 'If you're between 35-70 / start these 7 habits / before it's too late' over a blonde woman rolling a frozen cucumber under her eye",
+   "hook_spoken": "(no voice; text-led)",
+   "beats": [
+    {
+     "t": "0-1.5",
+     "seen": "blonde woman labelled 65 (layered shoulder-length hair, black V-neck) touches her hair, bright bathroom behind",
+     "framing": "close-up, static",
+     "text": "big white bold sans 'I'm 65' centre + 3 small lines under it",
+     "spoken": "-"
+    },
+    {
+     "t": "2-6.1",
+     "seen": "rolls a frozen cucumber over the under-eye, eyes closing",
+     "framing": "close-up",
+     "text": "same text; '(read caption)' added at 3.5 s",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(on-screen text only) I'm 65",
+    "If you're between 35-70 start these 7 habits before it's too late",
+    "(read caption)"
+   ],
+   "caption": "'I’m 65. These are the 7 habits that genuinely shifted my skin after 50 👇' numbered: 🥒1 frozen cucumber roll 2 min each morning ($1); 🧬2 liposomal NAD+ (product, 'the one I'd never skip'); 💪3 creatine gummies (product); 💧4 water from waking; 🥩5 protein every meal ('firm skin is built in the kitchen, not in a jar'); 😴6 same bedtime; 🚶‍♀️7 daily walk, no headphones. 'None of this is luck or genetics, lovely... 💌 Comment “POWER” and I’ll send you information for the NAD+ I recommend. Or CLiCK the LiNK in my BiO💋 / follow first'",
+   "cta": "comment POWER -> DM product; bio link",
+   "sales_tactic": "caption list with products at #2/#3; keyword + bio link",
+   "psych_trigger": "age reveal shock ('I'm 65' on a young-looking face), 'before it's too late' urgency, read-caption loop",
+   "pain": "skin ageing after 50",
+   "solution": "7 habits in the caption; cucumber roll demo on screen",
+   "sound": "music",
+   "text_style": "big white bold 'I'm 65' + small white lines, centre",
+   "cut_rhythm": "single 6 s shot",
+   "emotion": "surprise / aspiration",
+   "family": "'I'm 65' age-reveal + read caption (hot, also DhJUqeyuGA7 same account 23x)",
+   "flags": [
+    "products move to the DM; our caption list keeps habits + FREE checklist keyword (D-109)",
+    "age only as on-screen label (D-112(1))"
+   ],
+   "views": 450583,
+   "likes": 3222,
+   "comments": 870,
+   "shares": 426,
+   "ig_seen_dec25": {
+    "likes": 3222,
+    "comments": 870,
+    "reposts": 101,
+    "sends": 325
+   },
+   "script_status": "no voice: on-screen text in full",
+   "c_per_1k_vh": 1.01,
+   "interaction_score": 8850,
+   "is_per_1k": 19.6,
+   "d076": "pass",
+   "page": "GBL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 5
+  },
   {
    "id": "SPY-20261225-4",
    "url": "https://www.facebook.com/ads/library/ (q=hairline powder, advertiser Copenrain Shop)",
@@ -45,6 +509,1000 @@
   }
  ],
  "MSL": [
+  {
+   "id": "VH-1225-M1",
+   "url": "https://www.instagram.com/reel/DhFtpKxuo7f/",
+   "creator": "liangsvitality (AI content account)",
+   "posted": "2026-12-18",
+   "vh": {
+    "views": 19206,
+    "likes": 694,
+    "comments": 1165,
+    "outlier": "0.7x"
+   },
+   "length_s": 42.4,
+   "hook_text": "word-by-word caption 'How old were you when you...' over a 60ish East Asian man in a green cable sweater mashing boiled potato and sweet potato in a speckled bowl",
+   "hook_spoken": "How old were you when you [found out] that if you mash one [boiled potato] with one boiled sweet potato...",
+   "beats": [
+    {
+     "t": "0-6",
+     "seen": "man ~60 (glasses, green cable sweater) holds speckled bowl of boiled potato + sweet potato, mashes with a fork, talks to lens; Xmas-garland window kitchen",
+     "framing": "medium close, static, slight lean-in",
+     "text": "word-by-word white bold sans centre; key words white italic serif ('sweet potato')",
+     "spoken": "How old were you when you [found out] that if you mash one [boiled potato] with one boiled sweet potato,"
+    },
+    {
+     "t": "6-11",
+     "seen": "hands crack two eggs, spoon cottage cheese, baking powder, salt into the bowl",
+     "framing": "overhead close",
+     "text": "'crack in two eggs and a' / 'cottage cheese, one' / 'baking powder, a pinch of salt,'",
+     "spoken": "crack in two eggs and a [scoop of] cottage cheese, one [spoon of] baking powder, a pinch of salt,"
+    },
+    {
+     "t": "12-13",
+     "seen": "stirs to a smooth batter",
+     "framing": "close",
+     "text": "'and mix it till it's completely'",
+     "spoken": "and mix it till it's completely [smooth]."
+    },
+    {
+     "t": "14-18",
+     "seen": "shapes little rolls on a lined tray, brushes tops with egg",
+     "framing": "medium",
+     "text": "'Shape it into little rolls on a lined tray' / 'and brush the tops with'",
+     "spoken": "Shape it into little rolls on a lined tray and brush the tops with [egg]."
+    },
+    {
+     "t": "19-21",
+     "seen": "sprinkles chopped rosemary and flaky salt",
+     "framing": "medium",
+     "text": "'Sprinkle on some chopped rosemary' / 'and flaky salt,'",
+     "spoken": "Sprinkle on some chopped rosemary and flaky salt,"
+    },
+    {
+     "t": "22-24",
+     "seen": "tray in oven behind glass door, rolls turning golden",
+     "framing": "close on oven",
+     "text": "'then bake at' / '20 minutes until golden.'",
+     "spoken": "then bake at [400 for] 20 minutes until golden."
+    },
+    {
+     "t": "25-31",
+     "seen": "man holds a roll to lens and tears it open; tray of rolls foreground",
+     "framing": "medium close",
+     "text": "'And you get these soft,' / 'golden Christmas dinner rolls,' / 'tender inside like a warm potato roll' / 'with zero flour and zero wheat'",
+     "spoken": "And you get these soft, golden Christmas dinner rolls, tender inside like a warm potato roll, with zero flour and zero wheat."
+    },
+    {
+     "t": "32-36",
+     "seen": "holds plate with one roll; eggs and cottage cheese bowls foreground",
+     "framing": "medium",
+     "text": "'All that protein from' / 'cheese, and it's' / 'your' / 'My gut loves'",
+     "spoken": "All that protein from [the eggs and cottage] cheese, and it's [easy on] your [stomach]. My gut loves [it]."
+    },
+    {
+     "t": "37-42.4",
+     "seen": "holds roll up, talks to lens (CTA)",
+     "framing": "medium close",
+     "text": "'Comment RECIPE and I'll send' / 'the full recipe' / 'messages.' / 'Make sure you're following' / 'it goes through.'",
+     "spoken": "Comment RECIPE and I'll send the full recipe [to your] messages. Make sure you're following [so] it goes through."
+    }
+   ],
+   "caption": "keyword first: 'Comment “RECIPE” and I’ll send you the exact recipe alongside my free Vitality Blueprint, with more easy holiday recipes inside 🎄' + 5 recipe hashtags",
+   "cta": "comment RECIPE -> DM recipe + free lead magnet (Vitality Blueprint); follow-first line",
+   "sales_tactic": "keyword DM with free lead magnet; recipe as reward; follow gate",
+   "psych_trigger": "curiosity question hook ('How old were you when...'), food swap relief (no flour/wheat), gut comfort",
+   "pain": "missing bread at holiday dinner / heavy bloated gut after wheat",
+   "solution": "flourless potato + sweet-potato rolls, shown baked and torn open at 25 s",
+   "sound": "original voiceover, warm cosy music bed",
+   "text_style": "word-by-word white bold sans centre, key words white italic serif, no box",
+   "cut_rhythm": "2-4 s per shot, 10 beats, talking-head bookends",
+   "emotion": "cosy comfort / relief",
+   "family": "liangsvitality 'How old were you when...' recipe (VH-1224-M4 family, hot)",
+   "views": 19206,
+   "likes": 797,
+   "comments": 1386,
+   "shares": 625,
+   "ig_seen_dec25": {
+    "likes": 797,
+    "comments": 1386,
+    "reposts": 28,
+    "sends": 597
+   },
+   "script": [
+    "How old were you when you [found out] that if you mash one [boiled potato] with one boiled sweet potato,",
+    "crack in two eggs and a [scoop of] cottage cheese, one [spoon of] baking powder, a pinch of salt,",
+    "and mix it till it's completely [smooth].",
+    "Shape it into little rolls on a lined tray and brush the tops with [egg].",
+    "Sprinkle on some chopped rosemary and flaky salt,",
+    "then bake at [400 for] 20 minutes until golden.",
+    "And you get these soft, golden Christmas dinner rolls, tender inside like a warm potato roll, with zero flour and zero wheat.",
+    "All that protein from [the eggs and cottage] cheese, and it's [easy on] your [stomach]. My gut loves [it].",
+    "Comment RECIPE and I'll send the full recipe [to your] messages. Make sure you're following [so] it goes through."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 60.66,
+   "interaction_score": 9602,
+   "is_per_1k": 499.9,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 1
+  },
+  {
+   "id": "VH-1225-M2",
+   "url": "https://www.instagram.com/reel/DgxHPZpOFtq/",
+   "creator": "liangsvitality (AI content account)",
+   "posted": "2026-12-10",
+   "vh": {
+    "views": 22664,
+    "likes": 647,
+    "comments": 730,
+    "outlier": "0.8x"
+   },
+   "length_s": 31.6,
+   "hook_text": "'I refuse to be sick' (key word 'sick' gold italic serif) over a 60ish man leaning over a big glass pot of cranberry-orange tea",
+   "hook_spoken": "I refuse to be sick [this winter, so every] morning, [I] drink [this].",
+   "beats": [
+    {
+     "t": "0-4.5",
+     "seen": "man ~60 (cream Fair Isle sweater) leans over a big glass pot of cranberries, orange and lemon slices on a gas hob; dark kitchen with Xmas tree",
+     "framing": "low-angle close, selfie feel",
+     "text": "word-by-word white bold sans centre; 'sick' gold italic serif",
+     "spoken": "I refuse to be sick [this winter, so every] morning, [I] drink every [day this]."
+    },
+    {
+     "t": "5-7",
+     "seen": "adds a cup of cranberries to the empty pot",
+     "framing": "medium, kitchen with garland",
+     "text": "'Add a cup of cranberries' (cranberries gold)",
+     "spoken": "Add a cup of cranberries, a sliced [orange],"
+    },
+    {
+     "t": "8-10",
+     "seen": "POV hands drop a sliced apple and half a lemon in",
+     "framing": "overhead close",
+     "text": "'One sliced apple and half a lemon,'",
+     "spoken": "one sliced apple and half a lemon,"
+    },
+    {
+     "t": "11",
+     "seen": "grates a thumb of ginger",
+     "framing": "medium",
+     "text": "'A thumb of grated'",
+     "spoken": "a thumb of grated [ginger],"
+    },
+    {
+     "t": "12-14",
+     "seen": "POV: sprig of rosemary, two cinnamon sticks",
+     "framing": "overhead close",
+     "text": "'a sprig of rosemary, two' / 'sticks and'",
+     "spoken": "a sprig of rosemary, two [cinnamon] sticks and [cloves]."
+    },
+    {
+     "t": "15-16",
+     "seen": "fills the pot with water from a glass jug",
+     "framing": "medium wide",
+     "text": "'Then fill the pot with water.'",
+     "spoken": "Then fill the pot with water."
+    },
+    {
+     "t": "17-19",
+     "seen": "pot simmering, then strained into a jug",
+     "framing": "close",
+     "text": "'Simmer it for 15 minutes and strain it.'",
+     "spoken": "Simmer it for 15 minutes and strain it."
+    },
+    {
+     "t": "20-25",
+     "seen": "holds a glass mug of the tea to lens, Xmas tree behind",
+     "framing": "medium close",
+     "text": "'immunity tea with vitamin C and antioxidants' / 'keeps your gut calm and happy.' (immunity, antioxidants, gut gold)",
+     "spoken": "[This] immunity tea with vitamin C and antioxidants keeps your gut calm and happy."
+    },
+    {
+     "t": "26-31.6",
+     "seen": "same, CTA",
+     "framing": "medium close",
+     "text": "'Comment TEA for more winter' / 'straight' / 'and follow me first so it goes'",
+     "spoken": "Comment TEA for more winter [recipes sent] straight [to your DMs], and follow me first so it goes [through]."
+    }
+   ],
+   "caption": "'Comment “TEA” and I’ll send you the exact recipe alongside my free Vitality Blueprint, with more winter recipes inside 🍵' + 5 hashtags",
+   "cta": "comment TEA -> DM recipe + free lead magnet; follow-first",
+   "sales_tactic": "keyword DM, free lead magnet",
+   "psych_trigger": "defiant identity hook ('I refuse to be sick'), seasonal fear, ritual",
+   "pain": "catching every winter cold",
+   "solution": "simmered cranberry-citrus-ginger tea, shown in the mug at 20 s",
+   "sound": "original voiceover + soft music",
+   "text_style": "word-by-word white bold sans centre, key words gold italic serif",
+   "cut_rhythm": "1-3 s cuts in the method, 12 s talking close at the end",
+   "emotion": "determination / cosy",
+   "family": "liangsvitality recipe (hot)",
+   "flags": [
+    "'immunity' is a health claim: our version uses an approved fact (vitamin C is part of a normal immune system) only"
+   ],
+   "views": 22664,
+   "likes": 806,
+   "comments": 916,
+   "shares": 560,
+   "ig_seen_dec25": {
+    "likes": 806,
+    "comments": 916,
+    "reposts": 30,
+    "sends": 530
+   },
+   "script": [
+    "I refuse to be sick [this winter, so every] morning, [I] drink every [day this].",
+    "Add a cup of cranberries, a sliced [orange],",
+    "one sliced apple and half a lemon,",
+    "a thumb of grated [ginger],",
+    "a sprig of rosemary, two [cinnamon] sticks and [cloves].",
+    "Then fill the pot with water.",
+    "Simmer it for 15 minutes and strain it.",
+    "[This] immunity tea with vitamin C and antioxidants keeps your gut calm and happy.",
+    "Comment TEA for more winter [recipes sent] straight [to your DMs], and follow me first so it goes [through]."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 32.21,
+   "interaction_score": 7066,
+   "is_per_1k": 311.8,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 2
+  },
+  {
+   "id": "VH-1225-M5",
+   "url": "https://www.instagram.com/reel/DgiCgLmOPvC/",
+   "creator": "liangsvitality (AI content account)",
+   "posted": "2026-12-04",
+   "vh": {
+    "views": 87623,
+    "likes": 1532,
+    "comments": 1583,
+    "outlier": "3.3x"
+   },
+   "length_s": 41.7,
+   "hook_text": "'Did you know if you tip a whole head...' word-by-word over a 55-60 couple tipping shredded cabbage into a skillet of browned beef",
+   "hook_spoken": "Did you know if you tip a whole head of chopped cabbage into a pan of browned [beef]...",
+   "beats": [
+    {
+     "t": "0-1.9",
+     "seen": "couple ~55-60 (East Asian man, glasses, striped shirt; blonde woman, glasses, gingham shirt) behind a skillet of browned beef and peppers; she tips a bowl of shredded cabbage in",
+     "framing": "low close two-shot, warm wood kitchen",
+     "text": "word-by-word white bold sans centre; key words white italic serif",
+     "spoken": "Did you know if you tip a whole head"
+    },
+    {
+     "t": "2-5",
+     "seen": "cabbage pours into the pan",
+     "framing": "close overhead",
+     "text": "'of chopped cabbage into a pan of' / 'browned beef and'",
+     "spoken": "of chopped cabbage into a pan of browned [beef] and"
+    },
+    {
+     "t": "6-9",
+     "seen": "adds two spoons tomato paste and smoked paprika",
+     "framing": "side close, hands only",
+     "text": "'Add two spoons of tomato' / 'a teaspoon of smoked'",
+     "spoken": "add two spoons of tomato [paste], a teaspoon of smoked [paprika],"
+    },
+    {
+     "t": "10-11",
+     "seen": "pours bone broth from a glass jug",
+     "framing": "close",
+     "text": "'Pour in one cup of bone'",
+     "spoken": "pour in one cup of bone [broth],"
+    },
+    {
+     "t": "12-14",
+     "seen": "lid on, simmering, steam",
+     "framing": "close",
+     "text": "'then cover it and simmer for 15'",
+     "spoken": "then cover it and simmer for 15 [minutes],"
+    },
+    {
+     "t": "15-20",
+     "seen": "couple over the finished pan, he lifts a forkful",
+     "framing": "low close two-shot",
+     "text": "'You end up with a huge' / 'tastes like dirty rice with' / '40 grams of protein' / 'calories'",
+     "spoken": "you end up with a huge [pan that] tastes like dirty rice with [no] rice, [and] 40 grams of protein [for under 500] calories."
+    },
+    {
+     "t": "21-27",
+     "seen": "she eats from a bowl and scores it; he reacts",
+     "framing": "medium two-shot",
+     "text": "'The cabbage soaks up all' / 'I'm giving it a 9.4.' / 'He wanted a 10.'",
+     "spoken": "The cabbage soaks up all [the flavour]. I'm giving it a 9.4. He wanted a 10."
+    },
+    {
+     "t": "28-33",
+     "seen": "she talks with the bowl",
+     "framing": "medium two-shot",
+     "text": "'Cabbage is full of fiber' / 'the good bacteria in your' / 'so a huge bowl leaves' / 'not bloated.'",
+     "spoken": "Cabbage is full of fiber [that feeds] the good bacteria in your [gut], so a huge bowl leaves [you full and] not bloated."
+    },
+    {
+     "t": "34-41.7",
+     "seen": "both behind the pan, he holds a wooden spoon (CTA)",
+     "framing": "low close two-shot",
+     "text": "'Comment RECIPE' / 'our free Vitality Blueprint with' / 'routine and every meal we eat'",
+     "spoken": "Comment RECIPE [and we'll send] our free Vitality Blueprint with [our morning] routine and every meal we eat [straight to your messages]."
+    }
+   ],
+   "caption": "'Comment “RECIPE” and we’ll send you the exact recipe for this dirty cabbage skillet alongside our free Vitality Blueprint, with more easy dinners inside 🥬🌿' + 5 hashtags",
+   "cta": "comment RECIPE -> DM recipe + free lead magnet",
+   "sales_tactic": "keyword DM, free lead magnet, couple banter rating (social proof)",
+   "psych_trigger": "'Did you know' curiosity, couple rating (9.4 vs 10) playful conflict, bloat relief",
+   "pain": "feeling bloated / missing comfort food",
+   "solution": "one-pan cabbage-beef skillet, finished pan at 15 s",
+   "sound": "original voiceover duo",
+   "text_style": "word-by-word white bold sans centre, key words white italic serif",
+   "cut_rhythm": "2-3 s method cuts, 20 s couple talk",
+   "emotion": "cosy humour",
+   "family": "liangsvitality recipe (hot)",
+   "flags": [
+    "'40 g protein / under 500 calories' numbers must be recalculated for our recipe before use"
+   ],
+   "views": 87623,
+   "likes": 1812,
+   "comments": 1942,
+   "shares": 1013,
+   "ig_seen_dec25": {
+    "likes": 1812,
+    "comments": 1942,
+    "reposts": 48,
+    "sends": 965
+   },
+   "script": [
+    "Did you know if you tip a whole head",
+    "of chopped cabbage into a pan of browned [beef] and",
+    "add two spoons of tomato [paste], a teaspoon of smoked [paprika],",
+    "pour in one cup of bone [broth],",
+    "then cover it and simmer for 15 [minutes],",
+    "you end up with a huge [pan that] tastes like dirty rice with [no] rice, [and] 40 grams of protein [for under 500] calories.",
+    "The cabbage soaks up all [the flavour]. I'm giving it a 9.4. He wanted a 10.",
+    "Cabbage is full of fiber [that feeds] the good bacteria in your [gut], so a huge bowl leaves [you full and] not bloated.",
+    "Comment RECIPE [and we'll send] our free Vitality Blueprint with [our morning] routine and every meal we eat [straight to your messages]."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 18.07,
+   "interaction_score": 14561,
+   "is_per_1k": 166.2,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 3
+  },
+  {
+   "id": "VH-1225-M3",
+   "url": "https://www.instagram.com/reel/DhQrTw8vTJk/",
+   "creator": "abandon.your.bad.habits",
+   "posted": "2026-12-22",
+   "vh": {
+    "views": 25113,
+    "likes": 2242,
+    "comments": 318,
+    "outlier": "0.7x"
+   },
+   "length_s": 58.0,
+   "hook_text": "'Never, ever buy a pomegranate' (pomegranate white italic serif) as a man pushes a pomegranate into the lens in a supermarket produce aisle",
+   "hook_spoken": "Never, ever buy a pomegranate with a closed crown.",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "Black man ~30 (black durag, white tee, gold chain) holds a pomegranate low, then pushes it into the lens; Target produce section behind",
+     "framing": "medium close selfie -> close",
+     "text": "word-by-word white bold sans centre; key word italic serif",
+     "spoken": "Never, ever buy a pomegranate with a closed crown. A closed one [was picked too early] to [ripen]."
+    },
+    {
+     "t": "7.5-11.9",
+     "seen": "pomegranate with open crown held up; crown macro",
+     "framing": "close -> extreme close",
+     "text": "'Pick the one with the crown open.' / 'That's the fruit telling you' / 'ready.'",
+     "spoken": "Pick the one with the crown open. That's the fruit telling you [it's] ready."
+    },
+    {
+     "t": "12.5-19.9",
+     "seen": "grape bunch held up, points at brown stem",
+     "framing": "close",
+     "text": "'Never buy grapes with brown stems.' / 'The stem is what' / 'Brown means it's already going'",
+     "spoken": "Never buy grapes with brown stems. The stem is what [ages first]. Brown means it's already going [soft]."
+    },
+    {
+     "t": "20-24.9",
+     "seen": "green-stem bunch to lens",
+     "framing": "medium -> close",
+     "text": "'Grab the bunch with green' / 'These are still fresh and' / 'last you the whole'",
+     "spoken": "Grab the bunch with green [stems]. These are still fresh and [will] last you the whole [week]."
+    },
+    {
+     "t": "25-36.9",
+     "seen": "avocado, flicks off the stem cap: brown vs green underneath",
+     "framing": "medium -> extreme close",
+     "text": "'Never buy an avocado' / 'under the little stem cap.' / 'If it's brown' / 'it's gone bad.' / 'If it's green underneath,' / 'it's perfect.' / 'This alone will' / 'buying hundreds of mushy avocados.'",
+     "spoken": "Never buy an avocado [without checking] under the little stem cap. If it's brown [underneath], it's gone bad. If it's green underneath, it's perfect. This alone will [save you from] buying hundreds of mushy avocados."
+    },
+    {
+     "t": "37.5-47.9",
+     "seen": "pineapple: tugs a leaf, puts one back, picks one where a leaf pulls out",
+     "framing": "medium close",
+     "text": "'And never buy a pineapple' / 'the leaves hold on.' / 'If it's fighting to' / 'Put this one' / 'Pick the one where a leaf' / 'out,' / 'This is a pineapple at its peak.'",
+     "spoken": "And never buy a pineapple [where] the leaves hold on. If it's fighting to [stay in], it's [not ripe]. Put this one [back]. Pick the one where a leaf [pulls] out. This is a pineapple at its peak."
+    },
+    {
+     "t": "48.8-58",
+     "seen": "leans on an orange and lemon display, talks (CTA)",
+     "framing": "medium wide",
+     "text": "'I've got tricks like' / 'every fruit and' / 'buy,' / 'to send this to someone' / 'picks' / 'Comment' / 'video helpful, and'",
+     "spoken": "I've got tricks like [this for] every fruit and [veg you] buy, [so make sure] to send this to someone [who] picks [bad fruit]. Comment [YES if you found this] video helpful, and [follow for more]."
+    }
+   ],
+   "caption": "'Comment “YES” for more recipes like this ❤️ #usa #health' (engagement CTA; the share ask is spoken)",
+   "cta": "comment YES + 'send this to someone' share ask",
+   "sales_tactic": "share-bait utility list ('send this to someone'), engagement keyword; no product",
+   "psych_trigger": "'never buy' warning (loss aversion), insider tips, 'send to someone who...' social share",
+   "pain": "wasting money on bad, mushy fruit",
+   "solution": "one visible ripeness check per fruit, shown in close-up within 7 s",
+   "sound": "original voiceover, light music",
+   "text_style": "word-by-word white bold sans centre, key words white italic serif",
+   "cut_rhythm": "1-2 s cuts while handling produce; 4 fruits x ~12 s",
+   "emotion": "smart-shopper satisfaction",
+   "family": "'Never buy X with Y' supermarket tips (new)",
+   "flags": [
+    "engagement-only CTA: our version names a FREE reward (D-108.7), e.g. 'Comment FRESH for my free produce-picking checklist'",
+    "host ~30: our cast 55-65"
+   ],
+   "views": 25113,
+   "likes": 2660,
+   "comments": 392,
+   "shares": 2273,
+   "ig_seen_dec25": {
+    "likes": 2660,
+    "comments": 392,
+    "reposts": 134,
+    "sends": 2139
+   },
+   "script": [
+    "Never, ever buy a pomegranate with a closed crown. A closed one [was picked too early] to [ripen].",
+    "Pick the one with the crown open. That's the fruit telling you [it's] ready.",
+    "Never buy grapes with brown stems. The stem is what [ages first]. Brown means it's already going [soft].",
+    "Grab the bunch with green [stems]. These are still fresh and [will] last you the whole [week].",
+    "Never buy an avocado [without checking] under the little stem cap. If it's brown [underneath], it's gone bad. If it's green underneath, it's perfect. This alone will [save you from] buying hundreds of mushy avocados.",
+    "And never buy a pineapple [where] the leaves hold on. If it's fighting to [stay in], it's [not ripe]. Put this one [back]. Pick the one where a leaf [pulls] out. This is a pineapple at its peak.",
+    "I've got tricks like [this for] every fruit and [veg you] buy, [so make sure] to send this to someone [who] picks [bad fruit]. Comment [YES if you found this] video helpful, and [follow for more]."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 12.66,
+   "interaction_score": 11439,
+   "is_per_1k": 455.5,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 4
+  },
+  {
+   "id": "VH-1225-M6",
+   "url": "https://www.instagram.com/reel/DglKpPoIodH/",
+   "creator": "kenjilifejapan (AI host 'Kenji')",
+   "posted": "2026-12-05",
+   "vh": {
+    "views": 1597265,
+    "likes": 50753,
+    "comments": 6822,
+    "outlier": "12.9x"
+   },
+   "length_s": 65.5,
+   "hook_text": "'[Older] Japanese people will never [tell] you...' (Japanese white italic serif) over a bald 60ish man squeezing boiled potato and carrot over a bowl",
+   "hook_spoken": "[Older] Japanese people will never [tell] you that if you [squeeze one boiled] potato and one [boiled] carrot together...",
+   "beats": [
+    {
+     "t": "0-8",
+     "seen": "bald East Asian man ~60 (round glasses, pink patterned short-sleeve shirt) squeezes boiled potato and carrot in his hand over a speckled bowl, pushes it toward the lens; white brick wall, herb pots, Xmas garland",
+     "framing": "medium close -> close, leans in",
+     "text": "word-by-word white bold sans lower-centre; key words white italic serif",
+     "spoken": "[Older] Japanese people will never [tell] you that if you [squeeze one boiled] potato and one [boiled] carrot together,"
+    },
+    {
+     "t": "9-17",
+     "seen": "bowl with two egg yolks; overhead: 2 spoons Greek yogurt, baking powder, salt; mixed with a wooden spoon",
+     "framing": "medium -> overhead close",
+     "text": "'add two spoons of Greek yogurt,' / 'a teaspoon of baking' / 'and a pinch of' / 'and mix it until completely' / 'with no lumps.'",
+     "spoken": "[crack in two eggs,] add two spoons of Greek yogurt, a teaspoon of baking [powder] and a pinch of [salt], and mix it until completely [smooth] with no lumps."
+    },
+    {
+     "t": "18-21",
+     "seen": "shapes little balls with wet hands, sets them on a lined tray",
+     "framing": "medium",
+     "text": "'Then shape it into little' / 'with wet hands.' / 'Set them on a lined tray,'",
+     "spoken": "Then shape it into little [balls] with wet hands. Set them on a lined tray,"
+    },
+    {
+     "t": "22.5-27",
+     "seen": "sprinkles sesame (macro); tray into oven",
+     "framing": "macro -> close",
+     "text": "'sprinkle sesame seeds on top,' / 'and bake at 350'",
+     "spoken": "sprinkle sesame seeds on top, and bake at 350 [for 20 minutes]."
+    },
+    {
+     "t": "28.5-38",
+     "seen": "holds a golden sesame roll, tears it open to lens",
+     "framing": "medium close -> close",
+     "text": "'You get soft, fluffy rolls' / 'that taste just like' / 'with not' / 'Easy on your digestion,' / 'spike.'",
+     "spoken": "You get soft, fluffy rolls that taste just like [bakery bread], with not [a gram of flour]. Easy on your digestion, [no blood sugar] spike."
+    },
+    {
+     "t": "39-44",
+     "seen": "eats with chopsticks at a table, plate of rolls and green tea",
+     "framing": "medium",
+     "text": "'In Japan,' / 'known' / 'the kind your body barely notices.'",
+     "spoken": "In Japan, [this is] known [as] the kind [of bread] your body barely notices."
+    },
+    {
+     "t": "45-53",
+     "seen": "seated beside a navy book 'Kenji's Recipes' (lead product) with rolls and tea",
+     "framing": "medium",
+     "text": "'That is exactly what my' / '50 simple Japanese recipes,' / 'all made with real ingredients,' / 'designed to support your' / 'your energy,'",
+     "spoken": "That is exactly what my [book is]: 50 simple Japanese recipes, all made with real ingredients, designed to support your [digestion] and your energy."
+    },
+    {
+     "t": "54-65.5",
+     "seen": "standing on an outdoor patio with a wreath, holds the book, thumbs up (CTA)",
+     "framing": "medium full",
+     "text": "'You can' / 'link on my profile page,' / 'or comment yes, and I will' / 'it straight to your inbox.' / 'But you must be' / 'first,'",
+     "spoken": "You can [find the] link on my profile page, or comment YES, and I will [send] it straight to your inbox. But you must be [following me] first."
+    }
+   ],
+   "caption": "'#unitedstates #recipes' only; the CTA is spoken (profile link to a paid recipe book OR comment YES -> DM)",
+   "cta": "spoken: profile link to paid recipe book, or comment YES -> DM link; follow first",
+   "sales_tactic": "product reveal at 45 s (own recipe book), dual CTA link + keyword",
+   "psych_trigger": "authority of culture ('Japanese people will never tell you'), secret, digestion/blood-sugar relief",
+   "pain": "bread spikes blood sugar / sits heavy",
+   "solution": "flourless potato-carrot rolls, torn open at 28 s",
+   "sound": "original voiceover, light music",
+   "text_style": "word-by-word white bold sans lower-centre, key words white italic serif",
+   "cut_rhythm": "1.5-3 s method cuts, longer talking shots in the second half",
+   "emotion": "curiosity / comfort",
+   "family": "kenjilifejapan 'Japanese people will never tell you' recipe (VH-1224-M8 family, TOP)",
+   "flags": [
+    "'no blood sugar spike' is a health claim: approved fact only",
+    "paid book -> our free recipe guide in DM (D-109)"
+   ],
+   "tier_note": "TOP (1.6M views)",
+   "views": 1597265,
+   "likes": 54400,
+   "comments": 7353,
+   "shares": 33120,
+   "ig_seen_dec25": {
+    "likes": 54400,
+    "comments": 7353,
+    "reposts": 1120,
+    "sends": 32000
+   },
+   "script": [
+    "[Older] Japanese people will never [tell] you that if you [squeeze one boiled] potato and one [boiled] carrot together,",
+    "[crack in two eggs,] add two spoons of Greek yogurt, a teaspoon of baking [powder] and a pinch of [salt], and mix it until completely [smooth] with no lumps.",
+    "Then shape it into little [balls] with wet hands. Set them on a lined tray,",
+    "sprinkle sesame seeds on top, and bake at 350 [for 20 minutes].",
+    "You get soft, fluffy rolls that taste just like [bakery bread], with not [a gram of flour]. Easy on your digestion, [no blood sugar] spike.",
+    "In Japan, [this is] known [as] the kind [of bread] your body barely notices.",
+    "That is exactly what my [book is]: 50 simple Japanese recipes, all made with real ingredients, designed to support your [digestion] and your energy.",
+    "You can [find the] link on my profile page, or comment YES, and I will [send] it straight to your inbox. But you must be [following me] first."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 4.27,
+   "interaction_score": 190525,
+   "is_per_1k": 119.3,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 5
+  },
+  {
+   "id": "VH-1225-M7",
+   "url": "https://www.instagram.com/reel/Dgs5gzJygE4/",
+   "creator": "anna.lee.ageless (AI content account)",
+   "posted": "2026-12-08",
+   "vh": {
+    "views": 144565,
+    "likes": 2527,
+    "comments": 399,
+    "outlier": "77.7x"
+   },
+   "length_s": 29.9,
+   "hook_text": "'DID YOU KNOW' (KNOW yellow) karaoke caption over a 55ish woman mashing boiled potato and avocado with two forks, leaning into the lens",
+   "hook_spoken": "Did you know [if you] mash one boiled potato with avocado...",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "East Asian woman ~55 (dark bob, burgundy top) leans over a stoneware bowl and mashes boiled potato and avocado with two forks, smiling",
+     "framing": "low close, lean-in, brick kitchen",
+     "text": "karaoke lower-third: bold white sans, current key word yellow ('KNOW', 'one', 'potato', 'avocado')",
+     "spoken": "Did you know [if you] mash one boiled potato with avocado,"
+    },
+    {
+     "t": "4-8",
+     "seen": "overhead: cracks two eggs, pours Greek yogurt, baking powder, salt",
+     "framing": "overhead close",
+     "text": "'add eggs Greek yogurt' / 'baking powder and salt'",
+     "spoken": "add eggs, Greek yogurt, baking powder and salt,"
+    },
+    {
+     "t": "9-10",
+     "seen": "mixes with a wooden spoon until smooth",
+     "framing": "close",
+     "text": "'and mix everything together until smooth'",
+     "spoken": "and mix everything together until smooth,"
+    },
+    {
+     "t": "11-13",
+     "seen": "shapes buns on a parchment tray",
+     "framing": "overhead close",
+     "text": "'then shape the mixture into buns'",
+     "spoken": "then shape the mixture into buns,"
+    },
+    {
+     "t": "14-17",
+     "seen": "brushes egg yolk, sprinkles sesame",
+     "framing": "macro",
+     "text": "'brush the tops with egg yolk' / 'sprinkle on some sesame seeds and'",
+     "spoken": "brush the tops with egg yolk, sprinkle on some sesame seeds and"
+    },
+    {
+     "t": "18-19",
+     "seen": "tray in the oven, golden",
+     "framing": "close",
+     "text": "'bake until golden'",
+     "spoken": "bake until golden,"
+    },
+    {
+     "t": "20-25",
+     "seen": "hands lift and tear a soft green-flecked bun",
+     "framing": "macro",
+     "text": "'you get incredibly soft fluffy avocado' / 'potato buns with no flour'",
+     "spoken": "you get incredibly soft, fluffy avocado potato buns with no flour."
+    },
+    {
+     "t": "26-29.9",
+     "seen": "woman seated behind a plate stacked with buns (CTA)",
+     "framing": "medium, brick wall kitchen",
+     "text": "'COMMENT YES' / 'FOLLOW ME' / 'MORE HEALTHY RECIPES' / 'like this'",
+     "spoken": "Comment YES [and] follow me [for] more healthy recipes like this."
+    }
+   ],
+   "caption": "'Comment “YES” if you’re over 50 and looking for simple ways to support your energy and healthy aging. ❤️ I’ll send you the link to one of my favorite daily wellness supplements. / Make sure you’re following me first so you can receive my DM.' + '🥑 AVOCADO POTATO BUNS' with full ingredients and numbered method",
+   "cta": "comment YES -> DM supplement link; recipe given free in caption",
+   "sales_tactic": "free recipe in caption (save bait), product link in DM",
+   "psych_trigger": "'Did you know' curiosity, over-50 identification in caption, flourless relief",
+   "pain": "wanting bread without flour",
+   "solution": "avocado potato buns torn open at 20 s",
+   "sound": "voiceover + upbeat music",
+   "text_style": "karaoke lower-third, white bold sans, active key word yellow",
+   "cut_rhythm": "1-2 s cuts, 8 beats, talking bookends",
+   "emotion": "delight",
+   "family": "flourless potato bun recipe (hot across 3 accounts today: M1, M6, M7)",
+   "views": 144565,
+   "likes": 2759,
+   "comments": 445,
+   "shares": 2081,
+   "ig_seen_dec25": {
+    "likes": 2759,
+    "comments": 445,
+    "reposts": 89,
+    "sends": 1992
+   },
+   "script": [
+    "Did you know [if you] mash one boiled potato with avocado,",
+    "add eggs, Greek yogurt, baking powder and salt,",
+    "and mix everything together until smooth,",
+    "then shape the mixture into buns,",
+    "brush the tops with egg yolk, sprinkle on some sesame seeds and",
+    "bake until golden,",
+    "you get incredibly soft, fluffy avocado potato buns with no flour.",
+    "Comment YES [and] follow me [for] more healthy recipes like this."
+   ],
+   "script_status": "complete from burned word-by-word captions sampled every 1-1.5 s ([brackets] = words between samples)",
+   "c_per_1k_vh": 2.76,
+   "interaction_score": 11227,
+   "is_per_1k": 77.7,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 6
+  },
+  {
+   "id": "VH-1225-M4",
+   "url": "https://www.instagram.com/reel/DglCj5-h97H/",
+   "creator": "agelessglowwitharia (AI content account)",
+   "posted": "2026-12-05",
+   "vh": {
+    "views": 1195784,
+    "likes": 11708,
+    "comments": 947,
+    "outlier": "153.3x"
+   },
+   "length_s": 24.6,
+   "hook_text": "'After 60, if you go for a walk everyday' (small white 2-line text, centre) over a fit woman walking toward camera down a suburban street",
+   "hook_spoken": "(no voice; text-led, music only)",
+   "beats": [
+    {
+     "t": "0-7.9",
+     "seen": "fit woman (caption says 65; brunette balayage, brown zip jacket, black leggings, white sneakers) walks toward the camera down a quiet suburban street",
+     "framing": "static wide -> she arrives at medium-full",
+     "text": "small white sans 2 lines centre-mid, shadow: 'After 60, if you go for a walk everyday'",
+     "spoken": "-"
+    },
+    {
+     "t": "8-12.9",
+     "seen": "living room: black tank, olive leggings, sit-to-stand on an ottoman",
+     "framing": "side view, full body, static",
+     "text": "'Then add 10 sit to stands'",
+     "spoken": "-"
+    },
+    {
+     "t": "13-18.9",
+     "seen": "incline push-ups on the sofa arm",
+     "framing": "side view, full body",
+     "text": "'10 incline pushups'",
+     "spoken": "-"
+    },
+    {
+     "t": "19-22.9",
+     "seen": "calf raises holding dumbbells",
+     "framing": "side view, full body",
+     "text": "'10 calf raises'",
+     "spoken": "-"
+    },
+    {
+     "t": "23-24.6",
+     "seen": "garage door open, farmers carry walking away from camera",
+     "framing": "wide",
+     "text": "top: 'and a minute of farmers carry' / lower: 'You just completed a simple whole body workout' + 'Comment ENERGY and read caption ⬇️'",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(on-screen text only) After 60, if you go for a walk everyday",
+    "Then add 10 sit to stands",
+    "10 incline pushups",
+    "10 calf raises",
+    "and a minute of farmers carry",
+    "You just completed a simple whole body workout. Comment ENERGY and read caption ⬇️"
+   ],
+   "caption": "long first-person story: 'At 65, I don't exercise because I want to look younger. I exercise because I never want to lose the freedom to live my life. ❤️ / When I was 35, I took so many things for granted. Carrying groceries, climbing stairs, getting up from the couch... / ...strength, mobility, and energy wasn't something I could leave to chance. / I want to carry my own groceries. I want to explore new places with my husband...' -> ENERGY keyword (supplement)",
+   "cta": "comment ENERGY (caption pitch)",
+   "sales_tactic": "keyword DM after a free 5-move routine; product in caption/DM",
+   "psych_trigger": "age identification ('After 60'), independence fear (groceries, stairs), 'you just completed' instant win",
+   "pain": "losing the strength to carry groceries, climb stairs, get up from the couch",
+   "solution": "walk + 4 simple moves, each shown on screen; 'you just completed a workout' at 23 s",
+   "sound": "trending music, no voice",
+   "text_style": "small white sans, centre, light shadow, 1-2 lines, changes per move",
+   "cut_rhythm": "5 shots of 2-8 s; one move per shot",
+   "emotion": "empowerment",
+   "family": "'After 60, if you go for a walk everyday' + 4 moves (new, TOP x2: M4 + M9)",
+   "tier_note": "TOP (>= 1M views, 153x)",
+   "views": 1195784,
+   "likes": 11800,
+   "comments": 969,
+   "shares": 2702,
+   "ig_seen_dec25": {
+    "likes": 11800,
+    "comments": 969,
+    "reposts": 238,
+    "sends": 2464
+   },
+   "script_status": "no voice: on-screen text in full",
+   "c_per_1k_vh": 0.79,
+   "interaction_score": 24751,
+   "is_per_1k": 20.7,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 7
+  },
+  {
+   "id": "VH-1225-M9",
+   "url": "https://www.instagram.com/reel/DgqozF9TrXh/",
+   "creator": "agelessglowwitharia (AI content account)",
+   "posted": "2026-12-07",
+   "vh": {
+    "views": 1130459,
+    "likes": 9968,
+    "comments": 437,
+    "outlier": "144.9x"
+   },
+   "length_s": 22.4,
+   "hook_text": "'After 60, if you go for a walk everyday' (small white 2-line text) over a woman walking toward camera down a street (first version of M4)",
+   "hook_spoken": "(no voice; text-led)",
+   "beats": [
+    {
+     "t": "0-7.9",
+     "seen": "woman (caption says 65; black zip jacket, navy leggings, headphones) walks toward camera down a suburban street",
+     "framing": "static wide -> medium full",
+     "text": "'After 60, if you go for a walk everyday'",
+     "spoken": "-"
+    },
+    {
+     "t": "8-11.9",
+     "seen": "sit to stand on the sofa, living room",
+     "framing": "side view full body",
+     "text": "'Then add 10 sit to stand'",
+     "spoken": "-"
+    },
+    {
+     "t": "12-15.9",
+     "seen": "incline push-ups on the sofa back",
+     "framing": "side view full body",
+     "text": "'10 incline pushups'",
+     "spoken": "-"
+    },
+    {
+     "t": "16-19.9",
+     "seen": "calf raises with dumbbells in a hallway",
+     "framing": "side view full body",
+     "text": "'10 calf raises'",
+     "spoken": "-"
+    },
+    {
+     "t": "20-22.4",
+     "seen": "garage, farmers carry walking away",
+     "framing": "wide",
+     "text": "top 'and 30 seconds of farmers carries' / lower 'You just completed a simple full body workout' + '(Read caption 👇)'",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(on-screen text only) After 60, if you go for a walk everyday",
+    "Then add 10 sit to stand",
+    "10 incline pushups",
+    "10 calf raises",
+    "and 30 seconds of farmers carries",
+    "You just completed a simple full body workout (Read caption 👇)"
+   ],
+   "caption": "'At 65, my goal isn't to have the perfect body. It's to have enough strength and energy to enjoy life, stay independent...' + the 4 moves as ✨ list + energy/NAD+ pitch with keyword",
+   "cta": "caption keyword (NAD+ supplement)",
+   "sales_tactic": "free routine in caption, product pitch after",
+   "psych_trigger": "age identification, independence, instant win",
+   "pain": "losing independence after 60",
+   "solution": "walk + 4 moves",
+   "sound": "music, no voice",
+   "text_style": "small white sans centre",
+   "cut_rhythm": "5 shots",
+   "emotion": "empowerment",
+   "family": "'After 60, if you go for a walk everyday' (same template as M4)",
+   "tier_note": "TOP (1.1M views, 145x)",
+   "views": 1130459,
+   "likes": 13500,
+   "comments": 761,
+   "shares": 3458,
+   "ig_seen_dec25": {
+    "likes": 13500,
+    "comments": 761,
+    "reposts": 232,
+    "sends": 3226
+   },
+   "script_status": "no voice: on-screen text in full",
+   "c_per_1k_vh": 0.39,
+   "interaction_score": 27679,
+   "is_per_1k": 24.5,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 8
+  },
+  {
+   "id": "VH-1225-M8",
+   "url": "https://www.instagram.com/reel/DgkzR1OqEIi/",
+   "creator": "graceliangwellness (AI content account, '(Ad)')",
+   "posted": "2026-12-05",
+   "vh": {
+    "views": 2087648,
+    "likes": 60261,
+    "comments": 492,
+    "outlier": "91.4x"
+   },
+   "length_s": 24.0,
+   "hook_text": "no burned text: frame 1 is a woman from behind following a TV workout while a golden retriever wanders across her mat",
+   "hook_spoken": "(no voice; music only)",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "woman from behind (caption says 68; long wavy grey-blonde hair, cream crop top, cream flared leggings) marches with knee lifts to a 2-trainer workout on a big wall TV; golden retriever walks across the mat",
+     "framing": "one continuous static wide from behind, warm-lit living room",
+     "text": "none",
+     "spoken": "-"
+    },
+    {
+     "t": "5-15",
+     "seen": "side steps, arm swings, squat bounces in sync with the TV trainers",
+     "framing": "same static wide",
+     "text": "none",
+     "spoken": "-"
+    },
+    {
+     "t": "16-24",
+     "seen": "lunges with arms overhead, knee drives",
+     "framing": "same static wide",
+     "text": "none",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(no spoken lines, no on-screen text; the caption carries the story)"
+   ],
+   "caption": "'I’m 68… and some days I only have five minutes. ⚡🇺🇸 (Ad) / And there was a time when I wouldn’t have even bothered. / 💌 Comment ENERGY and I’ll send you the supplement I use as part of my daily wellness routine. / If you’re already curious, check the link in my bio. 👀 / Follow me first so my message doesn’t get buried in your requests. / Outside the U.S.? I have an international option too. 🌍 / After raising two kids on my own...'",
+   "cta": "comment ENERGY -> DM supplement; bio link",
+   "sales_tactic": "(Ad) keyword DM + bio link; caption story",
+   "psych_trigger": "'only five minutes' low-barrier, dog photobomb surprise, age identification in caption",
+   "pain": "no time / no energy to exercise",
+   "solution": "5-minute follow-along at home, shown the whole time",
+   "sound": "upbeat music",
+   "text_style": "none on video",
+   "cut_rhythm": "single 24 s take, no cuts",
+   "emotion": "light humour / motivation",
+   "family": "follow-along TV workout, static back view (new)",
+   "tier_note": "TOP (2.1M views, 91x)",
+   "flags": [
+    "back-view crop-top styling: our version uses modest activewear, same framing",
+    "no on-screen text: our IG cut may add one hook line top-centre only if QA requires (keep the format)"
+   ],
+   "views": 2087648,
+   "likes": 74000,
+   "comments": 603,
+   "shares": 10096,
+   "ig_seen_dec25": {
+    "likes": 74000,
+    "comments": 603,
+    "reposts": 2671,
+    "sends": 7425
+   },
+   "script_status": "no voice: on-screen text in full",
+   "c_per_1k_vh": 0.24,
+   "interaction_score": 107303,
+   "is_per_1k": 51.4,
+   "d076": "pass",
+   "page": "MSL",
+   "copy_changes": [
+    "avatar",
+    "background"
+   ],
+   "note": "D-100: recreate close (hook, beats, text, pacing, sales move); change only avatar race/look and background; health lines become approved facts (6.2); creator/brand names removed; never their footage, voice or face. D-109: the keyword gets a FREE checklist/recipe/routine, product only in the DM. D-117: production is off to Dec 27; feeds the Dec 28+ queue.",
+   "rank": 9
+  },
   {
    "id": "SPY-20261225-1",
    "url": "https://www.instagram.com/reel/DhTFXUuoHXh/",
@@ -341,5 +1799,39 @@
    "rank": 3
   }
  ],
- "spy_append": "Spy 2026-12-25 added SPY-20261225-1/-2/-3 (MSL) and -4/-5 (GBL, ad references, partial). Production 19:41 is OFF to Dec 27 (D-117): use from Dec 28."
+ "spy_append": "Spy 2026-12-25 added SPY-20261225-1/-2/-3 (MSL) and -4/-5 (GBL, ad references, partial). Production 19:41 is OFF to Dec 27 (D-117): use from Dec 28.",
+ "shortfall": "GBL: 5 new packs (3 complete, 2 partial long-ad shells) vs target 8: no other new 50+ beauty passer in 21 days (the rest are giveaways, already packed, or the same sereneherbs GLOW template). MSL: 9 new packs (8 + 1 same-template reserve). susan.healthy reels (DhF5PpVoCHs, DhQzgrgtjQL, Dg-gNoZoyPQ, Dg8qzpsoBol) no longer open on Instagram: skipped. Production 19:41 is OFF to Dec 27 (D-117); use from Dec 28. Best today: MSL VH-1225-M6 kenjilifejapan potato-carrot rolls (TOP, 1.6M views, 7,353 IG comments, 32K sends); VH-1225-M1 liangsvitality flourless rolls (60.7 comments/1k). GBL VH-1225-G3/G4 sereneherbs GLOW street interview (2,436-2,977 IG comments) and VH-1225-G1 ageless.couple AGING free-guide list (47.8x).",
+ "rejected": [
+  "susan.healthy x4 (alarm, mustard, taco, belly): reels removed/unavailable on Instagram Dec 25",
+  "drwillcole, drvondawright, sirintalbot: VH views = likes (bad data) - unverified ratio",
+  "glowforyourskins, jiyuskin, mrskatiecarlson, allie__elizabeth: giveaways",
+  "miriamlewistarot (many): tarot engagement bait, off niche",
+  "mobileeditingclub, imanoubou, rebecca.builds, nicola.ai, sferro.ai, by.shlabu, bywaviboy, mr.highlevel_, therealbrianmark, thebizmomari, mila_miru_: AI-tools/business, off niche",
+  "ken.remedie (QUEEN/TEA/Gut x6): celebrity-face remedy reels, still cold",
+  "drmaryclaire (GLP-1, podcast links): clinician talk + link-only, not a renderable recreate",
+  "kellyhomemade_ DgyC_YXyTNl: duplicate of G5"
+ ],
+ "cold_styles": [
+  "2-min+ product reels (sereneherbs GLOW street interviews 149-151 s): high comments but long; copy only the 45-60 s shell (D-026, D-109).",
+  "Kitchen 'magic powder' remedies with HRT/hot-flash claims + 'before it sells out': claims and scarcity banned; shell only.",
+  "Engagement-only 'comment YES for more' CTAs (abandon.your.bad.habits, motion.creates.life): reach + sends but no DM reward; our versions name the FREE reward.",
+  "Celebrity-face remedy reels (ken.remedie), giveaways, tarot: still cold/not formats.",
+  "Pure sleep topics: still no new D-076 passer in 21 days (6th day)."
+ ],
+ "hot_families": [
+  "Flourless potato bun/roll recipes on a 55-65 AI host: 3 accounts today (M1 liangsvitality, M6 kenjilifejapan TOP, M7 anna.lee.ageless).",
+  "'After 60, if you go for a walk everyday' + 4 moves, silent text-led (M4, M9: both TOP > 1.1M views).",
+  "liangsvitality 'How old were you when / Did you know' recipe + free Vitality Blueprint keyword (M1, M2, M5 + VH-1224-M4).",
+  "6 s text-only age/habit reels with keyword (G1 AGING free guide, G2 'I'm 65' read-caption)."
+ ],
+ "vh_run": {
+  "run": "viralhunter refs (daily, 23:24 UTC trigger)",
+  "videos_read": 12974,
+  "pass_d076": 436,
+  "new_after_dedupe": 191,
+  "packs_new": {
+   "GBL": 5,
+   "MSL": 9
+  }
+ }
 }
