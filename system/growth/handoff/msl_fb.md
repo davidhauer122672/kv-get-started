@@ -22,3 +22,6 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - "10 PM snack, swapped" 189 viewers (your best); coffee timing 107; FREE PRINTABLE carousel 1; FREE GUIDE carousel reach 2.
 - 3 feed posts on the Dec 23 night (23:15, 00:00, 01:45 UTC): swap-duel posts are the only ones near the Coastalkey 200 median.
 - Dec 25 "Fridge raid at 11 PM?" (00:00 UTC Dec 26): 24 h read pending; added by the next run once Windsor shows it.
+
+## Feed rule note (Decision Desk 2026-12-25, D-121 (2) and (3); input only)
+- Recommended feed rule: keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio (Coastalkey's D-109 B). Your playbook's PAID PLANS LINE is David's wording and governs your posts; Coastalkey edits nothing.

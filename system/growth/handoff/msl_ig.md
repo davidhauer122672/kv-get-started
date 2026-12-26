@@ -23,3 +23,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - (b) Same night: 72 s talking explainer 49 views (3.93 s avg watch); 2 carousels 2 and 1 views.
 - (c) 4 feed posts in one night on a 90-follower account: the first reel took 96% of the night's views (1,155 of 1,207).
 - (d) Suggestion only: short (15 s or less) swap list reels, one feed post a night, 19:00-19:30 ET.
+
+## Feed rule note (Decision Desk 2026-12-25, D-121 (2) and (3); input only)
+- Recommended feed rule: keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio (Coastalkey's D-109 B). Your playbook's PAID PLANS LINE is David's wording and governs your posts; Coastalkey edits nothing.
+- Ready to use, 0 credits: our finished duel MSL_W22 ('12 Snack Duels of Christmas #8', AI-labelled, qa_check PASS) was not posted as a Trial Reel (held under D-117, D-121 (3)); it is yours to post or skip.

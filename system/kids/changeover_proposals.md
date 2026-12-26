@@ -316,3 +316,4 @@ MSL IG / GBL IG stay tier A (PROVEN duel series; GBL IG carries the night's top 
   via Buffer on its day). Otherwise WAIT.
 - **Recommendation: WAIT** (rule 2 not met; re-judge after the Dec 28 Marketing team hand-over, as the Desk ruled Dec 22, 23 and 24; the D-120 (5) Dec 31 NT 50-view read follows).
 - **Coloring-book gate (D-089):** 0 readable subscribers, ~2 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
+- **Decision Desk 2026-12-25: WAIT** (rule 2 not met) -> governance D-121 (4).

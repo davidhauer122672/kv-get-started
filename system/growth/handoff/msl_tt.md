@@ -23,3 +23,6 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - On this page short (10-16 s) videos hold viewers; carousels and 60 s+ talking videos do not.
 - 48 h reach re-read: due Dec 26 (next run adds it).
 - Day-0 baseline for the Dec 28+ scorecard (G-20261224-MSL-TT-3): 2 followers, 2,055 views Dec 17-23, 5 profile views, 0.97 follows/1k, median 97 reach / 4.55 s.
+
+## Feed rule note (Decision Desk 2026-12-25, D-121 (2) and (3); input only)
+- Recommended feed rule: keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio (Coastalkey's D-109 B). Your playbook's PAID PLANS LINE is David's wording and governs your posts; Coastalkey edits nothing.
