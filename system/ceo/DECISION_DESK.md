@@ -11,7 +11,7 @@ Job: close every item that would otherwise wait for David, so no scheduled task 
    new account go to blocked.md instead.
 3. **Source "10 questions"** (system/brain/sources/SRC-*.md with unanswered questions): write "**CEO answer (D-110):**"
    under each question (the recommended answer unless the evidence says otherwise) and apply what they change.
-4. **Kids changeover proposals** (system/kids/changeover_proposals.md): decide by the proposal's own evidence rule;
+4. **STOPPED (David, Dec 26 2026, D-122): decide nothing here, never convert a channel.** Kids changeover proposals (system/kids/changeover_proposals.md): decide by the proposal's own evidence rule;
    record "CONVERT <channel> <date>" or "WAIT" in governance.md; production/posting carry it out.
 5. **Test verdicts** (system/tests/*: SOUND1, JL1 and later tests): when a verdict is written, apply its recommended
    action as a decision.

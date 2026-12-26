@@ -1,5 +1,7 @@
 # Kids cartoon pivot: Nubbin & Tock (D-088, D-089, D-090; David, Dec 14 2026)
 
+> **STOPPED by David, Dec 26 2026 (Compendium D-122).** Make, post and propose nothing for Nubbin & Tock until David says to start again. Kept for reference; nothing is deleted.
+
 ## Where it stands (Dec 14, 6:40 PM)
 - YouTube ex-Glow & Brow Lab (UCeiqvfMd9CC57sWjc-DbAzQ) is now **Nubbin & Tock** (@nubbinandtock): new name, handle,
   picture, banner and description. The old branding is saved in system/ops/before_edit/gbl_youtube_2026-12-14.md.

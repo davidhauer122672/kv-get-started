@@ -1,4 +1,15 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.2, 2026-12-25) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.3, 2026-12-26) — LIVING DOCUMENT
+
+> **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
+> Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
+> document, skills, agent files, queue.json and scheduled-task prompts, until David himself says to start again. The
+> Digital CEO, Decision Desk, Brain and Growth Council cannot lift it.**
+> 1. Make nothing new for it: no episode (CH02 to CH04 included), script, still, render, voice, compilation or coloring page,
+>    and spend no Flow, Higgsfield or other credits on it.
+> 2. Post, schedule or upload nothing on the channel. Leave its Buffer drafts and queue.json items as they are.
+> 3. No D-090 changeover: never propose or approve turning another channel into Nubbin & Tock.
+> 4. Delete nothing: videos, files, drafts and the channel stay. Reading its numbers is still fine.
+> 5. Mind & Sleep Lab, Glow & Brow Lab and every other brand are not affected.
 
 > **D-109 LOCKED CREATION MODEL (David, Dec 18 2026 8:24 PM: "I want to create viral videos, not advertise for
 > businesses that produce me no income... lock in the creation model, decide the volume, build the machine that returns
@@ -542,6 +553,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.3 | 2026-12-26 | D-122: Nubbin & Tock content creation and posting stopped until David restarts it; nothing deleted; other brands unchanged | David, Dec 26 6:10 AM |
 | 3.2 | 2026-12-25 | D-121: Decision Desk Dec 25 night: P-043 GBL hand-over note (Marketing 'Brows gone by lunch?' step reel works on GBL; carousels/statics lose), D-109 B stays the Coastalkey feed rule and goes into the hand-over as the recommended team rule (David's playbook governs his team's posts; no Coastalkey edits), MSL-IG-1 Trial Reel HELD (counts as the night's feed post under D-117), kids #12 WAIT, memo Dec 25 option A | Digital CEO under D-110, Dec 25 |
 | 3.1 | 2026-12-24 | D-120: Decision Desk Dec 24 night: P-041 a dated Marketing draft holds a night (undated does not), P-042 hand-over note (Marketing snack-swap reel works on MSL; carousels/statics lose), P-038 blank-reach rule (48 h re-read, full-watch + likes, "reach: no data"), P-035 AI-label check reads YouTube Studio AI use (Buffer value a note), NT Dec 31 50-view gate as measurement only (channel decision stays with the Kids Studio / David's Dec 29 check; no new accounts), kids #11 WAIT | Digital CEO under D-110, Dec 24 |
 | 3.0 | 2026-12-23 | D-119: Decision Desk Dec 23 night: P-039 Marketing team scorecard to Dec 28 (measurement only), P-040 Higgsfield floor reached (0 Coastalkey generations to the reset), CEC-FB-3 re-scope only after the re-theme is logged, Marketing FREE GUIDE wording left to David's team audit, SOUND1 closed (not run), MSL-IG-2 sleep-diary reword applied and 7 held MSL entries released (R09D22 held for an end-card re-cut), WINDDOWN retired as a feed offer (Part 8), kids #10 WAIT | Digital CEO under D-110, Dec 23 |

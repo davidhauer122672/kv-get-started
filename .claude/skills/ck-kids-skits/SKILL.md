@@ -1,9 +1,11 @@
 ---
 name: ck-kids-skits
-description: Coastalkey "Nubbin & Tock" kids animated skits for the YouTube channel (ex-Glow & Brow Lab YouTube, D-088). Use when planning, prompting, rendering, uploading or reviewing any Nubbin & Tock Short or compilation.
+description: STOPPED by David Dec 26 2026 (D-122), do not make or post. Coastalkey "Nubbin & Tock" kids animated skits for the YouTube channel (ex-Glow & Brow Lab YouTube, D-088). Use when planning, prompting, rendering, uploading or reviewing any Nubbin & Tock Short or compilation.
 ---
 
 # Nubbin & Tock kids skits (D-088, from the AIwithalexofficial reel, Dec 14 2026)
+
+> **STOPPED by David, Dec 26 2026 (Compendium D-122).** Make, post and propose nothing for Nubbin & Tock until David says to start again. Kept for reference; nothing is deleted.
 
 ## Source method (the reel, 47 s)
 Find a kids animation channel with millions of views, screenshot it as inspiration, connect Higgsfield to Claude

@@ -1,10 +1,13 @@
 # CH01 Last one awake wins a giant pancake mountain (made Dec 26 2026, original story and script)
+
+> **STOPPED by David, Dec 26 2026 (Compendium D-122).** Make, post and propose nothing for Nubbin & Tock until David says to start again. Kept for reference; nothing is deleted.
+
 **Why this format:** all 10 public videos on the channel had 3 views in total (read Dec 26, 5:45 AM ET). The old episodes were cute but had no goal, prize or countdown.
 **What we take from the big challenge channels (structure only, never their words, people or footage):** the prize is on screen in the first frame; the rule in one line; an hour counter; each step gets harder; a 3-2-1; a winner nobody guessed; a warm ending.
 **Script (ours):** 1 Last one to fall asleep wins this giant pancake mountain! 2 One rule. If your eyes close, you're out. Ready? Go! 3 Hour two. Nubbin puts snow on his head. Tock won't stop hopping! 4 Hour five. Uh oh. Those eyes are getting heavy. And wait... who is that? 5 Three. Two. One. They're both asleep! So who won? 6 The baby owl wins! Because owls stay up all night! And the winner shares every single pancake. Would you have stayed awake?
 **Made with:** 6 Flow clips (93 Flow credits, start images free), free offline voice (Kokoro), own music and sounds, 0 Higgsfield credits. 22.7 s.
 
-## Next three, ready to make (one change each, so we learn what works)
+## Next three, NOT to be made (stopped, D-122); were ready to make (one change each, so we learn what works)
 | ID | Title | Prize in frame 1 | Rule | Steps | Surprise winner |
 |---|---|---|---|---|---|
 | CH02 | $1 Sled vs $1,000,000 Sled | a golden sled with lanterns next to a cardboard box | first to the bottom keeps both | cardboard spins, the gold one is too heavy and sinks | the cardboard box, because it is light |

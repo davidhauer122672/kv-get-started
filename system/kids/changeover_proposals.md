@@ -1,5 +1,7 @@
 # D-090 changeover proposals (one per evening review; nothing converts without David's yes, recorded in governance.md)
 
+> **STOPPED by David, Dec 26 2026 (Compendium D-122).** Make, post and propose nothing for Nubbin & Tock until David says to start again. Kept for reference; nothing is deleted.
+
 ## 2026-12-14 evening review -> proposal for Dec 15: Glow & Brow Lab Facebook
 Ranking of the adult channels not yet converted, last 7 days (Dec 8-14; Windsor; follows = net follower change on record,
 keyword DMs = organic keyword comments, 0 on every channel; CEC Facebook left out: it is moving to GTA 6 clips, D-091):
