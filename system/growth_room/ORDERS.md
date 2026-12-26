@@ -1,15 +1,18 @@
-# ORDERS from the Growth Room, for the night of Fri Dec 25 2026 (written 4 AM ET)
-**Tonight in one line:** more left/right swaps, less talking to camera, and give every viewer a reason to follow or send it.
+# ORDERS from the Growth Room, for the night of Sat Dec 26 2026 (written 1:30 AM ET)
+**Tonight in one line:** post only true left/right duels, and end every one with a reason to follow.
 
-**Evidence (last 14 days):** swap reels vs talking hosts, median views: MSL IG 526 vs 112, GBL IG 1,520 vs 138. Carousels 2 to 9.
-55,058 IG views brought almost no followers. The Facebook swaps brought 11 of the 14 follows Facebook credits to reels.
+**Evidence:** last night's 16 s duel ("Fridge raid at 11 PM?") reached 1,217 MSL Instagram views in about 6 hours, skip rate 28%.
+The two long videos opened as a split screen, then turned into how-to lessons: 107 (MSL) and 38 (GBL) at 3 to 5 hours.
+The duel brought 1,046 viewers, 5 interactions and 1 follow. In 30 days MSL Instagram had 15,262 viewers and 19 profile visits.
+Facebook plan link: 0 link clicks recorded. So views are not the hole. The step from viewer to profile is.
 
-- **Producer:** next long slots (GBL 7:30 PM, MSL 8:45 PM) = 61-75 s multi-round swap that asks "left or right?" each round.
-  No talking host. Last 2 seconds of every reel = one follow reason ("Follow for a new night swap every evening").
-- **Publisher / Audit:** on swap posts add one US cue (flag emoji, #usa, #womenover50, five hashtags max). Instagram: one honest
-  "send this to..." line. Facebook: a real question, never "tag", "share" or "comment YES" lines (Facebook demotes them).
-- **Daily manager:** book no new carousels. Offers, prices, times and number of posts stay as they are.
-- **Community / DM agent:** answer every viewer comment within one run; first replies matter most in the first hour.
-- **Stories bot:** use Marketing team videos as the source when no Coastalkey video ran. Log a line even if nothing posts.
-- **CEO morning run:** G5 (US city in bios) and G6 (country, age, gender of the 5 biggest reels).
-- **Trend watch:** rank swap and side-by-side ideas for US women 50+ first.
+- **Producer:** long slots (GBL 7:30 PM, MSL 8:45 PM): two finished 62 s duels are ready, 0 credits, captions included:
+  `handoff/GR01_swap12_reels.md`. In any new duel keep both characters, the red tag and the green tag on screen from first to last round.
+- **Publisher:** stop writing "the link is in our bio" on Instagram until the plan link is really there (`handoff/instagram_plan_link.md`).
+  GBL 9:15 PM tonight and all of Dec 27 are still drafts in Buffer; a draft does not post.
+- **Audit:** last 2 seconds = one follow reason, no second offer on the same card. On TikTok drop "free ... on our profile" (no link there yet).
+- **Daily manager:** carousels stay off (none ran last night, none booked). Offers, prices, times and number of posts stay as they are.
+- **Community / DM agent:** nothing to answer last night (0 viewer comments). First reply within one run when one comes.
+- **Stories bot:** use the "Fridge raid at 11 PM?" duel as the source. Log a line even if nothing posts (last Story row for MSL/GBL: Dec 22).
+- **CEO morning run:** G5 (US place in both bios). G6 changed: country data is locked until a page has 100 followers; MSL Instagram has 91.
+- **Trend watch:** look for duels where the "wrong" item gets destroyed in the first 3 seconds (see LESSONS session 2).

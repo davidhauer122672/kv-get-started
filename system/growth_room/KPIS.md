@@ -23,3 +23,7 @@ Baseline = 7 days to Dec 25 2026 (kpi.csv). Checkpoints follow the running 10K c
 6. **Facebook Content Monetization:** by invitation, no public number. Fast Track needs 20,000 on another platform.
 
 These are targets, not promises. A KPI that stays flat for 7 days gets a new test, not a new excuse.
+
+**Funnel leak found Dec 26 (MSL Instagram, last 30 days, Instagram's own dashboard):** 20,317 views -> 15,262 viewers -> 120 accounts engaged ->
+19 profile visits (0.12% of viewers) -> 0 real sales-page visits. Watch profile visits per 1,000 viewers next to KPI 1 and 8 (now 1.2).
+Affiliate dashboard (ViralHunter, Amazon US, updated Dec 24): 0 clicks, 0 purchases, all time. Stripe is not readable here, so KPI 9 stays "unknown".

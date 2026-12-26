@@ -15,6 +15,7 @@ Develop KPIs and skills that will achieve monetization."
 | kpi.csv / kpi.py | nightly KPI row and its calculator | the session | Brain, CEO |
 | LESSONS.md | what was studied, what we took, what we rejected | the session | production, skills |
 | TESTS.md | running tests, one change at a time, with a verdict date | the session | everyone |
+| handoff/ | finished pieces another team can use as they are | the session | the team named in ORDERS.md |
 
 **Not connected yet:** the other teams do not read ORDERS.md until their own tasks are told to. That waits for David's OK.
 

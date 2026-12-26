@@ -21,3 +21,29 @@ AI line from captions; peptide and weight-loss offers; "tag/share" bait on Faceb
 **Read with care:** interviews and win posts show people who won. Members who quit do not post, so these are not odds.
 
 **Not available:** 8 interviews have no transcript and the videos cannot be downloaded; 39 more coach videos are next (G10).
+
+## Session 2, 2026-12-26
+**Studied:** the 24 newest coach review videos (transcripts; read up to Dec 26 01:02 UTC, start after that stamp next time). Lesson spaces: nothing
+new since Dec 24. ViralHunter: 4,993 videos of the last 14 days, 1,150 at 3x or more, 173 of those also rich in comments. Three watched as frames.
+
+**Took from the coaches**
+1. Text on screen from the first frame; a clip that starts without words loses people. Match the reference's text size and place.
+2. Few comments per view on a reference? Copy the video, but add one clear ask of our own.
+3. A vague keyword brings the wrong people. Say exactly what they get.
+4. Before copying a hit, read its comments: are they real people, and are they in the US? One idea can keep pulling the wrong crowd.
+5. Do not post the same video twice close together. Blank lines in captions, never a wall of text.
+
+**Took from our own numbers**
+6. A duel must stay a duel. Both characters and the red/green tags stay on screen in the winners; when a split screen turns into a lesson, views stop.
+7. Views do not reach the profile (19 visits from 15,262 viewers). The follow reason has to be inside the video.
+
+**3 viral references (views and comments as read Dec 26)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| kellyhomemade_, instagram.com/reel/Dg1dcL_hP5H | 42,553 views, 23x normal, 5.9 comments per 1k; the same idea hit 3 times (23x, 17x, 13x) | The "wrong" item is thrown in a fire in the first 3 s, then the swap is made by hand, one word on screen at a time. Ours: ice cream tub tipped in the sink, banana takes its place | "Stop your supplement" advice, body and nerve claims, brand labels |
+| marcus.steele.coach, instagram.com/reel/DhNSj7GsfKz | 619,180 views, 30x, 2.4 per 1k | A sentence for the viewer to finish, 15 s, text that builds line by line. Ours: "At 10 PM I always reach for..." | AI person claiming age and results, product keyword on screen |
+| lashtruth.nora, instagram.com/reel/Dg_XDk3iOW3 | 284,446 views, 22x, 2.2 per 1k | Cheap-against-fancy pairs, a numbered list, best one saved for last. Ours: "Fancy brow gel or a clean spoolie?" | Store names, prices, expert claims, sponsor product |
+Only the first is a true swap format. True side-by-side duels with many comments were rare in this feed.
+
+**Rejected from the coaches:** removing the AI line from captions; AI characters saying they take a product or sleep better; doses and prices.
+**Not known:** which countries our viewers are in (see G6).
