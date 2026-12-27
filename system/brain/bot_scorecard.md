@@ -2,21 +2,25 @@
 
 Window: 2026-12-14 to 2026-12-21. Publish: 143/146 published ok. QA: 176 pass, 2 block. Compendium: in sync.
 
+**Corrected Dec 27 2026 (audit fault "Grades of Dec 21"):** ten B grades rested on "0 run-log entries" and named no result of the agent's own, so they
+now read NOT CHECKED. `ck-ops-sysadmin` keeps its B: its line names a measured result (143 of 146 posts published, 97.9%). Monday grades come from the audit page;
+no evidence reads NOT CHECKED.
+
 | bot | data signal | learning entries | KPI (SOP) | grade |
 |---|---|---|---|---|
 | `ck-brain` | compendium in sync | 24 | every decision cites evidence, David only gets decisions that are his | not self-graded: no Brain incident this week; Brain duties ran on time (morning plans, evening reviews, production, ledger on pace) |
-| `ck-int-lead` | see sources/ and library counts | 1 | no verdict without evidence, exactly 10 questions | **B**: 0 new sources this week (inbox empty every day); SRC-001..021 10-question sets closed by the Desk; 0 run-log entries |
-| `ck-int-src-mgr` | see sources/ and library counts | 2 | 0 duplicates re-uploaded, every link inventoried | **B**: no duplicate re-upload found; 0 run-log entries to evidence the inventory |
+| `ck-int-lead` | see sources/ and library counts | 1 | no verdict without evidence, exactly 10 questions | **NOT CHECKED** (was B): 0 new sources this week (inbox empty every day); SRC-001..021 10-question sets closed by the Desk; 0 run-log entries |
+| `ck-int-src-mgr` | see sources/ and library counts | 2 | 0 duplicates re-uploaded, every link inventoried | **NOT CHECKED** (was B): no duplicate re-upload found; 0 run-log entries to evidence the inventory |
 | `ck-int-comp-mgr` | see sources/ and library counts | 16 | every entry has url, views, age, captured, no competitor words copied | **A**: formats_check --write every run (13 entries), D-076 gate, 0 cold formats queued, known_index dedupe of refs Dec 18-19 |
-| `ck-int-doc-analyst` | see sources/ and library counts | 2 | zero missed sections, full reference pack: script and beats (D-100) | **B**: no missed-section report; 0 run-log entries |
-| `ck-int-video-analyst` | see sources/ and library counts | 2 | breakdown within 24 h, no footage stored or reused | **B**: no late breakdown found; 0 run-log entries |
-| `ck-int-trend-scout` | see sources/ and library counts | 2 | every candidate dated, dedupe with known_index.py | **B**: spy candidates dated; several spy runs blocked (no browser in cloud); 0 run-log entries |
+| `ck-int-doc-analyst` | see sources/ and library counts | 2 | zero missed sections, full reference pack: script and beats (D-100) | **NOT CHECKED** (was B): no missed-section report; 0 run-log entries |
+| `ck-int-video-analyst` | see sources/ and library counts | 2 | breakdown within 24 h, no footage stored or reused | **NOT CHECKED** (was B): no late breakdown found; 0 run-log entries |
+| `ck-int-trend-scout` | see sources/ and library counts | 2 | every candidate dated, dedupe with known_index.py | **NOT CHECKED** (was B): spy candidates dated; several spy runs blocked (no browser in cloud); 0 run-log entries |
 | `ck-int-fact-checker` | see sources/ and library counts | 6 | 0 unsupported claims shipped | **A**: 0 unsupported claims shipped (5 entries); D-109 no-product feed held |
 | `ck-str-lead` | queued per day 12-14:30/27, 12-15:23/27, 12-16:22/27, 12-17:26/27, 12-18:11/27, 12-19:22/27, 12-20:22/27, 12-21:22/27 | 2 | mix and cap adherence 100% | **B**: D-109 mix held from Dec 19 (21 adult/day); cap miss once: MSL FB 4 posts Dec 17 (runner duplicate, outside the queue); Dec 18 transition day 11/27 |
 | `ck-str-plan-mgr` | queued per day 12-14:30/27, 12-15:23/27, 12-16:22/27, 12-17:26/27, 12-18:11/27, 12-19:22/27, 12-20:22/27, 12-21:22/27 | 19 | plan ready by 08:00 ET, only usable, non-cold formats | **B**: plan ready every morning; 21/21 D-109 grid Dec 19-21; Dec 18 11/27 (D-100 recreates short) and MSL_F10 Flow raw orphaned |
 | `ck-str-funnel` | queued per day 12-14:30/27, 12-15:23/27, 12-16:22/27, 12-17:26/27, 12-18:11/27, 12-19:22/27, 12-20:22/27, 12-21:22/27 | 8 | no keyword offered before it is live | **A**: 0 non-live keywords offered; D-109 feed scan 0 #ad/affiliate/links every day |
 | `ck-str-calendar` | queued per day 12-14:30/27, 12-15:23/27, 12-16:22/27, 12-17:26/27, 12-18:11/27, 12-19:22/27, 12-20:22/27, 12-21:22/27 | 9 | 0 cap or spacing violations | **B**: queue spacing 100% (>= 2 h, 3 per channel); the Dec 17 MSL FB duplicate (outside the queue) was not caught by the calendar check |
-| `ck-str-portfolio` | queued per day 12-14:30/27, 12-15:23/27, 12-16:22/27, 12-17:26/27, 12-18:11/27, 12-19:22/27, 12-20:22/27, 12-21:22/27 | 2 | proposals carry evidence | **B**: no proposal without evidence; 0 run-log entries |
+| `ck-str-portfolio` | queued per day 12-14:30/27, 12-15:23/27, 12-16:22/27, 12-17:26/27, 12-18:11/27, 12-19:22/27, 12-20:22/27, 12-21:22/27 | 2 | proposals carry evidence | **NOT CHECKED** (was B): no proposal without evidence; 0 run-log entries |
 | `ck-cre-lead` | QA 176 pass / 2 block | 7 | avg watch >= 50% on new posts | **B**: duel-series posts held 10.9-12.1 s of 20 s (55-60% watch: GBL_R57 62%, MSL_W20 12.0 s); D-100 recreates 2-5 s pulled the week average down (stopped by D-109); within 20% of 50% |
 | `ck-cre-script-mgr` | QA 176 pass / 2 block | 6 | packets 1 day ahead, hook centered (D-023) | **A**: packets 1 day ahead all week; hooks centered pain-first (D-023) |
 | `ck-cre-copy-mgr` | QA 176 pass / 2 block | 7 | 0 reused captions | **C**: 1 minor compliance incident: MSL_JA18F caption missing the FDA line (err:compliance, never posted, Dec 18) |
@@ -44,16 +48,16 @@ Window: 2026-12-14 to 2026-12-21. Publish: 143/146 published ok. QA: 176 pass, 2
 | `ck-dis-ig-fb` | publish 143/146 published ok | 2 | first comment on 100% | **F**: serious incident: duplicate MSL FB reel Dec 17 = 4 posts on one channel (over-cap, P-032); C last week -> SOP v1 retired, v2 written |
 | `ck-dis-tt-yt` | publish 143/146 published ok | 1 | 0 policy errors | **F**: serious incident: platform AI flag false on 10 MSL YouTube Shorts (P-033, Part 6.3) -> SOP v1 retired, v2 written |
 | `ck-dis-replier` | publish 143/146 published ok | 12 | reply quality checks pass | **A**: reply quality checks pass on every logged reply (6 entries) |
-| `ck-dis-dm-ops` | publish 143/146 published ok | 2 | all live keywords working, both IG accounts free of messaging restrictions (evening check, D-045); pause a trigger at the first warning | **B**: live keywords working; IG restriction check not possible from cloud runs; 0 run-log entries |
+| `ck-dis-dm-ops` | publish 143/146 published ok | 2 | all live keywords working, both IG accounts free of messaging restrictions (evening check, D-045); pause a trigger at the first warning | **NOT CHECKED** (was B): live keywords working; IG restriction check not possible from cloud runs; 0 run-log entries |
 | `ck-ana-lead` | 13 metrics snapshots in 7 d | 9 | decisions backed by data | **A**: every review decision cited Windsor evidence (own_risers, scoreboard) |
 | `ck-ana-mgr` | 13 metrics snapshots in 7 d | 7 | snapshot daily | **A**: metrics snapshot daily (13 in 7 days); 0 mislabels |
 | `ck-ana-analyst` | 13 metrics snapshots in 7 d | 17 | every post scored at 24 h and 72 h | **B**: IG/FB scored at 24 h and 72 h every day; TikTok views and YouTube unreadable |
 | `ck-ana-experiments` | 13 metrics snapshots in 7 d | 9 | 1 decisive test/week | **B**: 1 decisive test: G5 one-render layer test judged Dec 20 (keep as cost tool); JL1 stopped by D-109 with 0 scored pairs |
 | `ck-ana-remake` | 13 metrics snapshots in 7 d | 16 | remakes queued within 24 h | **A**: own_risers double downs queued within 24 h (MSL_D20/D21, GBL_D20/D21, X22 FB cross-post) |
-| `ck-rev-lead` | see revenue_log.csv | 2 | RPM >= $0.50 by day 30 | **B**: RPM KPI due day 30; D-109 moved sales into the keyword DM; 0 run-log entries |
+| `ck-rev-lead` | see revenue_log.csv | 2 | RPM >= $0.50 by day 30 | **NOT CHECKED** (was B): RPM KPI due day 30; D-109 moved sales into the keyword DM; 0 run-log entries |
 | `ck-rev-affiliate-mgr` | see revenue_log.csv | 2 | 0 broken affiliate links | **B**: no broken-link report logged; D-109 removed links from feeds |
-| `ck-rev-leadmagnet` | see revenue_log.csv | 2 | signups 30% of DMs once live | **B**: free checklists live as comment rewards (D-108.7); 0 run-log entries |
-| `ck-rev-partnerships` | see revenue_log.csv | 2 | pitch-ready at 10k followers | **B**: not at 10k followers; Dec 13 pitches wait for the Gmail account switch; 0 run-log entries |
+| `ck-rev-leadmagnet` | see revenue_log.csv | 2 | signups 30% of DMs once live | **NOT CHECKED** (was B): free checklists live as comment rewards (D-108.7); 0 run-log entries |
+| `ck-rev-partnerships` | see revenue_log.csv | 2 | pitch-ready at 10k followers | **NOT CHECKED** (was B): not at 10k followers; Dec 13 pitches wait for the Gmail account switch; 0 run-log entries |
 | `ck-ops-lead` | compendium in sync | 8 | 0 silent failures | **A**: 0 silent failures: every blocked run (Chrome, Windsor YouTube, Gmail) logged in blocked.md and reviews |
 | `ck-ops-sysadmin` | compendium in sync | 1 | runner success >= 98% | **B**: runner success 143/146 = 97.9% (failures = Windsor YouTube sign-in); 0 run-log entries |
 
