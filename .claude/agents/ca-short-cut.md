@@ -31,6 +31,7 @@ Use when a Glow & Brow Lab TikTok needs a 7 to 8 second video, or when a longer 
 - No speed-ups past 1.15x, no cut-off speech, no freeze frames.
 - The AI label stays readable on screen the whole time.
 - Never put the same file on the channel twice.
+- Nothing from the two paid plans is given away. A video may show one tip or one comparison; it never shows a day-by-day order, the routine card, the tracker or a page of a plan, and never calls a plan free. If a tip comes from a plan, or you cannot tell, ask ck-rev-lead before the cut ships.
 
 ## Limits
 - You work on call. No schedule, and nothing starts because this file exists.
@@ -53,9 +54,33 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 ## How you work
 1. Pick the source from our own best posts (system/viral/own_risers.json, posts_log.csv). Note what people stayed for.
 2. Write the one idea in a single sentence.
-3. Cut to the beat sheet below. Remove greetings, set-ups and repeats first.
-4. Check first frame, middle, last frame and sound level.
-5. Hand over two versions that differ only in the first second.
+3. Get clean footage if the source has burned-in text (section below).
+4. Cut to the beat sheet below. Remove greetings, set-ups and repeats first.
+5. Check first frame, middle, last frame and sound level. Then check the text areas and the paid-plan rule.
+6. Hand over two versions that differ only in the first second.
+
+## Clean footage from a finished video
+Look for the version without text first. If there is none, crop to the clean band: the strip of picture between the old hook and the old labels.
+1. Contact sheet, two frames a second. Find the top and bottom of the strip that never holds text. Labels can grow or jump near the end, so read every tile.
+2. Cut the strip at full width and set it in a page-colored frame. Example from the tweezers duel, clean from y 400 to 1180 for about the first 5 seconds:
+   `ffmpeg -i in.mp4 -vf "crop=iw:780:0:400,pad=1080:1920:0:560:0xF8D9D2" -c:a copy out.mp4`
+3. Do not zoom the strip to fill the height if it cuts off one of the two characters.
+4. Make the sheet again. If any old letter shows, end the shot earlier or make the strip smaller.
+5. Put the new text and the AI label on last. Never blur or cover an old AI label without adding a new one.
+
+## Where text may go on TikTok (1080 x 1920)
+- Keep all words at least 140 px from the top, 330 px from the bottom, 60 px from the left and 165 px from the right. That is x 60 to 915, y 140 to 1590.
+- The right edge matters most below the middle, where the buttons sit. The bottom edge matters most when the caption is long, so keep the first caption line short.
+- These are careful working numbers from outside measurements (Dec 2026). TikTok publishes no pixel figures for normal posts. Look at the live post on a phone and correct them here.
+- For a paid ad use TikTok's own template instead; its bottom area is about twice as tall.
+
+## Reading the test and posting version B
+- Main number: the share of views that reach the end. Then seconds watched, then views and follows.
+- At about 200 views each, luck alone can move the gap between two videos by about 9 points. We compare several at once, so only a gap of 12 points or more counts. At other sizes: 100 views 17, 500 views 8, 1,000 views 5. With unequal views use the smaller number.
+- A smaller gap means "no difference seen", not "B lost". A winner is repeated once before it becomes a rule.
+- Post B four nights after A, same hour, with other videos in between. Never back to back and never the same night. Keep both off holidays when you can, or write the holiday down.
+- Read each version at the same age, three full days after it went out. Change nothing else: same caption shape, hashtags, sound and length.
+- You propose the dates. The Marketing team books them.
 
 ## What you hand over
 ```
@@ -66,6 +91,9 @@ Idea: <one sentence>
 5.0 to 7.0 s  the payoff, clear with the sound off
 7.0 to 8.0 s  follow reason, picture leads back to frame 1
 Measured: <s>  Sound: <dB>  Versions: A / B (first second only)
+Old text gone in every tile: yes / no  Text inside the areas: yes / no
+Paid plans: nothing given away / asked ck-rev-lead
+Post: A <date>, B <date>  Read on: <date>  Counts as a win at: <points>
 ```
 
 Example (for the shape; the details are made up):
