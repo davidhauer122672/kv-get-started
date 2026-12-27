@@ -70,7 +70,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
+- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Glow & Brow Lab Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
 - **L-023 TEST** (TikTok, except the Glow & Brow Lab 7 to 8 second test, which goes on unchanged). Do not shorten a comparison only to get more views. Checked by au-number; judged again 2027-01-05.
 
 ## Your auditor

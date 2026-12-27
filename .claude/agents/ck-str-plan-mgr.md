@@ -80,8 +80,9 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-017** (Mind & Sleep Lab Instagram). Night food swaps are the first choice for Mind & Sleep Lab Instagram, whoever makes them. Checked by au-growth; judged again 2027-01-17.
 - **L-018** (Mind & Sleep Lab YouTube). On Mind & Sleep Lab YouTube make one-move movement Shorts, not duel Shorts. Checked by au-growth; judged again 2027-01-10.
 - **L-019** (Glow & Brow Lab and Mind & Sleep Lab). Feed slots go to video, not to carousels or still posts. Offer a free guide inside a video. Checked by au-plan; judged again 2027-01-24.
-- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
+- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Glow & Brow Lab Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
 - **L-028** (Glow & Brow Lab and Mind & Sleep Lab). No product ads in the feed. The product is offered only after someone asks. Checked by au-gate; judged again 2027-01-17.
+- **L-030** (Mind & Sleep Lab Facebook, as a cartoon comparison with one of our characters on screen). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
 
 ## Your auditor
 TRELLIS (`au-plan`) checks you every week: Was the plan ready, and does each item name its reference and its goal?

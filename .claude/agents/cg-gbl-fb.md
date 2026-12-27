@@ -73,7 +73,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-016** (all video channels). Facebook gets cartoons with characters; movement videos use a side view, slow movement and music only. Checked by au-growth; judged again 2027-01-17.
-- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
+- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Glow & Brow Lab Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
 
 ## Your auditor
 YARDSTICK (`au-growth`) checks you every week: Did its avatar videos beat the Page's own median plays?
