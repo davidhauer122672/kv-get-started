@@ -13,9 +13,8 @@ footage, audio, captions or on-screen text. We record and recreate the full refe
 | GBL beauty | Glow & Brow Lab | brow stamp, brow stencil, hairline powder, nail pen, 40+ makeup | brow stamp, brow stencil, hairline powder |
 | MSL health | Mind & Sleep Lab | sleep routine, magnesium, cortisol, wind down, NAD+ | magnesium sleep, sleep supplement, NAD+ |
 | CEC calm | Calm Evening Club | evening routine, calm, stress relief, journaling | stress relief, calm evening, sleep sounds |
-| STORY build | David's Story "Build Smart" | construction superintendent, renovation budget, permit tips, jobsite POV | renovation contractor florida, general contractor |
-| STORY property | David's Story "Property Playbook" | Florida real estate, condo renovation, short-term rental, commercial real estate | commercial real estate florida, sell my house florida |
-| STORY studio | "Building Coastalkey" | faceless AI page, AI content side hustle | (none - avoid get-rich ads) |
+| STORY channels | David's Story: our channels (rules of Dec 27: no construction or real estate) | hook technique, short video editing lesson, faceless channel progress | (none - avoid get-rich ads) |
+| STORY studio | David's Story: tools and lessons | AI video tools, creator workflow, retention editing | (none - avoid get-rich ads) |
 
 ## 2. Sources and what counts as a winner
 1. **Organic outliers** (ViralHunter buckets; TikTok search sorted by views; YouTube Shorts search, last 30 days;

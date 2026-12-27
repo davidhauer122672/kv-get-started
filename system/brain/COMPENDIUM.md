@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.13, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.14, 2026-12-27) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -7,7 +7,8 @@
 >    specialists (`ca-*`) are ON CALL. They have no schedule and do not post, spend or change accounts. The 51-bot staff,
 >    its KPIs and its grading are unchanged. Roster `system/agency/ROSTER.md`, handoffs `system/agency/PLAYBOOK.md`.
 > 2. Feed posts, Stories and Threads only from 6 PM to 6 AM ET. Replies all day.
-> 3. Every Facebook feed post on every Page is an avatar video; cartoon characters count. Stories: not settled.
+> 3. Every Facebook feed post on every Page is an avatar video; cartoon characters count. Page Stories: not settled
+>    (David's own Story: line 11).
 > 4. Glow & Brow Lab TikTok: only 7 to 8 second videos (replaces the 61-second and longer lines for that channel only).
 > 5. No Story goes out silent.
 > 6. The two paid plans are never given away or written out in a post. No new subscriptions. No email campaign.
@@ -29,7 +30,11 @@
 >    11 auditors. In force once `python3 system/agency/staffing.py` says ON (install: the night of Dec 27, after the Desk). From then on an
 >    older agent id in any file means its seat (`system/agency/ROSTER.md`), and counts such as 51 bots, 83 agents or 11 auditors are history.
 >    Nobody gains powers, and David's rules stay as they are. Text: `system/agency/STAFFING_PROPOSAL.md`.
-> 11. D-122 (Nubbin & Tock stopped) stays as written below. Proposals P-045 to P-049 are not decided by this entry.
+> 11. D-133 (David, Dec 27 2026: "Do not post any more construction or real estate media. Always use my avatar in video format"): his own
+>    Facebook Story promotes our channels by name. Avatar video in every panel, no stills, his voice without gaps, text along the bottom,
+>    a new light outfit each day. No good video ready means no Story that day. Rules: top of `system/story/PROGRAM.md`. This ends
+>    Build Smart, Property Playbook, credentials, opportunity and CHECKLIST Story work wherever a plan or brief still names it.
+> 12. D-122 (Nubbin & Tock stopped) stays as written below. Proposals P-045 to P-049 are not decided by this entry.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
@@ -594,6 +599,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
 | 3.13 | 2026-12-27 | D-132: 12 working seats and 3 auditors, one inbox, seven working rules; in force once installed the same night | David, Dec 27 4:48 PM |
 | 3.12 | 2026-12-27 | D-131: audit team of 11 for all 83 agents, run by the Digital CEO in the nightly Decision Desk; one lesson list with owner, check and review day; sound level checked before queueing | David, Dec 27 12:50 PM |
 | 3.11 | 2026-12-27 | D-130: David's viral reference joined to the video standard (3 to 4 s picture change, 2 to 3 word captions, own words instead of copied scripts, selling videos ask near 30% and at the end) | David, Dec 27 12:19 PM |

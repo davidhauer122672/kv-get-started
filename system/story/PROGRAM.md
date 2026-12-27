@@ -1,20 +1,78 @@
-# "Building Coastalkey in Public" - David's personal Facebook Stories program (approved Dec 13 2026, 9:30 AM)
+# "My Story": David's personal Facebook Stories program (rules of Dec 27 2026)
+
+> **READ THIS FIRST. It wins over everything else, including the older wording inside the scheduled task's own prompt**
+> (its steps 2, 3, 4 and 4b still name Build Smart, Property Playbook, jobsite and condo sets, credentials and brokerage lines:
+> those are OFF). It also wins over any brief, approval, G- number or older log line that asks for them.
+
+## Standing rule (David, Dec 27 2026, 3:48 PM ET, his words)
+"My FB my story will be used to promote my faceless AI channels and the successes, wins, progress, sharing lessons, etc. on content
+creation and surefire win techniques and tools that get me comments, likes, followers, and high volume views. Do not post any more
+construction or real estate media. Always use my avatar in video format, leaving no silent time in the FB panels with no overlap or
+stuttering voice, add text to the bottom of every video and display excellent content only and mentions the channels I operate, the
+content being posted and interesting attention grabing hooks and offers that all my other content creation is being ruled by. The goal
+is to use my story as a platform for gaining followers, friends and potential sales from the viewers. Never use still frames for media.
+Backgrounds can be in the home or office spaces that have been featured in previous posts. Do not use the same attire from one day to
+the next days post. Keep the wardrobe light and airy, casual professional and beachy, nice watches can be used with clean cut happy
+appearances only."
+
+### Never again on this Story
+Construction, remodeling, jobsites, hard hats, real estate, property tips, condo projects, listings, credentials cards, RT Commercial
+or any brokerage line, "open to work" or opportunity lines, the CHECKLIST / Remodel Build Order offer, OWN / STAY / FIX / BUILD asks.
+No still picture, card or slideshow as a panel. No music-bed-only panel. Old frames in ~/Downloads/story_d2 to story_d10 are not reused,
+except David's home-office sets as a picture reference.
+
+### If a good video is not ready, post nothing that day
+Skip and log why. There is no still-image, text-card or music-only fallback any more. If David's voice is out of reach, skip.
+
+### Every panel
+1. David's avatar, on video, on screen for the whole panel. A real clip of ours may play in an inset above or beside him (moving, never a
+   frozen picture). It covers no face.
+2. 10 to 15 s. One voice, David's own ("David Hauer"), from the first 0.3 s to within 0.6 s of the end. No gap over 0.6 s. Never two voices
+   layered, never generator audio under his voice, no repeated or clipped word. Transcript must match the script word for word.
+3. Text along the bottom: spoken words, 2 to 4 at a time, key word in color, inside y 1330 to 1600 of 1920 (clear of the reply bar and
+   buttons). Banners below y 330. The panel must make sense with the sound off.
+4. A visible change every 3 to 4 s (cut-in, inset, number, framing). Never one unbroken talking shot.
+5. Set: a home or office space seen in earlier posts (bright home office with the palm and water window; light home interior). Happy,
+   clean-cut, combed hair, short trimmed beard as in his reference stills.
+6. Wardrobe: light and airy, casual professional, beachy, with a nice watch (no readable brand). One outfit for the whole day, a different
+   one the next day. Check the wardrobe log below, add a line after posting.
+7. Meta's AI label ON, audience Public. No "AI avatar" text on screen. Never use David's name in a generator prompt.
+
+### The set of 3 to 4 panels, one idea per day
+Hook with our strongest true fact -> the lesson or technique, shown with our own clip -> what is on the channels now, by name -> one soft
+ask (follow a named channel, or a real question). Channels to name: Mind & Sleep Lab, Glow & Brow Lab, The Catch After 50.
+Nubbin & Tock is stopped and is not promoted.
+- Mon: what is playing on the channels this week. Tue: one hook technique. Wed: one win with its live number. Thu: one tool and how we use it.
+  Fri: one of our videos taken apart. Sat: a lesson from something that flopped. Sun: the week in numbers and what comes next.
+- Offers: a free one-time tool only when it is live that day. The $9 plans may be named as paid products, once a week at most, never given
+  away or described step by step. One ask a day.
+
+### Truth
+Numbers come from Windsor the same day, exact or rounded down, with the channel named. Say it plainly when a result is small. No sales or
+income claims, no promised results ("this gets you views"), no made-up experiences. No engagement bait. Techniques must be ones we have used,
+and the claim no bigger than our own data.
+
+### Checks before posting (all must pass)
+`python3 system/story_sound_check.py F*.mp4`, `python3 system/story_frame_check.py F*.mp4 --script ... --transcript ...`,
+`python3 system/agency/video_check.py F*.mp4`, then look at a still every 0.5 s (hands, teeth, watch, text clear of face). Files of about
+1 to 1.7 MB (Chrome drops 2.4 MB and up). Confirm the active profile is David Hauer right before every Share; after posting open the live
+Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
+
+### For the writers who feed this file (Spy, CEO evening run T-11, Growth Council cg-david-fb)
+Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
+not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
+
+## Wardrobe log (newest first)
+| Date | Outfit | Watch | Set |
+|---|---|---|---|
+| Before Dec 27 | navy polo (retired: not light) | black band | home office, condo |
+
+## Next run
+Any brief dated before Dec 27 2026 is void.
 
 > **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens davidhauer122672@gmail.com (PRO). Confirm the account menu email before generating.
-
 David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
 David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.
-
-## Defaults taken (David can change in one word)
-- Promote "Coastalkey Studio" as the business; the three faceless pages are NOT named or tagged (keeps them faceless).
-- CTA: "DM me STUDIO" -> a chat with David (no automation on his personal inbox).
-
-## Daily drops (America/New_York), 4-6 frames a day, every day
-- 07:30 The Build: behind the scenes (Flow render, Brain plan, new cast, the dashboard) - 1-2 frames.
-- 12:30 Win of the Day: one REAL number from last night's evening review (views, follows, DMs) - 1-2 frames.
-- 20:30 Lesson + Ask: one lesson + poll / question sticker; "DM me STUDIO" - 1-2 frames.
-Weekly themes: Mon numbers · Tue how it's made · Wed course lesson · Thu before/after edit · Fri best post · Sat AMA ·
-Sun next week's goal. Content source: evening review, knowledge.md, new SRCs; 60-frame evergreen bank for slow days.
 
 ## Talking-head avatar ("AI David")
 - Built from David's own profile photos (headshot Dec 13) -> Nano Banana 3 start stills in Flow project
@@ -39,8 +97,8 @@ Why: Days 1-7 used ~7-8 s Veo clips with 6.6-7.6 s of speech, then a frozen "cle
 1. Script to fill: about 2.6 spoken words per second, so an 11 s frame carries 26-30 words, a 13 s frame 32-36.
    Write the frame's full line first and time it (ElevenLabs TTS preview) before any render.
 2. Picture keeps moving the whole frame: the Veo talking clip (about 8 s) is followed by a moving continuation for
-   the rest of the line: a 0-credit Nano Banana still of the same set or a screen recording of David's own
-   dashboard/pages, with a slow push-in (zoompan), while the voice continues. No frozen frames, no repeated clip.
+   the rest of the line: a second talking clip of the same set and outfit, or one of our own channel videos playing with the
+   avatar still on screen (changed Dec 27: no stills). No frozen frames, no repeated clip.
 3. One voice track per frame: the Veo audio is replaced by the ElevenLabs line (Voice Changer on the clip part, TTS
    Eleven v4 for the continuation, same voice "David Hauer"), joined end to end with 0.15-0.25 s between sentences and
    a 50 ms crossfade. Never two voices layered, never the original Veo audio under the new line.
@@ -52,29 +110,15 @@ Why: Days 1-7 used ~7-8 s Veo clips with 6.6-7.6 s of speech, then a frozen "cle
    re-check until every frame prints PASS. Log the PASS lines in the Day entry. Credits stay inside the 30-credit cap.
 
 ## Wins bank (real numbers only; refresh from Windsor/evening review before each use)
-- GBL "Brow Habit Choices" (tweezers vs spoolie) reel, posted Dec 7: 199,454 views, 598 likes, 54 saves, 16 shares
-  (Windsor read Dec 13 10:20 ET) - https://www.instagram.com/reel/DgqIz0fRJA1/ - the headline win (David, Dec 13).
-- GBL follow-up reel, posted Dec 9: 38,551 views, 192 likes - https://www.instagram.com/reel/DgtSQqVh3VW/
+- Read from Windsor Dec 27, about 4 PM ET (read again before each use):
+- Glow & Brow Lab Instagram, "Your brows on tweezers vs a spoolie", posted Dec 7: 200,708 views, 599 likes, 55 saves, 16 shares, 2
+  comments. The headline win. https://www.instagram.com/reel/DgqIz0fRJA1/
+- Glow & Brow Lab Instagram, part 2 "wax strip vs brow gel", posted Dec 8 evening: 38,638 views, 192 likes.
+- Mind & Sleep Lab Facebook, four-swap cartoon snack duels, posted Dec 19 and 20: 6,862 and 6,332 plays.
+- Glow & Brow Lab Facebook, "Brows gone by lunch?", posted Dec 25: 3,150 plays.
+- Honest scale: 230 followers over nine channels on Dec 27. Never hint at a big following.
 Rule: the biggest current win leads the "Win of the Day" drop and every weekly recap; the number shown is the live count
 on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
-
-## v2 rebuild (Dec 13 10:30, from research: Meta Content Monetization rules, Stories benchmarks, SRC-009 L10/L43)
-Rules that change production:
-- Every video frame is 10-15 s (Meta: content under 10 s and views under 5 s do not count as qualified views). Story #1 (8 s) is extended before posting.
-- Audience Public on every Story (non-public content earns nothing); AI label switched on (realistic AI video + cloned voice).
-- 4 frames a day (SRC-009 L10 "2-4 method": 4 stories/day), all original: David's avatar in his voice, screen recordings of his own dashboards/pages, his own page posts with his commentary on top (no plain reshares, no other creators' clips).
-- Frame 1 always carries the strongest real number (live count, never rounded up).
-- Every day ends on an interaction sticker (poll / question / slider); replies get answered the same day.
-- No engagement bait ("watch till the end", "share to win").
-30-day arc (SRC-009 L43): days 1-10 introduce David + the studio and the wins; days 11-20 value (how it works, lessons, mistakes;
-"comment/DM part 2"); days 21-30 soft sell ("DM STUDIO" -> free MSL checklist, the $9 guide once Beacons is live, and the
-studio offer); after day 30: value / value / soft sell rotation.
-Day 1 (rebuilt): F1 12 s avatar "One of my AI pages hit 199,454 views in 6 days. Here's how I built it." · F2 12 s screen
-recording of the reel and its view count with David's voiceover · F3 10 s "3 pages, 27 posts a day, zero cameras" + page tags
-"Tap to follow" · F4 poll "Want me to show you how it works?" (Show me / Just watching).
-Money paths: (1) Facebook Content Monetization (invite-only; David submits the interest form in the Facebook mobile app:
-Professional dashboard > Monetization > Content Monetization); (2) traffic to the three pages (keyword DMs, affiliate links);
-(3) the $9 guide via Beacons; (4) STUDIO DMs for the build-it-for-you offer later.
 
 ## Log
 - Dec 13 10:45 ET: Day 1 posted (4 frames, Public, AI label on, David's ElevenLabs voice): F1 16 s avatar "199,454 views in
@@ -320,179 +364,12 @@ followers; Content Monetization: invite-only, "Notify me" registered Dec 13).
 - Standing (David Dec 13): every report ends with next steps to grow Coastalkey Digital Studio revenue and automation.
 - Dec 13 11:20 ET: pinned post published Public (default audience unchanged) and PINNED to the top of David's profile.
 
-## v3: Expert pillars (David Dec 13 11:07 ET: "use my real estate + commercial construction background as leverage")
-Why: friends already know David builds and sells property, so expert lessons from real jobs are original content no AI page
-can copy, they earn trust (and follows) faster than studio talk, and they open bigger money paths than $9 guides.
-Credentials to cite (from David's resume, real only): Florida Real Estate Sales Associate; Florida Community Association
-Manager (CAM); EPA stormwater inspector; OSHA 30; tradesman since 1985; PM at Proctor Construction 2019-22; superintendent on
-Wawa ground-ups 2016-19; projects ~$1.2M-2.5M (Jackie Robinson Training Complex, Quail Valley River Club, The Moorings,
-Hawks Nest, Crossover training facility); since 2022 RT Commercial Real Estate / Coastal Key Property Management: beach-condo
-gut renos ($55-75k), single-family renos ($25-35k), a restaurant remodel, an oceanfront STR bought-renovated-run-sold, a
-soft-wash business built and sold.
-
-Pillars:
-1. "Build Smart" (construction): permits and inspections, owner/architect/contractor meetings, subs coordination, how a
-   reno budget really breaks down (his real ranges), change orders, punch lists, safety, lessons from $1M+ jobs.
-2. "Florida Property Playbook" (real estate, education only): renovate-before-you-sell, condo/HOA (CAM) basics, the STR
-   buy-renovate-run-sell story, what inspectors flag, hurricane-season prep, picking a contractor.
-3. "Building Coastalkey" (the AI studio, as before).
-
-Weekly rotation (4 frames/day stays): Mon Build Smart · Tue Property Playbook · Wed Coastalkey win · Thu Build Smart ·
-Fri Property Playbook · Sat "ask me anything" (reply with your project question) · Sun week recap + one soft offer.
-Every lesson = one real tip in 10-15 s, avatar in the matching set: jobsite still (hard hat + vest, Flow "Man talking on
-construct..." Dec 13) for Build Smart; renovated beach-condo still (Flow, Dec 13) for Property Playbook; home office for
-Coastalkey. Voice: David's ElevenLabs clone. AI label on. Public.
-
-Money ladder (soft, one line max per day, per David's rule):
-free Story tips -> free Facebook Group "Florida Build & Property Smarts" (David creates/approves; learning community) ->
-low-ticket guides on Beacons (e.g. "Renovation Budget Checklist", "Permit-to-CO Roadmap"; David approves each) ->
-paid consults / owner's-rep help (David sets price) -> real estate referrals (David's licence) -> brand deals with
-tools/materials makers via the branded content tag -> Content Monetization payouts once invited.
-
-Compliance (hard rules): any frame that talks about buying/selling/listing property names David's brokerage: R.T Commercial Real Estate, LLC
-(confirmed by David Dec 13 11:21 ET); no guaranteed returns, prices or "you'll make $X"; general
-education only, not legal, tax or investment advice ("talk to your attorney/CPA" when it comes up); no client names or
-addresses without permission; construction tips stay general (follow local code and a licensed contractor where required).
-
-## Standing rule: "Open to work together" (David Dec 13 11:17 ET; stays ON until David says he has landed the opportunity)
-Goal: quietly show employers, collaborators, investors and property-management firms that David is available for real
-work (construction PM / superintendent, owner's rep, renovation and STR projects, property and condo-association
-management, AI content studio builds).
-How it shows up:
-- At most one short opportunity line per day, on the frame where it fits the media (a jobsite lesson -> construction work;
-  a condo/STR story -> property management or investor projects; a Coastalkey win -> studio builds). Never on a frame
-  where it doesn't fit; never on top of a hard sell.
-- Rotate the wording so it never repeats word for word, e.g.: "If you've got a project like this, comment 'let's work
-  together'." · "Investors and PM companies: always happy to talk about how we can work together." · "Building
-  something in Florida? Reach out and let's see how we can work together." · "Open to the right project; my DMs are open."
-- Always backed by supporting commentary that is real: the lesson or result in the frame, his licences, years in the
-  trades, project sizes from PROGRAM.md v3. No inflated titles, no invented clients, results or availability claims.
-- Comment and DM handling: anyone who replies "let's work together" or similar gets a warm reply posted directly (D-110) ("Thanks! Send
-  me a quick note about the project and I'll reach out"), and every such lead is listed at the top of
-  the daily report (name, what they said, link) so David can follow up himself.
-- Real estate brokerage work (buying/selling/listing for others) may be offered; every such frame names the brokerage:
-  "R.T Commercial Real Estate, LLC" (confirmed Dec 13); David's title "FL Real Estate Sales Associate", never "Realtor".
-- Off switch: David says he has landed what he's looking for -> remove this section and the matching task step.
-
-- Dec 13 11:21 ET: David confirmed his brokerage = RT Commercial Real Estate LLC. Listing/buying/selling talk and
-  real estate "let's work together" lines are now allowed, with the brokerage name on that frame.
-
-## RT Commercial brand kit (researched Dec 13 11:25 ET: rt-cre.com, LoopNet/Crexi/BizQuest listings, RT emails in david.rtcommercial@gmail.com)
-- Legal name on frames: "R.T Commercial Real Estate, LLC" (spoken/short: "RT Commercial Real Estate"). Required on every
-  frame about buying, selling, leasing or listing property.
-- David's title: "Florida Real Estate Sales Associate" with R.T Commercial Real Estate, LLC. NEVER "Realtor" / "REALTOR(R)"
-  (David is not an association member, Dec 13). No "broker" title either (the broker is Alex Rodriguez-Torres, P.A.).
-- Office: 1847 SE Port St Lucie Blvd, Port St. Lucie, FL 34952 · office phone (772) 333-2358 · www.rt-cre.com.
-- What the firm does (OK to reference): commercial sales and leasing, property management, construction and development
-  (R.T Construction & Development); retail plazas, QSR pads, office/medical, industrial, self-storage, hotels, land;
-  1031 exchanges and off-market deals. Areas: Port St. Lucie, Fort Pierce, St. Lucie West, Tradition, Hutchinson Island,
-  Stuart/Martin County, Vero Beach/Sebastian, Okeechobee. Bilingual team (Spanish, French, Arabic).
-- Look: tagline "INVEST - LEASE - DEVELOP"; black/deep-green background, bright lime-green accents, white serif caps,
-  green script accent for headline words, gold confetti only for celebrations. Use these colours/fonts on RE frames.
-- Logo (green building bars + "R.T COMMERCIAL REAL ESTATE, LLC"): use only after Alex (broker) OKs it for David's personal
-  posts; until then the name in text is the branding.
-- Truth rules: team sales/listings are the team's (Juan, Jorge, Alex...), never shown as David's own deals; a listing is
-  featured only with the listing agent's and broker's OK; the firm's "$195M+ closed" figure is the broker's, quote it as
-  his if used. David's own wins come from his resume (renos, STR, construction projects).
-- Dec 13 11:47 ET (David "yes"): Facebook bio (Public) changed to "Construction PM · FL RE Sales Associate, R.T Commercial Real
-  Estate, LLC · CAM · Open to projects" (old: "Restoration and healing of myself and for others is becoming of me. Calling
-  out the warrior in me! GO"). Draft email to Alex (broker) saved in david.rtcommercial Gmail for David to send.
-
-- Decision Desk 2026-12-20 (CEO, D-110): G-20261220-DAVID-FB-2 APPROVED: first Chrome run on or after Wed Dec 23 posts ONE feed post on
-  David's profile (own jobsite photo or the checklist cover + "The 12 steps in the order the pros do them. Free. Comment CHECKLIST and
-  I'll send the link." + the Kit Remodel Build Order link) and pins it for 2 weeks (log the old Dec 13 pin first). The Dec 13 draft email
-  to Alex about the bio change: SEND from the RT inbox by the next CRE lead-desk run that can reach it (informational only, no fees).
-
 ## Standing rule: no silent Story, ever (David, Dec 23 2026: "The newest my story has no sound. Fix that")
 This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent part of the post-first rule (G-20261222-DAVID-FB-1).
 - Before posting, run `python3 system/story_sound_check.py FRAME...` on the exact files to upload. BLOCK = do not post them.
-- Voice order: (1) David's ElevenLabs "David Hauer" voice; (2) if that account is not open in Chrome, David's own already
-  recorded lines from earlier sets (~/Downloads/story_d*), where the line fits the frame; (3) the owned music bed
-  `system/story/music_bed.m4a` with on-screen text. Never replace the audio with silence and never use another voice as David's.
+- Voice (changed Dec 27): David's ElevenLabs "David Hauer" voice only. If it is out of reach, skip the day. No music-only panel.
 - `story_frame_check.py` still applies to voiced frames.
 - After posting, open the live Story, unmute it and confirm the sound plays before logging "posted".
 - ElevenLabs: Chrome was on a new, empty account on Dec 23. The right one lists the "David Hauer"
   voice (Dec 13, Starter plan); which login it uses is not confirmed. Do not ask David to sign in each day: use steps 2 and 3.
 
-## Spy briefs for the Story (from system/spy/; the 6:23 PM run uses the newest)
-- Schedule (kept from CEO T-11, Dec 20): Mon Dec 21 = Build Smart; the Day 7 AMA moves to Sat Dec 26 (answers ride in the Wed Dec 30 Building
-  Coastalkey set); Thu Dec 24 Build Smart frame 1 stays the approved stacked hook (G-20261220-DAVID-FB-4, "Treasure Coast homeowner? POV: you
-  hired a construction PM..."); Christmas Day Fri Dec 25 = one calm Property Playbook set, no offer line. No fees, legal, insurance, tax or price
-  advice; at most one soft CTA.
-- Tue Dec 22 NEXT RUN (CEO T-11, set 2026-12-22 04:3x ET after the Dec 21 run rendered Day 7 clips but did not post: ElevenLabs signed out):
-  post the Property Playbook set below ("Renting your shop or office on the Treasure Coast? Here's when owning starts to make sense.", reply
-  OWN). If its voiced set is not ready by 14:00 ET, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set instead
-  (approved G-20261221-DAVID-FB-5), and if no voice is available at all use the same frames with on-screen text and the music bed
-  (never silent, see the standing rule above). Keep frames on local owner topics only (G-20261221-DAVID-FB-3). No prices, rates, financing, tax or legal advice.
-- Wed Dec 23 NEXT RUN (CEO T-11, set 2026-12-22 21:4x ET; Dec 22 was the eighth miss, Mac bridge and Chrome offline): post-first rule
-  (G-20261222-DAVID-FB-1): the first time Chrome answers, post the already-rendered Dec 21 Build Smart "Collecting 4 estimates" set
-  with sound (standing rule above; on-screen text, AI label on rendered clips), then add ONE Building Coastalkey frame with no ask (G-20261222-DAVID-FB-3;
-  the "Reply BUILD" frame moves to Wed Dec 30, only if net follows are positive). The Property Playbook OWN set moves to the next free
-  day, Tue Dec 29. No prices, rates, financing, tax or legal advice.
-- Thu Dec 24 NEXT RUN (CEO T-11, set 2026-12-23 21:4x ET; Dec 23 Day 7 posted silent at 18:40 ET, David's own session is re-posting those 4 frames
-  with sound tonight): Build Smart set, frame 1 = the approved stacked hook (G-20261220-DAVID-FB-4) "Treasure Coast homeowner? POV: you hired a
-  construction PM...", then 2 short how-to frames and the last frame "Reply CHECKLIST and I'll send it over." (the one soft CTA) + the opportunity
-  line. NO SILENT FRAMES (standing rule above): run story_sound_check.py before posting; voice order David's ElevenLabs voice -> his earlier
-  recorded lines -> music_bed.m4a with on-screen text; unmute the live Story and confirm sound before logging "posted". Christmas Eve: warm,
-  short, no offer beyond CHECKLIST. Fri Dec 25 stays the calm Property Playbook set with no offer line. Switch Facebook to David's profile only
-  when no other task is mid-run in that Chrome (G-20261223-DAVID-FB-1); switch back after. No prices, rates, financing, tax or legal advice.
-- Fri Dec 25 NEXT RUN (CEO T-11, set 2026-12-24 21:5x ET; Day 8 posted 18:35 ET with sound, CHECKLIST ask, 0 replies visible in previews):
-  Christmas Day = the calm Property Playbook set with NO offer line and no ask: frame 1 "Merry Christmas from the Treasure Coast." -> 2 short
-  frames from the STAY set wording without the reply line ("Outgrown the house but love the street? Build, add on or move: 3 questions I'd
-  ask first: lot and setbacks, what the street sells for, how long you'll stay.") -> credentials card with the opportunity line (max 1/day).
-  NO SILENT FRAMES (story_sound_check.py first; voice order as Dec 24). Read the Dec 24 Story viewer sheet read-only at the start and log
-  viewers + CHECKLIST replies (G-20261224-DAVID-FB-3). Switch Facebook to David only when Chrome is free; switch back after. No prices, rates,
-  financing, tax or legal advice.
-- Sat Dec 26 NEXT RUN (CEO T-11, set 2026-12-25 21:4x ET; Day 9 posted 18:30 ET with sound, calm Christmas set, no ask; Dec 24 sheet
-  16 viewers / 0 CHECKLIST replies; followers 810): Florida Property Playbook "roots" set, arc "introduce", NO ask (G-20261225-DAVID-FB-4 as
-  changed by the Brain; SPY-20261225-7 hook type, own words): frame 1 "Florida building is in my roots: in the trades since 1985, and a
-  construction PM since 2019." -> 2 short frames on what to look at before you buy or build (block vs frame, roof age, where the water drains;
-  general info only, no insurance or inspection advice) -> credentials card with the opportunity line (max 1/day). Credential numbers only as
-  already logged above; no new claim. NO SILENT FRAMES (story_sound_check.py first; voice order as Dec 24). Before switching back, take the David
-  dashboard snapshot (G-20261225-DAVID-FB-1). Read the Dec 25 viewer sheet read-only and log it. Target: F1 >= 20 viewers. Next asks: CHECKLIST
-  only on Mon Dec 28 (one live keyword to Dec 31, G-20261225-DAVID-FB-3); Tue Dec 29 FIX frame becomes no-ask ("ask an agent what your street
-  expects"). No prices, rates, financing, tax or legal advice.
-- Sun Dec 27 NEXT RUN (CEO T-11, set 2026-12-26 21:4x ET; Day 10 posted 19:08-19:11 ET with sound, "roots" set, no ask; followers 815
-  (+5); Dec 25 sheet expired unread): Sunday = week recap + one soft offer, NO reply keyword (CHECKLIST stays the only live ask, Mon Dec 28,
-  G-20261225-DAVID-FB-3). Frame 1 "This week on the Treasure Coast, in 30 seconds." -> F2 recap card: "1. Get 3-4 written estimates
-  before you pick a builder. 2. Before you buy or build: block or frame, roof age, where the water drains." -> credentials card with the
-  opportunity line (max 1/day) -> last frame soft offer, only if the CHECKLIST pinned post is live by then (G-20261226-DAVID-FB-3):
-  "My free remodel build order is pinned on my profile." (else end on the credentials card). No birthday thank-you frame: replies to the
-  13 birthday wishes are David's own words (G-20261226-DAVID-FB-1, routed to the Decision Desk). Read the Dec 26 viewer sheet read-only
-  at the start and log it; take the counts-only dashboard snapshot before handing Chrome back (G-20261225-DAVID-FB-1). Target: F1 >= 20
-  viewers. NO SILENT FRAMES (story_sound_check.py first). Voice order as Dec 24; frames reuse Day 7/10 stills (0 credits). No prices,
-  rates, financing, tax or legal advice.
-- Spy refresh Dec 27 (SPY-20261227; ViralHunter + Instagram + Meta Ad Library 7 searches): best Story hooks below. Tonight (Sun Dec 27) stays the
-  week-recap set above with NO reply keyword; no spy swap tonight. CHECKLIST stays the only live ask (Mon Dec 28, G-20261225-DAVID-FB-3).
-  Building Coastalkey (Wed Dec 30) keeps the SPY-20261224-2 brief (Reply STUDIO; no new studio proof today).
-- Build Smart (Mon Dec 28, alt frame 1 to the kitchen set): "Treasure Coast homeowners: before you sign a window or roof quote, check these 3
-  lines." -> 2 how-to frames (scope and product named in writing; permit and inspection included; cleanup and trim/stucco repair spelled out)
-  -> credentials card -> last frame "Reply CHECKLIST for my free build order." Proof: Keenan Window & Door "Broward & Palm Beach homeowners:
-  before you sign an impact window quote, get one more quote." active 86 d (SPY-20261227-7); StormPros "That window isn't the only thing getting
-  shattered - so are homeowners' budgets..." active 157 d (SPY-20261227-4). No prices, rates, financing, tax, insurance or legal advice.
-- Property Playbook (Tue Dec 29, no ask, with or after the OWN set): frame 1 "Not every new neighborhood on the Treasure Coast was built with
-  the same care: 3 things I'd walk before I buy." -> frames (where the water goes after a storm; the builder's warranty walkthrough; read the HOA
-  rules before you sign; general info only) -> credentials card. Proof: Kolter Homes "Not every new construction community ... was designed with
-  the same care" (PGA Village Verano, Mosaic Port St. Lucie; 12+ creatives, active 86-88 d, SPY-20261227-6). Carry-over alt: the FIX set
-  (SPY-20261225-6) as a no-ask frame. No prices, offers, financing, tax or legal advice.
-- Build Smart reserve (next free Build Smart day): "Florida mobile home owners: thinking about redoing the kitchen or bath? 3 things that make it
-  last in this weather." -> frames (subfloor and moisture first; tie-downs checked; permit pulled) -> credentials card. Proof: Freedom Mobile Home
-  Services local call-out active 146 d (SPY-20261227-5). No prices.
-
-## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
-- Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e
-  Email in -> confirmation email from david.rtcommercial@gmail.com -> button downloads the PDF (no $37 guide line; it ends
-  with "Send David Hauer a message on Facebook"). Same PDF: v/diy/Remodel_Build_Order_Checklist.pdf.
-- Web Story composer has no link sticker, so the ask is a reply keyword: last frame of every Build Smart day (Mon, Thu)
-  and today's 6:23 PM run: "Doing a remodel? I made a free checklist: the 12 steps in the order the pros do them.
-  Reply CHECKLIST and I'll send it." This frame counts as the day's interaction ask; the "let's work together" line
-  stays max one per day on another frame (or folded in: "...and if you want a hand with the build, let's talk").
-- Replies "CHECKLIST" (any case/spelling close to it): answer the same run in Messenger with exactly:
-  "Here you go! Free Remodel Build Order: https://coastal-key-property-management-llc.kit.com/a4a162d98e  Enter your
-  email and it lands in your inbox. Any questions about your project, just message me. - David"
-  (wording approved by David's Dec 14 request; nothing else sent; log name + date in the daily report).
-- Count signups from Kit (Subscribers) in the evening review; target: first 10 signups by Dec 28 freeze.
-- When David is on the phone app: a link sticker to the same URL can replace the reply ask.
-- Growth Council 2026-12-26 (G-20261225-DAVID-FB-2, CEO T-03): Wed Dec 30 STUDIO gate fallback: if the dashboard snapshot is null that day, judge
-  "net follows > 0" from this file's own logged follower counts (Dec 23 -> Dec 29); ask only if up; log which source decided. G-20261225-DAVID-FB-1
-  stays: take the counts-only snapshot each night before handing Chrome back, and also write it to system/metrics/david_fb_<date>.json.
