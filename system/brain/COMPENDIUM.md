@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.4, 2026-12-26) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.5, 2026-12-27) — LIVING DOCUMENT
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
@@ -239,6 +239,7 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    product as one item (skills ck-supplement-dfy-library, ck-nad-dfy-library, ck-creatine-dfy-library, ck-health-funnel-loop,
    ck-supplement-ranking for ranking tests, ck-genjutsu-craft for Higgsfield renders).
    Community rules (D-105, D-111, D-113): every MSL/GBL caption and video passes skill ck-community-coach-rules before queueing.
+   Split tests (D-124): tests on winners follow ck-content-innovation-split-test (80/20 hook swap, one variable, retention recut).
    Funnel mix (D-106): morning plan follows ck-content-funnel-mix (40/40/20 TOF/MOF/BOF, one-change double down);
    transformation stories follow ck-emotional-ladder-story.
    Stories (D-107): daily Story set + 2 follow-ups at 100K per ck-dc-stories-nurture; 0 credits, outside the feed cap.
@@ -553,6 +554,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.5 | 2026-12-27 | D-124: SRC-025 daily intake; Dec 26 Content Innovation trainings (health long form + beauty masterclass) -> ck-content-innovation-split-test; 7 SRC025-LF-* refs; ck-community-coach-rules 18-19 | Digital CEO under D-110, Dec 27 |
 | 3.4 | 2026-12-26 | D-123: Decision Desk Dec 26 night: P-044 MSL YT hand-over line (Marketing 'One Move' sit-to-stand Short = best MSL Short; keep One Move nightly), MSL-YT-2 closed (amzn.to = Tyndale NLT credit line, no #ad for that exact line; other affiliate links need #ad), MSL-IG-1 Trial Reels after Dec 28 rejected (team owns the feeds), David FB birthday wish replies yes / ghost-written thank-you post no, David FB profile 'Realtor' line fixed, kids changeover #1-#12 REJECTED under D-122 | Digital CEO under D-110, Dec 26 |
 | 3.3 | 2026-12-26 | D-122: Nubbin & Tock content creation and posting stopped until David restarts it; nothing deleted; other brands unchanged | David, Dec 26 6:10 AM |
 | 3.2 | 2026-12-25 | D-121: Decision Desk Dec 25 night: P-043 GBL hand-over note (Marketing 'Brows gone by lunch?' step reel works on GBL; carousels/statics lose), D-109 B stays the Coastalkey feed rule and goes into the hand-over as the recommended team rule (David's playbook governs his team's posts; no Coastalkey edits), MSL-IG-1 Trial Reel HELD (counts as the night's feed post under D-117), kids #12 WAIT, memo Dec 25 option A | Digital CEO under D-110, Dec 25 |

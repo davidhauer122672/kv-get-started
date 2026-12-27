@@ -1,0 +1,133 @@
+{
+ "source": "SRC-025: course 'Content Innovation Training (Health)' (long form) + 'Beauty Content Masterclass', posted Dec 26 2026 in content-innovation. Stats from Instagram og:description read Dec 27. Hook shapes in our own words; no course text stored.",
+ "rejected_not_fit": [
+  {
+   "account": "susan.healthy",
+   "url": "https://www.instagram.com/reel/DhGHgoeIDDO/",
+   "likes": 12000,
+   "comments": 1359,
+   "why": "smoking/lungs topic sells a book; no fit for MSL (fit test)"
+  }
+ ],
+ "flops_to_study": [
+  {
+   "account": "skincarejimin",
+   "url": "https://www.instagram.com/reel/Dggkx4Jo0G-/",
+   "likes": 30,
+   "comments": 0,
+   "why": "stitch hook flop vs the same page's 'not with retinol' winner"
+  },
+  {
+   "account": "skincarejimin",
+   "url": "https://www.instagram.com/reel/Dg1HJakBsJl/",
+   "likes": 44,
+   "comments": 9,
+   "why": "low Instagram interaction despite views elsewhere"
+  }
+ ],
+ "duplicates": [
+  "Dg-gNoZoyPQ",
+  "Dgq76kEqNSD",
+  "DhJTFqQMq_h"
+ ],
+ "refs": [
+  {
+   "id": "SRC025-LF-MOTHER",
+   "account": "wellnesseverydayhealth",
+   "url": "https://www.instagram.com/reel/DhOO7hdhEHP/",
+   "est_posted": "2026-12-21",
+   "likes": "920",
+   "comments": "552",
+   "hook": "street interview age reveal: 'you're his mother?' -> her age -> 'what's your secret?' -> 3 habits",
+   "page": "MSL",
+   "format": "DFY long form: interview age reveal -> habit list",
+   "length_s": 90,
+   "status": "fresh",
+   "tier": "standard"
+  },
+  {
+   "id": "SRC025-LF-GRANDSON",
+   "account": "wellnesseverydayhealth",
+   "url": "https://www.instagram.com/reel/DhLbT_ZhQ3d/",
+   "est_posted": "2026-12-20",
+   "likes": "325",
+   "comments": "103",
+   "hook": "'this is my grandson' age-gap reveal -> secret -> habits",
+   "page": "MSL",
+   "format": "DFY long form: interview age reveal -> habit list",
+   "length_s": 90,
+   "status": "fresh",
+   "tier": "standard"
+  },
+  {
+   "id": "SRC025-LF-DAUGHTER",
+   "account": "health.is.strength",
+   "url": "https://www.instagram.com/reel/DhHUmOfxTlL/",
+   "est_posted": "2026-12-18",
+   "likes": "2522",
+   "comments": "262",
+   "hook": "'that's my daughter' age reveal -> what I stopped doing -> habits",
+   "page": "MSL",
+   "format": "DFY long form: interview age reveal -> habit list",
+   "length_s": 90,
+   "status": "fresh",
+   "tier": "standard"
+  },
+  {
+   "id": "SRC025-LF-STOREDUPES",
+   "account": "diaryofdarlene",
+   "url": "https://www.instagram.com/reel/DfGtkflR7Vo/",
+   "est_posted": "2026-10-29",
+   "likes": "29000",
+   "comments": "14000",
+   "hook": "store walk: 'cheaper swaps for the pricey stuff' -> aisle picks, ours last",
+   "page": "MSL",
+   "format": "long form store walk + swaps",
+   "length_s": 120,
+   "status": "expired",
+   "tier": "standard"
+  },
+  {
+   "id": "SRC025-LF-STITCH",
+   "account": "diaryofdarlene",
+   "url": "https://www.instagram.com/reel/DfQbG4guSYw/",
+   "est_posted": "2026-11-02",
+   "likes": "8771",
+   "comments": "4856",
+   "hook": "stitch reaction: over-the-top praise of another creator -> her picks",
+   "page": "MSL",
+   "format": "long form stitch reaction -> swaps",
+   "length_s": 90,
+   "status": "expired",
+   "tier": "top_bottom_only"
+  },
+  {
+   "id": "SRC025-LF-INTERVIEW",
+   "account": "jiwookbeauty",
+   "url": "https://www.instagram.com/reel/DgtsUDFBq8_/",
+   "est_posted": "2026-12-08",
+   "likes": "12000",
+   "comments": "3681",
+   "hook": "street interview: stranger guesses her age wrong -> the routine -> store picks",
+   "page": "GBL",
+   "format": "long form street interview + store walk",
+   "length_s": 100,
+   "status": "expiring",
+   "tier": "standard"
+  },
+  {
+   "id": "SRC025-LF-TUXEDO",
+   "account": "jiwookbeauty",
+   "url": "https://www.instagram.com/reel/DgogUFtv8TN/",
+   "est_posted": "2026-12-06",
+   "likes": "9859",
+   "comments": "3008",
+   "hook": "same street interview, dressed-up (tuxedo) version: the costume change is the only new variable",
+   "page": "GBL",
+   "format": "long form street interview + store walk",
+   "length_s": 100,
+   "status": "expiring",
+   "tier": "standard"
+  }
+ ]
+}

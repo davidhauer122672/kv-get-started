@@ -1,5 +1,5 @@
 {
- "content-innovation": "2026-12-24T19:18",
+ "content-innovation": "2026-12-26T21:10",
  "announcements-16f568": "2026-12-18",
  "claude-skills": "2026-12-18",
  "weekly-testimonials": "2026-12-21",
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-25T23:40Z",
-  "result": "quiet: 27 spaces (none new); lesson spaces have no post after their seen dates (content-innovation newest is still the Dec 24 19:18 member question); new posts only in member spaces (start-here intros, wins, general questions, reviews). 14 new coach Looms since Dec 24 18:42Z; 5 newest transcribed (Dec 25 14:23-17:49Z): repeat rules 1, 4, 8 and 1b (keyword in quotes, add the one CTA, keep text from being cut, real product shot on a named item), stronger shock/curiosity hooks (already in ck-vs-hooks/D-020), follow the reference structure closely, drop a caption AI mention (not adopted: AI label always), one-off 'mix in energy/movement formats' (covered by D-109 C slot 3), and a reference that used an 'I'm a skincare specialist' line (not adopted: no invented credentials). No SRC written.",
-  "coach_looms_checked_through": "2026-12-25T17:49Z",
-  "src": "none"
+  "at": "2026-12-27T06:10Z",
+  "result": "NEW: 2 content-innovation posts (Dec 26 18:53 Health Content Innovation Training, Dec 26 21:10 Beauty Content Masterclass), docs + 6 walkthrough videos read, 14 IG refs checked (7 added). 13 new coach Looms since Dec 25 17:49Z; 5 newest transcribed (Dec 26 20:33-20:58Z): rules 18-19 added; repeats of 1, 8, section 3. Other lesson spaces quiet; 27 spaces, none new.",
+  "coach_looms_checked_through": "2026-12-26T20:58Z",
+  "src": "SRC-025"
  }
 }

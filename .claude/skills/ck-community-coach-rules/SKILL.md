@@ -1,6 +1,6 @@
 ---
 name: ck-community-coach-rules
-description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026, SRC-023 Dec 22 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
+description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026, SRC-023 Dec 22 2026, SRC-025 Dec 26 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
 ---
 
 # Community coach rules (SRC-019, D-105)
@@ -39,6 +39,11 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
     (the new AI disclosure tags) plus 3 audience/place tags (for example #usa, #over50, #womenover50); AI label on too.
 17. (SRC-024) One keyword line is enough when the product item is already the last line of the caption list; add the
     second line under the item only when the item sits in the middle (refines rule 2).
+
+18. (SRC-025) Instagram audio: if the render's own sound jumps at a cut, mute the original video in the Instagram
+    editor and add the sound there, so the audio runs smooth.
+19. (SRC-025) New page, nothing popping yet: send/post different ANGLES, not several versions of the same video. Only
+    once a video pops do variations of it (then follow ck-content-innovation-split-test, the 80/20 rule).
 
 ## 1b. Coach notes Dec 20 (SRC-021)
 - New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine
