@@ -33,3 +33,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-23 (morning plan 07:43 ET): night slots: Marketing team 18:15 ET (MSL IG/FB/TT), NT_E08 18:22 ET; leftover duels inside 6 PM-6 AM ET; leftover order after tonight recorded in daily_plan. Candidate lesson: none.
 - 2026-12-24 (morning plan 07:43 ET): times: MSL IG and GBL FB 19:2x ET (MSL-IG-1, GBL-FB-3 Dec 24 A/B arm), MSL TT ~20:24 ET, NT 18:22 ET; all inside 6 PM-6 AM. Candidate lesson: none.
 - 2026-12-25 (morning plan 07:43 ET): calendar: 7 of 7 channel-nights held (Marketing 00:00/02:15 UTC Dec 26) + NT Achoo stars 23:22 UTC booked; Stories continue. Candidate lesson: none.
+- 2026-12-27 (morning plan 07:43 ET, cloud): calendar: 7 of 7 channel-nights held (Marketing 23:00 UTC MSL YT, 00:00 UTC MSL IG/FB/TT, 02:15 UTC GBL IG/FB/TT); NT draft 00:45 UTC untouched (D-122); Stories continue.
