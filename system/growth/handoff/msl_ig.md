@@ -36,3 +36,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Hook type suggestion (G-20261225-MSL-IG-5; inside the food swap reel shell)
 - An "aisle tip" opener in our own words: "Snack aisles won't tell you this: 4 late-night swaps." Same 14 s swap-list pacing, facts only, no health or sleep-outcome claim, a "which one?" ask with no keyword. Frame it as a tip, never as anyone hiding facts (no conspiracy or fear framing, Part 6.1). Source pattern: SPY-20261225-2 (14.3 comments/1k on 281K views).
+
+## Bio link check (CEO morning Dec 27, read-only, G-20261226-MSL-IG-4) - MISMATCH
+- Bio: "Follow for bedtime habits after 50 / $9 plan: small-daily-habits.higgsfield.app/sleep / Link: affiliate #ad ...". The plan URL is plain text, NOT a link.
+- The only clickable link is the Amazon affiliate link (amazon.com/dp/B0DM2N7RNF). There is no "second link".
+- So captions saying "It's the second link in our bio" or "The link is in our bio" send a buyer to Amazon, not the plan. Fix for the team (their call, no Coastalkey edit): either add the plan as a real bio link (Edit profile > Links, first position) or change the caption line to "Type small-daily-habits.higgsfield.app/sleep in your browser".

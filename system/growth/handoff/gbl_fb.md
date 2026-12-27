@@ -36,3 +36,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Coastalkey files ready for you (G-20261225-GBL-FB-5; retired unposted for the D-117 week, never deleted)
 - GBL_W22_FA22 (v/GBL_W22_d22x_up.mp4, "Brows dry and frizzy all winter?") and GBL_D22_FA22 (v/GBL_D22_d22x_up.mp4, "Holiday photos making your brows look harsh?"): approved, 0-credit duels, AI-labelled, qa_check passed. Duel record on this Page: median ~190, best 577. GBL_D22_FA22 carries holiday wording: re-caption after the holidays (unposted_files.md). Use or skip.
+
+## Page path check (CEO morning Dec 27, read-only, G-20261226-GBL-FB-3)
+- Intro: "Follow for a 10-second brow fix every day / Easy brow, hairline & skin tips for women 50+ / Free brow guides on this page / AI-generated host · #ad affiliate links".
+- CTA button "Learn more" and profile link -> small-daily-habits.higgsfield.app/brow. Second link: solaecosmetics.com/products/stamp (affiliate, #ad noted in the intro).
+- Featured #1: the FREE GUIDE "Brow Rescue, 7 days" photo post (whole guide in the photos). So "the plan is linked on our Page" and "free guide on our Page" are both TRUE on Facebook. 3 followers.

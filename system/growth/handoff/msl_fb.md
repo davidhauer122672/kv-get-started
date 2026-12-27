@@ -36,3 +36,10 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - MSL_D22_FA22 (v/MSL_D22_d22x_up.mp4; approved, 0 credits): the X22 riser's same swaps with a new hook, "Standing at the open fridge right before bed? 🍌 Three lighter picks: a banana over ice cream, pumpkin seeds over sour gummies, warm oats over spicy wings..." AI label and education line on.
 - Numbers: X22 riser 5,114; same-swaps double down 4,815 (95%); new-swap remakes 256-714. X22 family is the only MSL FB content above 714 in 3 weeks.
 - Live test already running: your "Fridge raid at 11 PM?" reuses the riser's swaps and read 270 unique at 24 h (see above). Note it repeats banana/ice cream and pumpkin seeds/gummies, so MSL_D22_FA22 overlaps it.
+
+## Page face at hand-over (CEO morning Dec 27, read-only, G-20261226-MSL-FB-4)
+- Name: "Mindandsleeplab" (rename to "Mind & Sleep Lab" locked until Feb 4 2027; reminder task exists). 79 followers.
+- Intro: "Follow for one easy bedtime habit a night, after 50 / Free sleep guides on this page / AI-generated host · General education, not medical advice / Our 30-night plan is linked here. Links marked #ad are affiliate links." Matches brand v2 (follow reason, AI label, education line).
+- CTA "Learn more" + profile link -> small-daily-habits.higgsfield.app/sleep. Second link: amazon.com/dp/B0DM2N7RNF (affiliate).
+- Featured #1: the "Need the armrests to get out of a chair?" sit-to-stand post. Cover not reviewed in this pass.
+- Gap: Page views ~0/day while posts reach thousands: viewers watch but don't open the Page. Ask on-video "tap our name for the free sleep guide" rather than a caption-only line.
