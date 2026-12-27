@@ -15,7 +15,17 @@ GBL "Over-plucked one brow" / "again? 6 swaps: 1 or 2?" (GBL_R15, 17.9/1k) and M
 (b) Both captions end "Free ... checklist: comment BROWS/WINDDOWN on our Instagram": qa_check D-077 BLOCKs any TikTok caption naming Instagram
 until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow line only.
 
-0m. (added 2026-12-25 15:15 UTC, score 11/12; MSL, next MSL TikTok slot today Dec 25 evening, else Dec 26 before 0j) MSL TikTok "Couch got you stuck?" / "Groan up or glide up? 1 or 2"
+0n. (added 2026-12-27 00:20 UTC, score 11/12; GBL, next GBL TikTok slot Dec 27, ahead of 0l) GBL TikTok "90s brows or now brows?" / "Thin line or soft fill? 1 or 2"
+   left/right duel, 16 s, 3 rounds (the "Brows gone by lunch?" structure, our best holder at 14.7% full watch). Dee labelled "Dee · AI character",
+   no spoken age or birth year (P-022), no new cast. R1 mirror: Team 1 pencil-thin 90s arch drawn in dark pencil vs Team 2 spoolie up + soft taupe
+   strokes. R2 a New Year party photo: harsh line vs soft brow. R3 the 90s tweezer drawer vs tweezers in a "pause" box. Cosmetic only: no product,
+   no brand, no stamp, no link, no DM keyword (D-077, D-109). "Comment 1 or 2" from s2 + follow line + AI label.
+   Proof (pattern only, never their lines or footage): decade-nostalgia outliers mayachung_ageless "six decades... still 29 in my head" 543.6K 99x+ 5 d
+   and msfrankiebennett Christmas-catalog-then-vs-now 253.0K 99x+ 1 d; brow angle backed by thebrowshortcut "Brows left in 1998?" 262.2K 43.4x 5 d (ViralHunter).
+   Brief: tiktok_trends/2026-12-27.md (Run 00:15 UTC, #2).
+   0l note (Dec 27 00:20 UTC): Boxing Day has passed; if 0l is still unbuilt, build it after 0n as "Returns-line run?" / "Brows done in 10 s? 1 or 2", 16 s, Dec 27-28, 10/12.
+
+0m. (Dec 27 00:20 UTC: proof up, agelessnora couch-sound-effects now 557.0K 99x+ 1 d; still not posted as the 16 s duel; build first for MSL Dec 27) (added 2026-12-25 15:15 UTC, score 11/12; MSL, next MSL TikTok slot today Dec 25 evening, else Dec 26 before 0j) MSL TikTok "Couch got you stuck?" / "Groan up or glide up? 1 or 2"
    left/right duel, 16-20 s, 3 rounds (the length of our 8.8-10.9% full-watch posts). Joan labelled "Joan, 63 · AI character", no spoken age (P-022), no new cast.
    R1 after the big dinner: Team 1 sinks back and hauls up on the armrest with a cartoon creak; Team 2 scoots to the edge, feet under knees, leans forward, stands.
    R2 wrapping paper on the floor: bend from the waist vs hold the chair and bend the knees. R3 car exit: twist one leg out vs swing both legs out together.
