@@ -1,6 +1,9 @@
-# P-051: 12 working seats instead of 83 agents (proposal, NOT installed)
+# D-132 (was P-051): 12 working seats instead of 83 agents
+**APPROVED by David, Dec 27, 2026, 4:48 PM ET: "Studio staffing design is approved." Not installed yet: that happens tonight, after the 10:13 PM Desk
+and its audit have finished. The text below is what was approved.**
+
 Asked for by David on Dec 27, 2026, 3:20 PM ET (a staffing redesign). Designed by the "viral content" project, checked and prepared here the same
-day. David has not reviewed the details. For the Decision Desk, Dec 27, 10:13 PM ET.
+day. It was filed for the Decision Desk; David then approved it himself.
 
 ## Recommendation: APPROVE, with the changes below
 **Why.** 30 of the 52 Studio agents had no log entry after Dec 21, and the 12 specialists of Dec 27 have none. Work stalls between agents, not inside them: finished
@@ -55,7 +58,7 @@ git merge --no-ff origin/staffing-12-seats
 python3 system/agency/staffing.py on
 python3 system/agency/build_agency.py --check && python3 system/agency/audit_run.py && python3 system/brain/compendium_check.py
 ```
-Plus a D-row and a Compendium line. **Undo:** `python3 system/agency/staffing.py off`, commit, push. It restores all 94 files; lessons and audit lines written meanwhile are kept.
+**Undo:** `python3 system/agency/staffing.py off`, commit, push. It restores all 94 files; lessons and audit lines written meanwhile are kept.
 
 ## When it is judged: Monday, Jan 4, 2027 (the week's numbers arrive that morning, about 7:20 AM ET)
 Keep it if slots filled and first-time passes (Marketing team's reports) are no lower than the week before and more seats have a PASS or FAIL than were judged under
