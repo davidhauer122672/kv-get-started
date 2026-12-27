@@ -6,7 +6,7 @@ Names and jobs: `ROSTER.md`. David's rules: `STANDING_RULES.md`. The Compendium 
 2. **Send the whole thing.** Every handoff uses the form below. A missing line goes back.
 3. **Prove it.** "Done" needs a file, a live link or a number. "NOT CHECKED" is an honest answer.
 4. **Three tries.** After three failed rounds the piece goes to the division lead with the reason, and the slot gets a finished reserve piece.
-5. **Show your choices.** Every finished job ends with the choices list: what you chose, and what else you considered.
+5. **Show your choices.** Every finished job ends with the choices list: what you chose, and what else you considered. It goes to the Coastalkey Studio review, not to David.
 
 ## Handoff form
 ```

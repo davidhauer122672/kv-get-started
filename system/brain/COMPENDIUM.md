@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.7, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.8, 2026-12-27) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -13,8 +13,11 @@
 > 6. The two paid plans are never given away or written out in a post. No new subscriptions. No email campaign.
 > 7. The Marketing team leads the Glow & Brow Lab and Mind & Sleep Lab feeds from Dec 28. Psalms videos run on Mind &
 >    Sleep Lab YouTube and belong to their own project.
-> 8. D-126 (David, Dec 27 2026, for every task): keep a running list of the taste and design decisions that were not in the
->    request, and output it at the end with the other options considered for each one. It informs David, it is not a question.
+> 8. D-126 and D-127 (David, Dec 27 2026, for every task): keep a running list of the taste and design decisions that were not in the
+>    request, with the other options considered for each one. The list goes to the Coastalkey Studio review, where the
+>    studio's agents compare it with the best viral videos and select what stays, what is thrown away and what is put aside
+>    for later. Goal: more awareness, likes, comments and followers, and better content. David is the human on the loop,
+>    not the gate for content specifications.
 > 9. D-122 (Nubbin & Tock stopped) stays as written below. Proposals P-045 to P-049 are not decided by this entry.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
@@ -571,6 +574,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.8 | 2026-12-27 | D-127: the D-126 decision lists go to a Coastalkey Studio review, not to David | David, Dec 27 11:55 AM |
 | 3.7 | 2026-12-27 | D-126: every task ends with a list of taste and design decisions and the options considered | David, Dec 27 11:48 AM |
 | 3.6 | 2026-12-27 | D-125: agency built (profiles for 71 existing agents, 12 on-call specialists ca-*, roster, playbook) and David's Dec 22 to 27 rules written in one list | David, Dec 27 11:09 AM |
 | 3.5 | 2026-12-27 | D-124: SRC-025 daily intake; Dec 26 Content Innovation trainings (health long form + beauty masterclass) -> ck-content-innovation-split-test; 7 SRC025-LF-* refs; ck-community-coach-rules 18-19 | Digital CEO under D-110, Dec 27 |
