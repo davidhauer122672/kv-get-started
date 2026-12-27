@@ -57,6 +57,6 @@ python3 system/agency/build_agency.py --check && python3 system/agency/audit_run
 ```
 Plus a D-row and a Compendium line. **Undo:** `python3 system/agency/staffing.py off`, commit, push. It restores all 94 files; lessons and audit lines written meanwhile are kept.
 
-## When it is judged: Sunday, Jan 3, 2027
+## When it is judged: Monday, Jan 4, 2027 (the week's numbers arrive that morning, about 7:20 AM ET)
 Keep it if slots filled and first-time passes (Marketing team's reports) are no lower than the week before and more seats have a PASS or FAIL than were judged under
 the old staff. Undo it if either number falls, or if a rule of David's was missed because its duty had moved.
