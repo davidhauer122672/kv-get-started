@@ -452,6 +452,16 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   dashboard snapshot (G-20261225-DAVID-FB-1). Read the Dec 25 viewer sheet read-only and log it. Target: F1 >= 20 viewers. Next asks: CHECKLIST
   only on Mon Dec 28 (one live keyword to Dec 31, G-20261225-DAVID-FB-3); Tue Dec 29 FIX frame becomes no-ask ("ask an agent what your street
   expects"). No prices, rates, financing, tax or legal advice.
+- Sun Dec 27 NEXT RUN (CEO T-11, set 2026-12-26 21:4x ET; Day 10 posted 19:08-19:11 ET with sound, "roots" set, no ask; followers 815
+  (+5); Dec 25 sheet expired unread): Sunday = week recap + one soft offer, NO reply keyword (CHECKLIST stays the only live ask, Mon Dec 28,
+  G-20261225-DAVID-FB-3). Frame 1 "This week on the Treasure Coast, in 30 seconds." -> F2 recap card: "1. Get 3-4 written estimates
+  before you pick a builder. 2. Before you buy or build: block or frame, roof age, where the water drains." -> credentials card with the
+  opportunity line (max 1/day) -> last frame soft offer, only if the CHECKLIST pinned post is live by then (G-20261226-DAVID-FB-3):
+  "My free remodel build order is pinned on my profile." (else end on the credentials card). No birthday thank-you frame: replies to the
+  13 birthday wishes are David's own words (G-20261226-DAVID-FB-1, routed to the Decision Desk). Read the Dec 26 viewer sheet read-only
+  at the start and log it; take the counts-only dashboard snapshot before handing Chrome back (G-20261225-DAVID-FB-1). Target: F1 >= 20
+  viewers. NO SILENT FRAMES (story_sound_check.py first). Voice order as Dec 24; frames reuse Day 7/10 stills (0 credits). No prices,
+  rates, financing, tax or legal advice.
 - Spy refresh Dec 25 (SPY-20261225; ViralHunter + Instagram + Meta Ad Library 7/8): best Story hooks below. Tonight (Fri Dec 25) stays the
   calm Property Playbook set above with no offer line and no ask; optional swap for frame 2 only (no ask): "Florida building is in my roots: 20
   years of jobsites taught me which houses age well." (Hanson Real Estate Group "Real Estate - It's in our Roots!" active 284 d; KD Prime 233 d;
