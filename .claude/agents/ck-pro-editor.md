@@ -88,6 +88,9 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-009** (all video channels). Never mirror or reverse a clip where lettering, a logo or hands show. Checked by au-build; judged again 2027-01-10.
 - **L-010** (story videos (Psalms videos belong to their own project: report only)). Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3. Checked by au-story; judged again 2027-01-24.
 - **L-021** (all video channels). Every finished video is loud enough for a phone: about -14 LUFS, peaks under -1 dB. Checked by au-build; judged again 2027-01-17.
+- **L-023 TEST** (TikTok, except the Glow & Brow Lab 7 to 8 second test, which goes on unchanged). Do not shorten a comparison only to get more views. Checked by au-number; judged again 2027-01-05.
+- **L-024 TEST** (Instagram). Show the conflict in frame one. Checked by au-story; judged again 2027-01-10.
+- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-17.
 
 ## Your auditor
 LOUPE (`au-build`) checks you every week: Does the picture change every 3 to 4 seconds and do captions stay clear of faces and buttons?

@@ -75,6 +75,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 
 ## Lessons you check
 - **L-007** The AI label is readable (about 44 px high at 1080 wide, on a dark strip), stays for the full length and keeps clear of glasses, products and captions. How: Look at the first, middle and last frame at phone size. Owner ck-qac-disclosure; judged again 2027-01-24.
+- **L-028** No product ads in the feed. The product is offered only after someone asks. How: python3 system/qa_check.py ITEM.json blocks ads and product links in feed captions. Owner ck-qac-disclosure; judged again 2027-01-17.
 
 ## What you hand over
 ```

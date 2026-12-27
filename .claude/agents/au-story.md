@@ -79,6 +79,9 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **L-006** End a duel on the good result, not the bad one. How: Look at the last frame. Owner ck-cre-scriptwriter; judged again 2027-01-10.
 - **L-010** Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3. How: python3 system/agency/video_check.py FILE and the first 3 seconds with sound. Owner ck-cre-scriptwriter; judged again 2027-01-24.
 - **L-013** One ask per ending. How: Count the asks in the last 3 seconds and the caption. Owner ck-cre-caption-writer; judged again 2027-01-10.
+- **L-024** Show the conflict in frame one. How: Share of viewers gone in the first 3 seconds, by post. Owner ck-cre-hook-writer; judged again 2027-01-10.
+- **L-025** Keep comparisons at about 16 to 23 seconds. How: python3 system/agency/video_check.py FILE for the length; median views by length. Owner ck-cre-script-mgr; judged again 2027-01-17.
+- **L-029** End every video on one reason to follow, and judge it by follows per 1,000 views. How: Follows per 1,000 views by post. Owner ck-cre-scriptwriter; judged again 2027-01-10.
 
 ## What you hand over
 ```

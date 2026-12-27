@@ -71,6 +71,7 @@ Channel | AI on screen | AI in caption | AI setting | #ad needed | #ad present |
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-007** (all video channels). The AI label is readable (about 44 px high at 1080 wide, on a dark strip), stays for the full length and keeps clear of glasses, products and captions. Checked by au-gate; judged again 2027-01-24.
+- **L-028** (Glow & Brow Lab and Mind & Sleep Lab). No product ads in the feed. The product is offered only after someone asks. Checked by au-gate; judged again 2027-01-17.
 
 ## Your auditor
 TRIPWIRE (`au-gate`) checks you every week: Is the AI label on and readable for the whole video, on every platform?

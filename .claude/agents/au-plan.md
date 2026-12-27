@@ -73,7 +73,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 
 ## Lessons you check
 - **L-019** Feed slots go to video, not to carousels or still posts. Offer a free guide inside a video. How: Median views of carousels against videos on the same channel. Owner ck-str-lead; judged again 2027-01-24.
-- **L-020** Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long. How: Average watch time by format on the same page. Owner ck-str-lead; judged again 2027-01-24.
+- **L-020** Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long. How: Average watch time by format on the same page. Owner ck-str-lead; judged again 2027-01-10.
 
 ## What you hand over
 ```

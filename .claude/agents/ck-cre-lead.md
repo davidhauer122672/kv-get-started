@@ -76,7 +76,7 @@ Feels like our page: yes / no
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-020** (Instagram (Facebook keeps its avatar rule)). Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long. Checked by au-plan; judged again 2027-01-24.
+- **L-020** (Instagram (Facebook keeps its avatar rule)). Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long. Checked by au-plan; judged again 2027-01-10.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Is approved work holding people better than last month's?

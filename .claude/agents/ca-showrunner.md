@@ -78,6 +78,7 @@ Example (for the shape; the details are made up):
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-010** (story videos (Psalms videos belong to their own project: report only)). Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3. Checked by au-story; judged again 2027-01-24.
+- **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor
 TRELLIS (`au-plan`) checks you every week: Does each episode give a reason to see the next one, and do follows show it?

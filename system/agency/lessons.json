@@ -322,7 +322,7 @@
    ],
    "check": "Instagram views against the page median and the duel bar",
    "auditor": "au-growth",
-   "evidence": "Two outside our duel series (1,230 and 1,162 views, about 3 times the duel bar) plus 13 duel posts. Not every one wins: recount Dec 27 found two Dec 21 swaps at 133 and 136",
+   "evidence": "Two outside our duel series (1,230 and 1,162 views, about 3 times the duel bar) plus 13 duel posts. Not every one wins: recount Dec 27 found two Dec 21 swaps at 133 and 136. Marketing team count, pending its Dec 28 audit: food and evening snacks 1,196 (18) against general tips 228 (5)",
    "strength": "SOME",
    "recheck": "2027-01-17",
    "source": "knowledge.md PROVEN 2026-12-26",
@@ -379,9 +379,9 @@
    ],
    "check": "Average watch time by format on the same page",
    "auditor": "au-plan",
-   "evidence": "Hosts 3.2 to 3.3 s average watch (15 posts), duels 8.7 to 11.2 s (35 posts). One host reel did better (1,105 views, Dec 24): look at why before the next judgement",
+   "evidence": "Hosts 3.2 to 3.3 s average watch (15 posts), duels 8.7 to 11.2 s (35 posts). One host reel did better (1,105 views, Dec 24): look at why before the next judgement. Marketing team count, Dec 7 to 27, medians: comparisons 1,369 (54 videos) against presenters 124 (33)",
    "strength": "STRONG",
-   "recheck": "2027-01-24",
+   "recheck": "2027-01-10",
    "source": "knowledge.md PROVEN 2026-12-19",
    "match": null
   },
@@ -404,6 +404,168 @@
    "recheck": "2027-01-17",
    "source": "first audit 2026-12-27",
    "match": null
+  },
+  {
+   "id": "L-022",
+   "date": "2026-12-27",
+   "state": "testing",
+   "rule": "Lead with a side-by-side of two everyday choices, not a presenter.",
+   "scope": "TikTok (Mind & Sleep Lab) and Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison",
+   "owner": "ck-str-lead",
+   "uses": [
+    "ck-str-plan-mgr",
+    "ck-cre-scriptwriter",
+    "cg-msl-tt",
+    "cg-msl-fb",
+    "cg-gbl-fb"
+   ],
+   "check": "Median views by format, same channel and same post age",
+   "auditor": "au-growth",
+   "evidence": "TikTok 183 (59) against 80 (30); Facebook 220 (51) against 125 (28). Best: https://www.facebook.com/reel/2223397908283968/ 6,865",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null,
+   "pass_mark": "Comparison median beats presenter median on the same channel, 4 new posts a side, read at the same age. A side stuck under 200 views gives no verdict on watch time"
+  },
+  {
+   "id": "L-023",
+   "date": "2026-12-27",
+   "state": "testing",
+   "rule": "Do not shorten a comparison only to get more views.",
+   "scope": "TikTok, except the Glow & Brow Lab 7 to 8 second test, which goes on unchanged",
+   "owner": "ck-ana-experiments",
+   "uses": [
+    "ck-pro-editor",
+    "cg-msl-tt"
+   ],
+   "check": "Median views and share watched by length, same format",
+   "auditor": "au-number",
+   "evidence": "Under 11 s: 176 (14), 50% watched. 19 to 30 s: 195 (35), 30% watched. Both under 200 views, so no winner yet",
+   "strength": "SOME",
+   "recheck": "2027-01-05",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null,
+   "pass_mark": "Length wins only with 4 posts a side at 200 views each and a clear gap in median views"
+  },
+  {
+   "id": "L-024",
+   "date": "2026-12-27",
+   "state": "testing",
+   "rule": "Show the conflict in frame one.",
+   "scope": "Instagram",
+   "owner": "ck-cre-hook-writer",
+   "uses": [
+    "ck-cre-scriptwriter",
+    "ck-pro-editor"
+   ],
+   "check": "Share of viewers gone in the first 3 seconds, by post",
+   "auditor": "au-story",
+   "evidence": "38% or fewer gone in 3 s: 1,492 (42). Over 45% gone: 124 (44). Shows that a strong opening goes with views, not yet that the conflict causes it. Best: https://www.instagram.com/reel/DhBPPzsqGli/",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null,
+   "pass_mark": "4 posts with the conflict in frame one lose 38% or fewer in 3 s, against 4 posts without it at the same age"
+  },
+  {
+   "id": "L-025",
+   "date": "2026-12-27",
+   "state": "testing",
+   "rule": "Keep comparisons at about 16 to 23 seconds.",
+   "scope": "Instagram",
+   "owner": "ck-cre-script-mgr",
+   "uses": [
+    "ck-pro-editor",
+    "cg-msl-ig",
+    "cg-gbl-ig"
+   ],
+   "check": "python3 system/agency/video_check.py FILE for the length; median views by length",
+   "auditor": "au-story",
+   "evidence": "19 to 30 s: 1,459 (40). Under 11 s: 942 (4). Counter-example: https://www.instagram.com/reel/Dgv3EhDhnRw/ 9.8 s, 1,811",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null,
+   "pass_mark": "16 to 23 s beats 7 to 11 s in median views with 4 new posts a side, 200 views each"
+  },
+  {
+   "id": "L-026",
+   "date": "2026-12-27",
+   "state": "idea",
+   "rule": "No new videos over 60 seconds until Jan 17.",
+   "scope": "Instagram, TikTok and Facebook feeds",
+   "owner": "ck-str-lead",
+   "uses": [
+    "ck-str-plan-mgr",
+    "ck-pro-lead"
+   ],
+   "check": "Median views of videos over 60 s against shorter ones",
+   "auditor": "au-plan",
+   "evidence": "Pending the Marketing team audit of Dec 28. Instagram 109 (8), TikTok 72 (12), Facebook 110 (9). Best: https://www.instagram.com/reel/DhWfrfZB1lm/ 82 s, 1,105. Large outside studies favor longer videos",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null
+  },
+  {
+   "id": "L-027",
+   "date": "2026-12-27",
+   "state": "idea",
+   "rule": "For sleep channels, food and evening-snack comparisons beat general sleep tips; on YouTube, movement beats sleep.",
+   "scope": "Mind & Sleep Lab",
+   "owner": "ck-str-lead",
+   "uses": [
+    "cg-msl-ig",
+    "cg-msl-yt"
+   ],
+   "check": "Median views by topic",
+   "auditor": "au-growth",
+   "evidence": "Pending the Marketing team audit of Dec 28. Instagram 1,196 (18) against 228 (5); YouTube movement 529 (11) against sleep 5 (20). L-017 and L-018 already cover the proven part",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null
+  },
+  {
+   "id": "L-028",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "No product ads in the feed. The product is offered only after someone asks.",
+   "scope": "Glow & Brow Lab and Mind & Sleep Lab",
+   "owner": "ck-qac-disclosure",
+   "uses": [
+    "ck-str-plan-mgr",
+    "ck-rev-affiliate-mgr"
+   ],
+   "check": "python3 system/qa_check.py ITEM.json blocks ads and product links in feed captions",
+   "auditor": "au-gate",
+   "evidence": "Already a rule since Dec 18 (D-109 B). New support: Instagram ads 126 (16) against 930 (83). Best ad: https://www.instagram.com/reel/Dg8u9hZhvKR/ 293",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null
+  },
+  {
+   "id": "L-029",
+   "date": "2026-12-27",
+   "state": "testing",
+   "rule": "End every video on one reason to follow, and judge it by follows per 1,000 views.",
+   "scope": "all feeds",
+   "owner": "ck-cre-scriptwriter",
+   "uses": [
+    "ck-cre-caption-writer",
+    "ca-showrunner",
+    "ck-ana-analyst"
+   ],
+   "check": "Follows per 1,000 views by post",
+   "auditor": "au-story",
+   "evidence": "Facebook: 17 follows from 33,174 views, about 0.5 per 1,000. Best: https://www.facebook.com/reel/2223397908283968/ 8 follows",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
+   "match": null,
+   "pass_mark": "Facebook reaches 1.5 follows per 1,000 views over 6 posts that end on one follow reason (the mark of Growth Room test T3)"
   }
  ]
 }

@@ -78,7 +78,7 @@ Credits: <n>
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-001** (all video channels). A talking host never runs as one unbroken shot. Change the framing every 2 to 3 seconds at the start of a sentence, or cut to the thing being named. Checked by au-build; judged again 2027-01-24.
 - **L-016** (all video channels). Facebook gets cartoons with characters; movement videos use a side view, slow movement and music only. Checked by au-growth; judged again 2027-01-17.
-- **L-020** (Instagram (Facebook keeps its avatar rule)). Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long. Checked by au-plan; judged again 2027-01-24.
+- **L-020** (Instagram (Facebook keeps its avatar rule)). Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long. Checked by au-plan; judged again 2027-01-10.
 
 ## Your auditor
 LOUPE (`au-build`) checks you every week: How many tries did each usable clip need?

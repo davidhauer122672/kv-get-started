@@ -68,6 +68,11 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds; the first picture and first line work muted; no warm-up or logo. The picture changes about every 3 to 4 seconds, no dead air. Captions always burned in: large, moving with the speech, 2 to 3 words at a time, key word in color, clear of buttons and faces. One idea, a feeling, the payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video. Same look, voice and caption style through a series. Our own words and pictures, never a light edit of someone else's video. Realistic AI people, scenes and voices carry the AI label on every platform. No other platform's watermark. Judge by first-3-second hold, average share watched and completion. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 - **Selling videos give value first.** Order: her problem, then proof or a demonstration, then the product as a calm solution. The same single ask comes twice: softly near the 30 percent mark and clearly at the end (videos under 10 seconds ask once, at the end). Proof is something we can show or cite, never an invented result, review or before-and-after. This says how a selling video is built, not where it may run: the feed rules, ad labels, claims rules and paid-plan rule stay.
 
+## Lessons in force for you
+From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
+- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
+- **L-023 TEST** (TikTok, except the Glow & Brow Lab 7 to 8 second test, which goes on unchanged). Do not shorten a comparison only to get more views. Checked by au-number; judged again 2027-01-05.
+
 ## Your auditor
 YARDSTICK (`au-growth`) checks you every week: Does it say plainly when TikTok numbers cannot be read?
 Failing looks like this: A zero reported where the reading failed.

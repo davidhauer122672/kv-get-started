@@ -78,6 +78,7 @@ Tags: <3 to 5>
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-17.
 - **L-013** (all video channels). One ask per ending. Checked by au-story; judged again 2027-01-10.
+- **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Does the caption add something and ask for one thing?

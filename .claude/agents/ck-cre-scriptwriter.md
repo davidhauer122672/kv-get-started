@@ -83,6 +83,9 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-006** (all video channels). End a duel on the good result, not the bad one. Checked by au-story; judged again 2027-01-10.
 - **L-010** (story videos (Psalms videos belong to their own project: report only)). Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3. Checked by au-story; judged again 2027-01-24.
 - **L-013** (all video channels). One ask per ending. Checked by au-story; judged again 2027-01-10.
+- **L-022 TEST** (TikTok (Mind & Sleep Lab) and Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
+- **L-024 TEST** (Instagram). Show the conflict in frame one. Checked by au-story; judged again 2027-01-10.
+- **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Does the script hold one idea with the payoff early, in our own words?

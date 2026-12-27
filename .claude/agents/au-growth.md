@@ -81,6 +81,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **L-016** Facebook gets cartoons with characters; movement videos use a side view, slow movement and music only. How: Look at the last five posts on each Page and the last five movement Shorts. Owner ck-pro-video-mgr; judged again 2027-01-17.
 - **L-017** Night food swaps are the first choice for Mind & Sleep Lab Instagram, whoever makes them. How: Instagram views against the page median and the duel bar. Owner cg-msl-ig; judged again 2027-01-17.
 - **L-018** On Mind & Sleep Lab YouTube make one-move movement Shorts, not duel Shorts. How: Median views and subscribers per Short, Psalms left out. Owner cg-msl-yt; judged again 2027-01-10.
+- **L-022** Lead with a side-by-side of two everyday choices, not a presenter. How: Median views by format, same channel and same post age. Owner ck-str-lead; judged again 2027-01-10.
 
 ## What you hand over
 ```

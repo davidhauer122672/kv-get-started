@@ -69,6 +69,10 @@ Opens: yes / no  Tag present: yes / no
 Problem: <...>
 ```
 
+## Lessons in force for you
+From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
+- **L-028** (Glow & Brow Lab and Mind & Sleep Lab). No product ads in the feed. The product is offered only after someone asks. Checked by au-gate; judged again 2027-01-17.
+
 ## Your auditor
 SCALES (`au-money`) checks you every week: Do all affiliate links work and carry the ad line?
 Failing looks like this: A dead link or a missing ad line.
