@@ -65,7 +65,17 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
+| Dec 27 set (made, not posted yet) | white linen shirt, sleeves rolled, khaki shorts | silver, light blue face, tan strap | home office |
 | Before Dec 27 | navy polo (retired: not light) | black band | home office, condo |
+
+## How the first set was made (Dec 27, works well; repeat it)
+- New outfit picture: Flow story project, /image, Nano Banana 3, drag in "Editing man haircut" and change only clothes and pose. Phone propped,
+  both hands free, watch showing.
+- One take per panel: /video, Omni 1.2 Flash, 9:16, 720p, 13 s, 48 credits, about 33 words. Ask for speech from the first moment. It sometimes
+  repeats a name or adds nonsense after the last word: transcribe, then cut it out at a pause.
+- Edit: our own clip on top, avatar below, switching with full and closer avatar; a tag with the real number or channel name between the halves.
+  About 30 s of video in three panels, 1.5 to 1.8 MB each. Pauses tightened until story_frame_check.py passes.
+- Flow quirk: after two downloads from one tab it says "downloaded" but no file arrives. Open the video in a new tab.
 
 ## Next run
 Any brief dated before Dec 27 2026 is void.
