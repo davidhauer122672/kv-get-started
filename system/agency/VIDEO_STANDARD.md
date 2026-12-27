@@ -9,7 +9,7 @@ Biggest levers: the first three seconds and readable captions.
 
 ## The edit
 1. **Hook, 0 to 3 s.** Open on the strongest picture, claim, result or line. No warm-up, logo, hello or set-up. Our own hook rule stays: words on frame 1.
-2. **Pace.** Cut pauses, filler and dead air. Jump cuts. Something new to see about every 3 to 6 s: new shot, angle, zoom, text or object. Never more than 6 s without one. Videos under 10 s change faster.
+2. **Pace.** Cut pauses, filler and dead air. Jump cuts. Something new to see about every 3 to 6 s: new shot, angle, zoom, text or object. Never more than 6 s without one. Videos under 10 s change faster, and there a text change counts; in longer videos the picture itself must change (studio review, D-129).
 3. **Burned-in captions, always.** Short phrases or word by word, key words highlighted, clear of buttons and faces. A video without speech carries its story in on-screen text.
 4. **One main idea.** Show or tease the payoff early, then support it.
 5. **Length people finish.** Often 15 to 60 s; longer only when people stay. See the length table.

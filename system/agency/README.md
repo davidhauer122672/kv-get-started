@@ -6,7 +6,7 @@ in current Coastalkey agents."
 | file | what it is | edit by hand? |
 |---|---|---|
 | ROSTER.md | everyone, on one page | no, generated |
-| PLAYBOOK.md | handoff forms and the five standard jobs | yes |
+| PLAYBOOK.md | handoff forms and the six standard jobs | yes |
 | STANDING_RULES.md | David's rules and which agents carry them | no, edit rules.py (David's decisions only) |
 | profiles.py | personality, own rules, hand-over form and voice of the 71 existing staff | yes |
 | specialists.py | the 12 new specialists | yes |

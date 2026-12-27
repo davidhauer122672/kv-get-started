@@ -30,7 +30,7 @@ Rule: <id>
 Fix: <one step>   Owner: <agent>
 ```
 
-## Five standard jobs
+## Six standard jobs
 **1. Glow & Brow Lab TikTok, 7 to 8 seconds.**
 LOGBOOK or ENCORE names our best source video -> SNAP cuts two versions -> RESONANCE checks sound -> CHECKMATE measures length and labels -> Marketing team books it -> RECEIPTS confirms it live -> MICROSCOPE reads it on day 1 and day 3.
 
@@ -45,6 +45,9 @@ RECEIPTS follows the path from post to page -> KEEPSAKE finds the weakest step -
 
 **5. Something broke overnight.**
 RECEIPTS says what is really live -> SWITCHYARD finds the clash or BOILERROOM the failed run -> WRENCH fixes repository scripts -> the project that owns the task fixes the rest -> KEYSTONE writes the one line that stops it happening again.
+
+**6. Studio review of taste and design decisions (every Sunday evening).**
+Every task's list goes in -> LOGBOOK or MICROSCOPE brings the best viral videos and our own numbers -> three judges vote alone (video analyst, hook writer, BEAKER; MIRROR for faces, hands and colors) -> the owner of each video gets exact changes -> rulings go into STUDIO_REVIEW.md. Read its rulings before making a video.
 
 ## How to call an agent
 In a Claude Code session with this repository on branch `media`: ask for it by file name, for example
