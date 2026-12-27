@@ -54,6 +54,9 @@ income claims, no promised results ("this gets you views"), no made-up experienc
 and the claim no bigger than our own data.
 
 ### Checks before posting (all must pass)
+FIRST: `python3 system/story_motion_check.py F*.mp4`. STANDING (David, Dec 27, 6:34 PM ET): "Still frames are not acceptable on my FB my story."
+A photo with a slow zoom, a text card and a held last frame are all stills. BLOCK means do not post. After posting, open the live Story and
+look at every card on it: any still, new or old, gets removed.
 `python3 system/story_sound_check.py F*.mp4`, `python3 system/story_frame_check.py F*.mp4 --script ... --transcript ...`,
 `python3 system/agency/video_check.py F*.mp4`, then look at a still every 0.5 s (hands, teeth, watch, text clear of face). Files of about
 1 to 1.7 MB (Chrome drops 2.4 MB and up). Confirm the active profile is David Hauer right before every Share; after posting open the live
@@ -66,7 +69,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
-| Dec 27 set (made, not posted yet) | white linen shirt, sleeves rolled, khaki shorts | silver, light blue face, tan strap | home office |
+| Dec 27 (posted 6:30 PM ET) | white linen shirt, sleeves rolled, khaki shorts | silver, light blue face, tan strap | home office |
 | Before Dec 27 | navy polo (retired: not light) | black band | home office, condo |
 
 ## How the first set was made (Dec 27, works well; repeat it)
@@ -78,6 +81,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
   full frame with the number tag, and never put another video's clip under that number.
 - Edit: our own clip on top, avatar below, switching with full and closer avatar; a tag with the real number or channel name between the halves.
   About 30 s of video in three panels, 1.5 to 1.8 MB each. Pauses tightened until story_frame_check.py passes.
+- Keep faces in the top clip below y 170: Facebook's name row covers the first 170 px (Dec 27, panel 2 hid two heads).
 - Flow quirk: after two downloads from one tab it says "downloaded" but no file arrives. Open the video in a new tab.
 
 ## Next run
@@ -355,6 +359,12 @@ on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
   Messenger behind the chat-restore PIN (not entered); previews: no CHECKLIST reply, no project leads (a vendor pitch from "Mark White",
   birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
   Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
+
+- Dec 27 18:30-18:32 ET: Day 11 posted (Sun; first channel set; 3 panels, Public, AI label on, sound measured on the live Story): F1 12 s
+  "200,708 views on Instagram" (Glow & Brow Lab) · F2 10 s "Show the choice first. Explain it second." · F3 10 s "6,862 plays on Facebook",
+  follow Mind & Sleep Lab and Glow & Brow Lab. David's own voice, avatar on video throughout, no cartoons. Flow: about 144 credits.
+  Checks: sound, frame, motion and video checks PASS x3. At 18:37 ET, on David's words "Remove any stills now", the four Day 10 cards (two
+  condo photos with a zoom, the checklist card, the credentials card) were deleted. Followers 816.
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
