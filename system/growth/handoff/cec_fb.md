@@ -15,3 +15,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Status line (G-20261224-CEC-FB-2, approved Dec 24 CEO T-03; written Dec 25 Growth Council run)
 - Dec 24 21:25 UTC: Buffer item 6b2b070ca7f3c175859e2f7c still status draft (will not publish Dec 29 8 PM ET unless queued); alt text still empty on 6/6 images. No Page or Buffer edit by any Coastalkey run.
+
+## Launch-read rule (G-20261225-CEC-FB-1, Growth Council run Dec 26 ~20:30 ET)
+- If the +24 h Windsor row for the Dec 30 01:00 UTC Catch carousel reads 0 or blank impr/viewers, EMBER logs "reach: no data", re-reads at +48 h (Jan 1 ~01:00 UTC) and until a non-zero row or +72 h; then reports impr, unique viewers, likes, clicks and Page follows vs day-0 (1 follower, 273 impr / 7 d) plus a "since first Catch post" line.
+- Pre-due read (G-20261225-CEC-FB-2): EMBER reads Buffer 6b2b070ca7f3c175859e2f7c at about Dec 29 01:00 UTC and appends one status line here (status, alt text n/6). No Page or Buffer edit.

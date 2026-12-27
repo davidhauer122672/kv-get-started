@@ -23,3 +23,17 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Carousels and statics lose on every channel: 0 of 12 above the bar; all 4 OVER results so far are reels (system/metrics/marketing_team_scorecard.md).
 - Recommended feed rule (D-121 (2)): keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio. This is Coastalkey's rule (D-109 B); your playbook's PAID PLANS LINE is David's wording and governs your posts.
 - Coastalkey only measures; it does not edit, move or delete any Marketing team post or draft.
+
+## Ready-to-use duel files (optional) (G-20261225-GBL-IG-1, Growth Council run Dec 26 ~20:30 ET)
+Coastalkey closed its GBL IG queue for this week: every night to Dec 27 is held by a scheduled or dated Marketing post (D-120 (1)), so these never posted. Both are finished, QA-passed, AI-labelled and cost 0 credits; you decide.
+- GBL_W22 (v/GBL_W22_d22_br.mp4): "Brow Habit Choices, part 11: brows already frizzy by 8 AM? ❄️ ... Team 1 or Team 2? Comment 1 or 2 for your pick 👇 / Want the full routine? Comment "BROWS" 🎁 and we'll DM you our free 7-Day Soft-Brow Checklist / Send this to the friend who parks her chair right in front of the heater / Save this for tomorrow's mirror 📌 / Follow for a 10-second brow fix every day / AI-generated video."
+- GBL_D22 (v/GBL_D22_d22_br.mp4): "Brows looking harsh in holiday photos? 📸 ... Comment "BROWS" 🎁 and the free 7-Day Soft-Brow Checklist lands in your DMs / Send this to the friend who is in charge of the holiday group photo / Save this ... / Follow for a 10-second brow fix every day / AI-generated video." (holiday wording: re-caption after the holidays)
+- Evidence: the duel shell has a 9-post record here, 1,300-2,111 views, median 1,599; duel days 3,420-5,042 views vs no-duel days 141-278.
+
+## Dec 24 night scorecard (G-20261225-GBL-IG-2, measurement only)
+- Reel DhWrtmIOCX4 "Brows gone by lunch?" (16 s, pain-first time question + "Left or right this morning?"): 1,614 views / 1,254 reach at ~21 h, the first team post at our duel median (1,599).
+- Reel DhWfrfZB1lm "Drew your brows too dark?": 1,090.
+- Carousels DhRo_ymDQra / DhUNvJFoJ4x / DhWyjLTgMko: 13 / 7 / 13 views, reach 3-5.
+- 0 comments and 0 saves across all 7 team posts.
+- Your reel median moved from 160 (Dec 23 night) to 1,352 (Dec 24 night) once line 1 became a time-of-day pain question with a two-side choice.
+- Read-back plan: the 65 s mother/daughter reel (6b2ef7ab…385, Dec 26 00:30 UTC) vs the 16 s winner, a length check at +24 h (next Growth Council run). GBL FB twin already reads 43 impr vs 3,147.

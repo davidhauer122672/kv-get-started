@@ -41,3 +41,9 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 - Your "Hate crunches? high plank with slow knees" Short (Buffer 6b2d81c761e424a9f8b85690, youtube.com/shorts/4UD1U7HzKV0, sent Dec 25 00:00 UTC, 8.9 s): **153 views, 3 likes, 0 comments** at ~19 h (Buffer metrics Dec 25 18:54 UTC). Under the baseline refs 4GXr2Y65N_c 972 and 1Kw3n2iBM_o 277 so far; % viewed and subs not in Buffer.
 - Your "Can you stand up without your hands?" Short (6b2d81c861e424a9f8b85692, youtube.com/shorts/4YeO3LJ8zpU, sent Dec 26 00:01 UTC, 9.4 s): reach: no data (Buffer metrics last refreshed 4 min after posting); re-read at 24 h / 48 h.
 - Windsor youtube 166690 per-video rows Dec 24-26: still 0 rows (lag). Both posts show `isAiGenerated: false` in Buffer (a note only; the AI-label check reads YouTube Studio, D-120 (4)); both captions say "AI-generated video".
+
+## Playlist line for the team (G-20261225-MSL-YT-3, Growth Council run Dec 26 ~20:30 ET)
+- Add each new One Move Short to "One Move a Day After 50" (PLSj9jagi2Aak) the day it posts; the plank (Dec 25, 4UD1U7HzKV0) and sit-to-stand (Dec 26, 4YeO3LJ8zpU) fit the spec and are not in it yet. Coastalkey does not add your posts.
+
+## Dec 28 hand-over baseline (G-20261225-MSL-YT-4; frozen)
+- 7 subs (YPP 7/500; 8 at the Dec 26 morning read), 3,645 views and 379 watch-min Dec 17-23, 0 audience comments, public top 4GXr2Y65N_c 971 / 124% viewed. About 60% of the Dec 17-23 views sat on now-unlisted host Shorts. First team check Jan 4: subs, Shorts views 7 d, first audience comment.

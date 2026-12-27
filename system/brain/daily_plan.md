@@ -3539,3 +3539,11 @@ Queue has no Dec 26+ items (D-117 week); the work went to tonight's one open cha
 For the evening review: (a) the Growth Council's Dec 26 picks MSL_W22 (IG/TT) say "holiday cookie raid"/"Snack Duels of Christmas": held by Marketing anyway, but post-Christmas they read stale;
 (b) candidate lessons from ck-pro-asset-lib (jsDelivr n/a in cloud runs) and ck-int-comp-mgr (known_index before every library add); (c) optional formats_check fix: count usable by unique reel.
 qa_check --queue: 0 items today, --from 2026-12-22 22/22 PASS; compendium in sync. 0 credits.
+
+## Growth Council implementation 2026-12-26 (~20:30 ET, cloud; approved Dec 25 items, CEO T-03)
+- G-20261225-GBL-TT-1: runner rule G-20261224-GBL-TT-1 RETIRED (0 open GBL TT nights to Dec 27). GBL_D22_TI22 / GBL_W22_TI22 set to held (queue.json), listed in handoff/gbl_tt.md.
+- G-20261225-GBL-IG-1 / GBL-FB-5: GBL_W22, GBL_D22, GBL_W22_FA22, GBL_D22_FA22 set to held: retired unposted for the D-117 week; the runner stops re-checking them. Files listed in handoff/gbl_ig.md and gbl_fb.md. Never deleted; reversible.
+- G-20261225-DAVID-FB-2: Dec 30 STUDIO gate fallback: if the David dashboard snapshot is null on Dec 30, judge "net follows > 0" from the Story run's own logged follower counts in system/story/PROGRAM.md (Dec 23 -> Dec 29); ask only if up; log which source was used. (Logged counts so far: 804 -> 808 -> 810 -> 815.)
+- G-20261225-GBL-YT-4: kids scoreboard noise floor (measurement only; D-122 allows reading): Buffer lifetime views < 10 per post = "noise (<10)", never a win or loss; cells compared only at >= 10 views or the 7 d read; a drop in lifetime views = "YouTube view correction".
+- G-20261225-GBL-FB-2: evening review re-reads the GBL FB breakout (1448097148395695_122108373627583013) at +72 h (Dec 28 ~02:15 UTC) and +7 d (Jan 1); logs follows per 1k reached in handoff/gbl_fb.md + system/metrics/.
+- G-20261225-MSL-FB-3 / MSL-IG-3 / GBL-FB-4 (DM agent, read-only): write system/metrics/msl_fb_diary_dms.csv (date,dms_sleep,dms_diary_ask,diary_answers; rows Dec 24-27, 0 allowed), system/metrics/msl_ig_diary_dms.csv (same header, Dec 25-28), system/metrics/gbl_fb_breakout_asks.csv (comments asking for the guide / BROWS / left-right answers + Page DMs mentioning brows, Dec 25-27). No replies on Marketing posts.

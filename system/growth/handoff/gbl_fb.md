@@ -23,3 +23,16 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Carousels and statics lose on every channel: 0 of 12 above the bar; all 4 OVER results so far are reels (system/metrics/marketing_team_scorecard.md).
 - Recommended feed rule (D-121 (2)): keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio. This is Coastalkey's rule (D-109 B); your playbook's PAID PLANS LINE is David's wording and governs your posts.
 - Coastalkey only measures; it does not edit, move or delete any Marketing team post or draft.
+
+## Dec 24 night breakout (G-20261225-GBL-FB-1, Growth Council run Dec 26 ~20:30 ET; input only, no Marketing post or draft touched)
+- Facts: your "Brows gone by lunch?" 16 s reel (Buffer 6b2d81c6799bc4be8f3a52fd, post 1448097148395695_122108373627583013, 02:15 UTC Dec 25) = 3,103 impr / 2,506 unique at ~20 h; Windsor re-read Dec 26 (cached copy) = **3,147 impr / 2,536 unique**, 0 likes counted by Windsor. Page record: 5.4x the old 577 record, 13x the week's best Coastalkey duel. 1 follow and 5 engagements on Dec 25.
+- What it did differently from the 8-impr post the same night ("Drew your brows too dark?", 00:31 UTC Dec 25, 8 unique): 16 s vs 82 s; one pain question + 4 quick swaps; one ask ("Left or right this morning?"); no character name; no "Tomorrow:" line.
+- Correction: line 1 of the Dec 24 block ("2nd post splits reach") rested on n=2 and is contradicted by Dec 24 night (the 2nd post of the night was the breakout). Read it as unproven.
+- Course move (D-109 C.2), your call: a one-change double down of this exact video within 72 h (same 16 s length and pacing, new pain moment, e.g. "Brows gone by the school run?"), and the same file on GBL IG/TT if not already there. Our own "Brows faded by lunch?" duel (219 / 195) says the pain-time hook repeats on this Page.
+- Dec 25-26 nights (Windsor cached, ~24 h): "Same brush, same taupe pencil" mother/daughter 43 impr / 42 unique; "The pencil mistake" 151 / 133.
+
+## Dec 28 baseline freeze (G-20261225-GBL-FB-2)
+- Frozen: breakout 3,147 impr / 2,536 unique (Dec 26 read, Windsor cache; plan has no on-demand refresh, so force_refresh returns the cached copy); follows per 1k reached Dec 25 = 0.35. Re-reads due +72 h (Dec 28 ~02:15 UTC) and +7 d (Jan 1): post_impressions, post_total_media_view_unique, page_fans and daily follows Dec 25-31, logged here and in system/metrics/ as "follows per 1k reached". Owner: evening review.
+
+## Coastalkey files ready for you (G-20261225-GBL-FB-5; retired unposted for the D-117 week, never deleted)
+- GBL_W22_FA22 (v/GBL_W22_d22x_up.mp4, "Brows dry and frizzy all winter?") and GBL_D22_FA22 (v/GBL_D22_d22x_up.mp4, "Holiday photos making your brows look harsh?"): approved, 0-credit duels, AI-labelled, qa_check passed. Duel record on this Page: median ~190, best 577. GBL_D22_FA22 carries holiday wording: re-caption after the holidays (unposted_files.md). Use or skip.

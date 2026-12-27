@@ -27,3 +27,12 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 ## Feed rule note (Decision Desk 2026-12-25, D-121 (2) and (3); input only)
 - Recommended feed rule: keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio (Coastalkey's D-109 B). Your playbook's PAID PLANS LINE is David's wording and governs your posts; Coastalkey edits nothing.
 - Ready to use, 0 credits: our finished duel MSL_W22 ('12 Snack Duels of Christmas #8', AI-labelled, qa_check PASS) was not posted as a Trial Reel (held under D-117, D-121 (3)); it is yours to post or skip.
+
+## Dec 24 night, measured (G-20261225-MSL-IG-2, Growth Council run Dec 26 ~20:30 ET; numbers only)
+- Same six swaps: 1,161 views as a 14 s reel (DhT3XzZhUOA) vs 0 views / 0 reach as a carousel (DhWyidhDqd1, ~15 h).
+- Non-food reels: "look at your room" 121, "house full of people" 108 (avg watch 7.4 s / 6.7 s vs 7.1 s for the swap reel: watch time is not the gap, the topic is).
+- 3 feed posts in one night for the 2nd night running: 1st 121, 2nd 108, 3rd 0.
+- Suggestion only: turn the diary and swap carousels into 15 s reels, and post one food swap reel a night at 19:00 ET.
+
+## Hook type suggestion (G-20261225-MSL-IG-5; inside the food swap reel shell)
+- An "aisle tip" opener in our own words: "Snack aisles won't tell you this: 4 late-night swaps." Same 14 s swap-list pacing, facts only, no health or sleep-outcome claim, a "which one?" ask with no keyword. Frame it as a tip, never as anyone hiding facts (no conspiracy or fear framing, Part 6.1). Source pattern: SPY-20261225-2 (14.3 comments/1k on 281K views).

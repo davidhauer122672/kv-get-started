@@ -69,3 +69,12 @@ Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at nigh
 
 **Running tally (judged posts, IG/FB only):** 4 OVER, 5 NEAR, 21 UNDER. All 4 OVER are reels; carousels and statics 0 of 12 above half the bar.
 **For the hand-over:** MSL keeps the swap reel (D-120 (2)); GBL's winner is the quick-fix step reel "Brows gone by lunch?" (GBL FB 2,506 reach, GBL IG over the duel bar) -> P-043.
+
+## Day-0 baseline rows for the Dec 28 hand-over (Growth Council run Dec 26 ~20:30 ET)
+| channel | frozen day-0 | read again |
+|---|---|---|
+| MSL FB (G-20261225-MSL-FB-4) | followers 79; last-7 median 224 / sum 12,303 (Dec 18-24); Coastalkey X22 family median 4,815 (n=3: 5,114 / 4,815 / 714); team single posts median 208 (n=4); team carousels 2 (n=2); 0 reactions | Jan 4 (team week 1 Dec 28-Jan 3) |
+| MSL YT (G-20261225-MSL-YT-4) | 7 subs (YPP 7/500); 3,645 views / 379 watch-min Dec 17-23; 0 audience comments; public top 4GXr2Y65N_c 971 / 124% | Jan 4 |
+| GBL IG (G-20261225-GBL-IG-4) | system/metrics/gbl_ig_day0_2026-12-28.csv | Jan 4 |
+
+**MSL TT double nights (G-20261225-MSL-TT-4, FYI, no Coastalkey action):** Marketing put 2+ feed posts a night on MSL TT on Dec 23 (3 posts), Dec 24 (00:00 + 01:45 UTC) and Dec 25 ET (00:00 + 01:45 UTC, the 2nd created 18:09 ET Dec 25), inside the D-117 1-a-night week. Dec 24 ET night split: 170 vs 59 views; the 2nd slot each night was the 72-77 s explainer. Read per night, not per post.

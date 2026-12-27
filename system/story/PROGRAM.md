@@ -480,3 +480,6 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   (wording approved by David's Dec 14 request; nothing else sent; log name + date in the daily report).
 - Count signups from Kit (Subscribers) in the evening review; target: first 10 signups by Dec 28 freeze.
 - When David is on the phone app: a link sticker to the same URL can replace the reply ask.
+- Growth Council 2026-12-26 (G-20261225-DAVID-FB-2, CEO T-03): Wed Dec 30 STUDIO gate fallback: if the dashboard snapshot is null that day, judge
+  "net follows > 0" from this file's own logged follower counts (Dec 23 -> Dec 29); ask only if up; log which source decided. G-20261225-DAVID-FB-1
+  stays: take the counts-only snapshot each night before handing Chrome back, and also write it to system/metrics/david_fb_<date>.json.

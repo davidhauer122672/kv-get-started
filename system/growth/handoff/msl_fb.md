@@ -25,3 +25,14 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Feed rule note (Decision Desk 2026-12-25, D-121 (2) and (3); input only)
 - Recommended feed rule: keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio (Coastalkey's D-109 B). Your playbook's PAID PLANS LINE is David's wording and governs your posts; Coastalkey edits nothing.
+
+## Dec 24-25 reads (G-20261225-MSL-FB-2, Growth Council run Dec 26 ~20:30 ET; numbers only, Windsor cached copy, unique viewers / impressions)
+- Room swap "Can't settle at night?" (00:00 UTC Dec 25): 310 / 349 (team best; Buffer reach 230).
+- "House full of people" (01:46 UTC Dec 25): 226 / 236 (Buffer reach 0 = no data; Windsor now fills it).
+- Single posts rising 109 -> 189 -> 226 -> 310; carousels 2 / 2; 0 reactions, comments, shares or clicks on all 6 team posts to Dec 25; followers 78 -> 79 on Dec 25.
+- 24 h reads: "Fridge raid at 11 PM?" (00:02 UTC Dec 26) **270 / 322**; "Big dinner, heavy eyes" (01:46 UTC Dec 26) **250 / 257**; 0 likes counted on both. Both above our 224 last-7 median.
+
+## Ready-to-use file (G-20261225-MSL-FB-1; the Dec 26 night is held by your booked post, so Coastalkey's riser file goes to you)
+- MSL_D22_FA22 (v/MSL_D22_d22x_up.mp4; approved, 0 credits): the X22 riser's same swaps with a new hook, "Standing at the open fridge right before bed? 🍌 Three lighter picks: a banana over ice cream, pumpkin seeds over sour gummies, warm oats over spicy wings..." AI label and education line on.
+- Numbers: X22 riser 5,114; same-swaps double down 4,815 (95%); new-swap remakes 256-714. X22 family is the only MSL FB content above 714 in 3 weeks.
+- Live test already running: your "Fridge raid at 11 PM?" reuses the riser's swaps and read 270 unique at 24 h (see above). Note it repeats banana/ice cream and pumpkin seeds/gummies, so MSL_D22_FA22 overlaps it.

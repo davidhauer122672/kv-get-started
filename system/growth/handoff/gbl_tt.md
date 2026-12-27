@@ -30,3 +30,24 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Carousels and statics lose on every channel: 0 of 12 above the bar; all 4 OVER results so far are reels (system/metrics/marketing_team_scorecard.md).
 - Recommended feed rule (D-121 (2)): keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio. This is Coastalkey's rule (D-109 B); your playbook's PAID PLANS LINE is David's wording and governs your posts.
 - Coastalkey only measures; it does not edit, move or delete any Marketing team post or draft.
+
+## Ready files for the team (G-20261225-GBL-TT-1, Growth Council run Dec 26 ~20:30 ET; Coastalkey runner rule G-20261224-GBL-TT-1 retired, 0 open nights to Dec 27)
+- GBL_D22_TI22 (v/GBL_D22_d22t_up.mp4, 10 s, qa_check passed, AI label): "Type 1 or 2 👇 which one is you? brows looking harsh in photos? 📸 lukewarm water and a blended front vs a steamy blast and a blocky edge. AI-generated video. #browtips #over50beauty #browtok Follow for a 10-second brow fix every day 💕"
+- GBL_W22_TI22 (v/GBL_W22_d22t_up.mp4, 10 s, qa_check passed, AI label): "Type 1 or 2 👇 which one is you? brows dry and frizzy all winter? ❄️ humidifier and a normal mirror vs the heater blast and a magnifying mirror. AI-generated video. ..."
+- Evidence: 9-10 s duel cuts are the only GBL TT format at 27.5-33% full (7720293916033043725 32.95%; 7720433188580986126 27.5% / 164 reach); team posts since Dec 23 read 0-14.1% full. Coastalkey posts nothing; you decide.
+
+## Length band vs hold (G-20261225-GBL-TT-2; numbers only, re-read every Monday from Dec 28)
+| band | measured full-watch | examples |
+|---|---|---|
+| 9-10 s duels | 27.5-33% | 7720293916033043725, 7720433188580986126 |
+| 14-16 s team shorts | 4.4-14.1% | "Brows gone by lunch?" 14.1%; "Same brows, two morning habits" 4.4% / 76 reach |
+| 20-23 s cross-posts | 7.6-23.2% | |
+| 65-82 s team explainers | 0% (2 of 2) | 67 reach, 0 likes |
+| carousel | 0.74% | 122 reach |
+Source: Windsor video table Dec 18-25 (16 videos). The 3 lowest view days since Dec 16 (193 / 179 / 194) coincide with the long posts; coincidence is not proof, no cause claimed.
+
+## FYI (G-20261225-GBL-TT-3; information, not a rule on you)
+- Two nights running the page carried 2 feed posts: Dec 25 UTC 00:30 (6b2da6a8bc1a406ff0ccbbdf, 81.6 s) + 02:15 (6b2d81c7bc1a406ff0c101a6, 16.1 s); Dec 26 UTC 00:30 (6b2ef7ac3b7750b7eabe4b9c, 65.1 s) + 02:15 (6b2da6a9bc1a406ff0ccbbe3, 14.5 s). Each time the earlier post was the long explainer (0% full, 0 likes: 7722661249133137165 / 7723032383624088845); the short one did better (4.4-14.1% full, 0-1 likes). Coastalkey's 1-a-night cap binds only the Coastalkey runner.
+
+## Hook type to try once (G-20261225-GBL-TT-4; own words, no product beat)
+- Pain question -> the habit that fails -> the soft fix -> 1/2 vote. Example: "Sparse brows making you skip the mirror? 1 = a pencil that smudges by noon, 2 = light strokes + clear gel. 1 or 2? 👇" Follow line: "Follow for a 10-second brow fix every day". No stamp/shop beat, no BROWS DM ask, no Instagram pointer (GBL TT has no DM route; D-109 B, D-112 (3)). Source pattern: SPY-20261225-4 (ad active 50 d).

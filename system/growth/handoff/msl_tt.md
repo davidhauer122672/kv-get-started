@@ -21,8 +21,17 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 ## 24 h line (G-20261224-MSL-TT-2, Windsor reads, input only)
 - Your TT formats so far by avg watch: 14.2 s swap video 5.53 s / 8.8% full / 2 likes (the only one above the 4.55 s page median); 72.3 s talking video 1.77 s; carousels 1.8 s (Plan) and 1.4 s (Diary). 0 comments, 0 shares, 0 follows on all 4. Page views 172 (Dec 22), 89 (Dec 23).
 - On this page short (10-16 s) videos hold viewers; carousels and 60 s+ talking videos do not.
-- 48 h reach re-read: due Dec 26 (next run adds it).
+- 48 h reach re-read (filled Dec 26, G-20261225-MSL-TT-2): 10 PM snack 182 reach; coffee 72 s 62; Plan carousel 60; Diary carousel 65. Dec 25 UTC posts: reach: no data (views: room 170, house full 59); 48 h re-read due Dec 27 (D-120 (3)).
 - Day-0 baseline for the Dec 28+ scorecard (G-20261224-MSL-TT-3): 2 followers, 2,055 views Dec 17-23, 5 profile views, 0.97 follows/1k, median 97 reach / 4.55 s.
 
 ## Feed rule note (Decision Desk 2026-12-25, D-121 (2) and (3); input only)
 - Recommended feed rule: keep the paid plans, prices and typed URLs out of feed captions; put the paid offer in the keyword DM and the bio (Coastalkey's D-109 B). Your playbook's PAID PLANS LINE is David's wording and governs your posts; Coastalkey edits nothing.
+
+## Dec 28 format card (G-20261225-MSL-TT-1, Growth Council run Dec 26 ~20:30 ET; use it or ignore it)
+- Your 48 h numbers side by side: 14-16 s two-sided = 182 reach / 5.53 s / 8.8% full and 170 views / 5.72 s / 8.8%; 72-77 s one-host explainers = 62 reach / 1.77 s / 0% and 59 views / 3.15 s / 0%; carousels 60-65 reach / 1.4-1.8 s.
+- Your Night 2 / Night 3 series is the right idea; on this page each episode wins at 14-16 s with both sides on frame 1.
+- Free, 0-credit, qa_check-passed Coastalkey files that never aired on TT: MSL_W22_TI22 (v/MSL_W22_d22t_up.mp4, "Snack Duel of Christmas #8", holiday wording: re-caption after the holidays) and MSL_D22_TI22 (v/MSL_D22_d22t_up.mp4, fridge-raid duel; repeats your Dec 25 fridge-raid foods). Coastalkey #5 10 s = 327 reach / 23.1% full (3.4x median).
+- New Year brief for one night Dec 29-31: "2026 you or 2027 you? 1 or 2" (tiktok_trends/2026-12-22.md, 0j); own story, ages as on-screen labels only.
+
+## Profile path line (G-20261225-MSL-TT-3)
+- 7 of the 8 team TT captions booked Dec 25-31 say "Free 1-week sleep diary on our profile", but the TT profile has no link until 1,000 followers (gap 998) and the Diary carousel 7722641965728206094 (65 reach, 1.37 s) slides down the grid nightly and is not pinned. Profile views Dec 18-24: 7. Two options, your choice: pin the Diary carousel (app-only), or end captions with the follow line only. Coastalkey does nothing on the profile.
