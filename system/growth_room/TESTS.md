@@ -1,5 +1,5 @@
 # Running tests (one change per test; judged at the same post age)
-**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones wait for his decision. Numbers from cartoon duels are leads, not proof, for realistic videos.
+**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones are held, not posted and not deleted. Numbers from cartoon duels are leads, not proof, for realistic videos.
 
 | ID | Change | Where | Start | Compare with | Win rule | Verdict date | Result |
 |---|---|---|---|---|---|---|---|

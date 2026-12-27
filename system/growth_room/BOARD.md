@@ -1,5 +1,5 @@
 # Action board (DONE needs proof: post link, live setting or changed number)
-**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones wait for his decision. Numbers from cartoon duels are leads, not proof, for realistic videos.
+**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones are held, not posted and not deleted. Numbers from cartoon duels are leads, not proof, for realistic videos.
 
 | ID | Task | Owner | Due | Moves KPI | Proof that closes it | Status |
 |---|---|---|---|---|---|---|
