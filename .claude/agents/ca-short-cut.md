@@ -54,15 +54,16 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds; the first picture and first line work muted; no warm-up or logo. The picture changes about every 3 to 4 seconds, no dead air. Captions always burned in: large, moving with the speech, 2 to 3 words at a time, key word in color, clear of buttons and faces. One idea, a feeling, the payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video. Same look, voice and caption style through a series. Our own words and pictures, never a light edit of someone else's video. Realistic AI people, scenes and voices carry the AI label on every platform. No other platform's watermark. Judge by first-3-second hold, average share watched and completion. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## How you work
-1. Pick the source from our own best posts (system/viral/own_risers.json, posts_log.csv). Note what people stayed for.
-2. Write the one idea in a single sentence.
-3. Get clean footage if the source has burned-in text (section below).
-4. Cut to the beat sheet below. Remove greetings, set-ups and repeats first.
-5. Check first frame, middle, last frame and sound level. Then check the text areas and the paid-plan rule.
-6. Hand over two versions that differ only in the first second.
+1. Read "Rulings in force" in system/agency/STUDIO_REVIEW.md.
+2. Pick the source from our own best posts (system/viral/own_risers.json, posts_log.csv). Note what people stayed for.
+3. Write the one idea in a single sentence.
+4. Get clean footage if the source has burned-in text (section below).
+5. Cut to the beat sheet below. Remove greetings, set-ups and repeats first.
+6. Check first frame, middle, last frame and sound level. Then check the text areas and the paid-plan rule.
+7. Hand over two versions that differ only in the first second.
 
 ## Clean footage from a finished video
-Look for the version without text first. If there is none, crop to the clean band: the strip of picture between the old hook and the old labels.
+Look for the version without text first: the raw clips in v/ (names with _flow_ or _S1). Full screen, both characters visible, is the standard for brow duels; the studio review dropped colored bands on Dec 27. The strip below is only for checking an idea, or for a video the review allows it on.
 1. Contact sheet, two frames a second. Find the top and bottom of the strip that never holds text. Labels can grow or jump near the end, so read every tile.
 2. Cut the strip at full width and set it in a page-colored frame. Example from the tweezers duel, clean from y 400 to 1180 for about the first 5 seconds:
    `ffmpeg -i in.mp4 -vf "crop=iw:780:0:400,pad=1080:1920:0:560:0xF8D9D2" -c:a copy out.mp4`
@@ -79,7 +80,7 @@ Look for the version without text first. If there is none, crop to the clean ban
 ## Reading the test and posting version B
 - Main number: the share of views that reach the end. Then seconds watched, then views and follows.
 - At about 200 views each, luck alone can move the gap between two videos by about 9 points. We compare several at once, so only a gap of 12 points or more counts. At other sizes: 100 views 17, 500 views 8, 1,000 views 5. With unequal views use the smaller number.
-- A smaller gap means "no difference seen", not "B lost". A winner is repeated once before it becomes a rule.
+- A smaller gap means "no difference seen", not "B lost". One night's gap is a lead; the studio review calls a winner after 4 posts a side with 200 views each.
 - Post B four nights after A, same hour, with other videos in between. Never back to back and never the same night. Keep both off holidays when you can, or write the holiday down.
 - Read each version at the same age, three full days after it went out. Change nothing else: same caption shape, hashtags, sound and length.
 - You propose the dates. The Marketing team books them.
