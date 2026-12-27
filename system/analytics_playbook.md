@@ -24,14 +24,12 @@ What moved views (median views with vs without):
 ## 2. Quality standard v2 (Dec 7): match the strongest formats; floor = median-view quality
 Studied frame by frame: @nutri_balance_zone "Bone Food Choices" (12M views, 76 s) and @diet.xperts "7 Dietary Essentials for Lung Health" (20M, 44 s). Top 5% of the health feed (800k+ views) is led by this format; the median band (20-45k) is mostly AI-persona "I'm 59..." confessionals that our rules do not allow (no ages, spouses or life stories), so our AI-host videos match the median band's look but not its claims.
 
-A. ANIMATED CHARACTER COMPARISON (main format, 2 of every 4 posts)
-- Two Pixar-style 3D characters of the page's subject, side by side for the whole video: one tired/struggling, one healthy/happy (Mind & Sleep: e.g. a tired brain vs a rested brain, a frazzled moon vs a calm moon; Glow & Brow: a frizzy, over-plucked brow vs a soft full brow). Same characters, same set every episode = a recognizable series.
-- Cinematic set: glossy floor with reflections, warm bokeh lights, dark teal (sleep) or blush (beauty) wall. 9:16, 1080x1920.
-- Each pair 5-7 s: a hand sets down two plates/bowls (bad item in front of the struggling character, good item in front of the healthy one); the characters REACT (healthy one eats/smiles, struggling one droops). Real motion, not still tiles: Higgsfield image-to-video, Kling 3.0 720p 5 s (about 7.5 credits per clip).
-- 4-6 pairs per video (28-45 s). First pair starts at 0.0 s: no intro card.
-- Fixed title at top for the whole video ("Sleep Food Choices", "Brow Habit Choices"); a gold label per pair at the bottom ("Late Coffee VS Chamomile"); small brand name; "Follow!" tag. Music bed + soft pop on each placement.
-- Facts stay mild and accurate; the characters show feelings, never a medical result (no "damaged organ" claims for our topics).
-- Cost: 1 base set image (about 2 credits) + 4 clips (30 credits) = about 32 credits. Up to 6 clips when a topic is proven.
+**No new cartoons on any channel (David, Dec 27 2026, D-134).** The cartoon formats A and D that stood here are removed; git history keeps them. The view counts above come from cartoons.
+
+A. REALISTIC COMPARISON (realistic people or real objects, untested by us)
+- Two realistic people, or two real objects, side by side for the whole video. Same set every episode, so it reads as a series.
+- Real motion, no still tiles. First pair starts at 0.0 s. Length, captions and pace: `system/agency/VIDEO_STANDARD.md`.
+- Facts stay mild and accurate; never a medical result.
 
 B. AI-HOST VIDEO (exactly 1 of every 4 posts per page)
 - Match the median band's look: one consistent, photoreal host (Luna for sleep, Claire for NAD+, a new beauty host for Glow & Brow), warm natural setting, talking to camera for the whole hook (10 s lipsync, Higgsfield Speak/Wan, about 14-18 credits), then list cards with the host as a picture-in-picture.
@@ -42,8 +40,6 @@ B. AI-HOST VIDEO (exactly 1 of every 4 posts per page)
 C. BRAND-PHOTO PRODUCT VIDEO (#ad, at most 1 of every 4 posts)
 - product18.py with the brand's own product shots and claims only; shot change every 3 s; ends on the keyword (BROWS / ENERGY / CALM).
 
-D. STATIC CARTOON COMPARISON (compare23.py, 1.75 credits)
-- Fallback only: when credits are low or as the day's experiment.
 
 Rules for every post
 1. One page = one avatar + narrow topic band. Reject off-topic viral ideas.

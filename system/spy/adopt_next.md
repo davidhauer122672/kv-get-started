@@ -1,6 +1,8 @@
 # Adopt next (TikTok trend watch, D-093)
 The next production run builds the top item first, then deletes it from this list.
 
+**No new cartoons on any channel (David, Dec 27 2026, D-134).** Ideas below that say cartoon, duel or character are not to be built in that form: use realistic people or real objects, or drop the idea.
+
 **CEO T-07 hold (2026-12-15 evening):** items 2 and 3 (renumbered Dec 16 03:14 UTC) put an age in the character's own words ("58 and these are my...",
 "60 and done with..."), which Part 5.2 bans (ages only as on-screen labels, never a personal claim). Do not build either hook
 as written. Build only with the age as a name label ("Joan, 58" / "Dee, 62") and a non-first-person hook, e.g.

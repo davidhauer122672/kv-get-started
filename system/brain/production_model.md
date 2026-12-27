@@ -11,7 +11,7 @@ approval gates do not change. This file decides **which tool makes which part of
 | Google Flow | davidhauer122672@gmail.com, **AI Pro** | 1,050 credits now; 1,000/month (resets the 9th, 7:01 AM) + 50/day unlocked by the first generation of each day = ~2,500/cycle | **Nano Banana 3 images: 0 credits** (2K, x1-x4); **Veo 3.1 Lite 8 s 720p 9:16: 10 credits per output** (native audio); Omni 1.2 Flash 8 s 720p: 24 per output; upscale to 1080p (<=10 s): 0 |
 | Higgsfield | Ultra | 2,601 credits left of 3,000/month (pace ~100/day) | gpt_image_2_6 still 0.75; grok_video_v15_lite 5 s: 5; Wan 2.5 Speak lipsync 5 s: 9; Genjutsu motion transfer 8 s 480p: ~30; 3 free Isekai cameo gens |
 | ElevenLabs | david.rtcommercial, Free | ~61.8k characters | voiceovers (Luna = Amy, Claire = Sarah) |
-| Cloud pipeline | repo `system/*.py` + ffmpeg | free | assembly, text overlays, covers, carousels, animated comparisons, QA |
+| Cloud pipeline | repo `system/*.py` + ffmpeg | free | assembly, text overlays, covers, carousels, QA |
 | Canva | connector | plan as is | brand-kit polish of carousels, covers, checklist cards |
 | ViralHunter | subscription | as is | formats (proof rule), transcripts, outlier scores |
 | Windsor / Buffer | connectors | as is | publishing + metrics (unchanged routes) |
@@ -31,7 +31,6 @@ video (it multiplies the cost); images may use x2-x4 because they are free.
 | Talking AI host / lipsync | Higgsfield Wan 2.5 Speak + ElevenLabs voice | only tool with lipsync | none |
 | Motion copied from own/stock reference (D-004) | Higgsfield Genjutsu motion control | only tool with motion transfer | Veo Frames |
 | Carousels, stills, checklist cards | **Flow Nano Banana 3** art + `carousel5.py` / `checklist_card.py` text, Canva brand polish | free 2K art, exact on-brand text | gpt_image_2_6 |
-| Animated comparisons (G1) | `animated_compare.py` / `comparison_c1.py` with Nano Banana art | 0 credits, proven riser format (A01) | none |
 | Voiceover | ElevenLabs | approved cast voices | Veo native audio for ambience |
 | Assembly, text, covers, 1080p export | cloud pipeline (`pipeline.py render`) after Flow free 1080p upscale | Part 4 specs, centered safe zone | Flow Type Overlays tool |
 | Pre-post QA | `qa_check.py` + Brain gates | Part 11 | none |
@@ -44,7 +43,7 @@ Length per D-051: 7-10 s (no measured reference) = one 8 s shot (Flow 10 credits
 |---|---|---|---|
 | A. Carousels + stills (IG, FB; TikTok photo mode) | 10 | Nano Banana 3 + pipeline + Canva | 0 |
 | B. Scene videos, D-051 length (1-3 x Veo 3.1 Lite 8 s, x1) | 2 | Flow | 60 + 20 retake reserve = 80 Flow |
-| C. Local motion renders, D-051 length (animated comparisons, text-motion on Nano Banana art) | 6 | pipeline | 0 |
+| C. Local motion renders, D-051 length (realistic comparisons, text-motion on Nano Banana art) | 6 | pipeline | 0 |
 | D. AI-host lipsync, motion transfer, transplant T1, D-051 length | 3 | Higgsfield (+ ElevenLabs) | ~90 Higgsfield |
 | E. G5 remakes + re-cuts of our own clips, D-051 length (new hook, text, cut) | 6 | pipeline on existing footage | 0-10 |
 | **Total** | **27** | | **~80 Flow + ~95 Higgsfield** |

@@ -36,15 +36,14 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 | Dec 27 | CHANGE: movement Shorts open with a challenge, not the move's name | NONE, worth trying: two got 1,935 and 1,143 views, but Shorts with question titles also got 350, 96 and 70 |
 | Dec 27 | CHANGE: one ask per ending | judgement |
 | Dec 27 | CHANGE: one night's gap is a lead. A winner needs 4 posts a side. For watch time, completion, comments or follows per view, a post under 200 views is unclear. For views there is no minimum: count every post, flops included, and compare medians at the same age | judgement |
-| Dec 27 | KEEP recutting our two best duels, 7.67 s, text at frame one, music without voice | SOME |
-| Dec 27 | KEEP cartoons for Facebook, side view for movement, slow movement, music only | SOME: own results |
+| Dec 27 | KEEP side view for movement, slow movement, music only | SOME: own results |
 
 ## Saved for later (one side test each)
-Full-screen movement Short. Payoff first. Cartoon host against realistic host, same script. A voice on duels.
+Full-screen movement Short. Payoff first. A voice on duels.
 Everyday annoyance against seasonal gadget opening. A split for 2 s, then each side full screen.
 
 ## Watch
 Platforms push reused material with small edits less. The seven recut TikToks use our own videos, so compare their views with fresh ones on Jan 5.
 
 ## Reversed
-None yet.
+- Dec 27, by David ("I also don't like the cartoons that are being created"; no new cartoons, D-134): "KEEP cartoons for Facebook", "KEEP recutting our two best duels" (both are cartoons) and the saved test "cartoon host against realistic host". This is his standing rule, not up for review.

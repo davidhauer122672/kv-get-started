@@ -109,7 +109,7 @@
    ],
    "check": "Look at the last frame",
    "auditor": "au-story",
-   "evidence": "No measurement yet, a judgement call",
+   "evidence": "No measurement yet, a judgement call. The duels it was written for were cartoons",
    "strength": "JUDGEMENT",
    "recheck": "2027-01-10",
    "source": "studio review 2026-12-27",
@@ -139,7 +139,7 @@
    "id": "L-008",
    "date": "2026-12-27",
    "state": "rule",
-   "rule": "Brow duels fill the whole screen and show both characters. No colored bands.",
+   "rule": "Brow comparisons fill the whole screen and show both real people or both real objects. No colored bands.",
    "scope": "Glow & Brow Lab",
    "owner": "ck-pro-graphics",
    "uses": [
@@ -272,7 +272,7 @@
   {
    "id": "L-015",
    "date": "2026-12-27",
-   "state": "rule",
+   "state": "dropped",
    "rule": "Keep re-cutting our two best brow duels: 7 to 8 seconds, text from frame one, music without voice.",
    "scope": "Glow & Brow Lab TikTok",
    "owner": "ca-short-cut",
@@ -286,33 +286,32 @@
    "strength": "SOME",
    "recheck": "2027-01-17",
    "source": "studio review 2026-12-27",
-   "match": "KEEP recutting our two best duels"
+   "match": null,
+   "dropped_why": "Both source duels are cartoons. David, Dec 27: no new cartoons. Finished files stay as they are until he decides"
   },
   {
    "id": "L-016",
    "date": "2026-12-27",
    "state": "rule",
-   "rule": "Facebook gets cartoons with characters; movement videos use a side view, slow movement and music only.",
-   "scope": "all video channels",
+   "rule": "Movement videos use a side view, slow movement and music only.",
+   "scope": "movement videos",
    "owner": "ck-pro-video-mgr",
    "uses": [
-    "cg-gbl-fb",
-    "cg-msl-fb",
     "cg-msl-yt"
    ],
-   "check": "Look at the last five posts on each Page and the last five movement Shorts",
+   "check": "Look at the last five movement Shorts",
    "auditor": "au-growth",
    "evidence": "Our own results",
    "strength": "SOME",
    "recheck": "2027-01-17",
    "source": "studio review 2026-12-27",
-   "match": "KEEP cartoons for Facebook"
+   "match": "KEEP side view for movement"
   },
   {
    "id": "L-017",
    "date": "2026-12-27",
-   "state": "rule",
-   "rule": "Night food swaps are the first choice for Mind & Sleep Lab Instagram, whoever makes them.",
+   "state": "testing",
+   "rule": "Night food swaps with real food or realistic people are the first choice to test for Mind & Sleep Lab Instagram.",
    "scope": "Mind & Sleep Lab Instagram. Advice only for the Marketing team, which plans that feed from Dec 28",
    "owner": "cg-msl-ig",
    "uses": [
@@ -322,11 +321,12 @@
    ],
    "check": "Instagram views against the page median and the duel bar",
    "auditor": "au-growth",
-   "evidence": "Two outside our duel series (1,230 and 1,162 views, about 3 times the duel bar) plus 13 duel posts. Not every one wins: recount Dec 27 found two Dec 21 swaps at 133 and 136. Marketing team count, pending its Dec 28 audit: food and evening snacks 1,196 (18) against general tips 228 (5)",
+   "evidence": "Two outside our duel series (1,230 and 1,162 views, about 3 times the duel bar) plus 13 duel posts. Not every one wins: recount Dec 27 found two Dec 21 swaps at 133 and 136. Marketing team count, pending its Dec 28 audit: food and evening snacks 1,196 (18) against general tips 228 (5). Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
-   "recheck": "2027-01-17",
+   "recheck": "2027-01-10",
    "source": "knowledge.md PROVEN 2026-12-26",
-   "match": null
+   "match": null,
+   "pass_mark": "Realistic food swaps beat the page median in views, 4 new posts a side, read at the same age, every post counted"
   },
   {
    "id": "L-018",
@@ -369,8 +369,8 @@
   {
    "id": "L-020",
    "date": "2026-12-27",
-   "state": "rule",
-   "rule": "Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long.",
+   "state": "testing",
+   "rule": "On Instagram, test a realistic side-by-side against a talking host before leading with a host.",
    "scope": "Instagram (Facebook keeps its avatar rule)",
    "owner": "ck-str-lead",
    "uses": [
@@ -379,11 +379,12 @@
    ],
    "check": "Average watch time by format on the same page",
    "auditor": "au-plan",
-   "evidence": "Hosts 3.2 to 3.3 s average watch (15 posts), duels 8.7 to 11.2 s (35 posts). One host reel did better (1,105 views, Dec 24): look at why before the next judgement. Marketing team count, Dec 7 to 27, medians: comparisons 1,369 (54 videos, 41 reached 200 views) against presenters 124 (33, 4 reached 200), two brands pooled",
-   "strength": "STRONG",
+   "evidence": "Hosts 3.2 to 3.3 s average watch (15 posts), duels 8.7 to 11.2 s (35 posts). One host reel did better (1,105 views, Dec 24): look at why before the next judgement. Marketing team count, Dec 7 to 27, medians: comparisons 1,369 (54 videos, 41 reached 200 views) against presenters 124 (33, 4 reached 200), two brands pooled. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
+   "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "knowledge.md PROVEN 2026-12-19",
-   "match": null
+   "match": null,
+   "pass_mark": "Realistic comparison beats host in average watch time, 4 posts a side with 200 views each, read at the same age"
   },
   {
    "id": "L-021",
@@ -410,7 +411,7 @@
    "date": "2026-12-27",
    "state": "testing",
    "rule": "Lead with a side-by-side of two everyday choices, not a presenter.",
-   "scope": "TikTok (Mind & Sleep Lab) and Glow & Brow Lab Facebook. Facebook still needs one of our characters on screen: use a cartoon comparison",
+   "scope": "TikTok (Mind & Sleep Lab) and Glow & Brow Lab Facebook, with realistic people or real objects. Facebook needs one of our realistic characters on screen",
    "owner": "ck-str-lead",
    "uses": [
     "ck-str-plan-mgr",
@@ -420,7 +421,7 @@
    ],
    "check": "Median views by format, same channel and same post age",
    "auditor": "au-growth",
-   "evidence": "TikTok 183 (59 videos, 20 reached 200 views) against 80 (30, none reached 200). Facebook, two brands pooled: 220 (51, 34) against 125 (28, 10); Glow & Brow Lab alone does not meet the bar",
+   "evidence": "TikTok 183 (59 videos, 20 reached 200 views) against 80 (30, none reached 200). Facebook, two brands pooled: 220 (51, 34) against 125 (28, 10); Glow & Brow Lab alone does not meet the bar. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -440,7 +441,7 @@
    ],
    "check": "Median views and share watched by length, same format",
    "auditor": "au-number",
-   "evidence": "Under 11 s: 176 (14 videos, 4 reached 200 views), 50% watched. 19 to 30 s: 195 (35, 15), 30% watched. No gain in views found so far. Examples: https://www.tiktok.com/@mindandsleep.lab/video/7717680770554334478 (9.7 s, 525), https://www.tiktok.com/@mindandsleep.lab/video/7716640082303765774 (20 s, 664)",
+   "evidence": "Under 11 s: 176 (14 videos, 4 reached 200 views), 50% watched. 19 to 30 s: 195 (35, 15), 30% watched. No gain in views found so far. Examples: https://www.tiktok.com/@mindandsleep.lab/video/7717680770554334478 (9.7 s, 525), https://www.tiktok.com/@mindandsleep.lab/video/7716640082303765774 (20 s, 664). Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-05",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -460,7 +461,7 @@
    ],
    "check": "Share of viewers gone in the first 3 seconds, by post",
    "auditor": "au-story",
-   "evidence": "38% or fewer gone in 3 s: 1,492 (42). Over 45% gone: 124 (44). Shows that a strong opening goes with views, not yet that the conflict causes it. Best: https://www.instagram.com/reel/DhBPPzsqGli/",
+   "evidence": "38% or fewer gone in 3 s: 1,492 (42). Over 45% gone: 124 (44). Shows that a strong opening goes with views, not yet that the conflict causes it. Best: https://www.instagram.com/reel/DhBPPzsqGli/. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -481,7 +482,7 @@
    ],
    "check": "python3 system/agency/video_check.py FILE for the length; median views by length",
    "auditor": "au-story",
-   "evidence": "19 to 30 s: 1,459 (40). Under 11 s: 942 (4). Counter-example: https://www.instagram.com/reel/Dgv3EhDhnRw/ 9.8 s, 1,811",
+   "evidence": "19 to 30 s: 1,459 (40). Under 11 s: 942 (4). Counter-example: https://www.instagram.com/reel/Dgv3EhDhnRw/ 9.8 s, 1,811. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-17",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -520,7 +521,7 @@
    ],
    "check": "Median views by topic",
    "auditor": "au-growth",
-   "evidence": "Pending the Marketing team audit of Dec 28. Instagram 1,196 (18) against 228 (5); YouTube movement 529 (11) against sleep 5 (20). L-017 and L-018 already cover the proven part",
+   "evidence": "Pending the Marketing team audit of Dec 28. Instagram 1,196 (18) against 228 (5); YouTube movement 529 (11) against sleep 5 (20). L-017 and L-018 already cover the proven part. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -559,7 +560,7 @@
    ],
    "check": "Follows per 1,000 views by post",
    "auditor": "au-story",
-   "evidence": "Facebook: 17 follows from 33,174 views, about 0.5 per 1,000. Best: https://www.facebook.com/reel/2223397908283968/ 8 follows",
+   "evidence": "Facebook: 17 follows from 33,174 views, about 0.5 per 1,000. Best: https://www.facebook.com/reel/2223397908283968/ 8 follows. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -569,9 +570,9 @@
   {
    "id": "L-030",
    "date": "2026-12-27",
-   "state": "rule",
+   "state": "testing",
    "rule": "Lead with a side-by-side of two everyday choices, not a presenter.",
-   "scope": "Mind & Sleep Lab Facebook, as a cartoon comparison with one of our characters on screen",
+   "scope": "Mind & Sleep Lab Facebook, with one of our realistic characters on screen",
    "owner": "ck-str-lead",
    "uses": [
     "ck-str-plan-mgr",
@@ -580,11 +581,12 @@
    ],
    "check": "Median views by format, same channel and same post age",
    "auditor": "au-growth",
-   "evidence": "Meets the bar on its own: 16 comparisons and 9 presenter videos reached 200 views. Two brands pooled, medians: 220 against 125. Best: https://www.facebook.com/reel/2223397908283968/ 6,865",
+   "evidence": "Meets the bar on its own: 16 comparisons and 9 presenter videos reached 200 views. Two brands pooled, medians: 220 against 125. Best: https://www.facebook.com/reel/2223397908283968/ 6,865. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
-   "match": null
+   "match": null,
+   "pass_mark": "Realistic comparison median beats presenter median in views, 4 new posts a side, read at the same age, every post counted"
   }
  ]
 }

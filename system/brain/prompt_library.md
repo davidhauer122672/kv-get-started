@@ -8,8 +8,8 @@ entry if a re-use needs a reroll twice.
 
 ## Shared pattern (every entry below follows it)
 `Photorealistic vertical 9:16 phone video still.` + cast descriptor (below) + setting and light + one clear action +
-`<subject> in the center of the frame, empty space at top` (or `characters in the middle third, empty space above and
-below` for cartoons) + `No text, no logos.` (+ `no supplements or bottles` on supplement pages, `no brand names` on
+`<subject> in the center of the frame, empty space at top` (or `both sides in the middle third, empty space above and
+below` for comparisons) + `No text, no logos.` (+ `no supplements or bottles` on supplement pages, `no brand names` on
 beauty). Bottom-post stills carry no product: the product lives in the caption only.
 
 ## Cast descriptors (match cast.md; keep word for word so the look stays locked)
@@ -43,21 +43,8 @@ Make two stills with the same cast line, setting and framing; only the action an
 | T10 rushed (CEC) | Photorealistic phone photo, vertical. A woman, 66, long white hair in a single braid, soft cream knit sweater, sits on a sofa in the evening scrolling her phone, TV glowing, bright overhead ceiling light on, cluttered coffee table, slightly frazzled expression. Calm, gentle, relatable. Subject in the center. No text, no logos. | CEC_K01 |
 | T10 slow (CEC) | Photorealistic phone photo, vertical. A woman, 66, long white hair in a single braid, soft cream knit sweater, sits in an armchair by a window at dusk with a reading lamp on, an open book in her lap and a warm mug of caffeine-free tea, one battery candle glowing, phone charging across the room. Peaceful smile, amber light. Subject in the center. No text, no logos. | CEC_K01 |
 
-## A01 animated two-character comparison (own riser format; G5 remakes)
-Template: `Pixar-style 3D cartoon, vertical 9:16. Two cute <character> with big eyes and little arms <shared setting>.
-LEFT <character> <worse habit>, <negative comic face>. RIGHT <character> <better habit>, <happy face>. Characters in
-the middle third, empty space above and below. No text, no logos(, no brand names on packaging).`
-- **MSL brains** setting: `at a dark wooden kitchen table at night, warm string lights, crescent moon lamp` (used
-  pairs Dec 11: cake/berries, chips/popcorn, cola/warm mug, cold pizza/toast with `wall clock showing 11 o'clock`).
-- **GBL brows** character: `cute fluffy eyebrow characters (round furry brown brow-shaped creatures with big eyes and
-  tiny arms)`; setting `on a white marble vanity counter in a blush-pink bathroom with bokeh lights` (used pairs Dec 11:
-  towel rub/pat, ceiling light/daylight, car mirror/counter, ruler/tail brush). Check the pair against the last 7
-  days of GBL captions and pair banks before reuse (D-021).
-- **Brow Habit Choices beat sheet (measured from own riser GBL_R57, 2,087 IG views, skip 24.5%; improvement shift Dec 18):**
-  22.94 s, 1080x1920, 30 fps, cuts at 5 / 10 / 15 / 20 s = 4 matchups x 5 s + 2.9 s end card. Hook box for the whole video
-  (pain question + 'Part N: comment 1 or 2' + small AI line, upper-middle safe zone); bottom bar per matchup
-  '1 <worse> vs 2 <better>'; end card 'Part N+1 tomorrow / Follow: one 30-second brow fix a day / Read caption'.
-  Pairs already used in parts 1-7 + GBL_R60 (never repeat): `system/brain/prepackets/GBL_R57_G5_2026-12-19.json`.
+## A01 cartoon comparison: RETIRED Dec 27 2026
+No new cartoons on any channel (David, D-134). Its prompts are removed; git history keeps them.
 
 ## Results
 - Dec 10 production (Dec 11 items): 18 stills + 18 clips, 36/36 first-try usable (ledger 2026-12-11).

@@ -1,4 +1,6 @@
 # Running tests (one change per test; judged at the same post age)
+**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones wait for his decision. Numbers from cartoon duels are leads, not proof, for realistic videos.
+
 | ID | Change | Where | Start | Compare with | Win rule | Verdict date | Result |
 |---|---|---|---|---|---|---|---|
 | T1 | Caption bundle: US cue (flag, #usa, #womenover50) + a reason to send it (IG) or a real question (FB) | MSL "Fridge raid at 11 PM" IG 6b2d81c5780f48bf2a823222, FB 6b2d81c5a2e9933895075392, then every swap reel | Dec 25 7:00 PM | earlier evening swaps: IG median 260 (MSL), saves + shares 0.85 per 1k | median of 6 posts beats both numbers | Dec 31 | running, 1 of 6 posts. MSL IG 1,217 views at about 6 h (bar 260: ahead); saves + shares 0.8 per 1k (bar 0.85: not better). FB 273 plays, 0 comments. No verdict yet. Dec 27 read: still 1 of 6 (no duel posted Dec 26). MSL IG 1,230 at about 30 h; saves + shares 0.8 per 1k; FB 322 plays, 0 follows |

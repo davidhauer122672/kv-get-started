@@ -7,6 +7,8 @@ status: fresh (>7 d left) | expiring (<=7 d left) | expired | unverified (age un
 Prints a table and a per-section count of usable (fresh/expiring) entries; --write saves the computed fields back.
 """
 import json, os, re, sys, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import no_cartoons
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'formats_library.json')
 args = sys.argv[1:]
 today = dt.date.fromisoformat(args[args.index('--date') + 1]) if '--date' in args else dt.date.today()
@@ -75,6 +77,7 @@ for sec, items in lib['sections'].items():
         ok, why = engagement_ok(e); i = interaction(e)
         e['interaction_score'] = int(i['score']); e['interaction_check'] = why
         if not ok: e['usable'] = False  # D-076: views alone never qualify
+        if no_cartoons.is_cartoon_format(e): e['cartoon'] = True; e['usable'] = False; e['interaction_check'] = 'D-134: cartoon format, not made any more'
         if e['usable']: usable[sec] += 1
         print(f"{sec:22} {e['id']:8} {e['tier']:8} {e['status']:10} {'USE' if e['usable'] else '-':4} {e.get('expires','-'):10} {e['account'][:24]:24} {e['format'][:40]}")
 print('usable TOP-tier formats per section (D-076 interaction-qualified):', json.dumps(usable))

@@ -7,8 +7,8 @@ Applies to every task tagged category "health". Beauty tasks use guidelines/beau
 1. FORMAT FROM VIRALHUNTER (mandatory): pick from system/formats_library.json "health_msl" / "health_cec" or a fresher
    ViralHunter pick (bucket "Mind & Sleep Lab", "Calm Evening Club", "Health Short Form"); >= 3x outlier, <= 3 weeks old.
    Record it in the queue item: "category": "health", "format_source": {account, url, outlier, age}.
-2. Recreate, don't reinvent: same hook structure, setting, motion, pacing, on-screen text style; swap in our host or
-   cartoon characters. Formats: cartoon healthy-vs-unhealthy comparison; numbered "rules we never break"/list; SOP
+2. Recreate, don't reinvent: same hook structure, setting, motion, pacing, on-screen text style; swap in our
+   realistic host (no cartoons, D-134). Formats: realistic healthy-vs-unhealthy comparison; numbered "rules we never break"/list; SOP
    "B-roll + text (READ CAPTION)"; relatable 50+ humor; NAD+/magnesium explainer.
 3. Products: NAD+ (MSL, keyword ENERGY), Magnesium Glycinate (CEC). Approved facts only (system/README.md, calm/README.md).
    "#ad" first + "Talk to your doctor before starting a supplement" on product posts. End with

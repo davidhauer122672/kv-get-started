@@ -6,8 +6,11 @@ ERROR = blocks queueing (pipeline.py queue add runs this). WARN = report only.
 Rules: system/README.md, guidelines, first_comment.md, format_recipes.md (TOP FORMATS ONLY), monetization_rulebook.md.
 """
 import json, os, re, sys, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import no_cartoons
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIB = json.load(open(os.path.join(ROOT, 'system', 'formats_library.json')))
+CARTOON = {e['id'] for sec in LIB['sections'].values() for e in sec if no_cartoons.is_cartoon_format(e)}  # D-134
 USABLE = {e['id']: e for sec in LIB['sections'].values() for e in sec if e.get('usable')}
 # D-101 (David Dec 18 5:31 AM approved): D-100 items may also recreate interaction-qualified standard-tier references that are fresh or expiring
 USABLE_D100 = {e['id']: e for sec in LIB['sections'].values() for e in sec
@@ -130,8 +133,11 @@ def check(it):
         E.append('top-funnel item carries a product/affiliate offer')  # D-097: Facebook captions carry the product link from Dec 16
     elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate') and (it.get('date') or '') < D109: W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
+    old_cartoon = fid in CARTOON and str(it.get('date') or '') < no_cartoons.SINCE  # made before D-134: judged as before
+    if fid in CARTOON and not old_cartoon: E.append(f'D-134: format_id {fid} is a cartoon; no new cartoons on any channel')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif page == 'NT': pass  # D-088: our own original series, judged by its own scoreboard
+    elif fid in CARTOON: pass
     elif fid not in USABLE and not it.get('legacy_format') and not (page in ('MSL', 'GBL') and str(it.get('date') or '') >= D100 and (fid in USABLE_D100 or (it.get('reference') or {}).get('own_riser'))):
         E.append(f'format_id {fid} is not a usable top-tier format (or an interaction-qualified D-100 reference)')
     elif it.get('legacy_format'): W.append(f'legacy format {fid} (queued before TOP FORMATS ONLY)')

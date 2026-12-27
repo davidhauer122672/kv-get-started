@@ -56,4 +56,6 @@ def main(page, out):
     open(f'{T}/l.txt', 'w').write(''.join(f"file '{q}'\n" for q in parts))
     subprocess.run([sys.executable, f'{ROOT}/system/story/make_music_bed.py', f'{T}/m.wav', '66'], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{T}/l.txt', '-i', f'{T}/m.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', out], check=True)
-if __name__ == "__main__": main(sys.argv[1], sys.argv[2])
+if __name__ == "__main__":
+    sys.exit('STOP (D-134): this cuts reels from our cartoon duels, and no new cartoons are made on any channel. Finished files stay.')
+    main(sys.argv[1], sys.argv[2])

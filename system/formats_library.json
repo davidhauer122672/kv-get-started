@@ -9638,10 +9638,11 @@
     "status": "unverified",
     "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
     "tier": "top",
-    "usable": true,
+    "usable": false,
     "bottom_only": false,
     "interaction_score": 0,
-    "interaction_check": "own riser"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "cartoon": true
    },
    {
     "id": "A02",
@@ -9661,10 +9662,11 @@
     "status": "unverified",
     "own_proof": "GBL_A01 tweezers vs spoolie: 6.2k IG views, 70% avg watch in ~5 h (Dec 7)",
     "tier": "top",
-    "usable": true,
+    "usable": false,
     "bottom_only": false,
     "interaction_score": 0,
-    "interaction_check": "own riser"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "cartoon": true
    },
    {
     "id": "A03",
@@ -9697,7 +9699,8 @@
     "usable": false,
     "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+",
     "interaction_score": 665,
-    "interaction_check": "comments 133 < 300"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "cartoon": true
    },
    {
     "id": "A04",
@@ -9728,7 +9731,8 @@
     "bottom_only": false,
     "usable": false,
     "interaction_score": 575,
-    "interaction_check": "comments 115 < 300"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "cartoon": true
    },
    {
     "id": "A05",
@@ -9761,7 +9765,8 @@
     "usable": false,
     "seen_again": "2026-12-12 ViralHunter MSL bucket, 7 days, 99x+",
     "interaction_score": 665,
-    "interaction_check": "comments 133 < 300"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "cartoon": true
    },
    {
     "id": "A06",
@@ -9791,8 +9796,9 @@
     "bottom_only": false,
     "usable": false,
     "interaction_score": 27935,
-    "interaction_check": "comments 187 < 300",
-    "engagement_captured": "2026-12-13"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "engagement_captured": "2026-12-13",
+    "cartoon": true
    },
    {
     "id": "SPY-20261216-8",
@@ -9826,9 +9832,10 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "interaction_score": 22802,
-    "interaction_check": "interaction qualified"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "cartoon": true
    }
   ],
   "transplant": [
@@ -10409,10 +10416,11 @@
     "status": "fresh",
     "tier": "top",
     "bottom_only": false,
-    "usable": true,
+    "usable": false,
     "interaction_score": 2032255,
-    "interaction_check": "interaction qualified",
-    "engagement_captured": "2026-12-13"
+    "interaction_check": "D-134: cartoon format, not made any more",
+    "engagement_captured": "2026-12-13",
+    "cartoon": true
    },
    {
     "id": "T20",
@@ -12242,8 +12250,8 @@
   "beauty": 24,
   "health_msl": 55,
   "health_cec": 1,
-  "animated_comparison": 3,
-  "transplant": 7,
+  "animated_comparison": 0,
+  "transplant": 6,
   "nad_dfy": 3,
   "longform": 3
  },

@@ -19,7 +19,7 @@ Biggest levers: the first three seconds and readable captions.
 ## Series and original work
 - One clear subject per page. Keep look, voice and caption style locked, and build numbered series.
 - Study videos with 3 times a page's usual views. Take the hook type, format and pacing. Write our own words, make our own pictures and add something useful. A light edit of someone else's video gets held back by the platforms.
-- Realistic AI people, scenes and voices are labeled on every platform. We keep our on-screen label on cartoons too.
+- Realistic AI people, scenes and voices are labeled on every platform. No new cartoons on any channel (David, Dec 27, D-134).
 - More posts are not the goal here: the posting schedule David chose on Dec 22 stays.
 
 ## Videos that sell
@@ -43,7 +43,7 @@ platform's watermark. Keep each series in the same style. Watch it muted: does t
 |---|---|
 | Glow & Brow Lab TikTok | 7 to 8 s only (David, Dec 27) |
 | Copy of a measured winner | the winner's length, 1 s either way (D-051) |
-| One-idea duel, no measured winner | 7 to 10 s; on Instagram 16 to 23 s is being tested against it until Jan 17 (L-025) |
+| One-idea comparison with realistic people or real objects, no measured winner | 7 to 10 s; on Instagram 16 to 23 s is being tested against it until Jan 17 (L-025) |
 | Tip, avatar or movement video, no measured winner | 13 to 45 s, up to 60 s when people stay |
 | One Move Shorts, Mind & Sleep Lab YouTube | 8 to 10 s while the test runs (to Jan 10); do not fail them for length |
 | Long form | 1:00 to 2:40, only while people stay |

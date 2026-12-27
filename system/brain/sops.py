@@ -88,7 +88,7 @@ SOPS = {
   handoff=['ck-cre-script-mgr'], checks=['skip rate < 25%', "the reference's hook type kept, in our own words (D-130)"], learn='skip rate per hook family', idle=['grow the hook bank from risers'],
   skills=['ck-vs-hooks', 'ck-health-shortform-formats']),
 'ck-cre-scriptwriter': dict(run=[R_PROD],
-  steps=['Write beat sheets at the D-051 length (winner\'s measured length, else 7-10 s for a one-idea duel, 13-45 s for a tip, avatar or movement video): hook, tension, payoff, CTA', 'Weekly long-form script per page (D-024)'], handoff=['ck-cre-script-mgr'],
+  steps=['Write beat sheets at the D-051 length (winner\'s measured length, else 7-10 s for a one-idea comparison with realistic people or real objects, 13-45 s for a tip, avatar or movement video): hook, tension, payoff, CTA', 'Weekly long-form script per page (D-024)'], handoff=['ck-cre-script-mgr'],
   checks=['on-time packets', 'approved facts only'], learn='beat sheets that hold avg watch >= 50%', idle=['draft next week\'s long-form scripts'],
   skills=['ck-health-shortform-formats', 'ck-brow-stamp-videos', 'ck-longform-scripts', 'ck-beauty-product-styles']),
 'ck-cre-caption-writer': dict(run=[R_PROD, R_POST],

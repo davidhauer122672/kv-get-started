@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.14, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.15, 2026-12-27) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -7,7 +7,7 @@
 >    specialists (`ca-*`) are ON CALL. They have no schedule and do not post, spend or change accounts. The 51-bot staff,
 >    its KPIs and its grading are unchanged. Roster `system/agency/ROSTER.md`, handoffs `system/agency/PLAYBOOK.md`.
 > 2. Feed posts, Stories and Threads only from 6 PM to 6 AM ET. Replies all day.
-> 3. Every Facebook feed post on every Page is an avatar video; cartoon characters count. Page Stories: not settled
+> 3. Every Facebook feed post on every Page is an avatar video with a realistic character; cartoons do not count (line 13). Page Stories: not settled
 >    (David's own Story: line 11).
 > 4. Glow & Brow Lab TikTok: only 7 to 8 second videos (replaces the 61-second and longer lines for that channel only).
 > 5. No Story goes out silent.
@@ -35,6 +35,11 @@
 >    a new light outfit each day. No good video ready means no Story that day. Rules: top of `system/story/PROGRAM.md`. This ends
 >    Build Smart, Property Playbook, credentials, opportunity and CHECKLIST Story work wherever a plan or brief still names it.
 > 12. D-122 (Nubbin & Tock stopped) stays as written below. Proposals P-045 to P-049 are not decided by this entry.
+> 13. D-134 (David, Dec 27 2026: "I also don't like the cartoons that are being created, so let's omit and delete any rule or creation
+>    model that produces cartoons."): no new cartoons on any channel. No cartoon or 3D-animated characters, no objects with faces, no clay or
+>    drawn figures. Comparisons stay when they use realistic people or real objects. This wins over D-092, D-109 C1, every A01 and "duel"
+>    line, and the earlier yes to cartoons on Facebook. Numbers earned by cartoons are leads, not proof, for realistic videos.
+>    Scheduled posts and finished cartoon files stay as they are until David decides; nothing is deleted.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
@@ -60,7 +65,7 @@
 > (D-097), #ad bottom reels and the JL1 host test (D-087, no new pairs) stop now.
 > **C. The model (the course's own method: recreate a proven winner, double down, same video on every platform).**
 > Each page makes 3 videos a day, ranked by the scoreboard (D-108):
-> 1. NEW WINNER-FORMAT VIDEO: a new episode of our proven format (today: the cartoon duel series), new match-ups, new
+> 1. NEW WINNER-FORMAT VIDEO: a new episode of our proven format (until Dec 27 the cartoon duel series, now ended by D-134; realistic people or real objects only), new match-ups, new
 >    hook, same look and pacing as our best riser. Higgsfield, about 25 credits.
 > 2. DOUBLE DOWN: a one-change remake of the newest riser in own_risers.json (D-106), or a re-cut of our own clips.
 >    0-10 credits.
@@ -600,6 +605,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.15 | 2026-12-27 | D-134: no new cartoons on any channel; cartoon formats, prompts and lessons removed or put back to testing | David, Dec 27 5:16 PM (relayed from his project "amazon") |
 | 3.13 | 2026-12-27 | D-132: 12 working seats and 3 auditors, one inbox, seven working rules; in force once installed the same night | David, Dec 27 4:48 PM |
 | 3.12 | 2026-12-27 | D-131: audit team of 11 for all 83 agents, run by the Digital CEO in the nightly Decision Desk; one lesson list with owner, check and review day; sound level checked before queueing | David, Dec 27 12:50 PM |
 | 3.11 | 2026-12-27 | D-130: David's viral reference joined to the video standard (3 to 4 s picture change, 2 to 3 word captions, own words instead of copied scripts, selling videos ask near 30% and at the end) | David, Dec 27 12:19 PM |

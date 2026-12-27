@@ -18,6 +18,8 @@ PACKET format (written by ck-pro-prompt-eng into system/prompt_audit/packets/<ID
   "stills": [ {"n": 1, "prompt": "start-frame prompt"} ] }
 """
 import json, os, re, sys, hashlib, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import no_cartoons
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STAMPS = os.path.join(HERE, 'prompt_audit', 'stamps')
@@ -52,6 +54,10 @@ def risky(rx, text):
         before = (text[max(0, m.start() - 40):m.start()]).lower()
         if not re.search(r'\b(no|not|without|never|nothing|free of)\b[^.]*$', before): return True
     return False
+
+def cartoon(text):
+    """D-134: the prompt asks for a cartoon look ("no cartoon look" is fine)."""
+    return risky(no_cartoons.WORDS, text)
 
 def words(s): return len(re.findall(r"[A-Za-z0-9+']+", s or ''))
 def sha(s): return hashlib.sha256((s or '').strip().encode()).hexdigest()
@@ -102,11 +108,13 @@ def audit(p):
         for rx, why in BLOCK_TERMS:
             for field, txt in (('line', line), ('on_screen', c.get('on_screen', '')), ('prompt', prompt)):
                 if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')
+        if cartoon(prompt): block.append(f'clip {n}: asks for a cartoon; no new cartoons on any channel (D-134)')
         for rx, why in RISK_TERMS:
             if risky(rx, prompt): fix.append(f'clip {n}: {why}')
         if SUPP.search(line + ' ' + (c.get('on_screen') or '')) and '#ad' not in (c.get('on_screen') or '').lower() and c.get('role') in ('product', 'soft_cta'):
             fix.append(f'clip {n}: supplement line without #ad on screen')
     for s in p.get('stills', []):
+        if cartoon(s.get('prompt', '')): block.append(f'still {s.get("n")}: asks for a cartoon; no new cartoons on any channel (D-134)')
         for rx, why in BLOCK_TERMS:
             if re.search(rx, s.get('prompt', ''), re.I): fix.append(f'still {s.get("n")}: {why}')
         for rx, why in RISK_TERMS:

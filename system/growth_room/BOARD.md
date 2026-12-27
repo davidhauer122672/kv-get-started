@@ -1,4 +1,6 @@
 # Action board (DONE needs proof: post link, live setting or changed number)
+**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones wait for his decision. Numbers from cartoon duels are leads, not proof, for realistic videos.
+
 | ID | Task | Owner | Due | Moves KPI | Proof that closes it | Status |
 |---|---|---|---|---|---|---|
 | G1 | US cue + send/question captions on the next swap posts | Growth Room | Dec 25 | 4, 7, 10 | edited Buffer posts, 24 h read | IN TEST (T1). Dec 25: 1 of 4 Marketing videos carried the cue (the only true duel). Dec 26: 0 of 4 reels carried the cue |

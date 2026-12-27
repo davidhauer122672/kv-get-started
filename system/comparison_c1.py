@@ -13,6 +13,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 C = json.load(open(sys.argv[1]))
+import os as _os; sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import no_cartoons; no_cartoons.require_realistic(C)  # D-134
 W, H, FPS = 1080, 1920, 30
 GF = '/usr/share/fonts/truetype/google-fonts/'
 EMO = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'

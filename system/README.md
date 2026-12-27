@@ -65,21 +65,12 @@ Luna = "Amy - Warm, Mature, Audiobook Narrator" (library, American). Claire = "S
 mature/confident). Pending David's approval. Use a Flash/Turbo model to save credits.
 
 ## Format upgrade (Dec 7, from 5,000-post ViralHunter export)
-Top format by far: animated "healthy vs unhealthy / swap this for this" cartoon food comparisons
-(nutri_balance_zone median 7.1M views, diet.xperts median 4.7M). No host, cartoon style = no AI label needed
-on Instagram, and only 1.75 credits per video.
-How to make one:
-1. Higgsfield GPT Image 2.6 Flare, 9:16, Medium, 2K. Prompt: "A clean grid illustration on a pure white
-   background: 5 rows and 2 columns ... each cell one cute glossy 3D cartoon food character ... no text, no logos.
-   Left column (happy): ... Right column (grumpy): ..." (see c01.json for the sleep example).
-2. Download the image to ~/Downloads, cut it into 10 tiles (equal 2x5 grid + white-background flood fill).
-3. python3 system/compare23.py config.json  (keys: title, hook, pairs[bad,bad_label,good,good_label,fact],
-   end_title, end_line, end_cta, handle, disclaimer, theme night|blush, tiles_dir).
-4. No emoji in on-screen text (font has none); facts must be mild and accurate ("linked to... in a small study").
+No new cartoons on any channel (David, Dec 27 2026, D-134). The cartoon food comparison recipe that stood here is
+removed; git history keeps it. Comparisons use realistic people or real objects, with the AI label.
 Daily mix at 3 posts per account:
-- Mind & Sleep Lab: 1 animated comparison, 1 Luna list (+CALM once approved), 1 Claire NAD+ (+ENERGY).
+- Mind & Sleep Lab: 1 realistic comparison, 1 Luna list (+CALM once approved), 1 Claire NAD+ (+ENERGY).
 - Glow & Brow Lab: 1 brow hook + Comment BROWS (brand product images only, no AI-faked results),
-  1 animated comparison (blush theme), 1 humor hook about beauty after 50 (no age claim).
+  1 realistic comparison, 1 humor hook about beauty after 50 (no age claim).
 Budget: about 70 credits/day for 9 posts (about 2,100/month); rest for retakes and December holiday pushes.
 
 ## Analytics automation (Dec 7)

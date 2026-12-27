@@ -1,7 +1,9 @@
 """Cut a 2-column x N-row cartoon grid on white into transparent PNG tiles.
 Usage: python3 cut_tiles.py grid.png out_dir left1,left2,... right1,right2,...
 """
-import sys, numpy as np
+import sys
+import os as _os; sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import no_cartoons; no_cartoons.require_realistic(None)  # D-134
+import numpy as np
 from PIL import Image
 from scipy import ndimage
 img=Image.open(sys.argv[1]).convert('RGB'); out=sys.argv[2]

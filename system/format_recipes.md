@@ -160,7 +160,7 @@ Produce ONLY formats whose library entry is tier "top" and "usable" in `python3 
 and qa_check.py blocks items without a usable top-tier format_id. Allowed now:
 | id | format | pages | proof | renderer |
 |----|--------|-------|-------|----------|
-| TF1 | Animated A-vs-B comparison series (G1 C1, 8-12 s, Team 1 or 2, send line) | GBL, MSL, CEC | own riser GBL_A01 (6.2k views/5 h, 70% watch) + nutri_balance_zone (median 7.1M) — library A01/A02 | c1 (or animated for 4-pair 20 s) |
+| TF1 | RETIRED Dec 27 2026: cartoon comparison series. No new cartoons (David, D-134) | - | - | - |
 | TF2 | Store-surprise brow stamp (BEAUTY R1) | GBL (counts as the 1-in-5 product demo) | thebrowshortcut 12.6M, 99x — B01-B04 | t1-style scenes + c1 overlays |
 | TF3 | Old way vs 2026 way (TRANSPLANT T1) | all, 1/page/day until the Dec 21 verdict | sitnstride.usa 15.7M, 99x — T01-T03 | t1 |
 | TF4 | Couple age-label humor (HEALTH R1) | MSL, CEC | katie_wellness_tips 75x / 72x — M01, M02 | broll-style clip + text build |
