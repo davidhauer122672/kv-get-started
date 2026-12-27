@@ -25,7 +25,7 @@ until David rules P-025. Queue them ending "Comment 1 or 2 👇" + the follow li
    Brief: tiktok_trends/2026-12-27.md (Run 00:15 UTC, #2).
    0l note (Dec 27 00:20 UTC): Boxing Day has passed; if 0l is still unbuilt, build it after 0n as "Returns-line run?" / "Brows done in 10 s? 1 or 2", 16 s, Dec 27-28, 10/12.
 
-0m. (Dec 27 00:20 UTC: proof up, agelessnora couch-sound-effects now 557.0K 99x+ 1 d; still not posted as the 16 s duel; build first for MSL Dec 27) (added 2026-12-25 15:15 UTC, score 11/12; MSL, next MSL TikTok slot today Dec 25 evening, else Dec 26 before 0j) MSL TikTok "Couch got you stuck?" / "Groan up or glide up? 1 or 2"
+0m. (Dec 27 03:20 UTC: still unbuilt; more proof, ariel.lee.glow "Asleep on the couch by 8pm? We're not lazy, we're just tired" 633.5K 99x+ 4 d; optional frame-1 hook "Asleep on the couch by 8?" / "Nap there or glide up? 1 or 2") (Dec 27 00:20 UTC: proof up, agelessnora couch-sound-effects now 557.0K 99x+ 1 d; still not posted as the 16 s duel; build first for MSL Dec 27) (added 2026-12-25 15:15 UTC, score 11/12; MSL, next MSL TikTok slot today Dec 25 evening, else Dec 26 before 0j) MSL TikTok "Couch got you stuck?" / "Groan up or glide up? 1 or 2"
    left/right duel, 16-20 s, 3 rounds (the length of our 8.8-10.9% full-watch posts). Joan labelled "Joan, 63 · AI character", no spoken age (P-022), no new cast.
    R1 after the big dinner: Team 1 sinks back and hauls up on the armrest with a cartoon creak; Team 2 scoots to the edge, feet under knees, leans forward, stands.
    R2 wrapping paper on the floor: bend from the waist vs hold the chair and bend the knees. R3 car exit: twist one leg out vs swing both legs out together.
