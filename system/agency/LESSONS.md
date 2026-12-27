@@ -46,4 +46,4 @@ One list for the whole studio. Every line has an owner, a check, an auditor and 
 ## Dropped (1)
 | id | since | lesson | where | owner | check | auditor | evidence | judged again |
 |---|---|---|---|---|---|---|---|---|
-| L-015 | 2026-12-27 | Keep re-cutting our two best brow duels: 7 to 8 seconds, text from frame one, music without voice. | Glow & Brow Lab TikTok | ca-short-cut | python3 system/agency/video_check.py FILE --gbl-tiktok; completion against fresh videos on Jan 5 | au-build | SOME: Our own results | Both source duels are cartoons. David, Dec 27: no new cartoons. Finished files stay as they are until he decides |
+| L-015 | 2026-12-27 | Keep re-cutting our two best brow duels: 7 to 8 seconds, text from frame one, music without voice. | Glow & Brow Lab TikTok | ca-short-cut | python3 system/agency/video_check.py FILE --gbl-tiktok; completion against fresh videos on Jan 5 | au-build | SOME: Our own results | Both source duels are cartoons. David, Dec 27: no new cartoons. Finished files are held, not deleted |

@@ -39,7 +39,7 @@
 >    model that produces cartoons."): no new cartoons on any channel. No cartoon or 3D-animated characters, no objects with faces, no clay or
 >    drawn figures. Comparisons stay when they use realistic people or real objects. This wins over D-092, D-109 C1, every A01 and "duel"
 >    line, and the earlier yes to cartoons on Facebook. Numbers earned by cartoons are leads, not proof, for realistic videos.
->    Scheduled posts and finished cartoon files stay as they are until David decides; nothing is deleted.
+>    Finished cartoon posts are held, never deleted (David, 5:29 PM ET: "Pull them all").
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
