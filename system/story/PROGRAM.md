@@ -390,7 +390,8 @@ followers; Content Monetization: invite-only, "Notify me" registered Dec 13).
 ## Standing rule: no silent Story, ever (David, Dec 23 2026: "The newest my story has no sound. Fix that")
 This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent part of the post-first rule (G-20261222-DAVID-FB-1).
 - Before posting, run `python3 system/story_sound_check.py FRAME...` on the exact files to upload. BLOCK = do not post them.
-- Voice (changed Dec 27): David's ElevenLabs "David Hauer" voice only. If it is out of reach, skip the day. No music-only panel.
+- Voice (David, Dec 27, 6:43 PM ET, "Yes, for every My Story"): his own voice, made on our cloud machine from his own recordings (steps in
+  the project files, my-story/tools/README.md, never in this repo), or his ElevenLabs voice when it is in reach. Neither available: skip the day.
 - `story_frame_check.py` still applies to voiced frames.
 - After posting, open the live Story, unmute it and confirm the sound plays before logging "posted".
 - ElevenLabs: Chrome was on a new, empty account on Dec 23. The right one lists the "David Hauer"
