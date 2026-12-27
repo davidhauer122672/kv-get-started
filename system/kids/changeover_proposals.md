@@ -319,3 +319,6 @@ MSL IG / GBL IG stay tier A (PROVEN duel series; GBL IG carries the night's top 
 - **Recommendation: WAIT** (rule 2 not met; re-judge after the Dec 28 Marketing team hand-over, as the Desk ruled Dec 22, 23 and 24; the D-120 (5) Dec 31 NT 50-view read follows).
 - **Coloring-book gate (D-089):** 0 readable subscribers, ~2 weekly views vs stage 1 (1,000 subscribers OR 250,000 views a week): not met; stage 0.
 - **Decision Desk 2026-12-25: WAIT** (rule 2 not met) -> governance D-121 (4).
+
+## 2026-12-26 Decision Desk: all proposals closed
+- Proposals #1-#12 (GBL Facebook Dec 15-21, GBL TikTok Dec 22-26): **REJECTED: stopped by David Dec 26 2026** (Compendium D-122; governance D-123 (6)). No channel is converted. No new proposal is written until David lifts the stop.

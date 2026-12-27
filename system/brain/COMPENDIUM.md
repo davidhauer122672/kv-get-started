@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.3, 2026-12-26) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.4, 2026-12-26) — LIVING DOCUMENT
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
@@ -553,6 +553,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.4 | 2026-12-26 | D-123: Decision Desk Dec 26 night: P-044 MSL YT hand-over line (Marketing 'One Move' sit-to-stand Short = best MSL Short; keep One Move nightly), MSL-YT-2 closed (amzn.to = Tyndale NLT credit line, no #ad for that exact line; other affiliate links need #ad), MSL-IG-1 Trial Reels after Dec 28 rejected (team owns the feeds), David FB birthday wish replies yes / ghost-written thank-you post no, David FB profile 'Realtor' line fixed, kids changeover #1-#12 REJECTED under D-122 | Digital CEO under D-110, Dec 26 |
 | 3.3 | 2026-12-26 | D-122: Nubbin & Tock content creation and posting stopped until David restarts it; nothing deleted; other brands unchanged | David, Dec 26 6:10 AM |
 | 3.2 | 2026-12-25 | D-121: Decision Desk Dec 25 night: P-043 GBL hand-over note (Marketing 'Brows gone by lunch?' step reel works on GBL; carousels/statics lose), D-109 B stays the Coastalkey feed rule and goes into the hand-over as the recommended team rule (David's playbook governs his team's posts; no Coastalkey edits), MSL-IG-1 Trial Reel HELD (counts as the night's feed post under D-117), kids #12 WAIT, memo Dec 25 option A | Digital CEO under D-110, Dec 25 |
 | 3.1 | 2026-12-24 | D-120: Decision Desk Dec 24 night: P-041 a dated Marketing draft holds a night (undated does not), P-042 hand-over note (Marketing snack-swap reel works on MSL; carousels/statics lose), P-038 blank-reach rule (48 h re-read, full-watch + likes, "reach: no data"), P-035 AI-label check reads YouTube Studio AI use (Buffer value a note), NT Dec 31 50-view gate as measurement only (channel decision stays with the Kids Studio / David's Dec 29 check; no new accounts), kids #11 WAIT | Digital CEO under D-110, Dec 24 |

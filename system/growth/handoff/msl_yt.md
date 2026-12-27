@@ -47,3 +47,7 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 
 ## Dec 28 hand-over baseline (G-20261225-MSL-YT-4; frozen)
 - 7 subs (YPP 7/500; 8 at the Dec 26 morning read), 3,645 views and 379 watch-min Dec 17-23, 0 audience comments, public top 4GXr2Y65N_c 971 / 124% viewed. About 60% of the Dec 17-23 views sat on now-unlisted host Shorts. First team check Jan 4: subs, Shorts views 7 d, first audience comment.
+
+## Decision Desk 2026-12-26 (D-123 (1) and (2); input only, Coastalkey edits no Marketing post)
+- Keep "One Move" Shorts as the MSL YT nightly format: your sit-to-stand Short (Buffer 6b2d81c861e424a9f8b85692, 4YeO3LJ8zpU) is the best MSL Short ever, 1,015 views / 8 likes at ~26 h (old best MSL_V03Y 968; plank One Move 366 at ~50 h; our duel Shorts 0-15).
+- Psalm story Shorts: the amzn.to link in the captions is Tyndale's required NLT credit line, so that exact line needs no #ad. Any other Amazon or affiliate link on YouTube needs "#ad / affiliate link". The Psalm Shorts are scored as their own family (G-20261226-MSL-YT-3), not against One Move.
