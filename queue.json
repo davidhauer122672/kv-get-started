@@ -14807,7 +14807,8 @@
    "2026-12-27 14:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. 0 replies (no IG, FB, TikTok or MSL YouTube comments in last 48 h). NT_E06 ok:hbrOjvd-5UI and NT_E07 ok:buffer recorded; NT_E08 stays on Buffer for Dec 29, pending; Nubbin & Tock posting stopped (D-122)",
    "2026-12-27 15:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. 0 replies (no IG, FB, TikTok or YouTube comments in last 48 h). NT_E08 stays on Buffer, pending; Nubbin & Tock posting stopped (D-122)",
    "2026-12-27 16:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. 0 replies (no IG, FB, TikTok or YouTube comments in last 48 h; IG Windsor cache ~5 h old). NT_E08 stays on Buffer, pending; Nubbin & Tock posting stopped (D-122)",
-   "2026-12-27 17:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. 0 replies (no IG, FB or TikTok comments in last 48 h; IG Windsor cache ~3 h old; YouTube comments unreadable, Windsor daily YouTube quota used up). NT_E08 stays on Buffer, pending; Nubbin & Tock posting stopped (D-122); no new cartoons (Dec 27)"
+   "2026-12-27 17:22 ET run: outside posting hours (6 PM-6 AM ET), nothing published. 0 replies (no IG, FB or TikTok comments in last 48 h; IG Windsor cache ~3 h old; YouTube comments unreadable, Windsor daily YouTube quota used up). NT_E08 stays on Buffer, pending; Nubbin & Tock posting stopped (D-122); no new cartoons (Dec 27)",
+   "2026-12-27 18:22 ET run (posting night Dec 27): inside posting hours but before the 7:15 PM GBL and 8:15 PM MSL windows, so nothing published; no CEC or other items due; Nubbin & Tock posting stopped (D-122); no new cartoons. 0 replies (no IG, FB or TikTok comments in last 48 h; IG Windsor cache ~7 h old; YouTube comments unreadable, Windsor daily YouTube quota used up)"
   ],
   "format_id": "NT-series",
   "hook_id": "NT-uhoh",
