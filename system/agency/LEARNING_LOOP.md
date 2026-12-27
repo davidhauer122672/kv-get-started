@@ -7,7 +7,8 @@ Four states: **idea**, **testing**, **rule**, **dropped** (with the reason).
 2. **Idea.** One change that might explain it. Trends start here: when the trend watch, the Spy or `adopt_next.md` shows something at
    three times normal views or more, it becomes an idea with a date and strength TREND.
 3. **Test.** One change at a time. The pass mark and the end date are written first (`pass_mark`).
-4. **Verdict**, by someone who did not make the video. A winner needs 4 posts a side and 200 views each, read at the same age.
+4. **Verdict**, by someone who did not make the video. A winner needs 4 posts a side, read at the same age.
+   For watch time, completion, comments or follows per view, each post also needs 200 views. For views, every post counts, flops too.
    Tests already running keep their own marks, such as the movement test to Jan 10.
 5. **Rule.** It gets an evidence line, an owner, a check that can fail it, an auditor and a day on which it is judged again.
    No evidence yet: strength JUDGEMENT.

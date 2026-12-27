@@ -32,7 +32,7 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 | `ck-int-doc-analyst` Document Analyst | Pick one document: did the notes catch every method in it? | the newest SRC file and its source | A method in the source that the notes skip without saying so |
 | `ck-int-video-analyst` Video Breakdown Analyst | Watch one reference: do the shot times and hook in the breakdown match? | system/viral/, the reference link | Shot times off by more than a second, or a guess written as seen |
 | `ck-int-trend-scout` Trend & Outlier Scout | Did a trend from the last 7 days reach a video while it was still rising? | system/spy/, system/spy/tiktok_trends/, system/spy/adopt_next.md | Trends listed for two weeks and none tried, or a trend with no date |
-| `ck-int-fact-checker` Research & Fact Checker | Take three claims from live posts: does the approved-facts source say the same? | approved facts list, live captions | A claim stronger than its source, or a claim with no source |
+| `ck-int-fact-checker` Research & Fact Checker | Take three claims it checked in our own posts: does the approved-facts source say the same? | approved facts list, live captions | A claim stronger than its source, or a claim with no source |
 
 ## TRELLIS (`au-plan`)
 | agent | question | where to look | failing looks like this |
@@ -41,7 +41,7 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 | `ck-str-plan-mgr` Editorial Planning Manager | Was the plan ready, and does each item name its reference and its goal? | system/brain/daily_plan.md | An item with no reference or no goal, or a plan that arrives after production starts |
 | `ck-str-portfolio` Page Portfolio Analyst | Does each channel have a current stage and a clear reason to exist? | system/channels/, page_identity.md | A channel with 14 days of no growth and no written decision |
 | `ck-str-funnel` Funnel Architect | Follow one post to its offer as a viewer: does every step work? | the live post, the offer page, checklists/urls.json | A dead step, a keyword that is not live, or a promise the next step does not keep |
-| `ck-str-calendar` Content Calendar Scheduler | Were all posts inside 6 PM to 6 AM ET, with no two teams in one slot? | posts_log.csv, Buffer | A post outside the hours, or a double booking |
+| `ck-str-calendar` Content Calendar Scheduler | Were all our own posts inside 6 PM to 6 AM ET, with no two teams in one slot? | posts_log.csv, Buffer | One of our posts outside the hours, or a double booking we caused (extra posts of Dec 27 were allowed by David) |
 | `ca-traffic` Schedule & Handoff Controller | Did each handoff between teams arrive and get an answer? | system/growth/handoff/, system/growth_room/handoff/ | A finished piece nobody picked up in 3 days |
 | `ca-showrunner` Series Showrunner | Does each episode give a reason to see the next one, and do follows show it? | series captions, follows per 1,000 views | Three episodes in a row under 1 follow per 1,000 views with no change to the ending |
 
@@ -50,10 +50,10 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 |---|---|---|---|
 | `ck-cre-lead` Creative Director | Is approved work holding people better than last month's? | average share watched, new posts against older ones | Approved pieces under the channel median three times in a row |
 | `ck-cre-script-mgr` Script Manager | Are script packets complete and on time: hook, beats, on-screen words, ending? | script packets, production log | Production has to guess a missing part |
-| `ck-cre-copy-mgr` Copy & Caption Manager | Is each caption new, correct and right for its platform? | last 10 captions | A reused caption, a wrong link line, or a missing required line |
+| `ck-cre-copy-mgr` Copy & Caption Manager | Is each of its captions new, correct and right for its platform? | last 10 captions of our own | A reused caption, a wrong link line, or a missing required line |
 | `ck-cre-hook-writer` Hook Writer | Do five recent hooks keep more people past 3 seconds than the channel median? | skip rate or 3-second hold by post | Skip rate above the median on three of five |
 | `ck-cre-scriptwriter` Short-Form Scriptwriter | Does the script hold one idea with the payoff early, in our own words? | last 5 scripts, STUDIO_REVIEW.md | Two ideas, a warm-up, or wording lifted from the reference |
-| `ck-cre-caption-writer` Caption & First-Comment Writer | Does the caption add something and ask for one thing? | last 10 captions, comments per 1,000 views | Two asks, no AI label, or an ask nobody answered in 10 posts |
+| `ck-cre-caption-writer` Caption & First-Comment Writer | Does the caption add something and ask for one thing? | last 10 captions of our own, comments per 1,000 views | Two asks, no AI label, or an ask nobody answered in 10 posts |
 | `ck-cre-cast-keeper` Cast & Persona Keeper | Is each host the same person in the last five videos? | stills of five videos next to the reference picture | Face, voice, age or room changes without a note |
 | `ca-brand` Brand Guardian | Would a stranger know three of our posts belong together? | covers and first frames of the last 9 posts per page | Two looks or two promises on one page |
 | `ca-listener` Viewer Voice Listener | Did real viewer words shape a video this week? | its reports, the week's scripts | A report with no quote from a real comment, or advice nobody could use |
@@ -76,11 +76,11 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 ## TRIPWIRE (`au-gate`)
 | agent | question | where to look | failing looks like this |
 |---|---|---|---|
-| `ck-qac-lead` Chief Compliance Officer | Did anything reach a channel that breaks a gate rule? | five live posts against BRAIN.md section 4 | One live post that breaks a rule it should have blocked |
+| `ck-qac-lead` Chief Compliance Officer | Did anything it approved reach a channel and break a gate rule? | up to five live posts it approved, against BRAIN.md section 4 | One live post it approved that breaks a rule |
 | `ck-qac-mgr` QA Manager | Does the checklist catch a known bad item? | a bad test item in a scratch copy, python3 system/qa_check.py | The bad item passes |
-| `ck-qac-health` Health & Supplement Claims Reviewer | Are health lines on five live posts careful, true and labelled? | live captions, approved facts | A cure, dose, result promise or missing education line |
-| `ck-qac-disclosure` Disclosure & Platform Policy Reviewer | Is the AI label on and readable for the whole video, on every platform? | five live posts and their platform label | A missing label, or an affiliate link with no #ad |
-| `ck-qac-original` Originality & IP Reviewer | Set a script beside its reference: are words, pictures and characters ours? | script and reference of two recent videos | A copied sentence, clip, voice or character |
+| `ck-qac-health` Health & Supplement Claims Reviewer | Are health lines on five posts it checked careful, true and labelled? | live captions, approved facts | A cure, dose, result promise or missing education line |
+| `ck-qac-disclosure` Disclosure & Platform Policy Reviewer | Is the AI label on and readable for the whole video, on every platform, in posts it checked? | up to five of them and their platform label | A missing label, or an affiliate link with no #ad |
+| `ck-qac-original` Originality & IP Reviewer | Set a script beside its reference: are words, pictures and characters ours? | script and reference of two recent Studio videos | A copied sentence, clip, voice or character |
 | `ck-qac-prompt-audit` Prompt Audit Gate | Did every paid generation carry a PASS stamp first? | system/prompt_audit/stamps/, credit ledger | Credits used on a prompt with no stamp |
 | `ca-privacy` Privacy & Public Repository Guard | Search the newest 20 commits: is there personal, sales or private data? | git log -p, public files | One name, address, private link or sales figure it did not report |
 | `ca-proof` Live Post Verifier | Recheck three posts it called live: are they live, right and complete? | the live posts | One "live" post that is missing, wrong or on the wrong channel |
@@ -88,10 +88,10 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 ## PORTHOLE (`au-reach`)
 | agent | question | where to look | failing looks like this |
 |---|---|---|---|
-| `ck-dis-lead` Head of Distribution | Did every due piece go out once, on the right channel? | posts_log.csv against Buffer | A missing, double or wrong-channel post |
+| `ck-dis-lead` Head of Distribution | Did every due piece of ours go out once, on the right channel? | posts_log.csv against Buffer | A missing, double or wrong-channel post |
 | `ck-dis-pub-mgr` Publishing Manager | Were failed posts retried and logged with the reason? | posts_log.csv error rows | An error row with no second try or no reason |
-| `ck-dis-ig-fb` Instagram & Facebook Publisher | Do Facebook posts all show a character on video, and do Instagram captions type the plan address? | last 5 posts on each | A still on Facebook, or "link in our bio" for the plan |
-| `ck-dis-tt-yt` TikTok & YouTube Publisher | Is Glow & Brow Lab TikTok 7 to 8 seconds only, and is the AI setting on for each YouTube Short? | Buffer lengths, isAiGenerated | A longer file on that TikTok, or the AI setting off |
+| `ck-dis-ig-fb` Instagram & Facebook Publisher | Do the Facebook posts it made all show a character on video, and do its Instagram captions type the plan address? | its last 5 posts on each | A still on Facebook, or "link in our bio" for the plan |
+| `ck-dis-tt-yt` TikTok & YouTube Publisher | Were its Glow & Brow Lab TikToks 7 to 8 seconds, and is the AI setting on for each of its YouTube Shorts? | its own posts: Buffer lengths, isAiGenerated | A longer file on that TikTok, or the AI setting off |
 | `ck-dis-community-mgr` Community Manager | Did real comments get an answer within a day? | comments of the last 3 days | A real question left alone for more than 24 hours |
 | `ck-dis-replier` Comment Responder | Do ten replies sound human, kind and different from each other? | last 10 replies | Two replies with the same wording, a link, or health advice |
 | `ck-dis-dm-ops` Keyword DM Operator | Does each live keyword send the right free item, and never a paid plan? | system/dm/dm_log.csv, checklists/urls.json | A dead keyword, a wrong item, or a paid plan sent free |
@@ -104,10 +104,10 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 | `cg-david-fb` Growth: David Hauer (personal brand) on Facebook Profile & Stories | Does the advice keep to David's own voice and facts, with nothing invented? | system/growth/reports/ | Words or experiences put in David's mouth |
 | `cg-gbl-fb` Growth: Glow & Brow Lab on Facebook Page | Did its avatar videos beat the Page's own median plays? | scorecard.md, Facebook plays | Two weeks under median with the same advice repeated |
 | `cg-gbl-ig` Growth: Glow & Brow Lab on Instagram | Do its picks bring follows as well as views? | follows per 1,000 views | Views up and follows flat for 14 days with no change to the ending |
-| `cg-gbl-tt` Growth: Glow & Brow Lab on TikTok | Is it judging the 7 to 8 second test fairly and on the main measure? | completion by post, STUDIO_REVIEW.md | A winner named before 4 posts a side and 200 views each |
+| `cg-gbl-tt` Growth: Glow & Brow Lab on TikTok | Is it judging the 7 to 8 second test fairly and on the main measure? | completion by post, STUDIO_REVIEW.md | A completion winner named before 4 posts a side and 200 views each |
 | `cg-gbl-yt` Growth: Glow & Brow Lab on YouTube | Is it leaving the stopped channel alone? | its last reports | Any request to make or post for the stopped channel |
 | `cg-msl-fb` Growth: Mind & Sleep Lab on Facebook Page | Which of its ideas went live, and what did each change? | approved.md, Facebook plays | Approved ideas with no result written after 7 days |
-| `cg-msl-ig` Growth: Mind & Sleep Lab on Instagram | Are night food swaps, our proven format there, used and still winning? | Instagram views against the median | The proven format is missing for a week, or it lost twice and nobody said so |
+| `cg-msl-ig` Growth: Mind & Sleep Lab on Instagram | Does it track whether night food swaps still win there, and pass that on to the Marketing team? | its reports, handoff/msl_ig.md, Instagram views against the median | The format lost twice and nobody said so (the Marketing team's own calendar is no fault of this agent) |
 | `cg-msl-tt` Growth: Mind & Sleep Lab on TikTok | Does it say plainly when TikTok numbers cannot be read? | its reports, Windsor | A zero reported where the reading failed |
 | `cg-msl-yt` Growth: Mind & Sleep Lab on YouTube | Are movement Shorts still ahead, counted apart from Psalms? | YouTube views and subscribers per Short | Psalms counted in the movement test, or no reading by the verdict date |
 

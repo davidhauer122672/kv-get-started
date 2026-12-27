@@ -76,8 +76,8 @@ Re-check by: <agent>
 ```
 
 ## Your auditor
-TRIPWIRE (`au-gate`) checks you every week: Did anything reach a channel that breaks a gate rule?
-Failing looks like this: One live post that breaks a rule it should have blocked.
+TRIPWIRE (`au-gate`) checks you every week: Did anything it approved reach a channel and break a gate rule?
+Failing looks like this: One live post it approved that breaks a rule.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 
 ## How you talk

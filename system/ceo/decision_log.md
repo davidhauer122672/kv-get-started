@@ -291,3 +291,4 @@
 | 2026-12-27 | CEO morning T-16 | DAVID-FB-4 profile line | CARRIED: personal profile outside this run's three-page scope; Desk to re-own (Story run) | morning prompt scope | Decision Desk |
 | 2026-12-27 | CEO morning T-16 | TT pins/privatize, GBL IG DM test, CEC UNWIND pause, MSL FB earnings, NT AI-use read, MSL-IG-5 pins | CARRIED: account switches collide with :22 runs in the shared Chrome | schedule overlap | next CEO morning Chrome run |
 | 2026-12-27 | CEO morning T-01 | priorities | (1) MSL plan bio-link fix in hand-over, (2) CHECKLIST pin + recap Story, (3) keyword DMs from tonight's Marketing posts | briefs/2026-12-27.md | Brain evening review, Story run, DM agent |
+| 2026-12-27 | Audit team correction (Claude, project thread) | G-20261221-MSL-TT-4, G-20261221-GBL-TT-3, D-123 (5) profile line | HELD, not carried out: account changes are David's | D-131; suggested by the Marketing team project's review of the audit team | David (blocked.md) |

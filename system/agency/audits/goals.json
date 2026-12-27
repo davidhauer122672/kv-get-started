@@ -1,0 +1,45 @@
+{
+ "about": "Five goal lines for the weekly audit page. The Decision Desk fills them in on Sunday. Public repo: no sales figures. direction: up, flat, down or unknown.",
+ "goals": [
+  {
+   "goal": "Monetization",
+   "measure": "Channels that meet a payout program's entry rules, and whether visits to the plan pages go up",
+   "direction": "unknown",
+   "why": "First reading is due in the Dec 27 Desk run",
+   "change": "None yet",
+   "read": "2026-12-27"
+  },
+  {
+   "goal": "Viewer awareness",
+   "measure": "Median views per post on each channel, this week against last week, same post age",
+   "direction": "unknown",
+   "why": "First reading is due in the Dec 27 Desk run",
+   "change": "None yet",
+   "read": "2026-12-27"
+  },
+  {
+   "goal": "Brand recognition",
+   "measure": "New follows per 1,000 views and combined followers, this week against last week",
+   "direction": "unknown",
+   "why": "First reading is due in the Dec 27 Desk run",
+   "change": "None yet",
+   "read": "2026-12-27"
+  },
+  {
+   "goal": "Advertising and marketing goals",
+   "measure": "Clicks from posts to our free guides and plan pages, and keyword comments. No paid ads run",
+   "direction": "unknown",
+   "why": "First reading is due in the Dec 27 Desk run",
+   "change": "None yet",
+   "read": "2026-12-27"
+  },
+  {
+   "goal": "Value to the Studio",
+   "measure": "Faults closed on time, lessons that became rules or were dropped, credits per finished video",
+   "direction": "unknown",
+   "why": "First reading is due in the Dec 27 Desk run",
+   "change": "None yet",
+   "read": "2026-12-27"
+  }
+ ]
+}

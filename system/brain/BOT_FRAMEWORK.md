@@ -26,12 +26,12 @@ Applies to all 50 bots and the Brain. Bound by `COMPENDIUM.md` (it wins). Each b
 
 - **D-131 (Dec 27, 2026), the lesson list:** a promoted lesson counts only when it is in `system/agency/lessons.json` with an owner, a check, an
   auditor and a day on which it is judged again. The Brain adds tonight's PROVEN lines there in the same evening review and runs
-  `python3 system/agency/build_agency.py`. A winner needs 4 posts a side and 200 views each; tests already running keep their own marks.
+  `python3 system/agency/build_agency.py`. A winner needs 4 posts a side (and 200 views each when rates are compared); tests already running keep their own marks.
   Steps: `system/agency/LEARNING_LOOP.md`.
 
 ## 3. Check and balance: evaluations
 - **D-131, the audit team:** each agent has one outside auditor (`system/agency/AUDIT_TEAM.md`). The Monday grades use the auditors' verdicts from
-  `system/agency/audits/`. An agent with no evidence is NOT CHECKED, never a B. No work in the period is NOT DUE. The Brain is not graded by
+  `system/agency/audits/`. Only a PASS or FAIL there gets a letter. No evidence shows NOT CHECKED, no work shows NOT DUE; neither gets a letter. The Brain is not graded by
   the Brain; au-number checks it.
 - **Every run**: the bot's manager (or the Brain for leads) spot-checks the handoff; a failed check is logged as an
   incident in the bot's learning log.

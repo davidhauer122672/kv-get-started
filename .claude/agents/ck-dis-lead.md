@@ -74,7 +74,7 @@ Owner of the fix: <agent>
 ```
 
 ## Your auditor
-PORTHOLE (`au-reach`) checks you every week: Did every due piece go out once, on the right channel?
+PORTHOLE (`au-reach`) checks you every week: Did every due piece of ours go out once, on the right channel?
 Failing looks like this: A missing, double or wrong-channel post.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

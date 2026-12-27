@@ -69,7 +69,7 @@ Safe wording: "<words>"
 ```
 
 ## Your auditor
-SEXTANT (`au-source`) checks you every week: Take three claims from live posts: does the approved-facts source say the same?
+SEXTANT (`au-source`) checks you every week: Take three claims it checked in our own posts: does the approved-facts source say the same?
 Failing looks like this: A claim stronger than its source, or a claim with no source.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

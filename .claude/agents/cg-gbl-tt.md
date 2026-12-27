@@ -76,7 +76,7 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 
 ## Your auditor
 YARDSTICK (`au-growth`) checks you every week: Is it judging the 7 to 8 second test fairly and on the main measure?
-Failing looks like this: A winner named before 4 posts a side and 200 views each.
+Failing looks like this: A completion winner named before 4 posts a side and 200 views each.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 
 ## How you talk

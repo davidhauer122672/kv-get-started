@@ -62,7 +62,17 @@ def audits():
         if x.get('verdict') not in VERDICTS: bad.append(f'{n}: verdict must be one of {VERDICTS}')
         if not day(x.get('date')) or not x.get('item') or not x.get('evidence'): bad.append(f'{n}: needs a date, an item and evidence')
         if x.get('verdict') == 'FAIL' and not (x.get('fix') and x.get('owner') and day(x.get('due')) and x.get('level') in ('minor', 'serious')): bad.append(f'{n}: a FAIL needs level, fix, owner and due date')
+        if x.get('agent') == 'dh-ceo' and x.get('closed') and x.get('closed_by') != 'au-lead': bad.append(f'{n}: only au-lead closes a fault of the CEO (closed_by)')
     return log, bad
+
+GOALS = ('Monetization', 'Viewer awareness', 'Brand recognition', 'Advertising and marketing goals', 'Value to the Studio')
+def goals():
+    G = json.loads(read('system', 'agency', 'audits', 'goals.json'))['goals']; bad = []
+    if [g.get('goal') for g in G] != list(GOALS): bad.append(f'goals.json: needs exactly these goals in this order: {", ".join(GOALS)}')
+    for g in G:
+        if g.get('direction') not in ('up', 'flat', 'down', 'unknown'): bad.append(f'goal {g.get("goal")}: direction must be up, flat, down or unknown')
+        if not day(g.get('read')) or not all(g.get(k) for k in ('measure', 'why', 'change')): bad.append(f'goal {g.get("goal")}: needs measure, read (date), why and change')
+    return G, bad
 
 def log_date(aid):
     d = {'ca': 'agency', 'cg': 'growth', 'ck': 'brain'}.get(aid[:2])
@@ -71,7 +81,7 @@ def log_date(aid):
     ds = re.findall(r'^-?\s*[(*]*(20\d\d-\d\d-\d\d)', open(f, encoding='utf-8').read(), re.M); return max(ds) if ds else None
 
 def main():
-    L, bad, due, drift = lessons(); log, b2 = audits(); bad += b2
+    L, bad, due, drift = lessons(); (log, b2), (G, b3) = audits(), goals(); bad += b2 + b3
     missing = [a for a in KNOWN if not os.path.exists(os.path.join(ROOT, '.claude', 'agents', a + '.md'))]
     bad += [f'no agent file: {a}' for a in missing]
     if bad: print('BROKEN RECORDS:\n- ' + '\n- '.join(bad)); sys.exit(1)
@@ -84,19 +94,25 @@ def main():
     tonight = [a for a in A if a['night'] == today.weekday()]
     unseen = [a for a in COVER if last.get(a, {'date': ''})['date'] <= week]
     quiet = [a for a in COVER if (log_date(a) or '') <= week]
+    seen = [last[a]['verdict'] for a in COVER if a not in unseen]; n = {v: seen.count(v) for v in VERDICTS}
+    keel = any(a['id'] == 'au-lead' for a in tonight) or any(x['agent'] == 'dh-ceo' and x['due'] <= today.isoformat() for x in openf)
     line = lambda x: f"- {'**LATE** ' if x in late else ''}`{x['agent']}` {x['item']}: {x['fix']} Owner {x['owner']}, due {x['due']} ({x['level']})."
     O = [f'# Studio audit, {today}', '', f"Tonight: {', '.join(a['name'] + ' (' + a['id'] + ')' for a in tonight)}.", '',
-         f'- Agents with an audit line in the last 7 days: {len(COVER) - len(unseen)} of {len(COVER)}', f'- Open faults: {len(openf)}, late: {len(late)}',
+         f'- Agents judged in the last 7 days: {n["PASS"] + n["FAIL"]} of {len(COVER)} (PASS {n["PASS"]}, FAIL {n["FAIL"]})',
+         f'- Not judged: NOT DUE {n["NOT DUE"]}, NOT CHECKED {n["NOT CHECKED"]}, no line yet {len(unseen)}. Only a PASS or FAIL gets a Monday grade', f'- Open faults: {len(openf)}, late: {len(late)}',
          f"- Lessons: {sum(l['state'] == 'rule' for l in L)} rules, {sum(l['state'] == 'testing' for l in L)} in test, {len(due)} due to be judged again",
          f'- Agents with no dated entry in their own learning log for 7 days: {len(quiet)} (a sign to look, not a fault)', '']
+    O += ['## The goals David set', '| goal | what we measure | direction | why | change the CEO made | read |', '|---|---|---|---|---|---|',
+          *[f"| {g['goal']} | {g['measure']} | {g['direction'] if g['read'] > week else 'NOT READ THIS WEEK'} | {g['why']} | {g['change']} | {g['read']} |" for g in G], '']
     if openf: O += ['## Open faults', *[line(x) for x in sorted(openf, key=lambda x: (x['level'] != 'serious', x['due']))], '']
     if due or drift: O += ['## Lessons that need attention', *[f'- {x}' for x in due + drift], '']
     O += ['## Verdicts of the last 7 days', '| agent | verdict | date | auditor | item | evidence |', '|---|---|---|---|---|---|',
           *[f"| `{a}` | {x['verdict']}{' (closed)' if x.get('closed') else ''} | {x['date']} | {x['auditor']} | {x['item']} | {x['evidence']} |" for a, x in sorted(last.items()) if x['date'] > week], '']
-    if unseen: O += ['## Not audited in the last 7 days', ', '.join(f'`{a}`' for a in unseen), '']
+    if unseen: O += ['## No audit line in the last 7 days', ', '.join(f'`{a}`' for a in unseen), '']
     O += ['## Nothing in their learning log for 7 days', ', '.join(f'`{a}`' for a in quiet) or 'none', '']
     out = '\n'.join(O)
     if '--write' in arg: open(os.path.join(H, 'audits', f'{today}.md'), 'w', encoding='utf-8').write(out)
+    if keel: print('FIRST: KEEL (au-lead) checks dh-ceo as a separate, fresh agent, before the Desk decides anything. See DECISION_DESK.md.\n')
     print(out)
     print('Audit list for tonight:\n' + '\n'.join(f"- {a['id']}: " + ', '.join(k for k, v in COVER.items() if v[0] == a['id']) for a in tonight))
 if __name__ == '__main__': main()

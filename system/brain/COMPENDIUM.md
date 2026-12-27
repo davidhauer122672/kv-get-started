@@ -21,8 +21,10 @@
 > 9. D-131 (David, Dec 27 2026: "build an audit team for every agent ... Coastalkey digital CEO oversees the audit"; "every learning
 >    will be actionable and enforceable"): 11 auditors (`au-*`) check all 83 agents, each once a week, inside the nightly Decision
 >    Desk; no new schedule. How: `system/ceo/AUDIT.md`. Lessons live in ONE list, `system/agency/lessons.json`, each with an owner, a
->    check, an auditor and a day on which it is judged again (`system/agency/LEARNING_LOOP.md`). A winner needs 4 posts a side and
->    200 views each; tests already running keep their own marks. Every PROVEN line goes into that list the same night.
+>    check, an auditor and a day on which it is judged again (`system/agency/LEARNING_LOOP.md`). A winner needs 4 posts a side
+>    (and 200 views each when rates are compared); tests already running keep their own marks. Every PROVEN line goes into that list the same night.
+>    The Decision Desk decides no deletion, account change, lifted stop, change to David's rules, or closed, renamed or converted
+>    channel: those are David's (`system/ceo/DECISION_DESK.md`, "Never"). This wins over D-110. au-lead checks the CEO as a separate agent.
 > 10. D-122 (Nubbin & Tock stopped) stays as written below. Proposals P-045 to P-049 are not decided by this entry.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more

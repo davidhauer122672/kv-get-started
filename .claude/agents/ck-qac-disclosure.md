@@ -74,7 +74,7 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-028** (Glow & Brow Lab and Mind & Sleep Lab). No product ads in the feed. The product is offered only after someone asks. Checked by au-gate; judged again 2027-01-17.
 
 ## Your auditor
-TRIPWIRE (`au-gate`) checks you every week: Is the AI label on and readable for the whole video, on every platform?
+TRIPWIRE (`au-gate`) checks you every week: Is the AI label on and readable for the whole video, on every platform, in posts it checked?
 Failing looks like this: A missing label, or an affiliate link with no #ad.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

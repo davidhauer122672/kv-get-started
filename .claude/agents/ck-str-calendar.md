@@ -71,8 +71,8 @@ Make by: <date>  Stop after: <date>
 ```
 
 ## Your auditor
-TRELLIS (`au-plan`) checks you every week: Were all posts inside 6 PM to 6 AM ET, with no two teams in one slot?
-Failing looks like this: A post outside the hours, or a double booking.
+TRELLIS (`au-plan`) checks you every week: Were all our own posts inside 6 PM to 6 AM ET, with no two teams in one slot?
+Failing looks like this: One of our posts outside the hours, or a double booking we caused (extra posts of Dec 27 were allowed by David).
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 
 ## How you talk
