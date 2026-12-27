@@ -47,3 +47,31 @@ Only the first is a true swap format. True side-by-side duels with many comments
 
 **Rejected from the coaches:** removing the AI line from captions; AI characters saying they take a product or sleep better; doses and prices.
 **Not known:** which countries our viewers are in (see G6).
+
+## Session 3, 2026-12-27
+**Studied:** 10 coach review videos (transcripts); the lesson intake had already read the other 5 of the 15 new ones. Stamp for next time: after
+Dec 26 20:58 UTC. Lesson spaces: 2 new trainings (Dec 26), already in SRC-025. ViralHunter: 5,078 videos of the last 10 days; 3 opened on Instagram.
+
+**Took from the coaches**
+1. Keep on-screen text in one spot, centered, off the face, never past the edge, and on screen until the last frame.
+2. When you double down on a hit, change the words on screen too. The same text on four versions tests nothing.
+3. One comment word per caption. Two different ones close together confuse people. Put the word in quotation marks.
+4. Swap "link in bio" for a comment ask. (We need a live keyword first; see Compendium Part 8.)
+5. If a clip runs long, cut it to about 15 seconds; more people finish it.
+6. Pages with some outliers do not need a new account. They need more variety, taken from proven videos.
+
+**Took from our own numbers**
+7. The night of Dec 26 had no duel and was flat: four reels, 53 to 185 Instagram views in 4 to 6 hours. One night, not proof: two short GBL
+   step reels of Dec 24 without tags did pass 1,000 (1,614 and 1,101).
+8. Short alone is not enough. The 14 s "Next episode" (120) and the 8 s "Brow pencil" (185) were short, but not duels. Early reads, so check them again at 24 h.
+
+**3 viral references (ViralHunter numbers, read Dec 27)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| smartlyhealthy, instagram.com/reel/DhLMAMOt8a_ | 170,965 views, 41x normal, 4.6 comments per 1k | "Part 2 coming, follow so you don't miss it" on screen near the end, and part 2 named in the caption. Built tonight as GR02 | An AI character saying "I've been there"; ache and stiffness claims; a keyword we do not have |
+| heymaggielane, instagram.com/reel/DhFic8Mp5U1 | 33,195 views, 9x, 17.3 per 1k | A caption that opens on a small night moment everyone knows (on the couch, looking for something). Ours: "You open the fridge. You close it. You open it again." | The product and its link; most comments are likely the keyword, not talk |
+| meeelllis, instagram.com/reel/DhQwtmCO2I8 | 33,847 views, 7x, 0.1 per 1k | A two-sided joke: "Normal people:" then the odd way. Ours: "Normal people: one snack. Me at 11 PM:" | The word "psychopaths", the product. It fails our comment bar, so take the joke shape only |
+True side-by-side reels with many comments are still rare: 5 of 5,078 matched the search at 3x or more, and none passed 0.1 comments per 1k.
+That search reads titles and summaries only, so it can miss some.
+**Rejected from the coaches:** telling people an AI character takes a product; "you won't get banned" as a reason to use before-and-after claims.
+**Not known:** whether a "Part 2" promise brings followers. The reference shows views and comments, not follows.
