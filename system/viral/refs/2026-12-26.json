@@ -68,7 +68,15 @@
    "interaction_score": 4019,
    "is_per_1k": 95.8,
    "age_d": 10,
-   "rank": 1
+   "rank": 1,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-109 B: the reference sells one named sunscreen with a LINK keyword; our feed version names no brand or product and the keyword sends the free winter routine; product only inside the DM after the viewer asks.",
+     "Keep 'daily SPF, even in winter' as an education line; drop 'they have more sunscreen ingredients' (unverified product comparison) and any 'protects/prevents' wording (Part 6.1)."
+    ]
+   }
   },
   {
    "id": "VH-1226-G2",
@@ -150,7 +158,15 @@
    "interaction_score": 502315,
    "is_per_1k": 29.8,
    "age_d": 2,
-   "rank": 2
+   "rank": 2,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-109 B: no heated-brush product, 'link in bio' or gift-for-mom sell in the feed; our line 'Every woman over 50 NEEDS this' leads to keyword BROWS for the free checklist.",
+     "Beauty wording only ('sleeker-looking', 'fuller-looking brows'); demo labelled 'AI-generated demo' (Part 6.1)."
+    ]
+   }
   }
  ],
  "MSL": [
@@ -284,7 +300,16 @@
    "interaction_score": 5661,
    "is_per_1k": 236.7,
    "age_d": 3,
-   "rank": 1
+   "rank": 1,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "Keep the recipe lines (no cream, no flour, no butter): food facts, not health claims.",
+     "Drop 'the chickpeas help your gut' (gut-benefit claim, not on the 6.2 list) and the per-bowl protein number (depends on the recipe as made); allowed instead: 'chickpeas bring fiber'.",
+     "'SOUP' keyword stays a free recipe, never 'with my Blueprint' product funnel (D-109 B)."
+    ]
+   }
   },
   {
    "id": "VH-1226-M2",
@@ -500,7 +525,16 @@
    "interaction_score": 29944,
    "is_per_1k": 247.7,
    "age_d": 14,
-   "rank": 3
+   "rank": 3,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "Hook 'Stop spiking your blood sugar' and 'it will not spike your blood sugar like regular toast' are blood-glucose health claims: not on the 6.2 list; small trials show chia/flax lower the after-meal glucose rise vs white bread (PubMed 23778782, 28000689) but results vary by person and 'will not spike' is absolute. Our version: 'Swap your morning white toast for a seed loaf' / 'no flour, lots of fiber'.",
+     "Drop 'gluten-free' only if any oats/flour are added; keep 'Seeds and eggs have fed people for centuries' (no claim).",
+     "General education, not medical advice, at the caption end."
+    ]
+   }
   },
   {
    "id": "VH-1226-M4",
@@ -648,7 +682,16 @@
    "interaction_score": 5341,
    "is_per_1k": 128.2,
    "age_d": 1,
-   "rank": 5
+   "rank": 5,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. 'Joan, 58 · AI-generated character'), never '68.' as a self-statement in on-screen lines, caption or voice.",
+     "No alcohol: herbal tea mug instead of wine (already in fit).",
+     "'what keeps me going' DM = free evening routine; no NAD+ or supplement line in feed (D-109 B)."
+    ]
+   }
   },
   {
    "id": "VH-1226-M6",
@@ -714,7 +757,15 @@
    "interaction_score": 66322,
    "is_per_1k": 305.5,
    "age_d": 10,
-   "rank": 6
+   "rank": 6,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "STRUCTURE ONLY",
+    "changes": [
+     "Course floor: no invented credentials. Our AI cast never says 'I'm an OB-GYN' or any medical title; keep only the word-card share format ('SLEEP', 'ENERGY', 'STRONG') and the 'send this to a friend' ask.",
+     "No menopause medical statements; cards are topics, not claims."
+    ]
+   }
   },
   {
    "id": "VH-1226-M7",
@@ -777,7 +828,15 @@
    "interaction_score": 12194,
    "is_per_1k": 51.7,
    "age_d": 2,
-   "rank": 7
+   "rank": 7,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. 'Joan, 58 · AI-generated character'), never 'I'm 58' / 'me. 59' in on-screen lines, caption or voice.",
+     "'Lift heavier / Run farther' -> 'Lift a little heavier / Walk a little farther' (no outcome claim, fits a 58 label); 'Sleep deeper' as a wish, not a promised result; no product in caption (D-109 B)."
+    ]
+   }
   },
   {
    "id": "VH-1226-M8",
@@ -845,7 +904,16 @@
    "interaction_score": 38589,
    "is_per_1k": 65.5,
    "age_d": 2,
-   "rank": 8
+   "rank": 8,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. 'Joan, 58 · AI-generated character'), never 'I'm 58' / 'me. 59' in on-screen lines, caption or voice.",
+     "Tick lines 'STRONGER GLUTES / BETTER BALANCE / BETTER POSTURE / STRONGER CORE' are promised results; use 'WORKS: legs / balance / posture / core' (chair sit-to-stand and balance work are well supported for older adults, PubMed 40188700, PMC4293702, but results are not promised per viewer).",
+     "Keep the beginner + safety line ('start slow, use a sturdy chair, check with your doctor if you have joint problems')."
+    ]
+   }
   },
   {
    "id": "VH-1226-M9",
@@ -923,7 +991,15 @@
    "interaction_score": 60628,
    "is_per_1k": 49.7,
    "age_d": 4,
-   "rank": 9
+   "rank": 9,
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1) + Part 5.2: the reference hook is a first-person age claim; our version shows the age only as the on-screen AI age label (e.g. 'Joan, 58 · AI-generated character'), never 'I'm 58' / 'me. 59' in on-screen lines, caption or voice.",
+     "'that's not my secret' DM = free daily routine only, no product (D-109 B); every dancer labelled AI; Xmas outfits stale after Jan 1."
+    ]
+   }
   }
  ],
  "rejected": [

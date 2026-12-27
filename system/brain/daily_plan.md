@@ -3559,3 +3559,12 @@ Follows per 1k: GBL IG 1.0, MSL FB 1.4, GBL FB 5.5, MSL IG 0.0, TT 0.0. Keyword 
 **Tests:** no running A/B (ab_score 0 pairs). Kids cells noise (<10), no verdict. **G5 (0 credits):** no open channel-night to Dec 27 (all held by Marketing posts; GBL duel files retired to the hand-over by the Growth Council); MSL_W22 / MSL_D22_FA22 / MSL_M22 stay first in line for any open night after the Dec 28 hand-over.
 **Not Sunday:** no money-path check (next Dec 27). **Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended).
 **Proposals to the Decision Desk:** P-044 (MSL YT hand-over note: keep One Move Shorts).
+
+## Improvement shift 2026-12-27 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:24 UTC, 50 min before start)
+Last D-117 night; every MSL/GBL channel-night tonight is held by Marketing posts except MSL YT (no pending YT item). Work went to proof and the Dec 28 hand-over.
+1. Fact checks (ck-int-fact-checker): compliance_check blocks on 9 of 11 refs in refs/2026-12-26.json and 5 of 7 in content_innovation_src025.json. Key changes: VH-1226-M3 blood-sugar hook -> 'swap white toast for a seed loaf' (not on 6.2; PubMed 23778782, 28000689); M1 gut/protein lines dropped; M6 OB-GYN = STRUCTURE ONLY (no invented credentials); M5/M7/M8/M9 + SRC025 age reveals -> AI age label only (D-112(1)); M8 result ticks -> 'WORKS: ...'; G1/G2 product out of feed (D-109 B).
+2. Research (ck-int-comp-mgr): formats_check --write: usable TOP beauty 24, health_msl 55, health_cec 1, animated 3, transplant 7, nad_dfy 3, longform 3; LF-B/D/F expire Dec 29. Dedupe: 0 duplicates from the 18 Dec 26-27 adds (14 older multi-entry shortcodes = known SPY+VH pairs and intentional cross-page twins).
+3. Polish (ck-cre-caption-writer, evening-review flag (a)): system/growth/handoff/post_holiday_captions.md: post-holiday captions/first comments for MSL_W22 x3, GBL_D22 x2, GBL_T22; queue.json not edited.
+4. QA (ck-qac-lead): frame-1 check: GBL_D22 files neutral (usable re-captioned); GBL_T22 burned 'Holiday photos... before the party' (0-credit re-overlay or skip); MSL_W22 files 'Holiday cookie raid / 12 Snack Duels of Christmas' on a Christmas set (skip till next December). Noted in the hand-over file.
+5. Validation: qa_check --queue 0 items today; --from 2026-12-22 22/22 PASS, 0 BLOCK; compendium in sync.
+For the evening review: 1 candidate lesson (ck-qac-lead: judge seasonal items by burned text and set, not caption only); the hand-over note may point the team to post_holiday_captions.md. 0 credits.

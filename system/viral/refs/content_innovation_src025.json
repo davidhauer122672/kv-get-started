@@ -43,7 +43,15 @@
    "format": "DFY long form: interview age reveal -> habit list",
    "length_s": 90,
    "status": "fresh",
-   "tier": "standard"
+   "tier": "standard",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1): the age reveal is shown only as the on-screen AI age label (e.g. 'Joan, 61 · AI-generated character') or said by the interviewer; the AI character never states her own age in a spoken line or caption.",
+     "Part 6.1: the 'secret' answer is habits only; no 'look younger', 'aging backwards' or result line credited to a product; the stranger's age guess is the hook, not a claim."
+    ]
+   }
   },
   {
    "id": "SRC025-LF-GRANDSON",
@@ -57,7 +65,15 @@
    "format": "DFY long form: interview age reveal -> habit list",
    "length_s": 90,
    "status": "fresh",
-   "tier": "standard"
+   "tier": "standard",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1): the age reveal is shown only as the on-screen AI age label (e.g. 'Joan, 61 · AI-generated character') or said by the interviewer; the AI character never states her own age in a spoken line or caption.",
+     "Part 6.1: the 'secret' answer is habits only; no 'look younger', 'aging backwards' or result line credited to a product; the stranger's age guess is the hook, not a claim."
+    ]
+   }
   },
   {
    "id": "SRC025-LF-DAUGHTER",
@@ -71,7 +87,15 @@
    "format": "DFY long form: interview age reveal -> habit list",
    "length_s": 90,
    "status": "fresh",
-   "tier": "standard"
+   "tier": "standard",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1): the age reveal is shown only as the on-screen AI age label (e.g. 'Joan, 61 · AI-generated character') or said by the interviewer; the AI character never states her own age in a spoken line or caption.",
+     "Part 6.1: the 'secret' answer is habits only; no 'look younger', 'aging backwards' or result line credited to a product; the stranger's age guess is the hook, not a claim."
+    ]
+   }
   },
   {
    "id": "SRC025-LF-STOREDUPES",
@@ -113,7 +137,16 @@
    "format": "long form street interview + store walk",
    "length_s": 100,
    "status": "expiring",
-   "tier": "standard"
+   "tier": "standard",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1): the age reveal is shown only as the on-screen AI age label (e.g. 'Joan, 61 · AI-generated character') or said by the interviewer; the AI character never states her own age in a spoken line or caption.",
+     "Part 6.1: the 'secret' answer is habits only; no 'look younger', 'aging backwards' or result line credited to a product; the stranger's age guess is the hook, not a claim.",
+     "D-109 B: any store picks stay out of the MSL/GBL feed (keyword DM only, after the viewer asks)."
+    ]
+   }
   },
   {
    "id": "SRC025-LF-TUXEDO",
@@ -127,7 +160,16 @@
    "format": "long form street interview + store walk",
    "length_s": 100,
    "status": "expiring",
-   "tier": "standard"
+   "tier": "standard",
+   "compliance_check": {
+    "by": "ck-int-fact-checker + ck-qac-health, improvement shift 2026-12-27 03 ET",
+    "status": "USABLE WITH CHANGES",
+    "changes": [
+     "D-112(1): the age reveal is shown only as the on-screen AI age label (e.g. 'Joan, 61 · AI-generated character') or said by the interviewer; the AI character never states her own age in a spoken line or caption.",
+     "Part 6.1: the 'secret' answer is habits only; no 'look younger', 'aging backwards' or result line credited to a product; the stranger's age guess is the hook, not a claim.",
+     "D-109 B: any store picks stay out of the MSL/GBL feed (keyword DM only, after the viewer asks)."
+    ]
+   }
   }
  ]
 }
