@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """unposted_inventory.py - list every approved, unposted Coastalkey feed item for the Dec 28 hand-over (read-only on the queue).
 
-Writes system/growth/handoff/unposted_files.md: one row per queue item whose platform status is still 'pending'
+Writes system/growth_room/handoff/unposted_files_auto.md: one row per queue item whose platform status is still 'pending'
 (id, page, channel, length, first caption line, format, cast, file URL, whether the same file already ran on another
 channel). With --check it also HEAD-checks video_url and video_url_alt (ck-pro-asset-lib KPI: 0 broken links).
 Never edits queue.json, never posts. Re-run at the hand-over; status changes after the run are not reflected.
@@ -73,7 +73,7 @@ def main():
            "", hdr] + rows + ["", f"{len(rows)} items" + (f"; broken links: {broken}" if a.check else "") + ".",
            (f"Seasonal wording (holiday/Christmas/party; the Christmas window ended Dec 25, Compendium Part 4.8): {', '.join(seasonal)}. "
             "Re-caption before posting after the holidays; the on-screen hook may also say 'holiday'.") if seasonal else ""]
-    p = os.path.join(ROOT, 'system', 'growth', 'handoff', 'unposted_files.md')
+    p = os.path.join(ROOT, 'system', 'growth_room', 'handoff', 'unposted_files_auto.md')  # one inbox since Dec 27; the old page keeps the answers
     open(p, 'w').write('\n'.join(out) + '\n')
     print(f"{len(rows)} items -> {p}" + (f"; broken links {broken}" if a.check else ''))
 

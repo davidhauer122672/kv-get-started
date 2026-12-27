@@ -4,6 +4,11 @@ balances ... Coastalkey digital CEO oversees the audit and makes all necessary S
 In this file "the Digital CEO" means the Coastalkey Studio CEO (`dh-ceo`), working through the Decision Desk at 10:13 PM ET.
 The "Marketing team: Digital CEO audit" at 4:41 AM ET is a different run: it alone passes or fails Buffer posts for the shared brands.
 
+## Seats
+With the 12 seats on (`python3 system/agency/staffing.py` says so), 3 auditors check 21 agents: each seat's own question and two of its duty questions a
+week, longest unseen first. "Division lead" below then means the seat, and a third failed round goes to the Studio CEO. An older id in
+this file means its seat (system/agency/ROSTER.md, "Old name, new seat"). `audit_run.py` reads old log lines the same way.
+
 ## First: who checks the CEO
 The Decision Desk is the CEO's own run, so KEEL (`au-lead`) works as a separate, fresh agent and writes its line before the Desk decides
 anything. This happens every Sunday and on any night a fault of `dh-ceo` is due. The Desk may add a `"reply"`, never edit the line, and

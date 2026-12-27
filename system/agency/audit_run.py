@@ -8,6 +8,9 @@ import datetime as dt, glob, json, os, re, sys
 from zoneinfo import ZoneInfo
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(H, '..', '..')); sys.path.insert(0, H)
 from audit_team import A, COVER
+import staffing as ST
+ALL_COVER = COVER
+A, COVER = ST.auditors(A), ST.cover(COVER)
 arg = sys.argv[1:]
 today = dt.date.fromisoformat(arg[arg.index('--date') + 1]) if '--date' in arg else dt.datetime.now(ZoneInfo('America/New_York')).date()
 AUD = {a['id']: a for a in A}; KNOWN = set(COVER) | set(AUD)
@@ -19,7 +22,7 @@ def day(s):
     except (TypeError, ValueError): return None
 
 def lessons():
-    bad, due, L = [], [], json.loads(read('system', 'agency', 'lessons.json'))['lessons']
+    bad, due, L = [], [], ST.lessons(json.loads(read('system', 'agency', 'lessons.json'))['lessons'])
     if len({l.get('id') for l in L}) != len(L): bad.append('lessons: the same id is used twice')
     for l in L:
         n = l.get('id', '?'); gone = [k for k in KEYS if not l.get(k) and k != 'uses']
@@ -52,7 +55,7 @@ def lessons():
     return L, bad, due, drift
 
 def audits():
-    bad, log = [], json.loads(read('system', 'agency', 'audits', 'log.json'))['lines']
+    bad, log = [], ST.log(json.loads(read('system', 'agency', 'audits', 'log.json'))['lines'], ALL_COVER)
     for i, x in enumerate(log, 1):
         n = f'audit line {i} ({x.get("agent")})'
         if x.get('agent') not in KNOWN: bad.append(f'{n}: unknown agent'); continue
@@ -74,7 +77,8 @@ def goals():
         if not day(g.get('read')) or not all(g.get(k) for k in ('measure', 'why', 'change')): bad.append(f'goal {g.get("goal")}: needs measure, read (date), why and change')
     return G, bad
 
-def log_date(aid):
+def log_date(aid, one=False):
+    if ST.ON and len(ST.SEATS.get(aid, {}).get('merged', [])) and not one: return max(filter(None, (log_date(m, True) for m in [aid, *ST.SEATS[aid]['merged']])), default=None)
     d = {'ca': 'agency', 'cg': 'growth', 'ck': 'brain'}.get(aid[:2])
     f = os.path.join(ROOT, 'system', d or '', 'learning', aid + '.md')
     if not d or not os.path.exists(f): return None
@@ -86,9 +90,14 @@ def main():
     bad += [f'no agent file: {a}' for a in missing]
     if bad: print('BROKEN RECORDS:\n- ' + '\n- '.join(bad)); sys.exit(1)
     last = {}
+    week = (today - dt.timedelta(days=7)).isoformat(); rank = {'FAIL': 3, 'PASS': 2, 'NOT CHECKED': 1, 'NOT DUE': 0}
     for x in log:
-        if x.get('agent') in KNOWN and day(x.get('date')) and x['date'] >= last.get(x['agent'], {'date': ''})['date']: last[x['agent']] = x
-    week = (today - dt.timedelta(days=7)).isoformat()
+        if x.get('agent') not in KNOWN or not day(x.get('date')): continue
+        old = last.get(x['agent'], {'date': '', 'verdict': 'NOT DUE'})
+        # a seat has several duties: within the week its worst real verdict counts, so an idle duty never hides a fault
+        if ST.ON and x['date'] > week and old['date'] > week: new = rank.get(x['verdict'], 0) >= rank.get(old['verdict'], 0)
+        else: new = x['date'] >= old['date']
+        if new: last[x['agent']] = x
     openf = [x for x in log if x.get('verdict') == 'FAIL' and not x.get('closed')]
     late = [x for x in openf if x['due'] < today.isoformat()]
     tonight = [a for a in A if a['night'] == today.weekday()]

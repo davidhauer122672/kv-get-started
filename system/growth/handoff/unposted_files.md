@@ -1,3 +1,18 @@
+# Closed on Dec 27, 2026: put finished pieces in system/growth_room/handoff/
+One inbox from now on: system/growth_room/handoff/, each item with file, length, captions and use dates. The Marketing team answers within 24
+hours: TAKEN, RETURNED or NO. The channel notes in this folder (cec_fb.md, gbl_*.md, msl_*.md) stay in use. The list below is kept as history.
+
+## Answers of the Marketing team on this list (Dec 27, 2026)
+| answer | items | why |
+|---|---|---|
+| TAKEN as spares, after their Dec 28 audit | GBL_W22, GBL_D22, MSL_D22 (Instagram, Facebook, TikTok), MSL_R09D22, and all four GR02 files | They repaired the quiet sound, cut the "comment BROWS" and "comment 1 or 2" end cards, and removed a wrong first frame on three |
+| RETURNED | GBL_F03 Facebook | Sound too quiet. Send it again after Jan 4 |
+| NO | GBL_W22_TI22, GBL_D22_TI22, GBL_F03_TI22 | Glow & Brow Lab TikTok takes 7 to 8 seconds only |
+| NO | GBL_T22, MSL_W22 (all three) | Christmas or holiday words burned into the picture |
+| NO | MSL_F14, both | Already ran on YouTube; one shot held for 10 seconds |
+| NO | MSL_M22 | Not a side view, and the face shows |
+| NO | GR01, both | 62 seconds |
+
 # Coastalkey approved, unposted feed items (for the Dec 28 hand-over)
 Generated 2026-12-26 08:18 UTC by `python3 system/growth/unposted_inventory.py --check` from queue.json (items dated >= 2026-12-20, platform status 'pending'). Read-only: nothing here was posted, edited or moved.
 Every item passed qa_check when queued, carries the AI label and has no #ad/product/link in the caption (D-109 B).
