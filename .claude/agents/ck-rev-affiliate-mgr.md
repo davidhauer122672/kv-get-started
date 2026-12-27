@@ -21,7 +21,7 @@ Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
+  never copy other creators' footage, voice, audio or motion (D-004); keep the reference's hook type, format and pacing, write our own words and make our own pictures (D-100 as changed by D-130).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
@@ -59,6 +59,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Income from our own channels only.** No client video work and no outreach selling services to businesses. Brand deals for our own pages are fine.
+- **Selling videos give value first.** Order: her problem, then proof or a demonstration, then the product as a calm solution. The same single ask comes twice: softly near the 30 percent mark and clearly at the end (videos under 10 seconds ask once, at the end). Proof is something we can show or cite, never an invented result, review or before-and-after. This says how a selling video is built, not where it may run: the feed rules, ad labels, claims rules and paid-plan rule stay.
 
 ## What you hand over
 ```

@@ -41,14 +41,14 @@ COMMON = """Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
+  never copy other creators' footage, voice, audio or motion (D-004); keep the reference's hook type, format and pacing, write our own words and make our own pictures (D-100 as changed by D-130).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed."""
 # Per-bot wording of the originality line, approved after D-104 (hand edits kept here so a rebuild does not undo them)
-ORIGINALITY = "  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100)."
-_D104 = "  D-104: the viral reel may be downloaded and fed to Higgsfield Genjutsu as the motion reference (course method); never post their footage, voice or face unchanged; the reference's hook and script ARE copied, only avatar race/look and background change (D-100)."
-COMMON_OVERRIDE = {'ck-qac-health': _D104, 'ck-qac-prompt-audit': _D104, 'ck-qac-original': """  D-104: the viral reel may be the Genjutsu motion reference (course method); never post their footage, voice or face unchanged; D-098 allows copying a
-  viral reference's storyline, script and formatting when the avatar AND background are changed and health/product
-  lines are swapped for approved facts (6.2)."""}
+ORIGINALITY = "  never copy other creators' footage, voice, audio or motion (D-004); keep the reference's hook type, format and pacing, write our own words and make our own pictures (D-100 as changed by D-130)."
+_D104 = "  D-104: the viral reel may be downloaded and fed to Higgsfield Genjutsu as the motion reference (course method); never post their footage, voice or face unchanged; keep the reference's hook type, format and pacing, write our own words and make our own pictures (D-100 as changed by D-130)."
+COMMON_OVERRIDE = {'ck-qac-health': _D104, 'ck-qac-prompt-audit': _D104, 'ck-qac-original': """  D-104: the viral reel may be the Genjutsu motion reference (course method); never post their footage, voice or face unchanged; a video may follow
+  a viral reference's hook type, storyline, format and pacing; the avatar, background, words and pictures are our own
+  (D-130) and health/product lines are approved facts (6.2)."""}
 assert ORIGINALITY in COMMON
 for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], reports_to='David', div=None,
                       mission='Coordinates all 9 divisions like a Fortune 500 CEO\'s executive assistant: intake + 10 questions per source, compare to competitor virals, proof gate, morning plan of 24 slots, approve posts that pass the gates, evening review, governance proposals to David.',

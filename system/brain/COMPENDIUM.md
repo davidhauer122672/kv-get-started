@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.10, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.11, 2026-12-27) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -232,18 +232,19 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
   (`interaction_ask`: comment / follow / save / share + the reason) carried by the caption and on-screen text. qa_check
   blocks new items missing `hook_id`, `emotion`, `interaction_ask` or `perfection_check`. Finding the highest-interaction
   viral videos in our niches is a daily job (the Spy run ranks by comments, shares and saves per 1,000 views, D-076).
-- **Video standard (D-128, David Dec 27, every video, every channel):** vertical 9:16 at 1080x1920 or larger, MP4, H.264,
-  30 fps, clean sound; hook in the first 1 to 3 s with no warm-up; no dead air and something new to see about every 3 to 6 s;
-  burned-in captions always; one idea with the payoff shown or teased early; a length people finish; a close that earns a
-  rewatch, save, comment or next video; one master with small changes per platform; no other platform's watermark; works
-  muted. It wins over older pace and caption lines. A recreate (rule 5) that lacks captions gets them. Glow & Brow Lab TikTok
-  stays 7 to 8 s. Details: `system/agency/VIDEO_STANDARD.md`; file check: `system/agency/video_check.py`.
+- **Video standard (D-128 and D-130, David Dec 27, every video, every channel):** vertical 9:16 at 1080x1920 or larger, MP4,
+  H.264, 30 fps, clean sound; hook in the first 1 to 3 s that works muted; the picture changes about every 3 to 4 s; captions
+  always burned in, 2 to 3 words at a time; one idea and a feeling, payoff shown or teased early; a length people finish; a
+  close that earns a rewatch, save, comment or next video; locked series look; our own words and pictures; AI label; no other
+  platform's watermark. Selling videos: problem, proof or demo, calm solution, the same single ask near 30% and at the end.
+  It wins over older pace, caption and copying lines. The Dec 22 posting volume and D-109 B are unchanged. Glow & Brow Lab
+  TikTok stays 7 to 8 s. Details: `system/agency/VIDEO_STANDARD.md`; file check: `system/agency/video_check.py`.
 - Pain point + solution (**D-072**, David Dec 13): every video names one everyday pain point (feeling words, no disease) and gives
   its solution inside the total script length: pain stated by 3 s in short form (the hook) or in the first 25% of long form;
-  solution fully delivered before the CTA; the solution answers that exact pain; recipe/TOF videos included (no product).
+  solution fully delivered before the final CTA (a soft mention near 30% is allowed in selling videos, D-130); the solution answers that exact pain; recipe/TOF videos included (no product).
 1. Length follows the sources (**D-051**, David Dec 13; D-032's fixed 23 s is aborted): a video that models a measured
    winner (`length_s` in formats_library, ViralHunter or course reference) runs that winner's length (+/- 1 s, D-048);
-   with no measured reference, **7-10 s** for a one-idea duel and **15-60 s** for a tip, avatar or movement video (D-128)
+   with no measured reference, **7-10 s** for a one-idea duel and **13-45 s** for a tip, avatar or movement video (D-130)
    (facelessaipages: 7 s clips + long caption; Digital Creator Bundle: ~10 s, text
    readable in ~7 s). No padding with extra beats and no cutting a winner short. Long form (D-024, D-050) is separate: 1:00-2:40 min, built from 8 s clips at 1.15x
    (skill `ck-longform-scripts`). Carousels: 5 slides, 1080x1350.
@@ -255,7 +256,7 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
    still doesn't count). "Read caption 👇" cue in the last 2-3 s of middle and bottom posts.
 5. Copy rule (D-100, David Dec 17; replaces D-098): every MSL/GBL short video recreates ONE named viral reference
    (skill `ck-viral-recreate`): same length (+/- 1 s), beats, shot order, framing, camera, text style and positions,
-   pacing, cut rhythm, script and sales move. Change only the avatar (race/look; our labeled cast) and the background;
+   pacing, cut rhythm and sales move. The words are our own (D-130). Change the avatar (race/look; our labeled cast) and the background;
    health/product lines become approved facts (6.2). Mandatory in every video: hook on frame 1, an emotional and
    psychological grip (`psych_trigger`), the pain made apparent and its solution inside the video, and a selling CTA.
    References (D-101): any interaction-qualified library entry that is fresh or expiring (standard tier included), or our own
@@ -323,8 +324,8 @@ structure or offer; TOP still needs the views/outlier bar above. Structure only,
   that account 7 days and tell David.
 ### 6.5 Originality (D-004)
 - Our own cast and our own renders. Never another creator's footage file, voice, music stems, face or characters, and
-  never their video as a motion driver (D-004). A viral reference is recreated close to one-to-one, script included,
-  with only the avatar (race/look) and background changed (D-100); health/product lines are swapped for approved facts. Never reuse
+  never their video as a motion driver (D-004). A viral reference's hook type, format and pacing are followed
+  closely; the avatar, background, words and pictures are our own (D-100 as changed by D-130); health/product lines are approved facts. Never reuse
   our own caption twice. Close modeling (D-048): a proven video's format may be recreated one-to-one (hook structure,
   pacing, shot order, text placement, length) with our own niche angle, cast, renders, wording and platform audio.
 - No real person's likeness; no retailer or brand names in hooks other than our own product's.
@@ -581,6 +582,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.57 | 2026-12-18 | D-106: full link coverage pass (SRC-020), ck-emotional-ladder-story, ck-content-funnel-mix | David, Dec 18 6:41 AM |
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
+| 3.11 | 2026-12-27 | D-130: David's viral reference joined to the video standard (3 to 4 s picture change, 2 to 3 word captions, own words instead of copied scripts, selling videos ask near 30% and at the end) | David, Dec 27 12:19 PM |
 | 3.10 | 2026-12-27 | D-129: the studio review runs weekly; its steps and rulings are in system/agency/STUDIO_REVIEW.md | carries out D-127 (David) |
 | 3.9 | 2026-12-27 | D-128: video standard (file, hook, pace, captions, length, close) for every video; Part 4 length line widened | David, Dec 27 12:04 PM |
 | 3.8 | 2026-12-27 | D-127: the D-126 decision lists go to a Coastalkey Studio review, not to David | David, Dec 27 11:55 AM |

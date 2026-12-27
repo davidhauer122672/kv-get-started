@@ -5,6 +5,8 @@ description: Coastalkey D-100 method for building every Mind & Sleep Lab and Glo
 
 # Viral recreate (D-100, David Dec 17 2026 1:31 AM)
 
+> **Changed Dec 27 (D-130):** the format, hook type and pacing are still copied; the words and pictures are our own.
+
 David: our videos look nothing like the competitors' and get few views and little interaction. From Dec 18 every
 MSL/GBL video recreates ONE viral reference so closely that a viewer would recognise the format, pacing, script and
 sales move. Two things change: the avatar (race and look; our labeled AI cast) and the background. Everything else
@@ -36,9 +38,9 @@ Get the script from the video's captions/ViralHunter transcript; write it out in
 ## 3. Copy it (script packet)
 - Same length (+/- 1 s), same number of beats, same shot order, framing, camera moves, text positions, text style,
   cut rhythm, sound type, hook timing and CTA placement.
-- Script: keep the reference's lines and rhythm. Change words only where (a) a health or product statement must
-  become an approved fact (Compendium 6.2), (b) the product/keyword is ours, (c) a line names the other creator
-  or brand. Keep the pain line and the emotional turn word for word where they contain no claim.
+- Script (D-130, David Dec 27, replaces word-for-word copying): keep the reference's hook type, order, rhythm and emotional
+  turn, and write every line in our own words with one useful thing the reference does not have. Health and product
+  statements are approved facts (Compendium 6.2). Add "script" to copy_changes. Captions go on even if the reference has none.
 - Avatar: our labeled cast member of a different race/look than the reference person, same age band, same wardrobe
   style and energy. Background: a different room/location of the same kind (kitchen -> different kitchen).
 - Pain must be visible or spoken by 3 s; the solution is shown before the CTA; the CTA sells (keyword comment or

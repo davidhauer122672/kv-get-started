@@ -21,7 +21,7 @@ Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
+  never copy other creators' footage, voice, audio or motion (D-004); keep the reference's hook type, format and pacing, write our own words and make our own pictures (D-100 as changed by D-130).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)

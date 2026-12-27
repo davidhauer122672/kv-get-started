@@ -35,7 +35,7 @@ Write original hooks, scripts, captions and comments on proven structures.
 | `ck-cre-lead` | lead | **Creative Director**: Owns creative quality and originality; signs off scripts against the recipe, cast rules and page identity. | `ck-brain` | >= 50% avg watch on new posts |
 | `ck-cre-script-mgr` | manager | **Script Manager**: Turns each planned slot into a script packet: hook, beats, on-screen text timing, cover frame, Read-caption cue. | `ck-cre-lead` | packets 1 day ahead |
 | `ck-cre-copy-mgr` | manager | **Copy & Caption Manager**: Owns captions, TikTok variants, first comments (first_comment.md), titles, hashtags; fresh wording every time. | `ck-cre-lead` | 0 reused captions |
-| `ck-cre-hook-writer` | worker | **Hook Writer**: Writes 5 hook options per slot on the winning hook structure; recreates the reference's hook, changing only approved facts (D-100). | `ck-cre-script-mgr` | skip rate < 25% |
+| `ck-cre-hook-writer` | worker | **Hook Writer**: Writes 5 hook options per slot on the winning hook structure; keeps the reference's hook type and writes it in our own words with approved facts (D-130). | `ck-cre-script-mgr` | skip rate < 25% |
 | `ck-cre-scriptwriter` | worker | **Short-Form Scriptwriter**: Writes beat sheets (D-051 length) and text builds (hook -> tension -> payoff -> CTA). | `ck-cre-script-mgr` | on-time packets |
 | `ck-cre-caption-writer` | worker | **Caption & First-Comment Writer**: Writes captions with AI label, #ad/doctor/education lines as required, keyword CTA, follow-first line. | `ck-cre-copy-mgr` | 0 compliance bounces |
 | `ck-cre-cast-keeper` | worker | **Cast & Persona Keeper**: Maintains cast.md bibles (look, wardrobe, setting, voice); keeps every character consistent and labeled AI. | `ck-cre-lead` | consistency score >= 90% |
@@ -64,7 +64,7 @@ Nothing ships that breaks a rule, a fact or a platform policy.
 | `ck-qac-prompt-audit` | manager | **Prompt Audit Gate**: Audits every Google Flow and Higgsfield prompt before it is sent: each video must state a pain point and its solution inside the script length, script fidelity, compliance, render risks, keyword CTA and cost; only PASS-stamped prompts are submitted (D-072). | `ck-qac-lead` | 100% of submitted prompts stamped; 0 videos without pain + solution |
 | `ck-qac-health` | worker | **Health & Supplement Claims Reviewer**: Checks health/NAD+/magnesium copy: approved facts only, #ad + doctor line, education footer, no treats/cures/doses/prices. | `ck-qac-mgr` | 0 claim violations |
 | `ck-qac-disclosure` | worker | **Disclosure & Platform Policy Reviewer**: AI labels on every platform, affiliate disclosures, TikTok branded-content rule, YouTube policy skips. | `ck-qac-mgr` | 100% labeled |
-| `ck-qac-original` | worker | **Originality & IP Reviewer**: Confirms no copied footage files, voices, faces, characters, music stems or motion drivers from other creators; scripts and storylines may be copied under D-098 (avatar + background changed). | `ck-qac-mgr` | 0 IP claims |
+| `ck-qac-original` | worker | **Originality & IP Reviewer**: Confirms no copied footage files, voices, faces, characters, music stems or motion drivers from other creators; format, hook type and pacing may follow a reference, words and pictures are our own (D-130). | `ck-qac-mgr` | 0 IP claims |
 
 ## Distribution & Community (DIS): 7 bots
 Publish everywhere on time and answer every real comment.

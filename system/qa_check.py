@@ -90,7 +90,7 @@ def check(it):
             pass
         ch = {c.lower() for c in (it.get('copy_changes') or [])}
         if not {'avatar', 'background'} <= ch: E.append('D-100: copy_changes must list avatar (race/look) and background')
-        if ch - {'avatar', 'background', 'facts', 'cta', 'language'}: E.append(f'D-100: only avatar and background change (plus approved facts/CTA); found {sorted(ch)}')
+        if ch - {'avatar', 'background', 'facts', 'cta', 'language', 'script', 'captions'}: E.append(f'D-100: only avatar, background, own words and captions change (plus approved facts/CTA; D-130); found {sorted(ch)}')
         for k in ('pain', 'solution', 'psych_trigger'):
             if not it.get(k): E.append(f'D-100: missing {k} (pain shown and solved inside the video; the psychological grip named)')
     claim_txt = FDA_LINE.sub('', txt)

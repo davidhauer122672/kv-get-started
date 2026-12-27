@@ -65,7 +65,7 @@ types passwords, never buys followers or engagement, never copies other creators
    credited to a product.
 4. Labels: AI label in the caption and set on every platform. Product posts start "#ad" and health product posts
    carry "Talk to your doctor before starting a supplement". Health posts end "General education, not medical advice."
-5. Craft: length per D-051 (measured winner length, else 7-10 s for a one-idea duel, 15-60 s for a tip, avatar or movement video), video standard D-128 (burned-in captions, change every 3-6 s, works muted), hook on frame 1, no freeze frames, "Read caption 👇" cue on middle and bottom posts,
+5. Craft: length per D-051 (measured winner length, else 7-10 s for a one-idea duel, 13-45 s for a tip, avatar or movement video), video standard D-128 and D-130 (burned-in captions of 2-3 words, picture change every 3-4 s, works muted, own words), hook on frame 1, no freeze frames, "Read caption 👇" cue on middle and bottom posts,
    cover frame planned, style copied from the referenced post (D-014, `page_identity.md`).
 6. Cast: the AI cast never claims to use or take a product ("for the link", never "what I use").
 7. Originality: our own wording, cast and motion (own or stock references only, D-004).

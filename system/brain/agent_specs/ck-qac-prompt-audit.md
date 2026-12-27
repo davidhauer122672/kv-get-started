@@ -24,7 +24,8 @@ script length.**
 - **Timing:**
   - The pain must be stated (spoken or on screen) inside the first 25% of runtime. In short form (8-24 s) it must be
     stated in the hook, by 3 s.
-  - The solution must be fully delivered before the CTA starts and before the video ends.
+  - The solution must be fully delivered before the final CTA starts and before the video ends. A selling video may carry one
+    soft mention near the 30% mark (tag that clip `soft_cta`, D-130); it repeats the same single ask.
   - A pain with no answer on screen, or an answer that gets cut off, is a BLOCK.
   - Measure runtime after the edit speed (1.15x on long form). Speech must fit each clip: at most 18 words per 8 s
     take, and spoken words / 2.6 must be no more than the clip length minus 0.5 s.

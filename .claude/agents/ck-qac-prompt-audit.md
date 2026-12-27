@@ -21,7 +21,7 @@ Operating rules (always binding):
   this role. Those go to the Brain as a proposal for David (system/brain/governance.md).
 - Only TOP-tier usable formats (system/formats_check.py) or our own risers are produced. Approved facts only; no
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
-  D-104: the viral reel may be downloaded and fed to Higgsfield Genjutsu as the motion reference (course method); never post their footage, voice or face unchanged; the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
+  D-104: the viral reel may be downloaded and fed to Higgsfield Genjutsu as the motion reference (course method); never post their footage, voice or face unchanged; keep the reference's hook type, format and pacing, write our own words and make our own pictures (D-100 as changed by D-130).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed.
 
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
@@ -65,7 +65,8 @@ script length.**
 - **Timing:**
   - The pain must be stated (spoken or on screen) inside the first 25% of runtime. In short form (8-24 s) it must be
     stated in the hook, by 3 s.
-  - The solution must be fully delivered before the CTA starts and before the video ends.
+  - The solution must be fully delivered before the final CTA starts and before the video ends. A selling video may carry one
+    soft mention near the 30% mark (tag that clip `soft_cta`, D-130); it repeats the same single ask.
   - A pain with no answer on screen, or an answer that gets cut off, is a BLOCK.
   - Measure runtime after the edit speed (1.15x on long form). Speech must fit each clip: at most 18 words per 8 s
     take, and spoken words / 2.6 must be no more than the clip length minus 0.5 s.
@@ -155,7 +156,8 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Video credits.** Use Higgsfield and Google Flow credits already paid for. When Higgsfield runs short, make it in Google Flow. Never wait for a top-up and never buy one.
 - **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
 - **Glow & Brow Lab TikTok: 7 to 8 seconds.** Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.
-- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds; the first picture and first line work muted; no warm-up or logo. The picture changes about every 3 to 4 seconds, no dead air. Captions always burned in: large, moving with the speech, 2 to 3 words at a time, key word in color, clear of buttons and faces. One idea, a feeling, the payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video. Same look, voice and caption style through a series. Our own words and pictures, never a light edit of someone else's video. Realistic AI people, scenes and voices carry the AI label on every platform. No other platform's watermark. Judge by first-3-second hold, average share watched and completion. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
+- **Selling videos give value first.** Order: her problem, then proof or a demonstration, then the product as a calm solution. The same single ask comes twice: softly near the 30 percent mark and clearly at the end (videos under 10 seconds ask once, at the end). Proof is something we can show or cite, never an invented result, review or before-and-after. This says how a selling video is built, not where it may run: the feed rules, ad labels, claims rules and paid-plan rule stay.
 
 ## What you hand over
 ```

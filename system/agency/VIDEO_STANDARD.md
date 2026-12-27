@@ -1,4 +1,4 @@
-# Video standard (David's rule, Dec 27, 2026)
+# Video standard (David's two messages of Dec 27, 2026: D-128 and D-130)
 For every video on every channel. Aim: people stay, finish, watch again and act, on a phone.
 Biggest levers: the first three seconds and readable captions.
 
@@ -8,13 +8,31 @@ Biggest levers: the first three seconds and readable captions.
 - Faces, words, products and the key action in the safe center. On TikTok: x 60 to 915, y 140 to 1590 (working numbers, see ca-short-cut).
 
 ## The edit
-1. **Hook, 0 to 3 s.** Open on the strongest picture, claim, result or line. No warm-up, logo, hello or set-up. Our own hook rule stays: words on frame 1.
-2. **Pace.** Cut pauses, filler and dead air. Jump cuts. Something new to see about every 3 to 6 s: new shot, angle, zoom, text or object. Never more than 6 s without one. Videos under 10 s change faster, and there a text change counts; in longer videos the picture itself must change (studio review, D-129).
-3. **Burned-in captions, always.** Short phrases or word by word, key words highlighted, clear of buttons and faces. A video without speech carries its story in on-screen text.
-4. **One main idea.** Show or tease the payoff early, then support it.
-5. **Length people finish.** Often 15 to 60 s; longer only when people stay. See the length table.
-6. **Sound with a purpose.** Quiet effects on cuts if they fit. A trending sound only from the platform's own library and only when it fits.
-7. **Close.** A reason to watch again, save, comment or see the next one. No long outro. End so it can loop.
+1. **Hook, 0 to 3 s.** Open with a bold true claim, a clear outcome, a question, the middle of a problem, or a picture that stops the thumb. The first frame and the first line work muted. No warm-up, logo, hello or set-up. Words on frame 1.
+2. **Pace.** The picture changes about every 3 to 4 s: new shot, angle, zoom or object. Talking heads change framing every 2 to 3 s and videos under 10 s change faster (studio review). New text alone does not count in videos over 10 s. No pauses, no filler, no still image held.
+3. **Captions carry the story, always burned in.** Large, high contrast, moving with the speech, 2 to 3 words at a time, one key word in color, clear of buttons and faces. The hook title and object labels may be longer: 7 words or fewer. A video without speech tells its story in on-screen text.
+4. **One idea and a feeling.** Curiosity, surprise, relief or a small tension, with the payoff shown or teased early.
+5. **Length people finish.** Often 13 to 45 s. See the length table.
+6. **Sound with a purpose.** Quiet effects on cuts if they fit. Put a popular sound in only when it fits and we may use it: from the platform's own library, added while posting there, or music we own.
+7. **Close.** A satisfying end or an open loop into the next video. One ask. No long outro.
+
+## Series and original work
+- One clear subject per page. Keep look, voice and caption style locked, and build numbered series.
+- Study videos with 3 times a page's usual views. Take the hook type, format and pacing. Write our own words, make our own pictures and add something useful. A light edit of someone else's video gets held back by the platforms.
+- Realistic AI people, scenes and voices are labeled on every platform. We keep our on-screen label on cartoons too.
+- More posts are not the goal here: the posting schedule David chose on Dec 22 stays.
+
+## Videos that sell
+1. Her problem, in her words.
+2. Proof or a demonstration: something we can show or cite. Never an invented result, review or before-and-after.
+3. The product as a calm solution.
+4. The same single ask twice: softly near 30 percent of the video, clearly at the end. In a 30 s video that is about second 9 and the last 4 s. Under 10 s, ask once, at the end.
+
+The early ask is a mention, not a pitch. The full answer still comes before the final ask. Where a selling video may run, ad labels,
+claims and the paid-plan rule are unchanged.
+
+## What we measure
+First-3-second hold, average share watched, completion. Then follows, visits and sales. Views alone decide nothing.
 
 ## One master, small changes
 Make one strong vertical master. Per platform change only what helps: a small length cut or another hook. Never carry another
@@ -26,7 +44,7 @@ platform's watermark. Keep each series in the same style. Watch it muted: does t
 | Glow & Brow Lab TikTok | 7 to 8 s only (David, Dec 27) |
 | Copy of a measured winner | the winner's length, 1 s either way (D-051) |
 | One-idea duel, no measured winner | 7 to 10 s |
-| Tip, avatar or movement video, no measured winner | 15 to 60 s, as short as the idea allows |
+| Tip, avatar or movement video, no measured winner | 13 to 45 s, up to 60 s when people stay |
 | Long form | 1:00 to 2:40, only while people stay |
 
 Still in force: the AI label, no silent Stories, paid plans stay paid, posting hours, avatar videos on Facebook, facts and claims.

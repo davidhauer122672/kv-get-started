@@ -13,7 +13,7 @@ PACKET format (written by ck-pro-prompt-eng into system/prompt_audit/packets/<ID
   "keyword": "RADIANT", "ad": true, "budget_credits": 260,
   "pain_point": "skin looks dull and tired by the afternoon",
   "solution": "a 3-step kitchen rice mask routine, plus NAD+ as one habit",
-  "clips": [ {"n": 1, "role": "pain|solution|hook|bridge|fact|product|cta|other", "duration_s": 8,
+  "clips": [ {"n": 1, "role": "pain|solution|hook|bridge|fact|product|soft_cta|cta|other", "duration_s": 8,
               "line": "spoken words or empty", "on_screen": "edit text or empty", "prompt": "full prompt text"} ],
   "stills": [ {"n": 1, "prompt": "start-frame prompt"} ] }
 """
@@ -104,7 +104,7 @@ def audit(p):
                 if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')
         for rx, why in RISK_TERMS:
             if risky(rx, prompt): fix.append(f'clip {n}: {why}')
-        if SUPP.search(line + ' ' + (c.get('on_screen') or '')) and '#ad' not in (c.get('on_screen') or '').lower() and c.get('role') == 'product':
+        if SUPP.search(line + ' ' + (c.get('on_screen') or '')) and '#ad' not in (c.get('on_screen') or '').lower() and c.get('role') in ('product', 'soft_cta'):
             fix.append(f'clip {n}: supplement line without #ad on screen')
     for s in p.get('stills', []):
         for rx, why in BLOCK_TERMS:

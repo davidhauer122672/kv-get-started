@@ -35,7 +35,7 @@ def check(path, tiktok):
         elif not -18 <= lufs <= -10: fix.append(f'loudness {lufs:.1f} LUFS; aim for about -14')
     cuts = [float(x) for x in re.findall(r'pts_time:([\d.]+)', run('ffmpeg', '-hide_banner', '-i', path, '-an', '-vf', "scale=270:-2,select='gt(scene,0.1)',showinfo", '-f', 'null', '-').stderr)]
     pts = [0.0] + cuts + [dur]; gap, at = max((b - a_, a_) for a_, b in zip(pts, pts[1:]))
-    if gap > 6: look.append(f'no clear cut from {at:.1f} to {at + gap:.1f} s: does something new appear there (text, zoom, object)?')
+    if gap > 4: look.append(f'no clear cut from {at:.1f} to {at + gap:.1f} s: does something new appear there (text, zoom, object)?')
     look.append('watch it muted: hook in the first 1 to 3 s, captions readable, text clear of buttons and faces, no other app\'s watermark, AI label')
     return fix, look, f'{w}x{h}, {dur:.2f} s, {fps:.0f} fps, {mbps:.1f} Mbps, {len(cuts)} cuts'
 

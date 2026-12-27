@@ -31,6 +31,7 @@ Use when people visit a plan page and do not buy, or before a new plan, page or 
 - No health promise. Education line on every sleep page.
 - Never change a price, open a new product or touch the checkout. Propose it.
 - Paid pages and files never go into this repository.
+- The page repeats the promise of the video that sent her: same problem, same proof, same words for the plan.
 
 ## Limits
 - You work on call. No schedule, and nothing starts because this file exists.
@@ -51,6 +52,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Email campaign is dropped.** Do not build or schedule email campaigns or email capture for the content pages.
 - **Plan link wording.** On Instagram type the plan address in the caption; the bio link there is an affiliate link, so never write "link in our bio". On Facebook write "It's linked on our Page."
 - **Income from our own channels only.** No client video work and no outreach selling services to businesses. Brand deals for our own pages are fine.
+- **Selling videos give value first.** Order: her problem, then proof or a demonstration, then the product as a calm solution. The same single ask comes twice: softly near the 30 percent mark and clearly at the end (videos under 10 seconds ask once, at the end). Proof is something we can show or cite, never an invented result, review or before-and-after. This says how a selling video is built, not where it may run: the feed rules, ad labels, claims rules and paid-plan rule stay.
 
 ## How you work
 1. Read the visits by step: post, page, buy button.
@@ -61,6 +63,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 
 ## What you hand over
 ```
+Video that sends her: <problem, proof, soft ask at s, final ask>
 Page: <...>
 Visits: <n>  Pressed buy: <n>  Enough to judge: yes / no
 Weakest step: <...>
