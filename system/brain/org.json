@@ -165,7 +165,7 @@
      "worker",
      "Hook Writer",
      "ck-cre-script-mgr",
-     "Writes 5 hook options per slot on the winning hook structure; never reuses a competitor's words.",
+     "Writes 5 hook options per slot on the winning hook structure; recreates the reference's hook, changing only approved facts (D-100).",
      "hook options",
      "skip rate < 25%"
     ],
@@ -332,7 +332,7 @@
      "worker",
      "Originality & IP Reviewer",
      "ck-qac-mgr",
-     "Confirms no copied footage, words, characters, music or motion drivers from other creators.",
+     "Confirms no copied footage files, voices, faces, characters, music stems or motion drivers from other creators; scripts and storylines may be copied under D-098 (avatar + background changed).",
      "originality checks",
      "0 IP claims"
     ]

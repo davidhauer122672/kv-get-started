@@ -42,7 +42,7 @@ script length.**
 3. **Compliance (Compendium Part 6 and 14):**
    - No treat, cure, heal, reverse or prevent, and no disease names.
    - No prices, doses or capsule counts.
-   - No first-person product use by the AI cast ("I take", "I use").
+   - First-person product lines by the AI cast are allowed (D-104); the AI label must be on screen, in the caption and on the platform.
    - No Botox, filler, facelift or "Korean lift" comparisons.
    - No "clinically proven" or "doctor recommended", no credentials, no store or brand names, and no real person's
      likeness or "in the style of <creator>".

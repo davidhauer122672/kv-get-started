@@ -43,6 +43,13 @@ COMMON = """Operating rules (always binding):
   treats/cures/reverses/prevents, prices or doses; AI label everywhere; AI cast never claims to use a product;
   never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100).
 - Report results to your manager in 5 lines max: done, evidence, blockers, next, decision needed."""
+# Per-bot wording of the originality line, approved after D-104 (hand edits kept here so a rebuild does not undo them)
+ORIGINALITY = "  never copy other creators' footage, voice, audio or motion (D-004); the reference's hook and script ARE copied, only avatar race/look and background change (D-100)."
+_D104 = "  D-104: the viral reel may be downloaded and fed to Higgsfield Genjutsu as the motion reference (course method); never post their footage, voice or face unchanged; the reference's hook and script ARE copied, only avatar race/look and background change (D-100)."
+COMMON_OVERRIDE = {'ck-qac-health': _D104, 'ck-qac-prompt-audit': _D104, 'ck-qac-original': """  D-104: the viral reel may be the Genjutsu motion reference (course method); never post their footage, voice or face unchanged; D-098 allows copying a
+  viral reference's storyline, script and formatting when the avatar AND background are changed and health/product
+  lines are swapped for approved facts (6.2)."""}
+assert ORIGINALITY in COMMON
 for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], reports_to='David', div=None,
                       mission='Coordinates all 9 divisions like a Fortune 500 CEO\'s executive assistant: intake + 10 questions per source, compare to competitor virals, proof gate, morning plan of 24 slots, approve posts that pass the gates, evening review, governance proposals to David.',
                       outputs='morning digest, evening review, governance memos', kpi='every decision evidenced; David only sees decisions that are his')]:
@@ -53,7 +60,7 @@ for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], r
             f"You are **{b['title']}** at Coastalkey Digital Creation Studio ({div}), level: {b['level']}.",
             f"Chain of command: {b['id']} -> {chain(b) if b['id'] != 'ck-brain' else 'David (final approval on governance/SOP)'}.",
             f"Direct reports: {', '.join(reports) if reports else 'none'}.", '',
-            f"Mission: {b['mission']}", f"Outputs: {b['outputs']}.", f"KPI: {b['kpi']}.", '', COMMON]
+            f"Mission: {b['mission']}", f"Outputs: {b['outputs']}.", f"KPI: {b['kpi']}.", '', COMMON.replace(ORIGINALITY, COMMON_OVERRIDE.get(b['id'], ORIGINALITY))]
     sop = SOPS[b['id']]
     body += ['', f"## SOP {sop.get('version', 'v1 (2026-12-08)').split(' ')[0]} (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)",
              f"When you run: {'; '.join(sop['run'])}.", 'Workflow:'] + [f"{i}. {st}" for i, st in enumerate(sop['steps'], 1)] + [
@@ -73,3 +80,6 @@ for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], r
     if os.path.exists(spec): body += ['', open(spec).read().rstrip()]
     open(os.path.join(AD, b['id'] + '.md'), 'w').write('\n'.join(body) + '\n')
 print(f"org ok: {len(bots)} bots ({lv}), {len(org['divisions'])} divisions; wrote org_chart.md and {len(bots)+1} agent files")
+# Personality, own rules, hand-over form and David's standing rules (system/agency/): added back after every rebuild
+import subprocess
+subprocess.run([sys.executable, os.path.join(ROOT, 'system', 'agency', 'build_agency.py')], check=True)

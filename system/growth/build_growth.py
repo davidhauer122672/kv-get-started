@@ -73,12 +73,22 @@ Learning mode: append one dated line to system/growth/learning/{aid}.md (what yo
 measured result of last week's approved items). Repeat winners, retire losers.
 Graded weekly by the Brain on: approved-proposal rate, measured lift of implemented items, zero compliance flags.
 """
+# Text kept at the end of one agent's file (was a hand edit; kept here so a rebuild does not undo it)
+TAIL = {'cg-gbl-yt': """
+## YouTube comments are OFF on this channel (Dec 17)
+The channel (Windsor youtube account 245865; was 166686 until Dec 22) is Made for Kids, so YouTube disables comments on every video. Never request
+comment fields or comment actions (commentThreads, reply/moderate/delete comment) for it: YouTube answers 403
+commentsDisabled, Windsor reports that as an "authentication error" and sets the account inactive (sign_in_again), which
+cuts off the kids scoreboard. Read only views, watch time, average view duration and subscribers.
+"""}
 if __name__ == '__main__':
     AD = os.path.join(ROOT, '.claude', 'agents'); LD = os.path.join(H, 'learning')
     os.makedirs(AD, exist_ok=True); os.makedirs(LD, exist_ok=True); os.makedirs(os.path.join(H, 'reports'), exist_ok=True)
     for a in AGENTS:
-        open(os.path.join(AD, a[0] + '.md'), 'w').write(body(a))
+        open(os.path.join(AD, a[0] + '.md'), 'w').write(body(a) + TAIL.get(a[0], ''))
         lf = os.path.join(LD, a[0] + '.md')
         if not os.path.exists(lf):
             open(lf, 'w').write(f"# Learning log: {a[0]} ({a[1]}, {a[5]} {a[3]})\n\n## Winners (repeat)\n\n## Losers (retired)\n\n## Daily log\n")
     print(f'growth council ok: {len(AGENTS)} agents')
+    import subprocess, sys  # personality and David's standing rules (system/agency/), added back after every rebuild
+    subprocess.run([sys.executable, os.path.join(ROOT, 'system', 'agency', 'build_agency.py')], check=True)
