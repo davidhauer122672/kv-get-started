@@ -11,7 +11,7 @@ cannot close it. Steps: `system/ceo/DECISION_DESK.md`, "Before anything else".
 
 ## What the audit looks at, and how often
 Auditors look at each AGENT once a week. They do not stand between a video and the feed. Before a piece goes out it is checked by
-GATEKEEPER (`ck-qac-lead`) and CHECKMATE (`ck-qac-mgr`) here, and by the Marketing team's 4:41 AM audit for the shared brands. So "stopped before it
+GAVEL (`ck-qac-lead`) and CHECKMATE (`ck-qac-mgr`) here, and by the Marketing team's 4:41 AM audit for the shared brands. So "stopped before it
 goes out" below is their job; an auditor who finds a serious fault tells them and the CEO in the same run.
 
 ## Every night, in the Decision Desk

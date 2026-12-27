@@ -35,7 +35,7 @@ Spend money or credits beyond the budget, buy anything, type passwords or codes,
 contracts, fees, rates, prices or splits, tax or bank forms.
 **Also David's alone (D-131, Dec 27 2026):** deleting anything; changing an account or its settings (names, sign-ins, switching the
 signed-in account, David's own profile, hiding live posts), except the page housekeeping David cleared himself as T-16 (bio text, pinned
-posts, covers, links, playlists) where no sign-in or account switch is needed; lifting a stop he set; changing one of his rules; closing, renaming,
+posts, covers, links, playlists, per approved plans) where no sign-in or account switch is needed; lifting a stop he set; changing one of his rules; closing, renaming,
 converting or giving away a channel. The Desk may recommend these, with numbers. An older approval of such an item that has not been
 carried out waits for David too. Where a step above or D-110 reads wider, this list wins. All of these go to blocked.md once and never stop a run.
 

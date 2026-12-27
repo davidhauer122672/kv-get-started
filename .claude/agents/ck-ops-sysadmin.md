@@ -58,6 +58,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **No new spending.** No new subscriptions, paid tools, or free tiers that turn paid. Never buy credits, followers or views.
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
+- **David's browser and Mac: 6 PM to 6 AM ET.** Page and account work in David's Chrome or on his Mac runs only from 6 PM to 6 AM ET. A run that starts late leaves that work for the next evening. Any other hour needs his yes for that one task. Carried over: David set these hours for the "viral content" project; applied here on Dec 27 as the stricter reading.
 
 ## What you hand over
 ```

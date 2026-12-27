@@ -20,11 +20,14 @@ RULES = {
  'NOEMAIL': ('Email campaign is dropped', 'Do not build or schedule email campaigns or email capture for the content pages.', 'Dec 22, 2026'),
  'PSALMS': ('Psalms videos', 'Psalms videos run on Mind & Sleep Lab YouTube next to the One Move Shorts and belong to their own project. Do not move, block, edit or book over them.', 'Dec 27, 2026'),
  'ADDRESS': ('Plan link wording', 'On Instagram type the plan address in the caption; the bio link there is an affiliate link, so never write "link in our bio". On Facebook write "It\'s linked on our Page."', 'checked Dec 27, 2026'),
+ 'CHROME': ("David's browser and Mac: 6 PM to 6 AM ET", 'Page and account work in David\'s Chrome or on his Mac runs only from 6 PM to 6 AM ET. A run that starts late leaves that work for the next evening. Any other hour needs his yes for that one task. Carried over: David set these hours for the "viral content" project; applied here on Dec 27 as the stricter reading.', 'Dec 22 and 23, 2026, carried over'),
  'CREDITS': ('Video credits', 'Use Higgsfield and Google Flow credits already paid for. When Higgsfield runs short, make it in Google Flow. Never wait for a top-up and never buy one.', 'Dec 22, 2026'),
 }
 EVERYONE = ['DECIDE', 'TASTE', 'MONEY', 'NUBBIN', 'PUBLIC']
 # Everyone who writes, makes, edits, checks or reviews videos. The builder adds the rule to these agents.
-TEAMS = {'VIDEO': ['dh-ceo', 'ck-brain', 'ck-int-video-analyst', 'ck-int-trend-scout', 'ck-str-lead', 'ck-str-plan-mgr',
+TEAMS = {'CHROME': ['dh-ceo', 'ck-ops-lead', 'ck-ops-sysadmin', 'ca-traffic', 'cg-cec-fb', 'cg-david-fb', 'cg-gbl-fb', 'cg-gbl-ig', 'cg-gbl-tt', 'cg-gbl-yt',
+ 'cg-msl-fb', 'cg-msl-ig', 'cg-msl-tt', 'cg-msl-yt'],
+ 'VIDEO': ['dh-ceo', 'ck-brain', 'ck-int-video-analyst', 'ck-int-trend-scout', 'ck-str-lead', 'ck-str-plan-mgr',
  'ck-cre-lead', 'ck-cre-script-mgr', 'ck-cre-scriptwriter', 'ck-cre-hook-writer', 'ck-cre-copy-mgr',
  'ck-pro-lead', 'ck-pro-video-mgr', 'ck-pro-post-mgr', 'ck-pro-prompt-eng', 'ck-pro-motion', 'ck-pro-editor', 'ck-pro-graphics',
  'ck-qac-lead', 'ck-qac-mgr', 'ck-qac-prompt-audit', 'ck-dis-lead', 'ck-dis-pub-mgr', 'ck-dis-ig-fb', 'ck-dis-tt-yt',

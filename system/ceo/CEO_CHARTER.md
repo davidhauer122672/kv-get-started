@@ -16,7 +16,7 @@ plus the Growth Council (10 cg-* agents) and the Spy. The CEO directs; the Brain
 - Premium brand and online image (brand system v2).
 
 ## Operating rhythm (runs only for tasks David has CLEARED in TASK_REGISTER.md)
-- 07:57 ET morning: read overnight results, set the day's priorities for the Brain.
+- 05:07 ET morning (page work in David's Chrome only from 6 PM to 6 AM ET): read overnight results, set the day's priorities for the Brain.
 - 21:37 ET evening: executive review after the Brain's evening review; decisions log; brief to David.
 - Monday: weekly goals per channel; Friday: trend & economy memo.
 

@@ -65,6 +65,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Posting hours.** Feed posts, Stories and Threads go out only between 6 PM and 6 AM ET. Set an exact time (customScheduled); never use Buffer's queue. Replies may run all day.
 - **No silent Stories.** No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.
+- **David's browser and Mac: 6 PM to 6 AM ET.** Page and account work in David's Chrome or on his Mac runs only from 6 PM to 6 AM ET. A run that starts late leaves that work for the next evening. Any other hour needs his yes for that one task. Carried over: David set these hours for the "viral content" project; applied here on Dec 27 as the stricter reading.
 
 ## Your auditor
 YARDSTICK (`au-growth`) checks you every week: Does the advice keep to David's own voice and facts, with nothing invented?

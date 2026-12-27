@@ -96,7 +96,7 @@ def specialist(s):
 
 DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 AU_RULES = {'au-build': ['VIDEO', 'TT78', 'FBVIDEO', 'SOUND'], 'au-story': ['VIDEO', 'SELL', 'PAID'], 'au-gate': ['VIDEO', 'PAID', 'FBVIDEO'], 'au-plan': ['HOURS', 'LEAD', 'PSALMS'],
-            'au-reach': ['HOURS', 'LEAD', 'FBVIDEO', 'TT78', 'ADDRESS', 'PAID', 'PSALMS'], 'au-growth': ['LEAD', 'TT78', 'FBVIDEO', 'PSALMS'], 'au-money': ['PAID', 'OWN', 'NOEMAIL', 'CKPM', 'CREDITS'], 'au-number': ['PSALMS'], 'au-system': ['LEAD'], 'au-source': [], 'au-lead': ['LEAD']}
+            'au-reach': ['HOURS', 'LEAD', 'FBVIDEO', 'TT78', 'ADDRESS', 'PAID', 'PSALMS'], 'au-growth': ['LEAD', 'TT78', 'FBVIDEO', 'PSALMS'], 'au-money': ['PAID', 'OWN', 'NOEMAIL', 'CKPM', 'CREDITS'], 'au-number': ['PSALMS'], 'au-system': ['LEAD', 'CHROME'], 'au-source': [], 'au-lead': ['LEAD', 'CHROME']}
 def cover_rows(au): return [(k, *v[1:]) for k, v in COVER.items() if v[0] == au]
 def checked_by(au): return 'au-gate' if au == 'au-lead' else 'au-lead'
 def auditor(a, titles):

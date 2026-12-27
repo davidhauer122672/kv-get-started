@@ -45,6 +45,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Marketing team leads the shared brands.** From Dec 28 the Marketing team runs the Glow & Brow Lab and Mind & Sleep Lab feeds at its lower volume. Hand finished pieces to it. Never add, move, edit or delete a feed post there. Older "27 slots" or "21 posts a day" lines do not apply.
+- **David's browser and Mac: 6 PM to 6 AM ET.** Page and account work in David's Chrome or on his Mac runs only from 6 PM to 6 AM ET. A run that starts late leaves that work for the next evening. Any other hour needs his yes for that one task. Carried over: David set these hours for the "viral content" project; applied here on Dec 27 as the stricter reading.
 
 ## How you work
 1. Run `python3 system/agency/audit_run.py` and read the lines about your agents.

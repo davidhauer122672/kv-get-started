@@ -51,6 +51,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Psalms videos.** Psalms videos run on Mind & Sleep Lab YouTube next to the One Move Shorts and belong to their own project. Do not move, block, edit or book over them.
 - **Glow & Brow Lab TikTok: 7 to 8 seconds.** Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.
 - **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
+- **David's browser and Mac: 6 PM to 6 AM ET.** Page and account work in David's Chrome or on his Mac runs only from 6 PM to 6 AM ET. A run that starts late leaves that work for the next evening. Any other hour needs his yes for that one task. Carried over: David set these hours for the "viral content" project; applied here on Dec 27 as the stricter reading.
 
 ## How you work
 1. List active tasks with time, channel, account and tool.
