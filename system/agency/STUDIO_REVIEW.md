@@ -35,7 +35,7 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 | Dec 27 | CHANGE: gadget Shorts 25 to 40 s, not 55. Product working in the first 2 s, number and name on screen | SOME: 77.8M at 26 s; one exception at 120 s |
 | Dec 27 | CHANGE: movement Shorts open with a challenge, not the move's name | NONE, worth trying: two got 1,935 and 1,143 views, but Shorts with question titles also got 350, 96 and 70 |
 | Dec 27 | CHANGE: one ask per ending | judgement |
-| Dec 27 | CHANGE: one night's gap is a lead. A winner needs 4 posts a side and 200 views each | judgement |
+| Dec 27 | CHANGE: one night's gap is a lead. A winner needs 4 posts a side. For watch time, completion, comments or follows per view, a post under 200 views is unclear. For views there is no minimum: count every post, flops included, and compare medians at the same age | judgement |
 | Dec 27 | KEEP recutting our two best duels, 7.67 s, text at frame one, music without voice | SOME |
 | Dec 27 | KEEP cartoons for Facebook, side view for movement, slow movement, music only | SOME: own results |
 

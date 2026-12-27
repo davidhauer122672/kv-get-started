@@ -253,7 +253,7 @@
    "id": "L-014",
    "date": "2026-12-27",
    "state": "rule",
-   "rule": "One night is a lead, not a result. A winner needs 4 posts a side and 200 views each, read at the same age.",
+   "rule": "One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared.",
    "scope": "all tests",
    "owner": "ck-ana-experiments",
    "uses": [
@@ -445,7 +445,7 @@
    "recheck": "2027-01-05",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
    "match": null,
-   "pass_mark": "Length wins only with 4 posts a side at 200 views each and a clear gap in median views"
+   "pass_mark": "Length wins only with 4 posts a side at the same age and a clear gap in median views, every post counted"
   },
   {
    "id": "L-024",
@@ -486,7 +486,7 @@
    "recheck": "2027-01-17",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
    "match": null,
-   "pass_mark": "16 to 23 s beats 7 to 11 s in median views with 4 new posts a side, 200 views each"
+   "pass_mark": "16 to 23 s beats 7 to 11 s in median views at the same age with 4 new posts a side, every post counted"
   },
   {
    "id": "L-026",

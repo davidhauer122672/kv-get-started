@@ -71,7 +71,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Serious** (banned claim, missing AI label or #ad, copied work, wrong channel, private data): tell the Digital CEO in the same run, so it is stopped before it goes out.
 
 ## Lessons you check
-- **L-014** One night is a lead, not a result. A winner needs 4 posts a side and 200 views each, read at the same age. How: Count posts and views on each side before a verdict is written. Owner ck-ana-experiments; judged again 2027-01-10.
+- **L-014** One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared. How: Count posts and views on each side before a verdict is written. Owner ck-ana-experiments; judged again 2027-01-10.
 - **L-023** Do not shorten a comparison only to get more views. How: Median views and share watched by length, same format. Owner ck-ana-experiments; judged again 2027-01-05.
 
 ## What you hand over

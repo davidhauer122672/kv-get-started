@@ -43,7 +43,7 @@ platform's watermark. Keep each series in the same style. Watch it muted: does t
 |---|---|
 | Glow & Brow Lab TikTok | 7 to 8 s only (David, Dec 27) |
 | Copy of a measured winner | the winner's length, 1 s either way (D-051) |
-| One-idea duel, no measured winner | 7 to 10 s |
+| One-idea duel, no measured winner | 7 to 10 s; on Instagram 16 to 23 s is being tested against it until Jan 17 (L-025) |
 | Tip, avatar or movement video, no measured winner | 13 to 45 s, up to 60 s when people stay |
 | One Move Shorts, Mind & Sleep Lab YouTube | 8 to 10 s while the test runs (to Jan 10); do not fail them for length |
 | Long form | 1:00 to 2:40, only while people stay |

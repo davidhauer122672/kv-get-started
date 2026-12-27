@@ -70,7 +70,7 @@ Lesson: <one line>
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-014** (all tests). One night is a lead, not a result. A winner needs 4 posts a side and 200 views each, read at the same age. Checked by au-number; judged again 2027-01-10.
+- **L-014** (all tests). One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared. Checked by au-number; judged again 2027-01-10.
 - **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor

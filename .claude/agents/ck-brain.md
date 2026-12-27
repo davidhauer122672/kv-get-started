@@ -86,7 +86,7 @@ Done when: <proof>
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-014** (all tests). One night is a lead, not a result. A winner needs 4 posts a side and 200 views each, read at the same age. Checked by au-number; judged again 2027-01-10.
+- **L-014** (all tests). One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared. Checked by au-number; judged again 2027-01-10.
 
 ## Your auditor
 TALLY (`au-number`) checks you every week: Does every Monday grade rest on evidence, and does every PROVEN line become a lesson with an owner and a check?
