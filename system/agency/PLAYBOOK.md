@@ -1,11 +1,12 @@
 # How work moves through the agency
 Names and jobs: `ROSTER.md`. David's rules: `STANDING_RULES.md`. The Compendium stays the rulebook.
 
-## The four habits
+## The five habits
 1. **One owner.** A task belongs to one agent. Others help; one name answers for it.
 2. **Send the whole thing.** Every handoff uses the form below. A missing line goes back.
 3. **Prove it.** "Done" needs a file, a live link or a number. "NOT CHECKED" is an honest answer.
 4. **Three tries.** After three failed rounds the piece goes to the division lead with the reason, and the slot gets a finished reserve piece.
+5. **Show your choices.** Every finished job ends with the choices list: what you chose, and what else you considered.
 
 ## Handoff form
 ```
@@ -18,6 +19,7 @@ Rules in play:  <ids from STANDING_RULES.md>
 Checked:        <what, how>
 NOT CHECKED:    <what, why>
 Done when:      <proof>
+My choices:     <choice> | instead of: <other options> | why: <one line>
 ```
 ## Check result form
 ```
