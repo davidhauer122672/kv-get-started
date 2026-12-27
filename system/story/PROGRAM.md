@@ -462,19 +462,22 @@ This replaces the silent-frame fallback (G-20261221-DAVID-FB-1) and the silent p
   at the start and log it; take the counts-only dashboard snapshot before handing Chrome back (G-20261225-DAVID-FB-1). Target: F1 >= 20
   viewers. NO SILENT FRAMES (story_sound_check.py first). Voice order as Dec 24; frames reuse Day 7/10 stills (0 credits). No prices,
   rates, financing, tax or legal advice.
-- Spy refresh Dec 25 (SPY-20261225; ViralHunter + Instagram + Meta Ad Library 7/8): best Story hooks below. Tonight (Fri Dec 25) stays the
-  calm Property Playbook set above with no offer line and no ask; optional swap for frame 2 only (no ask): "Florida building is in my roots: 20
-  years of jobsites taught me which houses age well." (Hanson Real Estate Group "Real Estate - It's in our Roots!" active 284 d; KD Prime 233 d;
-  Therealfund 207 d, SPY-20261225-7). Building Coastalkey (Wed Dec 30) keeps the SPY-20261224-2 brief (Reply STUDIO; no new studio proof today).
-- Build Smart (Mon Dec 28): frame 1 "Treasure Coast homeowners planning a kitchen remodel in 2027: 3 things to lock before demo day." -> 2 how-to
-  frames (scope in writing; permit pulled before demo; cabinet and window lead times ordered first) -> credentials card -> last frame "Reply
-  CHECKLIST for my free build order." Proof: Wainscoting AZ local remodel ad active 387 d; Bulldog Kitchen & Bath "East Valley homeowners, if you're
-  considering a kitchen or bathroom remodel..." active 92 d (SPY-20261225-8). Alt frame 1: "When your kitchen is torn apart, the clock is ticking.
-  The 3 calls a superintendent makes on day one." (RogerThat CR, 1 creative in 2 ads, 78 d, SPY-20261225-9). No prices, rates, financing, tax or legal advice.
-- Property Playbook (Tue Dec 29, with or after the OWN set): frame 1 "Do you really have to renovate before you sell?" -> "What I'd fix, and what
-  I'd leave: safety, roof and water first; paint and finishes last; ask an agent what your street expects." -> last frame "Reply FIX and I'll send
-  my fix-or-leave list." Proof: TN HomeBuyers "Who says you need to clean, fix and stage your house before you can sell it?" active 73 d
-  (SPY-20261225-6). Carry-over alt: the STAY set (SPY-20261224-10). No prices, offers, financing, tax or legal advice.
+- Spy refresh Dec 27 (SPY-20261227; ViralHunter + Instagram + Meta Ad Library 7 searches): best Story hooks below. Tonight (Sun Dec 27) stays the
+  week-recap set above with NO reply keyword; no spy swap tonight. CHECKLIST stays the only live ask (Mon Dec 28, G-20261225-DAVID-FB-3).
+  Building Coastalkey (Wed Dec 30) keeps the SPY-20261224-2 brief (Reply STUDIO; no new studio proof today).
+- Build Smart (Mon Dec 28, alt frame 1 to the kitchen set): "Treasure Coast homeowners: before you sign a window or roof quote, check these 3
+  lines." -> 2 how-to frames (scope and product named in writing; permit and inspection included; cleanup and trim/stucco repair spelled out)
+  -> credentials card -> last frame "Reply CHECKLIST for my free build order." Proof: Keenan Window & Door "Broward & Palm Beach homeowners:
+  before you sign an impact window quote, get one more quote." active 86 d (SPY-20261227-7); StormPros "That window isn't the only thing getting
+  shattered - so are homeowners' budgets..." active 157 d (SPY-20261227-4). No prices, rates, financing, tax, insurance or legal advice.
+- Property Playbook (Tue Dec 29, no ask, with or after the OWN set): frame 1 "Not every new neighborhood on the Treasure Coast was built with
+  the same care: 3 things I'd walk before I buy." -> frames (where the water goes after a storm; the builder's warranty walkthrough; read the HOA
+  rules before you sign; general info only) -> credentials card. Proof: Kolter Homes "Not every new construction community ... was designed with
+  the same care" (PGA Village Verano, Mosaic Port St. Lucie; 12+ creatives, active 86-88 d, SPY-20261227-6). Carry-over alt: the FIX set
+  (SPY-20261225-6) as a no-ask frame. No prices, offers, financing, tax or legal advice.
+- Build Smart reserve (next free Build Smart day): "Florida mobile home owners: thinking about redoing the kitchen or bath? 3 things that make it
+  last in this weather." -> frames (subfloor and moisture first; tie-downs checked; permit pulled) -> credentials card. Proof: Freedom Mobile Home
+  Services local call-out active 146 d (SPY-20261227-5). No prices.
 
 ## Free Remodel Build Order giveaway (David, Dec 14: "Add to my story ... get the document for free then give it away")
 - Landing page (Kit, live Dec 14): https://coastal-key-property-management-llc.kit.com/a4a162d98e

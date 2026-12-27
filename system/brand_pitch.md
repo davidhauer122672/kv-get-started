@@ -227,6 +227,15 @@ send, no rates - David decides).
 - Wainscoting AZ (387 d), Bulldog (92 d), Hanson RE (284 d), KD Prime (233 d), Therealfund (207 d), My Contractor's License (167 d): Story proof only,
   no paid partnership on David's personal Story.
 
+## Pitch drafts - Dec 27 2026 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+No new draft: no new MSL/GBL brand ran an ad >= 60 days in today's searches (Esaske 51 d and Kaltroni 45 d are under 60 d; re-check Jan 5 and Jan 12).
+### Seen and not pitched (Dec 27)
+- Esaske (esaske.com, 51 d) and Kaltroni (kaltroni.com, 45 d) brow stencil kits: under 60 d; Lecdoa (55 d), BrowPro (HOLD, billing complaints), Nuvriva,
+  Madluvv: already logged. Clevr Blends (creator ad 108 d): logged Dec 14 by creator; "take this, it is life-changing" sleep/stress line is claim-led (6.1).
+- SPNutrition / "Wellness Tips" magnesium (fake 5-star quote ads), Allison Arnold / Florus (migraine): claim-led or medical -> never partner (6.1).
+- StormPros (157 d), Freedom Mobile Home (146 d), Kolter Homes (88 d), Keenan (86 d), Ecoview (57 d), Ritz-Carlton Residences Estero Bay (172 d):
+  Story proof only, no paid partnership on David's personal Story.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

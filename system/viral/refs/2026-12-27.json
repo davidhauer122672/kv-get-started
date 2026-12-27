@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-27",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, sort=outlier, days=7, all 3,273 feed videos; 74 pass D-076, 15 not already in refs/library) + Instagram reels watched (frames seeked 2-5 s apart, live IG counts Dec 27 ~08:50-09:10 UTC)",
+ "GBL": [],
+ "MSL": [
+  {
+   "id": "VH-1227-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhQ00uiAirC/",
+   "creator": "iampatricelee",
+   "posted": "2026-12-22",
+   "views": 26082,
+   "views_note": "ViralHunter view count (likely lagging: live IG counts are far higher than this view figure supports)",
+   "likes": 12500,
+   "comments": 1827,
+   "shares": 34,
+   "sends": 124,
+   "length_s": 22.2,
+   "bucket": "nostalgia / playful mobility 50+",
+   "hook_text": "'If you played this game as a child......' (dark red serif with white outline, bottom-centre) over a woman ~55 sitting cross-legged on a wood floor in matching blush lounge set, Christmas stockings on the mantel behind, jacks scattered in front of her",
+   "hook_spoken": "none (music bed only; no voice)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "sits on the floor, scoops the jacks into her hand, smiling down at them",
+     "framing": "static wide, phone on floor-level tripod, full body",
+     "text": "'If you played this game as a child......' bottom-centre",
+     "spoken": "(music)"
+    },
+    {
+     "t": "3-8",
+     "seen": "tosses the small red ball, sweeps up jacks, catches it; jacks spread on the floor",
+     "framing": "same static wide",
+     "text": "same line held",
+     "spoken": "(music)"
+    },
+    {
+     "t": "8-13",
+     "seen": "picks up jacks again, then looks up and points at the lens with a big grin",
+     "framing": "same static wide",
+     "text": "'Then guess what?' bottom-centre",
+     "spoken": "(music)"
+    },
+    {
+     "t": "13-22",
+     "seen": "laughs, leans back on one hand, keeps playing; ball bounce on the last beat",
+     "framing": "same static wide",
+     "text": "'You're My People! 😂' bottom-centre",
+     "spoken": "(music)"
+    }
+   ],
+   "script": [
+    "(no voice) On-screen: 'If you played this game as a child......'",
+    "'Then guess what?'",
+    "'You're My People! 😂'"
+   ],
+   "script_note": "Text-only reel: the 3 on-screen lines are the whole script. Caption carries the question.",
+   "caption": "Callout + question + nostalgia: 'Okay Baby Boomers & Genxer's, who remembers playing this game? and be honest... Could you still pick them all up??? If you know, you know!!! Growing older doesn't mean leaving the little girl behind! Remember to have some fun this holiday season!' + #genx #babyboomer #childhoodmemories #foreveryoung #over50",
+   "cta": "question ask ('Could you still pick them all up?') - comment bait, no keyword, no link",
+   "sales_tactic": "none (follow growth); generational identity callout + be-honest challenge question",
+   "psych_trigger": "identification (Boomers/GenX), nostalgia, playful challenge, belonging ('You're my people')",
+   "pain": "quiet fear of feeling old / stiff - unspoken, answered by her ease on the floor",
+   "solution": "play: sitting on the floor and playing a childhood game, shown in the first second",
+   "sound": "upbeat music bed (licensed track only for ours)",
+   "text_style": "dark red serif, thin white outline + soft shadow, bottom-centre, one line block at a time",
+   "cut_rhythm": "single continuous take, 3 text changes (~0, ~8, ~13 s)",
+   "d076": "passes: 1,827 comments, 12.5K likes, 70 comments/1k VH views",
+   "fit": "MSL 50+ (mobility/fun, no claim)",
+   "comments_per_1k": 70.0,
+   "interaction_score": 22109,
+   "is_per_1k": 847.7,
+   "age_d": 5,
+   "rank": 1,
+   "our_version": "Labeled AI cast woman 55-65 of a different look (e.g. Joan or Marisol), different living room (Florida, palm and string lights, no stockings after the holidays), same floor-level static wide, same 3 text lines word for word, same red serif bottom text. Caption: 'Okay Boomers & Gen X, who remembers this game? Be honest... could you still pick them all up? Comment STRONG and we'll DM you our free 5-Minute Strength Routine (floor-to-standing moves included)'. No outcome claim; ages only as labels (D-112(1)); AI label on.",
+   "hook_id": "VH-1227-M1",
+   "emotion": "nostalgia, joy, belonging",
+   "interaction_ask": "'could you still pick them all up?' + comment STRONG",
+   "compliance_check": "no health claim in reference or our version; no real child; music licensed; never their footage/face"
+  },
+  {
+   "id": "VH-1227-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhRGE_nNJoT/",
+   "creator": "kenjilifejapan (AI content label)",
+   "posted": "2026-12-22",
+   "views": 262993,
+   "likes": 6168,
+   "comments": 1030,
+   "shares": 115,
+   "sends": 1931,
+   "length_s": 44.8,
+   "bucket": "food (cheap high-protein comfort food 50+)",
+   "hook_text": "'Japanese people will never tell' (white rounded sans, 'people' in italic serif) centre-low, over a bald man ~60 in glasses and a coral linen shirt draining canned tuna through a sieve in a Christmas kitchen",
+   "hook_spoken": "Japanese people will never tell [you this about canned tuna]... (first line; bracket = paraphrase, audio not read)",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "host tips two cans of tuna into a mesh sieve over a glass bowl, talks to lens",
+     "framing": "medium close, chest-height, slight handheld",
+     "text": "'Japanese people will never tell' centre-low, word-by-word",
+     "spoken": "Japanese people will never tell..."
+    },
+    {
+     "t": "5-8",
+     "seen": "drained tuna dropped into the bowl, mixed",
+     "framing": "top-down macro",
+     "text": "'drop,' / 'mix' (italic accent)",
+     "spoken": "drop, mix"
+    },
+    {
+     "t": "8-13",
+     "seen": "one egg, a scoop of mayo and shredded cheddar added to the tuna",
+     "framing": "top-down macro, hand in frame",
+     "text": "'one egg' (italic 'egg') / 'half a [cup ...]'",
+     "spoken": "one egg, half a [cup of ...]"
+    },
+    {
+     "t": "13-19",
+     "seen": "host presses the mix into flat bars on a parchment tray",
+     "framing": "medium, hands and torso",
+     "text": "'shape it into [bars]'",
+     "spoken": "shape it into [bars]"
+    },
+    {
+     "t": "19-32",
+     "seen": "tray out of the oven: golden cheese-crusted tuna bars, one flipped with a spatula",
+     "framing": "medium over the tray, oven in background",
+     "text": "'20 minutes,' / 'flipping' (italic accent)",
+     "spoken": "20 minutes, flipping [halfway]"
+    },
+    {
+     "t": "32-45",
+     "seen": "host in a living room with a tree, holds a plate of bars with a dip and talks to lens",
+     "framing": "medium, eye level",
+     "text": "'That is what my cookbook is' (italic 'cookbook')",
+     "spoken": "That is what my cookbook is [about] ..."
+    }
+   ],
+   "script": [
+    "Japanese people will never tell [you] ...",
+    "drop, mix,",
+    "one egg, half a [cup of mayo and cheese],",
+    "shape it into [bars],",
+    "20 minutes, flipping,",
+    "That is what my cookbook is [about]."
+   ],
+   "script_note": "Captions read from frames at ~3-7 s spacing; bracketed words are paraphrase where frames fell between captions (audio not transcribed). Production pulls the remaining lines from the reel's captions before scripting.",
+   "caption": "hashtags only (#unitedstates #recipes); cookbook sold from profile",
+   "cta": "cookbook (profile link); comments are people asking for the recipe/cookbook",
+   "sales_tactic": "secret + cultural authority hook, cheap-ingredient transformation, product (cookbook) named at the end",
+   "psych_trigger": "secret/curiosity gap, authority, craving, thrift",
+   "pain": "boring canned tuna / cooking cheap and healthy is dull",
+   "solution": "golden baked tuna bars by 20 s",
+   "sound": "voice + light music",
+   "text_style": "word-by-word white rounded sans with one italic serif accent word, centre-low",
+   "cut_rhythm": "1.5-4 s cuts, 6 beats, money shot at ~20 s",
+   "d076": "passes: 1,030 comments, 6,168 likes, 3.9 comments/1k",
+   "fit": "MSL food lane (3rd variation of the kenjilifejapan family)",
+   "comments_per_1k": 3.92,
+   "interaction_score": 17456,
+   "is_per_1k": 66.4,
+   "age_d": 5,
+   "rank": 2,
+   "our_version": "Labeled male cast ~60 of a different look (Ray), different holiday-free kitchen; 'Diner cooks will never tell you this about canned tuna...' + same 6 beats and timings (cooking facts only, no health claim); end: 'Which pantry can should I turn into dinner next? Most-asked one goes up tomorrow' + follow. No cookbook, no link (D-109 B).",
+   "hook_id": "VH-1227-M2",
+   "emotion": "curiosity, craving",
+   "interaction_ask": "comment the next pantry can",
+   "compliance_check": "cooking facts only; no 'protein for muscles' claim; never their footage/voice/face"
+  }
+ ],
+ "shortfall": "GBL: 0 new organic packs (7th day running). The 7-day ViralHunter feed has no new 50+ beauty reel passing D-076 (the only beauty passers are quickhair heated brush and theheeleraser, both already logged); TikTok 'eyebrow stamp over 50' grid tops at 5.6K likes with no comment counts; YouTube Shorts 'eyebrows over 50' this week tops at 127K views / 317 likes / 3 comments (reach only). GBL proof sits in ads (SPY-20261227-9/-10). Keep using the standing pack brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2).",
+ "rejected": [
+  {
+   "url": "https://www.instagram.com/reel/DhSxoyKMYq_/",
+   "why": "patricia_morgan52 'I'm 52 I love this feeling with my baby girl' (533K, 26.2K likes, 345 comments): real infant in frame, not recreatable (6.6)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhQh-QRPvPm/",
+   "why": "heymaggielane craft stamp punch: product, not our niche (logged as intel before)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhRSSyvyiFK/",
+   "why": "tamsenfadal estrogen talk: real person, medical claims"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhRAB6DS6iR/",
+   "why": "bryanjohnson_ 'cold, dark and boring': real person, longevity claims"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhQ38snhulg/",
+   "why": "ken.remedie 'Comment TEA' moringa (x3 new): claim-led remedy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhZigHOBJcH/",
+   "why": "miriamlewistarot: tarot bait"
+  }
+ ]
+}
