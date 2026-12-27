@@ -28,17 +28,18 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 | Dec 27 | DROP "Are you 1 or 2?" as the comment ask. Ask for a memory or a story | SOME: 2 comments on 200,700 views |
 | Dec 27 | End a duel on the good result, not the bad one | judgement |
 | Dec 27 | CHANGE: AI label readable (about 44 px at 1080 wide, on a dark strip) and on screen the full length, off glasses, products and captions | David's label rule |
+| Dec 27 | DROP colored bands on brow duels; the full scene fills the screen and shows both characters | David's standard |
 | Dec 27 | DROP mirrored or reversed clips where lettering, a logo or hands show | judgement |
 | Dec 27 | DROP holds of 8 to 9 s in story videos. Something changes every 3 to 4 s; the trouble is visible in frame one and said by 3 s | David's standard; faith Shorts at 107M and 83M |
 | Dec 27 | CHANGE: gadget Shorts 25 to 40 s, not 55. Product working in the first 2 s, number and name on screen | SOME: 77.8M at 26 s; one exception at 120 s |
 | Dec 27 | CHANGE: movement Shorts open with a challenge, not the move's name | SOME: our 1,935 and 1,143 view openings |
 | Dec 27 | CHANGE: one ask per ending | judgement |
 | Dec 27 | CHANGE: one night's gap is a lead. A winner needs 4 posts a side and 200 views each | judgement |
-| Dec 27 | KEEP recutting our two best duels, 7.67 s, colored bands, text at frame one, music without voice | SOME |
+| Dec 27 | KEEP recutting our two best duels, 7.67 s, text at frame one, music without voice | SOME |
 | Dec 27 | KEEP cartoons for Facebook, side view for movement, slow movement, music only | SOME: own results |
 
 ## Saved for later (one side test each)
-Full-screen brow duel. Full-screen movement Short. Payoff first. Cartoon host against realistic host, same script. A voice on duels.
+Full-screen movement Short. Payoff first. Cartoon host against realistic host, same script. A voice on duels.
 Everyday annoyance against seasonal gadget opening. A split for 2 s, then each side full screen.
 
 ## Watch
