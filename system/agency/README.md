@@ -13,6 +13,7 @@ in current Coastalkey agents."
 | audit_team.py, AUDIT_TEAM.md | the 11 auditors and who checks whom (D-131) | edit the .py, the page is generated |
 | lessons.json, LESSONS.md | the one lesson list: owner, check, auditor, day it is judged again | edit the .json, the page is generated |
 | LEARNING_LOOP.md | how a result becomes a rule, and how a rule is dropped | yes |
+| READY_VIDEOS.md | finished realistic videos for an empty slot, with normal-volume copies in `v/loud/` | yes, after each use |
 | audit_run.py, audits/ | nightly record check and the audit log | log.json by the auditors |
 | build_agency.py | writes everything into `.claude/agents/`; `--check` tests it | |
 | learning/ | one learning log per new specialist | by the specialist |
