@@ -6,7 +6,7 @@ results and decides what stays, what goes and what waits. David gets the outcome
 ## How it runs
 1. **Collect.** Sunday evening, after the week's lists are in. One line per choice, with the other options really considered. Never invent options.
 2. **Set aside what is not up for review:** anything David decided himself.
-3. **Find evidence.** For each topic, three or more outside videos with the most views, some from the last 90 days, plus our own numbers, flops included. Take apart outside videos that got three times their channel's usual views or more: hook, format, pacing. Take the pattern, never the footage, words or characters. Note link, views, date read, length, and whether it was seen as stills or without sound.
+3. **Find evidence.** For each topic, three or more outside videos with the most views, some from the last 90 days, plus our own numbers, flops included: pull the full list of posts from Windsor, never a remembered one. Take apart outside videos that got three times their channel's usual views or more: hook, format, pacing. Take the pattern, never the footage, words or characters. Note link, views, date read, length, and whether it was seen as stills or without sound.
 4. **Judge.** Three agents vote alone. Standard bench: ck-int-video-analyst (what the viewer sees), ck-cre-hook-writer (words, endings), ck-ana-experiments (is the evidence fair). Swap in ca-true-look for faces, hands, colors and demonstrations, ca-sound for sound, ca-offer for pages. The maker is never the only judge.
 5. **First yardstick:** David's video standard (VIDEO_STANDARD.md) and his viral reference of Dec 27, 12:19 PM ET: a visible change every 3 to 4 s, captions of 2 to 3 words, first frame and first line understood muted. A choice that breaks it is dropped or changed.
 6. **Rule.** Two of three decide; a tie keeps the current choice. No evidence means keep, marked "judgement". One viral video with a detail is not proof.
@@ -32,7 +32,7 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 | Dec 27 | DROP mirrored or reversed clips where lettering, a logo or hands show | judgement |
 | Dec 27 | DROP holds of 8 to 9 s in story videos. Something changes every 3 to 4 s; the trouble is visible in frame one and said by 3 s | David's standard; faith Shorts at 107M and 83M |
 | Dec 27 | CHANGE: gadget Shorts 25 to 40 s, not 55. Product working in the first 2 s, number and name on screen | SOME: 77.8M at 26 s; one exception at 120 s |
-| Dec 27 | CHANGE: movement Shorts open with a challenge, not the move's name | SOME: our 1,935 and 1,143 view openings |
+| Dec 27 | CHANGE: movement Shorts open with a challenge, not the move's name | NONE, worth trying: two got 1,935 and 1,143 views, but Shorts with question titles also got 350, 96 and 70 |
 | Dec 27 | CHANGE: one ask per ending | judgement |
 | Dec 27 | CHANGE: one night's gap is a lead. A winner needs 4 posts a side and 200 views each | judgement |
 | Dec 27 | KEEP recutting our two best duels, 7.67 s, text at frame one, music without voice | SOME |
