@@ -27,7 +27,8 @@ Skip and log why. There is no still-image, text-card or music-only fallback any 
 ### Every panel
 1. David's avatar, on video, on screen for the whole panel. A real clip of ours may play in an inset above or beside him (moving, never a
    frozen picture). It covers no face.
-2. 10 to 15 s. One voice, David's own ("David Hauer"), from the first 0.3 s to within 0.6 s of the end. No gap over 0.6 s. Never two voices
+2. STANDING (David, Dec 27, 6:23 PM ET): "always use my voice for the my story me avatar". Never a stock or generator voice on his avatar.
+   10 to 15 s. One voice, David's own ("David Hauer"), from the first 0.3 s to within 0.6 s of the end. No gap over 0.6 s. Never two voices
    layered, never generator audio under his voice, no repeated or clipped word. Transcript must match the script word for word.
 3. Text along the bottom: spoken words, 2 to 4 at a time, key word in color, inside y 1330 to 1600 of 1920 (clear of the reply bar and
    buttons). Banners below y 330. The panel must make sense with the sound off.
