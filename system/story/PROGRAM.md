@@ -277,6 +277,27 @@ Professional dashboard > Monetization > Content Monetization); (2) traffic to th
   CHECKLIST replies: none visible (Messenger still behind the chat-restore PIN, not entered; previews are personal greetings).
   Friend requests: none pending. Comments on David's posts/Stories: none new (notifications: page reel follows only).
   Followers 810 (808 on Dec 24). Facebook was acting as The Catch After 50; switched to David for posting, then back.
+- Dec 26 19:08-19:11 ET: Day 10 posted (Sat; Florida Property Playbook "roots" set per the Dec 26 brief, which replaces the Sat AMA; arc
+  "introduce"; NO ask; 4 frames, Public, AI label on every frame ("AI content" shows on the live Story), sound confirmed on the live
+  Story: unmuted, audio decoding on F1, F4 and a 12 s frame). ElevenLabs in Chrome still opens onboarding (no "David Hauer" voice) ->
+  voice order steps 3 and 2: F1 11 s renovated beach-condo still (d3 c2 first frame, mouth closed) push-in + music bed: "Florida
+  building is in my roots." -> "In the trades since 1985. A construction PM since 2019." · F2 12 s condo still (d3 c3 at 7.2 s,
+  smiling) push-in + music bed: "Before you buy or build in Florida" -> "3 things I look at first, from years on jobsites." · F3 12 s
+  card + music bed: 1. Block or frame: how it's built changes upkeep and repairs 2. Roof age: ask what year it went on 3. Where the
+  water drains: grading, gutters, low spots by the slab + "General info only, not insurance, inspection or legal advice. Use a
+  licensed inspector and talk with your agent." + brokerage line (FL Real Estate Sales Associate, R.T Commercial Real Estate, LLC) ·
+  F4 15 s credentials card (trades since 1985, Construction PM since 2019, OSHA 30, EPA stormwater inspector, FL CAM, beach-condo gut
+  renos to ~$2.5M commercial builds) with David's own recorded line story_d2/f3_vo at 1.03x + music bed + brokerage line.
+  Opportunity line (F4): "Investors and PM companies on the Treasure Coast: always happy to see how we can work together."
+  Checks: story_sound_check.py PASS x4 (mean -19.8/-20.0/-20.0/-18.6 dB); story_frame_check.py PASS F4 (15.0 s; F1-F3 music-bed
+  frames, speech rules n/a). Files ~/Downloads/story_d10 (F1-F4, 0.9-1.7 MB). Flow: 0 credits (no voice for new clips).
+  Dec 25 viewer sheet: not read (Story had expired at 18:30 ET before this run). Dashboard snapshot (28 days Nov 28-Dec 25): 1,006
+  views (+211%), 9 three-second views, 2m 48s watch time, 75% non-followers. Dec 26 = David's birthday: 13 friends posted birthday
+  wishes on his timeline (Aquinov Mathappan, Raymond Hauer, Joanne Belbol Duffey + 10); replies drafted for David's OK, not posted.
+  Friend requests: Stacy Donald (0 mutual, new profile, 16 friends) left unconfirmed per D-110. Comments with project/work asks: none;
+  Messenger behind the chat-restore PIN (not entered); previews: no CHECKLIST reply, no project leads (a vendor pitch from "Mark White",
+  birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
+  Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
 
 ## David's standing rule (Dec 13 10:45 ET)
 "Every post and every comment must be backed by the motivation to serve a friendly purpose and lead to generate money
