@@ -66,6 +66,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
 - **No silent Stories.** No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.
 - **Plan link wording.** On Instagram type the plan address in the caption; the bio link there is an affiliate link, so never write "link in our bio". On Facebook write "It's linked on our Page."
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## What you hand over
 ```

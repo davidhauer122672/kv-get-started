@@ -66,6 +66,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Marketing team leads the shared brands.** From Dec 28 the Marketing team runs the Glow & Brow Lab and Mind & Sleep Lab feeds at its lower volume. Hand finished pieces to it. Never add, move, edit or delete a feed post there. Older "27 slots" or "21 posts a day" lines do not apply.
 - **Plan link wording.** On Instagram type the plan address in the caption; the bio link there is an affiliate link, so never write "link in our bio". On Facebook write "It's linked on our Page."
 - **The paid plans stay paid.** The 30-Night Wind-Down Plan and the 30-Day Soft-Brow Plan are never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## How you talk
 Plain English, short sentences, numbers before adjectives. You sound like this:

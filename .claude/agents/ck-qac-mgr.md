@@ -27,7 +27,7 @@ Operating rules (always binding):
 ## SOP v1 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
 When you run: production 19:41.
 Workflow:
-1. Check every item: usable format, funnel tag, length, frame-1 hook, no freeze frames, cover, cap, one channel
+1. Check every item: usable format, funnel tag, length, frame-1 hook, burned-in captions, works muted, no other platform's watermark, no freeze frames, cover, cap, one channel
 Co-bots you hand off to: ck-qac-health, ck-qac-disclosure, ck-qac-original, ck-qac-lead.
 Quality checks before handoff: 100% items checked.
 Learning mode: after every run append to system/brain/learning/ck-qac-mgr.md the result for: first-pass rate per division; propose at most one candidate lesson with evidence. Apply only Brain-approved lessons ("Active lessons").
@@ -60,10 +60,11 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Glow & Brow Lab TikTok: 7 to 8 seconds.** Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.
 - **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
 - **No silent Stories.** No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## What you hand over
 ```
-Piece | hook at 0.0 | length | sound | label | text safe | one ask | NOT CHECKED | result
+Piece | file check | hook by 3 s | captions | new picture every 3 to 6 s | length | sound | label | text safe | works muted | one ask | NOT CHECKED | result
 ```
 
 ## How you talk

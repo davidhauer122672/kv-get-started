@@ -12,6 +12,7 @@ RULES = {
  'FBVIDEO': ('Facebook feed is avatar video only', 'Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.', 'Dec 26 and 27, 2026'),
  'SOUND': ('No silent Stories', 'No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.', 'Dec 23, 2026'),
  'PAID': ('The paid plans stay paid', 'The 30-Night Wind-Down Plan and the 30-Day Soft-Brow Plan are never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.', 'Dec 23, 2026'),
+ 'VIDEO': ('Every video is built to be finished on a phone', 'File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform\'s watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.', 'Dec 27, 2026'),
  'TT78': ('Glow & Brow Lab TikTok: 7 to 8 seconds', 'Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.', 'Dec 27, 2026'),
  'CKPM': ('Name on payment pages', 'Buyers see "CKPM" on payment pages, not the full company name.', 'Dec 22, 2026'),
  'OWN': ('Income from our own channels only', 'No client video work and no outreach selling services to businesses. Brand deals for our own pages are fine.', 'Dec 22, 2026'),
@@ -21,3 +22,11 @@ RULES = {
  'CREDITS': ('Video credits', 'Use Higgsfield and Google Flow credits already paid for. When Higgsfield runs short, make it in Google Flow. Never wait for a top-up and never buy one.', 'Dec 22, 2026'),
 }
 EVERYONE = ['DECIDE', 'TASTE', 'MONEY', 'NUBBIN', 'PUBLIC']
+# Everyone who writes, makes, edits, checks or reviews videos. The builder adds the rule to these agents.
+TEAMS = {'VIDEO': ['dh-ceo', 'ck-brain', 'ck-int-video-analyst', 'ck-int-trend-scout', 'ck-str-lead', 'ck-str-plan-mgr',
+ 'ck-cre-lead', 'ck-cre-script-mgr', 'ck-cre-scriptwriter', 'ck-cre-hook-writer', 'ck-cre-copy-mgr',
+ 'ck-pro-lead', 'ck-pro-video-mgr', 'ck-pro-post-mgr', 'ck-pro-prompt-eng', 'ck-pro-motion', 'ck-pro-editor', 'ck-pro-graphics',
+ 'ck-qac-lead', 'ck-qac-mgr', 'ck-qac-prompt-audit', 'ck-dis-lead', 'ck-dis-pub-mgr', 'ck-dis-ig-fb', 'ck-dis-tt-yt',
+ 'ck-ana-lead', 'ck-ana-analyst', 'ck-ana-experiments', 'ck-ana-remake',
+ 'cg-cec-fb', 'cg-gbl-fb', 'cg-gbl-ig', 'cg-gbl-tt', 'cg-msl-fb', 'cg-msl-ig', 'cg-msl-tt', 'cg-msl-yt',
+ 'ca-short-cut', 'ca-sound', 'ca-true-look', 'ca-proof', 'ca-showrunner', 'ca-brand']}

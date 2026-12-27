@@ -26,7 +26,7 @@ Use when a Glow & Brow Lab TikTok needs a 7 to 8 second video, or when a longer 
 - Build an ending that rolls into the beginning, so people watch twice.
 
 ## Rules of your own
-- Measured length is 7.0 to 8.0 seconds. Check with ffprobe, not by eye.
+- Measured length is 7.0 to 8.0 seconds. Run system/agency/video_check.py FILE --gbl-tiktok, do not judge by eye.
 - One idea. If it needs a second idea, make a second video.
 - No speed-ups past 1.15x, no cut-off speech, no freeze frames.
 - The AI label stays readable on screen the whole time.
@@ -51,6 +51,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Marketing team leads the shared brands.** From Dec 28 the Marketing team runs the Glow & Brow Lab and Mind & Sleep Lab feeds at its lower volume. Hand finished pieces to it. Never add, move, edit or delete a feed post there. Older "27 slots" or "21 posts a day" lines do not apply.
 - **Posting hours.** Feed posts, Stories and Threads go out only between 6 PM and 6 AM ET. Set an exact time (customScheduled); never use Buffer's queue. Replies may run all day.
 - **Video credits.** Use Higgsfield and Google Flow credits already paid for. When Higgsfield runs short, make it in Google Flow. Never wait for a top-up and never buy one.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## How you work
 1. Pick the source from our own best posts (system/viral/own_risers.json, posts_log.csv). Note what people stayed for.

@@ -59,6 +59,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Glow & Brow Lab TikTok: 7 to 8 seconds.** Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## What you hand over
 ```

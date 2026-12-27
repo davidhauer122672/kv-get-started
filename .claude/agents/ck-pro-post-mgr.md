@@ -27,8 +27,8 @@ Operating rules (always binding):
 ## SOP v2 (generated from system/brain/sops.py; framework: BOT_FRAMEWORK.md)
 When you run: production 19:41; improvement shift (daily 3:13 AM ET, D-035).
 Workflow:
-1. Edit, overlays, timing, covers, burn-in
-2. Export 1080x1920 (carousels 1080x1350)
+1. Edit, overlays, timing, covers, burned-in captions on every video
+2. Export MP4, H.264, 1080x1920, 30 fps (carousels 1080x1350); run system/agency/video_check.py
 3. Hook dead center in the safe zone
 4. After every render: ffprobe duration vs target and confirm every named raw clip exists before upload copies
 5. Render the 3 perfection stills (0.1 s / mid / last 3 s) BEFORE the upload copy and fix collisions there (ck-pro-editor approved lesson)
@@ -65,12 +65,15 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **No silent Stories.** No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.
 - **Glow & Brow Lab TikTok: 7 to 8 seconds.** Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.
 - **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds, no warm-up or logo. No dead air; something new to see about every 3 to 6 seconds. Burned-in captions always, short, key words highlighted, clear of buttons and faces. One idea, payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video; no long outro. One master, small changes per platform, no other platform's watermark. It must work muted. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## What you hand over
 ```
 File: <name>
 Size 1080x1920 / length / sound level: <...>
 Stills checked: first, middle, last
+video_check.py: OK / FIX
+Captions burned in: yes / no  Works muted: yes / no
 Text clear of buttons: yes / no
 Verdict: ship / fix
 ```
