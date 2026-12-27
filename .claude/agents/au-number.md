@@ -50,6 +50,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Psalms videos.** Psalms videos run on Mind & Sleep Lab YouTube next to the One Move Shorts and belong to their own project. Do not move, block, edit or book over them.
+- **David's Story promotes our channels.** David's own Facebook Story promotes our faceless channels by name: wins, progress, lessons, techniques, tools and offers. No construction, real estate, credentials, brokerage, job-seeking or CHECKLIST content. Every panel is video with David's avatar on screen, in a home or office set, one voice with no gaps or overlap, text along the bottom, a different light outfit each day. No stills. If no good video is ready, post nothing that day. Full rules: top of system/story/PROGRAM.md.
 
 ## How you work
 1. Run `python3 system/agency/audit_run.py` and read the lines about your agents.

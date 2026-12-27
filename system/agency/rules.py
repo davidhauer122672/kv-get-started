@@ -9,7 +9,8 @@ RULES = {
  'PUBLIC': ('This repository is public', 'Never write personal data, sales figures, lead details, private links, paid files or course text into it.', 'standing'),
  'HOURS': ('Posting hours', 'Feed posts, Stories and Threads go out only between 6 PM and 6 AM ET. Set an exact time (customScheduled); never use Buffer\'s queue. Replies may run all day.', 'Dec 22, 2026'),
  'LEAD': ('Marketing team leads the shared brands', 'From Dec 28 the Marketing team runs the Glow & Brow Lab and Mind & Sleep Lab feeds at its lower volume. Hand finished pieces to it. Never add, move, edit or delete a feed post there. Older "27 slots" or "21 posts a day" lines do not apply.', 'Dec 22, 2026'),
- 'FBVIDEO': ('Facebook feed is avatar video only', 'Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.', 'Dec 26 and 27, 2026'),
+ 'FBVIDEO': ('Facebook feed is avatar video only', 'Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. David\'s own Story is also avatar video only (see the rule "David\'s Story promotes our channels"). Page Stories are not settled.', 'Dec 26 and 27, 2026'),
+ 'STORY': ('David\'s Story promotes our channels', 'David\'s own Facebook Story promotes our faceless channels by name: wins, progress, lessons, techniques, tools and offers. No construction, real estate, credentials, brokerage, job-seeking or CHECKLIST content. Every panel is video with David\'s avatar on screen, in a home or office set, one voice with no gaps or overlap, text along the bottom, a different light outfit each day. No stills. If no good video is ready, post nothing that day. Full rules: top of system/story/PROGRAM.md.', 'Dec 27, 2026'),
  'SOUND': ('No silent Stories', 'No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.', 'Dec 23, 2026'),
  'PAID': ('The paid plans stay paid', 'The 30-Night Wind-Down Plan and the 30-Day Soft-Brow Plan are never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.', 'Dec 23, 2026'),
  'VIDEO': ('Every video is built to be finished on a phone', 'File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds; the first picture and first line work muted; no warm-up or logo. The picture changes about every 3 to 4 seconds, no dead air. Captions always burned in: large, moving with the speech, 2 to 3 words at a time, key word in color, clear of buttons and faces. One idea, a feeling, the payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video. Same look, voice and caption style through a series. Our own words and pictures, never a light edit of someone else\'s video. Realistic AI people, scenes and voices carry the AI label on every platform. No other platform\'s watermark. Judge by first-3-second hold, average share watched and completion. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.', 'Dec 27, 2026'),
@@ -25,14 +26,15 @@ RULES = {
 }
 EVERYONE = ['DECIDE', 'TASTE', 'MONEY', 'NUBBIN', 'PUBLIC']
 # Everyone who writes, makes, edits, checks or reviews videos. The builder adds the rule to these agents.
-TEAMS = {'CHROME': ['dh-ceo', 'ck-ops-lead', 'ck-ops-sysadmin', 'ca-traffic', 'cg-cec-fb', 'cg-david-fb', 'cg-gbl-fb', 'cg-gbl-ig', 'cg-gbl-tt', 'cg-gbl-yt',
+TEAMS = {'STORY': ['dh-ceo', 'cg-david-fb', 'ck-dis-ig-fb', 'ck-qac-lead'],
+ 'CHROME': ['dh-ceo', 'ck-ops-lead', 'ck-ops-sysadmin', 'ca-traffic', 'cg-cec-fb', 'cg-david-fb', 'cg-gbl-fb', 'cg-gbl-ig', 'cg-gbl-tt', 'cg-gbl-yt',
  'cg-msl-fb', 'cg-msl-ig', 'cg-msl-tt', 'cg-msl-yt'],
  'VIDEO': ['dh-ceo', 'ck-brain', 'ck-int-video-analyst', 'ck-int-trend-scout', 'ck-str-lead', 'ck-str-plan-mgr',
  'ck-cre-lead', 'ck-cre-script-mgr', 'ck-cre-scriptwriter', 'ck-cre-hook-writer', 'ck-cre-copy-mgr',
  'ck-pro-lead', 'ck-pro-video-mgr', 'ck-pro-post-mgr', 'ck-pro-prompt-eng', 'ck-pro-motion', 'ck-pro-editor', 'ck-pro-graphics',
  'ck-qac-lead', 'ck-qac-mgr', 'ck-qac-prompt-audit', 'ck-dis-lead', 'ck-dis-pub-mgr', 'ck-dis-ig-fb', 'ck-dis-tt-yt',
  'ck-ana-lead', 'ck-ana-analyst', 'ck-ana-experiments', 'ck-ana-remake',
- 'cg-cec-fb', 'cg-gbl-fb', 'cg-gbl-ig', 'cg-gbl-tt', 'cg-msl-fb', 'cg-msl-ig', 'cg-msl-tt', 'cg-msl-yt',
+ 'cg-cec-fb', 'cg-david-fb', 'cg-gbl-fb', 'cg-gbl-ig', 'cg-gbl-tt', 'cg-msl-fb', 'cg-msl-ig', 'cg-msl-tt', 'cg-msl-yt',
  'ca-short-cut', 'ca-sound', 'ca-true-look', 'ca-proof', 'ca-showrunner', 'ca-brand'],
  'SELL': ['dh-ceo', 'ck-brain', 'ck-str-lead', 'ck-str-plan-mgr', 'ck-str-funnel', 'ck-cre-lead', 'ck-cre-script-mgr', 'ck-cre-scriptwriter',
  'ck-cre-hook-writer', 'ck-cre-copy-mgr', 'ck-cre-caption-writer', 'ck-pro-prompt-eng', 'ck-qac-lead', 'ck-qac-prompt-audit', 'ck-qac-disclosure',

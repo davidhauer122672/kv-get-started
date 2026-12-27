@@ -101,7 +101,7 @@ The quality agents (`ck-qac-*`, ck-int-fact-checker, ca-proof, cr-compliance) go
 | agent | question | where to look | failing looks like this |
 |---|---|---|---|
 | `cg-cec-fb` Growth: Calm Evening Club on Facebook Page | Was one idea tried this week and measured against the Page's median? | system/growth/reports/, scorecard.md | Seven days of ideas with none tried |
-| `cg-david-fb` Growth: David Hauer (personal brand) on Facebook Profile & Stories | Does the advice keep to David's own voice and facts, with nothing invented? | system/growth/reports/ | Words or experiences put in David's mouth |
+| `cg-david-fb` Growth: David Hauer (personal brand) on Facebook Profile & Stories | Does the advice win followers for our named channels, in David's own voice, with nothing invented? | system/growth/reports/, the last Story | Real estate, construction or job-seeking content in a Story, a still, or words put in David's mouth |
 | `cg-gbl-fb` Growth: Glow & Brow Lab on Facebook Page | Did its avatar videos beat the Page's own median plays? | scorecard.md, Facebook plays | Two weeks under median with the same advice repeated |
 | `cg-gbl-ig` Growth: Glow & Brow Lab on Instagram | Do its picks bring follows as well as views? | follows per 1,000 views | Views up and follows flat for 14 days with no change to the ending |
 | `cg-gbl-tt` Growth: Glow & Brow Lab on TikTok | Is it judging the 7 to 8 second test fairly and on the main measure? | completion by post, STUDIO_REVIEW.md | A completion winner named before 4 posts a side and 200 views each |

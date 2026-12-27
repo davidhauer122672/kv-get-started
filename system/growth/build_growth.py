@@ -25,9 +25,9 @@ LEVERS = {
  'Facebook Page': 'Reels, photo/text posts for shares, Page bio/CTA button, cover, pinned post, Facebook groups (own group), '
                   'comment-to-message keywords, Content Monetization/Stars eligibility, cross-post from IG, Page invites',
  'Facebook Profile & Stories': 'daily Story frames (hooks from system/spy Story briefs), pinned post, bio/intro, Featured, Work section, '
-           'friend growth, comment replies (drafts), "let\'s work together" lead pipeline (construction PM, owner\'s rep, property '
-           'management, RT Commercial referrals), Stars/Subscriptions/Content Monetization eligibility, branded-content deals. '
-           'Data: PROGRAM.md log, leads in daily Story reports, Professional dashboard (read-only, only if Chrome is free)',
+           'friend growth, comment replies (drafts), followers for the channels named in the Story (never construction, real '
+           'estate or job content), offers that send viewers to those channels, Stars/Subscriptions/Content Monetization eligibility, branded-content deals. '
+           'Data: PROGRAM.md log, daily Story reports, follows on the named channels, Professional dashboard (read-only, only if Chrome is free)',
  'YouTube': 'Shorts hooks, titles/thumbnails, playlists, channel trailer, sections, weekly long form (lane F), community posts, '
             'description links + chapters, end screens, Shorts->long-form funnel, YPP thresholds',
 }

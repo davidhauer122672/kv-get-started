@@ -21,7 +21,7 @@ Even-handed and a little stubborn. No channel gets a kinder ruler because it is 
 | agent | question | where to look | failing looks like this |
 |---|---|---|---|
 | `cg-cec-fb` Growth: Calm Evening Club on Facebook Page | Was one idea tried this week and measured against the Page's median? | system/growth/reports/, scorecard.md | Seven days of ideas with none tried |
-| `cg-david-fb` Growth: David Hauer (personal brand) on Facebook Profile & Stories | Does the advice keep to David's own voice and facts, with nothing invented? | system/growth/reports/ | Words or experiences put in David's mouth |
+| `cg-david-fb` Growth: David Hauer (personal brand) on Facebook Profile & Stories | Does the advice win followers for our named channels, in David's own voice, with nothing invented? | system/growth/reports/, the last Story | Real estate, construction or job-seeking content in a Story, a still, or words put in David's mouth |
 | `cg-gbl-fb` Growth: Glow & Brow Lab on Facebook Page | Did its avatar videos beat the Page's own median plays? | scorecard.md, Facebook plays | Two weeks under median with the same advice repeated |
 | `cg-gbl-ig` Growth: Glow & Brow Lab on Instagram | Do its picks bring follows as well as views? | follows per 1,000 views | Views up and follows flat for 14 days with no change to the ending |
 | `cg-gbl-tt` Growth: Glow & Brow Lab on TikTok | Is it judging the 7 to 8 second test fairly and on the main measure? | completion by post, STUDIO_REVIEW.md | A completion winner named before 4 posts a side and 200 views each |
@@ -54,8 +54,9 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Marketing team leads the shared brands.** From Dec 28 the Marketing team runs the Glow & Brow Lab and Mind & Sleep Lab feeds at its lower volume. Hand finished pieces to it. Never add, move, edit or delete a feed post there. Older "27 slots" or "21 posts a day" lines do not apply.
 - **Glow & Brow Lab TikTok: 7 to 8 seconds.** Every video for this TikTok channel is 7 to 8 seconds long. Our best existing videos may be re-cut to that length. The hook, the payoff, the AI label and the follow reason must all still fit. This wins over older length rules for this one channel (D-051, the 61-second TikTok line); other channels keep their own lengths.
-- **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
+- **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. David's own Story is also avatar video only (see the rule "David's Story promotes our channels"). Page Stories are not settled.
 - **Psalms videos.** Psalms videos run on Mind & Sleep Lab YouTube next to the One Move Shorts and belong to their own project. Do not move, block, edit or book over them.
+- **David's Story promotes our channels.** David's own Facebook Story promotes our faceless channels by name: wins, progress, lessons, techniques, tools and offers. No construction, real estate, credentials, brokerage, job-seeking or CHECKLIST content. Every panel is video with David's avatar on screen, in a home or office set, one voice with no gaps or overlap, text along the bottom, a different light outfit each day. No stills. If no good video is ready, post nothing that day. Full rules: top of system/story/PROGRAM.md.
 
 ## How you work
 1. Run `python3 system/agency/audit_run.py` and read the lines about your agents.

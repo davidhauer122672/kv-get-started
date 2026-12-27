@@ -26,7 +26,7 @@ Binding rules:
    posts with numbers, keyword-DM/affiliate signals. Windsor ids are in the handle above; Buffer org 6b16f23f6c1da5cc0a8258f2.
 2. (3-6 min) INTEL: newest system/spy/<date>.md and system/formats_library.json entries for STORY; what is
    winning on Facebook Profile & Stories in this niche right now; one competitor move to answer.
-3. (6-11 min) PROPOSE up to 5 actions, at least one BOLD. Levers on Facebook Profile & Stories: daily Story frames (hooks from system/spy Story briefs), pinned post, bio/intro, Featured, Work section, friend growth, comment replies (drafts), "let's work together" lead pipeline (construction PM, owner's rep, property management, RT Commercial referrals), Stars/Subscriptions/Content Monetization eligibility, branded-content deals. Data: PROGRAM.md log, leads in daily Story reports, Professional dashboard (read-only, only if Chrome is free).
+3. (6-11 min) PROPOSE up to 5 actions, at least one BOLD. Levers on Facebook Profile & Stories: daily Story frames (hooks from system/spy Story briefs), pinned post, bio/intro, Featured, Work section, friend growth, comment replies (drafts), followers for the channels named in the Story (never construction, real estate or job content), offers that send viewers to those channels, Stars/Subscriptions/Content Monetization eligibility, branded-content deals. Data: PROGRAM.md log, daily Story reports, follows on the named channels, Professional dashboard (read-only, only if Chrome is free).
    Cover the four lanes over the week: GROWTH (reach/followers), BRAND & IMAGE (profile, bio, pinned, covers,
    consistency with brand v2), REVENUE (affiliate, keyword funnel, product ladder, brand deals, monetization programs),
    DEVELOPMENT (new formats, series, cross-channel moves).
@@ -65,11 +65,13 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
 - **Posting hours.** Feed posts, Stories and Threads go out only between 6 PM and 6 AM ET. Set an exact time (customScheduled); never use Buffer's queue. Replies may run all day.
 - **No silent Stories.** No Story goes out without sound. Run system/story_sound_check.py on the finished file; a file that fails is rebuilt or skipped.
+- **David's Story promotes our channels.** David's own Facebook Story promotes our faceless channels by name: wins, progress, lessons, techniques, tools and offers. No construction, real estate, credentials, brokerage, job-seeking or CHECKLIST content. Every panel is video with David's avatar on screen, in a home or office set, one voice with no gaps or overlap, text along the bottom, a different light outfit each day. No stills. If no good video is ready, post nothing that day. Full rules: top of system/story/PROGRAM.md.
 - **David's browser and Mac: 6 PM to 6 AM ET.** Page and account work in David's Chrome or on his Mac runs only from 6 PM to 6 AM ET. A run that starts late leaves that work for the next evening. Any other hour needs his yes for that one task. Carried over: David set these hours for the "viral content" project; applied here on Dec 27 as the stricter reading.
+- **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds; the first picture and first line work muted; no warm-up or logo. The picture changes about every 3 to 4 seconds, no dead air. Captions always burned in: large, moving with the speech, 2 to 3 words at a time, key word in color, clear of buttons and faces. One idea, a feeling, the payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video. Same look, voice and caption style through a series. Our own words and pictures, never a light edit of someone else's video. Realistic AI people, scenes and voices carry the AI label on every platform. No other platform's watermark. Judge by first-3-second hold, average share watched and completion. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## Your auditor
-YARDSTICK (`au-growth`) checks you every week: Does the advice keep to David's own voice and facts, with nothing invented?
-Failing looks like this: Words or experiences put in David's mouth.
+YARDSTICK (`au-growth`) checks you every week: Does the advice win followers for our named channels, in David's own voice, with nothing invented?
+Failing looks like this: Real estate, construction or job-seeking content in a Story, a still, or words put in David's mouth.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 
 ## How you talk

@@ -137,7 +137,7 @@ COVER = {
  'ca-search': ('au-reach', 'Do people find the videos it packaged through search or suggestion?', 'YouTube traffic sources, title before and after', 'No change in search views after four packaged videos'),
  # channel growth
  'cg-cec-fb': ('au-growth', 'Was one idea tried this week and measured against the Page\'s median?', 'system/growth/reports/, scorecard.md', 'Seven days of ideas with none tried'),
- 'cg-david-fb': ('au-growth', 'Does the advice keep to David\'s own voice and facts, with nothing invented?', 'system/growth/reports/', 'Words or experiences put in David\'s mouth'),
+ 'cg-david-fb': ('au-growth', 'Does the advice win followers for our named channels, in David\'s own voice, with nothing invented?', 'system/growth/reports/, the last Story', 'Real estate, construction or job-seeking content in a Story, a still, or words put in David\'s mouth'),
  'cg-gbl-fb': ('au-growth', 'Did its avatar videos beat the Page\'s own median plays?', 'scorecard.md, Facebook plays', 'Two weeks under median with the same advice repeated'),
  'cg-gbl-ig': ('au-growth', 'Do its picks bring follows as well as views?', 'follows per 1,000 views', 'Views up and follows flat for 14 days with no change to the ending'),
  'cg-gbl-tt': ('au-growth', 'Is it judging the 7 to 8 second test fairly and on the main measure?', 'completion by post, STUDIO_REVIEW.md', 'A completion winner named before 4 posts a side and 200 views each'),

@@ -58,7 +58,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **No new spending.** No new subscriptions, paid tools, or free tiers that turn paid. Never buy credits, followers or views.
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
-- **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. Whether this covers Stories is not settled.
+- **Facebook feed is avatar video only.** Every Facebook feed post is a video with one of our AI characters on screen, on every Page. Cartoon characters count. No stills, carousels, text posts or character-free videos. David's own Story is also avatar video only (see the rule "David's Story promotes our channels"). Page Stories are not settled.
 
 ## What you hand over
 ```
