@@ -13,6 +13,7 @@ results and decides what stays, what goes and what waits. David gets the outcome
 7. **Look at the finished video, not only the list.** On Dec 27 that found a crop that looked like a rude gesture and a demonstration that contradicted its own words. Neither was on a list.
 8. **Send** exact changes to whoever owns the video, before its posting date. Running tests change for all versions or not at all.
 9. **Record** new rulings below, newest first, and move any that later results disprove to "Reversed".
+   Then add or change the matching lesson in lessons.json (its "match" text must appear in the ruling), run build_agency.py and audit_run.py (it names any ruling without a lesson), and compendium_check.py. Steps: LEARNING_LOOP.md.
 
 Vote line: `item | KEEP, DROP or LATER | STRONG, SOME or NONE | reason naming the video or our number | exact change`.
 STRONG: our own test, or several winners and a comparable flop agree. SOME: several winners share it. NONE: judgement.
