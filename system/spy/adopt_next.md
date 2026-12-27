@@ -10,6 +10,15 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 - **Name its proof, its date and its last day.** Remove it when the last day passes or after 14 days. Reference posts give the pattern only, never lines or footage.
 - **Send nobody to another app** in a TikTok caption (D-077), and name no product unless the page allows it.
 
+## Who takes the findings each day (David, Dec 27 2026: report them to the Studio team)
+1. **`ck-int-trend-scout`** reads the newest system/spy/tiktok_trends/ run each morning. An idea scoring 9 of 12 or more goes on this list in the
+   form above; no such idea means one line in system/growth_room/BOARD.md: "no new trend, <date>".
+2. **`ck-cre-hook-writer`** writes the hook and captions for the top idea of each page. **`ca-short-cut`** then fits it to 7 to 8 s when it is for Glow & Brow Lab TikTok.
+3. **The Growth Room (1:04 AM ET)** turns the top idea into a video order: one "Producer" line in system/growth_room/ORDERS.md with this list's
+   number, channel, length and last day. It owns the order.
+4. **`au-source`** checks once a week whether a trend reached a video while it was still rising.
+The agents work inside runs that already exist; none posts or starts by itself.
+
 ## Live ideas
 1. **MSL TikTok, "Couch got you stuck?"** (was 0m; added Dec 25, last day Jan 8). 10 to 14 s, Joan, label "Joan · AI character".
    Frame 1: Joan sinks into a couch and her first try to stand fails. Then one change at a time: scoot to the edge, feet under knees, lean

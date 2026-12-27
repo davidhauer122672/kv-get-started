@@ -20,6 +20,9 @@ Develop KPIs and skills that will achieve monetization."
 **Not connected yet:** the other teams do not read ORDERS.md until their own tasks are told to. David said yes on Dec 25;
 the Marketing tasks can only be changed inside their own project, so this is still open.
 
+**Trends to orders (David, Dec 27):** each night read `system/spy/adopt_next.md` and put its top idea that is still in date into ORDERS.md as a
+Producer line (channel, length, last day). Who does the steps before that is written there.
+
 **Hours (David, Dec 25):** a task that needs his computer, browser or Wi-Fi runs only 6 PM to 6 AM ET. Cloud tasks run at any hour.
 Night order from Dec 26: trend watch 7:13 PM, ViralHunter 7:37, Growth Council 8:17, trend watch 10:13, TikTok growth 10:53,
 lesson intake 12:17 AM, Growth Room 1:04, trend watch 2:13, course watch 2:41 (Thu), improvement shift 3:13, Spy 3:43, Brain plan 4:23,
