@@ -1,0 +1,988 @@
+{
+ "date": "2026-12-26",
+ "source": "ViralHunter feed API (David's Chrome, read-only GETs, sort=outlier, days=21, all 12,290 feed videos) + Instagram reels watched in David's Chrome (frame sheets across the whole reel, burned captions read every 0.4-1.35 s on short reels, 1.5-7.5 s on long ones), live IG counts Dec 27 ~00:45-02:30 UTC.",
+ "method_note": "21-day read: 12,290 videos, 407 pass D-076, 252 not already in refs/library/spy after dedupe (438 known shortcodes). Topic filter to 50+ beauty and sleep/energy/mobility/food; off-niche removed (tarot, AI tools, business, giveaways, gadgets, celebrity remedies). Ranked by comments per 1,000 VH views (live IG counts for likes/comments/shares/sends). IS = likes + 5 comments + 3 (reposts + sends). Long talking reels (>45 s) are marked PARTIAL where Instagram's adaptive quality blanked frames.",
+ "GBL": [
+  {
+   "id": "VH-1226-G1",
+   "page": "GBL",
+   "url": "https://www.instagram.com/reel/DhAt_6wRkpN/",
+   "creator": "drdrayzday (dermatologist; paid partnership abib.global)",
+   "posted": "2026-12-16",
+   "views": 41963,
+   "likes": 978,
+   "comments": 580,
+   "shares": 5,
+   "sends": 42,
+   "length_s": 70.9,
+   "bucket": "skin (SPF / K-beauty)",
+   "hook_text": "'Korean SPF I LOVE 💕' (black rounded box, white text, upper-left) over a woman in a leopard headband with white sunscreen streaks under her eyes, holding a lav mic",
+   "hook_spoken": "[It's] lightweight, it's hydrating, it's not greasy...",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "derm (~35, leopard padded headband, pearl earrings, black top) by a white window with sunscreen lines under both eyes, rubs it in",
+     "framing": "selfie medium close, handheld, mic in hand",
+     "text": "'Korean SPF I LOVE 💕' box upper-left; captions in black rounded boxes lower-middle",
+     "spoken": "It's lightweight, it's hydrating, it's not greasy,"
+    },
+    {
+     "t": "5-21",
+     "seen": "blends it in, talks to lens",
+     "framing": "same selfie medium",
+     "text": "'no white cast just feels like a moisturizer' / 'I don't care what your skin type category you pigeonhole yourself into'",
+     "spoken": "no white cast, just feels like a moisturizer. I don't care what skin type category you pigeonhole yourself into,"
+    },
+    {
+     "t": "22-71",
+     "seen": "green-screen: big close-up of the white Abib tube held up behind her small cut-out figure (lower-right), she keeps talking",
+     "framing": "green-screen product background + presenter cut-out",
+     "text": "'It's 2026 going into 2027 in a split second' / 'can we please move on from the tyranny of rigid adherence' / 'to the skin typing uh' / 'this is exactly like as far as the texture and the performance' / 'and the appearance and the feel' / 'the Korean ones from Korea' / 'not the American versions of the Korean sunscreen' / 'they have more sunscreen ingredients' / 'this is fragrance free I love Korean sunscreens year round' / 'like they're go-to's for me' / 'I find that in the winter in particular' / 'they're really good because they help to address UV protection needs'",
+     "spoken": "(as captions)"
+    }
+   ],
+   "script": [
+    "It's lightweight, it's hydrating, it's not greasy,",
+    "no white cast, just feels like a moisturizer.",
+    "I don't care what skin type category you pigeonhole yourself into,",
+    "it's 2026 going into 2027 in a split second,",
+    "can we please move on from the tyranny of rigid adherence to the skin typing, uh,",
+    "this is exactly like [...] as far as the texture and the performance and the appearance and the feel.",
+    "The Korean ones from Korea, not the American versions of the Korean sunscreen, they have more sunscreen ingredients.",
+    "This is fragrance free. I love Korean sunscreens year round, like they're go-to's for me.",
+    "I find that in the winter in particular they're really good because they help to address UV protection needs [...]"
+   ],
+   "script_note": "PARTIAL: captions sampled every 1.5-4.5 s; Instagram's quality switching blanked several frames (15-25 s, 45-70 s gaps)",
+   "caption": "CTA first ('Comment LINK and I will DM you more info on this Korean sunscreen from Abib.') -> review framing -> questions it answers -> education line on daily SPF -> 'What is your favorite Korean sunscreen?' -> 10 hashtags",
+   "cta": "keyword LINK -> product link by DM (paid partnership)",
+   "sales_tactic": "expert review + keyword DM link, product on green screen",
+   "psych_trigger": "authority (dermatologist), contrarian ('tyranny of skin typing'), insider ('Korean ones from Korea')",
+   "pain": "greasy, white-cast sunscreen you skip in winter",
+   "solution": "lightweight Korean SPF shown on her face in the first 5 s",
+   "sound": "voice only (lav mic)",
+   "text_style": "auto-captions white in black rounded boxes, 1-2 lines lower-middle; label box upper-left",
+   "cut_rhythm": "2 setups: 21 s selfie, then 50 s green-screen product backdrop; jump cuts every 3-6 s",
+   "d076": "pass (580 IG comments, 978 likes, 13.8 comments/1k)",
+   "fit": "GBL skin, but presenter ~35 and the sell is a product (D-109: product stays in the DM). Use the 2-setup shell for a Dee/Marisol 'winter SPF habit after 50' video; keyword for the free routine. Rank low.",
+   "comments_per_1k": 13.8,
+   "interaction_score": 4019,
+   "is_per_1k": 95.8,
+   "age_d": 10,
+   "rank": 1
+  },
+  {
+   "id": "VH-1226-G2",
+   "page": "GBL",
+   "url": "https://www.instagram.com/reel/DhVdm3tzZ83/",
+   "creator": "quickhair.in",
+   "posted": "2026-12-24",
+   "views": 16883969,
+   "likes": 59900,
+   "comments": 21700,
+   "shares": 2305,
+   "sends": 109000,
+   "length_s": 15.5,
+   "outlier": "4877x",
+   "tier": "TOP (>=1M views, >=50x)",
+   "bucket": "hair",
+   "hook_text": "'Every Indian girl NEEDS this 🥹💕' (white bold sans, 2 lines, upper-middle, stays the whole reel)",
+   "hook_spoken": "none (music only: Banjaare / Barsaat)",
+   "beats": [
+    {
+     "t": "0-1.9",
+     "seen": "crowded mall atrium; young woman in a salon chair, curious crowd + staff behind; a hand towel-dries her frizzy hair",
+     "framing": "over-the-shoulder medium, phone held by the operator",
+     "text": "hook line top-centre",
+     "spoken": "none"
+    },
+    {
+     "t": "2-4.9",
+     "seen": "operator shows the black oval heated brush to camera; she smiles back at lens; brush goes into hair, crowd reacts (one woman gasps)",
+     "framing": "medium, handheld",
+     "text": "hook line",
+     "spoken": "none"
+    },
+    {
+     "t": "5-6.9",
+     "seen": "macro: brush glides down frizzy brown hair, straight glossy strip appears",
+     "framing": "tight macro, top-down pass",
+     "text": "hook line",
+     "spoken": "none"
+    },
+    {
+     "t": "7-10.9",
+     "seen": "second woman in a car (seatbelt) uses the brush herself on her fringe/side, smirks to lens",
+     "framing": "selfie medium close",
+     "text": "hook line + 'Link in bio' small white centre-bottom from 9 s",
+     "spoken": "none"
+    },
+    {
+     "t": "11-12.9",
+     "seen": "macro on sleek straight hair, hand shows the brush's battery dots",
+     "framing": "tight close",
+     "text": "hook + 'Link in bio'",
+     "spoken": "none"
+    },
+    {
+     "t": "13-15.5",
+     "seen": "third woman at a café counter, back to camera, wavy hair; brush pass leaves a straight lane; friend with a drink watches",
+     "framing": "over-the-shoulder medium",
+     "text": "hook + 'Link in bio'",
+     "spoken": "none"
+    }
+   ],
+   "script": [
+    "(no voice; one locked on-screen line) Every Indian girl NEEDS this 🥹💕",
+    "Link in bio"
+   ],
+   "caption": "one line gift angle: '🥹 Best gift for your mom 🥰 link in bio' (+ story link); no hashtags",
+   "cta": "link in bio / story link (product sale)",
+   "sales_tactic": "live product demo in public (store/street approach) with crowd social proof, before/after inside one brush pass, gift framing",
+   "psych_trigger": "identification ('Every Indian girl'), satisfaction (frizz -> sleek in one pass), social proof (crowd reactions)",
+   "pain": "frizzy, unruly hair that takes ages to tame",
+   "solution": "one pass of the heated brush = sleek hair; shown by 5 s, repeated on 3 women",
+   "sound": "trending Hindi film song (Banjaare, Roni / Barsaat), no voice",
+   "text_style": "white bold sans with emoji, 2 lines, upper-middle, fixed for whole video; small 'Link in bio' lower-middle",
+   "cut_rhythm": "6 beats, 2-4 s each, 3 locations (mall chair, car, café), macro inserts between",
+   "d076": "pass (21.7K comments, 59.9K likes, 1.29 comments/1k)",
+   "fit": "GBL hair. Our version (D-109: no product in feed): Marisol/Dee 54-62 store-approach brow or hair-smoothing routine, line 'Every woman over 50 NEEDS this 🥹💕', keyword BROWS for the free checklist instead of the link. Shell matches our proven store-approach brow stamp format (D-102 80%).",
+   "comments_per_1k": 1.3,
+   "interaction_score": 502315,
+   "is_per_1k": 29.8,
+   "age_d": 2,
+   "rank": 2
+  }
+ ],
+ "MSL": [
+  {
+   "id": "VH-1226-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhSlCzGODWb/",
+   "creator": "liangsvitality (AI content label)",
+   "posted": "2026-12-23",
+   "views": 23918,
+   "likes": 692,
+   "comments": 773,
+   "shares": 15,
+   "sends": 353,
+   "length_s": 54.2,
+   "bucket": "food (high-protein comfort food 50+)",
+   "hook_text": "no on-screen text 0-1.1 s (man ~60 tips a tub of hummus into a steaming pot); word-by-word caption starts 1.2 s: 'Did you know if you whisk'",
+   "hook_spoken": "Did you know if you whisk a tub of hummus into eight cups of hot chicken broth...",
+   "beats": [
+    {
+     "t": "0-1.1",
+     "seen": "Asian man ~60 (glasses, burgundy quarter-zip) at a gas stove in a bright Xmas-garland kitchen tips a hummus tub; the block drops into the broth",
+     "framing": "medium, handheld selfie-height, slight push-in",
+     "text": "none",
+     "spoken": "(sound of plop)"
+    },
+    {
+     "t": "1.2-5.9",
+     "seen": "holds the empty tub, looks into lens over the pot, hummus block floating",
+     "framing": "medium close, lens at chest",
+     "text": "word-by-word white sans centre-low, key word italic serif ('hummus'): 'Did you know if you whisk' / 'tub of hummus into eight cups of hot' / 'chicken broth,'",
+     "spoken": "Did you know if you whisk a tub of hummus into eight cups of hot chicken broth,"
+    },
+    {
+     "t": "6-8.9",
+     "seen": "whisk macro in pot, broth turns creamy",
+     "framing": "close top-down insert",
+     "text": "'whisk' / 'not one lump left.'",
+     "spoken": "whisk, not one lump left."
+    },
+    {
+     "t": "9-16.9",
+     "seen": "diced onion, carrots, celery off a board; cup of wild rice poured; two raw chicken breasts dropped",
+     "framing": "close inserts, hands only, 1 s cuts",
+     "text": "'Then in go a diced [onion]' / 'two carrots, and' / 'celery, one cup of wild rice,' / 'and two raw chicken breasts.'",
+     "spoken": "Then in go a diced onion, two carrots and celery, one cup of wild rice, and two raw chicken breasts."
+    },
+    {
+     "t": "17-18.9",
+     "seen": "lid onto pot",
+     "framing": "medium",
+     "text": "'Lid on, simmer for [x] minutes.'",
+     "spoken": "Lid on, simmer for [about 40] minutes."
+    },
+    {
+     "t": "19-24.9",
+     "seen": "shreds chicken with two forks, stirs in spinach, lemon squeezed",
+     "framing": "close inserts",
+     "text": "'Shred the chicken with two forks,' / 'then stir in a handful of spinach' / 'and a squeeze of lemon.'",
+     "spoken": "Shred the chicken with two forks, then stir in a handful of spinach and a squeeze of lemon."
+    },
+    {
+     "t": "25-30.9",
+     "seen": "ladle lifts thick creamy soup; pour back",
+     "framing": "close, slow ladle pull (texture money shot)",
+     "text": "'You just made yourself [a creamy] chicken and wild rice soup' / 'cream, no flour, and no butter.'",
+     "spoken": "You just made yourself a creamy chicken and wild rice soup with no cream, no flour and no butter."
+    },
+    {
+     "t": "31-36.9",
+     "seen": "holds bowl to camera, spoon lifts silky spoonful",
+     "framing": "medium close",
+     "text": "'And no, it doesn't taste like [hummus].' / 'The lemon takes that right [out].' / 'It just makes it thick and silky.'",
+     "spoken": "And no, it doesn't taste like hummus. The lemon takes that right out. It just makes it thick and silky."
+    },
+    {
+     "t": "37-41.9",
+     "seen": "sits at the counter with the bowl, hand on stomach",
+     "framing": "medium, eye level",
+     "text": "'Every bowl has about 20 grams of protein and the chickpeas [are kind to] your gut.'",
+     "spoken": "Every bowl has about 20 grams of protein, and the chickpeas [help] your gut."
+    },
+    {
+     "t": "42-45.9",
+     "seen": "holds the hummus tub up to lens",
+     "framing": "close product-in-hand",
+     "text": "'And you've had a tub of this in your fridge this whole time.'",
+     "spoken": "And you've had a tub of this in your fridge this whole time."
+    },
+    {
+     "t": "46-51.9",
+     "seen": "stirring the pot with a wooden spoon, looks to lens",
+     "framing": "medium",
+     "text": "'Comment SOUP and [I'll send you] the exact recipe and my free [Vitality] Blueprint straight to your messages.'",
+     "spoken": "Comment SOUP and I'll send you the exact recipe and my free Vitality Blueprint straight to your messages."
+    },
+    {
+     "t": "52-54.2",
+     "seen": "leans to lens, smiles",
+     "framing": "medium close",
+     "text": "'Make sure you're following me first so [my message] can reach you.'",
+     "spoken": "Make sure you're following me first so my message can reach you."
+    }
+   ],
+   "script": [
+    "Did you know if you whisk a tub of hummus into eight cups of hot chicken broth,",
+    "whisk, not one lump left.",
+    "Then in go a diced onion, two carrots and celery, one cup of wild rice, and two raw chicken breasts.",
+    "Lid on, simmer for [about 40] minutes.",
+    "Shred the chicken with two forks, then stir in a handful of spinach and a squeeze of lemon.",
+    "You just made yourself a creamy chicken and wild rice soup, [with no] cream, no flour and no butter.",
+    "And no, it doesn't taste like hummus. The lemon takes that right out. It just makes it thick and silky.",
+    "Every bowl has about 20 grams of protein, and the chickpeas [help] your gut.",
+    "And you've had a tub of this in your fridge this whole time.",
+    "Comment SOUP and I'll send you the exact recipe and my free Blueprint straight to your messages.",
+    "Make sure you're following me first so my message can reach you."
+   ],
+   "script_note": "from burned-in captions read every 1 s (bracketed words fell between frames)",
+   "caption": "Line 1 pain/contrast ('Most creamy soups lean on heavy cream, flour and butter 🍲'); line 2 curiosity ('gets thick and silky from something you probably already have in your fridge'); CTA 'Comment \"SOUP\" and I'll send you the exact recipe alongside my free Vitality Blueprint, with more cosy winter soups inside'; 5 hashtags.",
+   "cta": "keyword comment SOUP -> recipe + free lead magnet (Vitality Blueprint) in DM; follow-first line",
+   "sales_tactic": "free lead magnet by keyword (DM funnel), secret-ingredient reveal, follow gate",
+   "psych_trigger": "curiosity gap ('Did you know if you...'), surprise (hummus), relief (no cream/flour/butter), identification ('in your fridge this whole time')",
+   "pain": "comfort food feels heavy and guilty; creamy soups mean cream, flour and butter",
+   "solution": "hummus whisked into broth thickens it; full recipe shown 6-31 s, before the CTA at 46 s",
+   "sound": "voiceover over soft acoustic bed, kitchen sounds",
+   "text_style": "white Poppins-style bold sans, 2 lines centre-lower third, key word swapped to white italic serif; word-by-word reveal, no box",
+   "cut_rhythm": "~1 s cuts in the method (9-25 s), 3-5 s holds on face; 12 beats",
+   "d076": "pass (773 comments, 692 likes, 32.3 comments/1k)",
+   "fit": "MSL food; same liangsvitality template as VH-1225-M1/M2 (hot family); our version: Joan or Ray, different kitchen, keyword WINDDOWN/free routine per D-109 (no product)",
+   "comments_per_1k": 32.3,
+   "interaction_score": 5661,
+   "is_per_1k": 236.7,
+   "age_d": 3,
+   "rank": 1
+  },
+  {
+   "id": "VH-1226-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhS6PHtuhjw/",
+   "creator": "liangsvitality (AI content label)",
+   "posted": "2026-12-23",
+   "views": 25718,
+   "likes": 602,
+   "comments": 750,
+   "shares": 12,
+   "sends": 267,
+   "length_s": 37.2,
+   "bucket": "food (high-protein dinner 50+)",
+   "hook_text": "'In China, we never bake chicken without covering it in mustard first.' (word-by-word from 1.4 s, 'China' italic serif) over a man ~60 spooning mustard onto raw chicken breasts",
+   "hook_spoken": "In China, we never bake chicken without covering it in mustard first.",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "Asian man ~60 (glasses, navy overshirt) at a dark stone counter in an evening Xmas kitchen spoons mustard onto 4 raw chicken breasts on a lined tray, looks to lens",
+     "framing": "medium, lens at counter height, slight high angle",
+     "text": "'In China, we never bake' / 'chicken without covering it in' / 'mustard first.'",
+     "spoken": "In China, we never bake chicken without covering it in mustard first."
+    },
+    {
+     "t": "4.1-7.9",
+     "seen": "bowl: Dijon, honey, minced garlic stirred",
+     "framing": "top-down close insert",
+     "text": "'Mix three spoons of Dijon' / 'little honey and garlic.'",
+     "spoken": "Mix three spoons of Dijon, a little honey and garlic."
+    },
+    {
+     "t": "8-10.7",
+     "seen": "spreads it thick on the breasts",
+     "framing": "close, hands + tray",
+     "text": "'Cover four chicken [breasts]' / 'with a thick layer.'",
+     "spoken": "Cover four chicken breasts with a thick layer."
+    },
+    {
+     "t": "10.8-16.1",
+     "seen": "presses ground almonds + parmesan on top; drizzles melted butter from a small pan",
+     "framing": "close inserts",
+     "text": "'Press ground almonds [and] parmesan right [on top].' / 'Then a drizzle of melted butter so [it] turns golden.'",
+     "spoken": "Press ground almonds and parmesan right on top. Then a drizzle of melted butter so it turns golden."
+    },
+    {
+     "t": "16.2-19.9",
+     "seen": "tray into oven (shot from inside the oven, he leans in); then holds the baked tray to lens",
+     "framing": "oven-POV wide, then medium",
+     "text": "'Bake it at 400 for 20 to 25 minutes.'",
+     "spoken": "Bake it at 400 for 20 to 25 minutes."
+    },
+    {
+     "t": "20-26.9",
+     "seen": "golden crusted chicken; he breaks one open: juicy white inside",
+     "framing": "close, crust + cut reveal (money shot)",
+     "text": "'The mustard melts into [the] chicken and the top [goes] crispy golden [crust].'",
+     "spoken": "The mustard melts into the chicken and the top goes crispy, golden crust."
+    },
+    {
+     "t": "27-29.6",
+     "seen": "holds the piece close to lens, bites",
+     "framing": "close-up",
+     "text": "'And with almonds instead [of flour] there's no [flour at all].'",
+     "spoken": "And with almonds instead of flour, there's no flour at all."
+    },
+    {
+     "t": "29.7-37.2",
+     "seen": "behind the tray at the counter, hand on chest, smiles",
+     "framing": "medium, eye level",
+     "text": "'Comment MUSTARD and [I'll] send you the exact recipe' / 'every meal I eat in my free Vitality [Blueprint]' / 'so...'",
+     "spoken": "Comment MUSTARD and I'll send you the exact recipe, with every meal I eat in my free Vitality Blueprint, so make sure you're following me first."
+    }
+   ],
+   "script": [
+    "In China, we never bake chicken without covering it in mustard first.",
+    "Mix three spoons of Dijon, a little honey and garlic.",
+    "Cover four chicken breasts with a thick layer.",
+    "Press ground almonds and parmesan right on top.",
+    "Then a drizzle of melted butter so it turns golden.",
+    "Bake it at 400 for 20 to 25 minutes.",
+    "The mustard melts into the chicken and the top goes crispy, golden crust.",
+    "And with almonds instead of flour, there's no flour at all.",
+    "Comment MUSTARD and I'll send you the exact recipe, with every meal I eat in my free Vitality Blueprint,",
+    "so [make sure you're following me first]."
+   ],
+   "script_note": "burned captions read every 1.35 s; last line is the template's standard follow-first close (seen in VH-1226-M1)",
+   "caption": "pain line ('Plain chicken breast dries out fast in the oven, and that's why so many people give up on it 🍗'), how-it-works line, CTA 'Comment \"MUSTARD\" and I'll send you the exact recipe, with every meal I eat in my free Vitality Blueprint 👇', 5 hashtags incl. #over50",
+   "cta": "keyword MUSTARD -> recipe + free Vitality Blueprint by DM",
+   "sales_tactic": "free lead magnet by keyword, cultural-secret authority, follow gate",
+   "psych_trigger": "authority/insider ('In China, we never...'), curiosity, satisfaction (crust crunch + juicy cut)",
+   "pain": "chicken breast dries out; people give up on healthy protein",
+   "solution": "thick mustard layer + almond crust, shown 4-27 s before the CTA",
+   "sound": "voiceover, soft warm bed, crunch SFX on the cut",
+   "text_style": "same liangsvitality style: white bold sans, key word white italic serif, word-by-word, centre-lower",
+   "cut_rhythm": "8 beats; 1.3-3 s cuts in the method, 7 s face hold for the CTA",
+   "d076": "pass (750 comments, 602 likes, 29.2 comments/1k)",
+   "fit": "MSL food. Same template as M1: Joan/Ray, our kitchen, 'At 60, I never...' authority hook, keyword for the free routine (D-109).",
+   "comments_per_1k": 29.2,
+   "interaction_score": 5189,
+   "is_per_1k": 201.8,
+   "age_d": 3,
+   "rank": 2
+  },
+  {
+   "id": "VH-1226-M3",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/Dg1S4CntfAG/",
+   "creator": "kenjilifejapan (AI content label)",
+   "posted": "2026-12-12",
+   "views": 120873,
+   "likes": 7350,
+   "comments": 2819,
+   "shares": 157,
+   "sends": 2676,
+   "length_s": 72.1,
+   "bucket": "food (breakfast swap 50+)",
+   "hook_text": "Asian man ~60 (shaved head, round tortoiseshell glasses, indigo samue jacket) holds up a slice of white toast over a glass bowl of chia seeds; caption word-by-word from 1.3 s: 'Stop spiking [your blood sugar] with your morning toast'",
+   "hook_spoken": "Stop spiking your blood sugar with your morning toast.",
+   "beats": [
+    {
+     "t": "0-3.8",
+     "seen": "holds a slice of white toast to lens in a white Japanese-farmhouse kitchen (garland on shelves), chia bowl in front",
+     "framing": "medium, lens at counter height",
+     "text": "word-by-word white sans, key word italic serif: 'Stop spiking...' / 'with your morning toast'",
+     "spoken": "Stop spiking your blood sugar with your morning toast."
+    },
+    {
+     "t": "3.9-10.4",
+     "seen": "water poured onto chia; eggs from a bowl; handful of flax seeds; pinch of salt",
+     "framing": "close inserts, hands + bowl, ~1.3 s cuts",
+     "text": "'Soak chia seeds [in] water,' / '[add 4 eggs,] a handful of flax seeds,' / 'a pinch of salt,'",
+     "spoken": "Soak chia seeds in water, add eggs, a handful of flax seeds, a pinch of salt,"
+    },
+    {
+     "t": "10.5-20.9",
+     "seen": "batter mixed and poured into a parchment-lined loaf tin; pumpkin seeds sprinkled on top",
+     "framing": "close top-down",
+     "text": "'...sprinkle pumpkin seeds on [top]'",
+     "spoken": "[mix, pour into a tin,] sprinkle pumpkin seeds on top"
+    },
+    {
+     "t": "21-25.9",
+     "seen": "tin into the oven; baked seed loaf held up, he spreads his hands over it",
+     "framing": "medium",
+     "text": "'and bake it at [350 for] 30 [minutes].' / 'You just made the perfect seed loaf for your morning toast'",
+     "spoken": "and bake it at 350 for 30 minutes. You just made the perfect seed loaf for your morning toast."
+    },
+    {
+     "t": "26-35.9",
+     "seen": "presses the crust, points at the seeds",
+     "framing": "close on loaf, face partly in frame",
+     "text": "'It is soft, and toasts like [it] came from a bakery.' / 'It is gluten-free, [the chia and] flax seeds are [full of] fiber and [protein].'",
+     "spoken": "It is soft, and toasts like it came from a bakery. It is gluten-free, and the chia and flax seeds are full of fiber and protein."
+    },
+    {
+     "t": "36-44.9",
+     "seen": "slices the loaf on a board; slices fall like regular bread",
+     "framing": "close, knife + board",
+     "text": "'Since there is no flour at [all],' / 'it will not spike your blood sugar' / '[like] regular toast.'",
+     "spoken": "Since there is no flour at all, it will not spike your blood sugar like regular toast."
+    },
+    {
+     "t": "45-53.9",
+     "seen": "cut to living room by the Xmas tree, holds a plate with a toasted slice; close-up of the slice to lens",
+     "framing": "medium then close",
+     "text": "'[The first meal] of the day should give you [energy]...' / 'Seeds and eggs have fed people [for centuries]...'",
+     "spoken": "The first meal of the day should give you steady energy. Seeds and eggs have fed people for centuries."
+    },
+    {
+     "t": "54-62.9",
+     "seen": "stands by the tree and stockings with the plate",
+     "framing": "medium-full",
+     "text": "'That is what [I eat every morning]...'",
+     "spoken": "That is what I eat every morning."
+    },
+    {
+     "t": "63-72.1",
+     "seen": "holds the toast slice up, smiling, by the fireplace",
+     "framing": "medium",
+     "text": "'You can find it by clicking the [link in my bio / comment] ...' / '[I'll send] it straight to your [messages]'",
+     "spoken": "You can find the recipe by clicking the link in my bio, or comment and I'll send it straight to your messages."
+    }
+   ],
+   "script": [
+    "Stop spiking your blood sugar with your morning toast.",
+    "Soak chia seeds in water, [add] eggs, a handful of flax seeds, a pinch of salt,",
+    "[mix, pour into a lined tin,] sprinkle pumpkin seeds on [top]",
+    "and bake it at [350 for] 30 [minutes].",
+    "You just made the perfect seed loaf for your morning toast.",
+    "It is soft, and toasts like it came from a bakery.",
+    "It is gluten-free, [and the chia and] flax seeds are [full of] fiber and [protein].",
+    "Since there is no flour at all, it will not spike your blood sugar like regular toast.",
+    "[The first meal] of the day should give you [steady energy].",
+    "Seeds and eggs have fed people [for centuries].",
+    "That is what [I eat every morning].",
+    "You can find it by clicking the [link]... [I'll send] it straight to your [messages]."
+   ],
+   "script_note": "PARTIAL: captions read every 1.3 s while playing at 2x; Instagram switched video quality mid-play so 10.5-20 s and parts of 40-72 s came out blank; bracketed words inferred from the template (same as VH-1225-M6).",
+   "caption": "hashtags only ('#unitedstates #recipes'); the sell is in the video (link in bio / DM)",
+   "cta": "link in bio / DM recipe (book or blueprint); comments are recipe requests",
+   "sales_tactic": "recipe-book lead magnet by bio link + DM, authority of an elder host, 'swap' framing",
+   "psych_trigger": "warning hook ('Stop...'), authority/tradition, relief (bread you can still eat), curiosity",
+   "pain": "loves morning toast but feels the slump after; wants bread without white flour",
+   "solution": "chia-flax-egg seed loaf, full method 4-26 s, before the CTA at ~63 s",
+   "sound": "voiceover, soft piano bed",
+   "text_style": "white bold sans + italic serif key words, word-by-word, lower-middle, no box",
+   "cut_rhythm": "9 beats: fast 1.3 s inserts in the method, long 8-10 s talking holds at the end; location change at 45 s (kitchen -> Xmas living room)",
+   "d076": "pass (2,819 IG comments live / 1,798 VH, 7,350 likes, 14.9 comments/1k VH)",
+   "compliance": "'won't spike your blood sugar' is a health claim: our version must say an approved fact (e.g. 'a breakfast with more fiber and protein') per Compendium 6.2",
+   "fit": "MSL food (kenji is a hot family: 3+ passers again today). Our version: Ray in a different kitchen, keyword for the free breakfast routine (D-109), no claim lines.",
+   "comments_per_1k": 23.3,
+   "interaction_score": 29944,
+   "is_per_1k": 247.7,
+   "age_d": 14,
+   "rank": 3
+  },
+  {
+   "id": "VH-1226-M4",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhE_GbHscQi/",
+   "creator": "elaine.livingwell (AI content, #syntheticperformer)",
+   "posted": "2026-12-18",
+   "views": 38066,
+   "likes": 2427,
+   "comments": 423,
+   "shares": 27,
+   "sends": 930,
+   "length_s": 49.5,
+   "bucket": "food (evening sweet snack 50+)",
+   "hook_text": "woman ~60 (long dark hair, green sweater) bites a pink frozen yogurt cup at a white kitchen counter (garland, flag art); no text on frame 1, captions start ~2 s",
+   "hook_spoken": "I love a sweet snack after dinner, and this is my favorite cold treat. (from caption copy)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "bites a frozen strawberry-yogurt cup with chocolate top, smiles to lens",
+     "framing": "medium close, leaning on counter, eye level",
+     "text": "short white bold sans captions, 1-3 words, centre-middle",
+     "spoken": "I love a sweet snack after dinner..."
+    },
+    {
+     "t": "3.2-12.7",
+     "seen": "chopped strawberries + Greek yogurt + honey stirred in a glass bowl; spooned into muffin liners",
+     "framing": "close inserts (side, then top-down)",
+     "text": "'[one cup] of chopped [strawberries]' / 'Greek yogurt' / 'small muffin liners'",
+     "spoken": "Mix one cup of chopped strawberries, one cup of Greek yogurt and a spoon of honey, spoon it into small muffin liners,"
+    },
+    {
+     "t": "12.8-18.9",
+     "seen": "wide: she puts the tray into the freezer drawer of a white French-door fridge",
+     "framing": "wide full body, rear",
+     "text": "'dark chocolate'",
+     "spoken": "pour a little melted dark chocolate on top and freeze for 2 hours."
+    },
+    {
+     "t": "19-49.5",
+     "seen": "back at the counter, holds the cup to lens, peels the liner, expressive talk",
+     "framing": "medium close, static, one long take",
+     "text": "'you bite it' / 'chocolate covered' / 'straight into' / 'so you're giving' / 'enjoy dessert' / 'sweet treat' / 'and FOLLOW ME' (yellow) / 'every age'",
+     "spoken": "When you bite it, the chocolate covered top snaps and goes straight into the cool, creamy middle... so you're giving yourself a treat made with simple foods... enjoy dessert... Comment YES for more easy sweet treats and FOLLOW ME... let's make every age our best age."
+    }
+   ],
+   "script": [
+    "I love a sweet snack after dinner. This is my favorite cold treat.",
+    "[Mix one cup] of chopped [strawberries], [one cup of thick] Greek yogurt [and a spoon of honey].",
+    "[Spoon it into 12] small muffin liners.",
+    "[Pour a little melted] dark chocolate [over each one and freeze for 2 hours].",
+    "[When] you bite it, [the] chocolate covered [top snaps] straight into [the cool, sweet middle].",
+    "[...] so you're giving [yourself a treat made with simple foods]. [...] enjoy dessert [...] sweet treat.",
+    "[Comment YES for more easy treats] and FOLLOW ME [...] [Let's make] every age [our best age]."
+   ],
+   "script_note": "PARTIAL: captions are 1-3 word chunks (sampled every 3.2 s); lines in brackets come from the reel's own caption copy (ingredients + steps)",
+   "caption": "relatable line ('I love a sweet snack after dinner.') -> ingredients list -> numbered steps -> sensory payoff ('fun chocolate snap') -> couple warmth ('David and I love having these together at night') -> 'Comment YES if you want more easy treats like this, and follow my page' -> 'Let's make every age our best age.'",
+   "cta": "engagement keyword YES + follow (no lead magnet named)",
+   "sales_tactic": "engagement CTA only (cold per D-108.7: our version must name the free reward)",
+   "psych_trigger": "relief (dessert allowed), satisfaction (chocolate snap), warmth (couple ritual)",
+   "pain": "craving something sweet after dinner",
+   "solution": "3-ingredient frozen yogurt bites, method 3-19 s",
+   "sound": "upbeat voiceover with light music",
+   "text_style": "small white bold sans 1-3 words centre-middle, one yellow highlight word (FOLLOW ME)",
+   "cut_rhythm": "5 shots in the first 19 s, then a 30 s single talking take",
+   "d076": "pass (423 comments, 2,427 likes, 11.1 comments/1k)",
+   "fit": "MSL food / evening (fits MSL 'better evenings'). Our version: Joan, different kitchen, ask names the reward: 'Comment WINDDOWN for my free evening routine'.",
+   "comments_per_1k": 11.1,
+   "interaction_score": 7413,
+   "is_per_1k": 194.7,
+   "age_d": 8,
+   "rank": 4
+  },
+  {
+   "id": "VH-1226-M5",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhWFfX-zvHz/",
+   "creator": "marcus.steele.coach (AI content label)",
+   "posted": "2026-12-25",
+   "views": 41657,
+   "likes": 2617,
+   "comments": 363,
+   "shares": 93,
+   "sends": 210,
+   "length_s": 15.0,
+   "bucket": "energy (evening, men 60+)",
+   "hook_text": "'68.' (white bold, centre of frame, stays all video) as a silver-haired fit man walks barefoot toward camera holding a glass of red wine",
+   "hook_spoken": "none (music: Lento, Daniel Santacruz)",
+   "beats": [
+    {
+     "t": "0-1.9",
+     "seen": "AI man '68' (grey henley, black joggers, barefoot) walks toward lens through a dark marble penthouse living room with night city skyline windows",
+     "framing": "full body -> medium as he approaches, static camera",
+     "text": "'68.' centre",
+     "spoken": "none"
+    },
+    {
+     "t": "2-4.9",
+     "seen": "leans in, raises the glass, sways to the beat",
+     "framing": "medium",
+     "text": "'68.' + 'One glass of red 🍷'",
+     "spoken": "none"
+    },
+    {
+     "t": "5-8.9",
+     "seen": "small dance moves, fist pump",
+     "framing": "medium-full",
+     "text": "+ 'Zero plans to slow down 😏'",
+     "spoken": "none"
+    },
+    {
+     "t": "9-12.9",
+     "seen": "steps back, open arm gesture, folds arms with glass, confident smile",
+     "framing": "medium-full",
+     "text": "+ 'Want this energy at 68?' / 'Comment ENERGY ⚡' (yellow)",
+     "spoken": "none"
+    },
+    {
+     "t": "13-15",
+     "seen": "leans close, toasts the glass to lens",
+     "framing": "close-up",
+     "text": "full stack stays",
+     "spoken": "none"
+    }
+   ],
+   "script": [
+    "(no voice) 68.",
+    "One glass of red 🍷",
+    "Zero plans to slow down 😏",
+    "Want this energy at 68?",
+    "Comment ENERGY ⚡"
+   ],
+   "caption": "toast hook ('Raise a glass with me. 🍷') + CTA 'Comment ENERGY and I'll send you what keeps me going ⚡' -> 5-line 'To everyone who...' toast list (identity: 'act your age', grandparents, women at 65, men who still dance, 'refuses to let tired decide their evenings') -> habit list (move, real food, sleep) + product (liposomal NAD+, Amazon stars) -> 'Want this energy at 68? Comment ENERGY' + follow-first + tag-someone",
+   "cta": "keyword ENERGY -> product by DM; tag a friend",
+   "sales_tactic": "keyword DM product reveal, social proof (Amazon reviews) in caption, identity toast list",
+   "psych_trigger": "surprise (age stamp on a vital man), identification ('told act your age'), aspiration",
+   "pain": "'tired' deciding your evenings after 60",
+   "solution": "habits + (their) supplement; on screen only the energy",
+   "sound": "Latin pop track, no voice",
+   "text_style": "age stamp big white bold centre; small white sans lines stacking below; CTA keyword in yellow",
+   "cut_rhythm": "single take with 1 push-in to close-up at 13 s; text adds every ~3-4 s",
+   "d076": "pass (363 comments, 2,617 likes, 8.7 comments/1k)",
+   "fit": "MSL energy, men 60+. Our version: Ray (age as on-screen label), herbal tea mug instead of wine (no alcohol), different evening living room, keyword WINDDOWN/ENERGY for the free evening routine; no NAD+ claim in feed (D-109).",
+   "comments_per_1k": 8.7,
+   "interaction_score": 5341,
+   "is_per_1k": 128.2,
+   "age_d": 1,
+   "rank": 5
+  },
+  {
+   "id": "VH-1226-M6",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhA7WMhh1a7/",
+   "creator": "drmaryclaire (OB-GYN; idea credited to the_bell_club)",
+   "posted": "2026-12-16",
+   "views": 217083,
+   "likes": 34700,
+   "comments": 1111,
+   "shares": 2780,
+   "sends": 5909,
+   "length_s": 118.4,
+   "bucket": "menopause / midlife (energy-adjacent)",
+   "hook_text": "woman ~55 (black glasses, black tank) seated at a wooden table with a stack of hand-written paper cards; first card on the table reads 'MENOPAUSE'; word-by-word bold caps captions (white with one cyan word) lower-middle",
+   "hook_spoken": "(talking to camera; she explains she is an OB-GYN and holds up word cards the algorithm 'already figured out')",
+   "beats": [
+    {
+     "t": "0-36",
+     "seen": "one static shot: she talks across the table, cards face-down/face-up in front",
+     "framing": "medium, static tripod, eye level, plain wall",
+     "text": "word-by-word caps captions e.g. 'I'M AN O[B-GYN]' / 'ESPECIALLY WOMEN. NO' / 'MEDICAL TRAINING EITHER.' / 'A WAY THAT'",
+     "spoken": "(see captions)"
+    },
+    {
+     "t": "37-60",
+     "seen": "holds up cards 'PERIMENOPAUSE', 'MENOPAUSE'",
+     "framing": "same",
+     "text": "'CAN'T FIGURE OUT' / 'THE ALGORITHM ALREADY' / 'OUT.'",
+     "spoken": "(see captions)"
+    },
+    {
+     "t": "60-90",
+     "seen": "cards 'PERIMENOPAUSE', clasped hands, card 'STRONG'",
+     "framing": "same",
+     "text": "'ANY INFORMATION ABOUT' / 'ANYTHING ABOUT GETTING' / 'MIGHT BE ABLE' / 'I JUST THINK'",
+     "spoken": "(see captions)"
+    },
+    {
+     "t": "90-118",
+     "seen": "card 'MENOPAUSE' again, then tears/throws down the 'STRONG' card at the end",
+     "framing": "same",
+     "text": "'HAPPENING TO YOUR' / 'SOMEONE YOU KNOW,' / 'APPRECIATE IT.'",
+     "spoken": "(see captions)"
+    }
+   ],
+   "script": [
+    "[partial, from captions sampled every 7.5 s] I'm an OB-GYN ... especially women ... no medical training either ... a way that ... [the algorithm] can't figure out ... the algorithm already [figured it] out ... any information about [perimenopause/menopause] ... anything about getting [strong] ... might be able ... I just think ... happening to your [body] ... someone you know ... [share it, I'd really] appreciate it."
+   ],
+   "script_note": "PARTIAL: 118 s single-shot talk with word-by-word captions; only 16 sample frames read",
+   "caption": "'Stay strong. 💪 I got the idea from the brilliant @the_bell_club' + #makeup #makeuproutine #strongoverskinny #menopause",
+   "cta": "share/send to someone it's happening to (5.9K sends); no keyword",
+   "sales_tactic": "share-bait awareness (sends + reposts), authority, trend format (paper word cards vs 'the algorithm')",
+   "psych_trigger": "authority, belonging/us-vs-algorithm, identification ('happening to your body'), share-to-help",
+   "pain": "midlife changes nobody explains; feeling unseen",
+   "solution": "information and 'strong' framing (no product)",
+   "sound": "voice only",
+   "text_style": "bold condensed white caps word-by-word with one cyan word, lower-middle, black outline",
+   "cut_rhythm": "one static 118 s take, card flips as visual beats every 15-25 s",
+   "d076": "pass (1,111 comments, 34.7K likes, 5.1 comments/1k; IS 34.7K+5.6K+3x8.7K=66.4K = 306/1k)",
+   "fit": "MSL share/follow driver rather than DM driver. Our version: a 20-30 s cut (D-051 length follows the reference, but long form rules apply for >1 min), Joan with paper cards 'SLEEP', 'ENERGY', 'STRONG'; no health claims; ask = 'Send this to a friend who needs it' + keyword WINDDOWN.",
+   "comments_per_1k": 5.1,
+   "interaction_score": 66322,
+   "is_per_1k": 305.5,
+   "age_d": 10,
+   "rank": 6
+  },
+  {
+   "id": "VH-1226-M7",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhVQsTqsDWW/",
+   "creator": "lena.livewell.longevity (AI-generated profile, #ad #syntheticperformer)",
+   "posted": "2026-12-24",
+   "views": 235687,
+   "likes": 7144,
+   "comments": 620,
+   "shares": 120,
+   "sends": 530,
+   "length_s": 10.5,
+   "bucket": "energy / sleep (New Year habits 50+)",
+   "hook_text": "'I'm 58. 2027 is mine.' (white serif, upper-middle) on black; the picture opens as a growing letterbox window (0-3.4 s) on a woman running toward camera on a foggy country road",
+   "hook_spoken": "none (music bed)",
+   "beats": [
+    {
+     "t": "0-3.4",
+     "seen": "black frame with the headline; a horizontal window grows from the middle to full frame revealing an AI woman '58' in black running kit jogging toward lens on a wet farm road in fog",
+     "framing": "frontal medium-full, tracking backwards; animated letterbox reveal",
+     "text": "'I'm 58. 2027 is mine.' then 'Lift heavier.' (1.4 s), 'Run farther.' (3.4 s)",
+     "spoken": "none"
+    },
+    {
+     "t": "3.5-6.7",
+     "seen": "same run, frontal",
+     "framing": "tracking medium-full",
+     "text": "adds 'Sleep deeper.' (4.8 s)",
+     "spoken": "none"
+    },
+    {
+     "t": "6.8-10.5",
+     "seen": "cut: side-on tracking shot, full stride on the road",
+     "framing": "side profile full body, tracking",
+     "text": "adds 'Say no faster.' (6.8 s), then 'Want my habits?' / 'Comment HABIT' (larger) from 8.2 s",
+     "spoken": "none"
+    }
+   ],
+   "script": [
+    "(no voice) I'm 58. 2027 is mine.",
+    "Lift heavier.",
+    "Run farther.",
+    "Sleep deeper.",
+    "Say no faster.",
+    "Want my habits? Comment HABIT"
+   ],
+   "caption": "headline 'I'M 58. 2027 IS MINE. ❤️🔥' -> 'not making a long list of resolutions' -> 4 habits each with emoji + one-line why (LIFT HEAVIER / RUN FARTHER / SLEEP DEEPER / SAY NO FASTER) -> 'I've spent enough years putting everyone else first' -> product line (liposomal NAD+) -> 'Want the simple habits I'm keeping to stay active after 50? 💌 Comment HABIT and I'll send them to you, plus my ... link' -> follow-first -> question 'what's one promise you're making to YOURSELF in 2027?'",
+   "cta": "keyword HABIT -> habit list + product link by DM; comment question",
+   "sales_tactic": "New-Year identity resolution list, keyword lead magnet, product inside the DM",
+   "psych_trigger": "identity/pride ('2027 is mine'), aspiration, timeliness (New Year), list completion",
+   "pain": "years of putting everyone else first; resolutions that never stick",
+   "solution": "4 short habits stacked on screen by 6.8 s, CTA at 8.2 s",
+   "sound": "cinematic/motivational music bed, no voice",
+   "text_style": "white classic serif (Times-like), centred stack under the headline, CTA two lines slightly larger",
+   "cut_rhythm": "2 shots (frontal 0-6.7, side 6.8-10.5), text line added every ~1.4-2 s",
+   "d076": "pass (620 comments, 7,144 likes, 2.6 comments/1k)",
+   "fit": "MSL energy + sleep, timely for Dec 28-Jan 7. Our version: Joan (58 as on-screen label only, D-112.1: no spoken/caption age claim by the character), walking or brisk-walk instead of running, different winter road, 'Sleep deeper.' line leads to keyword WINDDOWN free routine; no product.",
+   "comments_per_1k": 2.6,
+   "interaction_score": 12194,
+   "is_per_1k": 51.7,
+   "age_d": 2,
+   "rank": 7
+  },
+  {
+   "id": "VH-1226-M8",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhV54sLhxXx/",
+   "creator": "lena.livewell.longevity (AI-generated profile, #ad #syntheticperformer)",
+   "posted": "2026-12-24",
+   "views": 589497,
+   "likes": 17500,
+   "comments": 1261,
+   "shares": 421,
+   "sends": 4507,
+   "length_s": 16.8,
+   "outlier": "13x",
+   "bucket": "mobility / strength at home 50+",
+   "hook_text": "'I'm 58.' (white bold, top-centre) + 'NO GYM. JUST A CHAIR.' (smaller caps) from 1.1 s; '20 REPS EACH' joins at 2.2 s",
+   "hook_spoken": "none (music: Turn the Lights Off, Dj Quba / Sandra K / ISHNLV)",
+   "beats": [
+    {
+     "t": "0-3.2",
+     "seen": "fit woman (AI, '58') in sage-green set, back to camera, hands on a wooden chair back in a bright living room with sheer curtains and city view; starts a supported curtsy lunge",
+     "framing": "full body, static tripod, rear 3/4",
+     "text": "top-centre: 'I'm 58.' / 'NO GYM. JUST A CHAIR.' / '20 REPS EACH'",
+     "spoken": "none"
+    },
+    {
+     "t": "3.3-6.5",
+     "seen": "curtsy lunge reps holding chair",
+     "framing": "same static wide",
+     "text": "top block stays; bottom-centre builds 'WANT MY 4-MOVE HOME ROUTINE?' + 'COMMENT MOVES 👇' (bigger) from 4.4 s",
+     "spoken": "none"
+    },
+    {
+     "t": "6.6-11.9",
+     "seen": "cut: heel-raised curtsy lunges, side view, chair in front",
+     "framing": "full body side, static",
+     "text": "top-left checklist builds one line per move: '✅ STRONGER GLUTES' / '✅ BETTER BALANCE' / '✅ BETTER POSTURE'; bottom CTA stays",
+     "spoken": "none"
+    },
+    {
+     "t": "12-16.8",
+     "seen": "cut: kneeling hip lifts, arms overhead, back to camera, on a round jute rug",
+     "framing": "full body rear, static",
+     "text": "checklist adds '✅ STRONGER CORE'; bottom CTA stays",
+     "spoken": "none"
+    }
+   ],
+   "script": [
+    "(no voice) I'm 58. / NO GYM. JUST A CHAIR. / 20 REPS EACH",
+    "WANT MY 4-MOVE HOME ROUTINE? COMMENT MOVES 👇",
+    "✅ STRONGER GLUTES / ✅ BETTER BALANCE / ✅ BETTER POSTURE / ✅ STRONGER CORE"
+   ],
+   "caption": "Headline repeat 'I'M 58. NO GYM. JUST A CHAIR. 💪🔥' -> relatable 'some mornings I don't have time to drive to the gym' -> goal at 58 (strong legs, balance) -> numbered 3 moves with reps and cues -> beginner + safety line -> '📌 SAVE THIS' -> 'No commute. No expensive equipment.' -> 'Want my full 4-move home routine to do with just a chair? 💌 Comment MOVES and I'll send it to you. Make sure you're following...'",
+   "cta": "keyword MOVES -> full 4-move routine by DM (+ follow first); save ask",
+   "sales_tactic": "free routine lead magnet by keyword (DM funnel, #ad sponsor inside the DM/profile), save ask, checklist of benefits",
+   "psych_trigger": "identification + surprise (age stamp 'I'm 58' on a strong body), aspiration, ease ('just a chair')",
+   "pain": "no time or energy for the gym; losing leg strength and balance after 50",
+   "solution": "3 chair moves at home, shown from 0 s; benefit ticks build per move",
+   "sound": "trending dance-pop track, no voice",
+   "text_style": "white bold condensed caps, top-centre age stamp; small caps checklist with green ticks top-left; CTA bottom-centre, 'COMMENT MOVES' larger with 👇",
+   "cut_rhythm": "3 moves, ~5 s each, 2 hard cuts, static camera",
+   "d076": "pass (1,261 IG comments / 1,020 VH, 17.5K likes, 2.1 comments/1k)",
+   "fit": "MSL mobility (our proven 'After 60 + 4 moves' family, VH-1225-M4/M9). Our version: Joan 58 (age as on-screen label only, D-112.1), modest long leggings/top, different living room, 'COMMENT STRONG/MOVES' keyword for the free routine.",
+   "comments_per_1k": 2.1,
+   "interaction_score": 38589,
+   "is_per_1k": 65.5,
+   "age_d": 2,
+   "rank": 8
+  },
+  {
+   "id": "VH-1226-M9",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhQ45Uwuqpy/",
+   "creator": "glowupwithninaseo (AI content label)",
+   "posted": "2026-12-22",
+   "views": 1219434,
+   "likes": 24100,
+   "comments": 555,
+   "shares": 951,
+   "sends": 10300,
+   "length_s": 20.0,
+   "outlier": "149x",
+   "tier": "TOP (>=1M views, >=50x)",
+   "bucket": "energy (active ageing, family dance)",
+   "hook_text": "'Grandma's in front for a reason 😉' (small white bold, lower-middle) over a 3-generation family dancing in matching red/white Xmas outfits; tiny role+age name tags float over each dancer",
+   "hook_spoken": "none (music: Ciudad Sin Rostro, Zarek Lobo)",
+   "beats": [
+    {
+     "t": "0-3.8",
+     "seen": "7 dancers in a grand foyer (huge lit tree, double staircase, reflective floor): 'grandma' 59 front-centre in burgundy sweater + white jeans, kids and parents around her, synchronised choreography",
+     "framing": "wide full-body, static, eye level",
+     "text": "'Grandma's in front for a reason 😉' lower-middle; role/age tags above heads",
+     "spoken": "none"
+    },
+    {
+     "t": "3.9-8.9",
+     "seen": "same routine continues, grandma leads hip/arm moves",
+     "framing": "same static wide (one continuous take)",
+     "text": "'Grandma = me. 59 🔥'",
+     "spoken": "none"
+    },
+    {
+     "t": "9-12.9",
+     "seen": "bigger moves, she out-steps the kids",
+     "framing": "same",
+     "text": "'Still out-dancing the grandkids 😅'",
+     "spoken": "none"
+    },
+    {
+     "t": "13-16.8",
+     "seen": "wide stance move, family follows",
+     "framing": "same",
+     "text": "'But that's not my secret 🤫'",
+     "spoken": "none"
+    },
+    {
+     "t": "16.9-20",
+     "seen": "finale pose, everyone hits the beat",
+     "framing": "same",
+     "text": "'Want it? Comment ENERGY 👇'",
+     "spoken": "none"
+    }
+   ],
+   "script": [
+    "(no voice) Grandma's in front for a reason 😉",
+    "Grandma = me. 59 🔥",
+    "Still out-dancing the grandkids 😅",
+    "But that's not my secret 🤫",
+    "Want it? Comment ENERGY 👇"
+   ],
+   "caption": "hook line ('Grandma's leading the dance for a reason! 😉🔥') -> CTA 'Comment ENERGY and I'll send you the details' + follow-first line -> age pride ('59 years young...') -> family warmth -> ageing positivity -> 'Curious about Nina's wellness routine?' -> CTA repeated; 5 hashtags",
+   "cta": "keyword ENERGY -> 'wellness routine' details by DM (product inside DM); follow first",
+   "sales_tactic": "open-loop secret ('that's not my secret') -> keyword DM; family/holiday social proof",
+   "psych_trigger": "surprise + pride (59-year-old leads the dance), belonging (3 generations), curiosity open loop",
+   "pain": "feeling too old/tired to keep up with the family",
+   "solution": "implied: her daily routine (sent by DM); on screen the energy itself is the proof",
+   "sound": "trending Latin dance track, no voice",
+   "text_style": "small white bold sans with emoji, lower-middle, one line per 4 s; tiny role/age tags",
+   "cut_rhythm": "one 20 s static take, 5 text changes ~4 s apart",
+   "d076": "pass (555 comments, 24.1K likes; IS 24.1K+2.8K+3x(951+10.3K)=60.6K = 49.7/1k)",
+   "fit": "MSL energy (trend dance, ck-viral-idea-research archetype). Our version: Joan as grandma (age tag on screen), our family cast all labelled AI, different festive room (Jan: winter living room), keyword WINDDOWN/ENERGY free routine, no product. Seasonal: Xmas outfits only until Jan 1.",
+   "comments_per_1k": 0.5,
+   "interaction_score": 60628,
+   "is_per_1k": 49.7,
+   "age_d": 4,
+   "rank": 9
+  }
+ ],
+ "rejected": [
+  {
+   "url": "https://www.instagram.com/reel/DhNAHyuBDK7/",
+   "why": "trinnywoodall 'release word' (1,013 comments): swearing talk, not beauty"
+  },
+  {
+   "url": "glowforyourskins DhOZ-eYxfQs / Dg51MrgRux5 / DhL7sdRx4oX / DhG2Qc6kYxL",
+   "why": "skincare giveaways: comments are entries, not a format (cold)"
+  },
+  {
+   "url": "ken.remedie (8 reels: TEA/QUEEN/GUT/MENOPAUSE)",
+   "why": "celebrity-face remedy reels, claims (cold)"
+  },
+  {
+   "url": "motion.creates.life Dg8zJtKsp0_ / DgtX54AsZeD / DgyePzKM0uR",
+   "why": "engagement-only 'comment YES' CTA, repeat template (cold)"
+  },
+  {
+   "url": "kenjilifejapan (31 more reels)",
+   "why": "same template as VH-1226-M3; only the best one packed"
+  },
+  {
+   "url": "drmarkhyman DhPyev4mJlB / Dgw45XAHbij, drwillcole, drmaryclaire podcast clips",
+   "why": "no view count in ViralHunter (D-076 per-1k test impossible) or doctor podcast clips we can't render"
+  },
+  {
+   "url": "itscooperwellness Dgyb346BaNu",
+   "why": "detox/remedy claims (cold)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhI_Gett1_u/ (susan.healthy)",
+   "why": "not opened this run (time); same template as packed liangsvitality reels"
+  }
+ ],
+ "shortfall": "GBL: 2 new packs vs target 8 (6th day running): in 21 days no other new 50+ beauty reel passes D-076 that isn't a giveaway, a product haul by a creator under 40, or already packed. MSL: 9 new packs (8 + 1 reserve). Production 19:41 is OFF until Dec 27 (D-117); these feed Dec 28+. From Dec 28 the Marketing team runs the MSL/GBL feeds.",
+ "cold_styles": [
+  "Skincare giveaways (glowforyourskins, 4 reels): high comments are entries; not a format (D-026).",
+  "Engagement-only 'Comment YES for more' CTAs (motion.creates.life, elaine.livingwell): no DM reward; ours name the free reward (D-108.7).",
+  "Celebrity-face remedy reels (ken.remedie) and detox/remedy claims (itscooperwellness): still cold/banned.",
+  "Long doctor podcast clips (drwillcole, drmaryclaire, hubermanlab) and 70 s+ product reviews: high comments, can't be rendered faithfully; shell only.",
+  "Pure sleep topics: still no new D-076 passer in 21 days (7th day); sleep only appears as one line in habit lists (VH-1226-M8)."
+ ],
+ "hot_families": [
+  "AI-host recipe swap with word-by-word captions + 'Comment KEYWORD for the recipe + free Blueprint, follow me first' (liangsvitality x2 today, kenjilifejapan 32 passers): 29-32 comments per 1k.",
+  "Age-stamp text-only reels on an AI 58-68 host ('I'm 58. NO GYM. JUST A CHAIR.', '68.', 'I'm 58. 2027 is mine.') with a 1-word keyword: lena.livewell x2, marcus.steele.",
+  "New Year habit lists (Lift heavier / Run farther / Sleep deeper / Say no faster): timely Dec 28-Jan 7.",
+  "Store/street product demo with one static top line + crowd reactions (quickhair: 3rd pack in 3 days, now 16.9M views / 21.7K comments)."
+ ],
+ "vh_run": {
+  "run": "viralhunter refs (daily, 19:37 ET trigger)",
+  "videos_read": 12290,
+  "pass_d076": 407,
+  "new_after_dedupe": 252,
+  "packs_new": {
+   "GBL": 2,
+   "MSL": 9
+  }
+ },
+ "best_reference": "MSL VH-1226-M1 liangsvitality hummus soup (32.3 comments/1k, 773 comments, keyword SOUP); GBL VH-1226-G2 quickhair heated brush (TOP: 16.9M views, 21.7K comments, 109K sends)."
+}
