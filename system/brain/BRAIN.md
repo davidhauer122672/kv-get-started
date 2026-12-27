@@ -34,7 +34,7 @@ types passwords, never buys followers or engagement, never copies other creators
    expected metric and the risk.
 4. **PROOF GATE.** Nothing is produced unless its format is TOP-tier and usable, or is our own riser, and every fact
    in it is research-backed (approved facts list). No proof = no production.
-5. **PLAN.** The morning plan fills 24 slots per day (§3), assigns the Creative and Production bots, and checks the
+5. **PLAN.** The morning plan fills the slots in force (§3; from Dec 28 the Marketing team's schedule leads the shared brands), assigns the Creative and Production bots, and checks the
    credit budget.
 6. **PRODUCE → QA → POST.** Production renders. QA runs `qa_check.py` + the compliance gate. Brain approves. The
    posting runner publishes.
@@ -73,13 +73,13 @@ types passwords, never buys followers or engagement, never copies other creators
 
 ## 5. Rhythm
 - **Morning plan** (scheduled, ~7:40 ET): reads the queue, metrics, new sources and the formats library. Builds the
-  day's 24 slots and approves ready items. Sends David one digest: what will post, open questions, and any
+  day's slots and approves ready items. Sends David one digest: what will post, open questions, and any
   governance decisions waiting on him.
   Before approvals (D-097): `python3 system/fb_links.py --write` so every MSL/GBL Facebook item carries its product link. **PAUSED by D-109 from Dec 19 (CEO T-07, Dec 18): the script skips Dec 19+ items.**
   Last step (D-096): `python3 system/phone/build_today.py <today> /home/claude/phone/index.html`, then republish the phone page
   named in `system/phone/ARTIFACT.md` (publish_files, same slug, live base_version from get_artifact). The evening review
   rebuilds it the same way after posting so statuses are current.
-- **Evening review** (scheduled, ~21:15 ET): scores today's posts, queues G5 remakes of risers, logs lessons, updates
+- **Evening review** (scheduled, ~21:15 ET): scores today's posts, queues G5 remakes of risers, logs lessons (each PROVEN line also goes into `system/agency/lessons.json` the same night, D-131), updates
   spend, and prepares tomorrow's production list.
 - **Monday**: weekly scorecard (rulebook), stage check per page, and a formats library refresh.
 - **On every new source**: intake + 10 questions within the same session.

@@ -10,6 +10,10 @@ in current Coastalkey agents."
 | STANDING_RULES.md | David's rules and which agents carry them | no, edit rules.py (David's decisions only) |
 | profiles.py | personality, own rules, hand-over form and voice of the 71 existing staff | yes |
 | specialists.py | the 12 new specialists | yes |
+| audit_team.py, AUDIT_TEAM.md | the 11 auditors and who checks whom (D-131) | edit the .py, the page is generated |
+| lessons.json, LESSONS.md | the one lesson list: owner, check, auditor, day it is judged again | edit the .json, the page is generated |
+| LEARNING_LOOP.md | how a result becomes a rule, and how a rule is dropped | yes |
+| audit_run.py, audits/ | nightly record check and the audit log | log.json by the auditors |
 | build_agency.py | writes everything into `.claude/agents/`; `--check` tests it | |
 | learning/ | one learning log per new specialist | by the specialist |
 | THIRD_PARTY_NOTICE.md | licence of the library used as the model | no |

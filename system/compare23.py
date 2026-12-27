@@ -164,7 +164,7 @@ def audio(path):
 if __name__ == '__main__':
     out = CFG['out']; tmp = out + '.audio.wav'; audio(tmp)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                          '-i', tmp, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
+                          '-i', tmp, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '128k',
                           '-t', str(TOTAL), '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for k in range(int(TOTAL * FPS)):
         p.stdin.write(frame(k / FPS).tobytes())

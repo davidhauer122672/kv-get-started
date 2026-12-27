@@ -69,7 +69,7 @@ def main():
         parts.append(part); starts.append(acc); acc += dur
     lst = os.path.join(tmp, 'list.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
     wav = os.path.join(tmp, 'm.wav'); music(wav, acc, starts)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', wav, '-c:v', 'copy', '-c:a', 'aac',
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', wav, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac',
                     '-b:a', '128k', '-shortest', '-movflags', '+faststart', CFG['out']], check=True)
     print('wrote', CFG['out'], f'{acc:.1f}s')
 

@@ -206,8 +206,8 @@ SOPS = {
   handoff=['ck-rev-affiliate-mgr', 'ck-rev-partnerships', 'ck-brain'], checks=['RPM >= $0.50 by day 30'], learn='RPM per page and offer', idle=['offer research'], skills=[]),
 'ck-rev-affiliate-mgr': dict(run=['Mondays', R_SHIFT], steps=['Keep the link registry (NAD+, Solae stamp, hairline powder, nail pen, magnesium)', 'Log sales; run the offer-swap rule'],
   handoff=['ck-rev-lead', 'ck-dis-dm-ops'], checks=['0 broken affiliate links'], learn='clicks and sales per keyword', idle=['link-check every DM and comment link'], skills=['ck-health-niche-training']),
-'ck-rev-leadmagnet': dict(run=[R_SHIFT], steps=['Build a checklist for every keyword', 'Plan email capture'],
-  handoff=['ck-pro-graphics', 'ck-str-funnel'], checks=['signups 30% of DMs once live'], learn='checklist opens and replies', idle=['improve the weakest checklist'], skills=[]),
+'ck-rev-leadmagnet': dict(run=[R_SHIFT], steps=['Build a checklist for every keyword', 'Keep every free item useful alone and free of paid-plan content; no email capture (David, Dec 22)'],
+  handoff=['ck-pro-graphics', 'ck-str-funnel'], checks=['every live keyword has a working free item', '0 paid content in it'], learn='checklist opens and replies', idle=['improve the weakest checklist'], skills=[]),
 'ck-rev-partnerships': dict(run=['Mondays'], steps=['Prepare pitches and rate cards for Stage 2', 'Never sign anything (David approves)'],
   handoff=['ck-rev-lead'], checks=['pitch-ready at 10k followers'], learn='prospect fit', idle=['update the prospect list'], skills=[]),
 # ---------------- Operations & Systems ----------------

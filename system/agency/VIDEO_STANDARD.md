@@ -5,7 +5,7 @@ Biggest levers: the first three seconds and readable captions.
 ## The file
 - Vertical 9:16, 1080x1920 or larger. MP4, H.264, steady 30 frames a second, a solid bitrate. Do not squeeze it before upload.
 - Clear speech, balanced levels, about -14 LUFS.
-- Faces, words, products and the key action in the safe center. On TikTok: x 60 to 915, y 140 to 1590 (working numbers, see ca-short-cut).
+- Faces, words, products and the key action in the safe center. On TikTok: x 60 to 915, y 140 to 1590 (working numbers, see ca-short-cut). One file for every platform: keep words between y 288 and y 1536, which also fits the Marketing team's check.
 
 ## The edit
 1. **Hook, 0 to 3 s.** Open with a bold true claim, a clear outcome, a question, the middle of a problem, or a picture that stops the thumb. The first frame and the first line work muted. No warm-up, logo, hello or set-up. Words on frame 1.
@@ -45,6 +45,7 @@ platform's watermark. Keep each series in the same style. Watch it muted: does t
 | Copy of a measured winner | the winner's length, 1 s either way (D-051) |
 | One-idea duel, no measured winner | 7 to 10 s |
 | Tip, avatar or movement video, no measured winner | 13 to 45 s, up to 60 s when people stay |
+| One Move Shorts, Mind & Sleep Lab YouTube | 8 to 10 s while the test runs (to Jan 10); do not fail them for length |
 | Long form | 1:00 to 2:40, only while people stay |
 
 Still in force: the AI label, no silent Stories, paid plans stay paid, posting hours, avatar videos on Facebook, facts and claims.

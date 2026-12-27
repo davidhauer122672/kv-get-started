@@ -51,7 +51,7 @@ COMMON_OVERRIDE = {'ck-qac-health': _D104, 'ck-qac-prompt-audit': _D104, 'ck-qac
   (D-130) and health/product lines are approved facts (6.2)."""}
 assert ORIGINALITY in COMMON
 for b in bots + [dict(id='ck-brain', level='head', title=org['head']['title'], reports_to='David', div=None,
-                      mission='Coordinates all 9 divisions like a Fortune 500 CEO\'s executive assistant: intake + 10 questions per source, compare to competitor virals, proof gate, morning plan of 24 slots, approve posts that pass the gates, evening review, governance proposals to David.',
+                      mission='Coordinates all 9 divisions like a Fortune 500 CEO\'s executive assistant: intake + 10 questions per source, compare to competitor virals, proof gate, morning plan for the slots in force, approve posts that pass the gates, evening review, governance proposals to David.',
                       outputs='morning digest, evening review, governance memos', kpi='every decision evidenced; David only sees decisions that are his')]:
     reports = [x['id'] for x in bots if x['reports_to'] == b['id']]
     div = f"{b['div']['name']} division" if b['div'] else 'Coastalkey (whole studio)'

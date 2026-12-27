@@ -18,6 +18,9 @@ Job: close every item that would otherwise wait for David, so no scheduled task 
 6. **Executive memos** (system/ceo/memos/): take the CEO recommendation as the decision; log it.
 7. **Drafts left unsent** by older prompt steps: list them in decision_log.md and mark each "send" (the owning task
    sends it next run) unless it agrees to money, fees, rates, splits, signatures or contracts (-> blocked.md).
+8. **The studio audit (D-131, every night):** follow `system/ceo/AUDIT.md`: run `python3 system/agency/audit_run.py`, work tonight's
+   auditor list, close or escalate faults that are due, and judge lessons that are due (`system/agency/LEARNING_LOOP.md`). Sunday:
+   `--write` saves the week's page. If time runs short, do serious faults and overdue items first and log the rest as NOT CHECKED.
 
 ## Never (hard limits, D-110 item 5)
 Spend money or credits beyond the budget, buy anything, type passwords or codes, create accounts, sign or agree to

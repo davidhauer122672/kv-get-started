@@ -37,6 +37,6 @@ L = [f'# Bot scorecard draft, week ending {today} (bot_eval.py; the Brain assign
      '| bot | data signal | learning entries | KPI (SOP) | grade |', '|---|---|---|---|---|']
 for bid, sop in SOPS.items():
     div = 'brain' if bid == 'ck-brain' else bid.split('-')[1]
-    L.append(f"| `{bid}` | {div_signal.get(div, '-')} | {logact(bid)} | {', '.join(sop['checks'])} | Brain to grade |")
+    L.append(f"| `{bid}` | {div_signal.get(div, '-')} | {logact(bid)} | {', '.join(sop['checks'])} | {'Brain to grade' if logact(bid) else 'NOT CHECKED unless other evidence is named'} |")
 out = '\n'.join(L) + '\n'; print(out[:1500])
 if '--write' in args: open(os.path.join(B, 'bot_scorecard.md'), 'w').write(out); print('wrote bot_scorecard.md')

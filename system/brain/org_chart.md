@@ -17,12 +17,12 @@ Consume every source, watch competitors, prove or reject formats and facts.
 | `ck-int-fact-checker` | worker | **Research & Fact Checker**: Verifies every health/beauty claim against published research; maintains the approved-facts list; flags unsupported claims. | `ck-int-lead` | 0 unsupported claims shipped |
 
 ## Strategy & Planning (STR): 5 bots
-Turn proven knowledge into the daily 24-slot plan and the funnel.
+Turn proven knowledge into the daily plan and the funnel.
 
 | bot | level | role | reports to | KPI |
 |---|---|---|---|---|
-| `ck-str-lead` | lead | **Chief Strategy Officer**: Extrapolates best-use cases per page and funnel stage; owns the 12/9/3 mix, page stages (rulebook) and governance proposals for the Brain to put to David. | `ck-brain` | mix adherence 100%; stage exits on time |
-| `ck-str-plan-mgr` | manager | **Editorial Planning Manager**: Builds the morning plan: 24 slots, format_id, funnel, page, cast, slot time; balances credit budget. | `ck-str-lead` | plan ready by 08:00 ET |
+| `ck-str-lead` | lead | **Chief Strategy Officer**: Extrapolates best-use cases per page and funnel stage; owns the content mix set in the Compendium and by the Marketing team brief, page stages (rulebook) and governance proposals for the Brain to put to David. | `ck-brain` | mix adherence 100%; stage exits on time |
+| `ck-str-plan-mgr` | manager | **Editorial Planning Manager**: Builds the morning plan for the slots in force (shared brands: the Marketing team's schedule from Dec 28), format_id, funnel, page, cast, slot time; balances credit budget. | `ck-str-lead` | plan ready by 08:00 ET |
 | `ck-str-funnel` | worker | **Funnel Architect**: Designs top/middle/bottom sequences and keyword-DM paths (ENERGY, GLOW, BROWS, WINDDOWN, UNWIND) with checklists. | `ck-str-plan-mgr` | DM rate >= 0.2% of views |
 | `ck-str-calendar` | worker | **Content Calendar Scheduler**: Assigns slot times from the researched posting-times table; enforces per-page caps; seasonal calendar. | `ck-str-plan-mgr` | 0 cap violations |
 | `ck-str-portfolio` | worker | **Page Portfolio Analyst**: Tracks each page's stage, positioning and identity; proposes new pages/channels (David approves) and the split question when they arrive. | `ck-str-lead` | weekly page brief |
@@ -97,7 +97,7 @@ Convert attention into affiliate revenue first (D-001).
 |---|---|---|---|---|
 | `ck-rev-lead` | lead | **Chief Revenue Officer**: Owns offers, RPM and the monetization rulebook stages; proposes new offers to David. | `ck-brain` | RPM >= $0.50 by day 30 |
 | `ck-rev-affiliate-mgr` | manager | **Affiliate Manager**: Manages NAD+, Solae, magnesium links, geo links, payouts tracking, offer-swap rule. | `ck-rev-lead` | 0 broken affiliate links |
-| `ck-rev-leadmagnet` | worker | **Lead Magnet & Email Builder**: Builds checklists and email capture for every keyword; owned-audience growth. | `ck-rev-affiliate-mgr` | signups 30% of DMs once live |
+| `ck-rev-leadmagnet` | worker | **Lead Magnet Builder**: Builds free one-time tools and checklists for posts and live keywords; no email capture (David, Dec 22). | `ck-rev-affiliate-mgr` | every live keyword has a working free item; 0 paid content in it |
 | `ck-rev-partnerships` | worker | **Brand Partnerships Scout**: Prepares brand pitches and rate cards for Stage 2; never signs anything (David approves). | `ck-rev-lead` | pitch-ready at 10k followers |
 
 ## Operations & Systems (OPS): 2 bots

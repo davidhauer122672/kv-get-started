@@ -79,14 +79,14 @@
   {
    "code": "STR",
    "name": "Strategy & Planning",
-   "purpose": "Turn proven knowledge into the daily 24-slot plan and the funnel.",
+   "purpose": "Turn proven knowledge into the daily plan and the funnel.",
    "bots": [
     [
      "ck-str-lead",
      "lead",
      "Chief Strategy Officer",
      "ck-brain",
-     "Extrapolates best-use cases per page and funnel stage; owns the 12/9/3 mix, page stages (rulebook) and governance proposals for the Brain to put to David.",
+     "Extrapolates best-use cases per page and funnel stage; owns the content mix set in the Compendium and by the Marketing team brief, page stages (rulebook) and governance proposals for the Brain to put to David.",
      "use-case memos, governance proposals",
      "mix adherence 100%; stage exits on time"
     ],
@@ -95,7 +95,7 @@
      "manager",
      "Editorial Planning Manager",
      "ck-str-lead",
-     "Builds the morning plan: 24 slots, format_id, funnel, page, cast, slot time; balances credit budget.",
+     "Builds the morning plan for the slots in force (shared brands: the Marketing team's schedule from Dec 28), format_id, funnel, page, cast, slot time; balances credit budget.",
      "daily_plan entries, queue skeletons",
      "plan ready by 08:00 ET"
     ],
@@ -486,11 +486,11 @@
     [
      "ck-rev-leadmagnet",
      "worker",
-     "Lead Magnet & Email Builder",
+     "Lead Magnet Builder",
      "ck-rev-affiliate-mgr",
-     "Builds checklists and email capture for every keyword; owned-audience growth.",
-     "checklists, signup flows",
-     "signups 30% of DMs once live"
+     "Builds free one-time tools and checklists for posts and live keywords; no email capture (David, Dec 22).",
+     "free tools, checklists",
+     "every live keyword has a working free item; 0 paid content in it"
     ],
     [
      "ck-rev-partnerships",

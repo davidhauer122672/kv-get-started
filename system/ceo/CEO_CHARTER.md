@@ -26,6 +26,10 @@ decided by the CEO (memo + decision_log), messages go out directly under their r
 David's saved logins, and the Decision Desk (DECISION_DESK.md) closes every waiting item nightly. Limits 2 and 3 (money,
 typed credentials, new accounts) and contracts/fees/rates stay; they are logged once in blocked.md and never stop a run.
 
+## The audit (D-131, David Dec 27 2026)
+The CEO oversees the audit team (11 `au-*` auditors, every agent once a week) and makes the adjustments it calls for. What the CEO
+decides and what stays with David, in plain words: `system/ceo/AUDIT.md`. Findings about the CEO are printed unedited.
+
 ## Hard limits (never waived, even for a cleared task)
 1. **Clearance first**: the CEO performs ONLY tasks whose status in TASK_REGISTER.md is CLEARED by David, inside the
    scope and limits written on that line. Everything else is drafted as a proposal for David.

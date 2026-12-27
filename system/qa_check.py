@@ -303,6 +303,18 @@ def growth_checks(q, frm):
             if len(sw) > 1: E.append(f'G-20261221-MSL-YT-3 MSL YouTube {d}: {sw} from the swap/duel/list family (max 1 a day; fill with a movement riser re-cut)')
     return E, W
 
+def sound_errors(it):
+    """D-131: a finished video that is in v/ must be loud enough for a phone (all 39 adult feed files of Dec 20-22 measured -21 to -31 LUFS).
+    Runs only when item files are checked one by one (queue add), not on the whole queue."""
+    import subprocess
+    f = os.path.join(ROOT, 'v', str(it.get('video_url') or '').split('/v/')[-1])
+    if it.get('format') == 'carousel' or not f.endswith('.mp4') or not os.path.exists(f): return []
+    try: r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-vn', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True, timeout=120).stderr
+    except (OSError, subprocess.TimeoutExpired): return []
+    m = re.findall(r'I:\s+(-?[\d.]+) LUFS', r)
+    if not m: return ['D-131: no sound in the finished file']
+    return [f'D-131: sound is {m[-1]} LUFS, too quiet for a phone; fix the level to about -14 (loudnorm)'] if float(m[-1]) < -20 else []
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     if '--queue' in args:
@@ -314,6 +326,7 @@ if __name__ == '__main__':
     bad = 0
     for it in items:
         E, W = check(it)
+        if '--queue' not in args: E = E + sound_errors(it)
         print(f"{it.get('id')} {it.get('date')} {it.get('slot')}: {'PASS' if not E else 'BLOCK'}" + ''.join(f'\n  ERROR {e}' for e in E) + ''.join(f'\n  warn  {w}' for w in W))
         bad += bool(E)
     if '--queue' in args:

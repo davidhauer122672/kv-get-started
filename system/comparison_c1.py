@@ -101,7 +101,7 @@ def main():
           f'[h][4:v]overlay=0:0[hf];[b][hf]concat=n=2:v=1:a=0,format=yuv420p[v]')
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', body, '-loop', '1', '-i', last, '-i', o1, '-i', o2, '-i', o3, '-i', wav,
          '-filter_complex', fc, '-map', '[v]', '-map', '5:a', '-t', str(total), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
-         '-c:a', 'aac', '-b:a', '128k', '-r', str(FPS), '-movflags', '+faststart', C['out']])
+         '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '128k', '-r', str(FPS), '-movflags', '+faststart', C['out']])
     print('wrote', C['out'], f'{total:.1f}s')
 
 if __name__ == '__main__':

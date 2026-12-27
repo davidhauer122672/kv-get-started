@@ -116,7 +116,7 @@ for k in range(len(cuts) - 1):
     filt += f"{prev}[{k + 1}:v]overlay=0:0:enable='between(t,{a:.3f},{b - 0.001:.3f})'{nxt};"; prev = nxt
 outv = os.path.join(tmp, 'v.mp4')
 sh(['ffmpeg', '-y', '-v', 'error', '-i', base] + ins + ['-filter_complex', filt.rstrip(';'), '-map', prev, '-map', '0:a',
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'copy', outv])
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p'] + (['-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '128k'] if C.get('keep_audio') else ['-c:a', 'copy']) + [outv])
 
 # 3. audio: keep the source bed (our own) or a soft generated pad (AI clips can carry generated speech)
 if C.get('keep_audio'):
@@ -141,6 +141,6 @@ else:
     pcm = (np.clip(pad, -1, 1) * 32767).astype(np.int16)
     wf = os.path.join(tmp, 'bed.wav')
     with wave.open(wf, 'w') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
-    sh(['ffmpeg', '-y', '-v', 'error', '-i', outv, '-i', wf, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k',
+    sh(['ffmpeg', '-y', '-v', 'error', '-i', outv, '-i', wf, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '128k',
         '-shortest', '-movflags', '+faststart', C['out']])
 print(json.dumps({'out': C['out'], 'duration': round(T, 2)}))

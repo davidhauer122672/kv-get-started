@@ -1,0 +1,409 @@
+{
+ "about": "The one lesson list of Coastalkey Studio. Edit here, then run build_agency.py. States: idea, testing, rule, dropped. How it works: LEARNING_LOOP.md.",
+ "lessons": [
+  {
+   "id": "L-001",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "A talking host never runs as one unbroken shot. Change the framing every 2 to 3 seconds at the start of a sentence, or cut to the thing being named.",
+   "scope": "all video channels",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ck-pro-video-mgr",
+    "ck-cre-scriptwriter"
+   ],
+   "check": "python3 system/agency/video_check.py FILE shows no LOOK line for a long hold; list the cut times",
+   "auditor": "au-build",
+   "evidence": "Our hosts lose 60 to 85% of viewers in 3 s; sleep Shorts at 8.6M and 3.3M views change shot every 1 to 2 s",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "studio review 2026-12-27",
+   "match": "DROP one unbroken talking-head shot"
+  },
+  {
+   "id": "L-002",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "In videos over 10 seconds new text does not count as a change. The picture itself changes every 3 to 4 seconds.",
+   "scope": "all video channels",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ck-cre-script-mgr",
+    "ck-pro-post-mgr"
+   ],
+   "check": "python3 system/agency/video_check.py FILE plus a contact sheet at one frame a second",
+   "auditor": "au-build",
+   "evidence": "Several viral references share it",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "studio review 2026-12-27",
+   "match": "a text change alone does not count"
+  },
+  {
+   "id": "L-003",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Every caption phrase has one key word in color, chosen by meaning (action, product, number), never by word length.",
+   "scope": "all video channels",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ck-pro-graphics",
+    "ca-short-cut"
+   ],
+   "check": "Look at five caption screens at phone size",
+   "auditor": "au-build",
+   "evidence": "David's video standard; movement Shorts at 2.1M and 931K views",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "studio review 2026-12-27",
+   "match": "DROP captions without a key word in color"
+  },
+  {
+   "id": "L-004",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "No silent ending. Stop about half a second after the last word, or as soon as the question can be read.",
+   "scope": "all video channels",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ca-short-cut",
+    "ca-sound"
+   ],
+   "check": "Measure the time from the last word to the last frame",
+   "auditor": "au-build",
+   "evidence": "Several viral references share it",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "studio review 2026-12-27",
+   "match": "DROP silent endings"
+  },
+  {
+   "id": "L-005",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Never ask \"Are you 1 or 2?\" for comments. Ask for a memory or a story.",
+   "scope": "all video channels",
+   "owner": "ck-cre-caption-writer",
+   "uses": [
+    "ck-cre-hook-writer",
+    "ck-cre-scriptwriter"
+   ],
+   "check": "Read the last line of the script and the caption",
+   "auditor": "au-story",
+   "evidence": "2 comments on 200,700 views",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "studio review 2026-12-27",
+   "match": "DROP \"Are you 1 or 2?\""
+  },
+  {
+   "id": "L-006",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "End a duel on the good result, not the bad one.",
+   "scope": "all video channels",
+   "owner": "ck-cre-scriptwriter",
+   "uses": [
+    "ck-pro-editor",
+    "ca-short-cut"
+   ],
+   "check": "Look at the last frame",
+   "auditor": "au-story",
+   "evidence": "No measurement yet, a judgement call",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27",
+   "match": "End a duel on the good result"
+  },
+  {
+   "id": "L-007",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "The AI label is readable (about 44 px high at 1080 wide, on a dark strip), stays for the full length and keeps clear of glasses, products and captions.",
+   "scope": "all video channels",
+   "owner": "ck-qac-disclosure",
+   "uses": [
+    "ck-pro-editor",
+    "ck-pro-graphics",
+    "ca-short-cut"
+   ],
+   "check": "Look at the first, middle and last frame at phone size",
+   "auditor": "au-gate",
+   "evidence": "David's label rule",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "studio review 2026-12-27",
+   "match": "AI label readable"
+  },
+  {
+   "id": "L-008",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Brow duels fill the whole screen and show both characters. No colored bands.",
+   "scope": "Glow & Brow Lab",
+   "owner": "ck-pro-graphics",
+   "uses": [
+    "ck-pro-editor",
+    "ca-short-cut"
+   ],
+   "check": "Look at frame one",
+   "auditor": "au-build",
+   "evidence": "David's video standard",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "studio review 2026-12-27",
+   "match": "DROP colored bands on brow duels"
+  },
+  {
+   "id": "L-009",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Never mirror or reverse a clip where lettering, a logo or hands show.",
+   "scope": "all video channels",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ca-short-cut",
+    "ca-true-look"
+   ],
+   "check": "Look for backwards letters and wrong hands in the contact sheet",
+   "auditor": "au-build",
+   "evidence": "No measurement yet, a judgement call",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27",
+   "match": "DROP mirrored or reversed clips"
+  },
+  {
+   "id": "L-010",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3.",
+   "scope": "story videos (Psalms videos belong to their own project: report only)",
+   "owner": "ck-cre-scriptwriter",
+   "uses": [
+    "ck-pro-editor",
+    "ca-showrunner"
+   ],
+   "check": "python3 system/agency/video_check.py FILE and the first 3 seconds with sound",
+   "auditor": "au-story",
+   "evidence": "David's video standard; faith Shorts at 107M and 83M views",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "studio review 2026-12-27",
+   "match": "DROP holds of 8 to 9 s"
+  },
+  {
+   "id": "L-011",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Gadget Shorts run 25 to 40 seconds. The product works in the first 2 seconds, with its number and name on screen.",
+   "scope": "gadget channel (made in another project: advice only)",
+   "owner": "ck-pro-lead",
+   "uses": [
+    "ck-str-plan-mgr"
+   ],
+   "check": "python3 system/agency/video_check.py FILE for the length; look at second 2",
+   "auditor": "au-build",
+   "evidence": "A 26 s Short at 77.8M views; one exception at 120 s",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "studio review 2026-12-27",
+   "match": "gadget Shorts 25 to 40 s"
+  },
+  {
+   "id": "L-012",
+   "date": "2026-12-27",
+   "state": "testing",
+   "rule": "Open a movement Short with a true, safe challenge, not with the name of the move.",
+   "scope": "Mind & Sleep Lab YouTube",
+   "owner": "cg-msl-yt",
+   "uses": [
+    "ck-cre-hook-writer",
+    "ck-ana-experiments"
+   ],
+   "check": "Median views of challenge openings against name openings, Psalms left out",
+   "auditor": "au-growth",
+   "evidence": "Mixed: two challenge Shorts got 1,935 and 1,143 views, three question titles got 350, 96 and 70",
+   "strength": "NONE",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27",
+   "match": "movement Shorts open with a challenge",
+   "pass_mark": "The marks of the running movement test (weekly growth report, Jan 10); this opening is credited only if it beats name openings by itself"
+  },
+  {
+   "id": "L-013",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "One ask per ending.",
+   "scope": "all video channels",
+   "owner": "ck-cre-caption-writer",
+   "uses": [
+    "ck-cre-scriptwriter",
+    "ck-cre-copy-mgr"
+   ],
+   "check": "Count the asks in the last 3 seconds and the caption",
+   "auditor": "au-story",
+   "evidence": "No measurement yet, a judgement call",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27",
+   "match": "one ask per ending"
+  },
+  {
+   "id": "L-014",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "One night is a lead, not a result. A winner needs 4 posts a side and 200 views each, read at the same age.",
+   "scope": "all tests",
+   "owner": "ck-ana-experiments",
+   "uses": [
+    "ck-ana-lead",
+    "ck-ana-analyst",
+    "ck-brain"
+   ],
+   "check": "Count posts and views on each side before a verdict is written",
+   "auditor": "au-number",
+   "evidence": "No measurement yet, a judgement call; tests already running keep their own marks",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27",
+   "match": "one night's gap is a lead"
+  },
+  {
+   "id": "L-015",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Keep re-cutting our two best brow duels: 7 to 8 seconds, text from frame one, music without voice.",
+   "scope": "Glow & Brow Lab TikTok",
+   "owner": "ca-short-cut",
+   "uses": [
+    "cg-gbl-tt",
+    "ck-ana-remake"
+   ],
+   "check": "python3 system/agency/video_check.py FILE --gbl-tiktok; completion against fresh videos on Jan 5",
+   "auditor": "au-build",
+   "evidence": "Our own results",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "studio review 2026-12-27",
+   "match": "KEEP recutting our two best duels"
+  },
+  {
+   "id": "L-016",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Facebook gets cartoons with characters; movement videos use a side view, slow movement and music only.",
+   "scope": "all video channels",
+   "owner": "ck-pro-video-mgr",
+   "uses": [
+    "cg-gbl-fb",
+    "cg-msl-fb",
+    "cg-msl-yt"
+   ],
+   "check": "Look at the last five posts on each Page and the last five movement Shorts",
+   "auditor": "au-growth",
+   "evidence": "Our own results",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "studio review 2026-12-27",
+   "match": "KEEP cartoons for Facebook"
+  },
+  {
+   "id": "L-017",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Night food swaps are the first choice for Mind & Sleep Lab Instagram, whoever makes them.",
+   "scope": "Mind & Sleep Lab Instagram",
+   "owner": "cg-msl-ig",
+   "uses": [
+    "ck-str-plan-mgr",
+    "ck-ana-remake",
+    "ck-str-lead"
+   ],
+   "check": "Instagram views against the page median and the duel bar",
+   "auditor": "au-growth",
+   "evidence": "Two outside our duel series (1,230 and 1,162 views, about 3 times the duel bar) plus 13 duel posts. Not every one wins: recount Dec 27 found two Dec 21 swaps at 133 and 136",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "knowledge.md PROVEN 2026-12-26",
+   "match": null
+  },
+  {
+   "id": "L-018",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "On Mind & Sleep Lab YouTube make one-move movement Shorts, not duel Shorts.",
+   "scope": "Mind & Sleep Lab YouTube",
+   "owner": "cg-msl-yt",
+   "uses": [
+    "ck-str-plan-mgr",
+    "ck-str-lead"
+   ],
+   "check": "Median views and subscribers per Short, Psalms left out",
+   "auditor": "au-growth",
+   "evidence": "Four movement Shorts at 230 to 1,015 views, duel Shorts at 0 to 15",
+   "strength": "STRONG",
+   "recheck": "2027-01-10",
+   "source": "knowledge.md PROVEN 2026-12-26",
+   "match": null
+  },
+  {
+   "id": "L-019",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Feed slots go to video, not to carousels or still posts. Offer a free guide inside a video.",
+   "scope": "Glow & Brow Lab and Mind & Sleep Lab",
+   "owner": "ck-str-lead",
+   "uses": [
+    "ck-str-plan-mgr",
+    "ck-pro-graphics"
+   ],
+   "check": "Median views of carousels against videos on the same channel",
+   "auditor": "au-plan",
+   "evidence": "28 of 28 carousels and stills under half the duel bar, most at 0 to 121 views",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "knowledge.md PROVEN 2026-12-23",
+   "match": null
+  },
+  {
+   "id": "L-020",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Do not lead with a talking human host on Instagram. Cartoon duels hold people about three times as long.",
+   "scope": "Instagram (Facebook keeps its avatar rule)",
+   "owner": "ck-str-lead",
+   "uses": [
+    "ck-cre-lead",
+    "ck-pro-video-mgr"
+   ],
+   "check": "Average watch time by format on the same page",
+   "auditor": "au-plan",
+   "evidence": "Hosts 3.2 to 3.3 s average watch (15 posts), duels 8.7 to 11.2 s (35 posts). One host reel did better (1,105 views, Dec 24): look at why before the next judgement",
+   "strength": "STRONG",
+   "recheck": "2027-01-24",
+   "source": "knowledge.md PROVEN 2026-12-19",
+   "match": null
+  },
+  {
+   "id": "L-021",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Every finished video is loud enough for a phone: about -14 LUFS, peaks under -1 dB.",
+   "scope": "all video channels",
+   "owner": "ck-pro-post-mgr",
+   "uses": [
+    "ck-pro-editor",
+    "ca-sound",
+    "ck-qac-mgr"
+   ],
+   "check": "python3 system/agency/video_check.py FILE has no loudness FIX line; qa_check.py ITEM.json blocks files under -20 LUFS",
+   "auditor": "au-build",
+   "evidence": "First audit: all 39 adult feed files dated Dec 20 to 22 measured -21 to -31 LUFS. Whether louder sound brings more views is not measured yet",
+   "strength": "SOME",
+   "recheck": "2027-01-17",
+   "source": "first audit 2026-12-27",
+   "match": null
+  }
+ ]
+}
