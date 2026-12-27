@@ -322,3 +322,17 @@ WATCH (not a lesson)
 - 2026-12-25 · Facebook page_follows rows restate within the day (MSL 79 -> 78, GBL 3 -> 2 on the next row): log the latest row only, never a loss.
 - 2026-12-25 · Higgsfield balance 49.34 (5.60 more off-ledger; 10.66 below the 60 floor). Coastalkey 0 (D-119 (2)).
 - 2026-12-25 · Keyword comments 0 on every channel (15th day); keyword DMs 0 (dm_log).
+
+## Evening review 2026-12-26 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h), TikTok 14-day (per-video views 0 = data gap, 9th night), YouTube unreadable (Windsor daily quota used up), NT unreadable; Buffer for 58 posts)
+PROVEN
+- 2026-12-26 · Night food-swap reels win on MSL IG whoever makes them (promoted from HELD 2026-12-24): Marketing 'Fridge raid at 11 PM?' (banana, oatmeal, pumpkin seeds, tart cherry juice; 'Left or right tonight?') MSL IG 1,229 / 8.6 s at ~26 h = 3.0x the 409 duel bar and 9.8x the page median 126, after the Dec 23 '10 PM snack swapped' reel 1,162; n=2 outside the duel chassis + 13 duel_series posts (median 293). Same family on MSL FB 269 (1.17x). Non-swap Marketing reels the same nights: room-light 122, House full 109, Big dinner 107, coffee 56.
+- 2026-12-26 · MSL YouTube: one-move movement Shorts beat duel Shorts (promoted from HELD 2026-12-22): sit-to-stand 1,015 at ~26 h (best MSL Short ever), MSL_V03Y 968, plank 366, MSL_F14_YO22 230 (n=4, all >= 230) vs duel Shorts 0-15 (MSL_W22_YO22 1). Use the One Move spec (handoff/msl_yt.md) for MSL YT.
+HELD
+- 2026-12-25 · GBL quick-fix step reels with a morning pain hook: 2nd step reel 'The pencil mistake' (arch first, light strokes to the tail) GBL IG 910 / 4.7 s (0.59x the 1,536 bar) and GBL FB 133 (0.76x the 176 bar) = NEAR, not a 2nd clear; watch time halved vs 'Brows gone by lunch' (10.2 s). Keep HELD (n=1 clear, 1 near); the difference may be the 16 s length and the time-of-day pain hook. Promote only if a 3rd step reel clears both bars.
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2026-12-26 · GBL two-women 'Mom vs daughter' reels lose on GBL (IG 101 / 3.4 s, FB 42) like the earlier Dee & Kayla sweater posts.
+- 2026-12-26 · Higgsfield balance 29.93 (19.41 more off-ledger in a day; 30.07 below the 60 floor). Coastalkey 0 (D-119 (2)); D-122 means 0 kids spend, so the source is outside Coastalkey.
+- 2026-12-26 · Windsor YouTube daily API quota ran out before 21:13 ET: MSL YT subscriber count unread tonight (Buffer views used). Read YouTube early in the evening review next time.
+- 2026-12-26 · Keyword comments 0 on every channel (16th day); keyword DMs 0 (dm_log).

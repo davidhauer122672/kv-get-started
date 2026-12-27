@@ -78,3 +78,29 @@ Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at nigh
 | GBL IG (G-20261225-GBL-IG-4) | system/metrics/gbl_ig_day0_2026-12-28.csv | Jan 4 |
 
 **MSL TT double nights (G-20261225-MSL-TT-4, FYI, no Coastalkey action):** Marketing put 2+ feed posts a night on MSL TT on Dec 23 (3 posts), Dec 24 (00:00 + 01:45 UTC) and Dec 25 ET (00:00 + 01:45 UTC, the 2nd created 18:09 ET Dec 25), inside the D-117 1-a-night week. Dec 24 ET night split: 170 vs 59 views; the 2nd slot each night was the 72-77 s explainer. Read per night, not per post.
+
+
+## Read 2026-12-26 (evening review 21:13 ET; Buffer includeMetrics ~00:35 UTC Dec 27, Windsor IG/FB cache ~24 h)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 25 19:00 | MKT_MSL_FR1225_IN | **reel (Fridge raid at 11 PM, 4 swaps)** | MSL IG | **1,229** (1 save) | 8.6 | - | ~26 | 409 | **OVER (3.0x; 9.8x page median = new riser)** |
+| Dec 25 19:00 | MKT_MSL_FR1225_FA | reel | MSL FB | 269 reach (321 impr) | - | - | ~26 | 230 | **OVER (1.17x)** |
+| Dec 25 19:00 | MKT_MSL_FR1225_TI | reel | MSL TT | 128 | 6.3 | - | ~26 | - | - |
+| Dec 25 19:00 | MKT_MSL_SU1225_YO | **Short (sit-to-stand, One Move)** | MSL YT | **1,015** (8 likes) | - | - | ~26 | - | best MSL Short ever (old best MSL_V03Y 968) |
+| Dec 25 19:30 | MKT_GBL_MD1225_IN | reel (Mom vs daughter, 3 products) | GBL IG | 101 | 3.4 | - | ~26 | 1,536 | UNDER |
+| Dec 25 19:30 | MKT_GBL_MD1225_FA | reel | GBL FB | 42 reach | - | - | ~26 | 176 | UNDER |
+| Dec 25 19:30 | MKT_GBL_MD1225_TI | reel | GBL TT | 75 | 4.8 | - | ~26 | - | - |
+| Dec 25 20:45 | MKT_MSL_BD1225_IN | reel (Big dinner, stroll) | MSL IG | 107 | 5.6 | - | ~25 | 409 | UNDER |
+| Dec 25 20:45 | MKT_MSL_BD1225_FA | reel | MSL FB | 250 reach | - | - | ~25 | 230 | **OVER (1.09x)** |
+| Dec 25 20:45 | MKT_MSL_BD1225_TI | reel | MSL TT | 67 | 3.0 | - | ~25 | - | - |
+| Dec 25 21:15 | MKT_GBL_PM1225_IN | reel (The pencil mistake, Brow Rescue Day 2) | GBL IG | 910 (Windsor 922, 1 share) | 4.7 | - | ~24 | 1,536 | NEAR (0.59x) |
+| Dec 25 21:15 | MKT_GBL_PM1225_FA | reel | GBL FB | 133 reach | - | - | ~24 | 176 | NEAR (0.76x) |
+| Dec 25 21:15 | MKT_GBL_PM1225_TI | reel | GBL TT | 87 | 5.1 | - | ~24 | - | - |
+| Dec 26 18:00 | MKT_MSL_PS1226_YO | Short (Psalm 23 story) | MSL YT | 14 | - | - | ~3 | - | judge Dec 27; caption carries an undisclosed amzn.to link (G-20261226-MSL-YT-2, Decision Desk) |
+| Dec 26 19:00 | MKT_MSL_NE1226_* | reel (Next episode in 5, Night 2) | MSL IG / FB / TT | 7 / 216 reach / 0 | - | - | ~2 | 409 / 230 | judge Dec 27 |
+| Dec 26 19:30 | MKT_GBL_GH1226_* | reel (gray hairs stick up) | GBL IG / FB / TT | 0 / 8 / 0 | - | - | ~2 | 1,536 / 176 | judge Dec 27 |
+| Dec 26 20:45 | MKT_MSL_AW1226_* | reel (Awake at 2 AM) | MSL IG / FB / TT | 0 / 0 / 0 | - | - | ~1 | 409 / 230 | judge Dec 27 |
+| Dec 26 21:15 / 22:15 | GBL brow pencil too dark / MSL nap | (scheduled 02:15 / 03:15 UTC) | GBL IG/FB/TT, MSL IG | - | - | - | 0 | | judge Dec 27 |
+
+**Running tally (judged posts, IG/FB only):** 7 OVER, 7 NEAR, 25 UNDER. All 7 OVER are reels; carousels and statics still 0 of 12 above half the bar.
+**For the hand-over:** MSL's night snack-swap reel won a 2nd time (Fridge raid at 11 PM, MSL IG 1,229 = 3.0x, after Dec 23's 10 PM snack 1,162); MSL YT's One Move Short (sit-to-stand 1,015) is the best MSL Short ever. GBL: the second step reel (Pencil mistake) reached NEAR on IG and FB but not the Brows-gone-by-lunch level.
