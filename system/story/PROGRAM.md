@@ -82,6 +82,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
+| Dec 28 (posted 6:31 PM ET) | pale sky-blue linen shirt, sand chinos | white face, navy strap | water-view home office |
 | Dec 27 (posted 6:30 PM ET) | white linen shirt, sleeves rolled, khaki shorts | silver, light blue face, tan strap | home office |
 | Before Dec 27 | navy polo (retired: not light) | black band | home office, condo |
 
@@ -389,6 +390,14 @@ on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
   Messenger behind the chat-restore PIN (not entered); previews: no CHECKLIST reply, no project leads (a vendor pitch from "Mark White",
   birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
   Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
+
+- Dec 28 18:31-18:36 ET: Day 12 posted (Mon; "what is playing on the channels this week"; 3 panels; live Story opened afterwards: exactly
+  3 cards, Public, "AI content" label, player unmuted with an audio track): F1 10.3 s "New videos every night this week" (Glow & Brow Lab)
+  · F2 10.1 s "Start with a moment people already live" (Mind & Sleep Lab) · F3 13.1 s "Easy moves after fifty ... Follow that one" (MSL YouTube).
+  Viewers: 0 in the first minutes; grade at about +20 h.
+  Lessons: (1) re-read Buffer right before posting: two videos named in the first cut had moved that day, so all three panels were re-cut.
+  (2) Export in two passes and check the WORST frame (ssim 0.95 or more), not the average: a 0.2 s blocky patch passed every other check.
+  (3) Score the voice on the finished mp4, not on the wav: a failed cut had quietly put the stock voice back. (4) Ask Flow for one watch and no text.
 
 - Dec 27 18:30-18:32 ET: Day 11 posted (Sun; first channel set; 3 panels, Public, AI label on, sound measured on the live Story): F1 12 s
   "200,708 views on Instagram" (Glow & Brow Lab) · F2 10 s "Show the choice first. Explain it second." · F3 10 s "6,862 plays on Facebook",
