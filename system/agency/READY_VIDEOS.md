@@ -1,8 +1,10 @@
 # Ready videos for an empty slot (made Dec 27, 2026)
 
-26 finished, realistic AI-person videos: 20 good ones and 6 backups. Use them only when a new video is missing: every new concept stays the first choice.
+26 finished, realistic AI-person videos: 19 good ones and 7 backups. Use them only when a new video is missing: every new concept stays the first choice.
 
-**Sound.** 24 are new normal-volume copies in `v/loud/`, all about -14 LUFS (the originals were about -30, or silent). The other two were already loud enough. The picture was not touched and every original is still in `v/`. All 24 copies pass `story_sound_check.py`, and `video_check.py` finds nothing to fix. Nobody has listened to them by ear.
+**Sound.** 24 are new normal-volume copies in `v/loud/`, all about -14 LUFS (the originals were about -30, or silent). The other two were already loud enough. The picture was not touched and every original is still in `v/`. All 24 copies pass `story_sound_check.py`, and `video_check.py` finds nothing to fix.
+
+**Speech check (Dec 27, 7:15 PM ET).** All 26 were run through speech recognition. 24 have music only, with no spoken words, so nothing is cut or missing. MSL_F02 has laughter: its first copy lost it, and the current one has it back. MSL_F04 is the only one with talking and moved to the backups. Nobody has listened to them by ear.
 
 **Before posting one**
 1. Check `posts_log.csv`: this list knows posts up to Dec 27, 7 PM ET. Add the new run here afterwards.
@@ -27,8 +29,7 @@
 | [MSL_M22](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_M22_loud.mp4) | 7.9 s | Getting up off the floor the easy way | Never | YouTube | On-screen words say "Subscribe". |
 | [MSL_J01](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_J01_loud.mp4) | 9.9 s | Beige plates after 50: 7 colors in the cart | Never | Instagram, Facebook, TikTok | Christmas bells replaced with our own soft music. |
 | [MSL_JB17Y](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_JB17Y_loud.mp4) | 8.9 s | Yawning by 3 PM: two swaps before coffee (Joan) | Never (same script with Linda ran on TikTok Dec 17) | YouTube | On-screen words say "Subscribe". |
-| [MSL_F02](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_F02_loud.mp4) | 23.0 s | "Act your age?" (Ray) | YouTube Dec 11 | Instagram, Facebook, TikTok | Uneven clip sound replaced with our own soft music. |
-| [MSL_F04](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F04_d13_up.mp4) | 23.0 s | Feeling weaker with every birthday | Instagram Dec 13 | Facebook, TikTok, YouTube | Already loud enough: use the original. |
+| [MSL_F02](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_F02_loud.mp4) | 23.0 s | "Act your age?" (Ray) | YouTube Dec 11 | Instagram, Facebook, TikTok | Ray laughs out loud twice, over our own soft music. |
 | [MSL_F06](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_F06_loud.mp4) | 7.9 s | Flat evenings after a long day | Facebook Dec 15 | Instagram, TikTok, YouTube |  |
 | [MSL_F08](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_F08_loud.mp4) | 7.9 s | Stiff legs after a walk: slow knee lifts at a wall | YouTube Dec 16 | None as it is | On-screen words say "Subscribe". Re-cut the last words before using it elsewhere. |
 | [MSL_V03Y](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/MSL_V03Y_loud.mp4) | 8.0 s | Back sore after crunches: one slow move | YouTube Dec 19, with no sound | None as it is | Was silent, now has our own soft music. Words say "subscribe". |
@@ -42,6 +43,7 @@
 ## Backups (a visible weakness, use last)
 | Video | Length | What it shows | Already ran | Still open | Note |
 |---|---|---|---|---|---|
+| [MSL_F04](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/MSL_F04_d13_up.mp4) | 23.0 s | Feeling weaker with every birthday | Instagram Dec 13 | Facebook, TikTok, YouTube | Already loud enough: use the original. Six short spoken lines, all complete, but none is on screen as text. A candle flame flares up beside the faces for about 2 seconds near the end. |
 | [GBL_X08](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/GBL_X08_loud.mp4) | 22.9 s | Brows in a rush: two mornings side by side | TikTok Dec 12 | Instagram, Facebook | Same split picture throughout. Christmas bells replaced. |
 | [GBL_X17](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/GBL_X17_loud.mp4) | 17.0 s | Dull skin by 4 PM, day 1 of the 7-day glow list | Instagram Dec 17 | Facebook | "Comment RADIANT" is on screen: use only where that keyword is answered. Christmas bells replaced. |
 | [GBL_X18](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_X18_d18_up.mp4) | 10.7 s | At 60, I went the other way (Linda) | Instagram Dec 18 | Facebook | Already loud enough: use the original. "Comment RADIANT" on screen. |
