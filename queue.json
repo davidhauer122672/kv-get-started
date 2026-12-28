@@ -15601,7 +15601,8 @@
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); released to pending"
+   "2026-12-23 22:13 ET Decision Desk (CEO, D-110, D-119 (6)): G-20261223-MSL-IG-2 reword applied from system/products/msl_sleep_diary_ladder.md (free 1-week sleep diary; no WINDDOWN / 7-Night offer); released to pending",
+   "2026-12-28 01:23 UTC posting run (20:23 ET Dec 27, MSL turn, last lower-volume night): held, Marketing team Buffer posts on this channel tonight (FB 6b2b065da7f3c175859df098 sent 19:00 ET, 6b313acb0bfafb393b9381a2 20:45 ET; MSL IG also has 6b298e3ab3e9514a6a5bde29 and 6b319bef7b4f623d92a7e64d); stays pending, not touched. From Dec 28 the Marketing team's Publisher owns MSL/GBL feeds."
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15682,7 +15683,8 @@
    "tiktok": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-28 01:23 UTC posting run (20:23 ET Dec 27, MSL turn, last lower-volume night): held, Marketing team Buffer posts on this channel tonight (TT 6b298e3b71a504c4314e6e20 sent 19:00 ET, 6b319befff2c8162da989cd9 20:45 ET; MSL IG also has 6b298e3ab3e9514a6a5bde29 and 6b319bef7b4f623d92a7e64d); stays pending, not touched. From Dec 28 the Marketing team's Publisher owns MSL/GBL feeds."
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -15842,7 +15844,8 @@
   },
   "history": [
    "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
-   "2026-12-24 20:23 ET posting run: MSL turn (lower volume, night of Dec 24) held: Marketing team Buffer posts inside tonight's posting night on every MSL channel (IG 6b2d81c417c09749fe1c572d sent 19:00 ET, 6b2da6957d6a8c0c229ea832 20:45 ET, 6b2da6987d6a8c0c229ea9ab 22:15 ET; FB 6b2d81989b795f9a8dc3b334 sent 19:00 ET, 6b2da696799bc4be8f46a172 20:45 ET; TT 6b2d81c561e424a9f8b855e2 sent 19:00 ET, 6b2da6a917c09749fe28a4b6 20:45 ET; YT 6b2d81c761e424a9f8b85690 sent 19:00 ET), so nothing published; left pending, not touched. GBL already held at 19:22 ET; NT daily video used (Buffer 6b299c4d715798936f7ce905 sent 18:22 ET). 0 replies (no IG, FB, TikTok or YouTube comments in last 48 h)"
+   "2026-12-24 20:23 ET posting run: MSL turn (lower volume, night of Dec 24) held: Marketing team Buffer posts inside tonight's posting night on every MSL channel (IG 6b2d81c417c09749fe1c572d sent 19:00 ET, 6b2da6957d6a8c0c229ea832 20:45 ET, 6b2da6987d6a8c0c229ea9ab 22:15 ET; FB 6b2d81989b795f9a8dc3b334 sent 19:00 ET, 6b2da696799bc4be8f46a172 20:45 ET; TT 6b2d81c561e424a9f8b855e2 sent 19:00 ET, 6b2da6a917c09749fe28a4b6 20:45 ET; YT 6b2d81c761e424a9f8b85690 sent 19:00 ET), so nothing published; left pending, not touched. GBL already held at 19:22 ET; NT daily video used (Buffer 6b299c4d715798936f7ce905 sent 18:22 ET). 0 replies (no IG, FB, TikTok or YouTube comments in last 48 h)",
+   "2026-12-28 01:23 UTC posting run (20:23 ET Dec 27, MSL turn, last lower-volume night): held, Marketing team Buffer posts on this channel tonight (YT 6b3056ba37f76de5f0afe2dc sent 18:00 ET, 6b3199c5d04507edc8a83d0d 00:00 ET; MSL IG also has 6b298e3ab3e9514a6a5bde29 and 6b319bef7b4f623d92a7e64d); stays pending, not touched. From Dec 28 the Marketing team's Publisher owns MSL/GBL feeds."
   ],
   "brain": "approved 2026-12-24 (morning plan: tonight's D-117 night pick for MSL YT (G-20261223-MSL-YT-1: no-host, no speech to camera per perfection check); no Marketing team post booked on that channel per Buffer read 12:46 UTC (only NT Peekaboo Colors 23:22 UTC); Part 11 gates re-checked, qa_check --queue --from 2026-12-22 PASS; posting runner re-checks Buffer at post time (D-116 (2)); prior: approved 2026-12-23 (morning plan: tonight's D-117 night pick for MSL YT, no Marketing team post booked on that channel per Buffer read 12:45 UTC; Part 11 gates re-checked, qa_check --queue --from 2026-12-22 22/22 PASS; prior: approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)))"
  },
