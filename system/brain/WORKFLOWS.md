@@ -14,6 +14,9 @@ queue) → ck-brain (approve/hold, digest to David). Mondays: ck-ana-lead suppli
 (bot_eval.py) and applies Improvement Policies or replacements.
 
 ## Posting slots, hourly at :22
+**Since Dec 28 2026, 6:16 AM ET (P-045, D-136 (1)): replies only.** The task is now "Coastalkey comment replies", every 3 hours at :22 ET
+(8 runs a day, not 24). It publishes nothing; replies are logged in system/metrics/replies_log.csv. A day without a commit is normal when there was
+no comment to answer. Undo: old text and hourly schedule are kept by "Supervisor of all content". The steps below apply only if posting is switched back on.
 ck-dis-pub-mgr → ck-dis-ig-fb / ck-dis-tt-yt (one channel per item; items with `"trial": true` go out through Windsor
 instagram_create_video_post with trial_params {graduation_strategy: SS_PERFORMANCE} and is_ai_generated true, D-098) → ck-qac-disclosure (labels) → ck-dis-replier +
 ck-dis-dm-ops (replies, DM health) → ck-dis-community-mgr → ck-dis-lead (report; incidents to ck-ops-lead).
