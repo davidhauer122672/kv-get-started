@@ -8,6 +8,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 
 ## Run log and candidate lessons
+- 2026-12-28 (morning plan, Monday KPI data + grade): A from the audit page (au-number PASS Dec 27, 4 IG figures re-read within 1%). Supplied bot_eval data: 20 metrics snapshots in 7 d, publish 24/25 ok. Candidate lesson: re-reading the figures behind a lesson the next day catches drift before it becomes a rule (evidence: 4/4 within 1%).
 
 ## Retired versions
 (none)

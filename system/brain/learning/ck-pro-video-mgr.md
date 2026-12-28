@@ -6,12 +6,14 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-21, Monday grading B) Before a paid submit of a new motion (e.g. wall push-ups), use a start frame already in the pose; never a 3rd take of a failing motion.
 
 ## Improvement Policies
+- 2026-12-28 IP (Brain, Monday grade C; window to 2027-01-11): failure: merged ck-pro-post-mgr duty, au-build FAIL Dec 27, 37 of 39 feed files of Dec 20-22 near -30 LUFS (target about -14). Fix: the level step added to the five render scripts on Dec 27 runs on every render; measure ebur128 on each finished file before hand-off. KPI: every new file between -16 and -12 LUFS at the next real render (au-build re-check due 2027-01-03).
 (none)
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): 14 clips generated and downloaded from d8j0ntlcm91z4.cloudfront.net; all 704x1280, 8.04 s (CEC_X03 6.04 s).
 
 - 2026-12-10 (production 19:41, Dec 11 items): 17 x 23 s videos rendered via pipeline.py render (new kind 'beats' = beats_render.py); 10 re-cuts re-rendered once to blur an old burned-in end line.
+- 2026-12-28 (morning plan, Monday grade): C from the audit page (merged post-mgr sound fault); ca-short-cut PASS on 7 cuts. Candidate lesson: measure loudness on the finished file, not the render settings (evidence: 37/39 files near -30 LUFS, au-build Dec 27).
 
 ## Retired versions
 (none)

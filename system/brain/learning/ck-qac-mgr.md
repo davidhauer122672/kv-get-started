@@ -7,12 +7,14 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - (2026-12-21, Monday grading B) For every cross-post, open the last-3-s still and check it against the target platform rules before PASS.
 
 ## Improvement Policies
+- 2026-12-28 IP (Brain, Monday grade C; window to 2027-01-11): failure: merged ck-qac-lead duty, au-gate FAIL Dec 27, qa_check never opened the video file, so 39 quiet files passed. Fix: qa_check.py now blocks a new item under -20 LUFS (tested on GBL_F03); the gate reads the file, not only the caption. KPI: 0 quiet files pass at the next queue add (au-gate re-check due 2027-01-03).
 - 2026-12-14 (Monday grading, C: QA miss Dec 11: passed 3 renders with no hook text (self-caught before posting)). IP: frame check at 0.1 s on every video before the production QA pass, not only in the 00 ET sweep. Target: 0 render defects past production QA. Window 2026-12-14 to 2026-12-28.
 
 ## Run log and candidate lessons
 - 2026-12-09 (production 19:41, Dec 10 items): qa_check 25/25 PASS; queue check from Dec 10: 0 errors; caps 3 per channel x 9; 2 h spacing OK.
 
 - 2026-12-10 (production 19:41, Dec 11 items): qa_check 25/25 PASS, 0 BLOCK; caption_scan 1 advisory hit (required NAD+ fact line). Candidate lesson: check the on-screen AI label at a mid-video frame, not only frame 1: tonight 16 of 17 videos had it only under the 3 s hook until the frame check at 8 s caught it (evidence: chk3 frames).
+- 2026-12-28 (morning plan, Monday grade): C from the audit page (merged qac-lead fault); own PASS on 3 bad test items. Candidate lesson: a gate that reads only the caption misses file faults; open the file (evidence: 39 quiet files passed, au-gate Dec 27).
 
 ## Retired versions
 (none)

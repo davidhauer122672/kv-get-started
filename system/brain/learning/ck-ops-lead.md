@@ -11,6 +11,7 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 - 2026-12-09 (morning plan 07:43 ET): health check: repo media pulled clean; compendium_check in sync (v1.7, no fixes); Higgsfield balance 2,722.25 (ultra) via read-only connector; inbox empty. Result: 0 blockers. Candidate lesson: none.
 - 2026-12-10 (morning plan 07:43 ET): health check: media pulled clean (head 2e22f3a); compendium_check in sync (v1.11, no fixes); Higgsfield balance 2,601 (ultra) via read-only connector, 0 used since the Dec 9 close; inbox holds only README (no new sources). Result: 0 blockers. Candidate lesson: none.
 - 2026-12-10 (improvement shift 18 ET): found SOP text out of step with D-030: sops.py R_SHIFT still says 'hourly improvement shift' (all 50 agent files), and WORKFLOWS.md says 3 items per shift while the shift prompt says 5. Also logged a Windsor GBL Instagram comment-permission error (RP1 first comment) as non-urgent. Result: 1 proposal for the evening review, nothing edited. Candidate lesson: none.
+- 2026-12-28 (morning plan health, duty of the ck-brain seat, D-132): compendium_check in sync (v3.17); contact_cleanup --check 0 lines (D-136 (7) holds); staffing.py ON (12 seats, 3 auditors); inbox empty. Candidate lesson: none new.
 
 ## Retired versions
 (none)
