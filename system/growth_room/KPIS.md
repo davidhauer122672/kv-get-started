@@ -27,3 +27,6 @@ These are targets, not promises. A KPI that stays flat for 7 days gets a new tes
 **Funnel leak found Dec 26 (MSL Instagram, last 30 days, Instagram's own dashboard):** 20,317 views -> 15,262 viewers -> 120 accounts engaged ->
 19 profile visits (0.12% of viewers) -> 0 real sales-page visits. Watch profile visits per 1,000 viewers next to KPI 1 and 8 (now 1.2).
 Affiliate dashboard (ViralHunter, Amazon US, updated Dec 24): 0 clicks, 0 purchases, all time. Stripe is not readable here, so KPI 9 stays "unknown".
+
+**Sales page, Dec 28:** all page views logged on Dec 27: picks 4 (2 with the YouTube tag), brow plan 3, free pages 2, thank-you pages 4, checkout clicks 0. Most carry no
+tag and fall on the day new pages were put online, so they may be our own checks. Real visits are "unknown" in kpi.csv, not 0 and not 9.

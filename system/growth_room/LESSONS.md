@@ -75,3 +75,31 @@ True side-by-side reels with many comments are still rare: 5 of 5,078 matched th
 That search reads titles and summaries only, so it can miss some.
 **Rejected from the coaches:** telling people an AI character takes a product; "you won't get banned" as a reason to use before-and-after claims.
 **Not known:** whether a "Part 2" promise brings followers. The reference shows views and comments, not follows.
+
+## Session 4, 2026-12-28
+**Studied:** 24 coach review videos (transcripts); the lesson intake had read the 5 newest, so all 29 are covered. Stamp for next time: after
+Dec 27 23:43 UTC. Lesson spaces: nothing new since Dec 26. ViralHunter: the top 1,584 of 3,670 videos of the last 7 days by outlier score, 427 at 3x or more with 15,000 views.
+
+**Took from the coaches**
+1. Cut length before you make the video, not after: anything that adds nothing goes, about 15 seconds is plenty.
+2. Never let words cover the thing being shown. A label over the brow hides the result.
+3. Smaller text that does not touch the edges is read faster than big text that does.
+4. A list read aloud by a talking host is weaker than a remake of something that already took off this week.
+5. When one takes off, look at who watched before making more. If it is not the US, change it.
+6. Change the room, not only the person. A remake that looks like the original is too close.
+
+**Took from our own numbers**
+7. Realistic alone does not bring views: four realistic evening reels had 11 to 154 on Instagram in 4 to 6 hours. The best one ("Your magnifying mirror is lying
+   to you", 154) opens on a claim about her own bathroom and lost the fewest viewers early (35%). The two that open with "Stop ..." lost 68% each. Two against one is a lead, not proof.
+8. The two toe-raise Shorts on MSL YouTube had 605 and 375 views in about 7 hours, more than any Instagram post that night. Short movement still finds people there.
+
+**3 viral references (ViralHunter numbers, read Dec 28; all three labeled AI on Instagram and opened there)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| liangsvitality, instagram.com/reel/DhdOCUrSKOi | 109,543 views, 3.9x normal, 23.3 comments per 1k, 46 s, 1 day old | Two people lean over a pan, food moving in second one; close-up of the one odd step; the finished bowl held to the lens. Restaurant against home is a true swap with real food | A keyword we do not have; "over 30 g" number claims |
+| itsshelby.beauty, instagram.com/reel/DhdM1oxByaC | 57,733 views, 3.0x, 14.9 per 1k, 31 s, 1 day old | The same swap by one person: takeout costs time and money, this starts with plain spaghetti. Two pages hit with one idea on one day. Ours: GR04 B | The keyword; saying "I make mine at home", as an AI person has no home |
+| anna.lee.ageless, instagram.com/reel/DhRb_RqBqqw | 37,636 views, 11.4x, 4.6 per 1k, 29 s | One plain vegetable held out to the viewer, then hands working on it; 2 to 3 words at a time with one in color | "Comment YES and follow" (bait), health claims |
+Most comments on all three are likely the recipe keyword, not talk. We have no recipe to send, so expect fewer.
+Only about 6 seconds of the first and stills of the others were looked at, without sound.
+**Rejected from the coaches:** removing the AI wording from the profile or caption; an AI character saying what it takes every morning; selling the product from the first second.
+**Not known:** whether food reels bring brow or sleep buyers.
