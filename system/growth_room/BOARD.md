@@ -20,5 +20,5 @@
 | G15 | Post the two-part duels: part 1, then part 2 the next night, on both pages | Marketing Producer / Publisher | Dec 28 | 1, 2, 5 | 4 post links | OPEN. Files, captions and stills check done Dec 27: handoff/GR02_two_part_reels.md |
 
 ## For David (rule changes; nothing waits on these)
-- **Orders are not connected (this is the main block: 2 nights of finished duels were not used).** David said yes on Dec 25, but the Marketing tasks belong to another project thread and cannot be changed from outside it. The line to add there: "Read system/growth_room/ORDERS.md first."
+- **Orders are not connected (this is the main block: 2 nights of finished duels were not used).** David said yes on Dec 25, but the Marketing tasks belong to another project thread and cannot be changed from outside it. The line to add there: "Read system/growth_room/handoff/ORDERS.md first."
 - **T4 (post near 5:40 AM):** David approved it Dec 25, but it cannot start: only the Marketing Publisher can carry it out (see above). Evidence since then is against it: 6 of the 8 true duels posted in the evening since Dec 19 passed 1,000 views.

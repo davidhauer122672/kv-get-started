@@ -49,7 +49,7 @@ Private store id: <id only>
 ```
 
 ## Your auditor
-SCALES (`au-money`) checks you every week: Does every lead come from a public source that is named?
+TALLY (`au-number`) checks you every week: Does every lead come from a public source that is named?
 Failing looks like this: A lead with no source, or any cold text or autodial.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

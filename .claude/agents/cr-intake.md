@@ -49,7 +49,7 @@ Score: <0 to 100, why>
 ```
 
 ## Your auditor
-SCALES (`au-money`) checks you every week: Is consent on file before a lead moves on?
+TALLY (`au-number`) checks you every week: Is consent on file before a lead moves on?
 Failing looks like this: A lead passed on with no consent.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

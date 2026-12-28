@@ -48,7 +48,7 @@ PASS / BLOCK: <reason>
 ```
 
 ## Your auditor
-SCALES (`au-money`) checks you every week: Would it stop a bad transfer?
+TALLY (`au-number`) checks you every week: Would it stop a bad transfer?
 Failing looks like this: The bad case gets through.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

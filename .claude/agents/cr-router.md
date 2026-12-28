@@ -49,7 +49,7 @@ Held because: <...>
 ```
 
 ## Your auditor
-SCALES (`au-money`) checks you every week: Did each lead go to one right desk with a reason?
+TALLY (`au-number`) checks you every week: Did each lead go to one right desk with a reason?
 Failing looks like this: A lead at two desks or with no reason.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

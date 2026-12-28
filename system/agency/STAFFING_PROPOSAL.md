@@ -1,6 +1,5 @@
 # D-132 (was P-051): 12 working seats instead of 83 agents
-**APPROVED by David, Dec 27, 2026, 4:48 PM ET: "Studio staffing design is approved." Not installed yet: that happens tonight, after the 10:13 PM Desk
-and its audit have finished. The text below is what was approved.**
+**APPROVED by David, Dec 27, 2026, 4:48 PM ET: "Studio staffing design is approved." INSTALLED Dec 27, 11:10 PM ET, after the Desk and its audit had finished; the orders moved to system/growth_room/handoff/ORDERS.md. The text below is what was approved.**
 
 Asked for by David on Dec 27, 2026, 3:20 PM ET (a staffing redesign). Designed by the "viral content" project, checked and prepared here the same
 day. It was filed for the Decision Desk; David then approved it himself.

@@ -16,7 +16,7 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
    breaks the rules above (the trend watch may still suggest a cartoon until its own text is updated). An idea scoring 9 of 12 or more goes on this list in the
    form above; no such idea means one line in system/growth_room/BOARD.md: "no new trend, <date>".
 2. **`ck-cre-hook-writer`** writes the hook and captions for the top idea of each page. **`ca-short-cut`** then fits it to 7 to 8 s when it is for Glow & Brow Lab TikTok.
-3. **The Growth Room (1:04 AM ET)** turns the top idea into a video order: one "Producer" line in system/growth_room/ORDERS.md with this list's
+3. **The Growth Room (1:04 AM ET)** turns the top idea into a video order: one "Producer" line in system/growth_room/handoff/ORDERS.md with this list's
    number, channel, length and last day. It owns the order.
 4. **`au-source`** checks once a week whether a trend reached a video while it was still rising.
 The agents work inside runs that already exist; none posts or starts by itself.

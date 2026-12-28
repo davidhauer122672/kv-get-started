@@ -72,7 +72,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Every video is built to be finished on a phone.** File: vertical 9:16, 1080x1920 or larger, MP4, H.264, steady 30 fps, clean sound. Hook in the first 1 to 3 seconds; the first picture and first line work muted; no warm-up or logo. The picture changes about every 3 to 4 seconds, no dead air. Captions always burned in: large, moving with the speech, 2 to 3 words at a time, key word in color, clear of buttons and faces. One idea, a feeling, the payoff shown or teased early, a length people finish. A close that earns a rewatch, save, comment or next video. Same look, voice and caption style through a series. Our own words and pictures, never a light edit of someone else's video. Realistic AI people, scenes and voices carry the AI label on every platform. No other platform's watermark. Judge by first-3-second hold, average share watched and completion. Narrower rules stay, such as 7 to 8 seconds on Glow & Brow Lab TikTok. Details and the file check: system/agency/VIDEO_STANDARD.md.
 
 ## Your auditor
-YARDSTICK (`au-growth`) checks you every week: Does the advice win followers for our named channels, in David's own voice, with nothing invented?
+TALLY (`au-number`) checks you every week: Does the advice win followers for our named channels, in David's own voice, with nothing invented?
 Failing looks like this: Real estate, construction or job-seeking content in a Story, a still, or words put in David's mouth.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 

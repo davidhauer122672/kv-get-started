@@ -9,18 +9,18 @@ Develop KPIs and skills that will achieve monetization."
 
 | File | What it is | Who writes | Who reads |
 |---|---|---|---|
-| ORDERS.md | tonight's orders per team, one page | the session | Marketing Daily manager (4:26 PM), Brain, CEO, posting, Stories, DM, trend watch |
+| handoff/ORDERS.md | tonight's orders per team, one page | the session | Marketing Daily manager (4:26 PM), Brain, CEO, posting, Stories, DM, trend watch |
 | BOARD.md | tasks with owner, due date and the proof that closes them | the session | everyone |
 | KPIS.md | the numbers that lead to money, targets and gates | targets change only with evidence | everyone |
 | kpi.csv / kpi.py | nightly KPI row and its calculator | the session | Brain, CEO |
 | LESSONS.md | what was studied, what we took, what we rejected | the session | production, skills |
 | TESTS.md | running tests, one change at a time, with a verdict date | the session | everyone |
-| handoff/ | finished pieces another team can use as they are | the session | the team named in ORDERS.md |
+| handoff/ | finished pieces another team can use as they are | the session | the team named in handoff/ORDERS.md |
 
-**Not connected yet:** the other teams do not read ORDERS.md until their own tasks are told to. David said yes on Dec 25;
+**Not connected yet:** the other teams do not read handoff/ORDERS.md until their own tasks are told to. David said yes on Dec 25;
 the Marketing tasks can only be changed inside their own project, so this is still open.
 
-**Trends to orders (David, Dec 27):** each night read `system/spy/adopt_next.md` and put its top idea that is still in date into ORDERS.md as a
+**Trends to orders (David, Dec 27):** each night read `system/spy/adopt_next.md` and put its top idea that is still in date into handoff/ORDERS.md as a
 Producer line (channel, length, last day). Who does the steps before that is written there.
 
 **Hours (David, Dec 25):** a task that needs his computer, browser or Wi-Fi runs only 6 PM to 6 AM ET. Cloud tasks run at any hour.

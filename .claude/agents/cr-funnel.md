@@ -49,7 +49,7 @@ Blocked by: <approval>
 ```
 
 ## Your auditor
-SCALES (`au-money`) checks you every week: Does the lead page show the brokerage name and work on a phone?
+TALLY (`au-number`) checks you every week: Does the lead page show the brokerage name and work on a phone?
 Failing looks like this: Missing brokerage name or a broken form.
 Keep the evidence where the auditor can open it. No evidence is written down as NOT CHECKED, never as a pass. Steps: system/agency/AUDIT_TEAM.md.
 
