@@ -82,6 +82,10 @@ not restore the retired sections. They are kept, for reference only, in system/s
 - Edit: our own clip on top, avatar below, switching with full and closer avatar; a tag with the real number or channel name between the halves.
   About 30 s of video in three panels, 1.5 to 1.8 MB each. Pauses tightened until story_frame_check.py passes.
 - Keep faces in the top clip below y 170: Facebook's name row covers the first 170 px (Dec 27, panel 2 hid two heads).
+- Studio review of the first set (Dec 27): keep three panels, split screen, "why I think it worked", no music under the voice, one follow ask.
+  Change: (1) never say "this video" when it is not shown; open on the claim itself ("One brow video got 200,000 views"), whole on screen in
+  frame one. (2) A "1 or 2?" example needs two clearly different real things (two plates), or the avatar alone. (3) When a thing is named,
+  such as snacks, show the real thing if we have a clip.
 - Flow quirk: after two downloads from one tab it says "downloaded" but no file arrives. Open the video in a new tab.
 
 ## Next run
