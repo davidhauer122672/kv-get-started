@@ -114,3 +114,21 @@ Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at nigh
 |---|---|---|---|---|
 | One Move | plank, sit-to-stand, chair plan | 366 / 1,015 (24 h) / - | - (n<3) | judge after 3 |
 | Psalm story | Psalm 23 | 14 (~3 h) | - (n<3) | judge after 3 |
+
+
+## Read 2026-12-27 (evening review 21:13 ET; Buffer includeMetrics ~02:20 UTC Dec 28, Windsor IG/FB cache ~24 h)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 24 19:00 | MKT_MSL_RM1224 | reel (Can't settle? room) | MSL IG / FB / TT | 122 / 310 reach / 170 | 7.4 / - / 5.7 | - | ~74 | 409 / 230 | IG UNDER; **FB OVER (1.35x)** (3-day) |
+| Dec 24 19:30 | MKT_GBL_DK1224 | reel (Drew too dark) | GBL IG / FB / TT | 1,105 / 8 / 66 | 10.1 / - / 8.7 | - | ~74 | 1,536 / 176 | IG NEAR (0.72x); FB FAIL (3-day) |
+| Dec 24 20:45 | MKT_MSL_HF1224 | reel (House full) | MSL IG / FB / TT | 110 / 226 / 59 | 6.6 / - / 3.2 | - | ~73 | 409 / 230 | IG UNDER; FB NEAR (0.98x) (3-day) |
+| Dec 24 21:15 | MKT_GBL_BL1224 | **reel (Brows gone by lunch)** | GBL IG / FB / TT | **1,617 / 2,542 / 176** | 10.2 / - / 8.1 | - | ~72 | 1,536 / 176 | **WINNER holds: IG OVER (1.05x), FB 14.4x** (3-day) |
+| Dec 24 19:00 | MKT_MSL_PK1224_YO | Short (plank, One Move) | MSL YT | 366 | - | - | ~74 | - | 3-day |
+| Dec 26 19:00 | MKT_MSL_NE1226 | reel (Next episode in 5) | MSL IG / FB / TT | 123 / **243** / 64 | 4.1 / - / 2.4 | - | ~26 | 409 / 230 | IG UNDER; **FB OVER (1.06x)** |
+| Dec 26 19:30 | MKT_GBL_GH1226 | reel (Gray brow hairs) | GBL IG / FB / TT | 111 / 92 / 110 | 5.4 / - / 10.1 | - | ~26 | 1,536 / 176 | FAIL / UNDER |
+| Dec 26 20:45 | MKT_MSL_AW1226 | reel (Awake at 2 AM) | MSL IG / FB / TT | 153 / 226 / 74 | **14.0** / - / 3.0 | - | ~25 | 409 / 230 | IG UNDER (best MSL IG watch time); FB NEAR (0.98x) |
+| Dec 26 21:15 | MKT_GBL_PD1226 | reel (Pencil too dark, Day 3) | GBL IG / FB / TT | 386 / **203** / 96 | 4.4 / - / 3.4 | - | ~24 | 1,536 / 176 | IG UNDER (0.25x); **FB OVER (1.15x)** |
+| Dec 26 22:15 | MKT_MSL_NP1226_IN | carousel/still (Same nap) | MSL IG | 4 | - | 0 | ~23 | 409 | FAIL |
+| Dec 26 18:00 | MKT_MSL_PS1226_YO | Short (Psalm lamb) | MSL YT | 14 | - | - | ~27 | - | Psalms project (D-125.7) |
+| Dec 27 14:30-17:30 | MKT_GBL_BL1227A/B, MKT_MSL_TH1227A/B, MKT_MSL_TR1227A/B, MKT_CEC_GC1227A/B | reels/Shorts posted **outside 6 PM-6 AM ET** (D-125.2) | GBL FB/TT/IG, MSL FB/TT/IG, MSL YT, CEC FB | GBL TT 174, GBL FB 119, MSL FB 166, MSL IG 127, others 0-80 | - | - | 4-7 | - | too young; 13 posts in the afternoon (P-053) |
+Tally (adding tonight's Dec 26 24 h verdicts only: +2 OVER, +1 NEAR, +6 UNDER): 9 OVER / 8 NEAR / 31 UNDER; every OVER a reel, carousels/statics 0 of 13. Marketing night reels on MSL FB Dec 24-26: 226-310 reach (n=6, all above the 201 page median).

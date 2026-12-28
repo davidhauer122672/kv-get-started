@@ -336,3 +336,17 @@ WATCH (not a lesson)
 - 2026-12-26 · Higgsfield balance 29.93 (19.41 more off-ledger in a day; 30.07 below the 60 floor). Coastalkey 0 (D-119 (2)); D-122 means 0 kids spend, so the source is outside Coastalkey.
 - 2026-12-26 · Windsor YouTube daily API quota ran out before 21:13 ET: MSL YT subscriber count unread tonight (Buffer views used). Read YouTube early in the evening review next time.
 - 2026-12-26 · Keyword comments 0 on every channel (16th day); keyword DMs 0 (dm_log).
+
+## Evening review 2026-12-27 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h), TikTok 14-day (per-video views 0 = data gap, 10th night), YouTube unreadable (Windsor daily quota used up, 2nd night), NT unreadable; Buffer for 74 posts)
+PROVEN
+- (none tonight)
+HELD
+- 2026-12-27 · MSL FB: David's Marketing team's night reels clear the MSL FB page median every night: RM1224 310, FR1225 272, BD1225 251, NE1226 243, HF1224 226, AW1226 226 reach (n=6, median 201, D-119 bar 230: 4 of 6 over the bar). Not a comparison (no other side), so not PROVEN; promote only if a matched test shows a format difference.
+REJECTED
+- 2026-12-27 · GBL quick-fix step reels with a morning pain hook (HELD since 2026-12-25): the 3rd and 4th step reels missed the GBL IG bar (1,536): 'Pencil too dark' 386 / 4.4 s (0.25x), 'Gray brow hairs' 111 (0.07x); run total 1 clear (Brows gone by lunch 1,617), 1 near (Pencil mistake 931), 2 under. The format is not the reason; 'Brows gone by lunch' itself stays the GBL riser to double down on.
+WATCH (not a lesson)
+- 2026-12-27 · MSL IG followers 91 -> 89 (-2), first loss since Dec 18 and the lowest count on record, on a night of 4 Marketing posts (Awake at 2 AM 153 / 14.0 s, Next episode 123, Too hot to sleep 127, Same nap carousel 4). One night; read again tomorrow.
+- 2026-12-27 · 13 Marketing team posts went out 14:30-17:30 ET, outside D-125.2 (feed 6 PM-6 AM ET): P-053.
+- 2026-12-27 · Higgsfield balance 0.33 (29.60 more off-ledger in a day; 59.67 below the 60 floor). Coastalkey 0 (D-119 (2)); 0 kids spend (D-122).
+- 2026-12-27 · Windsor YouTube quota already used up at 21:14 ET even when read first: another task spends it earlier in the day.
+- 2026-12-27 · Keyword comments 0 on every channel (17th day); keyword DMs 0 (dm_log); FB link clicks 0.
