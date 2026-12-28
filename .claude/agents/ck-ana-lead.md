@@ -77,6 +77,7 @@ Do next: <one action>
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-014** (all tests). One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared. A side of 4 or more posts with 500 or more views in total can be read for rates, all views pooled. Checked by au-number; judged again 2027-01-10.
+- **L-039** (all tests). A test side with 4 or more posts and 500 or more views in total can be read for rates, all views pooled. Smaller sides stay unclear. Checked by au-number; judged again 2027-01-10.
 
 ## Your auditor
 TALLY (`au-number`) checks you every week: Do the numbers behind this week's biggest decision hold when read again?

@@ -733,6 +733,24 @@
    "recheck": "2027-01-10",
    "source": "studio review 2026-12-27, evening",
    "match": "order swapped every other night"
+  },
+  {
+   "id": "L-039",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "A test side with 4 or more posts and 500 or more views in total can be read for rates, all views pooled. Smaller sides stay unclear.",
+   "scope": "all tests",
+   "owner": "ck-ana-experiments",
+   "uses": [
+    "ck-ana-lead"
+   ],
+   "check": "Add up the views per side before a rate is compared",
+   "auditor": "au-number",
+   "evidence": "Most realistic posts get under 200 views, so tests could never finish",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "for rates, a side of 4 or more posts"
   }
  ]
 }

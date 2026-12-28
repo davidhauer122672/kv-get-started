@@ -77,6 +77,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **L-014** One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared. A side of 4 or more posts with 500 or more views in total can be read for rates, all views pooled. How: Count posts and views on each side before a verdict is written. Owner ck-ana-experiments; judged again 2027-01-10.
 - **L-023** Do not shorten a comparison only to get more views. How: Median views and share watched by length, same format. Owner ck-ana-experiments; judged again 2027-01-05.
 - **L-038** When a short and a long version of one idea are compared, swap which one goes first every other night. How: Read the posting order before a verdict. Owner ck-ana-experiments; judged again 2027-01-10.
+- **L-039** A test side with 4 or more posts and 500 or more views in total can be read for rates, all views pooled. Smaller sides stay unclear. How: Add up the views per side before a rate is compared. Owner ck-ana-experiments; judged again 2027-01-10.
 
 ## What you hand over
 ```

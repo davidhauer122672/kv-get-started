@@ -2,7 +2,7 @@
 
 One list for the whole studio. Every line has an owner, a check, an auditor and a day on which it is judged again. How a lesson gets here: LEARNING_LOOP.md.
 
-## Rules (26)
+## Rules (27)
 | id | since | lesson | where | owner | check | auditor | evidence | judged again |
 |---|---|---|---|---|---|---|---|---|
 | L-001 | 2026-12-27 | A talking host never runs as one unbroken shot. Change the framing every 2 to 3 seconds at the start of a sentence, or cut to the thing being named. | all video channels | ck-pro-editor | python3 system/agency/video_check.py FILE shows no LOOK line for a long hold; list the cut times | au-build | STRONG: Our hosts lose 60 to 85% of viewers in 3 s; sleep Shorts at 8.6M and 3.3M views change shot every 1 to 2 s | 2027-01-24 |
@@ -31,6 +31,7 @@ One list for the whole studio. Every line has an owner, a check, an auditor and 
 | L-036 | 2026-12-27 | Captions of speech are 2 to 3 words per screen. Titles and object labels may have up to 7. | all video channels | ck-pro-editor | Count the words per caption screen | au-build | JUDGEMENT: David's video standard, Dec 27 | 2027-01-10 |
 | L-037 | 2026-12-27 | Evening food comparisons use real food on one table, a line down the middle, and a hand adding something every 2 seconds. | Mind & Sleep Lab | cg-msl-ig | Stills: real food visible in frame one, something new every 2 s | au-growth | SOME: Outside Shorts at 13.2M, 738K and 406K. Not tested by us yet | 2027-01-10 |
 | L-038 | 2026-12-27 | When a short and a long version of one idea are compared, swap which one goes first every other night. | all length tests | ck-ana-experiments | Read the posting order before a verdict | au-number | JUDGEMENT: One pair: 101 and 64 views with order and length mixed | 2027-01-10 |
+| L-039 | 2026-12-27 | A test side with 4 or more posts and 500 or more views in total can be read for rates, all views pooled. Smaller sides stay unclear. | all tests | ck-ana-experiments | Add up the views per side before a rate is compared | au-number | JUDGEMENT: Most realistic posts get under 200 views, so tests could never finish | 2027-01-10 |
 
 ## Being tested (9)
 | id | since | lesson | where | owner | check | auditor | evidence | judged again |
