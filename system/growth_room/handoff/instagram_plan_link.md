@@ -1,4 +1,7 @@
-# The Instagram link goes to the wrong place (found Dec 26 2026)
+# Put the plan link first on Instagram (optional)
+**Corrected Dec 27 2026, 7:16 PM ET: the Marketing team opened both Instagram profiles at 6:06 PM ET. Tapping the link line opens a list; the $9 plan is second in it, under the affiliate link. Windsor and the profile page show only the first link, which is why earlier checks missed it. So "It's the second link in our bio" is right.** What follows was written Dec 26 and is wrong where it says the plan cannot be tapped.
+
+## Written Dec 26
 **What a buyer meets today.** Captions on both pages sell our $9 plan. Two live posts from Dec 25 say "The link is in our bio."
 The only link you can tap in the MSL bio opens an Amazon supplement page. The only one in the GBL bio opens the brow stamp store.
 Our plan is there only as text, which cannot be tapped. Real sales-page visits so far: 0.

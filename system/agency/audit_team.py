@@ -129,7 +129,7 @@ COVER = {
  # publishing and community
  'ck-dis-lead': ('au-reach', 'Did every due piece of ours go out once, on the right channel?', 'posts_log.csv against Buffer', 'A missing, double or wrong-channel post'),
  'ck-dis-pub-mgr': ('au-reach', 'Were failed posts retried and logged with the reason?', 'posts_log.csv error rows', 'An error row with no second try or no reason'),
- 'ck-dis-ig-fb': ('au-reach', 'Do the Facebook posts it made all show a character on video, and do its Instagram captions type the plan address?', 'its last 5 posts on each', 'A still on Facebook, or "link in our bio" for the plan'),
+ 'ck-dis-ig-fb': ('au-reach', 'Do the Facebook posts it made all show a character on video, and do its Instagram captions say "second link in our bio" or type the plan address?', 'its last 5 posts on each', 'A still on Facebook, or only "link in our bio" for the plan, without "second"'),
  'ck-dis-tt-yt': ('au-reach', 'Were its Glow & Brow Lab TikToks 7 to 8 seconds, and is the AI setting on for each of its YouTube Shorts?', 'its own posts: Buffer lengths, isAiGenerated', 'A longer file on that TikTok, or the AI setting off'),
  'ck-dis-community-mgr': ('au-reach', 'Did real comments get an answer within a day?', 'comments of the last 3 days', 'A real question left alone for more than 24 hours'),
  'ck-dis-replier': ('au-reach', 'Do ten replies sound human, kind and different from each other?', 'last 10 replies', 'Two replies with the same wording, a link, or health advice'),

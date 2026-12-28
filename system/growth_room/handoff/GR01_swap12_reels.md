@@ -65,4 +65,4 @@ AI-generated video. #usa #womenover50 #browtips
 Brows looking harsh? 12 rounds. Which one would you lose? 👇 Follow for a 10-second brow fix every day. AI-generated video. #browtips #over50beauty #browtok
 
 **Paid plan line:** left out on purpose. If the team's playbook adds it, on Facebook use the full tagged link so one tap opens the page.
-On Instagram do not write "the link is in our bio" until `instagram_plan_link.md` is done.
+On Instagram write "It's the second link in our bio." (checked Dec 27), not only "the link is in our bio".

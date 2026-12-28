@@ -39,5 +39,6 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Bio link check (CEO morning Dec 27, read-only, G-20261226-MSL-IG-4) - MISMATCH
 - Bio: "Follow for bedtime habits after 50 / $9 plan: small-daily-habits.higgsfield.app/sleep / Link: affiliate #ad ...". The plan URL is plain text, NOT a link.
+- **Corrected Dec 27 2026, 7:16 PM ET: the Marketing team opened both Instagram profiles at 6:06 PM ET. Tapping the link line opens a list; the $9 plan is second in it, under the affiliate link. Windsor and the profile page show only the first link, which is why earlier checks missed it. The two lines below are out of date.**
 - The only clickable link is the Amazon affiliate link (amazon.com/dp/B0DM2N7RNF). There is no "second link".
 - So captions saying "It's the second link in our bio" or "The link is in our bio" send a buyer to Amazon, not the plan. Fix for the team (their call, no Coastalkey edit): either add the plan as a real bio link (Edit profile > Links, first position) or change the caption line to "Type small-daily-habits.higgsfield.app/sleep in your browser".

@@ -52,7 +52,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **The paid plans stay paid.** The 30-Night Wind-Down Plan and the 30-Day Soft-Brow Plan are never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
 - **Name on payment pages.** Buyers see "CKPM" on payment pages, not the full company name.
 - **Email campaign is dropped.** Do not build or schedule email campaigns or email capture for the content pages.
-- **Plan link wording.** On Instagram type the plan address in the caption; the bio link there is an affiliate link, so never write "link in our bio". On Facebook write "It's linked on our Page."
+- **Plan link wording.** On Instagram write "It's the second link in our bio." or type the plan address. Tapping the link line there opens a list: affiliate link first, the plan second. Never write only "link in our bio", because the first link is the affiliate one. Windsor shows only the first link, so its reading does not prove the second is missing. On Facebook write "It's linked on our Page."
 - **Income from our own channels only.** No client video work and no outreach selling services to businesses. Brand deals for our own pages are fine.
 - **Selling videos give value first.** Order: her problem, then proof or a demonstration, then the product as a calm solution. The same single ask comes twice: softly near the 30 percent mark and clearly at the end (videos under 10 seconds ask once, at the end). Proof is something we can show or cite, never an invented result, review or before-and-after. This says how a selling video is built, not where it may run: the feed rules, ad labels, claims rules and paid-plan rule stay.
 
