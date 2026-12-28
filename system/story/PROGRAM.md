@@ -66,6 +66,15 @@ Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
 Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
+### Spy briefs for the Story (ck-spy, Dec 28 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
+- SPY-20261228-5 (Wed "one win"): banner on top "One brow video: 200K views" (Windsor number, rounded down) -> "It's really that simple: same hook, same pacing,
+  our own words" -> our realistic clip inset -> "Follow Glow & Brow Lab." Format proof: mikeylikesdough / heidii.mp4 "it's really that simple" reels,
+  5,329 and 2,903 comments (their money line is never copied).
+- SPY-20261228-6 (Thu "one tool"): "Claude reads about 3,700 viral videos for our channels every morning. Here's the one list I read." -> screen inset of
+  today's top-3 brief -> "Follow Mind & Sleep Lab to see what we make from it." Format proof: gab.10x "mastering claude is the new part time job", 2,580 comments.
+- Tue "one hook technique" option: "The video with the most comments I saw today was 30 seconds on a porch: one odd habit, one chart, one word to comment.
+  Here's how we use that shape." (itslinda.health, 9,075 comments; say "about 9,000"). No health claim, no number of ours unless Windsor shows it.
+
 ### Grading (Growth Council, approved Dec 26 by the CEO, read-only)
 - G-20261226-DAVID-FB-5: frames are graded at about +20 h, not +1 h. The Story run's next-night start reads yesterday's frame views from the Views tab "Recent posts" list (read-only) into posts_log.csv; COMPASS grades on that number.
 - G-20261226-DAVID-FB-2: the counts-only snapshot adds 7 d follows/unfollows each night (Audience tab, 7 d filter, read-only). Each Story day is graded "net follows next 24 h" here; any theme with 2 net-negative days is retired. Baseline 28 d: 42 follows / 40 unfollows (net +2).

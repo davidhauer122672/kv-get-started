@@ -236,6 +236,13 @@ No new draft: no new MSL/GBL brand ran an ad >= 60 days in today's searches (Esa
 - StormPros (157 d), Freedom Mobile Home (146 d), Kolter Homes (88 d), Keenan (86 d), Ecoview (57 d), Ritz-Carlton Residences Estero Bay (172 d):
   Story proof only, no paid partnership on David's personal Story.
 
+## Pitch drafts - Dec 28 2026 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+No new draft: every MSL/GBL brand seen running >= 60 days today is already drafted or on HOLD (BrowPro 300 d: HOLD, billing complaints; Prime Prometics 187 d:
+drafted Dec 21-24; Neurolyfe 295 d: drafted). Doresty (54 d) and Mazenzo (55 d) are under 60 d; recheck Jan 5.
+### Seen and not pitched (Dec 28)
+- Ryan Bishop liposomal supplements (89 d), Robert Love NAD (254 d), Jacob Nash cortisol (273 d), Rho Nutrition x Mark Hyman (56 d), Botanique Paris / The Skin Report
+  micro-infusion (118 d): claim-led or medical -> never partner (6.1). ZzzQuil (14 d, 4 ads) and Natrol (27 d): national OTC brands, under 60 d.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

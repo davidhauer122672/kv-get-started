@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-28",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, sort=outlier, days=7, all 3,726 feed videos; 107 pass D-076, 73 not already in refs/library) + Instagram reels watched (frames seeked, live IG counts Dec 28 ~09:00 UTC)",
+ "GBL": [],
+ "MSL": [
+  {
+   "id": "VH-1228-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DgQXVgVoJjL/",
+   "creator": "itslinda.health",
+   "posted": "unknown (IG code ~early Dec 2026)",
+   "views": null,
+   "views_note": "not in the ViralHunter 7-day feed; IG hides views",
+   "likes": 34100,
+   "comments": 9075,
+   "shares": 577,
+   "sends": 18700,
+   "length_s": 29.9,
+   "bucket": "odd habit + chart authority 50+",
+   "hook_text": "'put an ice cube' (white sans, italic serif accent on 'ice cube', low-centre) over a woman ~60, red glasses, beige beanie, grey sweatshirt, white porch",
+   "hook_spoken": "Put an ice cube [where] ... (habit command)",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "holds an ice cube to her mouth, talks to camera",
+     "framing": "selfie close-up, porch with rocking chairs, sunlight",
+     "text": "word-by-word, accent 'ice cube' italic serif",
+     "spoken": "the habit command"
+    },
+    {
+     "t": "5-10",
+     "seen": "raises one finger",
+     "framing": "same selfie",
+     "text": "'because'",
+     "spoken": "the reason opens"
+    },
+    {
+     "t": "10-16",
+     "seen": "pointer on a whiteboard body chart with a dot and a line",
+     "framing": "side close, board fills right half",
+     "text": "'on the conception vessel'",
+     "spoken": "authority line (chart)"
+    },
+    {
+     "t": "16-21",
+     "seen": "bowl of ice cubes held to lens",
+     "framing": "insert close-up",
+     "text": "'that sets off the'",
+     "spoken": "mechanism line"
+    },
+    {
+     "t": "21-27",
+     "seen": "hand on chest, softer face",
+     "framing": "selfie",
+     "text": "'of everything'",
+     "spoken": "relief/benefit line"
+    },
+    {
+     "t": "27-30",
+     "seen": "hand on chest, leans in",
+     "framing": "tighter selfie",
+     "text": "'comment send' (accent 'send' italic gold)",
+     "spoken": "keyword ask"
+    }
+   ],
+   "script": [
+    "Hook: an odd one-line habit command, item in hand",
+    "'because' + one reason",
+    "chart moment for authority",
+    "close-up of the item",
+    "how it feels after",
+    "'comment send'"
+   ],
+   "script_note": "Beats and burned lines read from frames; under D-130 our words are our own. The acupressure/ice claim is never copied.",
+   "caption": "'Comment SEND' + #health #usa #womenover50",
+   "cta": "keyword comment -> DM",
+   "sales_tactic": "keyword comment for a DM (lead magnet)",
+   "psych_trigger": "curiosity gap (odd habit), authority (chart), identification (women over 50)",
+   "pain": "evenings that never feel calm (implied)",
+   "solution": "one simple habit, shown in the first second",
+   "sound": "voice only",
+   "text_style": "white sans word-by-word, italic serif accent word (gold on the CTA), low-centre",
+   "cut_rhythm": "a cut or new prop every ~5-6 s",
+   "d076": "passes on counts: 9,075 comments, 34.1K likes (per-1k unknown, views hidden)",
+   "fit": "MSL 50+ (habit, no claim in ours)",
+   "comments_per_1k": null,
+   "interaction_score": 137306,
+   "is_per_1k": null,
+   "age_d": null,
+   "rank": 1,
+   "our_version": "Labeled cast woman 60s of a different look (Joan or Dee), a Florida porch, same 6 beats and caption style: 'Put your phone across the room tonight.' -> 'because...' -> whiteboard evening-routine chart (phone away, lights low, same bedtime) -> phone in a basket close-up -> hand on chest 'my evenings got quieter' -> 'Comment YOUTH and we'll DM you the free 7-night tracker'. No sleep/health outcome claim; ages only as labels (D-112(1)); AI label on.",
+   "hook_id": "VH-1228-M1",
+   "emotion": "curiosity, relief, trust",
+   "interaction_ask": "comment YOUTH (free 7-night tracker)",
+   "compliance_check": "reference claim (acupressure/ice) dropped; habit line carries no outcome claim; never their footage/face/voice"
+  },
+  {
+   "id": "VH-1228-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhTTLjHNCOu/",
+   "creator": "susan.healthy",
+   "posted": "2026-12-23",
+   "views": 270000,
+   "views_note": "ViralHunter view count",
+   "likes": 10600,
+   "comments": 4376,
+   "shares": 217,
+   "sends": 6168,
+   "length_s": 68.3,
+   "bucket": "cultural kitchen secret / healthy bake",
+   "hook_text": "'Did you know that in Italy,' (white bold sans, 'Italy' larger) over a woman in a red beanie holding a beet to the lens above a steaming pot",
+   "hook_spoken": "Did you know that in Italy, ...",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "beet held to lens over a pot",
+     "framing": "handheld selfie close",
+     "text": "'Did you know that in Italy,'",
+     "spoken": "cultural hook"
+    },
+    {
+     "t": "3-7",
+     "seen": "beets boiling",
+     "framing": "top-down pot",
+     "text": "'Instead,'",
+     "spoken": "the swap"
+    },
+    {
+     "t": "7-13",
+     "seen": "talks over the pot",
+     "framing": "selfie",
+     "text": "'soft.' / 'Your husband'",
+     "spoken": "boil until soft; family won't guess"
+    },
+    {
+     "t": "13-20",
+     "seen": "blender full of beet puree",
+     "framing": "close",
+     "text": "'red paste.'",
+     "spoken": "blend"
+    },
+    {
+     "t": "20-30",
+     "seen": "spoon of baking powder over bowl",
+     "framing": "overhead",
+     "text": "'a teaspoon of baking'",
+     "spoken": "dry ingredients"
+    },
+    {
+     "t": "30-36",
+     "seen": "loaf pan in the oven, host peeks",
+     "framing": "inside-oven angle",
+     "text": "'and bake it at 350 for 40'",
+     "spoken": "bake"
+    },
+    {
+     "t": "36-44",
+     "seen": "slice held close",
+     "framing": "close",
+     "text": "'no butter,'",
+     "spoken": "what's missing"
+    },
+    {
+     "t": "44-52",
+     "seen": "beet and slice side by side",
+     "framing": "selfie",
+     "text": "health line (claim, never copied)",
+     "spoken": "benefit claim"
+    },
+    {
+     "t": "52-68",
+     "seen": "holds her recipe book",
+     "framing": "mid shot, kitchen",
+     "text": "'like this one,' -> 'and I will send you the link.'",
+     "spoken": "comment cake for the book"
+    }
+   ],
+   "script": [
+    "Did you know that in <place> ... (cultural secret)",
+    "Instead of <usual>, they use <vegetable>",
+    "boil until soft; nobody guesses",
+    "blend to a paste",
+    "mix the dry ingredients",
+    "bake at <temp> for <time>",
+    "no butter",
+    "(benefit line - never copied)",
+    "comment <word> and I'll send it"
+   ],
+   "script_note": "Beats and burned lines from frames; D-130: our words are our own; the gut/blood/sleep benefit lines are never copied.",
+   "caption": "'Get my Recipe Book here' + Comment 'cake' and I will send it to you personally. #usa #healthy",
+   "cta": "keyword comment (cake) -> recipe book",
+   "sales_tactic": "keyword comment -> product (own recipe book)",
+   "psych_trigger": "curiosity gap, cultural authority, guilt-free treat",
+   "pain": "wanting cake without the guilt",
+   "solution": "a vegetable swap shown in the first second",
+   "sound": "voice only",
+   "text_style": "white bold sans word-by-word, one oversized accent word, centre-low",
+   "cut_rhythm": "new shot every 3-6 s",
+   "d076": "passes: 4,376 comments, 10.6K likes, 16.2 comments/1k",
+   "fit": "MSL 50+ (recipe, no claim in ours)",
+   "comments_per_1k": 16.2,
+   "interaction_score": 51635,
+   "is_per_1k": 191.2,
+   "age_d": 5,
+   "rank": 2,
+   "our_version": "Labeled cast Marisol, a different bright kitchen; same beat order and caption style: 'In Sicily, the Sunday cake hides a vegetable.' -> boil, blend, mix, bake, slice -> 'Which vegetable should I hide in a cake next? Most-asked one goes up tomorrow.' Cooking facts only; no benefit line; no book, no link (D-109 B).",
+   "hook_id": "VH-1228-M2",
+   "emotion": "curiosity, craving, comfort",
+   "interaction_ask": "comment the next vegetable (tomorrow's recipe)",
+   "compliance_check": "benefit claims dropped; no product; never their footage/face/voice"
+  },
+  {
+   "id": "VH-1228-M3",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhYDzDNB1Y2/",
+   "creator": "itsshelby.beauty",
+   "posted": "2026-12-25",
+   "views": 38000,
+   "views_note": "ViralHunter view count",
+   "likes": 1253,
+   "comments": 689,
+   "shares": 41,
+   "sends": 730,
+   "length_s": 48.1,
+   "bucket": "cultural kitchen secret / holiday side",
+   "hook_text": "'In Greece, they' (white sans, italic serif 'Greece') over a woman ~50 holding sweet potatoes over a pot, sunny wooden kitchen",
+   "hook_spoken": "In Greece, they ...",
+   "beats": [
+    {
+     "t": "0-7",
+     "seen": "sweet potatoes held over a pot",
+     "framing": "selfie close",
+     "text": "'In Greece, they'",
+     "spoken": "cultural hook"
+    },
+    {
+     "t": "7-14",
+     "seen": "presses each potato flat with a mug on a tray",
+     "framing": "close on hands",
+     "text": "'Then press each one'",
+     "spoken": "the trick"
+    },
+    {
+     "t": "14-22",
+     "seen": "sprinkles cinnamon",
+     "framing": "mid",
+     "text": "'add cinnamon and'",
+     "spoken": "season"
+    },
+    {
+     "t": "22-32",
+     "seen": "plate of crispy rounds with yogurt, held to lens",
+     "framing": "selfie",
+     "text": "'that taste just'",
+     "spoken": "taste payoff"
+    },
+    {
+     "t": "32-42",
+     "seen": "bites one",
+     "framing": "close",
+     "text": "word-by-word",
+     "spoken": "reaction"
+    },
+    {
+     "t": "42-48",
+     "seen": "hand on chest at the counter",
+     "framing": "mid",
+     "text": "'Just'",
+     "spoken": "comment GUIDE close"
+    }
+   ],
+   "script": [
+    "In <place>, they skip <usual>",
+    "press each one flat with a mug",
+    "add cinnamon and <topping>",
+    "tastes just like <holiday dish>",
+    "(bite)",
+    "comment <word> for the recipe"
+   ],
+   "script_note": "Beats from frames; D-130 our own words.",
+   "caption": "'Sweet potato casserole usually comes buried in marshmallows...' + Comment 'GUIDE' for the recipe + free Health Guide",
+   "cta": "keyword comment (GUIDE)",
+   "sales_tactic": "keyword -> free guide lead magnet",
+   "psych_trigger": "cultural authority, holiday nostalgia, curiosity",
+   "pain": "holiday sides loaded with sugar",
+   "solution": "press-and-roast swap shown by 7 s",
+   "sound": "voice only",
+   "text_style": "white sans word-by-word with italic serif accent word, centre-low",
+   "cut_rhythm": "new shot every 5-8 s",
+   "d076": "passes: 689 comments, 1,253 likes, 18.1 comments/1k",
+   "fit": "MSL 50+ (recipe)",
+   "comments_per_1k": 18.1,
+   "interaction_score": 7011,
+   "is_per_1k": 184.5,
+   "age_d": 3,
+   "rank": 3,
+   "our_version": "Labeled cast Ray, a different warm kitchen: 'Sweet potatoes without the marshmallows: press them flat with a mug.' Same 6 beats; ask 'Which holiday side should I fix next? Most-asked one goes up tomorrow.' No health claim, no guide link.",
+   "hook_id": "VH-1228-M3",
+   "emotion": "comfort, nostalgia, craving",
+   "interaction_ask": "comment the next side dish",
+   "compliance_check": "no claim; never their footage/face/voice"
+  },
+  {
+   "id": "VH-1228-M4",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhaYhUtBMGp/",
+   "creator": "itscooperwellness",
+   "posted": "2026-12-26",
+   "views": 54000,
+   "views_note": "ViralHunter view count",
+   "likes": 1759,
+   "comments": 576,
+   "shares": 48,
+   "sends": 1321,
+   "length_s": 44.1,
+   "bucket": "partner demo / simple relief move",
+   "hook_text": "'[ointment] behind' (white serif, italic accent) over a man ~60 pointing behind a seated woman's ear, jar in hand",
+   "hook_spoken": "Put [ointment] behind the ear...",
+   "beats": [
+    {
+     "t": "0-8",
+     "seen": "points behind partner's ear, product jar in hand",
+     "framing": "two-shot close",
+     "text": "'behind the ear.'",
+     "spoken": "the move"
+    },
+    {
+     "t": "8-18",
+     "seen": "massages the spot",
+     "framing": "same",
+     "text": "'And when you massage'",
+     "spoken": "how"
+    },
+    {
+     "t": "18-30",
+     "seen": "smiles at lens",
+     "framing": "same",
+     "text": "'that tension.'",
+     "spoken": "the relief"
+    },
+    {
+     "t": "30-40",
+     "seen": "selfie walk through a bright home",
+     "framing": "selfie mid",
+     "text": "'I share simple'",
+     "spoken": "why follow"
+    },
+    {
+     "t": "40-44",
+     "seen": "points at lens",
+     "framing": "selfie",
+     "text": "'and follow me'",
+     "spoken": "comment YES + follow"
+    }
+   ],
+   "script": [
+    "Put <thing> behind the ear (never copied)",
+    "massage here",
+    "that tension",
+    "I share simple <tips>",
+    "comment YES and follow me"
+   ],
+   "script_note": "Brand product and lymph/tension claim are never copied (6.1, 6.5).",
+   "caption": "Comment 'YES' and follow me if you want more like this. #womenover40 #healthtips",
+   "cta": "comment YES + follow",
+   "sales_tactic": "follow growth + comment bait",
+   "psych_trigger": "authority (calm older man), relief, simplicity",
+   "pain": "neck tension",
+   "solution": "a 10-second move shown at 0 s",
+   "sound": "voice only",
+   "text_style": "white serif with italic accent, centre-low",
+   "cut_rhythm": "2 setups, ~8 s beats",
+   "d076": "passes: 576 comments, 1,759 likes, 10.7 comments/1k",
+   "fit": "MSL 50+ (mobility, no claim in ours)",
+   "comments_per_1k": 10.7,
+   "interaction_score": 8746,
+   "is_per_1k": 162.0,
+   "age_d": 2,
+   "rank": 4,
+   "our_version": "Labeled cast Ray with a labeled partner, a different living room: a 10-second neck-and-shoulder stretch shown on her, no product and no brand -> 'I share one simple move a day' -> 'Comment STRONG and we'll DM you the free 5-Minute Strength Routine'.",
+   "hook_id": "VH-1228-M4",
+   "emotion": "relief, trust",
+   "interaction_ask": "comment STRONG + follow",
+   "compliance_check": "brand and claim dropped; movement only; never their footage/face/voice"
+  }
+ ],
+ "shortfall": "GBL: 0 new organic packs (8th day running). The 7-day ViralHunter feed has no new 50+ brow/beauty reel passing D-076 (beauty passers are quickhair and theheeleraser products, already logged); thebrowshortcut DgLqXSYS6cw (already in SRC-002) is still live at 40.9K likes / 3,280 comments; thebrowlune 193 comments fails; TikTok 'brow stamp hack' recent posts top out near 1K likes. GBL proof sits in ads (SPY-20261228-8/-9/-10). Keep using brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2)."
+}
