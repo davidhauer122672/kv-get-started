@@ -104,3 +104,13 @@ Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at nigh
 
 **Running tally (judged posts, IG/FB only):** 7 OVER, 7 NEAR, 25 UNDER. All 7 OVER are reels; carousels and statics still 0 of 12 above half the bar.
 **For the hand-over:** MSL's night snack-swap reel won a 2nd time (Fridge raid at 11 PM, MSL IG 1,229 = 3.0x, after Dec 23's 10 PM snack 1,162); MSL YT's One Move Short (sit-to-stand 1,015) is the best MSL Short ever. GBL: the second step reel (Pencil mistake) reached NEAR on IG and FB but not the Brows-gone-by-lunch level.
+
+### Growth Council rows (Growth Council run Dec 27 ~20:30 ET, measurement only, no Coastalkey action)
+- **GBL FB double nights (G-20261226-GBL-FB-4):** 2 Marketing feed posts on each of Dec 24, 25 and 26 ET nights inside the D-117 "1 a night" week. Pair reach (00:30 long / 02:15 short UTC): Dec 24 8 / 2,536; Dec 25 42 / 133; Dec 26 read at +24 h (due Dec 28). In both measured pairs the later short video beat the earlier long one.
+- **GBL IG posts per night (G-20261226-GBL-IG-2):** team nights with 2-3 GBL IG feed posts: Dec 23: 3, Dec 24: 3, Dec 25: 2, Dec 26: 2 (6b298e386a1f2eb712031112 at 02:15 UTC). Views by order: Dec 24 night 1,101 / 1,614 / 13; Dec 25 night 101 / 916. Post order does not predict views; the format does (Reels 101-1,614, carousels 7-13). Recommendation: carousels off the GBL IG feed until one beats 100 views.
+- **MSL TT double nights (G-20261226-MSL-TT-3, extends the P-039 row):** Dec 25 ET 128 vs 67 views (2nd slot = 77 s explainer); Dec 26 ET 00:00 "Next episode in 5..." sent + 01:45 "Awake at 2 AM again?" 84 s scheduled (created 18:09 ET Dec 26). 4 nights of 4 in the D-117 week had 2 MSL TT feed posts; the 2nd slot scored 35-50% of the 1st each night and was always a 72-84 s explainer.
+- **MSL YT families from Dec 28 (G-20261226-MSL-YT-3):** two families, each judged against the page median after 3 posts (D-108.1): "One Move" (plank 366, sit-to-stand 1,015 at 24 h, chair plan) and "Psalm story" (Psalm 23 14 at ~3 h). 48 h reads after the 08:00 UTC Windsor quota reset: sit-to-stand due Dec 28 00:00 UTC (views, % viewed, subs gained), Psalm 23 due Dec 28 23:00 UTC.
+| family | posts | reads | median | vs page median |
+|---|---|---|---|---|
+| One Move | plank, sit-to-stand, chair plan | 366 / 1,015 (24 h) / - | - (n<3) | judge after 3 |
+| Psalm story | Psalm 23 | 14 (~3 h) | - (n<3) | judge after 3 |

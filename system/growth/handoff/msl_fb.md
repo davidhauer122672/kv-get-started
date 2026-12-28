@@ -43,3 +43,13 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - CTA "Learn more" + profile link -> small-daily-habits.higgsfield.app/sleep. Second link: amazon.com/dp/B0DM2N7RNF (affiliate).
 - Featured #1: the "Need the armrests to get out of a chair?" sit-to-stand post. Cover not reviewed in this pass.
 - Gap: Page views ~0/day while posts reach thousands: viewers watch but don't open the Page. Ask on-video "tap our name for the free sleep guide" rather than a caption-only line.
+
+## Riser vs copy (G-20261226-MSL-FB-1 as BRAIN-CHANGE, Growth Council run Dec 27 ~20:30 ET; input only)
+- Riser X22 5,114 and its same-swaps double down 4,815 vs the team's plain-format copy of the same swaps 270 (Dec 26) and new-swap remakes 256-714. Those two winners were cartoon duels, which D-134 (David, Dec 27) bans; numbers earned by cartoons are leads, not proof, for realistic videos. So the ready file MSL_D22_FA22 is NOT offered (cartoon duel look; held, never deleted). The usable lead: the same 4 swaps carried the reach, so a realistic two-side swap video in your own style is the test.
+
+## Dec 25-27 reads + slot split (G-20261226-MSL-FB-2; numbers only)
+- 24 h reads: "Fridge raid at 11 PM?" 270 / "Big dinner, heavy eyes" 250.
+- Your 00:00 UTC vs 01:45 UTC split: 189 v 109, 310 v 226, 270 v 250 = 00:00 wins 3/3 (medians 270 v 226).
+- Dec 26 ET "Next episode in 5..." 216 reach at ~2 h; "Awake at 2 AM again?" 0 at ~1 h (24 h reads due, evening review).
+- 0 reactions / comments / shares / clicks on all team posts so far.
+- Diary DMs: system/metrics/msl_fb_diary_dms.csv created Dec 27; Messenger cannot be read (no pages_messaging for Windsor), so FB diary DMs = no data.

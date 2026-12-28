@@ -35,3 +35,16 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Profile path line (G-20261225-MSL-TT-3)
 - 7 of the 8 team TT captions booked Dec 25-31 say "Free 1-week sleep diary on our profile", but the TT profile has no link until 1,000 followers (gap 998) and the Diary carousel 7722641965728206094 (65 reach, 1.37 s) slides down the grid nightly and is not pinned. Profile views Dec 18-24: 7. Two options, your choice: pin the Diary carousel (app-only), or end captions with the follow line only. Coastalkey does nothing on the profile.
+
+## New Year week brief (G-20261226-MSL-TT-1, Growth Council run Dec 27 ~20:30 ET; use or ignore; Coastalkey renders, posts and edits nothing)
+(a) Your Night series as "Fix 1 of 5 before New Year", Dec 28-Jan 1, each 14-16 s, both sides on frame 1, ending "1 or 2?" (your Dec 28/29 drafts already fit as Fix 1 and Fix 2).
+(b) Trend 0m "Groan up or glide up? 1 or 2", 16 s two-side brief, as Fix 3.
+(c) Trend 0j "2026 you or 2027 you?" as ONE 62 s Dec 31 post that re-asks "1 or 2" every round, the page's only Creator Rewards-length test. Measured warning: 65-84 s one-host explainers held 0% full on 4 of 4 posts.
+(d) No spoken or caption ages for AI characters (D-112 (1)); ages only as on-screen labels. Realistic people only (D-134).
+Evidence: 14-16 s two-sided = 5.53-6.26 s avg / 8.5-8.8% full vs 65-84 s explainers 1.77-3.17 s / 0% (6 team posts).
+
+## Dec 25-26 UTC reads (G-20261226-MSL-TT-2)
+- Fridge raid 16 s 128 views / 6.26 s / 8.7% full; Big dinner 77 s 67 views / 2.97 s / 0%; room 16 s and House full 75 s "reach: no data" at ~44 h (Windsor per-video views blank); 48 h re-read with Buffer views as the labelled stand-in (evening review).
+
+## Dec 31 draft (G-20261226-MSL-TT-4; input only)
+- Draft 6b2bb1f4e6ed7cec2d11d9d3 ("Sleep diary done? Turn it into one FREE page for your doctor") is a carousel, the format that held 1.37-1.84 s on this page (2 of 2), and its free page sits behind a profile with no link (998 followers short of 1,000; 9 profile views a week). Your choice: the same 5 questions as a 14-16 s video ending "Save this for your next visit", or keep the carousel and pin it (app-only action).

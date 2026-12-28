@@ -51,3 +51,7 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 ## Decision Desk 2026-12-26 (D-123 (1) and (2); input only, Coastalkey edits no Marketing post)
 - Keep "One Move" Shorts as the MSL YT nightly format: your sit-to-stand Short (Buffer 6b2d81c861e424a9f8b85692, 4YeO3LJ8zpU) is the best MSL Short ever, 1,015 views / 8 likes at ~26 h (old best MSL_V03Y 968; plank One Move 366 at ~50 h; our duel Shorts 0-15).
 - Psalm story Shorts: the amzn.to link in the captions is Tyndale's required NLT credit line, so that exact line needs no #ad. Any other Amazon or affiliate link on YouTube needs "#ad / affiliate link". The Psalm Shorts are scored as their own family (G-20261226-MSL-YT-3), not against One Move.
+
+## Lead pattern for Dec 28 - Jan 3 (G-20261226-MSL-YT-1, Growth Council run Dec 27 ~20:30 ET; input only, David's playbook governs your posts)
+- Your sit-to-stand Short hit 1,015 views in 24 h, about 3x your plank (366 at ~48 h) and above our best public Short's lifetime (4GXr2Y65N_c 971). Same spec, length, lines and slot; only the hook type differed (self-test vs "Hate crunches?").
+- Recommended: one no-host move framed as a self-test question on frame 1 ("Can you ...?"), 9-10 s, count ask at the end ("How many did you get?"), same subscribe + safety + AI lines. Same shape: balance on one leg for 10 s holding the counter, touch your toes from a chair, stand up from the floor using one hand.

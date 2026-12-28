@@ -42,3 +42,10 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - **Corrected Dec 27 2026, 7:16 PM ET: the Marketing team opened both Instagram profiles at 6:06 PM ET. Tapping the link line opens a list; the $9 plan is second in it, under the affiliate link. Windsor and the profile page show only the first link, which is why earlier checks missed it. The two lines below are out of date.**
 - The only clickable link is the Amazon affiliate link (amazon.com/dp/B0DM2N7RNF). There is no "second link".
 - So captions saying "It's the second link in our bio" or "The link is in our bio" send a buyer to Amazon, not the plan. Fix for the team (their call, no Coastalkey edit): either add the plan as a real bio link (Edit profile > Links, first position) or change the caption line to "Type small-daily-habits.higgsfield.app/sleep in your browser".
+
+## Dec 25 night, measured (G-20261226-MSL-IG-2, Growth Council run Dec 27 ~20:30 ET; numbers only, no edit to any team post)
+- 16 s fridge-raid swap reel DhZBOaAHFYX 1,229 views / 1,005 reach / 8.56 s avg / 151 min watched vs 77 s "sofa or stroll" reel DhZM_PIpUDk 107 / 104 / 5.63 s the same night.
+- Your reels by length: 14-16 s food reels 1,162 and 1,229; 72-77 s reels 49-107.
+- Dec 26 had an 84 s reel and a 7-slide carousel booked, the two formats that lost every night so far.
+- Suggestion only: cut long reels to <= 20 s; lead each night with the food swap reel.
+- Diary DM count (G-20261226-MSL-IG-3, system/metrics/msl_ig_diary_dms.csv from dm_log.csv): Dec 24-27 = 1 / 1 / 0 / 0 open conversations seen, 0 replies, 0 diary sends; diary asks not logged by the DM agent (no data).

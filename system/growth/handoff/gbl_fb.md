@@ -41,3 +41,24 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Intro: "Follow for a 10-second brow fix every day / Easy brow, hairline & skin tips for women 50+ / Free brow guides on this page / AI-generated host · #ad affiliate links".
 - CTA button "Learn more" and profile link -> small-daily-habits.higgsfield.app/brow. Second link: solaecosmetics.com/products/stamp (affiliate, #ad noted in the intro).
 - Featured #1: the FREE GUIDE "Brow Rescue, 7 days" photo post (whole guide in the photos). So "the plan is linked on our Page" and "free guide on our Page" are both TRUE on Facebook. 3 followers.
+
+## Length band vs reach (G-20261226-GBL-FB-1, Growth Council run Dec 27 ~20:30 ET; input only, your posts are never edited)
+| band | team videos (Buffer reach, Dec 24-26) | median |
+|---|---|---|
+| <= 16 s | 2,536 ("Brows gone by lunch?" 16 s), 133 ("The pencil mistake" 14 s) | 1,335 |
+| 65-82 s | 128 (74 s Dec 24), 42 (65 s mother/daughter), 8 (82 s "Drew your brows too dark?") | 42 |
+| natural A/B Dec 27 UTC | 68.6 s "gray brow hairs" 00:30 vs 8 s "Your brow pencil is too dark" 02:15 | +24 h / +48 h reads due (evening review) |
+| 10 s drafts Dec 28/29 | to be read +24 h / +48 h | - |
+- Suggestion, your call: a <= 16 s cut-down of each 65-82 s video before it goes to FB (one pain question, 3-4 quick steps, one ask, no "Tomorrow:" line, as in the breakout).
+
+## FYI: "Tomorrow:" promise (G-20261226-GBL-FB-2)
+- The sent Dec 27 00:30 UTC post ends "Tomorrow: your brow bag", but no brow-bag item is booked or drafted on GBL FB through Jan 4 (Dec 28 02:15 draft = magnifying mirror, Dec 29 = strays; Buffer read Dec 27 01:30 UTC). Either book the brow-bag item or drop "Tomorrow:" lines (the breakout had none). FYI only.
+
+## Monday measure table from Dec 28 (G-20261226-GBL-FB-5; Coastalkey measures only)
+- Every Monday (first Mon Dec 28, folding in the +72 h breakout re-read, G-20261225-GBL-FB-2): per team post = length, hook type (pain question / tip / story), reach, clicks per 1k, comments; page = followers, follows per 1k reached, 7-d impressions vs the frozen baseline 4,650 (Dec 19-25). Buffer reach for posts < 48 h old, Windsor for older ones (Windsor post rows run ~26 h cached).
+| Mon | post | length | hook type | reach | clicks/1k | comments | followers | follows/1k | 7-d impr vs 4,650 |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 28 | (first read, evening review) | | | | | | | | |
+
+## Breakout asks count (G-20261225-GBL-FB-4)
+- Count file system/metrics/gbl_fb_breakout_asks.csv: Buffer shows 0 comments on the breakout (Dec 26 read); Messenger DMs cannot be read (Meta has not approved pages_messaging for Windsor, system/dm/DM_AGENT.md), so DMs = no data.

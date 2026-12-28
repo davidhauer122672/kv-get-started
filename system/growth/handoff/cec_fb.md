@@ -19,3 +19,9 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 ## Launch-read rule (G-20261225-CEC-FB-1, Growth Council run Dec 26 ~20:30 ET)
 - If the +24 h Windsor row for the Dec 30 01:00 UTC Catch carousel reads 0 or blank impr/viewers, EMBER logs "reach: no data", re-reads at +48 h (Jan 1 ~01:00 UTC) and until a non-zero row or +72 h; then reports impr, unique viewers, likes, clicks and Page follows vs day-0 (1 follower, 273 impr / 7 d) plus a "since first Catch post" line.
 - Pre-due read (G-20261225-CEC-FB-2): EMBER reads Buffer 6b2b070ca7f3c175859e2f7c at about Dec 29 01:00 UTC and appends one status line here (status, alt text n/6). No Page or Buffer edit.
+
+## Draft date status (G-20261226-CEC-FB-1, Growth Council run Dec 27 ~20:30 ET; read-only)
+- Dec 27 01:28 UTC: Buffer 6b2b070ca7f3c175859e2f7c dueAt reads 2027-12-30 01:00 UTC (was 2026-12-30 on Dec 23-25 reads), status draft, alt text 0/6. If Dec 29 8 PM ET 2026 was the plan, the year is off by one. No Page or Buffer edit by any Coastalkey run; no message to anyone.
+
+## Launch read re-anchored (G-20261226-CEC-FB-2, Growth Council run Dec 27 ~20:30 ET)
+- The Catch launch read (G-20261224-CEC-FB-1 + G-20261225-CEC-FB-1) counts from the first Catch post's actual sentAt, not the fixed Dec 30 01:00 UTC time. Each daily EMBER run checks Buffer/Windsor for a new non-GTA post on this Page; the +24 h / +48 h / +72 h reads (blank-reach rule unchanged) count from that sentAt. If nothing has published by Dec 31, EMBER logs "launch read: not fired, no Catch post", never a 0.

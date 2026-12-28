@@ -66,6 +66,10 @@ Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
 Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
+### Grading (Growth Council, approved Dec 26 by the CEO, read-only)
+- G-20261226-DAVID-FB-5: frames are graded at about +20 h, not +1 h. The Story run's next-night start reads yesterday's frame views from the Views tab "Recent posts" list (read-only) into posts_log.csv; COMPASS grades on that number.
+- G-20261226-DAVID-FB-2: the counts-only snapshot adds 7 d follows/unfollows each night (Audience tab, 7 d filter, read-only). Each Story day is graded "net follows next 24 h" here; any theme with 2 net-negative days is retired. Baseline 28 d: 42 follows / 40 unfollows (net +2).
+
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|

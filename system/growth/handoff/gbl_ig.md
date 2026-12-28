@@ -37,3 +37,15 @@ Coastalkey closed its GBL IG queue for this week: every night to Dec 27 is held 
 - 0 comments and 0 saves across all 7 team posts.
 - Your reel median moved from 160 (Dec 23 night) to 1,352 (Dec 24 night) once line 1 became a time-of-day pain question with a two-side choice.
 - Read-back plan: the 65 s mother/daughter reel (6b2ef7ab…385, Dec 26 00:30 UTC) vs the 16 s winner, a length check at +24 h (next Growth Council run). GBL FB twin already reads 43 impr vs 3,147.
+
+## Reel length: top recommendation for Dec 28+ (G-20261226-GBL-IG-1, Growth Council run Dec 27 ~20:30 ET; input only)
+**GBL IG Reels 8-16 s, pain-first question on line 1, two-side choice.**
+| post | length | views | avg watch |
+|---|---|---|---|
+| DhWrtmIOCX4 (team) | 16 s | 1,614 | 10.2 s |
+| DhZEaaNxuKg (team) | 65 s | 101 | 3.3 s |
+| Coastalkey duels (short shell) | short | median 1,599 | 9.5-13 s |
+- Tonight's team Reel 6b304939b240e18b872787eb (68.6 s, sent 00:31 UTC Dec 27) repeats the long format: +24 h read (Dec 28 ~01:00 UTC) is the second data point. Coastalkey edits nothing.
+
+## Caption suggestion (G-20261226-GBL-IG-4; suggestion only, David's playbook governs your posts)
+- End the line-1 question with the reward, e.g. "Where does your pencil land first? Comment BROWS for the free 7-day checklist" (BROWS trigger is ON, money_path Dec 20). 0 comments on 10 team posts with plain questions so far. Jan 4 read: comments per team post with vs without a named reward.

@@ -51,3 +51,16 @@ Source: Windsor video table Dec 18-25 (16 videos). The 3 lowest view days since 
 
 ## Hook type to try once (G-20261225-GBL-TT-4; own words, no product beat)
 - Pain question -> the habit that fails -> the soft fix -> 1/2 vote. Example: "Sparse brows making you skip the mirror? 1 = a pencil that smudges by noon, 2 = light strokes + clear gel. 1 or 2? 👇" Follow line: "Follow for a 10-second brow fix every day". No stamp/shop beat, no BROWS DM ask, no Instagram pointer (GBL TT has no DM route; D-109 B, D-112 (3)). Source pattern: SPY-20261225-4 (ad active 50 d).
+
+## Short-band natural experiment (G-20261226-GBL-TT-1, Growth Council run Dec 27 ~20:30 ET)
+- Team 8.0 s post 6b298e3871a504c4314e6d82 "Your brow pencil is too dark" (Dec 27 02:15 UTC), the first team post in the 9-10 s-and-under band: read at +24 h and +48 h (P-038 / D-120 (3)). If >= 25% full and >= 89 reach, the line for the Dec 28 start is "your 8 s post held X% vs Y% for your 65-82 s posts"; if it misses, it is logged as a loser with the numbers and the short-band claim is dropped here. Coastalkey posts and edits nothing.
+
+## Length band vs hold, Dec 26 reads (G-20261226-GBL-TT-3; numbers only, no orders)
+| band | full-watch rates |
+|---|---|
+| 65-82 s (team) | 0% / 0% / 1.27% (3 of 3 read); 6b30493908ffecf39eac1a31 (68.6 s) to be read |
+| 14-16 s (team) | 1.94% ("The pencil mistake"), 4.35%, 14.72% ("Brows gone by lunch?") |
+- Shape 3 nights running: long post first at 00:30 UTC, short post at 02:15 UTC. Week views fell 25.0% while the long posts ran; Dec 25 rose to 271 on the night of the best short post (correlation only, no cause claimed).
+
+## Profile path (G-20261226-GBL-TT-4; input only, the team decides)
+- "Free 7-day brow guide on our profile" is on 8 team posts Dec 24-27 UTC. The profile has no link until 1,000 followers, and there is no pinned guide video. Profile views were 11 in 7 days (0 on Dec 22-24, 1 on Dec 25), with 0 follows. Option: pin "Brows gone by lunch?" (best team holder, 14.72% full) and point the line at that pinned video, or drop "on our profile" until a link exists. Coastalkey pins nothing.

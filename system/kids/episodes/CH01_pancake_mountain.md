@@ -17,4 +17,5 @@
 **Read at 24 h and 72 h.** Fewer than 100 views at 72 h on two challenge episodes means YouTube is not showing the channel; then the fix is the channel, not the script.
 
 **Posted:** booked in Buffer for Dec 26 2026 6:22 PM ET (video v/NT_CH01b.mp4). "What's That Shadow?" (Buffer 6b2b4572a30292cd8346206b) moved from Dec 26 to Dec 30 6:22 PM ET, on David's Dec 26 order to fix the worst channel. Still one video a day.
+- 2026-12-27 (G-20261226-GBL-YT-2, record only): Not posted: unbooked to Buffer draft 6b2fa19b1190b2fe84ff3388 by D-122 (Dec 26); never sent. "What's That Shadow?" (6b2b4572a30292cd8346206b) is not booked either (D-122); nothing created, posted or deleted.
 **Format rule (David, Dec 26):** copy the winning format closely; write our own script; our own characters. No re-used scripts, clips or real people.

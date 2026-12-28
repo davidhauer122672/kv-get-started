@@ -1,0 +1,5 @@
+date,conversations,diary_asks,diary_sends,source_run
+2026-12-24,1,no data,0,dm_log.csv (max open conversations seen per run; replied 0; checklists_sent 0)
+2026-12-25,1,no data,0,dm_log.csv (max open conversations seen per run; replied 0; checklists_sent 0)
+2026-12-26,0,no data,0,dm_log.csv (0 conversations all runs)
+2026-12-27,0,no data,0,dm_log.csv (runs 08:25-18:25 ET; 0 conversations)
