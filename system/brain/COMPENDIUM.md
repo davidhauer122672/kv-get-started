@@ -197,7 +197,7 @@ working detail; **where any file, skill, prompt or habit disagrees with this Com
 |---|---|---|---|
 | Mind & Sleep Lab (MSL) | health | better evenings and energy after 50, research-first | Instagram, Facebook, TikTok, YouTube, Threads |
 | Glow & Brow Lab (GBL) | beauty | easy beauty that works with your age | Instagram, Facebook, TikTok (7 to 8 s only) |
-| Calm Evening Club (CEC) | health | slow, calm evenings, Facebook community | Facebook |
+| Calm Evening Club (CEC) | health | slow, calm evenings, Facebook community | Facebook; Instagram as "The Catch After 50" (@the.catch.after.50, run by the Marketing team) |
 | Nubbin & Tock (kids) | STOPPED (D-122) | nothing is made or posted | YouTube (ex-Glow & Brow Lab YouTube), unused |
 Channels checked in Buffer and Windsor Dec 27 2026 (D-135). GTA 6 Moments is not a channel any more. History, no longer in force: since D-088 the ex-GBL YouTube channel runs Nubbin & Tock kids skits (1 a day, skill `ck-kids-skits`, `../kids/PLAN.md`), so the adult grid is 24 posts + 1 skit. D-091 (Dec 14, David): the Calm Evening Club Facebook page is changing to GTA 6 clips from paid clipping campaigns (skill `ck-gta6-clipping`, `../clipping/`); setup pending David's answers on spend, paid platforms and page name. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
 Identity that never changes per page: promise, cast (Part 5), keywords (Part 8), labels. Brand colours only on our
