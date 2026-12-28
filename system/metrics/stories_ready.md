@@ -7,5 +7,5 @@ Only realistic people, real objects or an allowed 3-D look (system/agency/LIVE_A
 |---|---|---|---|---|---|---|---|
 | 2026-12-27 | Mind & Sleep Lab | v/stories/MSL_S1227.mp4 | MSL_F14 (Joan, living room, never posted) | Free 1-week sleep diary | 12.2 s | -15 LUFS, music | POSTED |
 | 2026-12-27 | Glow & Brow Lab | v/stories/GBL_S1227.mp4 | GBL_F03 (Marisol, boardwalk, never posted) | DM us BROWS | 12.6 s | -15 LUFS, music | POSTED |
-| 2026-12-28 | Mind & Sleep Lab | v/stories/MSL_S1228.mp4 | MSL_F08 scene 1 (Joan, knee lifts at a wall; posted Dec 16) | Follow for one easy move a day | 11.2 s | -15 LUFS, music | READY |
-| 2026-12-28 | Glow & Brow Lab | v/stories/GBL_S1228.mp4 | GBL_X05 (Marisol, brow powder; posted Dec 11) | DM us BROWS | 12.5 s | -15 LUFS, music | READY |
+| 2026-12-28 | Mind & Sleep Lab | v/stories/MSL_S1228.mp4 | MSL_F08 scene 1 (Joan, knee lifts at a wall; posted Dec 16) | Follow for one easy move a day | 11.2 s | -15 LUFS, music | POSTED |
+| 2026-12-28 | Glow & Brow Lab | v/stories/GBL_S1228.mp4 | GBL_X05 (Marisol, brow powder; posted Dec 11) | DM us BROWS | 12.5 s | -15 LUFS, music | POSTED |
