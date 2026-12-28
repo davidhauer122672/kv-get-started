@@ -72,6 +72,10 @@ Piece: <idea, page>
 Make by: <date>  Stop after: <date>
 ```
 
+## Lessons in force for you
+From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
+- **L-038** (all length tests). When a short and a long version of one idea are compared, swap which one goes first every other night. Checked by au-number; judged again 2027-01-10.
+
 ## Your auditor
 TRELLIS (`au-plan`) checks you every week: Were all our own posts inside 6 PM to 6 AM ET, with no two teams in one slot?
 Failing looks like this: One of our posts outside the hours, or a double booking we caused (extra posts of Dec 27 were allowed by David).

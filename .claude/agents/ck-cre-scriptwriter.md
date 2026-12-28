@@ -81,7 +81,7 @@ Words: <n>  Seconds: <n>
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-001** (all video channels). A talking host never runs as one unbroken shot. Change the framing every 2 to 3 seconds at the start of a sentence, or cut to the thing being named. Checked by au-build; judged again 2027-01-24.
-- **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-17.
+- **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-10.
 - **L-006** (all video channels). End a duel on the good result, not the bad one. Checked by au-story; judged again 2027-01-10.
 - **L-010** (story videos (Psalms videos belong to their own project: report only)). Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3. Checked by au-story; judged again 2027-01-24.
 - **L-013** (all video channels). One ask per ending. Checked by au-story; judged again 2027-01-10.
@@ -89,6 +89,9 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-024 TEST** (Instagram). Show the conflict in frame one. Checked by au-story; judged again 2027-01-10.
 - **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-story; judged again 2027-01-10.
 - **L-030 TEST** (Mind & Sleep Lab Facebook, with one of our realistic characters on screen). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-growth; judged again 2027-01-10.
+- **L-031** (all video channels). Show what the words name while they are said. If the clip does not show it, do not name it. Two examples must look different at a glance. Checked by au-story; judged again 2027-01-10.
+- **L-032** (all video channels). The ending answers the opening. A movement video never ends on a sleep offer. Checked by au-story; judged again 2027-01-10.
+- **L-037** (Mind & Sleep Lab). Evening food comparisons use real food on one table, a line down the middle, and a hand adding something every 2 seconds. Checked by au-growth; judged again 2027-01-10.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Does the script hold one idea with the payoff early, in our own words?

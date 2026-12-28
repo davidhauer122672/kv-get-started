@@ -90,9 +90,9 @@
    ],
    "check": "Read the last line of the script and the caption",
    "auditor": "au-story",
-   "evidence": "2 comments on 200,700 views",
-   "strength": "SOME",
-   "recheck": "2027-01-17",
+   "evidence": "Both comments on the 200,700-view video were our own accounts. One outside comment in 83 readable Instagram comments, Dec 7 to 27: no wording has worked yet",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
    "source": "studio review 2026-12-27",
    "match": "DROP \"Are you 1 or 2?\""
   },
@@ -253,7 +253,7 @@
    "id": "L-014",
    "date": "2026-12-27",
    "state": "rule",
-   "rule": "One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared.",
+   "rule": "One night is a lead, not a result. A winner needs 4 posts a side, read at the same age. Posts under 200 views are unclear for watch time and other rates, but always count when views are compared. A side of 4 or more posts with 500 or more views in total can be read for rates, all views pooled.",
    "scope": "all tests",
    "owner": "ck-ana-experiments",
    "uses": [
@@ -484,10 +484,10 @@
    "auditor": "au-story",
    "evidence": "19 to 30 s: 1,459 (40). Under 11 s: 942 (4). Counter-example: https://www.instagram.com/reel/Dgv3EhDhnRw/ 9.8 s, 1,811. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
-   "recheck": "2027-01-17",
+   "recheck": "2027-01-19",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
-   "match": null,
-   "pass_mark": "16 to 23 s beats 7 to 11 s in median views at the same age with 4 new posts a side, every post counted"
+   "match": "no Instagram comparison length has won",
+   "pass_mark": "Realistic comparisons only, about 20 s against 7 to 8 s, 7 a side in the same evening slot, views at 48 h: the winner has 1.5 times the median and more posts over 500 views"
   },
   {
    "id": "L-026",
@@ -587,6 +587,152 @@
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
    "match": null,
    "pass_mark": "Realistic comparison median beats presenter median in views, 4 new posts a side, read at the same age, every post counted"
+  },
+  {
+   "id": "L-031",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Show what the words name while they are said. If the clip does not show it, do not name it. Two examples must look different at a glance.",
+   "scope": "all video channels",
+   "owner": "ck-cre-scriptwriter",
+   "uses": [
+    "ck-pro-editor",
+    "ck-pro-video-mgr"
+   ],
+   "check": "Read the captions beside one still per second",
+   "auditor": "au-story",
+   "evidence": "Outside food Short at 13.2M shows both sides on one table; three of our own videos failed on Dec 27",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "show what the words name"
+  },
+  {
+   "id": "L-032",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "The ending answers the opening. A movement video never ends on a sleep offer.",
+   "scope": "all video channels",
+   "owner": "ck-cre-caption-writer",
+   "uses": [
+    "ck-cre-scriptwriter"
+   ],
+   "check": "Read the first and last line together",
+   "auditor": "au-story",
+   "evidence": "No measurement yet",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "the ending answers the opening"
+  },
+  {
+   "id": "L-033",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Labels, disclaimers and titles stay off the part being taught: knees and feet in movement videos, face and brow in brow videos.",
+   "scope": "all video channels",
+   "owner": "ck-pro-graphics",
+   "uses": [
+    "ck-pro-editor"
+   ],
+   "check": "One still per second: is the moving part or the brow covered?",
+   "auditor": "au-build",
+   "evidence": "Seen covered in our own videos on Dec 27",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "labels and disclaimers stay off the moving part"
+  },
+  {
+   "id": "L-034",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "An older one-shot video of about 8 seconds is re-cut before it posts: whole letters, readable label, face or brow clear, something new by second 3.",
+   "scope": "fallback videos in READY_VIDEOS.md",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ck-qac-mgr"
+   ],
+   "check": "Look at the finished file as stills and run video_check.py",
+   "auditor": "au-build",
+   "evidence": "11 of 12 looked at have no cut; four have letters cut off or a title over the face or brow",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "older one-shot videos of about 8 s do not post"
+  },
+  {
+   "id": "L-035",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "TikTok endings carry one ask on screen, the follow. The question goes in the post caption.",
+   "scope": "TikTok, from Jan 6",
+   "owner": "ck-cre-caption-writer",
+   "uses": [
+    "ca-short-cut"
+   ],
+   "check": "Count the asks in the last 2 seconds",
+   "auditor": "au-story",
+   "evidence": "No measurement yet",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "TikTok endings carry one ask"
+  },
+  {
+   "id": "L-036",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Captions of speech are 2 to 3 words per screen. Titles and object labels may have up to 7.",
+   "scope": "all video channels",
+   "owner": "ck-pro-editor",
+   "uses": [
+    "ck-cre-hook-writer"
+   ],
+   "check": "Count the words per caption screen",
+   "auditor": "au-build",
+   "evidence": "David's video standard, Dec 27",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "captions of speech are 2 to 3 words"
+  },
+  {
+   "id": "L-037",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "Evening food comparisons use real food on one table, a line down the middle, and a hand adding something every 2 seconds.",
+   "scope": "Mind & Sleep Lab",
+   "owner": "cg-msl-ig",
+   "uses": [
+    "ck-cre-scriptwriter",
+    "ck-pro-prompt-eng"
+   ],
+   "check": "Stills: real food visible in frame one, something new every 2 s",
+   "auditor": "au-growth",
+   "evidence": "Outside Shorts at 13.2M, 738K and 406K. Not tested by us yet",
+   "strength": "SOME",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "real food on one table"
+  },
+  {
+   "id": "L-038",
+   "date": "2026-12-27",
+   "state": "rule",
+   "rule": "When a short and a long version of one idea are compared, swap which one goes first every other night.",
+   "scope": "all length tests",
+   "owner": "ck-ana-experiments",
+   "uses": [
+    "ck-str-calendar"
+   ],
+   "check": "Read the posting order before a verdict",
+   "auditor": "au-number",
+   "evidence": "One pair: 101 and 64 views with order and length mixed",
+   "strength": "JUDGEMENT",
+   "recheck": "2027-01-10",
+   "source": "studio review 2026-12-27, evening",
+   "match": "order swapped every other night"
   }
  ]
 }

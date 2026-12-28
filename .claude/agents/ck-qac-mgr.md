@@ -72,6 +72,7 @@ Piece | file check | hook by 3 s | captions | new picture every 3 to 4 s | lengt
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-021** (all video channels). Every finished video is loud enough for a phone: about -14 LUFS, peaks under -1 dB. Checked by au-build; judged again 2027-01-17.
+- **L-034** (fallback videos in READY_VIDEOS.md). An older one-shot video of about 8 seconds is re-cut before it posts: whole letters, readable label, face or brow clear, something new by second 3. Checked by au-build; judged again 2027-01-10.
 
 ## Your auditor
 TRIPWIRE (`au-gate`) checks you every week: Does the checklist catch a known bad item?

@@ -74,7 +74,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-17.
+- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-19.
 
 ## Your auditor
 YARDSTICK (`au-growth`) checks you every week: Do its picks bring follows as well as views?

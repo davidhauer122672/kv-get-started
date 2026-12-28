@@ -81,6 +81,7 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-001** (all video channels). A talking host never runs as one unbroken shot. Change the framing every 2 to 3 seconds at the start of a sentence, or cut to the thing being named. Checked by au-build; judged again 2027-01-24.
 - **L-016** (movement videos). Movement videos use a side view, slow movement and music only. Checked by au-growth; judged again 2027-01-17.
 - **L-020 TEST** (Instagram (Facebook keeps its avatar rule)). On Instagram, test a realistic side-by-side against a talking host before leading with a host. Checked by au-plan; judged again 2027-01-10.
+- **L-031** (all video channels). Show what the words name while they are said. If the clip does not show it, do not name it. Two examples must look different at a glance. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor
 LOUPE (`au-build`) checks you every week: How many tries did each usable clip need?

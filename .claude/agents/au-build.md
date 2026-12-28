@@ -88,6 +88,9 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **L-009** Never mirror or reverse a clip where lettering, a logo or hands show. How: Look for backwards letters and wrong hands in the contact sheet. Owner ck-pro-editor; judged again 2027-01-10.
 - **L-011** Gadget Shorts run 25 to 40 seconds. The product works in the first 2 seconds, with its number and name on screen. How: python3 system/agency/video_check.py FILE for the length; look at second 2. Owner ck-pro-lead; judged again 2027-01-17.
 - **L-021** Every finished video is loud enough for a phone: about -14 LUFS, peaks under -1 dB. How: python3 system/agency/video_check.py FILE has no loudness FIX line; qa_check.py ITEM.json blocks files under -20 LUFS. Owner ck-pro-post-mgr; judged again 2027-01-17.
+- **L-033** Labels, disclaimers and titles stay off the part being taught: knees and feet in movement videos, face and brow in brow videos. How: One still per second: is the moving part or the brow covered?. Owner ck-pro-graphics; judged again 2027-01-10.
+- **L-034** An older one-shot video of about 8 seconds is re-cut before it posts: whole letters, readable label, face or brow clear, something new by second 3. How: Look at the finished file as stills and run video_check.py. Owner ck-pro-editor; judged again 2027-01-10.
+- **L-036** Captions of speech are 2 to 3 words per screen. Titles and object labels may have up to 7. How: Count the words per caption screen. Owner ck-pro-editor; judged again 2027-01-10.
 
 ## What you hand over
 ```

@@ -78,9 +78,11 @@ Tags: <3 to 5>
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-17.
+- **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-10.
 - **L-013** (all video channels). One ask per ending. Checked by au-story; judged again 2027-01-10.
 - **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-story; judged again 2027-01-10.
+- **L-032** (all video channels). The ending answers the opening. A movement video never ends on a sleep offer. Checked by au-story; judged again 2027-01-10.
+- **L-035** (TikTok, from Jan 6). TikTok endings carry one ask on screen, the follow. The question goes in the post caption. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Does the caption add something and ask for one thing?

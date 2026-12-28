@@ -86,6 +86,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **L-018** On Mind & Sleep Lab YouTube make one-move movement Shorts, not duel Shorts. How: Median views and subscribers per Short, Psalms left out. Owner cg-msl-yt; judged again 2027-01-10.
 - **L-022** Lead with a side-by-side of two everyday choices, not a presenter. How: Median views by format, same channel and same post age. Owner ck-str-lead; judged again 2027-01-10.
 - **L-030** Lead with a side-by-side of two everyday choices, not a presenter. How: Median views by format, same channel and same post age. Owner ck-str-lead; judged again 2027-01-10.
+- **L-037** Evening food comparisons use real food on one table, a line down the middle, and a hand adding something every 2 seconds. How: Stills: real food visible in frame one, something new every 2 s. Owner cg-msl-ig; judged again 2027-01-10.
 
 ## What you hand over
 ```

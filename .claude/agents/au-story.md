@@ -77,13 +77,16 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Serious** (banned claim, missing AI label or #ad, copied work, wrong channel, private data): tell the Digital CEO in the same run, so it is stopped before it goes out.
 
 ## Lessons you check
-- **L-005** Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. How: Read the last line of the script and the caption. Owner ck-cre-caption-writer; judged again 2027-01-17.
+- **L-005** Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. How: Read the last line of the script and the caption. Owner ck-cre-caption-writer; judged again 2027-01-10.
 - **L-006** End a duel on the good result, not the bad one. How: Look at the last frame. Owner ck-cre-scriptwriter; judged again 2027-01-10.
 - **L-010** Story videos hold no shot for 8 to 9 seconds. Something changes every 3 to 4 seconds; the trouble shows in frame one and is said by second 3. How: python3 system/agency/video_check.py FILE and the first 3 seconds with sound. Owner ck-cre-scriptwriter; judged again 2027-01-24.
 - **L-013** One ask per ending. How: Count the asks in the last 3 seconds and the caption. Owner ck-cre-caption-writer; judged again 2027-01-10.
 - **L-024** Show the conflict in frame one. How: Share of viewers gone in the first 3 seconds, by post. Owner ck-cre-hook-writer; judged again 2027-01-10.
-- **L-025** Keep comparisons at about 16 to 23 seconds. How: python3 system/agency/video_check.py FILE for the length; median views by length. Owner ck-cre-script-mgr; judged again 2027-01-17.
+- **L-025** Keep comparisons at about 16 to 23 seconds. How: python3 system/agency/video_check.py FILE for the length; median views by length. Owner ck-cre-script-mgr; judged again 2027-01-19.
 - **L-029** End every video on one reason to follow, and judge it by follows per 1,000 views. How: Follows per 1,000 views by post. Owner ck-cre-scriptwriter; judged again 2027-01-10.
+- **L-031** Show what the words name while they are said. If the clip does not show it, do not name it. Two examples must look different at a glance. How: Read the captions beside one still per second. Owner ck-cre-scriptwriter; judged again 2027-01-10.
+- **L-032** The ending answers the opening. A movement video never ends on a sleep offer. How: Read the first and last line together. Owner ck-cre-caption-writer; judged again 2027-01-10.
+- **L-035** TikTok endings carry one ask on screen, the follow. The question goes in the post caption. How: Count the asks in the last 2 seconds. Owner ck-cre-caption-writer; judged again 2027-01-10.
 
 ## What you hand over
 ```

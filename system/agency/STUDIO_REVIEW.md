@@ -22,11 +22,21 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 ## Rulings in force
 | Date | Ruling | Evidence |
 |---|---|---|
+| Dec 27, evening | CHANGE: show what the words name while they are said. If a clip has no sunscreen, spoolie or choice in it, do not name one; two examples must look different at a glance | SOME: 13.2M food Short puts both sides on one table; three of our own videos failed this tonight |
+| Dec 27, evening | CHANGE: the ending answers the opening. A movement video never ends on a sleep offer | judgement |
+| Dec 27, evening | CHANGE: labels and disclaimers stay off the moving part: knees and feet in movement videos, brows in brow videos. Titles never cover the face or brow being taught | SOME: seen in our own videos |
+| Dec 27, evening | CHANGE: the older one-shot videos of about 8 s do not post as they are. Re-cut first: whole letters, readable label, face or brow clear, something new by 3 s | David's standard; checked in stills |
+| Dec 27, evening | CHANGE: TikTok endings carry one ask, the follow. The question moves to the post caption, starting after the Jan 5 reading | judgement, 2 of 3 |
+| Dec 27, evening | CHANGE: captions of speech are 2 to 3 words, not 4. Titles and labels up to 7 | David's standard |
+| Dec 27, evening | KEEP comparisons, with realistic people or real objects. First choice for evening food: real food on one table, a line down the middle, a hand adding something every 2 s | SOME: outside food Shorts at 13.2M, 738K and 406K |
+| Dec 27, evening | CHANGE: no Instagram comparison length has won. 7 to 10 s is only the starting point; 7 to 8 s and about 20 s are tested evenly, realistic videos only, 7 a side, read at 48 h. A winner has 1.5 times the median and more posts over 500 views | old numbers favor 19 to 30 s (1,459 against 942) but come from cartoons |
+| Dec 27, evening | CHANGE: for rates, a side of 4 or more posts with 500 or more views in total can be read, all views pooled | judgement; most realistic posts get under 200 views, so tests could never finish |
+| Dec 27, evening | CHANGE: a short and a long version of one idea need the order swapped every other night, or the result says nothing about length | our one pair got 101 and 64 views, order and length mixed |
 | Dec 27 | DROP one unbroken talking-head shot. Change the framing every 2 to 3 s at sentence starts; better, cut to the thing being named | STRONG: our hosts lose 60 to 85% in 3 s; sleep Shorts at 8.6M and 3.3M change shot every 1 to 2 s |
 | Dec 27 | CHANGE: in videos over 10 s a text change alone does not count as something new; the picture must change every 3 to 4 s | SOME |
 | Dec 27 | DROP captions without a key word in color. One per phrase, chosen by meaning (action, product, number), never by word length | David's standard; movement Shorts at 2.1M and 931K |
 | Dec 27 | DROP silent endings. Stop about half a second after the last word, or when the question can be read | SOME |
-| Dec 27 | DROP "Are you 1 or 2?" as the comment ask. Ask for a memory or a story | SOME: 2 comments on 200,700 views |
+| Dec 27 | DROP "Are you 1 or 2?" as the comment ask. Ask for a memory or a story | judgement. Corrected Dec 27: both comments on the 200,700-view video were ours. Of 83 readable Instagram comments Dec 7 to 27, one came from outside, so no wording has worked yet |
 | Dec 27 | End a duel on the good result, not the bad one | judgement |
 | Dec 27 | CHANGE: AI label readable (about 44 px at 1080 wide, on a dark strip) and on screen the full length, off glasses, products and captions | David's label rule |
 | Dec 27 | DROP colored bands on brow duels; the full scene fills the screen and shows both characters | David's standard |
@@ -39,7 +49,8 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 | Dec 27 | KEEP side view for movement, slow movement, music only | SOME: own results |
 
 ## Saved for later (one side test each)
-Full-screen movement Short. Payoff first. A voice on duels.
+**Next: full-screen movement Short**, Mind & Sleep Lab YouTube, Jan 11 to 18, after the opening test ends. The mover fills the frame against our usual wider shot, 4 a side, alternating. Win: 1.5 times the median views at 72 h, share watched not lower. Verdict Jan 21.
+Payoff first. A voice on duels.
 Everyday annoyance against seasonal gadget opening. A split for 2 s, then each side full screen.
 
 ## Watch

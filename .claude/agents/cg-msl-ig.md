@@ -76,7 +76,8 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-017 TEST** (Mind & Sleep Lab Instagram. Advice only for the Marketing team, which plans that feed from Dec 28). Night food swaps with real food or realistic people are the first choice to test for Mind & Sleep Lab Instagram. Checked by au-growth; judged again 2027-01-10.
-- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-17.
+- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-19.
+- **L-037** (Mind & Sleep Lab). Evening food comparisons use real food on one table, a line down the middle, and a hand adding something every 2 seconds. Checked by au-growth; judged again 2027-01-10.
 
 ## Your auditor
 YARDSTICK (`au-growth`) checks you every week: Does it track whether night food swaps still win there, and pass that on to the Marketing team?

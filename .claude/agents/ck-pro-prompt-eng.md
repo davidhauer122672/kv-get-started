@@ -77,6 +77,10 @@ Must not appear: <...>
 Learned: <one line>
 ```
 
+## Lessons in force for you
+From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
+- **L-037** (Mind & Sleep Lab). Evening food comparisons use real food on one table, a line down the middle, and a hand adding something every 2 seconds. Checked by au-growth; judged again 2027-01-10.
+
 ## Your auditor
 LOUPE (`au-build`) checks you every week: Do prompts give a usable clip the first time?
 Failing looks like this: Under 70 percent usable first tries, or the same fault prompted again.

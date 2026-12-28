@@ -25,7 +25,7 @@ The agents work inside runs that already exist; none posts or starts by itself.
 0. **MSL TikTok, "Tired by 3pm?"** (new; added Dec 28, last day Jan 11). 10 to 14 s, Joan, label "Joan · AI character", realistic avatar.
    Frame 1: Joan slumped at the kitchen table, clock on 3:00. Then one visible change every 3 s: water poured, curtains opened to daylight,
    a short walk out the door, phone face-down. Last shot: Joan upright under the same clock, loops.
-   Captions: "Tired by 3pm?" / "Water first" / "Open curtains" / "Short walk" / "Phone down". Ask: "Which would you try first? Comment 1 to 4".
+   Captions: "Tired by 3pm?" / "Water first" / "Open curtains" / "Short walk" / "Phone down". Ask: "What gets you past 3pm?"
    Habits only: no energy, blood-sugar, hormone or supplement claims; no product or link.
    Proof: gwenholloway.ageless.glow "tired by 3pm, so I changed 5 things" 490.5K views, over 99 times usual, 1 day old on Dec 28 (ViralHunter). Pattern only.
 1. **MSL TikTok, "Couch got you stuck?"** (was 0m; added Dec 25, last day Jan 8). 10 to 14 s, Joan, label "Joan · AI character".
@@ -35,15 +35,15 @@ The agents work inside runs that already exist; none posts or starts by itself.
    Proof: agelessnora "getting off the couch" 557.0K views, over 99 times usual, 1 day old on Dec 27 (ViralHunter).
 2. **MSL TikTok, "Too tired to say no?"** (was 0j; added Dec 22, last day Jan 3). 12 to 16 s, Joan at home in the evening.
    Two real moments, then and now: typing a ten-line excuse, then typing "Can't make it, have fun!"; phone on the pillow, then phone
-   charging in the kitchen. Captions: "2026 me" / "2027 me". Ask: "Which one are you?" Habits only.
+   charging in the kitchen. Captions: "2026 me" / "2027 me". Ask: "Last yes you regretted?" Habits only.
    Proof: margaretwellness "walking into 2027" 1.9M views, over 99 times usual, 1 day old on Dec 25; msfrankiebennett 99.6K, 94.9 times, 3 days (ViralHunter).
 3. **GBL TikTok, "90s brows or now?"** (was 0n; added Dec 27, last day Jan 10). **7 to 8 s**, cut from 16 s to one round. Dee, label "Dee · AI character".
    0 to 2 s: close-up, one brow thin and dark. 2 to 5 s: brushed up, soft taupe strokes on the other brow. 5 to 7.5 s: both brows, small head turn, loops.
-   Captions: "90s brows" / "or now?" / "Comment 1 or 2". Cosmetic only: no product, brand, stamp or link.
+   Captions: "90s brows" / "or now?" / "Follow for easy brow fixes". Post caption asks: "Who talked you into thin brows?" Cosmetic only: no product, brand, stamp or link.
    Proof: thebrowshortcut "Brows left in 1998?" 262.2K views, 43.4 times usual, 5 days; our own 1 or 2 post "Brows gone by lunch?" 14.7% watched to the end (Dec 27).
 4. **GBL TikTok, "Hands look older?"** (was 0e; added Dec 21, last day Jan 4). **7 to 8 s**, real hands only, no face needed.
-   0 to 2 s: cream goes on a face, hands stay dry. 2 to 6 s: the last dab goes over the backs of both hands. 6 to 7.5 s: hands turn in window light.
-   Captions: "Face gets cream" / "Hands get none?" / "Do you do both?". No wrinkle, spot or age promise.
+   0 to 2 s: open on dry hands beside an open face cream. 2 to 6 s: the last dab goes over the backs of both hands. 6 to 7.5 s: hands turn in window light.
+   Captions: "Face gets cream" / "Hands get none?" / "Follow for easy hand care". Post caption asks: "Do you do both?" No wrinkle, spot or age promise.
    Proof: glow.with.valentina 98K views, 34 times usual, 341 comments (Dec 20).
 5. **MSL TikTok, "Stiff after the movie?"** (was 0d; added Dec 20, last day Jan 3). 8 to 12 s, Joan on a kitchen chair.
    One slow seated figure-4 stretch, one hand on the chair back. Captions: "Stiff after the movie?" / "Ankle on knee" / "Lean, slowly".

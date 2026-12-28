@@ -114,6 +114,7 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-007** (all video channels). The AI label is readable (about 44 px high at 1080 wide, on a dark strip), stays for the full length and keeps clear of glasses, products and captions. Checked by au-gate; judged again 2027-01-24.
 - **L-008** (Glow & Brow Lab). Brow comparisons fill the whole screen and show both real people or both real objects. No colored bands. Checked by au-build; judged again 2027-01-24.
 - **L-009** (all video channels). Never mirror or reverse a clip where lettering, a logo or hands show. Checked by au-build; judged again 2027-01-10.
+- **L-035** (TikTok, from Jan 6). TikTok endings carry one ask on screen, the follow. The question goes in the post caption. Checked by au-story; judged again 2027-01-10.
 
 ## Your auditor
 LOUPE (`au-build`) checks you every week: Is each cut 7.0 to 8.0 seconds and does it finish better than its source?

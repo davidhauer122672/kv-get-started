@@ -6,6 +6,10 @@
 
 **Speech check (Dec 27, 7:15 PM ET).** All 26 were run through speech recognition. 24 have music only, with no spoken words, so nothing is cut or missing. MSL_F02 has laughter: its first copy lost it, and the current one has it back. MSL_F04 is the only one with talking and moved to the backups. Nobody has listened to them by ear.
 
+**Studio review, Dec 27, evening: do not post the one-shot videos of about 8 s as they are.** Seen in stills: letters cut off at the bottom
+(MSL_X01, MSL_X05, GBL_X01), the title over the brow (GBL_X01) or the face (MSL_M22), and very small AI labels. Re-cut first, in this order: MSL_X05, GBL_X04,
+MSL_F06. Longer ones stay usable. Someone or a tool must judge the plain music bed on a phone speaker before it is used again.
+
 **Before posting one**
 1. Check `posts_log.csv`: this list knows posts up to Dec 27, 7 PM ET. Add the new run here afterwards.
 2. Use the link in this file, not the old link in `queue.json`. The old items for GBL_F03 and MSL_F14 still point at the quiet files, and `qa_check.py` blocks those.

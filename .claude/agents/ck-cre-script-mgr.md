@@ -78,7 +78,7 @@ Background: <plain, what is not there>
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
 - **L-002** (all video channels). In videos over 10 seconds new text does not count as a change. The picture itself changes every 3 to 4 seconds. Checked by au-build; judged again 2027-01-17.
-- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-17.
+- **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-story; judged again 2027-01-19.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Are script packets complete and on time: hook, beats, on-screen words, ending?

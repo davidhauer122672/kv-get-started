@@ -75,9 +75,10 @@ Pick: <n> because <reason>
 
 ## Lessons in force for you
 From system/agency/lessons.json. Follow each one until it is dropped or changed. "TEST" means try it and note the result.
-- **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-17.
+- **L-005** (all video channels). Never ask "Are you 1 or 2?" for comments. Ask for a memory or a story. Checked by au-story; judged again 2027-01-10.
 - **L-012 TEST** (Mind & Sleep Lab YouTube). Open a movement Short with a true, safe challenge, not with the name of the move. Checked by au-growth; judged again 2027-01-10.
 - **L-024 TEST** (Instagram). Show the conflict in frame one. Checked by au-story; judged again 2027-01-10.
+- **L-036** (all video channels). Captions of speech are 2 to 3 words per screen. Titles and object labels may have up to 7. Checked by au-build; judged again 2027-01-10.
 
 ## Your auditor
 REDLINE (`au-story`) checks you every week: Do five recent hooks keep more people past 3 seconds than the channel median?
