@@ -22,6 +22,12 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 The agents work inside runs that already exist; none posts or starts by itself.
 
 ## Live ideas
+0. **MSL TikTok, "Tired by 3pm?"** (new; added Dec 28, last day Jan 11). 10 to 14 s, Joan, label "Joan · AI character", realistic avatar.
+   Frame 1: Joan slumped at the kitchen table, clock on 3:00. Then one visible change every 3 s: water poured, curtains opened to daylight,
+   a short walk out the door, phone face-down. Last shot: Joan upright under the same clock, loops.
+   Captions: "Tired by 3pm?" / "Water first" / "Open curtains" / "Short walk" / "Phone down". Ask: "Which would you try first? Comment 1 to 4".
+   Habits only: no energy, blood-sugar, hormone or supplement claims; no product or link.
+   Proof: gwenholloway.ageless.glow "tired by 3pm, so I changed 5 things" 490.5K views, over 99 times usual, 1 day old on Dec 28 (ViralHunter). Pattern only.
 1. **MSL TikTok, "Couch got you stuck?"** (was 0m; added Dec 25, last day Jan 8). 10 to 14 s, Joan, label "Joan · AI character".
    Frame 1: Joan sinks into a couch and her first try to stand fails. Then one change at a time: scoot to the edge, feet under knees, lean
    forward, stand. Last shot loops back to the couch. Captions: "Couch got you stuck?" / "Scoot forward" / "Feet back" / "Lean, then stand".
