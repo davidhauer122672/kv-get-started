@@ -35,7 +35,9 @@ div_signal = {'dis': f'publish {pub}', 'qac': f'QA {passes} pass / {blocks} bloc
 L = [f'# Bot scorecard draft, week ending {today} (bot_eval.py; the Brain assigns grades A/B/C/F)', '',
      f'Window: {since} to {today}. Publish: {pub}. QA: {passes} pass, {blocks} block. Compendium: {sync}.', '',
      '| bot | data signal | learning entries | KPI (SOP) | grade |', '|---|---|---|---|---|']
+sys.path.insert(0, os.path.join(ROOT, 'system', 'agency')); import staffing as ST
 for bid, sop in SOPS.items():
+    if ST.ON and bid not in ST.SEATS: continue  # merged into a seat: the seat is graded
     div = 'brain' if bid == 'ck-brain' else bid.split('-')[1]
     L.append(f"| `{bid}` | {div_signal.get(div, '-')} | {logact(bid)} | {', '.join(sop['checks'])} | {'Brain to grade' if logact(bid) else 'NOT CHECKED unless other evidence is named'} |")
 out = '\n'.join(L) + '\n'; print(out[:1500])

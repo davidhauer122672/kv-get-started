@@ -1,6 +1,9 @@
 # How work moves through the agency
 Names and jobs: `ROSTER.md`. David's rules: `STANDING_RULES.md`. The Compendium stays the rulebook.
 
+With the 12 seats on (`python3 system/agency/staffing.py` says so), a name below means the seat that took over that job (`ROSTER.md`, "Old name, new seat"). The three judges of the studio
+review are then the Research Desk, the Results Analyst and the showrunner of the OTHER brand, never of the brand being judged.
+
 ## The five habits
 1. **One owner.** A task belongs to one agent. Others help; one name answers for it.
 2. **Send the whole thing.** Every handoff uses the form below. A missing line goes back.
