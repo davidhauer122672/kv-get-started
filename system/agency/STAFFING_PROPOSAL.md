@@ -63,3 +63,11 @@ python3 system/agency/build_agency.py --check && python3 system/agency/audit_run
 ## When it is judged: Monday, Jan 4, 2027 (the week's numbers arrive that morning, about 7:20 AM ET)
 Keep it if slots filled and first-time passes (Marketing team's reports) are no lower than the week before and more seats have a PASS or FAIL than were judged under
 the old staff. Undo it if either number falls, or if a rule of David's was missed because its duty had moved.
+
+## Extra step on install night: move the orders (added Dec 27, 2026, 7:15 PM ET)
+Only after the seats are ON:
+1. `git mv system/growth_room/ORDERS.md system/growth_room/handoff/ORDERS.md`. The old path keeps a short pointer to the new one.
+2. Change the path in system/growth_room/README.md, system/growth_room/skills/ck-growth-room.md and system/spy/adopt_next.md.
+3. Check the Growth Room task's own text (1:04 AM ET). If it names the old path, the pointer tells it to write to the new file.
+4. Tell the coordinator the new file name, so the Marketing team's Daily manager (4:26 PM ET) reads it from there. Until it confirms, keep both files the same.
+Undo: move the file back.
