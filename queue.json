@@ -16530,7 +16530,8 @@
    "facebook": "pending"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-28 00:22 UTC posting run (19:22 ET Dec 27): held, Marketing team Buffer posts on GBL Facebook tonight (7:30 PM and 9:15 PM ET); stays pending. Note: qa_check also flags D-131 sound -29.7 LUFS"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  },
@@ -16608,10 +16609,11 @@
   "video_url": "https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_T22_d22x_up.mp4",
   "video_url_alt": "https://cdn.jsdelivr.net/gh/davidhauer122672/kv-get-started@media/v/GBL_T22_d22x_up.mp4",
   "platforms": {
-   "tiktok": "pending"
+   "tiktok": "err:compliance (qa_check D-131: sound -29.7 LUFS, needs about -14; also 18.4 s, over the 7-8 s limit for GBL TikTok in D-125.4)"
   },
   "history": [
-   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid"
+   "2026-12-21 19:41 production (Brain, cloud): built for the Dec 22 D-109 grid",
+   "2026-12-28 00:22 UTC posting run (19:22 ET Dec 27): GBL TikTok had no Marketing team post tonight, but qa_check BLOCKED the item (D-131 sound -29.7 LUFS) and the video is 18.4 s vs 7-8 s GBL TikTok rule; not posted, err:compliance"
   ],
   "brain": "approved 2026-12-22 (morning plan re-check: Part 11 gates 1-10, qa_check --queue 22/22 PASS incl. D-108 slot floor 3/3 on 7 channels, D-109 no-product feed, D-112 spoken-age gate, D-114; prior: approved 2026-12-21)"
  }
