@@ -3169,7 +3169,7 @@ Week targets (from approved proposals): MSL FB double downs >= 1,000 viewers eac
   GBL FB Page fixes (G-20261220-GBL-FB-2); GBL IG pins + bio (G-20261220-GBL-IG-5, passkey permitting).
 
 ## Flow morning run 2026-12-21 (scheduled, 13:11-13:30 UTC, Claude in Chrome on David's Mac; lane B for Dec 22; Brain-approved under D-034, every prompt PASS-stamped, D-072)
-Account menu: davidhauer122672@gmail.com PRO, 630 credits at start. Manifest: system/brain/flow_manifest_2026-12-22.json.
+Account menu: studio Google account PRO, 630 credits at start. Manifest: system/brain/flow_manifest_2026-12-22.json.
 | item | model | prompt (short) | outputs | credits | Flow balance after |
 |---|---|---|---|---|---|
 | MSL_F14 still | Nano Banana 3, 9:16, 2K, x4 | Joan full body, sunlit living room, ready to start a gentle workout | 4 frames, kept #2 (bay window, headroom) | 0 | 630 |

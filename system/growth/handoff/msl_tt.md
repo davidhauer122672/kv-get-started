@@ -48,3 +48,9 @@ Evidence: 14-16 s two-sided = 5.53-6.26 s avg / 8.5-8.8% full vs 65-84 s explain
 
 ## Dec 31 draft (G-20261226-MSL-TT-4; input only)
 - Draft 6b2bb1f4e6ed7cec2d11d9d3 ("Sleep diary done? Turn it into one FREE page for your doctor") is a carousel, the format that held 1.37-1.84 s on this page (2 of 2), and its free page sits behind a profile with no link (998 followers short of 1,000; 9 profile views a week). Your choice: the same 5 questions as a 14-16 s video ending "Save this for your next visit", or keep the carousel and pin it (app-only action).
+
+## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
+- David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).
+- D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
+- D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
+- SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.

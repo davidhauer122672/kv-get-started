@@ -60,7 +60,7 @@ lena.livewell.longevity, fit_grandma_rose_, age_with_karen, patricia_morgan52, l
 hormone.yoga, wellness.deborah.hayes, vivianzhoulongevity, katie_wellness_tips, thrivingwithdiane, agelessnora,
 wellnesswithyoli.
 
-Voices (ElevenLabs, account david.rtcommercial@gmail.com, Free plan, ~61.8k credits):
+Voices (ElevenLabs, account RT inbox, Free plan, ~61.8k credits):
 Luna = "Amy - Warm, Mature, Audiobook Narrator" (library, American). Claire = "Sarah" (ElevenLabs default voice,
 mature/confident). Pending David's approval. Use a Flash/Turbo model to save credits.
 

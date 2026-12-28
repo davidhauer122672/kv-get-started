@@ -12,7 +12,7 @@ Would a <format> concept be useful for your Q<n> plans?
 Rules: never claim a real person uses the product; no medical claims; disclosure always on.
 
 ## Pitch drafts (D-066: Brain-approved drafts; David sends; rates/deals stay with David) - Dec 13 2026
-**Decision Desk 2026-12-20 (CEO, D-110): SEND** BrowPro, Madluvv, Brow Charm, Doresty: T-09 sends each first touch from davidhauer122672@
+**Decision Desk 2026-12-20 (CEO, D-110): SEND** BrowPro, Madluvv, Brow Charm, Doresty: T-09 sends each first touch from the studio Google account
 once the Gmail connector is on that account (blocked.md), after refreshing the 30-day numbers (the 199K line is from Dec 13) and finding
 a real partnerships contact. No rate is quoted in a first touch; any rate, fee or deal reply goes to blocked.md (hard limit).
 Proof used (Windsor, IG @glowandbrowlab, last 30 days): 256K views over 16 reels, top reel 199,463 views (brow stamp
@@ -240,7 +240,7 @@ No new draft: no new MSL/GBL brand ran an ad >= 60 days in today's searches (Esa
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.
 - Madluvv: TOP PICK. Established (sold at Urban Outfitters, 9k+ product reviews). No partnerships email found yet;
-  only customer care (orders@madluvv.com). Find the creator/partnerships form or IG DM route first.
+  only customer care (customer care address on its site). Find the creator/partnerships form or IG DM route first.
 - Doresty: HOLD until a real company contact and reviews are found.
 - Rule added: vet every brand (reviews, billing complaints, real contact) before a pitch goes out.
 
@@ -248,11 +248,11 @@ No new draft: no new MSL/GBL brand ran an ad >= 60 days in today's searches (Esa
 - 2026-12-13: 0 sent. Only Madluvv is cleared to pitch (BrowPro, Doresty HOLD; Brow Charm DROPPED). madluvv.com shows no
   partnerships or creator email: footer has Help Center (support widget), "Become An Affiliate" (partner.madluvv.com/register,
   an account sign-up = David's call) and Madluvv Professional. Skipped per rule (no real contact). Also: the Gmail connector in
-  the CEO run is a different inbox, not davidhauer122672@gmail.com, so no send could go from the right address yet.
+  the CEO run is a different inbox, not studio Google account, so no send could go from the right address yet.
 - 2026-12-14: 0 sent. No brand is vetted and cleared: Madluvv still has no partnerships contact on its site; the Dec 14 Spy
   drafts (Micro Ingredients, WinksBeaute, Viqzes, Loose Leaf Tea Market, Rho Nutrition) are HOLD pending vetting. Second
-  blocker: the Gmail connector in the CEO run is dhauer968@gmail.com, not davidhauer122672@gmail.com, so no pitch can go from
+  blocker: the Gmail connector in the CEO run is owner inbox, not studio Google account, so no pitch can go from
   the approved address until David connects that inbox. Also: D-091 moved CEC to GTA 6, so the tea pitch (CEC) is moot.
 - 2026-12-15: 0 sent. No brand is vetted and cleared with a real partnerships contact (Madluvv: still no contact; Aeki,
-  Michael Todd Beauty, Needed: HOLD pending vetting). Gmail connector in the CEO run is still dhauer968@gmail.com, not
-  davidhauer122672@gmail.com (checked Sent tonight), so no pitch can go from the approved address.
+  Michael Todd Beauty, Needed: HOLD pending vetting). Gmail connector in the CEO run is still owner inbox, not
+  studio Google account (checked Sent tonight), so no pitch can go from the approved address.

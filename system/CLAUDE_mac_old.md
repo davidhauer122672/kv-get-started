@@ -27,4 +27,4 @@ Plan, scripts and progress log: https://claude.ai/artifact/PuFcy1bwiN1rJz42fS3p2
 - Nothing is posted or scheduled without David's approval of that batch.
 
 ## Affiliate
-- NAD+ Amazon US link: from ViralHunter email "Your NAD+ affiliate link is ready" (Dec 7) in davidhauer122672@gmail.com; dashboard at health.viralhunter.app.
+- NAD+ Amazon US link: from ViralHunter email "Your NAD+ affiliate link is ready" (Dec 7) in studio Google account; dashboard at health.viralhunter.app.

@@ -4,41 +4,41 @@
   {
    "goal": "Monetization",
    "measure": "Channels that meet a payout program's entry rules, and whether visits to the plan pages go up",
-   "direction": "unknown",
-   "why": "First reading is due in the Dec 27 Desk run",
-   "change": "None yet",
+   "direction": "flat",
+   "why": "0 channels meet a payout program entry rule in either week (MSL YouTube 8 subscribers, last known); plan-page visits not readable from the repo",
+   "change": "P-049: free checklist and sleep diary pages go on the sales site, each leading to its plan page",
    "read": "2026-12-27"
   },
   {
    "goal": "Viewer awareness",
    "measure": "Median views per post on each channel, this week against last week, same post age",
-   "direction": "unknown",
-   "why": "First reading is due in the Dec 27 Desk run",
-   "change": "None yet",
+   "direction": "down",
+   "why": "Median views at the next-evening read, posts of Dec 20-26 vs Dec 13-19: GBL IG 648 vs 1,299, GBL FB 96 vs 187, GBL TT 89 vs 189; MSL FB 226 vs 160, MSL IG 122 vs 130, MSL TT 66 vs 62 (YouTube reads lag)",
+   "change": "GBL drop and the formats that held go to the Marketing team in the Dec 28 hand-over files (D-136 (8)); Coastalkey posts nothing there",
    "read": "2026-12-27"
   },
   {
    "goal": "Brand recognition",
    "measure": "New follows per 1,000 views and combined followers, this week against last week",
-   "direction": "unknown",
-   "why": "First reading is due in the Dec 27 Desk run",
-   "change": "None yet",
+   "direction": "up",
+   "why": "Combined readable followers 203 (Dec 20) -> 212 (Dec 27, MSL YouTube unread, last known 8); average follows per 1,000 views 0.61 -> 0.89; MSL IG -2 on Dec 27",
+   "change": "None: keep; MSL IG drop watched in the evening review",
    "read": "2026-12-27"
   },
   {
    "goal": "Advertising and marketing goals",
    "measure": "Clicks from posts to our free guides and plan pages, and keyword comments. No paid ads run",
-   "direction": "unknown",
-   "why": "First reading is due in the Dec 27 Desk run",
-   "change": "None yet",
+   "direction": "down",
+   "why": "Average keyword DMs or clicks per 1,000 views 0.19 (Dec 14-20, 3 non-zero channel-days) -> 0.05 (Dec 21-27, 1 non-zero); 0 keyword comments in the Dec 25-27 reads; no paid ads",
+   "change": "GBL TikTok empty-profile ask ruled out (input: follow reason + tip on screen); free pages approved (P-049)",
    "read": "2026-12-27"
   },
   {
    "goal": "Value to the Studio",
    "measure": "Faults closed on time, lessons that became rules or were dropped, credits per finished video",
    "direction": "unknown",
-   "why": "First reading is due in the Dec 27 Desk run",
-   "change": "None yet",
+   "why": "First audit week, no baseline: 7 faults open, 0 late, 0 closed yet; 27 lesson rules, 9 in test; Coastalkey credits 0 (P-040)",
+   "change": "P-052 applied 3 days before the due date of the serious contact-details fault",
    "read": "2026-12-27"
   }
  ]

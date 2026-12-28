@@ -55,3 +55,9 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 ## Lead pattern for Dec 28 - Jan 3 (G-20261226-MSL-YT-1, Growth Council run Dec 27 ~20:30 ET; input only, David's playbook governs your posts)
 - Your sit-to-stand Short hit 1,015 views in 24 h, about 3x your plank (366 at ~48 h) and above our best public Short's lifetime (4GXr2Y65N_c 971). Same spec, length, lines and slot; only the hook type differed (self-test vs "Hate crunches?").
 - Recommended: one no-host move framed as a self-test question on frame 1 ("Can you ...?"), 9-10 s, count ask at the end ("How many did you get?"), same subscribe + safety + AI lines. Same shape: balance on one leg for 10 s holding the counter, touch your toes from a chair, stand up from the floor using one hand.
+
+## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
+- David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).
+- D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
+- D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
+- SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.

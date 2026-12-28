@@ -64,3 +64,10 @@ Source: Windsor video table Dec 18-25 (16 videos). The 3 lowest view days since 
 
 ## Profile path (G-20261226-GBL-TT-4; input only, the team decides)
 - "Free 7-day brow guide on our profile" is on 8 team posts Dec 24-27 UTC. The profile has no link until 1,000 followers, and there is no pinned guide video. Profile views were 11 in 7 days (0 on Dec 22-24, 1 on Dec 25), with 0 follows. Option: pin "Brows gone by lunch?" (best team holder, 14.72% full) and point the line at that pinned video, or drop "on our profile" until a link exists. Coastalkey pins nothing.
+
+## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
+- David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).
+- D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
+- D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
+- GBL TikTok ruling (G-20261227-GBL-TT-4): "Free 7-day brow guide on our profile" does not fit while the profile has no link and no pinned guide video. Input for the team: replace it with the follow reason ("Follow for more Brow Rescue") and put the one tip on screen; the line can return once a guide is pinned.
+- SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.

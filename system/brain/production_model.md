@@ -1,6 +1,6 @@
 # Coastalkey Production Model v1 (APPROVED D-033, David Dec 9 8:23 PM)
 
-> **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens davidhauer122672@gmail.com (PRO). Confirm the account menu email before generating.
+> **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens studio Google account (PRO). Confirm the account menu email before generating.
 Drafted by the Brain on 2026-12-09 after Google Flow (Google AI Pro) joined the stack. Bound by `COMPENDIUM.md`;
 where they differ, the Compendium wins. Volume rule, proof rule, compliance and
 approval gates do not change. This file decides **which tool makes which part of each post.**
@@ -8,7 +8,7 @@ approval gates do not change. This file decides **which tool makes which part of
 ## 1. Live inputs (read Dec 9, 8:15 PM)
 | tool | account / plan | budget | cost that matters |
 |---|---|---|---|
-| Google Flow | davidhauer122672@gmail.com, **AI Pro** | 1,050 credits now; 1,000/month (resets the 9th, 7:01 AM) + 50/day unlocked by the first generation of each day = ~2,500/cycle | **Nano Banana 3 images: 0 credits** (2K, x1-x4); **Veo 3.1 Lite 8 s 720p 9:16: 10 credits per output** (native audio); Omni 1.2 Flash 8 s 720p: 24 per output; upscale to 1080p (<=10 s): 0 |
+| Google Flow | studio Google account, **AI Pro** | 1,050 credits now; 1,000/month (resets the 9th, 7:01 AM) + 50/day unlocked by the first generation of each day = ~2,500/cycle | **Nano Banana 3 images: 0 credits** (2K, x1-x4); **Veo 3.1 Lite 8 s 720p 9:16: 10 credits per output** (native audio); Omni 1.2 Flash 8 s 720p: 24 per output; upscale to 1080p (<=10 s): 0 |
 | Higgsfield | Ultra | 2,601 credits left of 3,000/month (pace ~100/day) | gpt_image_2_6 still 0.75; grok_video_v15_lite 5 s: 5; Wan 2.5 Speak lipsync 5 s: 9; Genjutsu motion transfer 8 s 480p: ~30; 3 free Isekai cameo gens |
 | ElevenLabs | david.rtcommercial, Free | ~61.8k characters | voiceovers (Luna = Amy, Claire = Sarah) |
 | Cloud pipeline | repo `system/*.py` + ffmpeg | free | assembly, text overlays, covers, carousels, QA |

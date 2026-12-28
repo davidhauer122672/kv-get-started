@@ -53,3 +53,9 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Dec 26 ET "Next episode in 5..." 216 reach at ~2 h; "Awake at 2 AM again?" 0 at ~1 h (24 h reads due, evening review).
 - 0 reactions / comments / shares / clicks on all team posts so far.
 - Diary DMs: system/metrics/msl_fb_diary_dms.csv created Dec 27; Messenger cannot be read (no pages_messaging for Windsor), so FB diary DMs = no data.
+
+## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
+- David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).
+- D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
+- D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
+- SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.

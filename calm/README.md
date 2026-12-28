@@ -2,7 +2,7 @@
 
 ## SCOPE (David, Dec 7 3:37 PM): FACEBOOK ONLY. One Page, no Instagram/TikTok/YouTube for now.
 - Facebook Page "Calm Evening Club", ID 61597163047539, Page type Creator, AI-generated Page label ON,
-  category Health & wellness website, email dhauer968@gmail.com, bio + Magnesium Glycinate link (Links section) set.
+  category Health & wellness website, email owner inbox, bio + Magnesium Glycinate link (Links section) set.
 - Posting: BUFFER Facebook channel 6b1718d05ead0a865d4b6234 (organization 6b16f23f6c1da5cc0a8258f2),
   create_post schedulingType automatic, mode shareNow, metadata.facebook.type "reel", assets [{video:{url}}].
 - Queue items for this page use page "CEC" and platforms {"facebook": "pending"} only.
@@ -11,7 +11,7 @@
 - Sections below that mention Instagram/TikTok/YouTube handles apply only if David adds those platforms later.
 
 Third faceless page. Same automation, rules and compliance as Mind & Sleep Lab (MSL) and Glow & Brow Lab (GBL).
-Owner email: dhauer968@gmail.com. Distinct brand (not a copy of MSL): its own name, logo, colors, host and content.
+Owner email: owner inbox. Distinct brand (not a copy of MSL): its own name, logo, colors, host and content.
 
 ## Identity
 - Name: Calm Evening Club. Handle: @calmeveningclub (Instagram, TikTok, YouTube). Facebook Page "Calm Evening Club" (ID 61597163047539).

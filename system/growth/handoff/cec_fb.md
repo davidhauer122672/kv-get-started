@@ -25,3 +25,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Launch read re-anchored (G-20261226-CEC-FB-2, Growth Council run Dec 27 ~20:30 ET)
 - The Catch launch read (G-20261224-CEC-FB-1 + G-20261225-CEC-FB-1) counts from the first Catch post's actual sentAt, not the fixed Dec 30 01:00 UTC time. Each daily EMBER run checks Buffer/Windsor for a new non-GTA post on this Page; the +24 h / +48 h / +72 h reads (blank-reach rule unchanged) count from that sentAt. If nothing has published by Dec 31, EMBER logs "launch read: not fired, no Catch post", never a 0.
+
+## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
+- David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).
+- D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
+- D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.

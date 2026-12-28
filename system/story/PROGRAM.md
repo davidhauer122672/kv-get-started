@@ -108,7 +108,7 @@ Day 11 (Dec 27) passed every check and was posted at 6:30 PM ET with no stills. 
 - Rules as at the top: his own voice, avatar on video every panel, a new light outfit (not the white linen shirt), text along the bottom,
   AI label on, 6 PM-6 AM ET. No good video means no Story.
 
-> **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens davidhauer122672@gmail.com (PRO). Confirm the account menu email before generating.
+> **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens studio Google account (PRO). Confirm the account menu email before generating.
 David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
 David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.
 

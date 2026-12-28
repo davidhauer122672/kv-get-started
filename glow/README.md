@@ -7,9 +7,9 @@ or claim she uses the products. AI label on every post.
 
 Accounts
 - Facebook Page: https://www.facebook.com/profile.php?id=61597490393092 (done: logo, cover, bio, email, website)
-- YouTube: https://www.youtube.com/@glowandbrowlab (brand account under david.rtcommercial@gmail.com; done)
+- YouTube: https://www.youtube.com/@glowandbrowlab (brand account under RT inbox; done)
 - Instagram: David creates in the app (Add account > Create new account) as glowandbrow.lab
-- TikTok: David creates in the app with dhauer968@gmail.com as glowandbrow.lab
+- TikTok: David creates in the app with owner inbox as glowandbrow.lab
 
 Affiliate (ViralHunter Beauty dashboard, Worldwide Shopify, 50% commission, ships outside the US too)
 - Eyebrow Stamp Kit: https://solaecosmetics.com/products/stamp?sca_ref=12913817.EbBSHOpNql  (course tutorial + prompt doc exist)
@@ -26,9 +26,9 @@ Content rules: #ad on product posts, show the product honestly, no before/after 
 "Results vary" on any demo.
 
 ## Accounts (Dec 7)
-- Instagram @glowandbrowlab (creator, Health/beauty, AI-generated profile label ON), email dhauer968@gmail.com. Linked to FB Page "Glow & Brow Lab" (messages allowed in Page inbox) and added to ViralHunter beauty dashboard as primary. (@glowandbrow.lab is a suspended cloud-made duplicate; ignore it.)
-- TikTok @glowandbrowlab (name "Glow & Brow Lab"), email dhauer968@gmail.com.
-- YouTube channel "Glow & Brow Lab" (UCeiqvfMd9CC57sWjc-DbAzQ) under david.rtcommercial@gmail.com.
+- Instagram @glowandbrowlab (creator, Health/beauty, AI-generated profile label ON), email owner inbox. Linked to FB Page "Glow & Brow Lab" (messages allowed in Page inbox) and added to ViralHunter beauty dashboard as primary. (@glowandbrow.lab is a suspended cloud-made duplicate; ignore it.)
+- TikTok @glowandbrowlab (name "Glow & Brow Lab"), email owner inbox.
+- YouTube channel "Glow & Brow Lab" (UCeiqvfMd9CC57sWjc-DbAzQ) under RT inbox.
 - Bio: "AI-generated beauty page ✨ Easy brow & glow tips | Affiliate links" (IG has a longer version).
 
 ## Post log

@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.16, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.17, 2026-12-27) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -249,6 +249,9 @@ Spy proof (D-065): an ad in our niche running >= 30 days (or one creative in 2+ 
 structure or offer; TOP still needs the views/outlier bar above. Structure only, never words or footage (Part 6.5).
 
 ## Part 4. Craft standards (every post)
+- **Glow & Brow Lab TikTok length (D-136 (6), P-050; David, Dec 27 2026: "Only create 7-8 second videos for this channel."):** every Glow & Brow Lab
+  TikTok video is 7 to 8 seconds. The TikTok trend watch and every planner suggest no 61+ second (or other non 7-8 s) idea for that channel.
+  Other channels unchanged. Holds until David changes it.
 - **Standing top priority (D-093 TIKTOK: the morning production run builds the top item in `../spy/adopt_next.md` first (from the TikTok trend watch, 10:13/13:13/16:13/19:13/22:13 ET); on TikTok one duel per page per day runs 61+ seconds (Creator Rewards counts only 1-minute videos), every TikTok caption ends 'Comment 1 or 2' plus 'free checklist: comment BROWS/WINDDOWN on our Instagram'. D-092 WINNER ENGINE (its 80% duel quota is LIFTED by D-100: the format follows the winning reference); no #ad or product reels on the grid (product pick only inside the keyword DM, labelled #ad there); carousels paused; top 2 duels remade 3 ways weekly. D-086, David Dec 14 4:35 PM), at all times:** (1) perfect formatting on every post: 3 stills
   checked (hook on frame 1 in the safe zone, captions readable in under 2 s, AI label, clean cover, no typos, no cut-off
   text, no freeze frames, brand colours), any flaw fixed before queueing; (2) a proven hook (`hook_id`: TOP D-076 format,
@@ -609,6 +612,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.17 | 2026-12-27 | D-136: Decision Desk Dec 27 night: P-045 to P-048 schedule trims, P-049 free pages live, P-050 GBL TikTok 7-8 s line in Part 4, P-052 contact details replaced by labels, P-053/MSL-FB-1 hand-over note | Digital CEO (D-110) |
 | 3.16 | 2026-12-27 | D-135: current channel list, GTA 6 Moments removed; one live animation look allowed on Glow & Brow Lab (not Facebook) | David, Dec 27 6:59 PM |
 | 3.15 | 2026-12-27 | D-134: no new cartoons on any channel; cartoon formats, prompts and lessons removed or put back to testing | David, Dec 27 5:16 PM (relayed from his project "amazon") |
 | 3.13 | 2026-12-27 | D-132: 12 working seats and 3 auditors, one inbox, seven working rules; in force once installed the same night | David, Dec 27 4:48 PM |

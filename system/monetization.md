@@ -83,7 +83,7 @@ Tracked weekly by the nightly run (Mondays) and shown on the dashboard "Monetiza
 
 ## Payments account (Dec 16 2026)
 Stripe LIVE and Verified for Coastal Key Property Management LLC: payouts to the LLC's business bank account, statement
-descriptor COASTAL KEY PROPERTY, support phone 352-232-0279, website coastalkey-pm.com. Used for: brand-deal invoices (rate card,
+descriptor COASTAL KEY PROPERTY, support phone on file in Stripe, website coastalkey-pm.com. Used for: brand-deal invoices (rate card,
 system/brand/GBL_rate_card.md, prices await David), Stripe Payment Links for existing own products (no store plan, D-097).
 No account numbers are kept in this repo.
 
