@@ -7,11 +7,11 @@
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18",
- "health-content-reviews": "2026-12-25",
+ "health-content-reviews": "2026-12-27T23:43",
  "beauty-content-reviews": "2026-12-24",
  "other-content-reviews": "2026-12-18",
- "wins": "2026-12-24",
- "general-questions-v": "2026-12-24",
+ "wins": "2026-12-26T18:01",
+ "general-questions-v": "2026-12-28T00:49",
  "_note": "SRC-019 sweep Dec 18 2026; daily task trig_019aYsXkUHPGquo797rhoyRG reads posts newer than these dates",
  "coverage_pass_2026-12-18": {
   "posts": 13136,
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-27T06:10Z",
-  "result": "NEW: 2 content-innovation posts (Dec 26 18:53 Health Content Innovation Training, Dec 26 21:10 Beauty Content Masterclass), docs + 6 walkthrough videos read, 14 IG refs checked (7 added). 13 new coach Looms since Dec 25 17:49Z; 5 newest transcribed (Dec 26 20:33-20:58Z): rules 18-19 added; repeats of 1, 8, section 3. Other lesson spaces quiet; 27 spaces, none new.",
-  "coach_looms_checked_through": "2026-12-26T20:58Z",
-  "src": "SRC-025"
+  "at": "2026-12-28T05:40Z",
+  "result": "QUIET: no new posts in content-innovation (newest Dec 26 21:10), announcements, claude-skills, weekly-testimonials, sales-resources, stuck, read-this, read-this-content-reviews; 27 spaces, none new. 20 new coach Looms since Dec 26 20:58Z; 5 newest transcribed (Dec 27 23:38-23:43Z): repeats of rules 1, 4, 15 and the 9:16 line in rule 15 / copy the original's on-screen text. Watch item (seen once, not yet a repeat): when posting several angle videos for one product, vary the caption layout per video, e.g. keyword line at the top of one.",
+  "coach_looms_checked_through": "2026-12-27T23:43Z",
+  "src": "none (quiet day)"
  }
 }
