@@ -107,6 +107,8 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-019** (Glow & Brow Lab and Mind & Sleep Lab, our own slots. Advice only for the Marketing team, whose Instagram carousels stay). Feed slots go to video, not to carousels or still posts. Offer a free guide inside a video. Checked by au-gate; judged again 2027-01-24.
 - **L-020 TEST** (Instagram (Facebook keeps its avatar rule)). On Instagram, test a realistic side-by-side against a talking host before leading with a host. Checked by au-gate; judged again 2027-01-10.
 - **L-022 TEST** (TikTok (Mind & Sleep Lab) and Glow & Brow Lab Facebook, with realistic people or real objects. Facebook needs one of our realistic characters on screen). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-gate; judged again 2027-01-10.
+- **L-026** (Instagram, TikTok and Facebook feeds). Pause: no new videos over 60 seconds until Jan 17, then test 4 long against 4 short. The weekly YouTube follow-along is exempt. Checked by au-lead; judged again 2027-01-17.
+- **L-027 TEST** (Mind & Sleep Lab). Lead to test, 4 against 4 from Jan 4: food and evening-snack comparisons against general sleep tips; on YouTube, movement against sleep. Real food and realistic people only. Checked by au-gate; judged again 2027-01-10.
 - **L-030 TEST** (Mind & Sleep Lab Facebook, with one of our realistic characters on screen). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-gate; judged again 2027-01-10.
 
 ## Your auditor

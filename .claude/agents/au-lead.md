@@ -77,6 +77,9 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **Third failed round, or the same fault twice in a week**: it goes to the division lead, and a reserve piece fills the slot.
 - **Serious** (banned claim, missing AI label or #ad, copied work, wrong channel, private data): tell the Digital CEO in the same run, so it is stopped before it goes out.
 
+## Lessons you check
+- **L-026** Pause: no new videos over 60 seconds until Jan 17, then test 4 long against 4 short. The weekly YouTube follow-along is exempt. How: Median views of videos over 60 s against shorter ones. Owner dh-ceo; judged again 2027-01-17.
+
 ## What you hand over
 ```
 agent | item | PASS, FAIL, NOT DUE or NOT CHECKED | evidence (link or file) | fix | owner | due

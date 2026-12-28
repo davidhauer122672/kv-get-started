@@ -134,6 +134,7 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-023 TEST** (TikTok, except the Glow & Brow Lab 7 to 8 second test, which goes on unchanged). Do not shorten a comparison only to get more views. Checked by au-number; judged again 2027-01-05.
 - **L-024 TEST** (Instagram). Show the conflict in frame one. Checked by au-gate; judged again 2027-01-10.
 - **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-gate; judged again 2027-01-19.
+- **L-026** (Instagram, TikTok and Facebook feeds). Pause: no new videos over 60 seconds until Jan 17, then test 4 long against 4 short. The weekly YouTube follow-along is exempt. Checked by au-lead; judged again 2027-01-17.
 - **L-031** (all video channels). Show what the words name while they are said. If the clip does not show it, do not name it. Two examples must look different at a glance. Checked by au-gate; judged again 2027-01-10.
 - **L-033** (all video channels). Labels, disclaimers and titles stay off the part being taught: knees and feet in movement videos, face and brow in brow videos. Checked by au-gate; judged again 2027-01-10.
 - **L-034** (fallback videos in READY_VIDEOS.md). An older one-shot video of about 8 seconds is re-cut before it posts: whole letters, readable label, face or brow clear, something new by second 3. Checked by au-gate; judged again 2027-01-10.

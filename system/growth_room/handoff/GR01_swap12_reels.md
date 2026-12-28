@@ -1,4 +1,5 @@
-# GR01: two finished 12-round swap reels (ready to use, 0 credits, not posted, not queued)
+# GR01: two finished 12-round swap reels (0 credits, not posted, not queued)
+**HELD, do not use: cartoons (D-134; the Marketing team audit of Dec 28 failed the GR02 spares).** Nothing is deleted.
 Made by the Growth Room Dec 26 2026 for the Producer and Publisher. Use, change or skip them; nobody has to wait for them.
 
 | Page | File | Length | Slot it was made for |

@@ -130,6 +130,7 @@ From system/agency/lessons.json. Follow each one until it is dropped or changed.
 - **L-023 TEST** (TikTok, except the Glow & Brow Lab 7 to 8 second test, which goes on unchanged). Do not shorten a comparison only to get more views. Checked by au-number; judged again 2027-01-05.
 - **L-024 TEST** (Instagram). Show the conflict in frame one. Checked by au-gate; judged again 2027-01-10.
 - **L-025 TEST** (Instagram). Keep comparisons at about 16 to 23 seconds. Checked by au-gate; judged again 2027-01-19.
+- **L-027 TEST** (Mind & Sleep Lab). Lead to test, 4 against 4 from Jan 4: food and evening-snack comparisons against general sleep tips; on YouTube, movement against sleep. Real food and realistic people only. Checked by au-gate; judged again 2027-01-10.
 - **L-029 TEST** (all feeds). End every video on one reason to follow, and judge it by follows per 1,000 views. Checked by au-gate; judged again 2027-01-10.
 - **L-030 TEST** (Mind & Sleep Lab Facebook, with one of our realistic characters on screen). Lead with a side-by-side of two everyday choices, not a presenter. Checked by au-gate; judged again 2027-01-10.
 - **L-031** (all video channels). Show what the words name while they are said. If the clip does not show it, do not name it. Two examples must look different at a glance. Checked by au-gate; judged again 2027-01-10.

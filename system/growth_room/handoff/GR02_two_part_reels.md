@@ -1,4 +1,5 @@
-# GR02: four finished short duels in two parts (ready to use, 0 credits, not posted, not queued)
+# GR02: four finished short duels in two parts (0 credits, not posted, not queued)
+**HELD, do not use: cartoons (D-134; the Marketing team audit of Dec 28 failed the GR02 spares).** Nothing is deleted.
 Made by the Growth Room Dec 27 2026 for the Producer and Publisher. Use, change or skip them; nobody has to wait for them.
 
 | Page | Night | File | Length | Rounds |

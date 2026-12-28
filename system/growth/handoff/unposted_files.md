@@ -2,6 +2,9 @@
 One inbox from now on: system/growth_room/handoff/, each item with file, length, captions and use dates. The Marketing team answers within 24
 hours: TAKEN, RETURNED or NO. The channel notes in this folder (cec_fb.md, gbl_*.md, msl_*.md) stay in use. The list below is kept as history.
 
+## Audit of the spares (Marketing team, Dec 28, 2026): all six FAILED as cartoons
+gb-S1, gb-S2, gb-GR02, ms-S3, ms-S4 and ms-GR02 are not to be used. This replaces the TAKEN line below. New spares need realistic people or real objects.
+
 ## Answers of the Marketing team on this list (Dec 27, 2026)
 | answer | items | why |
 |---|---|---|

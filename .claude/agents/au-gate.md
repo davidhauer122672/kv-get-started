@@ -155,6 +155,7 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **L-022** Lead with a side-by-side of two everyday choices, not a presenter. How: Median views by format, same channel and same post age. Owner cg-msl-ig; judged again 2027-01-10.
 - **L-024** Show the conflict in frame one. How: Share of viewers gone in the first 3 seconds, by post. Owner cg-gbl-ig; judged again 2027-01-10.
 - **L-025** Keep comparisons at about 16 to 23 seconds. How: python3 system/agency/video_check.py FILE for the length; median views by length. Owner cg-gbl-ig; judged again 2027-01-19.
+- **L-027** Lead to test, 4 against 4 from Jan 4: food and evening-snack comparisons against general sleep tips; on YouTube, movement against sleep. Real food and realistic people only. How: Median views by topic. Owner cg-msl-ig; judged again 2027-01-10.
 - **L-028** No product ads in the feed. The product is offered only after someone asks. How: python3 system/qa_check.py ITEM.json blocks ads and product links in feed captions. Owner ck-qac-mgr; judged again 2027-01-17.
 - **L-029** End every video on one reason to follow, and judge it by follows per 1,000 views. How: Follows per 1,000 views by post. Owner cg-gbl-ig; judged again 2027-01-10.
 - **L-030** Lead with a side-by-side of two everyday choices, not a presenter. How: Median views by format, same channel and same post age. Owner cg-msl-ig; judged again 2027-01-10.

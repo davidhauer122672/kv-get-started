@@ -492,8 +492,8 @@
   {
    "id": "L-026",
    "date": "2026-12-27",
-   "state": "idea",
-   "rule": "No new videos over 60 seconds until Jan 17.",
+   "state": "rule",
+   "rule": "Pause: no new videos over 60 seconds until Jan 17, then test 4 long against 4 short. The weekly YouTube follow-along is exempt.",
    "scope": "Instagram, TikTok and Facebook feeds",
    "owner": "ck-str-lead",
    "uses": [
@@ -502,7 +502,7 @@
    ],
    "check": "Median views of videos over 60 s against shorter ones",
    "auditor": "au-plan",
-   "evidence": "Pending the Marketing team audit of Dec 28. Instagram 109 (8), TikTok 72 (12), Facebook 110 (9). Best: https://www.instagram.com/reel/DhWfrfZB1lm/ 82 s, 1,105. Large outside studies favor longer videos",
+   "evidence": "Passed by the Marketing team audit of Dec 28 as a pause only: thin evidence (29 posts). Instagram 109 (8), TikTok 72 (12), Facebook 110 (9). Best: https://www.instagram.com/reel/DhWfrfZB1lm/ 82 s, 1,105. Large outside studies favor longer videos",
    "strength": "SOME",
    "recheck": "2027-01-17",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
@@ -511,8 +511,8 @@
   {
    "id": "L-027",
    "date": "2026-12-27",
-   "state": "idea",
-   "rule": "For sleep channels, food and evening-snack comparisons beat general sleep tips; on YouTube, movement beats sleep.",
+   "state": "testing",
+   "rule": "Lead to test, 4 against 4 from Jan 4: food and evening-snack comparisons against general sleep tips; on YouTube, movement against sleep. Real food and realistic people only.",
    "scope": "Mind & Sleep Lab",
    "owner": "ck-str-lead",
    "uses": [
@@ -521,7 +521,7 @@
    ],
    "check": "Median views by topic",
    "auditor": "au-growth",
-   "evidence": "Pending the Marketing team audit of Dec 28. Instagram 1,196 (18) against 228 (5); YouTube movement 529 (11) against sleep 5 (20). L-017 and L-018 already cover the proven part. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
+   "evidence": "Passed by the Marketing team audit of Dec 28 only as a lead: measured on cartoons, unproven on realistic videos. Instagram 1,196 (18) against 228 (5); YouTube movement 529 (11) against sleep 5 (20). L-017 and L-018 already cover the proven part. Measured on cartoon comparisons (before Dec 27); may not carry over to realistic videos.",
    "strength": "SOME",
    "recheck": "2027-01-10",
    "source": "Marketing team, own videos Dec 7 to 27, medians (number of videos)",
