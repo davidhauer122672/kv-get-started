@@ -65,8 +65,8 @@ Luna = "Amy - Warm, Mature, Audiobook Narrator" (library, American). Claire = "S
 mature/confident). Pending David's approval. Use a Flash/Turbo model to save credits.
 
 ## Format upgrade (Dec 7, from 5,000-post ViralHunter export)
-No new cartoons on any channel (David, Dec 27 2026, D-134). The cartoon food comparison recipe that stood here is
-removed; git history keeps it. Comparisons use realistic people or real objects, with the AI label.
+No 2-D cartoons (David, D-137). The old food comparison recipe that stood here is removed; git history keeps it. Comparisons use
+realistic people, real objects or the 3-D characters of system/agency/LIVE_ANIMATION.md, with the AI label.
 Daily mix at 3 posts per account:
 - Mind & Sleep Lab: 1 realistic comparison, 1 Luna list (+CALM once approved), 1 Claire NAD+ (+ENERGY).
 - Glow & Brow Lab: 1 brow hook + Comment BROWS (brand product images only, no AI-faked results),

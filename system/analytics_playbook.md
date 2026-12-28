@@ -24,7 +24,7 @@ What moved views (median views with vs without):
 ## 2. Quality standard v2 (Dec 7): match the strongest formats; floor = median-view quality
 Studied frame by frame: @nutri_balance_zone "Bone Food Choices" (12M views, 76 s) and @diet.xperts "7 Dietary Essentials for Lung Health" (20M, 44 s). Top 5% of the health feed (800k+ views) is led by this format; the median band (20-45k) is mostly AI-persona "I'm 59..." confessionals that our rules do not allow (no ages, spouses or life stories), so our AI-host videos match the median band's look but not its claims.
 
-**No new cartoons on any channel (David, Dec 27 2026, D-134).** The cartoon formats A and D that stood here are removed; git history keeps them. The view counts above come from cartoons.
+**No 2-D cartoons (David, D-137).** 3-D brain and eyebrow characters are allowed: system/agency/LIVE_ANIMATION.md. The old formats A and D that stood here are removed; git history keeps them. The view counts above come from cartoons.
 
 A. REALISTIC COMPARISON (realistic people or real objects, untested by us)
 - Two realistic people, or two real objects, side by side for the whole video. Same set every episode, so it reads as a series.

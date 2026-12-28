@@ -57,4 +57,4 @@ Everyday annoyance against seasonal gadget opening. A split for 2 s, then each s
 Platforms push reused material with small edits less. The seven recut TikToks use our own videos, so compare their views with fresh ones on Jan 5.
 
 ## Reversed
-- Dec 27, by David ("I also don't like the cartoons that are being created"; no new cartoons, D-134): "KEEP cartoons for Facebook", "KEEP recutting our two best duels" (both are cartoons) and the saved test "cartoon host against realistic host". This is his standing rule, not up for review.
+- Dec 27, by David ("I also don't like the cartoons that are being created"; no new cartoons, D-134): "KEEP cartoons for Facebook", "KEEP recutting our two best duels" (both are cartoons) and the saved test "cartoon host against realistic host". This is his standing rule, not up for review. Changed again Dec 28 (D-137): 3-D brain characters are allowed, Facebook included; only 2-D cartoons are banned.

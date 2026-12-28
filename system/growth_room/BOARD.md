@@ -1,5 +1,5 @@
 # Action board (DONE needs proof: post link, live setting or changed number)
-**D-134 (David, Dec 27 2026): make no new cartoon duels.** Finished ones are held, not posted and not deleted. Numbers from cartoon duels are leads, not proof, for realistic videos.
+**D-137 (David, Dec 28 2026): no 2-D cartoons; 3-D brain character duels are allowed again on Mind & Sleep Lab, Facebook included** (system/agency/LIVE_ANIMATION.md). Duels held on Dec 27 stay held. Old duel numbers count for new videos of the same look; for realistic videos they are leads. Rows below that say "cartoons (D-134)" are history: a new brain duel is a new task or test.
 
 | ID | Task | Owner | Due | Moves KPI | Proof that closes it | Status |
 |---|---|---|---|---|---|---|

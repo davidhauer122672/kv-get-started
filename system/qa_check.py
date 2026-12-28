@@ -134,8 +134,8 @@ def check(it):
     elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate') and (it.get('date') or '') < D109: W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
     old_cartoon = fid in CARTOON and str(it.get('date') or '') < no_cartoons.SINCE  # made before D-134: judged as before
-    live = fid == 'A01' and no_cartoons.is_live_animation(it)  # D-135: the one allowed animated look, Glow & Brow Lab, not Facebook
-    if fid in CARTOON and not old_cartoon and not live: E.append(f'D-134: format_id {fid} is a cartoon; no cartoons on any channel (allowed look: system/agency/LIVE_ANIMATION.md)')
+    live = fid == 'A01' and no_cartoons.is_live_animation(it)  # D-135, D-137: 3-D brains on MSL, 3-D eyebrows on GBL (not Facebook)
+    if fid in CARTOON and not old_cartoon and not live: E.append(f'D-134: format_id {fid} is a cartoon; allowed only as a 3-D look with "style": "live_animation" (system/agency/LIVE_ANIMATION.md)')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif page == 'NT': pass  # D-088: our own original series, judged by its own scoreboard
     elif fid in CARTOON: pass

@@ -1,7 +1,7 @@
 # Stories made ahead (read first by the daily Stories run)
 
 A row marked READY is a finished, checked Story: post that file as it is, on Instagram and Facebook, on its date. Change READY to POSTED afterwards.
-Only realistic people or real objects (D-134), with sound, AI label on screen the whole time.
+Only realistic people, real objects or an allowed 3-D look (system/agency/LIVE_ANIMATION.md, D-137), with sound, AI label on screen the whole time.
 
 | date | page | file | source | offer line | length | sound | status |
 |---|---|---|---|---|---|---|---|

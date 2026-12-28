@@ -9,7 +9,7 @@ These rules apply to ALL pages (MSL, GBL, CEC) and override older notes where th
 1. 3x RULE: base every video on a competitor post with >= 3x that account's usual views, posted within the last 3 weeks
    (ViralHunter Videos, sort Outlier Score, bucket of the page: "Mind & Sleep Lab", "Beauty", "Calm Evening Club").
 2. RECREATE, DON'T REINVENT: keep the winner's music style, background/setting, motion, camera angle and hook structure;
-   swap in our realistic avatar (no cartoons, D-134). Never repost; no real faces or voices; never copy text word for word.
+   swap in our realistic avatar (no 2-D cartoons, D-137). Never repost; no real faces or voices; never copy text word for word.
 3. SOP FORMAT "B-roll + text" (add to every page's rotation): first 6-7 s of the winner recreated as B-roll of our
    AI host (no talking), image first then video; proven on-screen text from AI pages reworded for our host; tips in the
    caption, often with "(READ CAPTION)". If the winner is already an AI page's B-roll+text video, recreate it whole.

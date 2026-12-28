@@ -19,7 +19,7 @@ Biggest levers: the first three seconds and readable captions.
 ## Series and original work
 - One clear subject per page. Keep look, voice and caption style locked, and build numbered series.
 - Study videos with 3 times a page's usual views. Take the hook type, format and pacing. Write our own words, make our own pictures and add something useful. A light edit of someone else's video gets held back by the platforms.
-- Realistic AI people, scenes and voices are labeled on every platform. No new cartoons on any channel (David, Dec 27, D-134).
+- Realistic AI people, scenes and voices are labeled on every platform. No 2-D cartoons; 3-D brain and eyebrow characters only as in LIVE_ANIMATION.md (David, D-134 to D-137).
 - More posts are not the goal here: the posting schedule David chose on Dec 22 stays.
 
 ## Videos that sell

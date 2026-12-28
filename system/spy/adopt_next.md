@@ -3,8 +3,8 @@ The next production run builds the top item that fits its channel, then deletes 
 night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are at the bottom; their full text is in adopt_next_archive_2026-12-27.md.
 
 ## Every idea on this list must
-- **Show realistic people or real objects**, or, on Glow & Brow Lab only and not on Facebook, the live eyebrow animation of our 200,000-view video
-  (system/agency/LIVE_ANIMATION.md). No other cartoons on any channel (David, Dec 27 2026, D-134, D-135).
+- **Show realistic people or real objects**, or one of two 3-D looks (system/agency/LIVE_ANIMATION.md): brain characters on Mind & Sleep Lab,
+  Facebook included; eyebrow characters on Glow & Brow Lab, not on Facebook. No 2-D cartoons on any channel (David, Dec 28 2026, D-137).
 - **Fit its channel's length.** Glow & Brow Lab TikTok: 7 to 8 s, nothing else. Other channels: as short as the idea allows.
 - **Move.** Avatar or movement video, a visible change every 3 to 4 s, hook in the first 2 s, captions of 2 to 3 words, a clear ask at the end.
 - **Keep ages out of spoken lines.** A name label with "AI character" is fine; "58 and these are my..." is not (Part 5.2).
@@ -13,7 +13,7 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 
 ## Who takes the findings each day (David, Dec 27 2026: report them to the Studio team)
 1. **`ck-int-trend-scout`** reads the newest system/spy/tiktok_trends/ run each morning. It reworks or removes any new idea here that
-   breaks the rules above (the trend watch may still suggest a cartoon until its own text is updated). An idea scoring 9 of 12 or more goes on this list in the
+   breaks the rules above (the trend watch may still suggest a 2-D cartoon until its own text is updated). An idea scoring 9 of 12 or more goes on this list in the
    form above; no such idea means one line in system/growth_room/BOARD.md: "no new trend, <date>".
 2. **`ck-cre-hook-writer`** writes the hook and captions for the top idea of each page. **`ca-short-cut`** then fits it to 7 to 8 s when it is for Glow & Brow Lab TikTok.
 3. **The Growth Room (1:04 AM ET)** turns the top idea into a video order: one "Producer" line in system/growth_room/handoff/ORDERS.md with this list's

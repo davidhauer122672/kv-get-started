@@ -77,7 +77,7 @@ for sec, items in lib['sections'].items():
         ok, why = engagement_ok(e); i = interaction(e)
         e['interaction_score'] = int(i['score']); e['interaction_check'] = why
         if not ok: e['usable'] = False  # D-076: views alone never qualify
-        if no_cartoons.is_cartoon_format(e): e['cartoon'] = True; e['usable'] = False; e['interaction_check'] = 'D-134: cartoon format, not made any more'
+        if no_cartoons.is_cartoon_format(e): e['cartoon'] = True; e['usable'] = False; e['interaction_check'] = 'D-134: cartoon format; only the 3-D looks of LIVE_ANIMATION.md are made (D-137)'
         if e['usable']: usable[sec] += 1
         print(f"{sec:22} {e['id']:8} {e['tier']:8} {e['status']:10} {'USE' if e['usable'] else '-':4} {e.get('expires','-'):10} {e['account'][:24]:24} {e['format'][:40]}")
 print('usable TOP-tier formats per section (D-076 interaction-qualified):', json.dumps(usable))

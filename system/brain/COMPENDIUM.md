@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.17, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.18, 2026-12-28) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -7,7 +7,7 @@
 >    specialists (`ca-*`) are ON CALL. They have no schedule and do not post, spend or change accounts. The 51-bot staff,
 >    its KPIs and its grading are unchanged. Roster `system/agency/ROSTER.md`, handoffs `system/agency/PLAYBOOK.md`.
 > 2. Feed posts, Stories and Threads only from 6 PM to 6 AM ET. Replies all day.
-> 3. Every Facebook feed post on every Page is an avatar video with a realistic character; cartoons do not count (line 13). Page Stories: not settled
+> 3. Every Facebook feed post on every Page is an avatar video with a realistic character or, on Mind & Sleep Lab, the 3-D brain characters (line 15). Page Stories: not settled
 >    (David's own Story: line 11).
 > 4. Glow & Brow Lab TikTok: only 7 to 8 second videos (replaces the 61-second and longer lines for that channel only).
 > 5. No Story goes out silent.
@@ -44,6 +44,10 @@
 >    the winning glowandbrowlab 200,000 view type."): (a) the channel list is the table in Part 1; no GTA 6 work anywhere, and D-091 and
 >    every GTA line below are history. (b) One animated look is allowed again: the lifelike eyebrow characters of GBL_A01, on Glow & Brow
 >    Lab only, never on Facebook (`system/agency/LIVE_ANIMATION.md`). It narrows item 13; every other cartoon stays banned.
+> 15. D-137 (David, Dec 28 2026, 5:14 PM ET: "Brain characters are allowed" and "brain characters can run on facebook as well.. no 2-d cartoons is my
+>    rule."): newer than items 13 and 14 and wins over both. Banned: 2-D cartoons. Allowed: the lifelike 3-D brain characters on Mind & Sleep
+>    Lab, Facebook included, and the 3-D eyebrow characters on Glow & Brow Lab as before. He did not name eyebrows on Facebook, so that stays
+>    off until he does. No other character look is added. Posts held since Dec 27 stay held. Looks and prompts: `system/agency/LIVE_ANIMATION.md`.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
@@ -69,7 +73,7 @@
 > (D-097), #ad bottom reels and the JL1 host test (D-087, no new pairs) stop now.
 > **C. The model (the course's own method: recreate a proven winner, double down, same video on every platform).**
 > Each page makes 3 videos a day, ranked by the scoreboard (D-108):
-> 1. NEW WINNER-FORMAT VIDEO: a new episode of our proven format (until Dec 27 the cartoon duel series, now ended by D-134; realistic people or real objects only), new match-ups, new
+> 1. NEW WINNER-FORMAT VIDEO: a new episode of our proven format (until Dec 27 the cartoon duel series, stopped by D-134; since D-137 again allowed with 3-D brain characters, next to realistic people or real objects), new match-ups, new
 >    hook, same look and pacing as our best riser. Higgsfield, about 25 credits.
 > 2. DOUBLE DOWN: a one-change remake of the newest riser in own_risers.json (D-106), or a re-cut of our own clips.
 >    0-10 credits.
@@ -612,6 +616,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.18 | 2026-12-28 | D-137: only 2-D cartoons are banned; 3-D brain characters allowed on Mind & Sleep Lab, Facebook included | David, Dec 28 5:14 PM (relayed from his chat "Viral video content strategy") |
 | 3.17 | 2026-12-27 | D-136: Decision Desk Dec 27 night: P-045 to P-048 schedule trims, P-049 free pages live, P-050 GBL TikTok 7-8 s line in Part 4, P-052 contact details replaced by labels, P-053/MSL-FB-1 hand-over note | Digital CEO (D-110) |
 | 3.16 | 2026-12-27 | D-135: current channel list, GTA 6 Moments removed; one live animation look allowed on Glow & Brow Lab (not Facebook) | David, Dec 27 6:59 PM |
 | 3.15 | 2026-12-27 | D-134: no new cartoons on any channel; cartoon formats, prompts and lessons removed or put back to testing | David, Dec 27 5:16 PM (relayed from his project "amazon") |

@@ -31,5 +31,5 @@ def main(page, part, out):
     subprocess.run([sys.executable, f'{b.ROOT}/system/story/make_music_bed.py', f'{T}/m.wav', '20'], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{T}/l.txt', '-i', f'{T}/m.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', out], check=True)
 if __name__ == '__main__':
-    sys.exit('STOP (D-134): this cuts reels from our cartoon duels, and no new cartoons are made on any channel. Finished files stay.')
+    sys.exit('STOP: this cuts reels from duels that are on hold since Dec 27 2026. Finished files stay. New 3-D videos follow system/agency/LIVE_ANIMATION.md (D-137).')
     main(sys.argv[1], int(sys.argv[2]), sys.argv[3])

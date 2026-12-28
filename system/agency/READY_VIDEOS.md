@@ -63,7 +63,7 @@ The old plain bed (GBL_X08, GBL_X17, MSL_J01, MSL_F02 under Ray's laughter) has 
 | [CEC_F04](https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/loud/CEC_F04_loud.mp4) | 10.0 s | Heavy legs after a long sit on the sofa | Never | None now | The page now covers scams, so this is off topic. Kept in reserve. |
 
 ## Looked at and left out
-- **Cartoons:** on hold (D-134), never deleted. 34 of the 39 quiet files from Dec 20 to 22 are cartoons.
+- **Cartoons:** on hold, never deleted. New 3-D brain videos are allowed since Dec 28 (D-137), but these held files stay held. 34 of the 39 quiet files from Dec 20 to 22 are cartoons.
 - **Christmas and New Year themes:** GBL_F01, R30 to R32, R37, R40 to R42, R48, X07, X09, X13. MSL_F01, F05, F07, R21, R28, X17.
 - **Too close to what a paid plan teaches, or shows its old keyword:** MSL_F03, J02, X18, R20, R29, X02, X09, X14, JB15, JB16, T01, T02. CEC_E01, T01, F01, F02, X06.
 - **Ads and product videos:** the NAD+, creatine and brow stamp ads.
