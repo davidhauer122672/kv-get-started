@@ -52,7 +52,7 @@ force reach their new owners, the six open faults keep their dates. Off again: e
 
 ## If approved (done by the project that filed this, after the Desk and the audit have finished)
 ```
-git tag staff-83-before && git push origin staff-83-before
+# last commit with the 83 staff files: 08f8be4 (the tag push was refused by GitHub access here, so the commit number is the way back)
 git fetch origin staffing-12-seats && git merge --no-ff FETCH_HEAD
 python3 system/agency/staffing.py on
 python3 system/agency/build_agency.py --check && python3 system/agency/audit_run.py && python3 system/brain/compendium_check.py
