@@ -14,3 +14,4 @@ SOP version: v1 (2026-12-08). Framework: ../BOT_FRAMEWORK.md
 (none)
 - 2026-12-14 (Monday grading, morning plan): grade B. no undated candidate found, 0 run-log entries.
 - 2026-12-21 (Monday grading, morning plan): grade B. spy candidates dated; several spy runs blocked (no browser in cloud); 0 run-log entries.
+- 2026-12-28 (improvement shift 03:13 ET, Research Desk seat): formats_check --write: usable TOP beauty 24, health_msl 56, health_cec 1, animated_comparison 0 (D-134), transplant 6, nad_dfy 3, longform 3. Expiry look-ahead to Dec 30: beauty 22, health_msl 43, longform **0** (LF-B/D/F all expire Dec 29). Dedupe by reel shortcode over formats_library: 344 shortcodes, 12 multi-entry, all known SPY+VH pairs and S3/S3C twins (down from 14), 0 new duplicates. No candidate lesson.

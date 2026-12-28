@@ -3628,3 +3628,12 @@ measurement, David's Story, and catching keyword comments. No new spend, no cart
 Week targets (from approved proposals, goals only): 0 team feed posts outside 6 PM-6 AM ET; 0 paid-plan lines written out in a post;
 first BROWS comment from a team post by Jan 4; MSL IG followers 89 -> 100; MSL YT subs 8 -> 15 by Jan 3; David Story panels >= 20 views and net follows positive.
 Credits (T-05 split is Monday's job): Higgsfield 0 Coastalkey, Flow only for David's Story (about 144 a day at the Dec 27 recipe) inside lane B; no budget increase.
+
+## Improvement shift 2026-12-28 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:15 UTC, 59 min before start)
+From tonight the Marketing team books the MSL and GBL feeds, so the queue is empty (`qa_check --queue` 0 items) and the checks moved to what is actually booked in Buffer (read only).
+1. Quality Gate (ck-qac-mgr): Buffer preflight for the nights of Dec 28 and 29. 10 of 10 scheduled posts pass. 4 drafts would break a rule if someone scheduled them: GBL TT 10.0 s (D-125.4), a GBL TT 7-image draft, a GBL IG carousel (G3), and a GBL FB 31.4 s video whose avatar is unconfirmed (D-125.3). Older Coastalkey drafts share nights with scheduled Marketing posts. Written to growth_room/handoff/GR05_buffer_preflight_dec28-29.md. Nothing in Buffer edited (D-116 (2)).
+2. Captions (MSL Showrunner, caption duty): GR04 TikTok A got a follow line (D-077) and the closing line; caption B got the closing line. 4 of 4 pass the qa text rules now. No 7-day repeats.
+3. Research Desk: formats_check --write (beauty 24, health_msl 56, health_cec 1, animated 0, transplant 6, nad_dfy 3, longform 3). By Dec 30, longform is at **0** (LF-B/D/F expire Dec 29), health_msl 43 and beauty 22. Dedupe: 0 new duplicates (12 known pairs).
+4. Reusable asset: `system/ops/buffer_preflight.py`, which reads saved Buffer list_posts pages and prints the rule flags per booked post. Read only.
+5. Validation: qa_check --queue 0 items, 0 BLOCK; formats_check --write; compendium in sync.
+For the evening review: 2 candidate lessons (ck-qac-mgr: preflight Buffer, not just the queue; caption duty: run the qa text rules on handoff captions). Longform refs need refreshing before Dec 30 if any long form is planned. 0 credits.

@@ -11,7 +11,7 @@ For the Marketing Producer. Use, change or skip. Both are tests, not proven winn
 | 10 to 12.5 s | Phone turned face-down, Joan upright under the same clock | Phone down |
 
 Label the whole time: "Joan · AI character". Music only.
-- **TikTok:** Tired by 3pm? 😴 Four small things, no coffee. What gets you past 3pm? AI-generated video. #over50 #afternoonslump #dailyhabits
+- **TikTok:** Tired by 3pm? 😴 Four small things, no coffee. What gets you past 3pm? Follow for one small habit a day. AI-generated video. #over50 #afternoonslump #dailyhabits General education, not medical advice.
 - **Instagram:** Tired by 3pm? 😴 Water, daylight, a short walk, phone down. Which one do you skip? Follow for one small habit a day. AI-generated video. #usa #womenover50 #dailyhabits. General education, not medical advice.
 - **Facebook:** What gets you past 3pm? Water, daylight, a short walk, or something else? AI-generated video. General education, not medical advice.
 
@@ -28,7 +28,8 @@ Pattern from two reels of Dec 27 (LESSONS session 4): food already moving in the
 | 18 to 24 s | Takeout box on the left, her bowl on the right, she slides the bowl forward | "So: takeout, or this?" |
 
 Last line on screen: "What's your too-tired dinner?" One ask only.
-- **Caption:** Too tired to cook tonight? 🍜 One pan, plain spaghetti, whatever is left in the drawer. What's your too-tired dinner? Follow for one easy evening idea a night. AI-generated video; our host is an AI character. #usa #womenover50 #easydinner
+- **Caption:** Too tired to cook tonight? 🍜 One pan, plain spaghetti, whatever is left in the drawer. What's your too-tired dinner? Follow for one easy evening idea a night. AI-generated video; our host is an AI character. #usa #womenover50 #easydinner General education, not medical advice.
 
 No health, weight or sleep claim, no brand on the box, no "comment a word" ask (no keyword of ours fits).
+QA note (improvement shift Dec 28, 03:13 ET): TikTok caption A gained the follow line TikTok needs (D-077); TikTok A and caption B gained the closing line every Mind & Sleep caption ends with. Words otherwise unchanged; checked for banned words, prices and spoken ages: none. No hook repeats the last 7 days of Buffer posts on MSL channels.
 **Answer:** (Marketing team: TAKEN, RETURNED or NO)
