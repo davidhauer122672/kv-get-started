@@ -63,6 +63,19 @@ python3 system/agency/build_agency.py --check && python3 system/agency/audit_run
 Keep it if slots filled and first-time passes (Marketing team's reports) are no lower than the week before and more seats have a PASS or FAIL than were judged under
 the old staff. Undo it if either number falls, or if a rule of David's was missed because its duty had moved.
 
+### The week before, for comparison (counted by the Marketing team, received Dec 28, 2026)
+Its own channels, Dec 21 to 27. Dec 21 and 22 are not counted, because its plan began Dec 23.
+| measure | week before | note |
+|---|---|---|
+| Slots filled (one channel at one evening time, shown as sent in Buffer) | 60 of 61 (98%) | the miss: calf raises, Dec 27 |
+| Passed the 4:41 AM ET audit first time | 60 of 68 (88%) | all 8 fails on Dec 27: five Facebook versions without a presenter, and "strays" for a regrowth claim on three channels |
+| Finished file ready 48 hours ahead | 30 of 32 on the morning of Dec 28 | extra measure, no earlier week to compare; it does not decide the verdict |
+
+**How the approved mark is read (written Dec 28, before any result).** The mark above stays as approved: a fall in either number points to undoing it.
+Slots filled is almost at its ceiling, so it can show harm but hardly any gain. Cartoons ended on Dec 27, which can cause fails whatever the staffing.
+So on Jan 4 list the reason for every fail and give first-time passes twice: with all fails, and without those caused only by the cartoon rule.
+If the two readings disagree, tell David both, say which one was followed and why.
+
 ## Extra step on install night: move the orders (added Dec 27, 2026, 7:15 PM ET)
 Only after the seats are ON:
 1. `git mv system/growth_room/ORDERS.md system/growth_room/handoff/ORDERS.md`. The old path keeps a short pointer to the new one.
