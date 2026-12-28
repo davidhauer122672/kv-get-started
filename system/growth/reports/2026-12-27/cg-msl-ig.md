@@ -24,3 +24,6 @@ G-20261227-MSL-IG-4 | REVENUE (funnel count, third ask) | The DM agent creates s
 G-20261227-MSL-IG-5 | GROWTH (Stories baseline, measurement only) | At +12 h, read tonight's MSL IG Story (Buffer 6b31a52bc8ad0866e05dbe24, 12 s video, 23:49 UTC Dec 27) and MSL_S1226 (diary re-share, Dec 26): viewers, replies and exits, if Windsor's story fields return them. Write both numbers in the hand-over as the Stories baseline the team starts from. No new Story from Coastalkey; the held cartoon-still poll stays held | why: we have no graded MSL IG Story yet (IG-5 held, IG-4 Dec 25 partly done). The team takes over with no Stories number to beat | target: both Stories logged by Dec 28 noon ET; stretch: a Story with >= 10 viewers and >= 1 reply | effort: S | risk: none (read-only) | Compendium D-125 (2) and (5), D-134, D-116 (1) | implementer: Brain (Windsor read) -> handoff | STATUS: BRAIN-OK (measurement only)
 
 Ask of David: none.
+
+## CEO T-03 ruling (2026-12-27 evening)
+- G-20261227-MSL-IG-4: REJECTED as already done: step 2 created system/metrics/msl_ig_diary_dms.csv from dm_log.csv tonight. Nothing more to approve.

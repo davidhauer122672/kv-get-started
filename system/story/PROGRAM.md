@@ -95,6 +95,19 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Next run
 Any brief dated before Dec 27 2026 is void.
 
+### Brief for Mon Dec 28 (CEO evening T-11, Dec 27; Monday theme "what is playing on the channels this week")
+Day 11 (Dec 27) passed every check and was posted at 6:30 PM ET with no stills. Monday must not repeat its 200,708 or 6,862 lines.
+- Panel 1 (hook, our strongest new true fact): "Our brow TikToks are now 7 to 8 seconds. Here's why." The proof is the 7.6 s
+  "Brows gone by lunch?" TikTok: 24.2% watched to the end, our best hold on Glow & Brow Lab TikTok (Growth Council read, Dec 27).
+  Re-read it in Windsor tiktok_organic on the day. If the number changed, say the new one, rounded down. If it can't be read, open on the
+  Mind & Sleep Lab sit-to-stand Short (1,015 views in its first day) instead.
+- Panel 2 (what is playing this week, by name): Glow & Brow Lab, one 7-8 second brow fix a night on TikTok. Mind & Sleep Lab, one easy
+  move a day on YouTube. The Catch After 50, new on Facebook. Show a realistic clip of ours in the inset (no cartoon, no Nubbin & Tock).
+- Panel 3 (one soft ask): "Follow Glow & Brow Lab on TikTok and watch the 7-second test." No offer card (none is live on TikTok under
+  1,000 followers). No paid plan.
+- Rules as at the top: his own voice, avatar on video every panel, a new light outfit (not the white linen shirt), text along the bottom,
+  AI label on, 6 PM-6 AM ET. No good video means no Story.
+
 > **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens davidhauer122672@gmail.com (PRO). Confirm the account menu email before generating.
 David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
 David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.

@@ -25,3 +25,6 @@ Taste and design decisions (D-126/D-127, for the Studio review):
 - Left out: a carousel proposal (carousels 10-17 views) and any Coastalkey feed slot (we have none from Dec 28).
 
 Ask of David: none.
+
+## CEO T-03 ruling (2026-12-27 evening)
+- G-20261227-GBL-IG-1: REJECTED. It needs a new Higgsfield render while Coastalkey is at 0 generations to the January reset (D-119 P-040, balance 0.33), and the Marketing team leads the GBL feed from Dec 28 (D-125 (7)). Re-propose in January as hand-over input (a script and shot list for the team), not as a Coastalkey render.

@@ -3611,3 +3611,20 @@ Follows per 1k: MSL IG -4.9 (net), all others 0.0. Keyword comments 0; keyword D
 **Tests:** no running A/B (ab_score 0 pairs). Kids cells noise, no verdict. **G5 (0 credits, Higgsfield 0.33):** no open channel-night; brief kept: 'Brows gone by lunch?' one-change remake, realistic woman, follow line at the end (Marketing ran a near copy today; read it at 24 h first).
 **Sunday money path:** checklist images 200 on raw.githubusercontent (WINDDOWN, BROWS, RADIANT, UNWIND); Amazon, Solae and jsdelivr refused by this run's network (unverified, tags present); YOUTH has no recorded DM link (3rd Sunday); EverSell 19:37 read: 0 trigger DMs; no hold set. **Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended).
 **Proposals to the Decision Desk:** P-053 (D-125.2 reminder line in the Dec 28 hand-over files).
+
+## Week of Dec 28 - Jan 3: themes, format mix, priorities (CEO T-06, set Sun Dec 27 21:4x ET; inside Compendium v3.16, D-125 to D-135)
+The Marketing team runs the MSL and GBL feeds (and The Catch on the CEC Page) from Dec 28 (D-125 (7)). Coastalkey makes no feed post there.
+Higgsfield is at 0 Coastalkey generations to the January reset (balance 0.33, D-119). So Coastalkey's week is hand-over input,
+measurement, David's Story, and catching keyword comments. No new spend, no cartoons (D-134), feed/Story/Threads only 6 PM-6 AM ET.
+| day | Coastalkey hand-over input to the team (use or ignore) | measurement (owner) | David Story (PROGRAM.md, D-133) |
+|---|---|---|---|
+| Mon 28 | MSL IG "Day 1 plan" (G-20261227-MSL-IG-1); GBL "Comment BROWS" lines (GBL-IG-4, GBL-FB-3) | Monday tables: GBL FB, GBL TT length band (GBL-TT-3), MSL YT families after the 03:00 quota reset (MSL-YT-3) | what is playing this week (7-8 s brow test) |
+| Tue 29 | MSL TT frame-1 rule + 2 Joan briefs (MSL-TT-1) | CEC Catch +24/48 h unique viewers (CEC-FB-1, CEC-FB-3) | one hook technique |
+| Wed 30 | MSL FB realistic side-by-side series (MSL-FB-2, L-030 4 a side) | subs per 1,000 views on One Move (MSL-YT-4) | one win with its live number |
+| Thu 31 | MSL FB spy formats (MSL-FB-4), GBL FB Marisol side-by-side (GBL-FB-4) | Dec 31 booked reads | one tool and how we use it |
+| Fri Jan 1 | none new (holiday, read only) | GBL FB breakout +7 d | one of our videos taken apart |
+| Sat Jan 2 | none new | Story net follows per day (DAVID-FB-5 snapshot fix) | a lesson from a flop |
+| Sun Jan 3 | week review | team week-1 medians vs targets | the week in numbers |
+Week targets (from approved proposals, goals only): 0 team feed posts outside 6 PM-6 AM ET; 0 paid-plan lines written out in a post;
+first BROWS comment from a team post by Jan 4; MSL IG followers 89 -> 100; MSL YT subs 8 -> 15 by Jan 3; David Story panels >= 20 views and net follows positive.
+Credits (T-05 split is Monday's job): Higgsfield 0 Coastalkey, Flow only for David's Story (about 144 a day at the Dec 27 recipe) inside lane B; no budget increase.
