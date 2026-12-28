@@ -44,7 +44,8 @@ Make two stills with the same cast line, setting and framing; only the action an
 | T10 slow (CEC) | Photorealistic phone photo, vertical. A woman, 66, long white hair in a single braid, soft cream knit sweater, sits in an armchair by a window at dusk with a reading lamp on, an open book in her lap and a warm mug of caffeine-free tea, one battery candle glowing, phone charging across the room. Peaceful smile, amber light. Subject in the center. No text, no logos. | CEC_K01 |
 
 ## A01 cartoon comparison: RETIRED Dec 27 2026
-No new cartoons on any channel (David, D-134). Its prompts are removed; git history keeps them.
+No cartoons on any channel (David, D-134). Its prompts are removed; git history keeps them. One look is allowed for Glow & Brow Lab: the
+lifelike eyebrow characters (D-135), with its prompt in `system/agency/LIVE_ANIMATION.md`.
 
 ## Results
 - Dec 10 production (Dec 11 items): 18 stills + 18 clips, 36/36 first-try usable (ledger 2026-12-11).

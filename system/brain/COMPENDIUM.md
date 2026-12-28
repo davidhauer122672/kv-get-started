@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.15, 2026-12-27) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.16, 2026-12-27) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -40,6 +40,10 @@
 >    drawn figures. Comparisons stay when they use realistic people or real objects. This wins over D-092, D-109 C1, every A01 and "duel"
 >    line, and the earlier yes to cartoons on Facebook. Numbers earned by cartoons are leads, not proof, for realistic videos.
 >    Finished cartoon posts are held, never deleted (David, 5:29 PM ET: "Pull them all").
+> 14. D-135 (David, Dec 27 2026, 6:59 PM ET: "GTA 6 Moments is no longer a channel." and "Only live avatar videos and live animations like
+>    the winning glowandbrowlab 200,000 view type."): (a) the channel list is the table in Part 1; no GTA 6 work anywhere, and D-091 and
+>    every GTA line below are history. (b) One animated look is allowed again: the lifelike eyebrow characters of GBL_A01, on Glow & Brow
+>    Lab only, never on Facebook (`system/agency/LIVE_ANIMATION.md`). It narrows item 13; every other cartoon stays banned.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
@@ -191,11 +195,11 @@ working detail; **where any file, skill, prompt or habit disagrees with this Com
 ## Part 1. Studio, pages and channels
 | page | category | promise | channels |
 |---|---|---|---|
-| Mind & Sleep Lab (MSL) | health | better evenings and energy after 50, research-first | Instagram, Facebook, TikTok, YouTube |
-| Glow & Brow Lab (GBL) | beauty | easy beauty that works with your age | Instagram, Facebook, TikTok, YouTube |
+| Mind & Sleep Lab (MSL) | health | better evenings and energy after 50, research-first | Instagram, Facebook, TikTok, YouTube, Threads |
+| Glow & Brow Lab (GBL) | beauty | easy beauty that works with your age | Instagram, Facebook, TikTok (7 to 8 s only) |
 | Calm Evening Club (CEC) | health | slow, calm evenings, Facebook community | Facebook |
-| Nubbin & Tock (kids) | family cartoon | a cozy new cartoon every day (D-088) | YouTube (ex-Glow & Brow Lab YouTube); more channels only by D-090 with David's yes |
-9 channels in total; since D-088 the ex-GBL YouTube channel runs Nubbin & Tock kids skits (1 a day, skill `ck-kids-skits`, `../kids/PLAN.md`), so the adult grid is 24 posts + 1 skit. D-091 (Dec 14, David): the Calm Evening Club Facebook page is changing to GTA 6 clips from paid clipping campaigns (skill `ck-gta6-clipping`, `../clipping/`); setup pending David's answers on spend, paid platforms and page name. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
+| Nubbin & Tock (kids) | STOPPED (D-122) | nothing is made or posted | YouTube (ex-Glow & Brow Lab YouTube), unused |
+Channels checked in Buffer and Windsor Dec 27 2026 (D-135). GTA 6 Moments is not a channel any more. History, no longer in force: since D-088 the ex-GBL YouTube channel runs Nubbin & Tock kids skits (1 a day, skill `ck-kids-skits`, `../kids/PLAN.md`), so the adult grid is 24 posts + 1 skit. D-091 (Dec 14, David): the Calm Evening Club Facebook page is changing to GTA 6 clips from paid clipping campaigns (skill `ck-gta6-clipping`, `../clipping/`); setup pending David's answers on spend, paid platforms and page name. New pages or channels only with David's approval; each new channel takes the Part 2 rule.
 Identity that never changes per page: promise, cast (Part 5), keywords (Part 8), labels. Brand colours only on our
 own graphics: MSL navy #1F2A44 / gold #F2B05E, GBL blush #F4C7C3 / gold #C9A227, CEC amber #D9822B / sage #8FA98A.
 
@@ -391,7 +395,7 @@ starts #ad, carries the doctor line and the FDA line, ends with the education li
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
 | GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
-| CEC | UNWIND | calm evening checklist + disclosed magnesium link | PAUSED Dec 22 (D-116 (3)): Page is GTA 6 Moments / dormant hold; not offered; Meta toggle paused by T-16 |
+| CEC | UNWIND | calm evening checklist + disclosed magnesium link | PAUSED Dec 22 (D-116 (3)): Page is Calm Evening Club again, UNWIND still paused; not offered; Meta toggle paused by T-16 |
 | MSL | STRONG | free 5-Minute Strength Routine, then (on YES) the disclosed ArtNaturals Creatine Gummies link | live (EverSell, Instagram; D-085) |
 Checklist standard (D-031, SRC-006): every keyword checklist is named in the MAGIC shape (number + interval + goal + who,
 e.g. "The 7-Night Wind-Down Checklist for Women Over 50") and ends with an easy way to ask for more ("week 2"), sent
@@ -605,6 +609,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.16 | 2026-12-27 | D-135: current channel list, GTA 6 Moments removed; one live animation look allowed on Glow & Brow Lab (not Facebook) | David, Dec 27 6:59 PM |
 | 3.15 | 2026-12-27 | D-134: no new cartoons on any channel; cartoon formats, prompts and lessons removed or put back to testing | David, Dec 27 5:16 PM (relayed from his project "amazon") |
 | 3.13 | 2026-12-27 | D-132: 12 working seats and 3 auditors, one inbox, seven working rules; in force once installed the same night | David, Dec 27 4:48 PM |
 | 3.12 | 2026-12-27 | D-131: audit team of 11 for all 83 agents, run by the Digital CEO in the nightly Decision Desk; one lesson list with owner, check and review day; sound level checked before queueing | David, Dec 27 12:50 PM |

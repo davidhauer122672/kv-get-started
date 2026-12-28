@@ -54,8 +54,8 @@ def check(it):
     for k in ('id', 'page', 'category', 'date', 'slot', 'caption', 'platforms'):
         if not it.get(k): E.append(f'missing {k}')
     if page not in ('MSL', 'GBL', 'CEC', 'sleep', 'glow', 'NT'): E.append(f'unknown page {page}')
-    if page == 'CEC' and cat != 'gta6' and str(it.get('date', '')) >= '2026-12-15':
-        E.append('D-091: CEC Facebook is now GTA 6 Moments; only category gta6 clips (skill ck-gta6-clipping) may be queued')
+    if cat == 'gta6' and str(it.get('date', '')) >= '2026-12-27':
+        E.append('D-135: GTA 6 Moments is no longer a channel; no GTA 6 clips')
     if page == 'NT':  # D-088 Nubbin & Tock kids channel (YouTube only, Made for Kids, no selling)
         if channels(it) != ['youtube'] and not it.get('d090_recut'): E.append('NT: kids episodes post on YouTube only (re-cuts need a D-090 changeover)')
         if channels(it) == ['youtube'] and it.get('made_for_kids') is not True: E.append('NT: made_for_kids must be true')
@@ -134,7 +134,8 @@ def check(it):
     elif fun == 'bottom' and not it.get('ad') and not it.get('affiliate') and (it.get('date') or '') < D109: W.append('bottom-funnel item has no offer (ad/affiliate)')
     fid = it.get('format_id')
     old_cartoon = fid in CARTOON and str(it.get('date') or '') < no_cartoons.SINCE  # made before D-134: judged as before
-    if fid in CARTOON and not old_cartoon: E.append(f'D-134: format_id {fid} is a cartoon; no new cartoons on any channel')
+    live = fid == 'A01' and no_cartoons.is_live_animation(it)  # D-135: the one allowed animated look, Glow & Brow Lab, not Facebook
+    if fid in CARTOON and not old_cartoon and not live: E.append(f'D-134: format_id {fid} is a cartoon; no cartoons on any channel (allowed look: system/agency/LIVE_ANIMATION.md)')
     if fid is None: W.append('no format_id (TOP FORMATS ONLY: required for new items)')
     elif page == 'NT': pass  # D-088: our own original series, judged by its own scoreboard
     elif fid in CARTOON: pass

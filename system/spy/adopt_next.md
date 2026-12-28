@@ -3,7 +3,8 @@ The next production run builds the top item that fits its channel, then deletes 
 night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are at the bottom; their full text is in adopt_next_archive_2026-12-27.md.
 
 ## Every idea on this list must
-- **Show realistic people or real objects.** No cartoons on any channel (David, Dec 27 2026, D-134).
+- **Show realistic people or real objects**, or, on Glow & Brow Lab only and not on Facebook, the live eyebrow animation of our 200,000-view video
+  (system/agency/LIVE_ANIMATION.md). No other cartoons on any channel (David, Dec 27 2026, D-134, D-135).
 - **Fit its channel's length.** Glow & Brow Lab TikTok: 7 to 8 s, nothing else. Other channels: as short as the idea allows.
 - **Move.** Avatar or movement video, a visible change every 3 to 4 s, hook in the first 2 s, captions of 2 to 3 words, a clear ask at the end.
 - **Keep ages out of spoken lines.** A name label with "AI character" is fine; "58 and these are my..." is not (Part 5.2).

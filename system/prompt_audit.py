@@ -55,8 +55,9 @@ def risky(rx, text):
         if not re.search(r'\b(no|not|without|never|nothing|free of)\b[^.]*$', before): return True
     return False
 
-def cartoon(text):
-    """D-134: the prompt asks for a cartoon look ("no cartoon look" is fine)."""
+def cartoon(text, live=False):
+    """D-134: the prompt asks for a cartoon look ("no cartoon look" is fine). live: the one look D-135 allows; it must show eyebrows."""
+    if live: return risky(no_cartoons.LIVE_BLOCK, text) or (risky(no_cartoons.WORDS, text) and not re.search(r'\beyebrows?\b', text or '', re.I))
     return risky(no_cartoons.WORDS, text)
 
 def words(s): return len(re.findall(r"[A-Za-z0-9+']+", s or ''))
@@ -64,6 +65,7 @@ def sha(s): return hashlib.sha256((s or '').strip().encode()).hexdigest()
 
 def audit(p):
     block, fix, info = [], [], []
+    live = no_cartoons.is_live_animation(p)  # D-135
     clips, speed = p.get('clips', []), float(p.get('speed') or 1.0)
     if not clips: block.append('no clips in packet')
     pain, sol = (p.get('pain_point') or '').strip(), (p.get('solution') or '').strip()
@@ -108,13 +110,13 @@ def audit(p):
         for rx, why in BLOCK_TERMS:
             for field, txt in (('line', line), ('on_screen', c.get('on_screen', '')), ('prompt', prompt)):
                 if re.search(rx, txt or '', re.I): block.append(f'clip {n} {field}: {why} ("{re.search(rx, txt, re.I).group(0)}")')
-        if cartoon(prompt): block.append(f'clip {n}: asks for a cartoon; no new cartoons on any channel (D-134)')
+        if cartoon(prompt, live): block.append(f'clip {n}: asks for a cartoon; no new cartoons on any channel (D-134)')
         for rx, why in RISK_TERMS:
             if risky(rx, prompt): fix.append(f'clip {n}: {why}')
         if SUPP.search(line + ' ' + (c.get('on_screen') or '')) and '#ad' not in (c.get('on_screen') or '').lower() and c.get('role') in ('product', 'soft_cta'):
             fix.append(f'clip {n}: supplement line without #ad on screen')
     for s in p.get('stills', []):
-        if cartoon(s.get('prompt', '')): block.append(f'still {s.get("n")}: asks for a cartoon; no new cartoons on any channel (D-134)')
+        if cartoon(s.get('prompt', ''), live): block.append(f'still {s.get("n")}: asks for a cartoon; no new cartoons on any channel (D-134)')
         for rx, why in BLOCK_TERMS:
             if re.search(rx, s.get('prompt', ''), re.I): fix.append(f'still {s.get("n")}: {why}')
         for rx, why in RISK_TERMS:

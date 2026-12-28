@@ -1,8 +1,9 @@
 ---
 name: ck-gta6-clipping
-description: Coastalkey GTA 6 clipping method (Jamie Hudson reel, SRC-013, Dec 14 2026) rebuilt for paid clipping campaigns. Use when finding GTA 6 campaigns, cutting clips in Ssemble, posting them, or reporting clip earnings for the Calm Evening Club changeover.
+description: STOPPED by David Dec 27 2026 (D-135, GTA 6 Moments is no longer a channel), do not use. Coastalkey GTA 6 clipping method (Jamie Hudson reel, SRC-013, Dec 14 2026) rebuilt for paid clipping campaigns. Use when finding GTA 6 campaigns, cutting clips in Ssemble, posting them, or reporting clip earnings for the Calm Evening Club changeover.
 ---
-# GTA 6 clipping (Jamie Hudson method, paid-campaign version)
+# GTA 6 clipping: STOPPED (D-135, David, Dec 27 2026: "GTA 6 Moments is no longer a channel.")
+Kept as a record. Find, cut, post and report nothing from this file.
 
 ## Source (SRC-013)
 Jamie Hudson reel facebook.com/reel/1546172844229425 (59 s, Dec 2026; 208 likes, 110 comments). His 7 steps:

@@ -3,7 +3,7 @@
 Usage: python3 system/fb_links.py [--from YYYY-MM-DD] [--write]
 Adds the matching product block to each Facebook item dated >= --from (default today, NY) that is not posted yet and has
 no product yet. Dry run unless --write. Idempotent (marker: 'affiliate link'). Items already carrying an offer
-(ad/affiliate, e.g. the JL1 creatine arm) are left alone. CEC (GTA 6, D-091) and NT (kids) are never touched.
+(ad/affiliate, e.g. the JL1 creatine arm) are left alone. CEC and NT (kids) are never touched.
 
 Product match (pain must match product, SRC-016 K05):
   GBL brow posts  -> Solae Eyebrow Stamp Kit (approved fact 6.2)
