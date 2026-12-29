@@ -103,3 +103,31 @@ Most comments on all three are likely the recipe keyword, not talk. We have no r
 Only about 6 seconds of the first and stills of the others were looked at, without sound.
 **Rejected from the coaches:** removing the AI wording from the profile or caption; an AI character saying what it takes every morning; selling the product from the first second.
 **Not known:** whether food reels bring brow or sleep buyers.
+
+## Session 5, 2026-12-29
+**Studied:** 11 coach review videos (transcripts); the lesson intake had read the 5 newest, so all 16 are covered. Stamp for next time: after
+Dec 28 23:48 UTC. Lesson spaces: one new post (nail pen launch), already in SRC-026. ViralHunter: 3,359 videos of the last 7 days, searched by word (instead, swap, brow, sleep, dinner,
+over 50, 2027) at 3x or more; 4 opened on Instagram.
+
+**Took from the coaches**
+1. A small page needs videos that only bring people in. Selling comes after there is traffic.
+2. The on-screen line should make one clear promise with a number or a person in it. A vague line loses to it.
+3. If the point is a visible change, both sides must be shown. Perfect skin or brows from the first second prove nothing.
+4. Say the problem first and the ingredient later, if at all.
+5. "Read the caption" belongs about 3 to 4 seconds in, or 3 seconds before the end, not only on the last frame.
+6. Copy the text size and place of the video that worked: a little above the middle, with air between the lines, never over the face.
+
+**Took from our own numbers**
+7. The two 3-D character duels of Dec 28 were the best reels of the night on both Instagram pages (219 and 204). Now test T6.
+8. A promise we cannot keep is worse than no promise. "Comment PEN for the link" runs on TikTok, where we have no link and no one reading messages (GR06).
+
+**3 viral references (ViralHunter numbers, comments read on Instagram Dec 29; all labeled AI there)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| herdigitalmaya, instagram.com/p/DhbKe9IOe37 | 1.2M views, over 99x normal, 0.07 comments per 1k, 3,737 sends, 2 days old | A true side by side: the same woman as "2026" and "2027" in one frame. Ours: GR07, with everyday choices | Injury and heartbreak picture; selling a course. It fails our comment bar, so we take the shape and add a question |
+| beautyresetwithclaire, instagram.com/p/DhXXa7pN46z | 16,500 views, 3.9x, 3.5 per 1k, 3 days old | One easy march "before bed tonight", moving from the first frame. Same move as our own Short of Dec 28 | "I take" a supplement said by an AI person; the energy claim; a gym, when the caption says no gym |
+| anna.lee.ageless, instagram.com/p/DhPOP_tBBKy | 192,400 views, 58.1x, 1.5 per 1k, 1,550 sends, 1 week old | Two forks mashing food right at the lens, one odd pair (potato with avocado), 3 words at a time with one in color | "Comment YES if you're over 50" (bait) and the supplement link behind it |
+Also seen: deb_attracts, instagram.com/p/DhWE0FIxXz_, 267,100 views, 26.8x, 0.4 per 1k: a family walking into the new year. Rejected: made-up family ages and a supplement.
+**No swap reel passed both bars this week:** "swap" gave 0 results at 3x or more, and "instead" gave 7, none for our audience. The search reads captions only. Most comments on the second and third are one keyword, not talk.
+**Rejected from the coaches:** an AI character saying a cream worked for months or that it takes a product every morning; an invented doctor in the family; dropping the reason and only teasing.
+**Not known:** whether the PEN reply works on Instagram; whether the 2 visits to the free chair page came from viewers. Reels were seen as stills, without sound.

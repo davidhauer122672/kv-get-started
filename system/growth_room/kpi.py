@@ -19,8 +19,8 @@ def followers(today):
         if v == 0 and last.get(k, 0) > 0: continue            # data gap, not a loss
         last[k] = v
         if r[0] <= cut: base[k] = v
-    new = [k for k in last if k not in base]
-    return sum(last.values()), sum(last.values()) - sum(base.values()) if not new else 'unknown', last
+    # a channel first counted inside the 7 days has no start value: leave it out of the change (still in the total)
+    return sum(last.values()), sum(last[k] - base[k] for k in base) if base else 'unknown', last
 def main():
     a = argparse.ArgumentParser(); a.add_argument('--ig'); a.add_argument('--fb')
     for x in ('visits', 'checkouts', 'sales'): a.add_argument('--' + x, default='unknown')

@@ -30,3 +30,6 @@ Affiliate dashboard (ViralHunter, Amazon US, updated Dec 24): 0 clicks, 0 purcha
 
 **Sales page, Dec 28:** all page views logged on Dec 27: picks 4 (2 with the YouTube tag), brow plan 3, free pages 2, thank-you pages 4, checkout clicks 0. Most carry no
 tag and fall on the day new pages were put online, so they may be our own checks. Real visits are "unknown" in kpi.csv, not 0 and not 9.
+
+**Sales page, Dec 29:** Dec 28 shows 3 views (free chair page 2 with the YouTube tag, brow plan 1 without a tag) and 0 checkout clicks. Not known if they are viewers or our own checks, so "unknown" again (board G20).
+Amazon links in the affiliate dashboard: 0 clicks and 0 sales, all time, data to Dec 27. From tonight kpi.py leaves a newly added channel out of "net followers" (The Catch on Instagram joined Dec 28 with 0), so the change stays readable.
