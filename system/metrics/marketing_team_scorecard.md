@@ -143,3 +143,25 @@ Tally (adding tonight's Dec 26 24 h verdicts only: +2 OVER, +1 NEAR, +6 UNDER): 
 | One Move | toe raise x2, calf raise (Dec 27-28) | no data | no data | no data |
 | Psalm story | Psalm 23, Psalm 90 | 14 / 0 (too young) | no data | no data |
 Ref: ~1.1 subs / 1k views Dec 17-23; channel 8 subs (YPP 8/500), 0 gained since Dec 20 at the last Windsor read.
+
+
+## Read 2026-12-28 (evening review 21:13 ET; Buffer includeMetrics ~02:20 UTC Dec 29, Windsor IG/FB)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 25 19:00 | MKT_MSL_FR1225 | **reel (Fridge raid at 11 PM)** | MSL IG / FB / TT | **1,231** / 272 / 129 | 8.6 / - / 6.2 | - | ~74 | 409 / 230 | **WINNER holds: IG 3.0x, FB 1.18x** (3-day) |
+| Dec 25 19:01 | MKT_MSL_SU1225_YO | **Short (sit-to-stand, One Move)** | MSL YT | **1,241** / 8 likes | - | - | ~74 | - | best MSL Short ever (3-day) |
+| Dec 25 19:30 | MKT_GBL_MD1225 | reel (Mom vs daughter) | GBL IG / FB / TT | 103 / 44 / 76 | 3.3 / - / 6.8 | - | ~74 | 1,536 / 176 | FAIL (3-day) |
+| Dec 25 20:45 | MKT_MSL_BD1225 | reel (Big dinner) | MSL IG / FB / TT | 109 / 251 / 67 | 5.6 / - / 3.0 | - | ~73 | 409 / 230 | IG UNDER; FB OVER (1.09x) (3-day) |
+| Dec 25 21:15 | MKT_GBL_PM1225 | reel (Pencil mistake) | GBL IG / FB / TT | 933 / 157 / 98 | 4.7 / - / 5.2 | - | ~72 | 1,536 / 176 | IG NEAR (0.61x); FB NEAR (0.89x) (3-day) |
+| Dec 27 14:30 | MKT_GBL_BL1227A | reel re-cut (Brows gone by lunch) | GBL FB / TT | 140 / 180 | - / 4.4 | - | ~31 | 176 | FB NEAR (0.80x) |
+| Dec 27 14:45 | MKT_MSL_TH1227A | reel (Too hot to sleep A) | MSL FB / TT | 198 / 176 | - / 3.2 | - | ~31 | 230 | FB NEAR (0.86x) |
+| Dec 27 16:30 | MKT_GBL_BL1227B | reel re-cut B | GBL IG / FB | 113 / 39 | 9.5 / - | - | ~29 | 1,536 / 176 | FAIL |
+| Dec 27 16:45 | MKT_MSL_TH1227B | reel B | MSL IG / FB / TT | 227 / 17 / 66 | 6.8 / - / 2.6 | - | ~29 | 409 / 230 | IG UNDER (0.55x); FB FAIL |
+| Dec 27 17:00 / 17:30 | MKT_MSL_TR1227A/B_YO | Shorts (toe raises, One Move) | MSL YT | **605 / 375** | - | - | ~28 | - | One Move holds |
+| Dec 27 19:00 | MKT_MSL_ST1227 | reel (Stop trying to fall asleep) | MSL IG / FB / TT | 38 / 197 (1 click) / 58 | 2.9 / - / 1.3 | - | ~26 | 409 / 230 | IG FAIL; FB NEAR (0.86x) |
+| Dec 27 19:30 | MKT_GBL_HL1227 | reel (one hard line) | GBL IG / FB | 140 / 135 | 4.9 / - | - | ~26 | 1,536 / 176 | IG FAIL; FB NEAR (0.77x) |
+| Dec 27 20:45 | MKT_MSL_NV1227 | reel (Never ever 3 things after 9 PM) | MSL IG / FB / TT | 22 / 40 / 69 | 4.6 / - / 2.5 | - | ~25 | 409 / 230 | FAIL |
+| Dec 27 21:15 | MKT_GBL_MM1227 | reel (Magnifying mirror) | GBL IG / FB | 216 / 143 (1 click) | 4.0 / - | - | ~24 | 1,536 / 176 | IG FAIL (0.14x); FB NEAR (0.81x) |
+| Dec 28 16:10 / 18:15 | MKT_GBL_PN1228 | reel (nail pen, #ad, "Comment PEN") | GBL IG / FB / TT | 114 / 8 / 0 | 3.0 / - / - | - | 3-5 | - | too young; outside D-125.2 (IG/FB); off-niche |
+| Dec 28 19:00-20:30 | MKT_MSL_WU1228, MKT_GBL_NY1228, MKT_MSL_HP1228, MKT_MSL_SM1228_YO, MKT_MSL_TS1228_YO | reels/duels/Shorts | MSL/GBL | 0-133 | - | - | 1-3 | - | too young |
+Tally (adding Dec 27 24 h verdicts: +0 OVER, +5 NEAR, +9 UNDER/FAIL): 9 OVER / 13 NEAR / 40 UNDER; every OVER a reel. Dec 27 afternoon A-cuts beat the evening B-cuts on FB (140/198 vs 39/17), one day, order mixed.

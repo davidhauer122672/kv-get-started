@@ -350,3 +350,21 @@ WATCH (not a lesson)
 - 2026-12-27 · Higgsfield balance 0.33 (29.60 more off-ledger in a day; 59.67 below the 60 floor). Coastalkey 0 (D-119 (2)); 0 kids spend (D-122).
 - 2026-12-27 · Windsor YouTube quota already used up at 21:14 ET even when read first: another task spends it earlier in the day.
 - 2026-12-27 · Keyword comments 0 on every channel (17th day); keyword DMs 0 (dm_log); FB link clicks 0.
+
+## Evening review 2026-12-28 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h, tonight's posts present), TikTok 14-day (per-video views 0 = data gap, 11th night), YouTube unreadable (Windsor daily quota used up, 3rd night); Buffer for 75 posts)
+PROVEN
+- 2026-12-28 · MSL YouTube one-move Shorts (PROVEN 2026-12-26, L-018) hold with n=6: sit-to-stand 1,241 at ~74 h, toe raises 605 and 375 at ~28 h, plank 366, MSL_V03Y 968, MSL_F14_YO22 230, against duel Shorts 0-15. L-018 evidence updated in system/agency/lessons.json tonight; no new rule.
+HELD
+- 2026-12-27 · MSL FB Marketing night reels clear the page median: Dec 27 adds TH1227A 198, ST1227 197 (both under the 201-200 median now), NV1227 40: run is now 6 of 9 above the median. Stays HELD (no matched comparison).
+- 2026-12-28 · A near-copy double down of a riser inside 72 h loses: 'Brows gone by lunch' re-cuts Dec 27 GBL FB 140 / 39, IG 113, TT 180 vs the riser's 2,543 / 1,617 / 176 (n=1 riser). HELD until a second riser's copy is read.
+- 2026-12-28 · (ck-qac-mgr, improvement shift) preflight Buffer, not just the queue: evidence tonight cuts both ways, the 4:10 PM nail-pen posts were created after the 03:13 preflight. HELD as process.
+- 2026-12-28 · (caption duty) run the qa text rules on hand-over captions: 2 of 4 GR04 captions lacked a required line. HELD (n=4).
+- 2026-12-28 · (Monday grades) re-read the figures behind a lesson the next day (4/4 within 1%); sweep every open idea list the day David sets a length rule (adopt_next 16 s idea); a caption-only gate misses file faults (39 quiet files passed, partly covered by L-034). HELD as process notes.
+REJECTED
+- 2026-12-28 · "measure loudness on the finished file" (Monday grade candidate): already rule L-021 (-14 LUFS on every finished video); duplicate, not a new lesson.
+WATCH (not a lesson)
+- 2026-12-28 · GBL IG followers 38 -> 37 (-1) on a night of 5 Marketing posts, none above 216 views. GBL FB 3 -> 5 (+2), best count on record. MSL IG 89 -> 90 (+1).
+- 2026-12-28 · Marketing nail-pen series on GBL ("Comment PEN", #ad, typed Solae link in the FB caption, IG/FB sent 4:10 PM ET outside D-125.2; 3 more booked Dec 30 03:45 UTC). PEN was retired Dec 8 (EverSell matched "open"/"happen"); no live PEN flow is recorded. Flagged by Growth Council G-20261228-GBL-IG-2; P-055 covers the DM answer.
+- 2026-12-28 · Tonight's Marketing posts are "Team 1 or Team 2" food/brow duels again, plus #ad magnesium with a typed Amazon link in the MSL FB caption (D-109 B applies to Coastalkey; the team's own playbook governs theirs, hand-over line). Read at 24 h.
+- 2026-12-28 · Higgsfield 0.33 unchanged (0 off-ledger since Dec 27). Windsor YouTube quota used up before 21:13 ET (3rd night). NT YouTube no longer listed in Buffer.
+- 2026-12-28 · Keyword comments 0 on every channel (18th day); keyword DMs 0 (dm_log 20:25); FB clicks 2.
