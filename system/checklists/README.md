@@ -19,7 +19,7 @@ Health checklists end "General education, not medical advice." Never claim treat
 - GBL BROWS: LIVE (EverSell, Instagram) — currently sends the Solae link. Checklist image is ready: https://raw.githubusercontent.com/davidhauer122672/kv-get-started/media/v/GBL_checklist_BROWS_7day.jpg (Dec 7). David: add it to the BROWS DM (checklist first, then the disclosed affiliate line).
 - MSL WINDDOWN: LIVE (EverSell, Instagram, Dec 7). Sends the 7-night wind-down list + disclosed NAD+ link.
   (SLEEP was rejected: it is inside the @mindandsleep.lab handle, so every tag would trigger it. NIGHT fires on "tonight".)
-- CEC UNWIND: LIVE (Meta Business Suite "Comment to message", Messenger, Facebook Page, Dec 7). Sends the calm evening
+- CEC UNWIND: OFF since Dec 28 2026, 11:36 PM ET (David; not deleted). Before that: LIVE (Meta Business Suite "Comment to message", Messenger, Facebook Page, Dec 7). Sends the calm evening
   checklist + disclosed magnesium glycinate link. (CALM was rejected: it is inside the page name and everyday comments.)
 - Older keyword triggers still on in EverSell MSL: ENERGY (NAD+), CALM (magnesium) — keep, but new posts use WINDDOWN.
 
