@@ -31,6 +31,27 @@ credits per 8 s), downloads "result only", adds text in CapCut, posts.
   the moves are timed to the beat (dances). AI-page references (already AI) may keep the setting.
 - Credits come from the Brain-approved daily budget (D-034); only new spending needs David.
 
+## Product-swap prompts (SRC-026, Solae Cat Eye launch, Dec 29 2026)
+- Motion transfer, never object swap. Reference video + image 1 = the device that is in every shot (e.g. the UV light) +
+  image 2 = ONE product variant (one shade). Box images only when a box is opened, the closed box added first.
+- Prompt shape, our words: "Recreate the reference video shot for shot: same motion, framing, camera moves, hands,
+  backgrounds and timing. Replace the [product] with the one in the reference image: [every visible detail: body
+  colour, window, logo, tip, how the bristles fill with [COLOUR]]. Replace the [device] with the one in the reference
+  image: [colour, logo, button, light colour]. Every painted nail is [COLOUR] with [the effect]. Bare nails stay bare
+  until painted. No text, captions, emojis or watermarks; the only lettering is the logo on the products." Fill
+  [COLOUR] in every slot from the chosen variant.
+- A render misses: add ONE corrective line for that exact miss to the end of the prompt and rerun (e.g. "every
+  toenail, big toe included, is fully painted in the final shot"; "the painted nails are clearly opaque white";
+  "the bristles are never black"; "every screen in the shot is dark and blank"). To look different from the reference,
+  add one setting line ("a cream sofa in warm lamp light").
+- Before posting: no text in the render, the logo reads correctly, nails match the shade, the effect is visible, every
+  nail that should be painted is painted. Then Topaz to 1080p, our text, caption, sound (ck-beauty-hook).
+- From-scratch path (course says it goes more viral; NOTE ONLY while Higgsfield is at 0 for Coastalkey, P-040): give
+  Claude the proof video, the product page and product images; have it plan the variation (new avatar, new place),
+  make many reference stills first, render at 480p with a Wan model, judge each render, name the faults and keep
+  regenerating until it passes; then ask for 3 more in other places with other avatars. Any new credit spend needs
+  the Brain budget (D-034) and David for anything new.
+
 ## Outfits, backgrounds, couples
 - Outfit: make a full-body still of the cast member wearing the target outfit first (from a generic outfit idea,
   no other person's photo), then use that still as the avatar image; the video keeps the outfit.

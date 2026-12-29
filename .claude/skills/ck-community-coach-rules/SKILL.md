@@ -61,6 +61,13 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 - "Link in bio" end lines lose comments; the comment-keyword line ("Comment X and I'll send it to you") wins. Already
   our rule (D-109, item 1).
 
+## 1d. Watch list (seen once in coach reviews; becomes a rule on a second sighting)
+- (Dec 27) Several angle videos for one product: vary the caption layout per video (keyword line on top of one).
+- (SRC-026, Dec 28) "Things I stopped doing" list: 10 items instead of 50, so the product line gets the weight.
+- (SRC-026) Exercise-list videos: name each movement on screen while it plays (retention).
+- (SRC-026) Text pops in on the beat drops; on the transition clear the text and show the avatar alone.
+- (SRC-026) Before/after: the change must be drastic, and stills must not look AI-made (pick the most realistic).
+
 ## 2. Viral vs flop: the small details (2.6M-view vs 1,000-view comparison)
 - Voice must sound natural; no robotic echo. A robotic voice kills watch time.
 - Same pacing as the original: if ours feels like slow motion, re-time it.
