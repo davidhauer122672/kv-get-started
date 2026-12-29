@@ -22,21 +22,22 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 The agents work inside runs that already exist; none posts or starts by itself.
 
 ## Live ideas
-0. **MSL TikTok, "Tired by 3pm?"** (new; added Dec 28, last day Jan 11). 10 to 14 s, Joan, label "Joan · AI character", realistic avatar.
+0. **MSL TikTok, "2026 me or 2027 me?"** (was 2 "Too tired to say no?"; moved up Dec 29, post by Dec 31, last day Jan 3). 10 to 14 s, Joan at home in the evening,
+   label "Joan · AI character", realistic avatar. Frame 1: phone on the pillow, text "Leaving this in 2026". Two real moments, then and now:
+   typing a ten-line excuse, then typing "Can't make it, have fun!"; phone on the pillow, then phone charging in the kitchen.
+   Captions: "2026 me" / "2027 me". Ask: "Which one are you leaving behind? Comment 1 or 2". Habits only, no product or link.
+   Proof: herdigitalmaya "walking into 2027" 1.2M views, over 99 times usual, 4.5% engagement, 2 days old on Dec 29; margaretwellness "walking into 2027" 1.9M, over 99 times usual (ViralHunter). Pattern only.
+1. **MSL TikTok, "Tired by 3pm?"** (was 0; added Dec 28, last day Jan 11). 10 to 14 s, Joan, label "Joan · AI character", realistic avatar.
    Frame 1: Joan slumped at the kitchen table, clock on 3:00. Then one visible change every 3 s: water poured, curtains opened to daylight,
    a short walk out the door, phone face-down. Last shot: Joan upright under the same clock, loops.
    Captions: "Tired by 3pm?" / "Water first" / "Open curtains" / "Short walk" / "Phone down". Ask: "What gets you past 3pm?"
    Habits only: no energy, blood-sugar, hormone or supplement claims; no product or link.
    Proof: gwenholloway.ageless.glow "tired by 3pm, so I changed 5 things" 490.5K views, over 99 times usual, 1 day old on Dec 28 (ViralHunter). Pattern only.
-1. **MSL TikTok, "Couch got you stuck?"** (was 0m; added Dec 25, last day Jan 8). 10 to 14 s, Joan, label "Joan · AI character".
+2. **MSL TikTok, "Couch got you stuck?"** (was 1, earlier 0m; added Dec 25, last day Jan 8). 10 to 14 s, Joan, label "Joan · AI character".
    Frame 1: Joan sinks into a couch and her first try to stand fails. Then one change at a time: scoot to the edge, feet under knees, lean
    forward, stand. Last shot loops back to the couch. Captions: "Couch got you stuck?" / "Scoot forward" / "Feet back" / "Lean, then stand".
    Ask: "Try it now. Did it feel easier?" Habit only: no pain, falls or strength claims.
-   Proof: agelessnora "getting off the couch" 557.0K views, over 99 times usual, 1 day old on Dec 27 (ViralHunter).
-2. **MSL TikTok, "Too tired to say no?"** (was 0j; added Dec 22, last day Jan 3). 12 to 16 s, Joan at home in the evening.
-   Two real moments, then and now: typing a ten-line excuse, then typing "Can't make it, have fun!"; phone on the pillow, then phone
-   charging in the kitchen. Captions: "2026 me" / "2027 me". Ask: "Last yes you regretted?" Habits only.
-   Proof: margaretwellness "walking into 2027" 1.9M views, over 99 times usual, 1 day old on Dec 25; msfrankiebennett 99.6K, 94.9 times, 3 days (ViralHunter).
+   Proof: agelessnora "getting off the couch" 557.0K views, over 99 times usual, 1 day old on Dec 27; remake auntiegraciee 31.2K, 11.3 times usual, 1 day old on Dec 29 (ViralHunter).
 3. **GBL TikTok, "90s brows or now?"** (was 0n; added Dec 27, last day Jan 10). **7 to 8 s**, cut from 16 s to one round. Dee, label "Dee · AI character".
    0 to 2 s: close-up, one brow thin and dark. 2 to 5 s: brushed up, soft taupe strokes on the other brow. 5 to 7.5 s: both brows, small head turn, loops.
    Captions: "90s brows" / "or now?" / "Follow for easy brow fixes". Post caption asks: "Who talked you into thin brows?" Cosmetic only: no product, brand, stamp or link.
@@ -50,7 +51,7 @@ The agents work inside runs that already exist; none posts or starts by itself.
    Ask: "Save it for tonight." No mobility, pain or hormone claims.
    Proof: Instagram "Two simple stretches" 681K views, 935 comments (Dec 19).
 
-Ideas 2, 3 and 4 were cartoon duels. Their proof is for the topic, not for this realistic form, so treat each as a test and judge it on its own numbers.
+Ideas 0, 3 and 4 were cartoon duels. Their proof is for the topic, not for this realistic form, so treat each as a test and judge it on its own numbers.
 
 ## Left this list on Dec 27 2026
 | Idea | Why |
