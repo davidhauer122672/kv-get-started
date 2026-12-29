@@ -1,3 +1,5 @@
+> IMPROVEMENT NOTE 2026-12-28 (Monday scorecard, grade C): 0 followers, views -52%. This week: only 7-8 s items (D-125 (4)), each a finished re-cut candidate with frame-check passed; track follows per 1k, not full-watch alone.
+
 # Learning log: cg-gbl-tt (SPARK, Glow & Brow Lab TikTok)
 
 ## Winners (repeat)

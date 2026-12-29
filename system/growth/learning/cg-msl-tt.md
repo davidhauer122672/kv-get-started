@@ -1,3 +1,5 @@
+> IMPROVEMENT NOTE 2026-12-28 (Monday scorecard, grade C): Followers flat at 2 for 3 weeks and 0 follows from 17 videos. This week: propose only items with a follow metric; every hand-over line names one ready 14-20 s cut and the follow ask; stop proposing long-form reads.
+
 # Learning log: cg-msl-tt (PULSE, Mind & Sleep Lab TikTok)
 IMPROVEMENT NOTE 2026-12-21 (Brain, Monday grade C): 2 followers flat and views -28% in week 2. (1) Check reach before calling anything a signal: JC18T was proposed as a winner on 3 reach. Minimum evidence for a format claim = >= median reach (83) AND >= 2 posts. (2) Propose fewer, bigger moves that change follows, not only views: every proposal names its follows-per-1k target. (3) Re-read your own approved items at 48 h and kill them in the report when they miss.
 

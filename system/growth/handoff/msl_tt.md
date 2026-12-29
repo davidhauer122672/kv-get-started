@@ -43,8 +43,18 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 (d) No spoken or caption ages for AI characters (D-112 (1)); ages only as on-screen labels. Realistic people only (D-134).
 Evidence: 14-16 s two-sided = 5.53-6.26 s avg / 8.5-8.8% full vs 65-84 s explainers 1.77-3.17 s / 0% (6 team posts).
 
+### Frame-1 rule + 2 briefs (G-20261227-MSL-TT-1, 2026-12-28; use or ignore; Coastalkey renders, posts and edits nothing)
+- Rule: both sides on frame 1. Your 14 s one-host "Next episode in 5..." held 2.44 s; your 14-20 s left/right posts held 5.53-6.60 s (2.3-2.7x).
+- (a) "Tired by 3pm?" 10-14 s: Joan (realistic AI host, "Joan · AI character" label, no spoken age) slumped at 3 PM on the left, upright on the right; one swap every 3 s (water, daylight, short walk, phone down); end "1, 2, 3 or 4?".
+- (b) "Couch got you stuck?" 10-14 s: "groan up or glide up? 1 or 2".
+- Habits only: no energy or blood-sugar claims, no product or link, no cartoon.
+
 ## Dec 25-26 UTC reads (G-20261226-MSL-TT-2)
 - Fridge raid 16 s 128 views / 6.26 s / 8.7% full; Big dinner 77 s 67 views / 2.97 s / 0%; room 16 s and House full 75 s "reach: no data" at ~44 h (Windsor per-video views blank); 48 h re-read with Buffer views as the labelled stand-in (evening review).
+
+## Dec 26-27 UTC reads (G-20261227-MSL-TT-3, 2026-12-28)
+- Fridge raid 16 s 6.18 s / 8.7%; Big dinner 77 s 2.97 s / 0%; Next episode 14 s 64 views / 2.44 s / 1.5%; Awake 84 s 74 / 2.97 s / 0%; Too hot 7.6 s 80 / 2.53 s / 7.6%; Too hot 19.6 s and Stop trying 10 s = views: no data.
+- Windsor reach: no data for every post since Dec 26 UTC (blank, never 0). Windsor followers_count reads 0 every day = read failure (follow-rate csv says 2); Buffer views and the csv are the labelled stand-ins. 48 h re-read due Dec 29.
 
 ## Dec 31 draft (G-20261226-MSL-TT-4; input only)
 - Draft 6b2bb1f4e6ed7cec2d11d9d3 ("Sleep diary done? Turn it into one FREE page for your doctor") is a carousel, the format that held 1.37-1.84 s on this page (2 of 2), and its free page sits behind a profile with no link (998 followers short of 1,000; 9 profile views a week). Your choice: the same 5 questions as a 14-16 s video ending "Save this for your next visit", or keep the carousel and pin it (app-only action).

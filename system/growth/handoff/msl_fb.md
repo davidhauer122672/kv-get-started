@@ -32,7 +32,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Single posts rising 109 -> 189 -> 226 -> 310; carousels 2 / 2; 0 reactions, comments, shares or clicks on all 6 team posts to Dec 25; followers 78 -> 79 on Dec 25.
 - 24 h reads: "Fridge raid at 11 PM?" (00:02 UTC Dec 26) **270 / 322**; "Big dinner, heavy eyes" (01:46 UTC Dec 26) **250 / 257**; 0 likes counted on both. Both above our 224 last-7 median.
 
-## Ready-to-use file (G-20261225-MSL-FB-1; the Dec 26 night is held by your booked post, so Coastalkey's riser file goes to you)
+## HELD under D-134 (2026-12-28, G-20261227-MSL-FB-3): not offered, not deleted. Was: Ready-to-use file (G-20261225-MSL-FB-1)
 - MSL_D22_FA22 (v/MSL_D22_d22x_up.mp4; approved, 0 credits): the X22 riser's same swaps with a new hook, "Standing at the open fridge right before bed? 🍌 Three lighter picks: a banana over ice cream, pumpkin seeds over sour gummies, warm oats over spicy wings..." AI label and education line on.
 - Numbers: X22 riser 5,114; same-swaps double down 4,815 (95%); new-swap remakes 256-714. X22 family is the only MSL FB content above 714 in 3 weeks.
 - Live test already running: your "Fridge raid at 11 PM?" reuses the riser's swaps and read 270 unique at 24 h (see above). Note it repeats banana/ice cream and pumpkin seeds/gummies, so MSL_D22_FA22 overlaps it.
@@ -53,9 +53,14 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Dec 26 ET "Next episode in 5..." 216 reach at ~2 h; "Awake at 2 AM again?" 0 at ~1 h (24 h reads due, evening review).
 - 0 reactions / comments / shares / clicks on all team posts so far.
 - Diary DMs: system/metrics/msl_fb_diary_dms.csv created Dec 27; Messenger cannot be read (no pages_messaging for Windsor), so FB diary DMs = no data.
+- Dec 27 reads (G-20261227-MSL-FB-3, 2026-12-28): 24 h Dec 26 ET night 243 / 226; Dec 27 daytime 191 / 14; 00:00 UTC beat 01:45 UTC 4 of 4 nights (medians 258 v 226); 0 reactions / comments / shares / clicks on every team post.
 
 ## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
 - David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).
 - D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
 - D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
 - SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.
+
+## Growth Council approved Dec 27 (CEO T-03; written 2026-12-28; input only, use or ignore, Coastalkey edits no team post)
+- Side-by-side series for L-030 (G-20261227-MSL-FB-2): one labelled realistic character (Ray or Joan) holding two real everyday choices; frame 1 = the two objects side by side (real banana vs real ice cream, phone vs paper book, bright ceiling light vs lamp); one swap per beat every 3-4 s; burned-in captions; plain open question at the end; AI label. Why: your two side-by-side posts (310, 272) are the Page's best non-cartoon reads; presenter/explainer posts 109-251. Coastalkey measures 4 posts a side (side-by-side vs presenter-led) for the Jan 10 L-030 judgement. Stretch: first 4 side-by-side median >= 400 viewers at 24 h. (D-137, Dec 28: the 3-D brain characters are also allowed on MSL Facebook; this brief stays realistic.)
+- Two cheap realistic-avatar formats (G-20261227-MSL-FB-4, own words): (a) personal-data cold open, "I tracked my bedtime for 90 nights. Here's the one habit that stuck." (labelled realistic character, real journal on screen, habit facts only, no sleep-outcome claim; pattern SPY-20261227-3, ad running 219 d); (b) age/generation callout, 22 s single static take, 3 text lines (pattern SPY-20261227-1, 70 comments / 1k). FB end = one plain open question (no "comment X" bait); free tool inside the post; no paid-plan line. Page-face gap: Page views 0 for 6 days while posts reach ~250 each, follows +1 in 7 d; ask on video "tap our name for the free sleep guide".

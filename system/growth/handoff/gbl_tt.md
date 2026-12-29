@@ -71,3 +71,20 @@ Source: Windsor video table Dec 18-25 (16 videos). The 3 lowest view days since 
 - D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
 - GBL TikTok ruling (G-20261227-GBL-TT-4): "Free 7-day brow guide on our profile" does not fit while the profile has no link and no pinned guide video. Input for the team: replace it with the follow reason ("Follow for more Brow Rescue") and put the one tip on screen; the line can return once a guide is pinned.
 - SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.
+
+## Length band vs hold, Monday Dec 28 re-read (G-20261227-GBL-TT-3; Windsor video table Dec 20-27; numbers only, no orders)
+| band | full-watch rates | note |
+|---|---|---|
+| 7-8 s (team) | 24.2% (7.6 s "Brows gone by lunch?" 7724068374736538894, 175 v, ~6 h); 13.2% (8.06 s "Your brow pencil is too dark" 7723801564426603790, 105 v, ~22 h) | 2 of 4 posts, under 200 views: not yet a winner (D-131) |
+| 65-82 s (team) | 0% / 0% / 1.27% / 0.85% (68.6 s, 115 v, 2 L) + 74.6 s 0% | 5 reads |
+- D-125 (4): 7-8 s is now the only GBL TT band, so this row is your baseline. Target: 4 posts at 200+ views each by Jan 3.
+
+## Best old video, new 8 seconds (G-20261227-GBL-TT-1, 2026-12-28; input only, the re-cuts are yours, Coastalkey posts nothing)
+Re-cut candidates to 7.0-8.0 s (one round), our top 3 by views/hold Dec 20-27. Source gate (Brain): all 3 are format A01 in posts_log.csv = the GBL_A01 3-D eyebrow-character look, allowed on Glow & Brow Lab Instagram and TikTok (D-135 (b), D-137, system/agency/LIVE_ANIMATION.md), not on Facebook. Gate read from the log, not a frame check; drop any whose file turns out to be a 2-D cartoon.
+1. 7721840289404538125 "brows frizzy by noon? part 10" (GBL_W21_TI21): 312 v / 11.8% full / 13 L, 20 s.
+2. 7721778439996411150 "brows thinner every year?" (GBL_T21_TI21): 281 v / 20.1% full, 20 s.
+3. 7721407111304924429 "brow pencil going on too harsh?" (GBL_R50_TI20): 179 v / 23.2% full, 22.9 s.
+Each cut keeps: pain hook on frame 1, the one fix as payoff, the AI label, the follow reason; one ask, at the end. Tracked as a D-131 test: winner only after 4 posts at 200+ views each. Target: 7-8 s median full >= 20% over 4 posts by Jan 3.
+
+## FYI, 10 s drafts (G-20261227-GBL-TT-2; the rest merged into the Desk note above)
+- Two dated team drafts are 10.0 s, outside D-125 (4) 7-8 s: 6b298e39451c73fc3362e47f "magnifying mirror" (dueAt Dec 28 02:15 UTC at the Dec 27 read) and 6b298e384e287f72e3d49797 "strays" (dueAt Dec 29 02:15 UTC). Option: re-cut to 7-8 s or leave as drafts. Coastalkey edits nothing.

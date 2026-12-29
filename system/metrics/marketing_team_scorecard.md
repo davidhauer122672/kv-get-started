@@ -132,3 +132,14 @@ Reels: 1 of 10 IG/FB reads OVER, and it is the swap format (A vs B foods at nigh
 | Dec 26 18:00 | MKT_MSL_PS1226_YO | Short (Psalm lamb) | MSL YT | 14 | - | - | ~27 | - | Psalms project (D-125.7) |
 | Dec 27 14:30-17:30 | MKT_GBL_BL1227A/B, MKT_MSL_TH1227A/B, MKT_MSL_TR1227A/B, MKT_CEC_GC1227A/B | reels/Shorts posted **outside 6 PM-6 AM ET** (D-125.2) | GBL FB/TT/IG, MSL FB/TT/IG, MSL YT, CEC FB | GBL TT 174, GBL FB 119, MSL FB 166, MSL IG 127, others 0-80 | - | - | 4-7 | - | too young; 13 posts in the afternoon (P-053) |
 Tally (adding tonight's Dec 26 24 h verdicts only: +2 OVER, +1 NEAR, +6 UNDER): 9 OVER / 8 NEAR / 31 UNDER; every OVER a reel, carousels/statics 0 of 13. Marketing night reels on MSL FB Dec 24-26: 226-310 reach (n=6, all above the 201 page median).
+
+### Growth Council rows (approved Dec 27 by the CEO, T-03; written 2026-12-28, measurement only, no Coastalkey action)
+- **MSL TT Dec 27 daytime + double nights (G-20261227-MSL-TT-2):** on Dec 27 the team sent 2 MSL TT feed posts at 14:45 and 16:45 ET (Buffer sentAt 19:45:50 and 21:46:46 UTC; 6b31537bff2c8162da7bc480, 6b31537e4276e63d63a30644), outside 6 PM-6 AM ET (David allowed extra pre-6 PM posts on Dec 27 only), = 4 MSL TT posts in one ET day; the 2 daytime posts read 80 and no-data views. Double-post nights 5 of 5 (Dec 23-27 ET): 2nd slot 35-116% of the 1st; 0% full on every 72-84 s 2nd slot. FYI went to the Desk via G-20261227-MSL-FB-1.
+- **MSL YT One Move, subs per 1,000 views (G-20261227-MSL-YT-4; filled by the 03:13 ET shift, G-20261227-MSL-YT-3):**
+| family | post | views | subs gained 48 h | subs per 1k views |
+|---|---|---|---|---|
+| One Move | plank 4UD1U7HzKV0 | 366 (Buffer, ~50 h) | no data | no data |
+| One Move | sit-to-stand 4YeO3LJ8zpU | 1,015 (Buffer, ~26 h) | no data | no data |
+| One Move | toe raise x2, calf raise (Dec 27-28) | no data | no data | no data |
+| Psalm story | Psalm 23, Psalm 90 | 14 / 0 (too young) | no data | no data |
+Ref: ~1.1 subs / 1k views Dec 17-23; channel 8 subs (YPP 8/500), 0 gained since Dec 20 at the last Windsor read.

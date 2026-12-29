@@ -79,6 +79,11 @@ not restore the retired sections. They are kept, for reference only, in system/s
 - G-20261226-DAVID-FB-5: frames are graded at about +20 h, not +1 h. The Story run's next-night start reads yesterday's frame views from the Views tab "Recent posts" list (read-only) into posts_log.csv; COMPASS grades on that number.
 - G-20261226-DAVID-FB-2: the counts-only snapshot adds 7 d follows/unfollows each night (Audience tab, 7 d filter, read-only). Each Story day is graded "net follows next 24 h" here; any theme with 2 net-negative days is retired. Baseline 28 d: 42 follows / 40 unfollows (net +2).
 
+### Growth Council approved Dec 27 (CEO T-03; added 2026-12-28; inside the D-133 rules above, which win)
+- G-20261227-DAVID-FB-1 "Numbers diary": panel 1 opens with ONE real, live channel number in David's voice (Windsor the same day, exact or rounded down, channel named; never a number already used, see the Monday brief). Panel 2 = the one lesson behind it, our own realistic clip in the inset. Panel 3 = ONE named channel + ONE follow ask, handle in the bottom text. Rotate the channel nightly (GBL IG -> MSL FB -> GBL FB -> MSL IG ...) so each follow lift ties to one channel. Fits the day themes; studio review picks wording. Targets: panel 1 >= 30 views at +20 h by Jan 3; named-channel follows +10 Dec 28-Jan 3; David 7 d net follows >= +5 by Jan 3 (from -1).
+- G-20261227-DAVID-FB-3 offer path: the panel-3 offer points to the named channel's newest post and its existing free keyword (answered by that channel's reply runs), never to David's Messenger. No free item live on that channel = follow ask only, no keyword. Paid plans never written out (D-125 (6)).
+- G-20261227-DAVID-FB-4 grade before you remove: before any Story panel is taken down early, the Story run logs its live view count from Creator Dashboard > Insights > Views "Recent posts" in the same minute (read-only) into the Log below and posts_log.csv. Target: 100% of removed panels carry a view count.
+
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|

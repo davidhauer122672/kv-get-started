@@ -46,9 +46,16 @@ Coastalkey closed its GBL IG queue for this week: every night to Dec 27 is held 
 | DhZEaaNxuKg (team) | 65 s | 101 | 3.3 s |
 | Coastalkey duels (short shell) | short | median 1,599 | 9.5-13 s |
 - Tonight's team Reel 6b304939b240e18b872787eb (68.6 s, sent 00:31 UTC Dec 27) repeats the long format: +24 h read (Dec 28 ~01:00 UTC) is the second data point. Coastalkey edits nothing.
+- Second long data point (G-20261227-GBL-IG-2, Windsor read ~01:25 UTC Dec 28): 68.6 s DhbpNGLBvIn 111 views / 5.4 s avg watch at ~25 h (with 65 s DhZEaaNxuKg 101 / 3.3 s) vs 16 s DhWrtmIOCX4 1,617 / 10.2 s. 8.0 s Dhb1Th9Bbwj 392 / 4.4 s at ~23 h: very short alone is not enough; the 16 s pain-question shell is the best so far.
+- Your own move: every team Reel booked Dec 28-31 (Buffer read Dec 27) is already 10-20.4 s (12.7, 10, 11.5, 13.3, 20.4 s). Numbers only; Coastalkey edits nothing.
 
 ## Caption suggestion (G-20261226-GBL-IG-4; suggestion only, David's playbook governs your posts)
 - End the line-1 question with the reward, e.g. "Where does your pencil land first? Comment BROWS for the free 7-day checklist" (BROWS trigger is ON, money_path Dec 20). 0 comments on 10 team posts with plain questions so far. Jan 4 read: comments per team post with vs without a named reward.
+- Ready-to-paste lines (G-20261227-GBL-IG-4, 2026-12-28; Buffer read Dec 28; your call, Coastalkey edits nothing). Each replaces the "Free 7-day brow guide on our profile" line; BROWS trigger is ON, the checklist is free, the plan stays paid:
+  - 6b298e39b3e9514a6a5bde26 "Your magnifying mirror is lying to you" (sent Dec 28 02:16 UTC, DheaEGABihU; for the next one like it): "Guilty of the 10x mirror? Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist 👇"
+  - 6b319f30da623337d258851b "Still scrubbing your brow makeup off?" (scheduled, dueAt now 2027-01-05 02:15 UTC): "Scrub or hold still? Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist 👇"
+  - 6b31b976ff2c8162daa3aa51 "Brow Habit Choices is back" (draft, dueAt 2027-01-07 02:15 UTC): "Which habit are you swapping first? Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist 👇"
+  - Plan line: keep your wording "It's the second link in our bio." (correct, see msl_ig.md bio check), never "link in our bio" alone. Jan 4 read: comments per team Reel with vs without the line (now 0 on 12 of 12).
 
 ## Decision Desk note, 2026-12-27 (D-136 (8); P-053, G-20261227-MSL-FB-1; reminder and input only, Coastalkey edits no team post)
 - David's rule D-125.2: feed posts, Stories and Threads only from 6 PM to 6 AM ET; replies all day. On Dec 27, 13 team feed posts went out 2:30-5:30 PM ET (David allowed extra posts before 6 PM on Dec 27 only).

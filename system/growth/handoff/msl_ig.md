@@ -3,6 +3,10 @@
 Input for David's Marketing team (from Dec 28 the team runs the MSL/GBL feeds, D-117). Use it or ignore it: these are Coastalkey's own measured results, not instructions. Coastalkey never edits, moves or deletes Marketing team posts or Buffer drafts (D-116 (2)).
 Rules that bind any post on these pages: AI label on every post; the 7-Night Wind-Down Plan is a paid product and is never called free; no cure/treat/prevent claims; AI characters state no age in captions or speech (on-screen labels only); TikTok captions never point to Instagram/Facebook.
 
+## Day 1 plan, numbers only (G-20261227-MSL-IG-1, written 2026-12-28; your call, Coastalkey edits no team post)
+(a) Lead with ONE realistic night food swap reel a night: real food on one table, a line down the middle, a hand adding a swap every 2 s, 16-23 s (L-017, L-037, L-025). (b) One feed post a night at 7:00 PM ET, inside 6 PM-6 AM ET. (c) Follow promise on the reel: "Follow for one night swap every night".
+Why: your two realistic food swap reels are the only realistic posts over 1,000 views (1,231 and 1,162; ~1,000 reach each) and brought the only follower gain in 14 days (Dec 25: 90 -> 91). Every non-food reel Dec 24-27: 57-153; carousels 4-7. Three feed posts a night for 5 nights, followers 91 -> 89. Target: Dec 28-Jan 3 average >= 500 views per reel; followers 89 -> 95 by Jan 3.
+
 Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20261223-MSL-IG-4 (APPROVED 2026-12-23, CEO, T-03). Numbers are as read on Dec 23 in system/growth/reports/2026-12-23/.
 
 ## G-20261223-MSL-IG-4
@@ -55,3 +59,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
 - D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
 - SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.
+
+## Growth Council approved Dec 27 (CEO T-03; written 2026-12-28)
+- Ready brief, post or skip (G-20261227-MSL-IG-3, our own words; pattern SPY-20261227-1, 70 comments / 1k, 22 s): a realistic labelled AI woman 55-65 (her own look, age only as an on-screen label, never said, D-112 (1)) sits on a Florida living-room floor with a real childhood game. One static shot, 3 bottom lines of text, music only. Caption question: "Could you still do this one?" No outcome claim, AI label on, no product, no link, no paid plan. Why: 0 audience comments on our 20 posts since Dec 20. Target if run: >= 5 comments and >= 409 views in 48 h.
+- Stories baseline read rule (G-20261227-MSL-IG-5): read the MSL IG Story Buffer 6b31a52bc8ad0866e05dbe24 (12 s video, 23:49 UTC Dec 27; Buffer 0 views at ~3 h) and MSL_S1226 (diary re-share, Dec 26): viewers, replies, exits, if Windsor's story fields return them; else "no data". Write both here as the Stories baseline the team starts from. Due +12 h (Dec 28 ~11:49 UTC, overdue): next run that reads Windsor instagram. Owner: evening review (ck-brain) / ATLAS. Read only; no new Story from Coastalkey; the held cartoon-still poll stays held.

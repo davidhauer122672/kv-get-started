@@ -50,6 +50,8 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 | natural A/B Dec 27 UTC | 68.6 s "gray brow hairs" 00:30 vs 8 s "Your brow pencil is too dark" 02:15 | +24 h / +48 h reads due (evening review) |
 | 10 s drafts Dec 28/29 | to be read +24 h / +48 h | - |
 - Suggestion, your call: a <= 16 s cut-down of each 65-82 s video before it goes to FB (one pain question, 3-4 quick steps, one ask, no "Tomorrow:" line, as in the breakout).
+- Update 2026-12-28 (G-20261227-GBL-FB-1; Windsor unique viewers, posts >= 18 h old, read Dec 27 ~20:30 ET): <= 16 s = 2,542 / 204 / 156 (median 204) vs 65-82 s = 128 / 92 / 42 / 8 (median 67). Same-night pairs (later short vs earlier long): Dec 24 ET 2,542 v 8; Dec 25 ET 156 v 42; Dec 26 ET 204 v 92 (the natural A/B above: 8 s won) = short 3 of 3.
+- Suggestion, your call: every GBL FB post 7-16 s with Marisol on screen, pain question on line 1, 3-4 quick steps, one ask; a <= 16 s cut of any long video before it goes to FB.
 
 ## FYI: "Tomorrow:" promise (G-20261226-GBL-FB-2)
 - The sent Dec 27 00:30 UTC post ends "Tomorrow: your brow bag", but no brow-bag item is booked or drafted on GBL FB through Jan 4 (Dec 28 02:15 draft = magnifying mirror, Dec 29 = strays; Buffer read Dec 27 01:30 UTC). Either book the brow-bag item or drop "Tomorrow:" lines (the breakout had none). FYI only.
@@ -59,6 +61,13 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 | Mon | post | length | hook type | reach | clicks/1k | comments | followers | follows/1k | 7-d impr vs 4,650 |
 |---|---|---|---|---|---|---|---|---|---|
 | Dec 28 | (first read, evening review) | | | | | | | | |
+- Folded in 2026-12-28 (G-20261227-GBL-FB-5; the Dec 28 Monday read adds these, so the open Dec 26 items close in one table). Pre-filled from the Dec 27 ~20:30 ET Windsor read; the evening review fills the rest.
+| row | value so far | Dec 28 read |
+|---|---|---|
+| 2 posts a night, Dec 24-27 ET (4 nights) | later short vs earlier long unique: 2,542 v 8 / 156 v 42 / 204 v 92 / Dec 27 ET pair: no data | evening review |
+| daytime vs evening | Dec 27 daytime 2:30 PM ET 127 unique (7.6 s), 4:30 PM ET 23 unique (19.6 s); evening pair Dec 27 ET: no data | evening review |
+| clicks per 1k | 6 clicks on 21 posts Dec 19-27; record post 3 clicks / 2,542 unique = 1.2 / 1k | evening review |
+| follows per 1k | 0.64 / 1k impressions (3 follows / 4,698 impr, Dec 20-26) | evening review |
 
 ## Breakout asks count (G-20261225-GBL-FB-4)
 - Count file system/metrics/gbl_fb_breakout_asks.csv: Buffer shows 0 comments on the breakout (Dec 26 read); Messenger DMs cannot be read (Meta has not approved pages_messaging for Windsor, system/dm/DM_AGENT.md), so DMs = no data.
@@ -68,3 +77,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - D-125 (6): the 30-Night Wind-Down Plan and 30-Day Soft-Brow Plan may be named, never given away, called free or written out in a post. Free offers are one-time tools inside the post itself.
 - D-134/D-135: an "AI-generated animation" caption is fine as the AI label, but the look must be a realistic person or real object; the only animated look allowed is the GBL_A01 lifelike eyebrow pair, on Glow & Brow Lab only, never on Facebook.
 - SRC-025 (input, the team decides): 80/20 = most posts are a winner with only the first 3-5 s swapped; recut a post to its average watch time with a new hook; judge a swap on keyword DMs per 1,000 views over 7 days.
+
+## Growth Council approved Dec 27 (CEO T-03; written 2026-12-28; input only, your posts are never edited)
+- Caption swap (G-20261227-GBL-FB-3): the "Want a full month? Our paid 30-Day Soft-Brow Plan ... linked on our Page" paragraph is on 10 of your last 11 GBL FB captions, with 0 comments on 21 posts and 6 clicks in total. Option: drop it from feed captions and end on one reward line, "Comment BROWS and we'll message you the free 10-second brow fix" (BROWS is live). The paid plan stays behind the keyword message and the Page links (D-125 (6), D-109 B).
+- Hook type to try (G-20261227-GBL-FB-4; L-022, own words, realistic only): Marisol on screen, left brow done the hard way vs right brow the soft way, 8-12 s, ending "Left or right?" (the ask on the 2,542-unique record post). No product beat in the feed. Pattern source: SPY-20261227-10 "one looks good, one doesn't" (brow-stencil ads running 45-51 d). Target: >= Page median unique (~140).
