@@ -3667,3 +3667,12 @@ Coastalkey makes no feed post on MSL/GBL (Marketing team leads, D-125 (7)). Thes
 Credit split (T-05): Higgsfield 0 Coastalkey generations (balance 0.33, D-119) to the January reset. Google Flow: David's Story only, at most 50 credits a day
 (one-panel recipe; Wed plan says 10 at most); Coastalkey MSL/GBL feed 0. The Marketing team keeps its own Flow split (its files). Balance 446 after Dec 28 (Story run read).
 No budget increase, no purchase. Judge Sunday Jan 3 in the T-06 review.
+
+## Improvement shift 2026-12-29 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:24 UTC, 50 min before start)
+Queue empty (`qa_check --queue` 0 items, Marketing team books the MSL/GBL feeds), so the checks ran on what is booked in Buffer (read only).
+1. Quality Gate (ck-qac-mgr): Buffer preflight for the nights of Dec 29 and 30 -> `system/growth_room/handoff/GR08_buffer_preflight_dec29-30.md`. Night counts inside the cap (3 max per channel). **6 scheduled GBL TikTok posts carry #ad, "commission" and Comment "PEN" (Part 6.4)**, 4 of them without a follow line (D-077); 4 GBL Facebook posts repeat the first line "Get your kit here" of a post sent Dec 28 (D-021); 17 feed #ad/link posts are the open David question (D-138 (3)); 2 GBL Facebook brow duels on Dec 29 need a frame-1 check for D-137 (eyebrow characters off Facebook); MSL TikTok snack post lacks the education line; a 10th Buffer channel (YouTube 6b32c771ff36e1dda21968b7, Florida home leak posts) is not one of the 9 and was not judged.
+2. Tool (ck-ops-sysadmin): `system/ops/buffer_preflight.py` night cap follows D-117 / D-109 C/D (was a flat "2+", 28 false flags), new Part 6.4 TikTok flag, unknown channels listed.
+3. Research Desk (ck-int-comp-mgr): formats_check --write (beauty 24, health_msl 54, health_cec 1, animated 0, transplant 6, nad_dfy 3, longform 3; longform 0 from Dec 30). Dedupe refs Dec 27-28: 15/15 KNOWN.
+4. Fact check (ck-int-fact-checker): notes on VH-1228-M1..M4 (comment asks must become a live keyword or 1/2 with the reward named; no numbers or relief lines).
+5. Validation: qa_check --queue 0 items, 0 BLOCK; compendium in sync.
+For the evening review: 1 candidate lesson (ck-qac-mgr: TikTok Part 6.4 is checked apart from D-109 B). 0 credits.

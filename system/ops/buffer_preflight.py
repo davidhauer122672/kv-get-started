@@ -6,8 +6,10 @@ Each file is a saved result of Buffer list_posts (dueAt window, first=100). Page
 Prints one line per scheduled/draft post from --from on (default: now), with the faults found:
   AI label, banned word / price / spoken age (qa_check lists), Mind & Sleep / CEC closing line, TikTok follow line and
   no off-platform pointer (D-077), paid plan called free, link or #ad in a feed post (D-109 B), Glow & Brow TikTok
-  7 to 8 s only (D-125.4), Facebook feed = video (D-125.3), feed posts only 6 PM to 6 AM ET (D-125.2), more than one
-  scheduled feed post on a channel in one ET night, and the same first line as a post sent on that channel in 7 days.
+  7 to 8 s only (D-125.4), Facebook feed = video (D-125.3), feed posts only 6 PM to 6 AM ET (D-125.2), more scheduled feed
+  posts on a channel in one ET night than the cap (1 to Dec 27 under D-117, then 3 under D-109 C/D), TikTok #ad / affiliate /
+  comment-WORD offers (Part 6.4), and the same first line as a post sent on that channel in 7 days (D-021).
+  A channel that is not one of our 9 is listed and not judged.
 A flag is a lead for a human or seat to read, not a verdict: e.g. "reverse" in a bank-refund line is not a health claim.
 Marketing team posts are never edited, moved or deleted by Coastalkey (D-116 (2)); findings go to growth_room/handoff/.
 """
@@ -22,6 +24,7 @@ CH = {'6b1718d05ead0a865d4b6234': ('CEC', 'FB'), '6b1718315ead0a865d4b5ba3': ('M
       '6b1712765ead0a865d4b0e11': ('NT', 'YT'), '6b16f7165ead0a865d48e80b': ('GBL', 'TT'), '6b16f51f5ead0a865d48bc96': ('MSL', 'TT')}
 ET = timezone(timedelta(hours=-5))  # EST, valid Nov to early March
 END_LINE = 'General education, not medical advice.'
+D117_END = datetime(2026, 12, 27).date()
 
 def ts(s): return datetime.fromisoformat(s.replace('Z', '+00:00'))
 def first(t): return re.sub(r'[^a-z0-9 ]', '', (t or '').strip().split('\n')[0].lower()).strip()
@@ -39,6 +42,8 @@ def faults(n, sent, booked):
     if c == 'TT':
         if re.search(r'instagram|\bIG\b|facebook', t, re.I): out.append('TikTok points off TikTok (D-077)')
         if not re.search('follow', t, re.I): out.append('TikTok has no follow line (D-077)')
+        hits = sorted({m.group(0) for m in re.finditer(r'#ad\b|affiliate|commission|link in bio|[Cc]omment\s+["\u201c]?[A-Z]{2,}\b', t)})
+        if hits: out.append(f'TikTok {" / ".join(hits)} (Part 6.4: no #ad, affiliate, link in bio or comment-WORD offer)')
     if q.paid_plan_free(t): out.append('paid plan called free')
     if page in ('MSL', 'GBL') and re.search(r'#ad\b|affiliate|https?://|amzn\.', t, re.I): out.append('link/#ad in feed (D-109 B)')
     assets = n.get('assets') or []
@@ -51,7 +56,8 @@ def faults(n, sent, booked):
     if c == 'FB' and not vids: out.append('Facebook feed post is not a video (D-125.3)')
     h = due.astimezone(ET).hour
     if 6 <= h < 18: out.append(f'due {due.astimezone(ET):%H:%M} ET, outside 6 PM-6 AM (D-125.2)')
-    if n['status'] == 'scheduled' and booked.get((n['channelId'], night(due)), 0) > 1: out.append('2+ scheduled feed posts on this channel tonight')
+    cap = 1 if night(due) <= D117_END else 3  # D-117: 1 a night to Dec 27; then D-109 C/D: 3 a day per channel
+    if n['status'] == 'scheduled' and booked.get((n['channelId'], night(due)), 0) > cap: out.append(f'{cap + 1}+ scheduled feed posts on this channel tonight')
     for s in sent:
         if s['channelId'] == n['channelId'] and first(s.get('text')) == first(t) and timedelta(0) < due - ts(s['dueAt']) <= timedelta(days=7):
             out.append(f'same first line as sent {s["id"]} within 7 days')
@@ -76,6 +82,8 @@ def main(argv):
         if n['status'] not in ('scheduled', 'draft') or ts(n['dueAt']) < frm: continue
         page, c, out = faults(n, sent, booked)
         if page == 'NT': continue  # D-122: stopped channel, nothing to check
+        if page == '?':  # not one of our 9 channels: list it, judge nothing
+            print(f"{n['status']:<9} {ts(n['dueAt']).astimezone(ET):%b %d %H:%M} ET channel {n['channelId']} ({n.get('channelService')}) not in CH: not checked"); continue
         bad += bool(out)
         print(f"{n['status']:<9} {ts(n['dueAt']).astimezone(ET):%b %d %H:%M} ET {page} {c} {n['id']} | {first(n.get('text'))[:50]} | {'; '.join(out) or 'ok'}")
     print(f'{bad} post(s) with a flag')

@@ -92,7 +92,8 @@
    "hook_id": "VH-1228-M1",
    "emotion": "curiosity, relief, trust",
    "interaction_ask": "comment YOUTH (free 7-night tracker)",
-   "compliance_check": "reference claim (acupressure/ice) dropped; habit line carries no outcome claim; never their footage/face/voice"
+   "compliance_check": "reference claim (acupressure/ice) dropped; habit line carries no outcome claim; never their footage/face/voice",
+   "fact_check_1229": "comment ask 'send' is not a live keyword: a remake asks 'Comment 1 or 2' with the reward named (D-108.7) or a KEYWORDS_LIVE word; 'chart moment' shows no invented study or number (Part 6.2)"
   },
   {
    "id": "VH-1228-M2",
@@ -207,7 +208,8 @@
    "hook_id": "VH-1228-M2",
    "emotion": "curiosity, craving, comfort",
    "interaction_ask": "comment the next vegetable (tomorrow's recipe)",
-   "compliance_check": "benefit claims dropped; no product; never their footage/face/voice"
+   "compliance_check": "benefit claims dropped; no product; never their footage/face/voice",
+   "fact_check_1229": "'comment <word>' must be a live keyword or 1/2 with the reward named; no 'guilt-free'/'healthy' outcome line, no calorie or sugar numbers (Part 6.1); bake temp/time are recipe steps, not claims"
   },
   {
    "id": "VH-1228-M3",
@@ -298,7 +300,8 @@
    "hook_id": "VH-1228-M3",
    "emotion": "comfort, nostalgia, craving",
    "interaction_ask": "comment the next side dish",
-   "compliance_check": "no claim; never their footage/face/voice"
+   "compliance_check": "no claim; never their footage/face/voice",
+   "fact_check_1229": "'comment <word> for the recipe' must be a live keyword or 1/2 with the reward named; 'loaded with sugar' pain stays a feeling, no sugar numbers"
   },
   {
    "id": "VH-1228-M4",
@@ -381,7 +384,8 @@
    "hook_id": "VH-1228-M4",
    "emotion": "relief, trust",
    "interaction_ask": "comment STRONG + follow",
-   "compliance_check": "brand and claim dropped; movement only; never their footage/face/voice"
+   "compliance_check": "brand and claim dropped; movement only; never their footage/face/voice",
+   "fact_check_1229": "'comment YES' is not a live keyword (YES only answers the STRONG DM); 'tension' stays a feeling word, no pain-relief or 'fixes' line (Part 6.1); movement shown slow, no medical advice"
   }
  ],
  "shortfall": "GBL: 0 new organic packs (8th day running). The 7-day ViralHunter feed has no new 50+ brow/beauty reel passing D-076 (beauty passers are quickhair and theheeleraser products, already logged); thebrowshortcut DgLqXSYS6cw (already in SRC-002) is still live at 40.9K likes / 3,280 comments; thebrowlune 193 comments fails; TikTok 'brow stamp hack' recent posts top out near 1K likes. GBL proof sits in ads (SPY-20261228-8/-9/-10). Keep using brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2)."
