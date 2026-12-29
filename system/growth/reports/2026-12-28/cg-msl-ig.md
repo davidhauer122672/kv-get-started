@@ -39,3 +39,7 @@ Taste and design decisions (for the Studio review, D-126/D-127):
 - Brain characters, not realistic people, for the bold item, because only the brain look has proof over 1,000 on two channels. Other: realistic hand-and-table swap (L-037), already handed over Dec 28.
 - Follow line "Follow for one night swap every night". Other: "Follow for tomorrow's duel".
 - Left out: any product, link or plan in the card; any Story proposal (3-view baseline is too thin to plan on).
+
+
+## CEO T-03 (2026-12-28 evening)
+- G-20261228-MSL-YT-2: REJECTED. duplicate of G-20261227-MSL-YT-3 (DONE Dec 28: the read rule after the 03:00 ET quota reset is already written in handoff/msl_yt.md). Nothing new to approve; the 03:13 ET shift already owns the read.

@@ -72,6 +72,10 @@ not restore the retired sections. They are kept, for reference only, in system/s
   5,329 and 2,903 comments (their money line is never copied).
 - SPY-20261228-6 (Thu "one tool"): "Claude reads about 3,700 viral videos for our channels every morning. Here's the one list I read." -> screen inset of
   today's top-3 brief -> "Follow Mind & Sleep Lab to see what we make from it." Format proof: gab.10x "mastering claude is the new part time job", 2,580 comments.
+- CEO T-11 pick for Tue Dec 29 (Day 13, theme "one hook technique"): the one-panel set already made and checked for the scheduled task "Post Tuesday's My Story"
+  (F1, sofa set) is the Story if its two checks still pass; do not rebuild it. If it fails a check and has to be re-made, use this hook: "One odd habit, one
+  chart, one word to comment. That's the shape of the most-commented video I saw today." Then name ONE channel (rotation: Mind & Sleep Lab Facebook)
+  and one follow ask. No health claim, no number of ours unless Windsor shows it that day, no offer card, no paid plan.
 - Tue "one hook technique" option: "The video with the most comments I saw today was 30 seconds on a porch: one odd habit, one chart, one word to comment.
   Here's how we use that shape." (itslinda.health, 9,075 comments; say "about 9,000"). No health claim, no number of ours unless Windsor shows it.
 

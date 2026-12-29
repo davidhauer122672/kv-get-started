@@ -3649,3 +3649,21 @@ Follows per 1k: MSL IG +2.7, GBL IG -1.4, GBL FB +4.3, others 0.0. Clicks per 1k
 **Tests:** no running A/B (ab_score 0 pairs). 'Brows gone by lunch' near-copies lost (113-180 vs 1,617-2,543). **G5 (0 credits, Higgsfield 0.33):** no open channel-night; briefs kept in learning/ck-ana-remake.md (MSL IG Fridge raid with 3-D brain character per D-137; MSL YT One Move; GBL 5 PM proof shot).
 **Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended by D-122).
 **Proposals to the Decision Desk:** P-055 (PEN / NAILPEN DM answer for the Marketing nail-pen posts).
+
+## Week of Dec 28 - Jan 3: per-channel targets and credit split (CEO T-05, Mon Dec 28 evening; inside the approved budget, no increase)
+Coastalkey makes no feed post on MSL/GBL (Marketing team leads, D-125 (7)). These are Coastalkey's targets for what it still owns: hand-over input, measurement, David's Story, replies and DMs. Targets come from approved proposals (goals only, not promises).
+| channel | Dec 28 baseline (followers.csv / DIGEST) | week target by Sun Jan 3 | Coastalkey lever (owner) |
+|---|---|---|---|
+| MSL Instagram | 90 | 100 (T-06 line) | brain-duel go card G-20261228-MSL-IG-1 to the team; DM agent sends the sleep-diary page |
+| MSL Facebook | 79; page views 0 / 7 d | +3 follows; one brain-character video in a team slot (MSL-FB-1) | hand-over card; Story names MSL FB on Tue |
+| MSL TikTok | 2 | first follow from a video (MSL-TT-1) | hand-over line 14-20 s |
+| MSL YouTube | 8 subs (last read) | 15 subs (T-06 line); march + wall press >= 400 views each (MSL-YT-1) | 03:13 ET read after quota reset |
+| GBL Instagram | 37 | >= 800 views at 48 h on the New Year re-cut (GBL-IG-3) | re-cut offered to the team |
+| GBL Facebook | 5 | +3 follows from the Wed Story (DAVID-FB-1) | Story Wed "one win" |
+| GBL TikTok | 0 | 4 posts at 200+ views in the 7-8 s band (GBL-TT-1) | re-cut #1 to the team |
+| CEC Facebook / The Catch IG | 1 / 0 | the team's avatar draft sent in a 6 PM-6 AM slot or a logged team "no" (CEC-FB-1) | Desk note |
+| David Story | 816 followers, 7 d net -1 | panel 1 >= 30 views at +20 h; 7 d net follows >= +5 | Story run (one panel a day, Day 13 made) |
+| Threads / LinkedIn (David) | not connected | none until connected | blocked.md (OAuth, David) |
+Credit split (T-05): Higgsfield 0 Coastalkey generations (balance 0.33, D-119) to the January reset. Google Flow: David's Story only, at most 50 credits a day
+(one-panel recipe; Wed plan says 10 at most); Coastalkey MSL/GBL feed 0. The Marketing team keeps its own Flow split (its files). Balance 446 after Dec 28 (Story run read).
+No budget increase, no purchase. Judge Sunday Jan 3 in the T-06 review.
