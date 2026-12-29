@@ -66,3 +66,10 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 
 ## Scorecard split read rule (G-20261227-MSL-YT-3, written 2026-12-28; Coastalkey reads only)
 - The One Move vs Psalm split in system/metrics/marketing_team_scorecard.md is filled from the first Windsor youtube 166690 read after the 03:00 ET quota reset, in the 03:13 ET improvement shift (the ~20:30 ET evening runs hit the quota Dec 26 and Dec 27). One Move rows: plank, sit-to-stand, toe raise x2, calf raise; Psalm rows: Psalm 23, Psalm 90; each with views, % viewed, subs gained at 24/48 h, and subs per 1k views (G-20261227-MSL-YT-4). Quota out again = "no data", re-read next 03:13 ET shift. Target: both families >= 3 rows by Jan 4. Owner: Brain improvement shift 03:13 ET.
+
+## Decision Desk note, 2026-12-28 (D-138 (3); G-20261228-GBL-IG-2, G-20261228-MSL-IG-2/MSL-FB-2; reminder and input only, Coastalkey edits, moves or deletes no team post)
+- David's rule D-109 B, as written, covers every Mind & Sleep Lab and Glow & Brow Lab feed caption, first comment and video: no "#ad", product, affiliate wording or links in the feed. The product link goes only inside the keyword DM, after the viewer asked. On Dec 28 the GBL nail-pen series (IG/FB/TT, 3 more booked Dec 30 03:45 UTC) and the MSL food duels (magnesium line on IG, raw Amazon links on FB) carried both in the feed.
+- D-125 (2): feed posts only 6 PM to 6 AM ET. The GBL IG/FB nail-pen posts went out at 4:10-4:11 PM ET Dec 28.
+- Whether the team's affiliate posts made from David's own chats are an exception to D-109 B is David's call (a change to his rule), logged once in system/ceo/blocked.md. Until he says so, the rule stands as written.
+- Replies: the DM agent now answers a whole-word PEN or NAILPEN on Glow & Brow Lab once with the nail-pen link and "#ad, affiliate link" (D-138 (2)), so a viewer who asks is not left without it.
+- D-137 (David, Dec 28): only 2-D cartoons are banned; lifelike 3-D brain characters are allowed on Mind & Sleep Lab, Facebook included; 3-D eyebrow characters on Glow & Brow Lab, not on Facebook.

@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.18, 2026-12-28) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.19, 2026-12-28) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -402,6 +402,7 @@ starts #ad, carries the doctor line and the FDA line, ends with the education li
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
 | GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
+| GBL | PEN (Marketing team word) | DM agent only: once, the Solae Cat Eye Nail Pen link + "#ad, affiliate link" (D-138 (2)); whole-word match only | not a Coastalkey keyword: not in KEYWORDS_LIVE, never offered in Coastalkey copy; the team's nail-pen posts ask for it |
 | CEC | UNWIND | calm evening checklist + disclosed magnesium link | PAUSED Dec 22 (D-116 (3)): Page is Calm Evening Club again, UNWIND still paused; not offered; Meta toggle paused by T-16 |
 | MSL | STRONG | free 5-Minute Strength Routine, then (on YES) the disclosed ArtNaturals Creatine Gummies link | live (EverSell, Instagram; D-085) |
 Checklist standard (D-031, SRC-006): every keyword checklist is named in the MAGIC shape (number + interval + goal + who,
@@ -616,6 +617,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.19 | 2026-12-28 | D-138: Decision Desk Dec 28 night: P-054 DM agent sends the live free pages (sleep diary, brow checklist), WINDDOWN marked retired in urls.json; P-055 DM agent answers PEN/NAILPEN once with the disclosed nail-pen link (Part 8 row); D-109 B / D-125 (2) hand-over note on the team's #ad and afternoon posts (exception is David's) | Digital CEO (D-110) |
 | 3.18 | 2026-12-28 | D-137: only 2-D cartoons are banned; 3-D brain characters allowed on Mind & Sleep Lab, Facebook included | David, Dec 28 5:14 PM (relayed from his chat "Viral video content strategy") |
 | 3.17 | 2026-12-27 | D-136: Decision Desk Dec 27 night: P-045 to P-048 schedule trims, P-049 free pages live, P-050 GBL TikTok 7-8 s line in Part 4, P-052 contact details replaced by labels, P-053/MSL-FB-1 hand-over note | Digital CEO (D-110) |
 | 3.16 | 2026-12-27 | D-135: current channel list, GTA 6 Moments removed; one live animation look allowed on Glow & Brow Lab (not Facebook) | David, Dec 27 6:59 PM |

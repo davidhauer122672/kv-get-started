@@ -21,13 +21,18 @@ put any product link behind #ad. The Compendium wins over this file.
    question, e.g. "Thanks for writing! What's the one thing you're struggling with most right now: sleep, energy or
    strength?" (brows/skin on GBL).
 2. **Match.** From their answer, send the ONE free item that fits. Links come from `system/checklists/urls.json`:
-   - MSL sleep → the free 1-week sleep diary (D-119 (6), Desk Dec 23): "Here's the free sleep diary: it's a post on our
-     profile, save it or screenshot it." The WINDDOWN 7-Night checklist is retired (David Dec 23: the 7-Night Plan is paid).
+   - MSL sleep → the free 1-week sleep diary page (D-138 (1), Desk Dec 28; page live since Dec 27, P-049): "Here's the free
+     sleep diary: https://small-daily-habits.higgsfield.app/sleep-diary?utm_source=mind_sleep_dm_free" The WINDDOWN 7-Night checklist is retired (David Dec 23: the 7-Night Plan is paid).
      Anyone who comments or DMs WINDDOWN (older first comments still offer "the free 7-night list") gets this same free
      sleep diary line, never the paid plan as the promised freebie.
    - MSL energy → ENERGY list
    - SA50 strength → STRONG routine (when live)
-   - GBL brows → BROWS checklist
+   - GBL brows → the free 7-Day Soft-Brow Checklist page (D-138 (1), Desk Dec 28): "Here's the free brow checklist:
+     https://small-daily-habits.higgsfield.app/brow-checklist?utm_source=glow_brow_dm_free"
+   - GBL PEN / NAILPEN (D-138 (2), Desk Dec 28; the Marketing team's nail-pen posts ask for "PEN"): match the whole word only
+     (never inside "open" or "happen"). Answer once with the Solae Cat Eye Nail Pen link the team's post promises:
+     "Here's the link to the nail pen: https://shop.solaecosmetics.com/nails-mindandsleeplab #ad, affiliate link". Replies
+     only: Coastalkey edits, moves or deletes no Marketing team post.
    - GBL skin → RADIANT checklist
 
    One line on why it fits their words.
