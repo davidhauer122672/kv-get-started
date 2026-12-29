@@ -243,6 +243,22 @@ drafted Dec 21-24; Neurolyfe 295 d: drafted). Doresty (54 d) and Mazenzo (55 d) 
 - Ryan Bishop liposomal supplements (89 d), Robert Love NAD (254 d), Jacob Nash cortisol (273 d), Rho Nutrition x Mark Hyman (56 d), Botanique Paris / The Skin Report
   micro-infusion (118 d): claim-led or medical -> never partner (6.1). ZzzQuil (14 d, 4 ads) and Natrol (27 d): national OTC brands, under 60 d.
 
+## Pitch drafts - Dec 29 2026 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Nuvriva (nuvriva.com, Brow Perfect Kit stencils, GBL) - video ad running 73 d (since Oct 17 2026, Meta Ad Library Dec 29; 58 d x3 on Dec 14)
+Why: a stencil brand paying for the same video for 10+ weeks, with a "no steady hand needed" promise that matches our 50+ audience exactly.
+Angle: sponsored GBL reel "No steady hand? Brows in 10 seconds" on a labeled cast member 50+ (AI label, paid-partnership label), their own claims only,
+no before/after promise, no price in the feed. Page: Glow & Brow Lab IG/FB. Proof to send: our best brow reel numbers re-read in Windsor that day.
+Conflict check: Solae brow stamp is our affiliate product (D-044) -> a stencil (not a stamp) slot or a comparison only if David approves. Vet first (T-09: reviews, billing complaints).
+### Polishey (polishey.com/pens, nail polish pens, GBL) - one creative in 2 ads running 168 d (since Jul 14 2026), new creatives Nov 2 and Nov 29 (x2)
+Why: 5+ months on one short creative is strong money proof in the nail-pen niche our Marketing team now posts in.
+Angle: sponsored GBL nail reel "A real nail pen, one stroke per nail" (labeled cast hands, AI label, paid-partnership label), their claims only, no price in the feed.
+Page: Glow & Brow Lab IG/FB/TikTok. HOLD before any send: direct conflict with the Solae Cat Eye Nail Pen link the DM agent sends (D-138 (2)); David decides.
+### Seen and not pitched (Dec 29)
+- Lecdoa (57 d) and Esaske (53 d): under 60 d (Lecdoa logged since Dec 14); BrowPro: HOLD (billing complaints); Brow Charm, Madluvv: already drafted.
+- KD 3D Brows (264 d): one local salon in Illinois, not a national partner. Glossyboys (326 d): men/inclusive polish, not our 50+ women audience.
+- Avantera (90 d x8), Tradesman Nutrition (174 d x4), Together Through Menopause (195 d x2), Wellness Tips magnesium fake-quote ads, Herbal Wellness Journal,
+  ProstaGenix: claim-led or medical -> never partner (6.1). We Heart Nutrition / Riley Gaines: political figure, never partner.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

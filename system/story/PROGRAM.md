@@ -66,18 +66,19 @@ Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
 Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
-### Spy briefs for the Story (ck-spy, Dec 28 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
-- SPY-20261228-5 (Wed "one win"): banner on top "One brow video: 200K views" (Windsor number, rounded down) -> "It's really that simple: same hook, same pacing,
-  our own words" -> our realistic clip inset -> "Follow Glow & Brow Lab." Format proof: mikeylikesdough / heidii.mp4 "it's really that simple" reels,
-  5,329 and 2,903 comments (their money line is never copied).
-- SPY-20261228-6 (Thu "one tool"): "Claude reads about 3,700 viral videos for our channels every morning. Here's the one list I read." -> screen inset of
-  today's top-3 brief -> "Follow Mind & Sleep Lab to see what we make from it." Format proof: gab.10x "mastering claude is the new part time job", 2,580 comments.
+### Spy briefs for the Story (ck-spy, Dec 29 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
 - CEO T-11 pick for Tue Dec 29 (Day 13, theme "one hook technique"): the one-panel set already made and checked for the scheduled task "Post Tuesday's My Story"
   (F1, sofa set) is the Story if its two checks still pass; do not rebuild it. If it fails a check and has to be re-made, use this hook: "One odd habit, one
   chart, one word to comment. That's the shape of the most-commented video I saw today." Then name ONE channel (rotation: Mind & Sleep Lab Facebook)
   and one follow ask. No health claim, no number of ours unless Windsor shows it that day, no offer card, no paid plan.
-- Tue "one hook technique" option: "The video with the most comments I saw today was 30 seconds on a porch: one odd habit, one chart, one word to comment.
-  Here's how we use that shape." (itslinda.health, 9,075 comments; say "about 9,000"). No health claim, no number of ours unless Windsor shows it.
+- SPY-20261229-1 (Tue Dec 29 "one hook technique", fallback only if the CEO pick above fails): "Two cooking pages posted the same one-ingredient
+  secret this week and got over 6,000 comments between them. The hook is 'the secret is already in your cupboard.' Here's how we use that shape."
+  Then name ONE channel (Mind & Sleep Lab Facebook) and one follow ask. Say "over 6,000"; no health claim, no number of ours unless Windsor shows it.
+- SPY-20261229-6 (Wed "one win"): three stacked number cards on the right, each one bigger (one video's views -> that page's week -> that page's month,
+  all read in Windsor on the day, rounded down) -> "Same hook, new faces, every day" -> "Follow Glow & Brow Lab." Format proof: jennymakescontent
+  calculator-stack reel, 549 comments, 800 sends (their money math and partner program are never copied).
+- SPY-20261229-5 (Thu "one tool"): "How our channels get their video ideas while I sleep." -> screen inset of this morning's top-3 spy brief ->
+  "Follow Mind & Sleep Lab to see what we make from it." Format proof: gab.10x "how you can automate your YouTube channel", 485 comments on 37K views.
 
 ### Grading (Growth Council, approved Dec 26 by the CEO, read-only)
 - G-20261226-DAVID-FB-5: frames are graded at about +20 h, not +1 h. The Story run's next-night start reads yesterday's frame views from the Views tab "Recent posts" list (read-only) into posts_log.csv; COMPASS grades on that number.

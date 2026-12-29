@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-29",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, sort=outlier, days=7, all 3,374 feed videos; 90 pass D-076, 58 not already in refs/library) + Instagram reels watched (frames seeked, live IG counts Dec 29)",
+ "GBL": [],
+ "MSL": [
+  {
+   "id": "VH-1229-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhdOCUrSKOi/",
+   "creator": "liangsvitality",
+   "posted": "2026-12-27",
+   "views": 109543,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 5196,
+   "comments": 4381,
+   "shares": 140,
+   "sends": 2770,
+   "length_s": 45.9,
+   "bucket": "takeout-at-home cupboard secret, couple 55-65",
+   "hook_text": "'Chinese people will never' (white bold sans, word-by-word, centre) over a man and woman ~60 leaning over a glass pot of boiling spaghetti, man holding a spoon of white powder",
+   "hook_spoken": "Chinese people will never [tell you this about takeout noodles] ... (secret framing)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "couple leans into frame over boiling pot, man lifts a spoon of white powder",
+     "framing": "selfie close-up, warm wood kitchen",
+     "text": "'Chinese people will never' word-by-word",
+     "spoken": "secret hook"
+    },
+    {
+     "t": "3-5",
+     "seen": "powder goes in, water foams",
+     "framing": "same",
+     "text": "'baking'",
+     "spoken": "names the cupboard ingredient (baking soda)"
+    },
+    {
+     "t": "5-9",
+     "seen": "overhead: foaming water around spaghetti",
+     "framing": "top-down insert",
+     "text": "'water,'",
+     "spoken": "what it does to the noodles (springy bite)"
+    },
+    {
+     "t": "9-13",
+     "seen": "drain in a colander, tip into a pan of chicken pieces",
+     "framing": "over-shoulder, couple watching",
+     "text": "'rinse it, toss'",
+     "spoken": "step"
+    },
+    {
+     "t": "13-18",
+     "seen": "tongs toss noodles with carrots and cabbage",
+     "framing": "overhead pan",
+     "text": "'and half a head of shredded cabbage' (italic serif 'cabbage')",
+     "spoken": "vegetables"
+    },
+    {
+     "t": "18-24",
+     "seen": "spoon of dark sauce poured in, noodles glossy",
+     "framing": "overhead pan",
+     "text": "'and' ... sauce line",
+     "spoken": "sauce step"
+    },
+    {
+     "t": "24-30",
+     "seen": "couple at the table with a bowl, she points with a fork",
+     "framing": "selfie two-shot",
+     "text": "'with zero [takeout ...]'",
+     "spoken": "the payoff"
+    },
+    {
+     "t": "30-37",
+     "seen": "she holds half a cabbage to lens",
+     "framing": "selfie",
+     "text": "'cabbage is full of fiber that' (italic serif accents)",
+     "spoken": "benefit line (NOT copied, 6.1)"
+    },
+    {
+     "t": "37-42",
+     "seen": "empty bowl held to lens",
+     "framing": "selfie two-shot",
+     "text": "'He saved me'",
+     "spoken": "emotional turn"
+    },
+    {
+     "t": "42-46",
+     "seen": "couple to camera, bowl in front",
+     "framing": "selfie two-shot",
+     "text": "'Make sure you're [following]'",
+     "spoken": "follow ask + comment NOODLES (caption)"
+    }
+   ],
+   "script": [
+    "Hook: 'X people will never tell you' + the cupboard ingredient in hand",
+    "Name the ingredient (baking soda) as it goes in the water",
+    "What it does: the springy takeout bite",
+    "Drain, rinse, toss with chicken",
+    "Add carrots and cabbage",
+    "Sauce",
+    "Taste together: the payoff",
+    "(benefit line - skipped in ours)",
+    "Empty bowl, 'He saved me' (couple turn)",
+    "Follow ask; caption: comment NOODLES"
+   ],
+   "script_note": "Beats and burned lines read from frames at 1.5/3.5/5.5/10/15/20/26/32/38/44 s; under D-130 our words are our own. The cabbage-fiber line and any 'healthier than takeout' line are never copied.",
+   "caption": "'Takeout noodles have that springy bite, and most of us never get it at home. It comes down to one thing you already have in the cupboard. Comment NOODLES and we'll send you this recipe...'",
+   "cta": "keyword comment (NOODLES) -> recipe in DM",
+   "sales_tactic": "keyword comment for a DM (recipe lead magnet) + follow",
+   "psych_trigger": "curiosity gap (secret ingredient), insider authority, couple warmth, craving",
+   "pain": "homemade noodles never taste like takeout",
+   "solution": "a pinch of baking soda in the water, shown at 3 s",
+   "text_style": "white bold sans word-by-word, centre; one italic serif accent word",
+   "cut_rhythm": "new shot every 4-6 s",
+   "comments_per_1k": 40.0,
+   "interaction_score": 35831,
+   "is_per_1k": 327.1,
+   "age_d": 2,
+   "rank": 1,
+   "our_version": "Labeled cast Ray + Marisol, a different bright kitchen, same 10 beats and caption style: 'Takeout noodles have that springy bite. The secret is in your cupboard.' -> pinch of baking soda in the water -> foaming pot -> drain, toss with chicken and vegetables -> sauce -> taste together -> empty bowl 'she saved our Friday nights' -> 'Which takeout dish should we make at home next? Most-asked one goes up tomorrow.'",
+   "hook_id": "VH-1229-M1",
+   "emotion": "curiosity, craving, warmth",
+   "interaction_ask": "comment the next takeout dish (tomorrow's recipe)",
+   "compliance_check": "no fiber/health line, no 'healthier' outcome, no recipe book, no link (D-109 B); baking soda amount is a recipe step; never their footage/face/voice; AI label on",
+   "sound": "voice only (calm conversational VO)",
+   "d076": "passes on counts",
+   "fit": "MSL 50+ (cooking step, no claim in ours)"
+  },
+  {
+   "id": "VH-1229-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhdM1oxByaC/",
+   "creator": "itsshelby.beauty",
+   "posted": "2026-12-27",
+   "views": 57733,
+   "views_note": "ViralHunter snapshot",
+   "likes": 2966,
+   "comments": 2182,
+   "shares": 87,
+   "sends": 1738,
+   "length_s": 31.4,
+   "bucket": "takeout-at-home cupboard secret, single host 50+",
+   "hook_text": "'Ordering Chinese tonight?' (white bold sans, italic serif 'Chinese', centre) over steaming noodles lifted with tongs from a cast-iron pan, host ~55 behind",
+   "hook_spoken": "Ordering Chinese tonight? (question callout)",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "tongs lift steaming noodles out of a cast-iron pan, host leans in",
+     "framing": "close, pan fills lower half",
+     "text": "'Ordering Chinese tonight?'",
+     "spoken": "question hook"
+    },
+    {
+     "t": "4-10",
+     "seen": "host spoons white powder into a steel pot of noodles",
+     "framing": "selfie over the pot, window light",
+     "text": "'spoon of baking soda.' (italic serif 'baking')",
+     "spoken": "the secret"
+    },
+    {
+     "t": "10-18",
+     "seen": "drain and toss with vegetables and chicken (inferred from the family shell; frames froze)",
+     "framing": "overhead pan",
+     "text": "step words",
+     "spoken": "steps"
+    },
+    {
+     "t": "18-26",
+     "seen": "plate to lens",
+     "framing": "selfie",
+     "text": "payoff words",
+     "spoken": "payoff"
+    },
+    {
+     "t": "26-31",
+     "seen": "bite, smile, comment ask",
+     "framing": "selfie",
+     "text": "comment keyword",
+     "spoken": "keyword ask"
+    }
+   ],
+   "script": [
+    "Question hook over the money shot",
+    "Name the cupboard secret as it goes in",
+    "Cook steps",
+    "Plate to lens",
+    "Bite + comment keyword"
+   ],
+   "script_note": "Frames read at 1.5 and 8 s; later seeks froze, beats 3-5 follow the itsshelby.beauty shell recorded Dec 25-28 (VH-1228-M3). Re-watch before rendering.",
+   "caption": "'Takeout chow mein always sounds good until you see the wait and the bill. I make mine at home now, and it starts with...' + keyword",
+   "cta": "keyword comment -> recipe in DM",
+   "sales_tactic": "keyword comment for a DM (recipe + free guide)",
+   "psych_trigger": "identification (ordering takeout tonight), curiosity gap, money/wait pain",
+   "pain": "takeout wait and bill",
+   "solution": "homemade noodles with one cupboard trick, shown by 8 s",
+   "text_style": "white bold sans word-by-word, italic serif accent word, centre",
+   "cut_rhythm": "new shot every 4-8 s",
+   "comments_per_1k": 37.8,
+   "interaction_score": 19351,
+   "is_per_1k": 335.2,
+   "age_d": 2,
+   "rank": 2,
+   "our_version": "Labeled cast Joan, a different bright kitchen: 'Ordering takeout tonight? Make this first.' -> pinch of baking soda in the pot -> toss with vegetables -> plate to lens -> bite -> 'Which takeout dish should we make at home next? Most-asked one goes up tomorrow.' Same 31 s, same caption style.",
+   "hook_id": "VH-1229-M2",
+   "emotion": "curiosity, craving",
+   "interaction_ask": "comment the next takeout dish (tomorrow's recipe)",
+   "compliance_check": "no money-saved figure, no health line, no guide link (D-109 B); never their footage/face/voice; AI label on",
+   "sound": "voice only (calm conversational VO)",
+   "d076": "passes on counts",
+   "fit": "MSL 50+ (cooking step, no claim in ours)"
+  }
+ ],
+ "shortfall": "GBL: 0 new organic packs (9th day running). No new 50+ brow/beauty reel in the 7-day ViralHunter feed passes D-076; broweye_co 'fix my biggest insecurity at 50+' (IG, AI) is 889 likes / 29 comments; TikTok 'brow stamp over 50' recent posts have near-zero counts. GBL proof sits in ads (SPY-20261229-7/-8/-9). Keep using brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2). MSL: 2 full packs; SPY-20261229-3 (baked chicken) and -4 (kenjilifejapan) are VH data only, not watched."
+}
