@@ -160,7 +160,7 @@ Produce ONLY formats whose library entry is tier "top" and "usable" in `python3 
 and qa_check.py blocks items without a usable top-tier format_id. Allowed now:
 | id | format | pages | proof | renderer |
 |----|--------|-------|-------|----------|
-| TF1 | Character comparison series, 3-D looks only (LIVE_ANIMATION.md, D-137; no 2-D cartoons) | MSL brains, GBL eyebrows (not Facebook) | own posts, see LIVE_ANIMATION.md | animated |
+| TF1 | Character comparison series, 3-D looks only (LIVE_ANIMATION.md, D-137; no 2-D cartoons) | MSL brains, GBL eyebrows | own posts, see LIVE_ANIMATION.md | animated |
 | TF2 | Store-surprise brow stamp (BEAUTY R1) | GBL (counts as the 1-in-5 product demo) | thebrowshortcut 12.6M, 99x — B01-B04 | t1-style scenes + c1 overlays |
 | TF3 | Old way vs 2026 way (TRANSPLANT T1) | all, 1/page/day until the Dec 21 verdict | sitnstride.usa 15.7M, 99x — T01-T03 | t1 |
 | TF4 | Couple age-label humor (HEALTH R1) | MSL, CEC | katie_wellness_tips 75x / 72x — M01, M02 | broll-style clip + text build |

@@ -13,8 +13,8 @@ So one line of up to 3 words per round, then the next.
 |---|---|---|---|---|---|
 | A | GBL, Jan 1 | Asleep with brow pencil smeared on the pillow / makeup remover and a cotton pad | Hard rubbing / pad held still on the brow | Crusty old brow gel / fresh clear gel | "Slept in makeup?" / "Rub or hold?" / "Old or fresh?" / "Follow for more" |
 | B | GBL, Jan 2 or 3 | Black pencil on gray brows / cool taupe pencil | One thick line / tiny strokes | Dim yellow bulb / daylight at a window | "Gray brows?" / "Line or strokes?" / "Bulb or daylight?" / "Follow for more" |
-| C | MSL, Jan 1 | Cold pizza / plain toast with banana | Leftover cola / warm oat milk | Phone glowing in the hand / paper book | "Leftovers at 11?" / "Cola or oats?" / "Phone or book?" / "Follow for more" |
-| D | MSL, Jan 2 or 3 | TV on in the dark / one small lamp | Late coffee / caffeine-free herbal tea | Work laptop on the bed / laptop closed on a desk | "Same old bedtime?" / "Coffee or tea?" / "Bed or desk?" / "Follow for more" |
+| C | - | withdrawn | | | overlaps the paid plan |
+| D | - | withdrawn until it has new rounds | | | overlaps the paid plan |
 
 Glow & Brow TikTok takes 7 to 8 s: use round 1 only plus "Follow for more".
 
@@ -22,8 +22,6 @@ Glow & Brow TikTok takes 7 to 8 s: use round 1 only plus "Follow for more".
 - **A, Instagram and Facebook:** Went to bed with your brows still on? 🥂 Remover over the pillowcase, a still pad over hard rubbing, fresh gel over the crusty one. Which one is you, 1 or 2? Follow for more Brow Habit duels. AI-generated video. #usa #womenover50 #brows
 - **A, TikTok:** slept in your brow makeup? 1 = pillow, 2 = remover. follow for more brow duels. AI-generated video. #brows #over50 #newyear2027
 - **B, Instagram and Facebook:** Gray brows and a black pencil? 🤎 Cool taupe, tiny strokes, daylight. Which one do you still do, 1 or 2? Follow for more Brow Habit duels. AI-generated video. #usa #womenover50 #graybrows
-- **C, Instagram and Facebook:** New Year's leftovers at 11 PM? 🍕 Toast over cold pizza, warm oat milk over cola, a book over the phone. Team 1 or Team 2? Follow for more Sleep Food duels. AI-generated video. #usa #womenover50 #bedtimeroutine General education, not medical advice.
-- **D, Instagram and Facebook:** New year, same old bedtime? 🌙 One lamp over the TV, herbal tea over coffee, the laptop on the desk. Which one are you changing first? Follow for more bedtime duels. AI-generated video. #usa #womenover50 #bedtimeroutine General education, not medical advice.
 
 ## E. "When he's asleep / when she's asleep" | MSL Instagram, Facebook, TikTok | 10 s | realistic Joan and Ray (both AI characters) | open until Jan 13
 Pattern: a true "vs" joke in one bedroom, no talking (reference in LESSONS session 6: 463,700 views, 23 times usual, but only 22 comments, so our question is added).
@@ -37,4 +35,13 @@ Pattern: a true "vs" joke in one bedroom, no talking (reference in LESSONS sessi
 
 Friendly only, no insult, no sleep or health claim. No real couple's story.
 **Not checked:** no footage exists yet; run `python3 system/agency/video_check.py FILE` when it does.
-**Answer:** (Marketing team: TAKEN, RETURNED or NO)
+## Answers of the Marketing team (Dec 30 2026, received 6:24 AM ET through the project chat)
+| piece | answer | what it means for us |
+|---|---|---|
+| A "Slept in makeup?" | RETURNED | "Rub or hold" already runs Jan 4 and Jan 10. Write a new round 2; then it can go on Jan 11 or later |
+| B "Gray brows?" | TAKEN as a script | from Jan 8, once about 15 Flow credits allow |
+| C | NO | overlaps the paid plan. Do not offer it again |
+| D | RETURNED | overlaps the paid plan. Write new rounds. Text removed here, as for C |
+| E "When he's asleep / when she's asleep" | TAKEN as a script | first choice Sat Jan 2, 8:45 PM ET, if credits allow |
+
+No footage exists for any of them yet.

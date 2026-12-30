@@ -2,7 +2,7 @@
 """no_cartoons.py - D-134, D-135 and D-137 (David, Dec 27 and 28 2026): no 2-D cartoons. One place for the words and the stop.
 Allowed: realistic people or real objects, and two lifelike 3-D animated looks:
   brain characters (MSL_X22, MSL_A01) on Mind & Sleep Lab, Facebook included;
-  furry eyebrow characters (GBL_A01) on Glow & Brow Lab, not on Facebook (David has not named that one).
+  furry eyebrow characters (GBL_A01) on Glow & Brow Lab, Facebook included (David, Dec 29 2026: "yes").
 Description and prompts: system/agency/LIVE_ANIMATION.md. Such a video says "style": "live_animation" in its queue item, prompt
 packet or renderer config. Used by prompt_audit.py, qa_check.py, formats_check.py and the comparison renderers."""
 import re, sys
@@ -22,14 +22,12 @@ def is_cartoon_format(e):
     """A formats_library.json entry whose format is a cartoon."""
     return bool(e.get('cartoon')) or bool(RX.search(str(e.get('format') or '')))
 def is_live_animation(d):
-    """True for a queue item, prompt packet or config of an allowed 3-D look, on an allowed channel."""
+    """True for a queue item, prompt packet or config of an allowed 3-D look, on the page it belongs to."""
     who = character(d)
     if not who or d.get('style') != LIVE: return False
-    places = d.get('platforms') or d.get('channels') or d.get('channel') or []
-    places = [places] if isinstance(places, str) else list(places)
-    return who == 'brain' or not any('facebook' in str(x).lower() for x in places)
+    return True
 def require_realistic(cfg=None):
     """Renderers call this: they run only for realistic clips or for an allowed 3-D look."""
     if isinstance(cfg, dict) and (cfg.get('style') == 'realistic' or is_live_animation(cfg)): return
     sys.exit('STOP (D-134, D-137): no 2-D cartoons. Clips with realistic people or real objects: add "style": "realistic". '
-             'The 3-D brain (page MSL) or eyebrow (page GBL, not Facebook) characters of system/agency/LIVE_ANIMATION.md: add "style": "live_animation" and "page".')
+             'The 3-D brain (page MSL) or eyebrow (page GBL) characters of system/agency/LIVE_ANIMATION.md: add "style": "live_animation" and "page".')

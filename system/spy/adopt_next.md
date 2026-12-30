@@ -4,7 +4,7 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 
 ## Every idea on this list must
 - **Show realistic people or real objects**, or one of two 3-D looks (system/agency/LIVE_ANIMATION.md): brain characters on Mind & Sleep Lab,
-  Facebook included; eyebrow characters on Glow & Brow Lab, not on Facebook. No 2-D cartoons on any channel (David, Dec 28 2026, D-137).
+  Facebook included; eyebrow characters on Glow & Brow Lab, Facebook included (David, Dec 29). No 2-D cartoons on any channel (David, Dec 28 2026, D-137).
 - **Fit its channel's length.** Glow & Brow Lab TikTok: 7 to 8 s, nothing else. Other channels: as short as the idea allows.
 - **Move.** Avatar or movement video, a visible change every 3 to 4 s, hook in the first 2 s, captions of 2 to 3 words, a clear ask at the end.
 - **Keep ages out of spoken lines.** A name label with "AI character" is fine; "58 and these are my..." is not (Part 5.2).
