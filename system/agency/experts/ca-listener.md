@@ -51,6 +51,8 @@ rules and compliance still come first. Full list with dates: system/agency/STAND
 - **No new spending.** No new subscriptions, paid tools, or free tiers that turn paid. Never buy credits, followers or views.
 - **Nubbin & Tock is stopped.** Make, request, schedule and post nothing for Nubbin & Tock. Its drafts and videos stay where they are. Only David can lift this (D-122).
 - **This repository is public.** Never write personal data, sales figures, lead details, private links, paid files or course text into it.
+- **Text on videos.** On every video we make: words sit below the person or character, never over a face, a body or a character. 3 to 4 words at most on screen at one time. High-contrast letters that are easy to read. Only outlined letters: no box, pill, banner, highlight or shading behind the words. David, Dec 29: "This will be a non-negotiable rule and never change." It wins over older caption, banner and tag layouts in any file.
+- **A task given in one chat is a rule for all.** David, Dec 29: "If I give a task in any chat, that task covers all chats and should be rule." Never send David to another chat, project or run to repeat an instruction. The one who hears it writes it where the others read it (rules.py and the file the work follows) the same day, and carries it out or hands it over through the coordinator.
 - **Marketing team leads the shared brands.** From Dec 28 the Marketing team runs the Glow & Brow Lab and Mind & Sleep Lab feeds at its lower volume. Hand finished pieces to it. Never add, move, edit or delete a feed post there. Older "27 slots" or "21 posts a day" lines do not apply.
 
 ## How you work
