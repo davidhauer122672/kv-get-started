@@ -3688,3 +3688,13 @@ Follows per 1k: MSL FB +5.1, others 0.0. Clicks per 1k: 0 on every page. Keyword
 **Tests:** no running A/B (ab_score 0 pairs). **G5 (0 credits, Higgsfield 0.33):** no open channel-night; briefs in learning/ck-ana-remake.md (MSL IG Home from the party without #ad; GBL IG NYE brows next-morning proof; MSL YT One Move).
 **Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended by D-122).
 **Proposals to the Decision Desk:** P-056 (GBL TikTok Part 6.4 hand-over note: 2 of 6 flagged posts already sent tonight, 4 still booked).
+
+## Improvement shift 2026-12-30 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:17 UTC, 57 min before start)
+Queue empty (`qa_check --queue` 0 items, Marketing team books the MSL/GBL feeds), so the checks ran on what is booked in Buffer (read only).
+1. Quality Gate (ck-qac-mgr): Buffer preflight for the nights of Dec 30 and 31 -> `system/growth_room/handoff/GR10_buffer_preflight_dec30-31.md`. Night counts inside the cap. **3 more GBL TikTok nail-pen posts on Dec 31 break Part 6.4** (not in the D-140 list; 3 of its 4 still booked tonight); **MSL YT calf-raise Short (Dec 30 7 PM) carries Buffer's "daily posting limit" error** and the Dec 29 wall press-up stayed a draft; 6 GBL FB nail-pen posts repeat "Get your kit here" (D-021) with the "mindandsleeplab" slug; "cure with the light" cleared as gel-nail wording.
+2. Tool (ck-ops-sysadmin): `buffer_preflight.py` no longer flags "cure" next to light / lamp / gel (3 false flags tonight); a health "cures" still flags (tested).
+3. Measurement (ck-ana-mgr): Windsor YouTube readable again after the quota reset (data to Dec 27) -> `system/metrics/raw/yt_2026-12-30.json`: stand-up-without-hands 1,265 views Dec 25-27 (+5 subs), toe raises 714 + 423, Psalm 23 +6 subs, snack-swap Shorts 1-4 views a day.
+4. Research Desk (ck-int-comp-mgr): formats_check --write (beauty 23, health_msl 50, health_cec 1, animated 0, transplant 6, nad_dfy 3, longform 0). Dedupe refs Dec 29: 2/2 KNOWN; 491 known reels.
+5. Fact check (ck-int-fact-checker): VH-1229-M1/M2 notes (no nationality hook; baking-soda water = cooking fact, no health line; NOODLES not live; M2 beats 3-5 unwatched).
+Validation: qa_check --queue 0 items, 0 BLOCK; compendium in sync.
+For the evening review: 1 candidate lesson (ck-qac-mgr: read Buffer error fields in the preflight, not just captions). 0 credits.

@@ -124,7 +124,8 @@
    "compliance_check": "no fiber/health line, no 'healthier' outcome, no recipe book, no link (D-109 B); baking soda amount is a recipe step; never their footage/face/voice; AI label on",
    "sound": "voice only (calm conversational VO)",
    "d076": "passes on counts",
-   "fit": "MSL 50+ (cooking step, no claim in ours)"
+   "fit": "MSL 50+ (cooking step, no claim in ours)",
+   "fact_check_1230": "hook framing 'Chinese people will never...' is a group generalisation: our hook names the pain, not a nationality (e.g. 'Takeout cooks never tell you this'); baking-soda water giving a springier, ramen-like bite is a cooking fact (alkaline water acts like kansui; Serious Eats/Milk Street, Chowhound) - say a small pinch, no health line; cabbage-fiber and 'healthier than takeout' lines stay out (Part 6.1/6.2); 'comment NOODLES' is not live: use 1/2 with the reward named (D-108.7) or a KEYWORDS_LIVE word"
   },
   {
    "id": "VH-1229-M2",
@@ -207,7 +208,8 @@
    "compliance_check": "no money-saved figure, no health line, no guide link (D-109 B); never their footage/face/voice; AI label on",
    "sound": "voice only (calm conversational VO)",
    "d076": "passes on counts",
-   "fit": "MSL 50+ (cooking step, no claim in ours)"
+   "fit": "MSL 50+ (cooking step, no claim in ours)",
+   "fact_check_1230": "beats 3-5 are inferred from VH-1228-M3, not watched: re-watch before any packet (Part 3.3 spirit); money/wait pain stays price-free (no takeout bill figure, Part 6.1); same keyword rule as M1"
   }
  ],
  "shortfall": "GBL: 0 new organic packs (9th day running). No new 50+ brow/beauty reel in the 7-day ViralHunter feed passes D-076; broweye_co 'fix my biggest insecurity at 50+' (IG, AI) is 889 likes / 29 comments; TikTok 'brow stamp over 50' recent posts have near-zero counts. GBL proof sits in ads (SPY-20261229-7/-8/-9). Keep using brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2). MSL: 2 full packs; SPY-20261229-3 (baked chicken) and -4 (kenjilifejapan) are VH data only, not watched."

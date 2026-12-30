@@ -35,6 +35,8 @@ def faults(n, sent, booked):
     page, c = CH.get(n['channelId'], ('?', '?')); t = n.get('text') or ''; due = ts(n['dueAt']); out = []
     if 'AI-generated' not in t and 'AI character' not in t and 'AI avatar' not in t: out.append('no AI label')
     clean = q.FDA_LINE.sub('', t)
+    # gel-nail sense of "cure" (the lamp sets the gel) is not a health claim: 3 false flags on the Dec 31 nail-pen posts
+    clean = re.sub(r'\bcure[sd]?\b(?=[^.\n]{0,25}\b(light|lamp|gel)\b)', '', clean, flags=re.I)
     for name, rx in (('banned word', q.BANNED), ('price', q.PRICE), ('spoken age', q.SPOKEN_AGE)):
         m = rx.search(clean)
         if m: out.append(f'{name} "{m.group(0)}"')
