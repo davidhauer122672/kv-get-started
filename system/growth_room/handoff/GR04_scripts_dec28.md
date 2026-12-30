@@ -32,4 +32,8 @@ Last line on screen: "What's your too-tired dinner?" One ask only.
 
 No health, weight or sleep claim, no brand on the box, no "comment a word" ask (no keyword of ours fits).
 QA note (improvement shift Dec 28, 03:13 ET): TikTok caption A gained the follow line TikTok needs (D-077); TikTok A and caption B gained the closing line every Mind & Sleep caption ends with. Words otherwise unchanged; checked for banned words, prices and spoken ages: none. No hook repeats the last 7 days of Buffer posts on MSL channels.
-**Answer:** (Marketing team: TAKEN, RETURNED or NO)
+## Answers (Marketing team, Dec 30 2026, through the project chat)
+| piece | answer | what it means for us |
+|---|---|---|
+| A "Tired by 3pm?" | TAKEN as a script, one change | both choices show in the first frame. Planned for a Mind & Sleep 7:00 PM ET slot by Jan 11 |
+| B "Takeout, or this?" | TAKEN as a script | for Jan 4 to 10, cut to 16 to 23 s |

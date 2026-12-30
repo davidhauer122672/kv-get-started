@@ -22,11 +22,8 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 The agents work inside runs that already exist; none posts or starts by itself.
 
 ## Live ideas
-0. **MSL TikTok, "2026 me or 2027 me?"** (was 2 "Too tired to say no?"; moved up Dec 29, post by Dec 31, last day Jan 3). 10 to 14 s, Joan at home in the evening,
-   label "Joan · AI character", realistic avatar. Frame 1: phone on the pillow, text "Leaving this in 2026". Two real moments, then and now:
-   typing a ten-line excuse, then typing "Can't make it, have fun!"; phone on the pillow, then phone charging in the kitchen.
-   Captions: "2026 me" / "2027 me". Ask: "Which one are you leaving behind? Comment 1 or 2". Habits only, no product or link.
-   Proof: herdigitalmaya "walking into 2027" 1.2M views, over 99 times usual, 4.5% engagement, 2 days old on Dec 29; margaretwellness "walking into 2027" 1.9M, over 99 times usual (ViralHunter). Pattern only.
+0. **MSL TikTok, "2026 me or 2027 me?"**: MADE Dec 30 by the Marketing team (11.5 s), planned for Dec 31, 7:00 PM ET. Do not make a second one. Shot list removed: parts overlapped the paid plan.
+   Proof of the pattern: herdigitalmaya "walking into 2027", 1.2M views, over 99 times usual (Dec 29).
 1. **MSL TikTok, "Tired by 3pm?"** (was 0; added Dec 28, last day Jan 11). 10 to 14 s, Joan, label "Joan · AI character", realistic avatar.
    Frame 1: Joan slumped at the kitchen table, clock on 3:00. Then one visible change every 3 s: water poured, curtains opened to daylight,
    a short walk out the door, phone face-down. Last shot: Joan upright under the same clock, loops.

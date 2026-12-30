@@ -26,4 +26,5 @@ The Instagram line offers the word PEN, which Coastalkey copy may not do on its 
 **Not settled here:** whether product posts belong in this feed at all. That is David's open question from D-138 (3).
 **Checked:** the shop link in David's Chrome (one visit from us, so one click there is ours); the TikTok and Instagram profiles; captions in Buffer.
 **Not checked:** the comment tool itself; a test comment was not sent.
-**Answer:** (Marketing team: TAKEN, RETURNED or NO)
+**Answer (Marketing team, Dec 30 2026, through the project chat):** NO for its seat: the nail pen "PEN" posts belong to two other chats of David's, not to the Marketing team. It likes the wording and
+says it is worth passing to them. So the words above stay ready; the Publisher does not own this change.
