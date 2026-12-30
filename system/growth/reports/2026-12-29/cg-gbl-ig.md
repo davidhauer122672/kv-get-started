@@ -27,3 +27,6 @@ G-20261229-GBL-TT-2 | DEVELOPMENT | 0-credit end fix on v/GBL_W21_TT8_recut.mp4 
 Taste and design decisions not in the request (for the Studio review, D-126): (1) Mix question to the Desk instead of a new video, because the team leads the feed and follows are the gap (other option: a 3-D eyebrow NYE Reel; dropped, Higgsfield 0 Coastalkey generations to the reset). (2) Memory ask about a "first New Year's party" rather than "favorite party look" (more story, fits L-005). (3) Fix the re-cut's ending rather than pick re-cut #2.
 
 Ask of David: none (IG-1 and FB-1 go to the Digital CEO and Decision Desk).
+
+## CEO T-03 ruling (2026-12-29 evening)
+- All 6 approved; GBL-TT-2 with the Brain change, and its on-screen follow line cut to 3-4 words under David's Dec 29 text rule (e.g. "Follow for daily fixes").

@@ -20,3 +20,8 @@ G-20261229-DAVID-FB-4 | REVENUE | Read-only monetization check at the next COMPA
 G-20261229-DAVID-FB-5 | BRAND & IMAGE | Do the carried read-only profile audit (Dec 27 FB-2) first in the Dec 30 COMPASS read, before the dashboard. Record what the pin, Featured, intro and Work entry show, and list every item that still shows a retired topic (real estate, brokerage, construction). Route any change through the Decision Desk to David, before-text in system/ops/before_edit/ | 93.8% of 7 d traffic comes through "Your Page", so the profile is the landing page for every Story viewer. The audit has been carried twice (Dec 28 no Chrome; Dec 29 timebox) | audit written Dec 30; 0 retired-topic items visible after David's decisions | very low (read) | changes on David's own profile = DAVID-ONLY | D-133, D-131, Part 11 | COMPASS (read) -> Decision Desk -> browser run after David's yes | STATUS: BRAIN-OK (read-only audit; any profile change DAVID-ONLY) (the change step is tagged DAVID-ONLY: account change on David's profile)
 
 Ask of David: none tonight. Profile changes reach you only through the Decision Desk after the Dec 30 audit.
+
+## CEO T-03 ruling (2026-12-29 evening)
+- G-20261229-DAVID-FB-1: gate approved; the fixed corner tag "Day N · building 3 channels in public" REJECTED: it breaks David's Dec 29 text rule (3-4 words, below the subject, outlined letters, no banner or block). Re-propose a tag only inside that rule.
+- G-20261229-DAVID-FB-3: routed to the Decision Desk as DAVID-ONLY (a feed Reel on David's own profile).
+- All other cg-david-fb items approved.

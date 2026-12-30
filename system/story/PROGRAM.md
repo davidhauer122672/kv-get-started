@@ -76,6 +76,12 @@ Write briefs only for the themes above. Do not write Build Smart, Property Playb
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
 ### Spy briefs for the Story (ck-spy, Dec 29 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
+- CEO T-11 pick for Wed Dec 30 (Day 14, theme "one win"; set Dec 29 21:4x ET): use system/story/FORMATS.md row Wed Dec 30, format I "Guess the number"
+  (water window, phone in hand, white linen camp shirt): "Guess how many people watched one of my pages' videos this week." The number is Glow & Brow Lab
+  Facebook "Brows gone by lunch?" plays, re-read in Windsor facebook_organic that day and rounded down (panel-1 live-number gate, G-20261229-DAVID-FB-1);
+  with no readable number, drop panel 1 and open on the "why it worked" panel. Close: "Follow Glow & Brow Lab." David's Dec 29 text rule wins over the
+  older Wed brief below: no serif banner, no corner tag; one line at a time, 3-4 words, below David, outlined letters, no box. No health claim, no offer
+  card, no paid plan, no real estate. Spare hook if the guess format fails a check: SPY-20261229-6 (three stacked number cards, below the subject).
 - CEO T-11 pick for Tue Dec 29 (Day 13, theme "one hook technique"): the one-panel set already made and checked for the scheduled task "Post Tuesday's My Story"
   (F1, sofa set) is the Story if its two checks still pass; do not rebuild it. If it fails a check and has to be re-made, use this hook: "One odd habit, one
   chart, one word to comment. That's the shape of the most-commented video I saw today." Then name ONE channel (rotation: Mind & Sleep Lab Facebook)
