@@ -434,6 +434,12 @@ on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
   birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
   Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
 
+- Dec 29 about 21:20 ET: Day 13 posted (Tue; "one hook technique"; 1 panel, 12 s) from David's chat session. Live Story opened 23:35 ET:
+  exactly this one card, Public, "AI content" label, unmuted with audio, full 12 s, 7 viewers after about 2 h. (The CEO evening line "not
+  posted at 21:37 ET" is out of date.) Made before David's Dec 29 text rule, so it still has top tags on a plate and words over his shirt:
+  do not copy that layout. From Day 14: words below him, 3 to 4 at most, outlined, no plate, no top banner. Lesson: a browser check stopped
+  the first try at 19:07 ET and the decision card then waited two hours; the finished file goes to ~/Downloads/mystory_<mon><dd>/ early,
+  so the 21:07 ET safety net can post it.
 - Dec 28 18:31-18:36 ET: Day 12 posted (Mon; "what is playing on the channels this week"; 3 panels; live Story opened afterwards: exactly
   3 cards, Public, "AI content" label, player unmuted with an audio track): F1 10.3 s "New videos every night this week" (Glow & Brow Lab)
   · F2 10.1 s "Start with a moment people already live" (Mind & Sleep Lab) · F3 13.1 s "Easy moves after fifty ... Follow that one" (MSL YouTube).
