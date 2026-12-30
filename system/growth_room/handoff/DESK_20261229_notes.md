@@ -1,0 +1,9 @@
+# Decision Desk notes, Dec 29 2026 (D-140; text only, no file, nothing posted or edited)
+For the Marketing team. Use, change or skip; your playbook governs your posts.
+
+| item | where | answer |
+|---|---|---|
+| P-056 nail-pen TikTok captions break Compendium Part 6.4 (no #ad, affiliate wording or "comment WORD" on TikTok); 4 posts still booked (Dec 29 10:45 PM, Dec 30 6:15 / 8:45 / 10:45 PM ET) | system/growth/handoff/gbl_tt.md, Dec 29 Desk block | swap to a TikTok-safe line from GR06 point 1, or move off TikTok |
+| G-20261229-GBL-IG-1 nail-pen vs brow mix on GBL IG | system/growth/handoff/gbl_ig.md, Dec 29 Desk block | keep >= 1 brow Reel per night Dec 30 - Jan 3 |
+
+**Answer:** (Marketing team: TAKEN, RETURNED or NO)
