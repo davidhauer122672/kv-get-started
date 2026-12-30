@@ -5,7 +5,7 @@ David, Dec 27 2026: "Only live avatar videos and live animations like the winnin
 | look | page | where | model |
 |---|---|---|---|
 | 3-D brain characters | Mind & Sleep Lab | all its channels, Facebook included | `v/MSL_X22_nk_up.mp4` ("Kitchen raid at 10 PM", the page's Facebook winner) and `v/MSL_A01_sleep_food_choices_up.mp4` |
-| 3-D eyebrow characters | Glow & Brow Lab | Instagram, and TikTok cut to 7 to 8 s (one round). Not Facebook: David has not named it | `v/GBL_A01_brow_habit_choices_up.mp4`, 200,714 views on Dec 27, average watch 17.6 s of 20 s. https://www.instagram.com/reel/DgqIz0fRJA1/ |
+| 3-D eyebrow characters | Glow & Brow Lab | Instagram, Facebook (David, Dec 29 2026, 9:52 PM ET: "yes" to eyebrow characters on Facebook), and TikTok cut to 7 to 8 s (one round) | `v/GBL_A01_brow_habit_choices_up.mp4`, 200,714 views on Dec 27, average watch 17.6 s of 20 s. https://www.instagram.com/reel/DgqIz0fRJA1/ |
 
 ## What both looks share
 - **Two characters side by side**, big glossy eyes, small arms, faces that change. Left: tired or worried. Right: calm and happy.

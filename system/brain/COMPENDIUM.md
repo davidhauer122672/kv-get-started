@@ -46,8 +46,8 @@
 >    Lab only, never on Facebook (`system/agency/LIVE_ANIMATION.md`). It narrows item 13; every other cartoon stays banned.
 > 15. D-137 (David, Dec 28 2026, 5:14 PM ET: "Brain characters are allowed" and "brain characters can run on facebook as well.. no 2-d cartoons is my
 >    rule."): newer than items 13 and 14 and wins over both. Banned: 2-D cartoons. Allowed: the lifelike 3-D brain characters on Mind & Sleep
->    Lab, Facebook included, and the 3-D eyebrow characters on Glow & Brow Lab as before. He did not name eyebrows on Facebook, so that stays
->    off until he does. No other character look is added. Posts held since Dec 27 stay held. Looks and prompts: `system/agency/LIVE_ANIMATION.md`.
+>    Lab, Facebook included, and the 3-D eyebrow characters on Glow & Brow Lab as before. He did not name eyebrows on Facebook at first; on Dec 29 2026, 9:52 PM ET, asked "Are the eyebrow characters allowed on Facebook?", he answered "yes", so they run on Glow & Brow Lab Facebook too.
+>    No other character look is added. Posts held since Dec 27 stay held. Looks and prompts: `system/agency/LIVE_ANIMATION.md`.
 
 > **D-122 NUBBIN & TOCK IS STOPPED (David, Dec 26 2026: "Stop the Nubbin and Tock content creation"; "Cease any more
 > Nubbin and Tock posting."). Wins over D-088, D-089, D-090, D-109 D, D-110, D-117 and every Nubbin & Tock line in this
