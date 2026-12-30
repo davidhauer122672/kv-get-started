@@ -60,7 +60,9 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Every Monday (first Mon Dec 28, folding in the +72 h breakout re-read, G-20261225-GBL-FB-2): per team post = length, hook type (pain question / tip / story), reach, clicks per 1k, comments; page = followers, follows per 1k reached, 7-d impressions vs the frozen baseline 4,650 (Dec 19-25). Buffer reach for posts < 48 h old, Windsor for older ones (Windsor post rows run ~26 h cached).
 | Mon | post | length | hook type | reach | clicks/1k | comments | followers | follows/1k | 7-d impr vs 4,650 |
 |---|---|---|---|---|---|---|---|---|---|
-| Dec 28 | (first read, evening review) | | | | | | | | |
+| Dec 28 | Dec 27 ET pair: "Stop drawing" 00:30 UTC vs "magnifying mirror" 02:15 UTC (both short) | short | pain/tip | 148 / 135 vs 162 / 144 impr / unique (about even; 2 a night did not split reach) | no data | no data | 3 -> 5 (+2 Dec 27) | 0.65 / 1k impr (3 / 4,635, Dec 21-27) | 4,635 vs 4,650 (-0.3%) |
+| Dec 28 (daytime) | Dec 27 19:30 UTC vs 21:30 UTC | 7.6 s / 19.6 s | | 156 / 140 vs 43 / 39 | | | | | |
+- Breakout +72 h re-read (closes G-20261225-GBL-FB-2 +72 h line): 3,152 impr / 2,543 unique. Next row Mon Jan 4. (G-20261228-GBL-FB-1, written 2026-12-29)
 - Folded in 2026-12-28 (G-20261227-GBL-FB-5; the Dec 28 Monday read adds these, so the open Dec 26 items close in one table). Pre-filled from the Dec 27 ~20:30 ET Windsor read; the evening review fills the rest.
 | row | value so far | Dec 28 read |
 |---|---|---|
@@ -88,3 +90,7 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Whether the team's affiliate posts made from David's own chats are an exception to D-109 B is David's call (a change to his rule), logged once in system/ceo/blocked.md. Until he says so, the rule stands as written.
 - Replies: the DM agent now answers a whole-word PEN or NAILPEN on Glow & Brow Lab once with the nail-pen link and "#ad, affiliate link" (D-138 (2)), so a viewer who asks is not left without it.
 - D-137 (David, Dec 28): only 2-D cartoons are banned; lifelike 3-D brain characters are allowed on Mind & Sleep Lab, Facebook included; 3-D eyebrow characters on Glow & Brow Lab, not on Facebook.
+
+## Avatar check, nail-pen post (G-20261228-GBL-FB-2; read-only Chrome look, 2026-12-29 ~20:25 ET)
+- FB post 1448097148395695_122109617151583013 (reel 1937589980564187, Buffer 6b32d020308dc3a0c64808eb, 11.1 s), first 3 s: is a realistic AI character on screen? **NO.** Hands-only product demo (text "Gel nails from a PEN", "Cure with the light", "Hover the magnet"; one hand, nails, the pen), no face or character; overlay "#ad · AI-generated video" and the shop link in the caption. D-125 (3) asks for an avatar video on every FB feed post, so this one does not meet it. For the Desk with G-20261228-GBL-IG-2 (D-138 (3) already ruled on #ad/link/hours); Coastalkey edits nothing.
+- Dec 30 03:45 UTC booking (...ef6, 10.5 s): not live yet; next Chrome run inside 6 PM-6 AM ET after it posts.

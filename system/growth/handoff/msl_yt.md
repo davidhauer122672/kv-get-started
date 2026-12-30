@@ -73,3 +73,6 @@ Series home: public playlist "One Move a Day After 50" on the Mind & Sleep Lab c
 - Whether the team's affiliate posts made from David's own chats are an exception to D-109 B is David's call (a change to his rule), logged once in system/ceo/blocked.md. Until he says so, the rule stands as written.
 - Replies: the DM agent now answers a whole-word PEN or NAILPEN on Glow & Brow Lab once with the nail-pen link and "#ad, affiliate link" (D-138 (2)), so a viewer who asks is not left without it.
 - D-137 (David, Dec 28): only 2-D cartoons are banned; lifelike 3-D brain characters are allowed on Mind & Sleep Lab, Facebook included; 3-D eyebrow characters on Glow & Brow Lab, not on Facebook.
+
+## Same move, two lengths (G-20261228-MSL-YT-1, written 2026-12-29; input only, Psalms untouched)
+"Same move, two lengths: toe raises 8.6 s 'Can you lift your toes 10 times?' 605 views vs 17.8 s 'Toe raises, count with me' 375. Challenge-open, under 10 s won again (sit-to-stand 9.4 s 1,241). Brain snack-swap Shorts: 5 posts, 11 views; keep one-move Shorts (L-018). Your next two (march 10.1 s, wall press 9.4 s) fit." Logged for au-gate as an L-012 TEST point (1 pair). Target: march + wall press >= 400 views each in 72 h.

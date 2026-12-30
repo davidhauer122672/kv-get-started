@@ -95,3 +95,15 @@ Each cut keeps: pain hook on frame 1, the one fix as payoff, the AI label, the f
 - Whether the team's affiliate posts made from David's own chats are an exception to D-109 B is David's call (a change to his rule), logged once in system/ceo/blocked.md. Until he says so, the rule stands as written.
 - Replies: the DM agent now answers a whole-word PEN or NAILPEN on Glow & Brow Lab once with the nail-pen link and "#ad, affiliate link" (D-138 (2)), so a viewer who asks is not left without it.
 - D-137 (David, Dec 28): only 2-D cartoons are banned; lifelike 3-D brain characters are allowed on Mind & Sleep Lab, Facebook included; 3-D eyebrow characters on Glow & Brow Lab, not on Facebook.
+
+## Length band vs hold, Dec 28 rows (G-20261228-GBL-TT-2; numbers only, no orders)
+| band | full-watch rates | note |
+|---|---|---|
+| 7-8 s (team) | 7.6 s 198 v / 24.3% · 7.6 s 176 v / 11.1% · 8.06 s 105 v / 13.2% · 7.8 s nail 63 v / 2.9% (~2 h, re-read +24 h) | 4 posts; median full ~12%; D-131: not yet a winner (needs 200+ views each) |
+| outside the band, posted Dec 28 | 10.0 s 58 v / 0% (00:03 UTC) · 13.7 s 71 v / 1.4% (01:45 UTC) | D-125 (4) makes 7-8 s the only band |
+- Fact, the team's own move: every booked GBL TT post Dec 29-30 is 7.5-7.8 s. Target: 7-8 s median full >= 20% over 4 posts by Jan 3.
+
+## Re-cut #1 ready (G-20261228-GBL-TT-1; 0 credits; Coastalkey posts nothing, the slot is yours)
+- File: `v/GBL_W21_TT8_recut.mp4` (7.7 s, 1080x1920, 30 fps, H.264, loudness normalised to about -14 LUFS; video_check.py --gbl-tiktok OK). Source: our TikTok 7721840289404538125 "brows frizzy by noon? part 10" (312 v, 13 L, 20 s; file v/GBL_W21_d21x_up.mp4). Cut = 0-3.8 s (hook "Brows frizzy by noon?" on frame 1 + rough towel vs soft cotton pad) + 16.2-20.0 s (blocky vs brushed up, end text "Which one are you? Tell us below / Part 11 tomorrow: tap follow").
+- Frame check (D-137): contact sheet read by eye. Lifelike 3-D furry eyebrow characters (GBL_A01 look), no 2-D cartoon: allowed on GBL TikTok (D-135/D-137), never on Facebook.
+- Burned-in text you cannot change without a new render: "Part 10: comment 1 or 2" and the label "AI-generated · cartoon characters". Suggested caption (question, L-035): "Which one does your brow do by noon? 🤔 Follow for a 10-second brow fix every day. AI-generated." No #ad, no link, no comment keyword (TikTok, Part 6.4). Target: >= 250 views.

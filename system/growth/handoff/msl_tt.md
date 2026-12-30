@@ -71,3 +71,6 @@ Evidence: 14-16 s two-sided = 5.53-6.26 s avg / 8.5-8.8% full vs 65-84 s explain
 - Whether the team's affiliate posts made from David's own chats are an exception to D-109 B is David's call (a change to his rule), logged once in system/ceo/blocked.md. Until he says so, the rule stands as written.
 - Replies: the DM agent now answers a whole-word PEN or NAILPEN on Glow & Brow Lab once with the nail-pen link and "#ad, affiliate link" (D-138 (2)), so a viewer who asks is not left without it.
 - D-137 (David, Dec 28): only 2-D cartoons are banned; lifelike 3-D brain characters are allowed on Mind & Sleep Lab, Facebook included; 3-D eyebrow characters on Glow & Brow Lab, not on Facebook.
+
+## Dec 21-28 line (G-20261228-MSL-TT-1, written 2026-12-29; hand-over line only, Brain change; input only)
+"Dec 21-28: 0 new followers on all 17 videos. Long posts (72-84 s) = 0% full watch, 52-75 reach. 14-16 s posts = 8.7-8.8% full watch, 129-182 reach. Brain duel 20 s = 197 reach, 11.0%. Your Dec 29-30 posts are 13.9-20.8 s: keep it there. Our lesson L-005: ask for a memory or story, not '1 or 2'; from Jan 6 the follow is the one on-screen ask (L-035)." If the team makes the MSL IG brain-duel card (msl_ig.md), its TikTok cut stays 18-20 s (L-023).

@@ -71,3 +71,6 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - Whether the team's affiliate posts made from David's own chats are an exception to D-109 B is David's call (a change to his rule), logged once in system/ceo/blocked.md. Until he says so, the rule stands as written.
 - Replies: the DM agent now answers a whole-word PEN or NAILPEN on Glow & Brow Lab once with the nail-pen link and "#ad, affiliate link" (D-138 (2)), so a viewer who asks is not left without it.
 - D-137 (David, Dec 28): only 2-D cartoons are banned; lifelike 3-D brain characters are allowed on Mind & Sleep Lab, Facebook included; 3-D eyebrow characters on Glow & Brow Lab, not on Facebook.
+
+## Growth Council approved Dec 28 (CEO T-03; written 2026-12-29 by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
+- Facebook cut of the MSL IG brain-duel card (G-20261228-MSL-FB-1; card only, follows MSL-IG-1 in msl_ig.md; the team renders and cuts): same render, 9:16, burned captions, last frame "Follow for one night swap every night", no link in the caption, AI label, an evening slot (6 PM-6 AM ET). D-137 lets brain characters run on FB. Proof: FB brain duels 5,114 and 4,815 viewers vs team median ~230. Target: >= 1,000 viewers and +3 Page follows in 72 h.

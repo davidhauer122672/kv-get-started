@@ -128,6 +128,23 @@ Day 11 (Dec 27) passed every check and was posted at 6:30 PM ET with no stills. 
 - Rules as at the top: his own voice, avatar on video every panel, a new light outfit (not the white linen shirt), text along the bottom,
   AI label on, 6 PM-6 AM ET. No good video means no Story.
 
+### Brief for Wed Dec 30, "one win" (G-20261228-DAVID-FB-1, approved Dec 28 CEO T-03; written 2026-12-29)
+- Shape SPY-20261228-5: a fixed serif banner on top with a NEW live number (not 200,708 or 6,862, which Day 11 used). First choice: Glow & Brow
+  Lab Facebook "Brows gone by lunch?" (3,150 plays on Dec 27): re-read in Windsor facebook_organic on the day and round down.
+- Line: "It's really that simple: same hook, same pacing, our own words." Our realistic clip in the inset (no cartoon, no eyebrow characters on
+  Facebook, D-137). Panel 3: "Follow Glow & Brow Lab on Facebook" (rotation step GBL FB), handle in the bottom text. This follow ask replaces the
+  retired "Reply STUDIO" ask (G-20261228-DAVID-FB-4). Never copy the reference's income line or keyword. Target: panel 1 >= 30 views at +20 h; GBL FB +3 follows in 24 h.
+
+### Brief for Thu Dec 31, "one tool" (G-20261228-DAVID-FB-2, approved Dec 28 CEO T-03; written 2026-12-29)
+- Shape SPY-20261228-6: "Claude reads about 3,700 viral videos for our channels every morning. Here's the one list I read." (true Dec 28: 3,726 read;
+  re-read that day's spy count and round down.) Inset: screen capture of that day's top-3 brief, no third-party handle legible (blur names).
+  Panel 3: "Follow Mind & Sleep Lab on Instagram". No promise that it "gets views". Target: panel 1 >= 30 views at +20 h; MSL IG +3 follows in 24 h.
+
+### Logging rule (G-20261228-DAVID-FB-3, approved Dec 28 CEO T-03; written 2026-12-29; no Chrome needed in the Growth Council run)
+- When the daily Story task posts, it (a) adds the posts_log.csv row DAVID_S<mmdd> for that night, (b) back-fills DAVID_S1227 and DAVID_S1228 from
+  this file's Log (last David row today: DAVID_S1223), and (c) at its next-night start writes the +20 h panel views into those rows and saves
+  system/metrics/david_fb_<date>.json (G-20261225-DAVID-FB-1). Counts only, no names. Target: rows for every Story day from Dec 27.
+
 > **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens studio Google account (PRO). Confirm the account menu email before generating.
 David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
 David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.
@@ -146,7 +163,7 @@ David's Chrome on his approval): followers public, insights on, Stories schedula
 ## Rules
 Real numbers only (no income claims David hasn't earned), #ad on any affiliate frame, no health claims, no engagement
 bait ("share to win"), no mass tagging, Meta's own scheduler only (Meta Business Suite), no third-party automation.
-Results reviewed every Sunday in the evening review (story views, replies, STUDIO DMs).
+Results reviewed every Sunday in the evening review (story views, replies, named-channel follows; the "Reply STUDIO" ask is retired, G-20261228-DAVID-FB-4, Dec 29).
 
 ## Frame fill rule (David, Dec 19 2026: "Fill the frames on FB daily post without stuttering or overlap. There's
 currently too much silence time in each frame and it causes viewers to lose interest.")
