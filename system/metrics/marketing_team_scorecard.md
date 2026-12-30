@@ -165,3 +165,23 @@ Ref: ~1.1 subs / 1k views Dec 17-23; channel 8 subs (YPP 8/500), 0 gained since 
 | Dec 28 16:10 / 18:15 | MKT_GBL_PN1228 | reel (nail pen, #ad, "Comment PEN") | GBL IG / FB / TT | 114 / 8 / 0 | 3.0 / - / - | - | 3-5 | - | too young; outside D-125.2 (IG/FB); off-niche |
 | Dec 28 19:00-20:30 | MKT_MSL_WU1228, MKT_GBL_NY1228, MKT_MSL_HP1228, MKT_MSL_SM1228_YO, MKT_MSL_TS1228_YO | reels/duels/Shorts | MSL/GBL | 0-133 | - | - | 1-3 | - | too young |
 Tally (adding Dec 27 24 h verdicts: +0 OVER, +5 NEAR, +9 UNDER/FAIL): 9 OVER / 13 NEAR / 40 UNDER; every OVER a reel. Dec 27 afternoon A-cuts beat the evening B-cuts on FB (140/198 vs 39/17), one day, order mixed.
+
+
+## Read 2026-12-29 (evening review 21:13 ET; Buffer includeMetrics ~02:15 UTC Dec 30, Windsor IG/FB cache ~24 h with tonight's posts present)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 26 19:00 | MKT_MSL_NE1226 | reel (Next episode) | MSL IG / FB / TT | 123 / 244 / 64 | 4.1 / - / 2.4 | - | ~74 | 409 / 230 | FB OVER holds (1.06x) (3-day) |
+| Dec 26 20:45 | MKT_MSL_AW1226 | reel (Awake at 2 AM) | MSL IG / FB / TT | 153 / 230 / 75 | **14.0** / - / 2.9 | - | ~72 | 409 / 230 | FB at bar (1.00x); IG UNDER, best MSL IG watch (3-day) |
+| Dec 26 21:15 | MKT_GBL_PD1226 | reel (Pencil too dark) | GBL IG / FB / TT | 395 / 208 / 105 | 4.4 / - / 3.4 | - | ~72 | 1,536 / 176 | FB OVER holds (1.18x); IG UNDER (3-day) |
+| Dec 26 19:30 | MKT_GBL_GH1226 | reel (Gray brow hairs) | GBL IG / FB / TT | 117 / 94 / 130 | 6.8 / - / 9.4 | - | ~73 | 1,536 / 176 | FAIL (3-day) |
+| Dec 27 17:00 / 17:30 | MKT_MSL_TR1227A/B_YO | Shorts (toe raises, One Move) | MSL YT | **876 / 616** | - | - | ~52 | - | One Move holds |
+| Dec 28 16:10 | MKT_GBL_PN1228 | reel (nail pen, #ad, "Comment PEN") | GBL IG / FB / TT | 122 / 162 / 97 | 4.1 / - / 2.9 | - | ~27-29 | 1,536 / 176 | IG FAIL (0.08x); FB NEAR (0.92x) |
+| Dec 28 19:00 | MKT_MSL_WU1228 | reel (Woke up at 3 AM) | MSL IG / FB / TT | 31 / 190 / 67 | 4.3 / - / 1.4 | - | ~26 | 409 / 230 | IG FAIL; FB NEAR (0.83x) |
+| Dec 28 19:30 | MKT_GBL_NY1228 | reel (NYE brows) | GBL IG / FB / TT | **552** / 12 / 6 | **8.7** / - / 2.4 | - | ~25 | 1,536 / 176 | IG UNDER (0.36x, 2.7x page median); FB FAIL |
+| Dec 28 20:30 | MKT_MSL_HP1228 | reel (#ad Home from the party) | MSL IG / FB / TT | **499** / 69 / 20 | 6.2 / - / 5.7 | - | ~24 | 409 / 230 | **IG OVER (1.22x, 3.9x page median): RISING**; FB FAIL |
+| Dec 28 22:15 | MKT_MSL_P31228 | reel (Pick three) | MSL IG / FB / TT | 10 / 109 / 2 | 2.5 / - / 1.4 | - | ~23 | 409 / 230 | IG FAIL; FB UNDER (0.47x) |
+| Dec 28 18:02 / 19:01 | MKT_MSL_TS1228_YO / SM1228_YO | Shorts (tree story / standing march) | MSL YT | 5 / 25 | - | - | ~26 | - | Psalm-type story weak; march under the One Move run |
+| Dec 29 18:15 | MKT_GBL_BR1229 | reel (Brows in a rush) | GBL IG / FB / TT | **397** / 38 / 0 | 6.1 / - / - | - | ~3 | - | too young; IG 1.9x page median at ~3 h (lead) |
+| Dec 29 19:03 | MKT_MSL_FC1229 | reel (#ad Fridge calling at 11 PM, Fridge raid family) | MSL IG / FB / TT | 112 / 23 / 0 | 4.6 / - / - | - | ~2 | - | too young |
+| Dec 29 20:45 | MKT_MSL_SO1229, MKT_GBL_DF1229 | reels | MSL / GBL | 0-67 | - | - | ~0.5 | - | too young |
+Tally (adding Dec 28 24 h verdicts: +1 OVER, +2 NEAR, +7 UNDER/FAIL): 10 OVER / 15 NEAR / 47 UNDER; every OVER a reel. Tonight's GBL TikTok trim and dry-brow posts went out with #ad, "commission" and Comment PEN (Part 6.4; GR08) -> P-056.

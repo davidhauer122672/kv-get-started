@@ -1,13 +1,13 @@
 {
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "days": 14,
  "board": {
   "Calm Evening Club facebook": {
    "page_median": 2,
-   "posts": 12,
+   "posts": 10,
    "families": {
     "other": {
-     "n": 12,
+     "n": 10,
      "median_views": 1,
      "best": 210,
      "avg_watch_s": null,
@@ -17,24 +17,24 @@
    }
   },
   "GBL facebook": {
-   "page_median": 135,
-   "posts": 32,
+   "page_median": 132,
+   "posts": 31,
    "families": {
     "duel_series": {
      "n": 16,
-     "median_views": 177,
+     "median_views": 144,
      "best": 198,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "PROVEN"
     },
     "host_story": {
-     "n": 5,
-     "median_views": 15,
-     "best": 157,
+     "n": 4,
+     "median_views": 71,
+     "best": 158,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
-     "verdict": "LOSING"
+     "verdict": "TEST"
     },
     "other": {
      "n": 9,
@@ -46,8 +46,8 @@
     },
     "product": {
      "n": 2,
-     "median_views": 58,
-     "best": 115,
+     "median_views": 82,
+     "best": 163,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
@@ -55,31 +55,31 @@
    }
   },
   "GBL instagram": {
-   "page_median": 199,
-   "posts": 33,
+   "page_median": 208,
+   "posts": 32,
    "families": {
     "d100_recreate": {
      "n": 2,
      "median_views": 122,
      "best": 126,
      "avg_watch_s": 3.2,
-     "comments_per_1k": 8.23,
+     "comments_per_1k": 8.2,
      "verdict": "TEST"
     },
     "duel_series": {
      "n": 13,
-     "median_views": 1562,
-     "best": 3356,
-     "avg_watch_s": 10.7,
-     "comments_per_1k": 0.6,
+     "median_views": 1496,
+     "best": 2113,
+     "avg_watch_s": 9.8,
+     "comments_per_1k": 0.62,
      "verdict": "PROVEN"
     },
     "host_story": {
-     "n": 5,
-     "median_views": 199,
+     "n": 4,
+     "median_views": 566,
      "best": 1105,
-     "avg_watch_s": 6.4,
-     "comments_per_1k": 0.4,
+     "avg_watch_s": 7.4,
+     "comments_per_1k": 0.0,
      "verdict": "PROVEN"
     },
     "list": {
@@ -100,9 +100,9 @@
     },
     "product": {
      "n": 1,
-     "median_views": 114,
-     "best": 114,
-     "avg_watch_s": 4.2,
+     "median_views": 122,
+     "best": 122,
+     "avg_watch_s": 4.1,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
     }
@@ -121,20 +121,20 @@
      "verdict": "TEST"
     },
     "duel_series": {
-     "n": 12,
-     "median_views": 240,
+     "n": 11,
+     "median_views": 241,
      "best": 5116,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "PROVEN"
     },
     "host_product": {
-     "n": 3,
-     "median_views": 18,
+     "n": 2,
+     "median_views": 20,
      "best": 22,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
-     "verdict": "LOSING"
+     "verdict": "TEST"
     },
     "host_story": {
      "n": 2,
@@ -153,7 +153,7 @@
      "verdict": "TEST"
     },
     "other": {
-     "n": 11,
+     "n": 13,
      "median_views": 199,
      "best": 312,
      "avg_watch_s": null,
@@ -163,23 +163,23 @@
    }
   },
   "MSL instagram": {
-   "page_median": 122,
+   "page_median": 128,
    "posts": 35,
    "families": {
     "d100_recreate": {
-     "n": 9,
-     "median_views": 118,
+     "n": 7,
+     "median_views": 132,
      "best": 204,
-     "avg_watch_s": 3.7,
-     "comments_per_1k": 8.4,
-     "verdict": "TEST"
+     "avg_watch_s": 4.0,
+     "comments_per_1k": 7.12,
+     "verdict": "PROVEN"
     },
     "duel_series": {
      "n": 10,
-     "median_views": 378,
+     "median_views": 515,
      "best": 1658,
-     "avg_watch_s": 9.0,
-     "comments_per_1k": 0.43,
+     "avg_watch_s": 8.8,
+     "comments_per_1k": 0.27,
      "verdict": "PROVEN"
     },
     "host_story": {
@@ -199,12 +199,12 @@
      "verdict": "TEST"
     },
     "other": {
-     "n": 13,
-     "median_views": 109,
+     "n": 15,
+     "median_views": 39,
      "best": 1231,
-     "avg_watch_s": 7.0,
+     "avg_watch_s": 6.3,
      "comments_per_1k": 0.0,
-     "verdict": "TEST"
+     "verdict": "LOSING"
     }
    }
   },

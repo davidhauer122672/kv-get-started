@@ -368,3 +368,18 @@ WATCH (not a lesson)
 - 2026-12-28 · Tonight's Marketing posts are "Team 1 or Team 2" food/brow duels again, plus #ad magnesium with a typed Amazon link in the MSL FB caption (D-109 B applies to Coastalkey; the team's own playbook governs theirs, hand-over line). Read at 24 h.
 - 2026-12-28 · Higgsfield 0.33 unchanged (0 off-ledger since Dec 27). Windsor YouTube quota used up before 21:13 ET (3rd night). NT YouTube no longer listed in Buffer.
 - 2026-12-28 · Keyword comments 0 on every channel (18th day); keyword DMs 0 (dm_log 20:25); FB clicks 2.
+
+## Evening review 2026-12-29 (21:13 ET; Windsor IG/FB 14-day (cache ~24 h, tonight's posts present), TikTok 14-day (per-video views 0 = data gap, 12th night), YouTube unreadable (Windsor daily quota used up, 4th night); Buffer for 82 posts)
+PROVEN
+- (none tonight)
+HELD
+- 2026-12-29 · MSL IG late-night food reels ("what to eat / do at 11 PM-1 AM") clear the MSL IG bar: Fridge raid 1,231 (Dec 25), Home from the party 499 / 6.2 s (Dec 28, 1.22x bar, 3.9x page median), snack swap 1,162 (Dec 23), against a page median of 128. n=3, Marketing team posts, no matched control: HELD (strong lead), not PROVEN. Re-check with the Dec 29 'Fridge calling' at 24 h.
+- 2026-12-29 · On MSL FB the #ad food reels fall flat while plain sleep-problem reels clear the median: Home from the party FB 69, Fridge calling FB 23 at ~2 h, vs Woke up at 3 AM 190, Next episode 244. n=2: HELD.
+- 2026-12-29 · (ck-qac-mgr, improvement shift) when the Marketing team books a product series, check the TikTok copies against Part 6.4 on their own, apart from D-109 B: confirmed tonight, 2 of the 6 flagged GBL TT posts went out with #ad, "commission" and Comment PEN. HELD as process; P-056 to the Desk.
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2026-12-29 · No follower drop. MSL FB 79 -> 81 (+2, best on record). All other channels 0.
+- 2026-12-29 · IG and FB disagree on the same idea: NYE brows IG 552 / FB 12; Home from the party IG 499 / FB 69.
+- 2026-12-29 · A 10th Buffer channel, YouTube 'David Hauer', posted '#ad Leaving your Florida home empty?' at 6:02 PM ET (0 views at ~3 h). Not an MSL/GBL page; noted only.
+- 2026-12-29 · Higgsfield 0.33 unchanged. Windsor YouTube quota used up before 21:13 ET (4th night). Keyword comments 0 (19th day); keyword DMs 0 (dm_log 20:25); FB clicks 0.
