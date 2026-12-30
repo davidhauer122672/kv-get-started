@@ -48,6 +48,15 @@ Nubbin & Tock is stopped and is not promoted.
 - Offers: a free one-time tool only when it is live that day. The $9 plans may be named as paid products, once a week at most, never given
   away or described step by step. One ask a day.
 
+### Variety, storylines and text (David, Dec 29 2026 evening; full text and the 7-day plan in `system/story/FORMATS.md`)
+- One Story every day, no blank day; a decision card is never the reason a finished, checked video stays unposted.
+- "Use a variety of formats and don't show anything similar from the day before": tomorrow differs from today in format, set, outfit and
+  opening shot. Pick the format from the bank in FORMATS.md; the weekday themes above stay.
+- "Dont lose my goals to show viewers what I'm doing in my faceless AI pages work": every Story still shows the real work and names one channel.
+- TEXT RULE (David, Dec 29 5:25 AM ET, "non-negotiable"; wins over item 3 of "Every panel" above): words go below the person or
+  character, never over a face or body, 3 to 4 words at most per frame, high-contrast outlined letters, and no box, banner, pill or
+  shading behind them. No top banners.
+
 ### Truth
 Numbers come from Windsor the same day, exact or rounded down, with the channel named. Say it plainly when a result is small. No sales or
 income claims, no promised results ("this gets you views"), no made-up experiences. No engagement bait. Techniques must be ones we have used,
@@ -92,6 +101,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
+| Dec 29 (posted 9:20 PM ET from the chat session, after the day's decision card went unanswered; 1 panel, Public, AI label on) | pale green linen shirt, light shorts | silver, blue face | water-view home office |
 | Dec 28 (posted 6:31 PM ET) | pale sky-blue linen shirt, sand chinos | white face, navy strap | water-view home office |
 | Dec 27 (posted 6:30 PM ET) | white linen shirt, sleeves rolled, khaki shorts | silver, light blue face, tan strap | home office |
 | Before Dec 27 | navy polo (retired: not light) | black band | home office, condo |
