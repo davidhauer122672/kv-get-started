@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.21, 2026-12-29) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.22, 2026-12-30) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -617,6 +617,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.22 | 2026-12-30 | D-141: SRC-027 daily intake; lesson spaces quiet; 4 new coach watch items (same numbers in every scene, hook reads as one sentence, then-and-now age hook, outfit-colour double-down) in ck-community-coach-rules 1d; no rule or production change | Brain (D-105) |
 | 3.21 | 2026-12-29 | D-140: Decision Desk Dec 29 night: P-056 GBL TikTok nail-pen captions vs Part 6.4 (hand-over block, no Buffer edit); GBL IG keep >= 1 brow Reel per night Dec 30 - Jan 3 (advice); DAVID-FB-3 feed Reel on David's profile and CEC Page rename -> blocked.md (David's); SRC-026 CEO answers | Digital CEO (D-110) |
 | 3.20 | 2026-12-29 | D-139: SRC-026 daily intake; Solae Cat Eye Nail Pen beat sheets (ck-beauty-product-styles), product-swap prompts and quick fixes (ck-genjutsu-craft), coach watch list 1d (ck-community-coach-rules) | Brain (D-105) |
 | 3.19 | 2026-12-28 | D-138: Decision Desk Dec 28 night: P-054 DM agent sends the live free pages (sleep diary, brow checklist), WINDDOWN marked retired in urls.json; P-055 DM agent answers PEN/NAILPEN once with the disclosed nail-pen link (Part 8 row); D-109 B / D-125 (2) hand-over note on the team's #ad and afternoon posts (exception is David's) | Digital CEO (D-110) |

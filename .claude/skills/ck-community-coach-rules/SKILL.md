@@ -67,6 +67,17 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 - (SRC-026) Exercise-list videos: name each movement on screen while it plays (retention).
 - (SRC-026) Text pops in on the beat drops; on the transition clear the text and show the avatar alone.
 - (SRC-026) Before/after: the change must be drastic, and stills must not look AI-made (pick the most realistic).
+- (SRC-027, Dec 29) Numbers stay the same everywhere: the age (or year count) in the hook, every later scene and the
+  caption must match; a 65 that turns into 55 two scenes later reads as a mistake. Check it before posting.
+- (SRC-027) The hook must read as one sensible sentence; if two text lines do not join up, reword them (for example
+  "My skin age is 25. This is what I have done since I was 20").
+- (SRC-027) Then-and-now age hook for dance or energy videos: "This was me at 20" over the young scene, then "40 years
+  later I still keep my 6 habits. Read caption". Older-person pages only; the then scene is our own AI character, never
+  a real person's old photo.
+- (SRC-027) Doubling down on a video that works: the next version can keep the same scene and change the outfit colours
+  (fits rule 19 and ck-content-innovation-split-test).
+- Repeats seen Dec 29 (no new rule): keyword in quotes (rule 1), one keyword line is enough (rule 17), comment line
+  instead of "link in bio" (1c), text centred in the safe zone, never edge to edge (D-023).
 
 ## 2. Viral vs flop: the small details (2.6M-view vs 1,000-view comparison)
 - Voice must sound natural; no robotic echo. A robotic voice kills watch time.
