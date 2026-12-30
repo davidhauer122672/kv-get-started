@@ -259,6 +259,18 @@ Page: Glow & Brow Lab IG/FB/TikTok. HOLD before any send: direct conflict with t
 - Avantera (90 d x8), Tradesman Nutrition (174 d x4), Together Through Menopause (195 d x2), Wellness Tips magnesium fake-quote ads, Herbal Wellness Journal,
   ProstaGenix: claim-led or medical -> never partner (6.1). We Heart Nutrition / Riley Gaines: political figure, never partner.
 
+## Pitch drafts - Dec 30 2026 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Zen Balance (Dream Patch, magnesium sleep patch, MSL) - one creative in 2 ads running 61 d (since Oct 30 2026, Meta Ad Library Dec 30; 56 d on Dec 25)
+Why: a sleep brand paying for the same creative for 2 months in the 'magnesium sleep' search, with a no-pill evening-ritual product that fits our 50+ wind-down audience.
+Angle: sponsored MSL reel 'Restless nights? My 3-step wind-down' on a labeled cast member 50+ (AI label, paid-partnership label); the patch shown as one step of a routine,
+their own approved claims only, no 'fall asleep faster' line of ours, no price in the feed. Page: Mind & Sleep Lab IG/FB. Proof to send: our best MSL wind-down reel numbers re-read in Windsor that day.
+HOLD before any send: vet first (T-09: reviews, billing complaints, ingredient list); its ad copy makes sleep-outcome claims (6.1), so David decides if we partner at all.
+### Seen and not pitched (Dec 30)
+- BrowPro (302 d): stays HOLD (billing complaints). Prime Prometics (189 d), Neurolyfe (297 d), Boldify (148 d), Healira (85 d), Nordbeauty: already drafted (Dec 21-24).
+- Mazenzo (57 d), Doresty (56 d), Copenrain (55 d), Relaxrich (47 d), NaPurel (41 d): under 60 d; recheck Jan 5. ZzzQuil (16 d x4): national OTC brand, under 60 d.
+- Robert Love NMN, Jacob Nash cortisol, Rho Nutrition creator ads, Saeskyn, Botanique Paris / The Skin Report, Laura Jensen hair expert, Wellness Tips fake-quote ads: claim-led or medical -> never partner (6.1).
+  Hiya kids' sleep chewable: children, not our audience.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

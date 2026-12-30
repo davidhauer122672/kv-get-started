@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-30",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, all pages; 3,522 videos in the last 7 days, 96 pass D-076, 3 new and usable) + Instagram reels watched (frames seen and burned lines read in Chrome; live likes/comments/reposts/sends)",
+ "GBL": [],
+ "MSL": [
+  {
+   "id": "VH-1230-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/Dhfc_tghZFD/",
+   "creator": "itsshelby.beauty",
+   "posted": "2026-12-28",
+   "views": 181392,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 5436,
+   "comments": 6662,
+   "shares": 142,
+   "sends": 4495,
+   "length_s": 46.0,
+   "bucket": "homemade staple vs store price, single host 50-60, cabin kitchen",
+   "hook_text": "'Stop paying deli prices' (white bold sans word-by-word, centre-low; 'deli' in italic serif) over a woman ~55 leaning on a whole roasted chicken loaf on a wood board",
+   "hook_spoken": "Stop paying deli prices [for lunch meat] ... (money pain first, then the loaf as proof)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host behind a whole roasted chicken loaf, hand on it",
+     "framing": "selfie mid-shot, warm cabin kitchen, window left",
+     "text": "'Stop paying deli prices' (italic serif 'deli')",
+     "spoken": "money-pain hook"
+    },
+    {
+     "t": "3-5",
+     "seen": "hand pats the loaf on the board",
+     "framing": "close insert, top-down angle",
+     "text": "'This whole'",
+     "spoken": "this whole loaf is one family pack of chicken"
+    },
+    {
+     "t": "5-8",
+     "seen": "raw chicken pieces into a food processor",
+     "framing": "processor in foreground, host behind",
+     "text": "'Blend'",
+     "spoken": "step 1: blend the chicken"
+    },
+    {
+     "t": "8-10",
+     "seen": "lid goes on, pieces in the bowl",
+     "framing": "same",
+     "text": "'with'",
+     "spoken": "with [seasonings]"
+    },
+    {
+     "t": "10-12",
+     "seen": "paprika and salt on raw chicken",
+     "framing": "overhead macro",
+     "text": "'paprika' (italic serif)",
+     "spoken": "seasoning list"
+    },
+    {
+     "t": "12-22",
+     "seen": "spreading the smooth paste into a loaf pan with a spatula",
+     "framing": "host leaning over pan, mid-shot",
+     "text": "'paprika until it's a smooth paste.' (italic serif 'smooth')",
+     "spoken": "blend until smooth, pack into the pan"
+    },
+    {
+     "t": "22-26",
+     "seen": "(not captured: bake step)",
+     "framing": "-",
+     "text": "-",
+     "spoken": "bake time"
+    },
+    {
+     "t": "26-30",
+     "seen": "host holds a paper-thin slice to the lens",
+     "framing": "selfie close",
+     "text": "'That's deli meat' (italic serif 'deli')",
+     "spoken": "payoff: real deli-thin slices"
+    },
+    {
+     "t": "30-34",
+     "seen": "slicing the loaf into thin rounds",
+     "framing": "macro on board",
+     "text": "'Around 300 grams of' (protein line)",
+     "spoken": "protein amount (NOT copied unless an approved fact)"
+    },
+    {
+     "t": "34-38",
+     "seen": "presses a sandwich (tomato, lettuce, slices) on a board",
+     "framing": "mid-shot",
+     "text": "'so'",
+     "spoken": "use it all week"
+    },
+    {
+     "t": "38-43",
+     "seen": "talks to camera, loaf and slices in front",
+     "framing": "mid-shot",
+     "text": "'send'",
+     "spoken": "comment CHICKEN and I'll send you the recipe"
+    },
+    {
+     "t": "43-46",
+     "seen": "holds her cookbook up next to her face",
+     "framing": "selfie close",
+     "text": "'And you can also find my'",
+     "spoken": "cookbook plug (NOT copied)"
+    }
+   ],
+   "script": [
+    "Hook: 'Stop paying deli prices' with the finished loaf in hand",
+    "This whole loaf is one family pack of chicken",
+    "Blend the raw chicken",
+    "With paprika and salt (seasonings)",
+    "Until it's a smooth paste, pack it into a loaf pan",
+    "(bake)",
+    "Slice it paper thin: 'That's deli meat'",
+    "(protein amount - skipped in ours)",
+    "Sandwich: lunch for the week",
+    "Comment CHICKEN and I'll send the recipe",
+    "(cookbook - skipped in ours)"
+   ],
+   "script_note": "Beats and burned lines read from frames at 0.6/1.3/3/5.5/7/9.8/12/26/30/34.5/38.7/43 s; the bake step (~22-26 s) was not captured. Under D-130 our words are our own. The protein-grams line and the cookbook are never copied.",
+   "caption": "'Deli meat costs a fortune now, and the label is usually a mile long. This is one family pack of chicken turned into lunch for the week, and you slice it as thin as you like. Comment CHICKEN and I'll send you the exact recipe with my free Health Guide. My cookbook is at the link in my bio' #homemadelunchmeat #highproteinlunch #over50",
+   "cta": "keyword comment (CHICKEN) -> recipe + free guide in DM; cookbook link in bio",
+   "sales_tactic": "money pain -> visible proof -> keyword comment for a DM lead magnet -> paid cookbook",
+   "psych_trigger": "money relief, curiosity (blended chicken becomes deli slices), identification (#over50), craving",
+   "pain": "deli meat costs a fortune and the label is a mile long",
+   "solution": "one family pack of chicken blended, baked and sliced thin, shown by 3 s (the loaf)",
+   "text_style": "white bold sans word-by-word, centre-low; one italic serif accent word per line",
+   "cut_rhythm": "new shot every 2-4 s early, 4-5 s later",
+   "sound": "voice only (warm conversational VO)",
+   "comments_per_1k": 36.7,
+   "interaction_score": 52657,
+   "is_per_1k": 290.3,
+   "age_d": 2,
+   "rank": 1,
+   "our_version": "Labeled cast Linda, a different bright kitchen, same 12 beats and caption style: 'Stop paying deli prices.' -> 'This whole loaf is one pack of chicken' -> blend with paprika and garlic -> smooth paste into a loaf pan -> bake -> paper-thin slice to lens 'That's lunch meat for the week' -> slices -> sandwich -> 'Which deli food should we make at home next? Most-asked one goes up tomorrow.'",
+   "hook_id": "VH-1230-M1",
+   "emotion": "relief (money), curiosity, craving",
+   "interaction_ask": "comment the next deli food to make at home (tomorrow's recipe)",
+   "compliance_check": "no protein-grams or 'healthier' line unless it is an approved fact (6.2); no cookbook, no link (D-109 B); CHICKEN is not a live keyword -> named-reward question (D-108.7); cooked chicken must reach a safe internal temperature (say 'bake until cooked through'); never their footage/face/voice; AI label on",
+   "d076": "passes on counts",
+   "fit": "MSL 50+ (cooking step + money pain, no claim in ours)"
+  },
+  {
+   "id": "VH-1230-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/Dhiqc0otmNk/",
+   "creator": "susan.healthy",
+   "posted": "2026-12-29",
+   "views": 35272,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 1749,
+   "comments": 890,
+   "shares": 50,
+   "sends": 674,
+   "length_s": 62.3,
+   "bucket": "whole-ingredient bake surprise, single host, holiday kitchen",
+   "hook_text": "'Then' -> 'Then cut them open,' (white bold sans, 'cut' larger) over a host halving a whole orange on a board",
+   "hook_spoken": "[Take whole oranges, peel and all.] Then cut them open... (surprise: the peel goes in)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host leans in and halves a whole orange on a wood board",
+     "framing": "mid-close, eye level, Christmas kitchen",
+     "text": "'Then cut them open,'",
+     "spoken": "whole oranges, cut open"
+    },
+    {
+     "t": "3-9",
+     "seen": "orange halves held up",
+     "framing": "close",
+     "text": "(continuing lines)",
+     "spoken": "skin and all"
+    },
+    {
+     "t": "9-12",
+     "seen": "shot from inside the blender jar, host with one finger up",
+     "framing": "POV from the jar, oranges in foreground",
+     "text": "'wait'",
+     "spoken": "wait for it (the peel stays on)"
+    },
+    {
+     "t": "12-15",
+     "seen": "blender full of bright orange puree",
+     "framing": "mid-shot, hand on lid",
+     "text": "'orange paste.' (big 'orange')",
+     "spoken": "blend to an orange paste"
+    },
+    {
+     "t": "15-19",
+     "seen": "eggs cracked into the orange batter",
+     "framing": "bowl close, host behind",
+     "text": "'Then add'",
+     "spoken": "add eggs"
+    },
+    {
+     "t": "19-25",
+     "seen": "teaspoon of vanilla over flour and batter",
+     "framing": "bowl close",
+     "text": "'of vanilla,'",
+     "spoken": "dry ingredients and vanilla"
+    },
+    {
+     "t": "25-33",
+     "seen": "sliced golden loaf cake on parchment",
+     "framing": "mid-shot, host leaning in",
+     "text": "'cake'",
+     "spoken": "bake into a loaf cake"
+    },
+    {
+     "t": "33-40",
+     "seen": "bite of cake held to lens",
+     "framing": "macro",
+     "text": "'Orange peel is full of a fiber'",
+     "spoken": "benefit line (NOT copied, 6.1)"
+    },
+    {
+     "t": "40-55",
+     "seen": "table of other bakes (rolls, pancakes, cake) + book",
+     "framing": "wide, host leaning on counter",
+     "text": "'Look what else I make.' / 'All ingredients from your [pantry]'",
+     "spoken": "more recipes like this"
+    },
+    {
+     "t": "55-62",
+     "seen": "holds 'Susan's Healthy Recipe Book' to camera",
+     "framing": "selfie close",
+     "text": "'recipe book with 50 more'",
+     "spoken": "comment orange for the recipe + book (NOT copied)"
+    }
+   ],
+   "script": [
+    "Take whole oranges",
+    "Then cut them open, peel and all",
+    "Wait - the peel stays on",
+    "Blend to an orange paste",
+    "Then add eggs",
+    "Flour and a spoon of vanilla",
+    "Bake into a loaf: cake",
+    "(peel-fiber line - skipped in ours)",
+    "Look what else I make (pantry ingredients)",
+    "(recipe book - skipped in ours)"
+   ],
+   "script_note": "Beats and burned lines read from frames at 0.5/9.2/12.5/19/24/29.7/36.9/44.2/51.4/58.7 s; 3-9 s and the oven step not seen. Under D-130 our words are our own. The peel-fiber line and the book are never copied.",
+   "caption": "'Comment \"orange\" for this exact recipe and my healthy recipe book'",
+   "cta": "keyword comment (orange) -> recipe + recipe book",
+   "sales_tactic": "surprise step -> money shot -> keyword comment -> paid recipe book",
+   "psych_trigger": "surprise (whole fruit in the blender), curiosity, warmth, craving",
+   "pain": "baking takes fussy steps (zesting, peeling)",
+   "solution": "whole oranges blended in one go, shown at 9-12 s",
+   "text_style": "white bold sans word-by-word, centre-low; key word set larger",
+   "cut_rhythm": "new shot every 3-6 s",
+   "sound": "voice only (bright conversational VO)",
+   "comments_per_1k": 25.2,
+   "interaction_score": 8371,
+   "is_per_1k": 237.3,
+   "age_d": 1,
+   "rank": 2,
+   "our_version": "Labeled cast Marisol, a different kitchen, same 10 beats and caption style: 'Don't peel the oranges.' -> cut whole oranges -> POV from the blender 'wait' -> orange paste -> eggs -> flour and vanilla -> loaf cake -> bite -> 'Which fruit should we bake whole next? Most-asked one goes up tomorrow.'",
+   "hook_id": "VH-1230-M2",
+   "emotion": "surprise, craving, warmth",
+   "interaction_ask": "comment the next fruit to bake whole (tomorrow's recipe)",
+   "compliance_check": "no fiber/health line (6.1); no book, no link (D-109 B); 'orange' is not a live keyword -> named-reward question; wash the oranges (food step); never their footage/face/voice; AI label on",
+   "d076": "passes on counts",
+   "fit": "MSL 50+ (cooking step, no claim in ours)"
+  }
+ ],
+ "shortfall": "GBL: 0 new organic packs (10th day running). No new 50+ brow/beauty reel in the 7-day ViralHunter feed passes D-076; TikTok 'brow stamp over 50' newest posts show 0-7 likes. GBL proof sits in ads (SPY-20261230-4 to -8: BrowPro 302 d, Mazenzo 57 d, Relaxrich 47 d, NaPurel 41 d, Prime Prometics 189 d). Keep using brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2). MSL: 2 full packs (deli-meat loaf, whole-orange cake)."
+}
