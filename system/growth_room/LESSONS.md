@@ -131,3 +131,31 @@ Also seen: deb_attracts, instagram.com/p/DhWE0FIxXz_, 267,100 views, 26.8x, 0.4 
 **No swap reel passed both bars this week:** "swap" gave 0 results at 3x or more, and "instead" gave 7, none for our audience. The search reads captions only. Most comments on the second and third are one keyword, not talk.
 **Rejected from the coaches:** an AI character saying a cream worked for months or that it takes a product every morning; an invented doctor in the family; dropping the reason and only teasing.
 **Not known:** whether the PEN reply works on Instagram; whether the 2 visits to the free chair page came from viewers. Reels were seen as stills, without sound.
+
+## Session 6, 2026-12-30
+**Studied:** 10 coach review videos (transcripts); the lesson intake had read the 5 newest, so all 15 are covered. Stamp for next time: after
+Dec 29 20:16 UTC. Lesson spaces: no new lesson; three first-sale posts and one 200K-views post by members, no method in them. ViralHunter: all 3,629 videos of the last 7 days,
+403 at 3x or more with 15,000 views; 3 opened on Instagram.
+
+**Took from the coaches**
+1. Open on something happening. A face alone in the first 2 to 3 seconds is not a hook, and a person who glides through furniture shows it is AI.
+2. Give a reason to read on. A weak "find out in the caption" loses to a number, a time and a change ("eight dull habits, ten weeks"). We may use the number and the time, not a promised result.
+3. One ask on screen. Two asks side by side weaken each other.
+4. A video with no words on screen needs one strong line, taken from the caption.
+5. Dark outline around the letters so they read on any background. This matches David's own rule of Dec 29.
+6. Keep to short videos until they sell; long ones come later.
+
+**Took from our own numbers**
+7. Brow duels won again: 723, 601 and 690 views, against 122 and 143 for the nail pen. Yet all 15 Glow & Brow Instagram slots to Jan 3 hold the nail pen (board G22).
+8. Views are not follows. Five duels brought 0 comments and 0 Instagram follows.
+9. A finished file is useless in a folder its bot does not read. The Highlight videos waited two nights because the Stories bot reads another list (board G7).
+
+**3 viral references (ViralHunter numbers; likes, comments and sends read on Instagram Dec 30)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| itsshelby.beauty, instagram.com/reel/Dhfc_tghZFD | 181,400 views, 9.4x normal, 35 comments per 1k, 4,416 sends, 2 days old, labeled AI | Name the shop item that costs too much and has a long label, then make the plain version with hands and food moving from the first second. Third hit for this page's kitchen shape in a week | The recipe keyword (we have no recipe to send, and it drives most comments); raw chicken steps, as a food-safety slip would hurt someone |
+| patricia_morgan52, instagram.com/reel/DhfqPU1s66G | 463,700 views, 23x, under 0.1 per 1k (22 comments), 2 days old, no AI label seen | A true "vs" joke: one bedroom, one angle, roles swapped, one line on screen. Ours: GR09 E, with a question | It fails our comment bar, so we take the shape only; the baby; the dark box behind the words |
+| dianemercer.glow.back, instagram.com/reel/DhYDQx_hm9D | 34,000 views, 8.8x, 3.1 per 1k (113 comments), 5 days old, labeled AI | A grown woman learning something new and slightly silly at home, full body, moving from frame one | An AI person stating an age as her own; "energy secret" with a supplement keyword; four lines of text over the body |
+Reels were seen as stills, without sound. No side-by-side reel in our niche passed both bars (3x and many comments) this week; on the first one most comments are likely the recipe keyword.
+**Rejected from the coaches:** an AI character saying it takes a product every morning; more benefit claims for a supplement; an age line spoken as the character's own.
+**Not known:** whether duels ever bring follows; whether the Stories bot will take the two rows added tonight.

@@ -33,3 +33,6 @@ tag and fall on the day new pages were put online, so they may be our own checks
 
 **Sales page, Dec 29:** Dec 28 shows 3 views (free chair page 2 with the YouTube tag, brow plan 1 without a tag) and 0 checkout clicks. Not known if they are viewers or our own checks, so "unknown" again (board G20).
 Amazon links in the affiliate dashboard: 0 clicks and 0 sales, all time, data to Dec 27. From tonight kpi.py leaves a newly added channel out of "net followers" (The Catch on Instagram joined Dec 28 with 0), so the change stays readable.
+
+**Dec 30:** followers 224 (+2 in a day, both on Mind & Sleep Facebook). Instagram views for 7 days 11,423, up from 9,032; the three brow duels added about 1,800 since the last read. Sales page: no view logged on Dec 29, the 3 views of
+Dec 28 are still not explained, so visits stay "unknown"; 0 checkout clicks. The Facebook numbers came from a copy about a day old.
