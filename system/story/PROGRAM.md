@@ -105,6 +105,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
+| Dec 30 (posted 7:47 PM ET; 1 panel, Public, AI label on) | white linen camp shirt, light stone shorts | steel bracelet, white face | waterfront kitchen, standing behind a pale stone counter |
 | Dec 29 (posted 9:20 PM ET from the chat session, after the day's decision card went unanswered; 1 panel, Public, AI label on) | pale green linen shirt, light shorts | silver, blue face | water-view home office |
 | Dec 28 (posted 6:31 PM ET) | pale sky-blue linen shirt, sand chinos | white face, navy strap | water-view home office |
 | Dec 27 (posted 6:30 PM ET) | white linen shirt, sleeves rolled, khaki shorts | silver, light blue face, tan strap | home office |
@@ -432,6 +433,14 @@ on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
   birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
   Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
 
+- Dec 30 19:47 ET: Day 14 posted (Wed; "one win"; format I "Guess the number"; 1 panel, 12.5 s). Live Story opened 19:50 ET: the new card
+  exactly once, Public, "AI content" label, unmuted with audio, 12.5 s; Day 13 next to it at 22 h with 32 viewers. Line: "One of my pages has 37
+  followers. Guess how many people watched this video: 200? 500? Over 1,000!" (Glow & Brow Lab Instagram, "Drew your brows too dark?", Windsor 18:05 ET).
+  Changed from the CEO pick: "Brows gone by lunch?" 2,500 was already on Tuesday's Story. The answer comes in the same panel (web has no poll
+  sticker), so Thursday does NOT need to open with it.
+  Lessons: (1) film him behind a wide empty counter: two short word lines fit on it, clear of hands and body. (2) Keep the inset under 300 px wide
+  when he leans in, or it touches his hair. (3) Flow keeps the last video setting per project: it opened on x2 (10 credits); set x1 before each take.
+  (4) If "Drew your brows" transcribes wrong, try the next voice pass; pass 3 was clear at 0.92.
 - Dec 29 about 21:20 ET: Day 13 posted (Tue; "one hook technique"; 1 panel, 12 s) from David's chat session. Live Story opened 23:35 ET:
   exactly this one card, Public, "AI content" label, unmuted with audio, full 12 s, 7 viewers after about 2 h. (The CEO evening line "not
   posted at 21:37 ET" is out of date.) Made before David's Dec 29 text rule, so it still has top tags on a plate and words over his shirt:
