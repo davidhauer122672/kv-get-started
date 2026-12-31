@@ -1,0 +1,31 @@
+{
+ "source": "SRC-028: course 'NEW DFY Long Form Health Scripts (Dec 30th)' NAD+ batch, posted Dec 31 2026 04:14 UTC: one script doc (1 stacked ranking format x 3 versions). Stats from Instagram og:description read Dec 31. No course script text stored; shapes in our own words.",
+ "course_keyword": "ENERGY",
+ "our_keyword": "ENERGY (MSL, DM only under D-109 B)",
+ "refs": [
+  {
+   "id": "SRC028-NAD-STACKED1",
+   "fmt": "stacked",
+   "account": "jungmin_skintips",
+   "url": "https://www.instagram.com/reel/Dgig0guBMNG/",
+   "posted": "2026-12-04",
+   "age_days": 27,
+   "likes": 143000,
+   "comments": 6303,
+   "hook_shape": "street interview age reveal (parent mistaken for partner) -> 'what's your secret?' -> store aisle; the reference sells a beauty serum, the course uses its shape for NAD+",
+   "page": "MSL",
+   "alt_page": "GBL (skin version, keyword RADIANT)",
+   "format": "Stacked ranking: interview -> never evers -> cheap finds -> ranked top 3 (#1 last)",
+   "length_s": "long form (~60-150 s)",
+   "funnel": "bottom",
+   "note": "past the 21-day window on the day it was read: study only"
+  },
+  {
+   "id": "SRC024-NAD-INTERVIEW2",
+   "fmt": "stacked (second course reference)",
+   "account": "sebastian.skinsecrets",
+   "url": "https://www.instagram.com/reel/DhGo-3QyMc3/",
+   "note": "already in formats_library (SRC-024); not re-added"
+  }
+ ]
+}

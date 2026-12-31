@@ -10,6 +10,10 @@ the featured NAD+ comes last as the one she keeps. Each video has a growth versi
 keyword version. Make 1 and 2 first, then test 3 and 4; change ONE thing per test (setting, POV, how bottles are
 shown) and log format, setting, POV and views.
 
+Dec 30 (SRC-028): the course stacked this ranking at the END of a long video (interview age reveal, never-evers,
+cheap finds, then a ranked top 3 with NAD+ as #1). Full beat list in ck-supplement-dfy-library "Dec 30 stacked
+ranking batch".
+
 | # | Format | Reference (checked Dec 18) | Build |
 |---|---|---|---|
 | 1 | Age on the label | TikTok thebiohackingrn (777K views, 27.4K likes, 924 comments, 17.7K shares, 1:54) | selfie hook in a supplement aisle with a comment-reply bubble; POV hand holds each bottle, big age overlay ("50+"); verdict; into the cart or back |

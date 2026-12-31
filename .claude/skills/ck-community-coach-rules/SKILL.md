@@ -76,6 +76,15 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
   a real person's old photo.
 - (SRC-027) Doubling down on a video that works: the next version can keep the same scene and change the outfit colours
   (fits rule 19 and ck-content-innovation-split-test).
+- (SRC-028, Dec 30) On a short list video (3 movements), "Read caption" can come in around 10 s, not only at the end.
+- (SRC-028) In the caption list, move the main item up to the 2nd or 3rd line so readers reach it sooner (only when the
+  list is long; rule 17 still holds when it is the last line). Under D-109 B on MSL/GBL the item is the free offer.
+- (SRC-028) Skip an extra "this is AI" sentence in the caption when the AI label is on; the label and the two
+  #synthetic tags (rule 16) stay on every post.
+- (SRC-028) Rejected: a day-by-day before/after skin edit with "wrinkles gone" text (timed result and result claim).
+- Repeats seen Dec 30 (no new rule): pick a trending Instagram audio when posting; mute a glitchy render and add the
+  sound in Instagram (rule 18); keep the reference's clip timing, do not cut clips shorter (section 2); comment line
+  beats "DM me" (1c); value lines about the product under it (rule 3).
 - Repeats seen Dec 29 (no new rule): keyword in quotes (rule 1), one keyword line is enough (rule 17), comment line
   instead of "link in bio" (1c), text centred in the safe zone, never edge to edge (D-023).
 

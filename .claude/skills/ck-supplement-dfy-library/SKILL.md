@@ -104,3 +104,28 @@ How we apply it (D-109 B and the floor win over the course doc):
   swearing (the course bleeps it; we drop it); no "skincare specialist" or any job title; no cure/treat/prevent,
   no "reverse aging", no timed results. Sleep and energy lines stay as personal feelings ("I notice..."), never promises.
 
+
+## Dec 30 stacked ranking batch (SRC-028, D-143)
+Pack: `system/viral/refs/health_dfy_src028.json` (1 new ref `SRC028-NAD-STACKED1`, jungmin_skintips, 143K likes /
+6.3K comments, posted Dec 4: past the 21-day window, study only; the second ref is SRC024-NAD-INTERVIEW2, already in).
+The course sent one NAD+ doc for the week of Dec 29: ONE new format, 3 test videos, keyword ENERGY.
+- **Stacked ranking (MSL; GBL skin version with RADIANT):** four known blocks joined in one long video, in this order:
+  1. Interview age reveal (block A above): street at night, handheld mic, only the interviewer's hand shows, age big
+     on screen, "what's your secret?".
+  2. Hard cut to a selfie walk down the supplement aisle: "I've tried everything here so you don't have to".
+  3. Three "never ever" lines (gummy vitamins = candy, a pricey powder for the cute jar, detox tea). The avatar is cut
+     out at the bottom with one finger up; a plain picture of each item sits behind her.
+  4. Two cheap finds: a hand lifts each bottle, price on screen, into the cart. Then "stay for number one if you're
+     over 50" and a ranked top 3 with "#3 / #2 / #1" on screen; NAD+ is always last and always number one.
+  5. Number one: she talks with empty hands first, the bottle comes out of her bag only on the NAD+ lines, then the
+     CTA with the bottle lowered and a point down at the comments. Same outfit in every shot.
+- **Versions:** 1 mom + son (start here), 2 dad + daughter, 3 mom + son in a warehouse store. Post 1 first; move on
+  only once it gets views; keep last week's videos running. Growth version ends "Follow for more over-fifty tips".
+How we apply it (same as the Dec 23 batch: D-109 B and the floor win):
+- Feed: generic picks (magnesium, a 50+ multivitamin, collagen in coffee, electrolytes/water) and the number one is
+  "the one bottle I don't skip", with the free list on ENERGY; the product name, #ad, "search it on Amazon" and any link
+  stay in the ENERGY DM. The course's Facebook caption link is not used.
+- The course asks for real store brands on the bottles; we keep plain unbranded bottles in a generic big-box aisle and
+  never name or trash a brand. No swearing (the course bleeps it; we drop it). No timed results ("not dragging by two"
+  becomes a personal "I notice I'm less tired in the afternoon"). Ages in the hook come from cast.md and match every
+  scene and the caption (coach 1d). Our own labeled AI cast only.

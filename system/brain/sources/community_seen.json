@@ -1,17 +1,17 @@
 {
- "content-innovation": "2026-12-26T21:10",
+ "content-innovation": "2026-12-31T04:14",
  "announcements-16f568": "2026-12-28T19:41",
  "claude-skills": "2026-12-18",
- "weekly-testimonials": "2026-12-21T21:11",
+ "weekly-testimonials": "2026-12-30T15:15",
  "sales-resources": "2026-12-18",
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18T17:32",
- "health-content-reviews": "2026-12-30T05:21",
- "beauty-content-reviews": "2026-12-30T03:39",
+ "health-content-reviews": "2026-12-31T02:41",
+ "beauty-content-reviews": "2026-12-31T02:01",
  "other-content-reviews": "2026-12-18",
- "wins": "2026-12-29T19:32",
- "general-questions-v": "2026-12-30T04:15",
+ "wins": "2026-12-30T19:12",
+ "general-questions-v": "2026-12-30T20:01",
  "_note": "SRC-019 sweep Dec 18 2026; daily task trig_019aYsXkUHPGquo797rhoyRG reads posts newer than these dates",
  "coverage_pass_2026-12-18": {
   "posts": 13136,
@@ -23,9 +23,9 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2026-12-30T06:00Z",
-  "result": "Lesson spaces quiet (content-innovation, announcements, claude-skills, weekly-testimonials, sales-resources, stuck, read-this, read-this-content-reviews); 27 spaces, none new. 12 new coach Looms Dec 29; 5 newest transcribed: repeats of rules 1, 17, 1c, D-023; four single-sighting watch items added.",
-  "coach_looms_checked_through": "2026-12-29T20:16Z",
-  "src": "SRC-027"
+  "at": "2026-12-31T06:00Z",
+  "result": "content-innovation: NEW DFY Long Form Health Scripts (Dec 30th) -> stacked ranking format (ck-supplement-dfy-library), 1 study ref SRC028-NAD-STACKED1. weekly-testimonials Dec 30: no new method. Other lesson spaces quiet; 27 spaces, none new. 19 coach comments Dec 30; 5 newest Looms transcribed: 3 watch items, 1 rejection, rest repeats.",
+  "coach_looms_checked_through": "2026-12-30T21:51Z",
+  "src": "SRC-028"
  }
 }
