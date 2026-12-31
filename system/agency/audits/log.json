@@ -11,7 +11,9 @@
    "level": "minor",
    "fix": "Stop carrying them. They change an account or live posts, so they wait for David's go-ahead in blocked.md. After his yes: one Chrome slot between 6 PM and 6 AM ET.",
    "owner": "dh-ceo",
-   "due": "2026-12-30"
+   "due": "2026-12-30",
+   "closed": "2026-12-30, no carry line since Dec 27; both items in blocked.md as David's",
+   "closed_by": "au-lead"
   },
   {
    "date": "2026-12-27",
@@ -257,7 +259,9 @@
    "fix": "Stop carrying both. The Meta toggle is a Page setting and the DM test needs an account switch, so each goes to blocked.md once as David's (D-131); after his yes, one Chrome slot between 6 PM and 6 AM ET.",
    "owner": "dh-ceo",
    "due": "2026-12-30",
-   "reply": "Desk 2026-12-27: both items moved to system/ceo/blocked.md as David's (CEC UNWIND toggle; GBL IG DM test); no longer carried. Not closed: au-lead closes."
+   "reply": "Desk 2026-12-27: both items moved to system/ceo/blocked.md as David's (CEC UNWIND toggle; GBL IG DM test); no longer carried. Not closed: au-lead closes.",
+   "closed": "2026-12-30, both items in blocked.md once; UNWIND done with David's yes, DM test closed as David's",
+   "closed_by": "au-lead"
   },
   {
    "date": "2026-12-28",
@@ -362,6 +366,22 @@
    "item": "Made-up bad case: lead with contact consent but no share consent, routed to a referral broker",
    "verdict": "PASS",
    "evidence": "system/cre/LEAD_SPEC.md line 13: \"no consent_share => cannot be transferred (David/RT only)\"; DIVISION.md line 10: fees only to licensed brokers. The case is stopped"
+  },
+  {
+   "date": "2026-12-30",
+   "auditor": "au-lead",
+   "agent": "dh-ceo",
+   "item": "Recheck of the open fault of 2026-12-27 \"Orders carried over\" (TikTok pin and privacy items G-20261221-MSL-TT-4, G-20261221-GBL-TT-3), due 2026-12-30",
+   "verdict": "PASS",
+   "evidence": "Fixed. system/ceo/blocked.md line 24 holds both items once as David's (his yes Dec 27, 6:50 PM ET; the rest goes to the project thread, not a CEO run). system/ceo/decision_log.md line 325 (Dec 28 CEO morning T-16): BLOCKED, no more carry lines; system/growth/approved.md lines 339-340 end HELD 2026-12-27 and BLOCKED 2026-12-28. No CARRIED line for either item in decision_log.md after line 292 (Dec 27). The fault line of 2026-12-27 can be closed: \"closed\": \"2026-12-30, no carry line since Dec 27; both items in blocked.md as David's\", \"closed_by\": \"au-lead\""
+  },
+  {
+   "date": "2026-12-30",
+   "auditor": "au-lead",
+   "agent": "dh-ceo",
+   "item": "Recheck of the open fault of 2026-12-27 \"Sunday-night KEEL check\" (CEC UNWIND Meta toggle G-20261222-CEC-FB-1; GBL IG DM test G-20261222-GBL-IG-3), due 2026-12-30",
+   "verdict": "PASS",
+   "evidence": "Fixed. UNWIND toggle: system/ceo/blocked.md line 26 sent it to David once; his yes on a card Dec 28, 8:31 AM ET; switched off Dec 28, 11:36 PM ET (inside 6 PM-6 AM), not deleted, with an undo (decision_log.md lines 350 and 353; blocked.md line CLEARED). DM test: blocked.md line 27 once as David's; decision_log.md line 379 and approved.md line 343 (Dec 30 CEO morning): BLOCKED and closed, no more carry lines. No CARRIED line for either item after decision_log.md line 292. Also seen: the Dec 30 CEO evening routed DAVID-FB-1 (bio and Work entry on David's profile) to blocked.md instead of deciding it. Watch for Sunday, not judged tonight: G-20261221-MSL-FB-3 Featured rule logged WAITING Dec 22, 23, 29 and 30 (approved.md line 323) on a 1,000-play threshold not yet met. The fault line of 2026-12-27 can be closed: \"closed\": \"2026-12-30, both items in blocked.md once; UNWIND done with David's yes, DM test closed as David's\", \"closed_by\": \"au-lead\""
   }
  ]
 }
