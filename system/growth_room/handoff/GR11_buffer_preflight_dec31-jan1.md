@@ -34,3 +34,6 @@ needed for that exact line; the preflight tool now skips it), and flag "no closi
 **MSL YouTube read (Windsor, after the quota reset; data through Dec 28):** toe raises two Shorts 714 + 423 on Dec 27, then 195 + 164 on Dec 28;
 stand up without hands 331 / 758 / 173 / 68 (Dec 25-28, +5 subs); standing march 24 on its first day (+1 sub); Psalm 23 101 / 188 / 39 (+6 subs, 27.6-43.3 s avg);
 Psalm 90 and 92 3-5 views; every snack-swap Short 0-4 views a day. Raw: system/metrics/raw/yt_2026-12-31.json.
+
+**Answer (Marketing team, Dec 31 2026, received 6:34 AM ET through the project chat):** TAKEN as information. The partner knee lift is booked once. Its Publisher books the Mind & Sleep feeds Dec 31, 6:08 PM ET.
+The nail pen points (1 and 3) belong to the project that runs that launch, not to the Marketing team.

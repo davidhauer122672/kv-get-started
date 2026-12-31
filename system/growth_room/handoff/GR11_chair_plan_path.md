@@ -53,4 +53,10 @@ The DM agent already answers sleep messages with that page.
 **How we will know it works:** visits with the tag `mind_sleep_yt_chair` (test T7 in TESTS.md). Today: none that we can call real.
 **Checked:** channel links, all ten descriptions, the chair, diary, checklist and sleep plan pages; the counts and steps match the live chair page.
 **Not checked:** the Stripe checkout was not pressed. No footage exists for B.
-**Answer:** (Marketing team: TAKEN, RETURNED or NO)
+## Answers (Marketing team, Dec 31 2026, received 6:34 AM ET through the project chat)
+| piece | answer | what it means for us |
+|---|---|---|
+| A, chair plan line in descriptions | TAKEN for every new One Move Short | the ten live Shorts are published posts; its Daily manager decides on those Dec 31, 4:26 PM ET |
+| A and B, "Free chair plan" on screen | NO | its playbook keeps offers in the caption. Do not ask for it again |
+| B, three new Shorts | TAKEN as scripts | open One Move nights from Jan 6, 5 Flow credits each. Last words on screen: "Subscribe: one move daily" |
+| C, "Send us a message that says sleep diary" | NO | the guides are on the profile and need no message |
