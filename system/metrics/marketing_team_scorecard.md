@@ -185,3 +185,20 @@ Tally (adding Dec 27 24 h verdicts: +0 OVER, +5 NEAR, +9 UNDER/FAIL): 9 OVER / 1
 | Dec 29 19:03 | MKT_MSL_FC1229 | reel (#ad Fridge calling at 11 PM, Fridge raid family) | MSL IG / FB / TT | 112 / 23 / 0 | 4.6 / - / - | - | ~2 | - | too young |
 | Dec 29 20:45 | MKT_MSL_SO1229, MKT_GBL_DF1229 | reels | MSL / GBL | 0-67 | - | - | ~0.5 | - | too young |
 Tally (adding Dec 28 24 h verdicts: +1 OVER, +2 NEAR, +7 UNDER/FAIL): 10 OVER / 15 NEAR / 47 UNDER; every OVER a reel. Tonight's GBL TikTok trim and dry-brow posts went out with #ad, "commission" and Comment PEN (Part 6.4; GR08) -> P-056.
+
+
+## Read 2026-12-30 (evening review 21:13 ET; Buffer includeMetrics ~02:20 UTC Dec 31, Windsor IG/FB 14-day with tonight's IG posts present)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 27 19:00 | MKT_MSL_ST1227 | reel | MSL IG / FB / TT | 39 / 200 / 58 | 2.8 / - / 1.3 | - | ~74 | 409 / 230 | FB NEAR (0.87x) (3-day) |
+| Dec 27 16:45 | MKT_MSL_TH1227B | reel (Too hot to sleep) | MSL IG / FB / TT | 229 / 19 / 69 | 6.7 / - / 2.6 | - | ~77 | 409 / 230 | IG UNDER (0.56x) (3-day) |
+| Dec 27 21:15 | MKT_GBL_MM1227 | reel (magnifying mirror) | GBL IG / FB | 216 / 144 | 4.1 / - | - | ~72 | 1,536 / 176 | UNDER (3-day) |
+| Dec 27 17:00 / 17:30 | MKT_MSL_TR1227A/B_YO | Shorts (toe raises, One Move) | MSL YT | **965 / 618** | - | - | ~76 | - | One Move holds |
+| Dec 29 18:15 | MKT_GBL_BR1229 | reel (Brows in a rush) | GBL IG / FB / TT | **772** / **203** / 92 | 6.1 / - / 2.1 | - | ~27 | 1,536 / 176 | **IG RISING (3.7x page median, 0.50x bar); FB OVER (1.15x)** |
+| Dec 29 20:45 | MKT_GBL_DF1229 | reel (Brows dry and frizzy) | GBL IG / FB / TT | **754** / 63 / 74 | 4.0 / - / 2.2 | - | ~25 | 1,536 / 176 | **IG RISING (3.6x page median), 1 save**; FB FAIL |
+| Dec 29 22:45 | MKT_GBL_PK1229 | reel (nail pen, #ad, "Comment PEN") | GBL IG / FB / TT | 160 / **195** / 72 | 4.2 / - / 2.6 | - | ~23 | 1,536 / 176 | IG FAIL (0.10x); FB OVER (1.11x); TT breaks Part 6.4 |
+| Dec 29 19:03 | MKT_MSL_FC1229 | reel (#ad Fridge calling at 11 PM) | MSL IG / FB / TT | 117 / 211 / 86 | 4.5 / - / **7.0** | - | ~26 | 409 / 230 | FB NEAR (0.92x); IG UNDER |
+| Dec 29 20:45 | MKT_MSL_SO1229 | reel (Asleep on the sofa by 8) | MSL IG / FB / TT | 23 / 74 / 66 | 4.8 / - / 2.0 | - | ~25 | 409 / 230 | FAIL |
+| Dec 29 18:03 | MKT_MSL_PS1229_YO | Short (Psalm story) | MSL YT | 4 | - | - | ~27 | - | FAIL |
+| Dec 30 18:15-20:48 | MKT_GBL_PP1230, MKT_GBL_MC1230, MKT_MSL_BW1230, MKT_MSL_SF1230, MKT_MSL_MS1230_YO, MKT_MSL_CR1230_YO | reels/Shorts | MSL/GBL | 0-116 | - | - | 1-3 | - | too young; GBL TT PP/MC carry #ad + commission + Comment PEN (Part 6.4) |
+Tally (adding Dec 29 24 h verdicts: +2 OVER, +1 NEAR, +2 RISING under bar, +7 UNDER/FAIL): 12 OVER / 16 NEAR / 54 UNDER; every OVER a reel. GBL IG brow-fix reels 730 / 772 / 754 vs nail-pen #ad reels 122 / 160 / 116 (n=3 a side).

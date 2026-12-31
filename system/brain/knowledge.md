@@ -383,3 +383,18 @@ WATCH (not a lesson)
 - 2026-12-29 · IG and FB disagree on the same idea: NYE brows IG 552 / FB 12; Home from the party IG 499 / FB 69.
 - 2026-12-29 · A 10th Buffer channel, YouTube 'David Hauer', posted '#ad Leaving your Florida home empty?' at 6:02 PM ET (0 views at ~3 h). Not an MSL/GBL page; noted only.
 - 2026-12-29 · Higgsfield 0.33 unchanged. Windsor YouTube quota used up before 21:13 ET (4th night). Keyword comments 0 (19th day); keyword DMs 0 (dm_log 20:25); FB clicks 0.
+
+## Evening review 2026-12-30 (21:13 ET; Windsor IG/FB 14-day (tonight's IG posts present), TikTok 14-day (per-video views 0 = data gap, 13th night), YouTube unreadable at 21:15 ET (Windsor daily quota used up, 5th evening; read OK at 03:13 ET); Buffer for 81 posts)
+PROVEN
+- (none tonight)
+HELD
+- 2026-12-30 · (ck-ana-analyst) On GBL IG the plain brow-fix reels beat the #ad nail-pen reels: NYE brows 730 (50 h), Brows in a rush 772 / 6.1 s, Brows dry and frizzy 754 / 1 save, vs nail pen 122 (Dec 28), 160 (Dec 29), 116 (Dec 30, ~3 h); page median 208. n=3 a side, under the 4-post mark (D-131 / L-039): HELD (strong lead), supports D-140 (2) (>= 1 brow Reel a night on GBL IG). Settle with the next brow reel and tonight's Mocha pen at 24 h.
+- 2026-12-30 · MSL IG late-night food reels (HELD Dec 29) weaker: the Dec 29 'Fridge calling at 11 PM' (#ad) drew 117 / 4.5 s at 24 h (UNDER, ~1x page median), so 3 of 4 clear the bar (1,231, 1,162, 503; 117). Stays HELD, not PROVEN.
+- 2026-12-30 · (ck-qac-mgr, improvement shift) read each booked post's Buffer error field in the preflight, not only its caption: one sighting (MSL YT calf-raise daily posting-limit error, since sent at 7:04 PM ET). HELD as process.
+REJECTED
+- 2026-12-30 · "On MSL FB the #ad food reels fall flat" (HELD Dec 29): the Dec 29 '#ad Fridge calling at 11 PM' reached 211 on MSL FB (0.92x bar, 1.0x page median), against Home from the party 70. Mixed, n=2: REJECTED; #ad on its own does not explain the MSL FB miss.
+WATCH (not a lesson)
+- 2026-12-30 · No follower drop; every channel net 0. GBL IG had ~1,821 views and 0 follows (follow ask missing from the brow reels' captions).
+- 2026-12-30 · D-140 (1) hand-over not taken up: 3 more GBL TikTok nail-pen posts went out with #ad, "I earn a commission" and Comment PEN (Dec 29 10:45 PM, Dec 30 6:15 PM and 8:45 PM ET); 1 more booked tonight 10:45 PM, 3 on Dec 31 (GR10) -> P-057.
+- 2026-12-30 · MSL TT late-night snack reel 7.0 s avg watch (best MSL TT watch in the last week); views 86.
+- 2026-12-30 · Higgsfield 0.33 unchanged. Keyword comments 0 (20th day); keyword DMs 0 (dm_log 20:25); clicks GBL FB 1.
