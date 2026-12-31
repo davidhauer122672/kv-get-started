@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-31",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, all pages; 3,553 videos in the last 7 days, 97 pass D-076) + Instagram reels watched (frames sampled by seeking, burned lines read; live likes/comments/reposts/sends)",
+ "GBL": [
+  {
+   "id": "VH-1231-G1",
+   "page": "GBL",
+   "url": "https://www.instagram.com/reel/DhiygisPYkY/",
+   "creator": "kendallhayesbeauty",
+   "posted": "2026-12-29",
+   "views": 254000,
+   "views_note": "ViralHunter snapshot (~254K); IG hides views",
+   "likes": 1386,
+   "comments": 639,
+   "shares": 71,
+   "sends": 2219,
+   "length_s": 169.0,
+   "bucket": "street-interview age reveal -> drugstore skincare aisle walk (#ad, synthetic performer)",
+   "ai_content": true,
+   "paid_partnership": "#ad #jiyupartner, link in bio - never copied (D-109 B)",
+   "hook_text": "'Twins? / Babies?' (italic serif 'Twins?' + bold sans 'Babies?', centre-low) over a couple carrying twin babies in Christmas hats on a lit city street, interviewer's mic in frame",
+   "hook_spoken": "Twins? Babies? (street interviewer question; the mom's look-younger reveal follows)",
+   "beats": [
+    {
+     "t": "0-8",
+     "seen": "couple with twin babies in front carriers, Christmas tree and snow behind; mic enters bottom-left",
+     "framing": "street-interview mid shot, handheld",
+     "text": "'Twins? Babies?'",
+     "spoken": "interviewer asks about the babies (and her age)"
+    },
+    {
+     "t": "8-30",
+     "seen": "mom answers to the mic, smiling",
+     "framing": "tighter on mom",
+     "text": "word-by-word, e.g. 'Let me show you' (italic serif accent)",
+     "spoken": "the reveal (she looks younger than her age) -> 'let me show you'"
+    },
+    {
+     "t": "30-75",
+     "seen": "POV hand in a drugstore aisle picking up a classic blue cream tin, then other jars",
+     "framing": "POV, shelves fill frame",
+     "text": "'start' ... 'starts to look'",
+     "spoken": "what she skips / what she uses, item by item"
+    },
+    {
+     "t": "75-150",
+     "seen": "hand holds an anti-wrinkle face cream box to lens; aisle walk continues",
+     "framing": "POV close",
+     "text": "2-3 word captions",
+     "spoken": "ranking of drugstore items"
+    },
+    {
+     "t": "150-169",
+     "seen": "mom in the store aisle (Christmas decor) holding a pink jar - the paid product",
+     "framing": "mid shot, talking to lens",
+     "text": "'so ...'",
+     "spoken": "product pitch -> link in bio"
+    }
+   ],
+   "script": [
+    "Twins? Babies? (interviewer)",
+    "[age reveal] ... Let me show you.",
+    "[drugstore aisle: what I start with ...]",
+    "[... what starts to look ...]",
+    "[paid product, link in bio] (not recorded in full: 169 s, sampled at 8/20/40/80/150 s)"
+   ],
+   "caption": "'Link in my bio for my No.1 Essential 😊 #syntheticperformer #jiyupartner #usa #antiaging #ad'",
+   "sales_tactic": "street-interview surprise (look younger than age) -> aisle walk 'what I use' -> product reveal -> link in bio",
+   "psych_trigger": "surprise, curiosity (how does she look this age), social proof (a stranger's reaction), authority by result",
+   "pain": "looking older than you feel",
+   "solution": "a simple routine she shows step by step",
+   "emotion": "surprise, curiosity, hope",
+   "interaction_ask": "none in video (link in bio); comments asked her age / routine",
+   "music": "soft festive background (not read)",
+   "text_style": "white sans 2-3 words centre-low, one italic serif accent word",
+   "cut_rhythm": "street part 2 shots in 30 s, aisle part a cut every 5-10 s",
+   "our_version": "GBL Instagram/Facebook (not TikTok - 7-8 s rule): labeled cast Linda in a different street-interview setting (daytime market, a different city look), interviewer mic in frame: 'Grandkids? Both?' -> 'How old are you?' -> on-screen label '61' -> 'Let me show you' -> HOME bathroom (not a store, no brands): her 3-step 10-second brow routine (stamp, fill, set) -> 'Comment RADIANT and we'll DM you the free 7-day glow checklist' (live keyword). Cut to 30-45 s; no product, no price, no 'look younger' promise - the reaction stays a scene, not a claim.",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta",
+    "length"
+   ],
+   "hook_id": "SPY-20261231-4",
+   "tier": "PROMISING",
+   "interaction_score": 11451,
+   "is_per_1k": 45.1,
+   "comments_per_1k": 2.5
+  }
+ ],
+ "MSL": [
+  {
+   "id": "VH-1231-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhjJvJ0SfhV/",
+   "creator": "ariel.lee.glow",
+   "posted": "2026-12-29",
+   "views": 2526203,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 47900,
+   "comments": 376,
+   "shares": 1862,
+   "sends": 13200,
+   "length_s": 24.0,
+   "bucket": "5-minute living-room workout, single host 59 (AI character, labeled), filmed from behind following a workout projected on the wall",
+   "ai_content": true,
+   "paid_partnership": "(Ad) Thinbi Liposomal NAD+ link in bio - never copied (D-109 B)",
+   "hook_text": "'I'm 59' (white bold rounded sans, black edge, large, pinned top-centre for the whole video) over a woman seen from behind doing squats in front of a projected two-trainer workout; small dog in the bottom-left corner",
+   "hook_spoken": "(no voice; music only) - the pinned age line is the hook, the bottom line changes",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host from behind, hands clasped at chest, half squat; wall projection shows 2 trainers doing the same move; dog bottom-left looks at camera",
+     "framing": "locked wide shot from behind, warm living room, pendant lamp top-right, dark mat",
+     "text": "TOP: 'I'm 59' (stays all video)",
+     "spoken": "-"
+    },
+    {
+     "t": "3-10",
+     "seen": "squats continue in time with the projection; dog walks out of frame",
+     "framing": "same locked shot",
+     "text": "BOTTOM centre: 'I was always tired / by 3pm 🥺'",
+     "spoken": "-"
+    },
+    {
+     "t": "10-13",
+     "seen": "deeper squat, hands clasped",
+     "framing": "same",
+     "text": "BOTTOM: 'But I changed / a few things.'",
+     "spoken": "-"
+    },
+    {
+     "t": "13-20",
+     "seen": "wide sumo squat, then overhead-arms low lunge matching the trainers",
+     "framing": "same",
+     "text": "BOTTOM: 'Now I feel like / myself again.'",
+     "spoken": "-"
+    },
+    {
+     "t": "20-24",
+     "seen": "standing knee raises, one hand to the knee",
+     "framing": "same",
+     "text": "BOTTOM: 'Now I feel like / myself again.' + yellow line 'Comment ENERGY'",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(on screen, no voice) I'm 59",
+    "I was always tired by 3pm",
+    "But I changed a few things.",
+    "Now I feel like myself again.",
+    "Comment ENERGY"
+   ],
+   "caption": "Long first-person story: 'I'm 59, and some days my entire workout lasts five minutes' -> 'those five minutes still count' -> last on my own list -> 3 p.m. energy dip, couch by evening -> 'start with what I had: five minutes in my living room, a little music, a four-legged workout partner' -> 6-line routine list (movement, protein, morning light, water before coffee, sleep, the paid product) -> link in bio -> 'those five minutes belong to me' -> disclaimers (not a doctor, results vary, commission, AI-generated character) -> #WomenOver50 #HealthyAging #EnergyOver50 #SyntheticPerformer",
+   "sales_tactic": "identity age line + relatable pain + 'changed a few things' open loop -> keyword comment (ENERGY) -> product link in DM/bio (paid partnership)",
+   "psych_trigger": "identification (age 59), relief, aspiration, open loop ('a few things')",
+   "pain": "tired by 3 pm, last on my own list",
+   "solution": "five minutes of movement at home, every day",
+   "emotion": "identification, hope, pride",
+   "interaction_ask": "comment keyword (ENERGY)",
+   "music": "upbeat licensed pop instrumental (sound not read; video muted in Chrome)",
+   "text_style": "white bold rounded sans with thin black edge; age line large at top all video; 2-line bottom caption changes 4 times; CTA line in bold yellow",
+   "cut_rhythm": "ONE locked shot, no cuts; text changes at ~3, ~10, ~13, ~20 s",
+   "our_version": "Labeled cast Joan (or Dee), same age band, a different living room (lighter, plants, no projector -> TV showing our own 5-minute routine video); same locked wide from behind, same 5 text beats: 'I'm 61' pinned top (on-screen age label only, D-112(1)) -> 'I was always tired by 3pm' -> 'But I changed a few things.' -> 'Now I feel like myself again.' -> yellow 'Comment STRONG' (free 5-Minute Strength Routine; STRONG is the live keyword that matches, 1 post a day, D-085). No NAD+/product line, no supplement, no outcome claim beyond 'feel like myself' as a personal line; AI label on. Pet optional (real-looking dog, not a character).",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20261231-1",
+   "tier": "TOP",
+   "interaction_score": 94966,
+   "is_per_1k": 37.6,
+   "comments_per_1k": 0.15
+  },
+  {
+   "id": "IG-1231-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhRzv2diiGq/",
+   "creator": "the.theo.fenwick",
+   "posted": "~2026-12-23 (est. from shortcode; date not shown)",
+   "views": null,
+   "views_note": "not in ViralHunter; IG hides views",
+   "likes": 12600,
+   "comments": 5584,
+   "shares": 328,
+   "sends": 5842,
+   "length_s": 49.5,
+   "bucket": "food-vs-supplement myth list, quirky single host (AI character, labeled), cottage kitchen",
+   "ai_content": true,
+   "hook_text": "'did you know that half of a red [pepper]...' (white lowercase sans, centre-low) while the host holds a halved red pepper next to a whole orange right at the lens",
+   "hook_spoken": "Did you know that half of a red pepper has more vitamin C than a whole orange?",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "host pushes a halved red pepper and a whole orange toward the lens, mouth open in surprise",
+     "framing": "selfie close-up, wide lens, cottage kitchen behind",
+     "text": "'did you know / that half of a red' -> 'C than a whole orange'",
+     "spoken": "fact 1: pepper vs orange (vitamin C)"
+    },
+    {
+     "t": "8-12",
+     "seen": "pours pumpkin seeds from his hand onto a wooden board full of seeds",
+     "framing": "close, board in the bottom third",
+     "text": "'than most' + 'magnesium' (italic serif, light green)",
+     "spoken": "fact 2: seeds vs magnesium supplements"
+    },
+    {
+     "t": "14-18",
+     "seen": "cracks a nut with a metal nutcracker at the lens, grinning",
+     "framing": "tilted wide-lens close-up",
+     "text": "'you'll get / your entire'",
+     "spoken": "fact 3: one nut a day covers a nutrient"
+    },
+    {
+     "t": "20-24",
+     "seen": "talks straight to lens",
+     "framing": "tight face",
+     "text": "'are hardly'",
+     "spoken": "the turn: supplements 'are hardly' absorbed (claim - never copied)"
+    },
+    {
+     "t": "26-30",
+     "seen": "drizzles dark syrup (molasses) over a bowl of spinach",
+     "framing": "bowl foreground, host behind",
+     "text": "'iron than three'",
+     "spoken": "fact 4: iron comparison"
+    },
+    {
+     "t": "32-36",
+     "seen": "steps back, both hands open, explaining",
+     "framing": "mid shot, full kitchen visible",
+     "text": "'which is why they feel' + 'exhausted' (italic serif green)",
+     "spoken": "pain: why people feel exhausted"
+    },
+    {
+     "t": "38-42",
+     "seen": "holds up three white supplement bottles on the table",
+     "framing": "mid-close, bottles foreground",
+     "text": "'but most of'",
+     "spoken": "the enemy: bottles"
+    },
+    {
+     "t": "44-47",
+     "seen": "holds the red pepper half to the lens",
+     "framing": "close",
+     "text": "'is in the' + 'food' (italic serif green) + 'you're [not eating]'",
+     "spoken": "payoff: 'your answer is in the food you're not eating'"
+    },
+    {
+     "t": "47-49.5",
+     "seen": "smiles and points down at the comments",
+     "framing": "close",
+     "text": "'and I'll send / you the list'",
+     "spoken": "CTA: comment FOOD and I'll send you the list"
+    }
+   ],
+   "script": [
+    "Did you know that half of a red pepper has more vitamin C than a whole orange?",
+    "[pumpkin seeds] ... than most magnesium [supplements]",
+    "[one nut a day] ... you'll get your entire [daily amount]",
+    "[supplements] are hardly [absorbed] (claim - not copied)",
+    "[molasses] ... more iron than three [servings of ...]",
+    "... which is why they feel exhausted",
+    "... but most of [them never look at their plate]",
+    "Your answer is in the food you're not eating.",
+    "Comment FOOD and I'll send you the list."
+   ],
+   "caption": "'Your answer is in the food you're not eating 🫑 Comment \"FOOD\" 👇' + #usa #womenover40 #health #menopause #unitedstates",
+   "sales_tactic": "rapid myth-bust list (food beats the bottle) -> pain named late ('exhausted') -> keyword comment for the full list (lead magnet)",
+   "psych_trigger": "surprise (did you know), authority by quirk, curiosity gap (the list), anti-supplement contrarian turn",
+   "pain": "tired/exhausted despite paying for supplements",
+   "solution": "specific everyday foods",
+   "emotion": "surprise, curiosity, mild outrage at wasted money",
+   "interaction_ask": "comment keyword (FOOD) for the list",
+   "music": "soft background (not read)",
+   "text_style": "white lowercase rounded sans, centre-low, 2-4 words; one accent word per line in light-green italic serif",
+   "cut_rhythm": "cut every 3-5 s, each cut a new food prop at the lens",
+   "our_version": "Labeled cast Ray (different look: no costume glasses, cardigan), a bright modern kitchen; same 9 beats and prop-at-lens rhythm: 'Did you know...' -> 4 foods, each line ONLY an approved fact (Compendium 6.2) or a price comparison ('a bag of pumpkin seeds costs less than one bottle'); the 'supplements are hardly absorbed' line is never copied (6.1) -> 'Maybe it's on your plate, not in a bottle.' -> 'Which food should we put next to its bottle tomorrow?' (named reward). No FOOD keyword (not in KEYWORDS_LIVE), no link.",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "facts",
+    "cta"
+   ],
+   "hook_id": "SPY-20261231-3",
+   "tier": "PROMISING",
+   "interaction_score": 59030,
+   "is_per_1k": null,
+   "comments_per_1k": null
+  }
+ ],
+ "shortfall": "GBL: 1 pack (kendallhayesbeauty, format only: 169 s ad, sampled at 8/20/40/80/150 s, the full script was not read). diet.xperts '10 Foods for Strong, Shiny Nails' (6.6M VH views, 520 comments) not opened - open before using. thebrowlune BROWS reel (146 comments in 1 day) still below D-076."
+}

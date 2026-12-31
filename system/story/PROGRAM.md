@@ -75,7 +75,7 @@ Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
 Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
-### Spy briefs for the Story (ck-spy, Dec 30 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
+### Spy briefs for the Story (ck-spy, Dec 31 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
 - CEO T-11 pick for Thu Dec 31 (Day 15, theme "one tool"; set Dec 30 21:5x ET): FORMATS.md row Thu Dec 31, format C "Over the shoulder"
   (desk, camera behind David, laptop screen readable; soft coral short-sleeve linen, cream chinos), hook shape SPY-20261230-3:
   "How one Mind & Sleep Lab video gets made while I sleep." Panel-1 live-number gate (hard from today): open on one Mind & Sleep Lab
@@ -85,16 +85,16 @@ not restore the retired sections. They are kept, for reference only, in system/s
   Close: "Follow Mind & Sleep Lab." David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box, no banner, no corner tag.
   Never copy the gab.10x '$30,000/month' banner or any money promise; no health claim, no offer card, no paid plan, no real estate.
   Spare if a check fails: SPY-20261228-6 "Claude reads about 3,700 viral videos ... the one list I read" (re-read that day's count: 10,381 on Dec 30).
-- SPY-20261230-1 (Wed Dec 30 spare, if the CEO pick above fails both checks; or a later "one hook technique" day): "The most-commented video I saw today
-  opened with four words: 'Stop paying deli prices.' Money first, proof in her hands by second three. That's the shape we use." Then name ONE channel
-  (Mind & Sleep Lab Facebook) and one follow ask. Say "over 6,000 comments" (their number, live IG Dec 30); no health claim, no number of ours unless
-  Windsor shows it that day, no offer card, no paid plan.
-- SPY-20261230-3 (Thu Dec 31 "one tool"): avatar video, "How one Mind & Sleep Lab video gets made while I sleep." -> screen inset of the night's
-  checklist (spy brief -> script -> AI render -> label check) -> "Follow Mind & Sleep Lab to see tonight's." Format proof: gab.10x 'Claude makes AI-edited
-  story videos' reel, 2,086 comments and 1,027 sends in 1 day (its '$30,000/month' banner and money promise are never copied, Story Truth rules).
-- SPY-20261230-4 (next "one win" or "one hook technique" day): "A brow brand has paid to run the same video since March: one silver-haired woman,
-  one line on screen. Here's what our Glow & Brow Lab took from it." -> one 7-8 s Glow & Brow Lab clip of ours -> "Follow Glow & Brow Lab." Never name
-  the brand; no product, no price, no outcome claim.
+- SPY-20261231-10 (Fri Jan 1 "one video taken apart", FORMATS.md D Teardown; fits the row's New Year hook): "This video got 13,000 sends with five
+  lines of text. One line stays the whole time. One line changes." -> inset: OUR newest Glow & Brow Lab or Mind & Sleep Lab clip that uses the pinned-line
+  layout (if none is posted yet, our own clip with the two lines drawn over it) -> "Follow Glow & Brow Lab." Proof is theirs (ariel.lee.glow 'I'm 59' reel,
+  47.9K likes, 13.2K sends, live IG Dec 31); never name or show the creator, no health claim, no product, no number of ours unless Windsor shows it that day.
+- SPY-20261231-3 (Sat Jan 2 "a lesson from a flop", FORMATS.md E Flop file): "Our food video told people the answer in second one. The one with 5,500 comments
+  made them wait for it, one food at a time." -> inset of our own clip -> "Mind & Sleep Lab: follow." Proof: the.theo.fenwick reel, 5,584 comments
+  (live IG Dec 31). Pick a real flop of ours from Windsor that day and use this line only if that flop really opened on the answer; otherwise use a different hook. No health claim, no keyword.
+- SPY-20261231-6 (spare, any "one hook technique" day): "A video has run as a paid ad for 384 days. Its first line: 'Stop wasting your money on these three...'
+  Here's how our Mind & Sleep Lab used that shape without selling anything." -> our 'Stop wasting your evenings on these 3 habits' clip -> "Follow Mind & Sleep Lab."
+  Never name the advertiser; no supplement, no claim.
 
 ### Grading (Growth Council, approved Dec 26 by the CEO, read-only)
 - G-20261226-DAVID-FB-5: frames are graded at about +20 h, not +1 h. The Story run's next-night start reads yesterday's frame views from the Views tab "Recent posts" list (read-only) into posts_log.csv; COMPASS grades on that number.

@@ -271,6 +271,26 @@ HOLD before any send: vet first (T-09: reviews, billing complaints, ingredient l
 - Robert Love NMN, Jacob Nash cortisol, Rho Nutrition creator ads, Saeskyn, Botanique Paris / The Skin Report, Laura Jensen hair expert, Wellness Tips fake-quote ads: claim-led or medical -> never partner (6.1).
   Hiya kids' sleep chewable: children, not our audience.
 
+## Pitch drafts - Dec 31 2026 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### CurvLife (curvlife.com, press-on nails + semi-solid nail glue, GBL) - video ad running 572 d (since Jun 7 2025, Meta Ad Library 'nail pen' Dec 31), 45 s
+Why: the longest-running nail ad we have seen in our searches (19 months), a no-lamp, beginner-friendly product that fits 50+ women who want neat nails at home.
+Angle: sponsored GBL reel 'Goodbye, nail lamp' on a labeled cast member 50+ (AI label, paid-partnership label); one swipe, one press, hands to lens; their own
+approved claims only, no price or bundle in our caption. Page: Glow & Brow Lab IG/FB. Proof to send: our best GBL nail reel numbers re-read in Windsor that day.
+HOLD before any send: vet first (T-09: reviews, billing complaints, real partnerships contact); David decides.
+### LovelySkin (lovelyskin.com, skincare retailer, hand-care routine, GBL) - video ad running 77 d (since Oct 15 2026, Meta Ad Library 'nail pen' Dec 31)
+Why: an established skincare retailer paying for a hand-care routine video for 2.5 months; hands and nails are a GBL topic our 50+ audience asks about.
+Angle: sponsored GBL reel 'Your hands deserve a routine too' (night hand routine, labeled cast, AI label, paid-partnership label); products named only by the
+brand's own approved lines, no outcome claim of ours. Page: Glow & Brow Lab IG/FB. Proof to send: GBL engagement re-read in Windsor that day.
+HOLD before any send: vet first (T-09); David decides.
+### Solaray (NAD+ supplement, MSL) - video ad running 114 d (since Sep 8 2026, Meta Ad Library 'liposomal NAD' Dec 31)
+Why: a long-standing supplement brand paying for an NAD+ explainer for almost 4 months, the topic of our NAD+ DFY series.
+Angle: only inside the D-109 B DM pick or the NAD+ DFY long form, never in the feed; their approved label facts only. Page: Mind & Sleep Lab.
+HOLD before any send: vet first (T-09: ingredient list, claims in their ads checked against 6.1); David decides whether we partner with a supplement brand at all.
+### Seen and not pitched (Dec 31)
+- Brain Health Expert (384 d, 'Stop wasting your money on these three supplements'): a claim-led personal page, not a brand -> never partner (6.1).
+- Nuvira (239 d x2): nail-condition claims (medical) -> never partner. Glossyboys (296 d), Polishey (170 d), Nuvriva (75 d), Lecdoa (59 d, recheck Jan 5): already drafted or logged.
+- Thinbi Liposomal NAD+ and Jiyu: pay AI-character pages (paid partnerships seen organically, not in the Ad Library search) -> note for the cast-page brand-deal plan; no draft until follower gates are met.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.
