@@ -8,7 +8,7 @@ Prints one line per scheduled/draft post from --from on (default: now), with the
   no off-platform pointer (D-077), paid plan called free, link or #ad in a feed post (D-109 B), Glow & Brow TikTok
   7 to 8 s only (D-125.4), Facebook feed = video (D-125.3), feed posts only 6 PM to 6 AM ET (D-125.2), more scheduled feed
   posts on a channel in one ET night than the cap (1 to Dec 27 under D-117, then 3 under D-109 C/D), TikTok #ad / affiliate /
-  comment-WORD offers (Part 6.4), and the same first line as a post sent on that channel in 7 days (D-021).
+  comment-WORD offers (Part 6.4), any Buffer error on the post, and the same first line as a post sent on that channel in 7 days (D-021).
   A channel that is not one of our 9 is listed and not judged.
 A flag is a lead for a human or seat to read, not a verdict: e.g. "reverse" in a bank-refund line is not a health claim.
 Marketing team posts are never edited, moved or deleted by Coastalkey (D-116 (2)); findings go to growth_room/handoff/.
@@ -47,7 +47,10 @@ def faults(n, sent, booked):
         hits = sorted({m.group(0) for m in re.finditer(r'#ad\b|affiliate|commission|link in bio|[Cc]omment\s+["\u201c]?[A-Z]{2,}\b', t)})
         if hits: out.append(f'TikTok {" / ".join(hits)} (Part 6.4: no #ad, affiliate, link in bio or comment-WORD offer)')
     if q.paid_plan_free(t): out.append('paid plan called free')
-    if page in ('MSL', 'GBL') and re.search(r'#ad\b|affiliate|https?://|amzn\.', t, re.I): out.append('link/#ad in feed (D-109 B)')
+    # D-123: the Tyndale NLT credit line on the Psalm Shorts carries an amzn.to link and needs no #ad (that exact line only)
+    feed = re.sub(r'To purchase an NLT Bible, please visit https://amzn\.to/\S+', '', t)
+    if page in ('MSL', 'GBL') and re.search(r'#ad\b|affiliate|https?://|amzn\.', feed, re.I): out.append('link/#ad in feed (D-109 B)')
+    if n.get('error'): out.append(f"Buffer error: {str(n['error'])[:120]}")  # GR10: the One Move posting-limit error was invisible to caption checks
     assets = n.get('assets') or []
     vids = [a for a in assets if a.get('type') == 'video']
     if page == 'GBL' and c == 'TT':

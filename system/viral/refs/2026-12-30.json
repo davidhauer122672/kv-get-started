@@ -139,7 +139,8 @@
    "interaction_ask": "comment the next deli food to make at home (tomorrow's recipe)",
    "compliance_check": "no protein-grams or 'healthier' line unless it is an approved fact (6.2); no cookbook, no link (D-109 B); CHICKEN is not a live keyword -> named-reward question (D-108.7); cooked chicken must reach a safe internal temperature (say 'bake until cooked through'); never their footage/face/voice; AI label on",
    "d076": "passes on counts",
-   "fit": "MSL 50+ (cooking step + money pain, no claim in ours)"
+   "fit": "MSL 50+ (cooking step + money pain, no claim in ours)",
+   "fact_check_1231": "cooked chicken loaf: say 'bake until cooked through' and, if a number is shown, 165°F in the centre (USDA FSIS safe minimum for poultry); 'lunch meat for the week' -> 'lunch for the next few days' or 'slice and freeze half', because USDA/FSIS keeps cooked poultry leftovers 3 to 4 days in the fridge; money pain stays price-free (no deli price, Part 6.1); no 'healthier than deli meat', nitrate or protein-gram line (6.1/6.2); CHICKEN not live -> named-reward question (D-108.7)"
   },
   {
    "id": "VH-1230-M2",
@@ -262,7 +263,8 @@
    "interaction_ask": "comment the next fruit to bake whole (tomorrow's recipe)",
    "compliance_check": "no fiber/health line (6.1); no book, no link (D-109 B); 'orange' is not a live keyword -> named-reward question; wash the oranges (food step); never their footage/face/voice; AI label on",
    "d076": "passes on counts",
-   "fit": "MSL 50+ (cooking step, no claim in ours)"
+   "fit": "MSL 50+ (cooking step, no claim in ours)",
+   "fact_check_1231": "the classic whole-orange cake simmers the whole oranges first to soften the peel and take out bitterness (RecipeTin Eats flourless orange cake and its Claudia Roden lineage); if our beats blend raw oranges, add 'thin-skinned oranges, washed' or show a simmer step, so the recipe works; no fiber, vitamin C or 'healthy cake' line (6.1/6.2); 'orange' not live -> named-reward question"
   }
  ],
  "shortfall": "GBL: 0 new organic packs (10th day running). No new 50+ brow/beauty reel in the 7-day ViralHunter feed passes D-076; TikTok 'brow stamp over 50' newest posts show 0-7 likes. GBL proof sits in ads (SPY-20261230-4 to -8: BrowPro 302 d, Mazenzo 57 d, Relaxrich 47 d, NaPurel 41 d, Prime Prometics 189 d). Keep using brow_selfie_tryon.json and the 2026-12-26 packs (VH-1226-G1/G2). MSL: 2 full packs (deli-meat loaf, whole-orange cake)."

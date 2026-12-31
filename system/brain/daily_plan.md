@@ -3711,3 +3711,13 @@ Follows per 1k: 0.0 on every page. Clicks per 1k: GBL FB 2.1, others 0. Keyword 
 **Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended by D-122).
 **Lessons:** 0 PROVEN, 1 REJECTED (MSL FB #ad food reels flat), 3 HELD (GBL IG brow-fix vs nail pen n=3 a side; MSL IG late-night food weaker; qac Buffer error field).
 **Proposals to the Decision Desk:** P-057 (GBL TikTok Part 6.4: the D-140 (1) hand-over was not taken up; 3 more posts sent, 4 still booked).
+
+## Improvement shift 2026-12-31 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:15 UTC, 58 min before start)
+Queue empty (`qa_check --queue` 0 items, Marketing team books the MSL/GBL feeds), so the checks ran on what is booked in Buffer (read only).
+1. Quality Gate (ck-qac-mgr): Buffer preflight for the nights of Dec 31 and Jan 1 -> `system/growth_room/handoff/GR11_buffer_preflight_dec31-jan1.md`. Night counts inside the cap; 0 Buffer errors. **3 more GBL TikTok nail-pen posts on Jan 1 break Part 6.4** (outside the D-140 / D-142 lists; the 3 Dec 31 ones from GR10 still booked); MSL YT calf-raise Short went out Dec 30 after last night's error, wall press-up rebooked Jan 1 7 PM; **3 identical "Partner knee lift" MSL YT drafts** for Dec 31 7 PM (D-112 (5) if more than one is scheduled); 6 GBL FB nail-pen posts repeat "Get your kit here" (D-021).
+2. Tool (ck-ops-sysadmin): `buffer_preflight.py` prints any Buffer error on a post (yesterday's candidate lesson, made a read-only check) and skips the D-123 NLT credit line in the feed-link check (tested: credit line alone passes, an added amzn.to/#ad still flags).
+3. Measurement (ck-ana-mgr): Windsor YouTube read after the quota reset (data to Dec 28) -> `system/metrics/raw/yt_2026-12-31.json`: toe raises 714 + 423 (Dec 27) then 195 + 164 (Dec 28); stand-up-without-hands 758 peak Dec 26, 68 by Dec 28; standing march 24 day 1 (+1 sub); Psalm 23 +6 subs; snack swaps 0-4 a day.
+4. Research Desk (ck-int-comp-mgr): formats_check --write (beauty 22, health_msl 46, health_cec 1, animated 0, transplant 6, nad_dfy 3, longform 0). Dedupe refs Dec 30: 2/2 KNOWN; 494 known reels.
+5. Fact check (ck-int-fact-checker): fact_check_1231 on VH-1230-M1/M2 (chicken loaf: cooked through / 165°F, "lunch for the week" -> next few days or freeze, USDA FSIS 3-4 days; orange cake: classic simmers whole oranges first, so raw-blend beats need thin-skinned washed oranges or a simmer step).
+Validation: qa_check --queue 0 items, 0 BLOCK; compendium in sync.
+For the evening review: 1 candidate lesson (ck-qac-mgr: preflight two nights ahead catches Part 6.4 posts the Desk lists miss). 0 credits.
