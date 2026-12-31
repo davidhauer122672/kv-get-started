@@ -36,3 +36,7 @@ Amazon links in the affiliate dashboard: 0 clicks and 0 sales, all time, data to
 
 **Dec 30:** followers 224 (+2 in a day, both on Mind & Sleep Facebook). Instagram views for 7 days 11,423, up from 9,032; the three brow duels added about 1,800 since the last read. Sales page: no view logged on Dec 29, the 3 views of
 Dec 28 are still not explained, so visits stay "unknown"; 0 checkout clicks. The Facebook numbers came from a copy about a day old.
+
+**Dec 31:** followers 233. The jump from 224 is Mind & Sleep YouTube: 17 on its public page, against 8 at the last count on Dec 25 (the reading tool was out of quota for five nights). Every other channel is flat. Instagram views for
+7 days 10,487, down from 11,423; half of viewers now skip in the first 3 seconds (50.7%, was 44.3%). Sales page: our test visits were counted, so the counter works, and no real visit was logged on Dec 29 or 30. The 7-day number stays
+"unknown" because of the unexplained views of Dec 27 and 28. 0 checkout clicks. The Facebook numbers came from a copy about a day old.

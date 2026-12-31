@@ -159,3 +159,31 @@ Dec 29 20:16 UTC. Lesson spaces: no new lesson; three first-sale posts and one 2
 Reels were seen as stills, without sound. No side-by-side reel in our niche passed both bars (3x and many comments) this week; on the first one most comments are likely the recipe keyword.
 **Rejected from the coaches:** an AI character saying it takes a product every morning; more benefit claims for a supplement; an age line spoken as the character's own.
 **Not known:** whether duels ever bring follows; whether the Stories bot will take the two rows added tonight.
+
+## Session 7, 2026-12-31
+**Studied:** 18 coach review videos (transcripts); the lesson intake had read the 5 newest, so all 23 since the last stamp are covered. Stamp for next time: after
+Dec 30 21:51 UTC. Lesson spaces: one new batch of long supplement scripts, already in SRC-028. ViralHunter: all 3,369 videos of the last 7 days, 390 at 3x or more with 15,000 views; 3 opened on Instagram.
+
+**Took from the coaches**
+1. The first line on screen should raise a question that only the caption answers.
+2. When one video does far better than the rest, make the next version of it at once. A page that does not repeat its own hit stalls.
+3. Shorter holds people. One long clip was sent back to be cut to about 15 seconds.
+4. "Read caption" goes in at about 6 to 8 seconds, not on the last frame.
+5. A before and after must be clearly different, and the words change at the cut.
+6. Rooms that look too perfect put people off. A plain, lived-in American home fits our viewers better.
+7. Open the Highlights before judging a page. It is one of the first things they check when followers do not come.
+
+**Took from our own numbers**
+8. YouTube is the one channel that grows: 8 to 17 subscribers in six days. Ten movement Shorts have about 6,600 views, and not one description names our free chair plan (GR11, board G24).
+9. Two brow duels passed 750 views and still brought 0 follows and 0 comments. Views are not the missing piece there.
+
+**3 viral references (ViralHunter views; likes, comments and sends read on Instagram Dec 31)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| lena.livewell.longevity, instagram.com/p/DhV54sLhxXx | 707,800 views, 15x normal, 2.2 comments per 1k (1,588), 5,116 sends, 6 days old, labeled AI | One chair, no gym, moving from the first frame, and an offer of the whole routine at the end. We already have that routine: the free chair plan. Ours: GR11 B | An AI person stating an age as her own; "stronger glutes, better balance" as a result; gym-style clothes and angle; the paid supplement line |
+| emmawellnessforher, instagram.com/p/DheYVTOtUwI | 64,700 views, 28.9x, 9.1 per 1k (591), 374 sends, 3 days old, labeled AI | Two people side by side, one showing something on the other; 2 to 3 words at a time with one in italics | The claim about armpits and a body link; a branded rub; "Comment YES" (it drives most of the comments) |
+| patricia_morgan52, instagram.com/p/DhiTR2xSeyy | 6.0M views, 296x, under 0.1 per 1k (343), 1 day old, no AI label seen | Only this: number tags over heads are understood in one second without sound | Everything else: the age-gap shock, the baby, the invented family, the cream in the pinned comment |
+**No swap or side-by-side reel for our viewers passed both bars this week** (3x and many comments). A caption search for swap, vs, instead and before/after gave 11 hits, mostly sales tips and anime.
+Reels were seen as stills, without sound.
+**Rejected from the coaches:** an AI character saying it takes a product every morning; an invented doctor in the family; leaving out the AI line; starting a new page after a slow month.
+**Not known:** whether Shorts viewers will open a channel link at all (test T7).
