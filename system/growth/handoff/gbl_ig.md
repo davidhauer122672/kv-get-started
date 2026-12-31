@@ -79,3 +79,9 @@ Re-use DhWrtmIOCX4 "Brows gone by lunch?" (16 s, 1,617 views / 10.2 s). Change o
 ## 2026-12-29 Decision Desk answer (G-20261229-GBL-IG-1, D-140 (2)): nail-pen vs brow mix (advice only; Coastalkey edits no team post)
 - Numbers: nail-pen IG 122 views / 4.1 s / 0 follows; FB 162 unique; TT 108 / 4.7% full. Brow Reels Dec 27-29 IG median 216; NYE brow duel 721 / 8.5 s. IG followers flat at 37 for 7 days; 4 of 6 IG bookings Dec 30-31 are nail-pen.
 - Desk answer: YES, keep at least 1 brow Reel per night on GBL IG Dec 30 - Jan 3 next to the nail-pen posts (a brow page needs a brow reason to follow, L-029). Target: IG >= 40 followers by Jan 5. Whether product posts belong in this feed at all stays David's open question (D-138 (3), blocked.md).
+
+## Growth Council approved Dec 29 (CEO T-03; written 2026-12-30 by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
+### Mix note for the Decision Desk (G-20261229-GBL-IG-1; no edit to any team post)
+Nail-pen vs brow, all 3 GBL feeds (numbers from the Dec 29 AURORA read): nail-pen IG Dhgb8w7RIX8 122 views / 4.1 s / 0 follows; FB 162 unique; TT 108 / 4.7% full. Brow Reels Dec 27-29 IG median 216; team NYE brow duel Dhgy0k4Nrt2 721 / 8.5 s. IG followers flat at 37 for 7 days; media_follows 0 on 18 posts. Buffer Dec 30-31 ET nights (read 2026-12-30 ~20:45 ET): the Dec 30 ET night on GBL IG (Dec 30 23:15, Dec 31 01:45 and 03:45 UTC) is 3 nail-pen posts and 0 brow Reels. Question for the Desk (10:13 PM ET): keep at least 1 brow Reel per night on GBL IG Dec 30-Jan 3? D-138 (3) stands; this is about the mix only. Target: IG >= 40 followers by Jan 5.
+### NYE comment ask, ready to use (G-20261229-GBL-IG-2; input only)
+For any NYE repost or Dec 31 night piece, replace "Team 1 or Team 2? Comment 1 or 2" with a memory ask: "What did your brows look like at your first New Year's party?" One ask per ending (L-005, L-013). Target: >= 3 comments and >= 700 views at 24 h.

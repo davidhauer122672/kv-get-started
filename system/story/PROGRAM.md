@@ -160,6 +160,12 @@ Day 11 (Dec 27) passed every check and was posted at 6:30 PM ET with no stills. 
   this file's Log (last David row today: DAVID_S1223), and (c) at its next-night start writes the +20 h panel views into those rows and saves
   system/metrics/david_fb_<date>.json (G-20261225-DAVID-FB-1). Counts only, no names. Target: rows for every Story day from Dec 27.
 
+### Panel 1 live-number gate (G-20261229-DAVID-FB-1, approved IN PART Dec 29 CEO T-03; written 2026-12-30) - HARD GATE from Thu Dec 31
+- The Story task does not render panel 1 unless it opens on a channel number re-read in Windsor THAT day (rounded down, channel named). No such
+  number = panel 1 is dropped and the hook moves to panel 2. Evidence: Day 11 (number first) avg 30 views/panel vs Day 12 (no number) avg 20 (-34%).
+- REJECTED part: the fixed corner tag "Day N · building 3 channels in public". David's Dec 29 text rule wins (words below him, 3-4 at most, outlined
+  letters, no banner, plate or corner block). Target: panel 1 >= 40 views final on Dec 31; 7 d net follows >= +6 for Dec 29-Jan 4.
+
 > **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens studio Google account (PRO). Confirm the account menu email before generating.
 David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
 David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.

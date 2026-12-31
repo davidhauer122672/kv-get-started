@@ -74,3 +74,6 @@ Evidence: 14-16 s two-sided = 5.53-6.26 s avg / 8.5-8.8% full vs 65-84 s explain
 
 ## Dec 21-28 line (G-20261228-MSL-TT-1, written 2026-12-29; hand-over line only, Brain change; input only)
 "Dec 21-28: 0 new followers on all 17 videos. Long posts (72-84 s) = 0% full watch, 52-75 reach. 14-16 s posts = 8.7-8.8% full watch, 129-182 reach. Brain duel 20 s = 197 reach, 11.0%. Your Dec 29-30 posts are 13.9-20.8 s: keep it there. Our lesson L-005: ask for a memory or story, not '1 or 2'; from Jan 6 the follow is the one on-screen ask (L-035)." If the team makes the MSL IG brain-duel card (msl_ig.md), its TikTok cut stays 18-20 s (L-023).
+
+## Growth Council approved Dec 29 (CEO T-03; written 2026-12-30 by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
+"Dec 28 night: food duel 8.0% full watch vs both tips 0%. Dec 22-29: 0 new followers on 17 videos, profile views 6 in 7 days. Your Dec 29-31 lengths (13.9-19.9 s) are right; put the food duel in your first slot each night and end on one on-screen ask, the follow (L-035 from Jan 6); the question goes in the caption." (G-20261229-MSL-TT-1)

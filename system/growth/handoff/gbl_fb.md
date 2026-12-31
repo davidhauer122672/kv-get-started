@@ -94,3 +94,10 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 ## Avatar check, nail-pen post (G-20261228-GBL-FB-2; read-only Chrome look, 2026-12-29 ~20:25 ET)
 - FB post 1448097148395695_122109617151583013 (reel 1937589980564187, Buffer 6b32d020308dc3a0c64808eb, 11.1 s), first 3 s: is a realistic AI character on screen? **NO.** Hands-only product demo (text "Gel nails from a PEN", "Cure with the light", "Hover the magnet"; one hand, nails, the pen), no face or character; overlay "#ad · AI-generated video" and the shop link in the caption. D-125 (3) asks for an avatar video on every FB feed post, so this one does not meet it. For the Desk with G-20261228-GBL-IG-2 (D-138 (3) already ruled on #ad/link/hours); Coastalkey edits nothing.
 - Dec 30 03:45 UTC booking (...ef6, 10.5 s): not live yet; next Chrome run inside 6 PM-6 AM ET after it posts.
+
+## Growth Council approved Dec 29 (CEO T-03; written 2026-12-30 by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
+### First-3-s character check (G-20261229-GBL-FB-1; read-only Chrome look, 2026-12-30 ~20:40 ET)
+- 122109645471583013 (reel 1188271233787251, NYE "Glitter Glue VS Clear Gel"): 3-D eyebrow characters (GBL_A01 look), no realistic person.
+- 122109948117583013 (reel 2261552114714637, "Kitchen VS Brow Scissors"): 3-D eyebrow characters.
+- Dec 30 01:45 UTC booking "Brows dry and frizzy this winter?" (Buffer 6b32d18a61da62bb5d345c66, reel 2398031247665732, 10.0 s, "Harsh Toner VS Oil"): 3-D eyebrow characters; 62 reach / 68 impr, 0 reactions at the Buffer read. Its FB caption carries "#ad" and the nail-pen shop link (D-138 (3) flag, report only).
+- Ruling in force: David answered "yes" on Dec 29 2026 9:52 PM ET to eyebrow characters on Facebook (Compendium D-125 item 15), so all 3 are allowed looks. No 2-D cartoon seen. For the Desk: no action needed on the look.

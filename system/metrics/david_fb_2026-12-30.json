@@ -1,0 +1,45 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "COMPASS nightly read, read-only Chrome, 2026-12-30 ~20:50-21:05 ET (own tab, closed after)",
+  "item": "G-20261229-DAVID-FB-4; G-20261229-DAVID-FB-5; G-20261228-DAVID-FB-3",
+  "note": "Counts only. identity: David Hauer (Creator Dashboard / profile header, 824 followers); nothing posted, liked, edited or accepted; only sidebar links, the Stars/Subscriptions menu items and the date dropdown (view filter) were clicked. 7 d = Dec 23-29 via the date dropdown. 28 d = Dec 2-29 (default view). Story views read from Views > Recent posts (the Insights 'Stories' tab shows 0 / 'Not enough data' for profile Stories, so it is not a source). Day 14 read ~1 h after posting, not final.",
+  "date": "2026-12-30",
+  "identity_check": "David Hauer (824 followers)",
+  "followers_total": 824,
+  "views_28d": 1652,
+  "views_28d_change": "+411%",
+  "three_second_views_28d": 15,
+  "views_7d": 730,
+  "views_7d_change": "+43% vs previous 7 days",
+  "views_prior_7d_derived": 510,
+  "three_second_views_7d": 6,
+  "three_second_views_7d_change": "-25%",
+  "one_minute_views_7d": 0,
+  "follows_7d": 24,
+  "follows_7d_change": "+9% vs previous 7 days",
+  "unfollows_7d": 21,
+  "net_follows_7d": 3,
+  "non_follower_view_share_7d": 0.638,
+  "views_by_type_7d": {"link": 0.366, "photo": 0.223, "text": 0.171, "other": 0.150, "reel": 0.090},
+  "story_frame_views": {
+    "day14_dec30_1947": 3,
+    "day13_dec29_2120": 44,
+    "day12_1836": 15, "day12_1833": 17, "day12_1831": 28,
+    "dec27_1831": 23,
+    "read_at": "Day 14 ~+1 h (not final); Day 13 ~+23.5 h (near final, single panel); Day 12 final"
+  },
+  "monetization": {
+    "content_monetization": "Not yet eligible: Invite only",
+    "stars": "Not yet eligible: 2 of 3 criteria met (eligible country: met; 500 followers: met; 500 followers for 30 consecutive days: 16 days shown)",
+    "subscriptions": "Not yet eligible: 2 of 3 criteria met (18+: met; eligible country: met; audience: 5,000 followers needed, 824 now)",
+    "branded_content_tag": "Access shown (green check)",
+    "earnings": "not read"
+  },
+  "profile_audit": {
+    "pinned_post": "Dec 13 text post: AI content studio, names Mind & Sleep Lab, Glow & Brow Lab, Calm Evening Club, IG handles; no retired topic",
+    "featured": "no Featured section shown on the profile",
+    "intro_bio": "retired topic: construction PM, FL RE sales associate with a commercial real estate firm, CAM, 'Open to projects'",
+    "intro_details": "retired topic: workplace line names the commercial real estate firm; links show glowandbrowlab / mindandsleep.lab",
+    "work_entry": "retired topic: Real Estate Sales Associate at the commercial real estate firm, 2022-present"
+  }
+}

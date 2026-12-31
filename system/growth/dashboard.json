@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-30T01:32:42+00:00",
+ "updated": "2026-12-31T01:30:13+00:00",
  "channels": [
   {
    "agent": "cg-msl-ig",
    "channel": "Mind & Sleep Lab Instagram",
    "followers": 90,
-   "views_7d": 3746,
-   "views_prev_7d": 8728,
-   "top_post": "Fridge raid at 11 PM? (realistic) 1,231 views"
+   "views_7d": 4107,
+   "views_prev_7d": 7777,
+   "top_post": "Fridge raid at 11 PM? 1,231 views"
   },
   {
    "agent": "cg-msl-ig",
    "channel": "Mind & Sleep Lab Facebook",
-   "followers": 80,
-   "views_7d": 2543,
-   "views_prev_7d": 12792,
+   "followers": 81,
+   "views_7d": 2682,
+   "views_prev_7d": 12630,
    "top_post": "Can't settle at night? 312 viewers"
   },
   {
    "agent": "cg-msl-ig",
    "channel": "Mind & Sleep Lab TikTok",
    "followers": 2,
-   "views_7d": 1582,
-   "views_prev_7d": 2515,
+   "views_7d": 1515,
+   "views_prev_7d": 2322,
    "top_post": "Your 10 PM snack, swapped 182 reach, 8.8% full"
   },
   {
    "agent": "cg-msl-ig",
    "channel": "Mind & Sleep Lab YouTube",
    "followers": null,
-   "views_7d": 3802,
-   "views_prev_7d": 4211,
-   "top_post": "sit-to-stand Short 1,330 views"
+   "views_7d": 3983,
+   "views_prev_7d": 3986,
+   "top_post": "sit-to-stand Short 1,352 views (Buffer)"
   },
   {
    "agent": "cg-gbl-ig",
    "channel": "Glow & Brow Lab Instagram",
    "followers": 37,
-   "views_7d": 5931,
-   "views_prev_7d": 23870,
-   "top_post": "DhO3YEYTabz 1,723 views"
+   "views_7d": 7753,
+   "views_prev_7d": 20804,
+   "top_post": "DhWrtmIOCX4 Brows gone by lunch? 1,617 views"
   },
   {
    "agent": "cg-gbl-ig",
    "channel": "Glow & Brow Lab Facebook",
    "followers": 5,
-   "views_7d": 4596,
-   "views_prev_7d": 2867,
-   "top_post": "Brows gone by lunch? 3,152 impressions"
+   "views_7d": 4990,
+   "views_prev_7d": 2534,
+   "top_post": "Brows gone by lunch? 3,152 impr / 2,543 unique"
   },
   {
    "agent": "cg-gbl-ig",
    "channel": "Glow & Brow Lab TikTok",
    "followers": 0,
-   "views_7d": 1554,
-   "views_prev_7d": 3940,
+   "views_7d": 1535,
+   "views_prev_7d": 3484,
    "top_post": "7724068374736538894 7.6 s 204 views, 23.7% full"
   },
   {
@@ -67,11 +67,11 @@
   },
   {
    "agent": "cg-cec-fb",
-   "channel": "Calm Evening Club Facebook",
+   "channel": "Calm Evening Club Facebook (The Catch After 50)",
    "followers": 1,
-   "views_7d": 94,
-   "views_prev_7d": 276,
-   "top_post": "You owe taxes... 19.6 s 38 unique viewers"
+   "views_7d": 115,
+   "views_prev_7d": 274,
+   "top_post": "You owe taxes... 19.6 s 38 viewers"
   },
   {
    "agent": "cg-cec-fb",
@@ -79,169 +79,145 @@
    "followers": 0,
    "views_7d": 0,
    "views_prev_7d": 0,
-   "top_post": "Dec 17 post 114 views"
+   "top_post": null
   },
   {
    "agent": "cg-david-fb",
-   "channel": "David Hauer Facebook",
-   "followers": 821,
-   "views_7d": 714,
-   "views_prev_7d": 621,
-   "top_post": "Day 11 Story panel 1 38 views"
+   "channel": "David Hauer Facebook profile",
+   "followers": 824,
+   "views_7d": 730,
+   "views_prev_7d": null,
+   "top_post": "Day 13 Story panel 44 views at ~23.5 h"
   }
  ],
  "proposals": [
   {
-   "id": "G-20261229-CEC-FB-1",
+   "id": "G-20261230-CEC-FB-1",
    "agent": "cg-cec-fb",
-   "lane": "GROWTH (BOLD, measurement)",
-   "action": "Add the 36.2 s avatar video 6b30b07feecc05c0d3d73331 (sent Dec 30 01:03 UTC) to the launch read with its own +24/+48/+72 h anchors (Dec 31 ~01:05, Jan 1 ~01:05, Jan 2 ~01:05 UTC): unique viewers, shares (Buffer), comments, follows; read it beside the 12.1 s package-text video due 24 h earlier in its",
-   "target": "first share on the Page; stretch 100 unique viewers + 2 shares on it at +72 h (pair best is 38)",
+   "lane": "DEVELOPMENT (BOLD, measurement)",
+   "action": "Start one running tally in handoff/cec_fb.md that splits every Catch FB video by its closing ask: SHARE close (\"Share this with someone...\" 7.6 s; \"Send this to someone you love\" 36.2 s) vs QUESTION/FOLLOW close (\"Has anyone called you?\" 19.6 s; \"What did your text say? Follow...\" 12.1 s; \"Who would",
+   "target": "tally live by Jan 2 ~01:05 UTC; first share or comment by Jan 3",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-CEC-FB-2",
+   "id": "G-20261230-CEC-FB-2",
    "agent": "cg-cec-fb",
-   "lane": "DEVELOPMENT (measurement)",
-   "action": "Write the gift-card pair +72 h verdict as one line at Dec 30 ~20:30 UTC in handoff/cec_fb.md: viewers, impr, shares, comments, follows vs day-0 (1 follower, 273 impr / 7 d), and mark the 7.6 s vs 19.6 s lead \"still a lead\" (1 post a side, under 200 viewers) unless D-131 is met",
-   "target": "verdict line logged on time; stretch none (the pair has stalled)",
+   "lane": "GROWTH (measurement)",
+   "action": "Add the 12.3 s \"Grandma, I'm in trouble\" video (Buffer 6b31be5931208f43e1caee80, dueAt 2027-01-02 00:00 UTC) to the launch read with its own anchors counted from its real sentAt: +24 h ~Jan 3 00:05, +48 h ~Jan 4 00:05, +72 h ~Jan 5 00:05 UTC; and fix the 12.1 s video's anchors from its sentAt Dec 31",
+   "target": "every read on time; one video > 38 viewers at +72 h",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-CEC-FB-3",
+   "id": "G-20261230-CEC-FB-3",
    "agent": "cg-cec-fb",
-   "lane": "BRAND & IMAGE (input)",
-   "action": "One Decision Desk item (10:13 PM ET): confirm the Page's visible name; if it still reads \"Calm Evening Club\" while every post is \"The Catch After 50\", route a rename to David as an account change (D-125, \"Only spending, deletions and account changes go to David\"); no Coastalkey run renames anything",
-   "target": "name confirmed by Jan 2; stretch: name matches the show before the Jan 2 video",
-   "status": "BRAIN-OK (Desk check only; any rename is an account change = David's, D-131)"
+   "lane": "GROWTH (input)",
+   "action": "One Decision Desk line (10:13 PM ET) for the Marketing team, input only: \"Catch FB Page: nothing scheduled in the Dec 31 6 PM-6 AM ET window, and nothing after Jan 2 00:00 UTC. Rule 6 asks the next 48 h filled plus 2 checked spares. Last 7 d: 4 Catch videos, 91 viewers, 0 shares, page impr 115 vs 27",
+   "target": "team answers by Jan 1; a Catch video every evening Jan 1-4",
+   "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-DAVID-FB-1",
+   "id": "G-20261230-DAVID-FB-1",
    "agent": "cg-david-fb",
-   "lane": "GROWTH (BOLD)",
-   "action": "Make a live channel number in panel 1 a hard gate, not a preference. The Story task does not render panel 1 unless it opens on a number re-read in Windsor that day (rounded down, channel named). With no number, the hook moves to panel 2 and panel 1 is dropped. Start a fixed corner tag \"Day N · build",
-   "target": null,
+   "lane": "BRAND & IMAGE (BOLD)",
+   "action": "Decision Desk card for David with before/after text (before-text to system/ops/before_edit/): (a) replace the intro bio with \"Building 3 AI-made channels in public: Mind & Sleep Lab · Glow & Brow Lab · Calm Evening Club\" (93 characters, inside the 101 limit); (b) Work entry: David picks one of hide ",
+   "target": "0 retired-topic items on the profile by Jan 6; net follows >= +6 Dec 31-Jan 6",
+   "status": "BRAIN-OK DAVID-ONLY"
+  },
+  {
+   "id": "G-20261230-DAVID-FB-2",
+   "agent": "cg-david-fb",
+   "lane": "GROWTH",
+   "action": "Make \"one panel a day\" the Story standard for Dec 31-Jan 3 (4 posts) and grade it against the 3-panel days: one avatar video panel, the live number first (FB-1 gate), one channel, one follow ask. Grade per Story at +24 h from Views > Recent posts",
+   "target": "each Dec 31-Jan 3 Story >= 40 views at 24 h; average >= 30",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-DAVID-FB-2",
+   "id": "G-20261230-DAVID-FB-3",
    "agent": "cg-david-fb",
    "lane": "GROWTH (measurement)",
-   "action": "Day 13 check. By ~20:30 ET there was no Dec 29 Story in Recent posts and no PROGRAM.md line. The CEO checks the \"Post Tuesday's My Story\" run log tonight. If it skipped (a check failed or no good video, which the rule allows), the reason goes into PROGRAM.md as \"Day 13 skipped: <reason>\". If it post",
-   "target": null,
+   "action": "Fix the Story data source in the PROGRAM.md logging rule (G-20261228-DAVID-FB-3): read Story views only from Creator Dashboard > Insights > Views > Recent posts at +24 h, never from the Insights \"Stories\" tab, which shows 0 and \"Not enough data\" for profile Stories",
+   "target": "every Story row from Dec 31 carries a real +24 h number",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-DAVID-FB-3",
-   "agent": "cg-david-fb",
-   "lane": "DEVELOPMENT",
-   "action": "Put each week's best checked Story panel on the feed as one public Reel on David's profile, Sat Jan 2 between 6 PM and 6 AM ET (exact time, AI label, the same file that passed the motion, sound and video checks). Use the Dec 30 or Dec 31 panel with the most views, with a caption naming the channel a",
-   "target": null,
-   "status": "BRAIN-OK DAVID-ONLY (a new public feed Reel on David's own profile is outside the D-133 Story program: executive call)"
-  },
-  {
-   "id": "G-20261229-DAVID-FB-4",
+   "id": "G-20261230-DAVID-FB-4",
    "agent": "cg-david-fb",
    "lane": "REVENUE",
-   "action": "Read-only monetization check at the next COMPASS read. Open Creator Dashboard > Monetization / Earnings and record which programs show as eligible or ineligible and why (Stars, Subscriptions, Content Monetization), counts only. No sign-up, no settings, no terms accepted. Any enrollment goes to David",
-   "target": null,
-   "status": "BRAIN-OK (read-only; any sign-up = David)"
-  },
-  {
-   "id": "G-20261229-DAVID-FB-5",
-   "agent": "cg-david-fb",
-   "lane": "BRAND & IMAGE",
-   "action": "Do the carried read-only profile audit (Dec 27 FB-2) first in the Dec 30 COMPASS read, before the dashboard. Record what the pin, Featured, intro and Work entry show, and list every item that still shows a retired topic (real estate, brokerage, construction). Route any change through the Decision De",
-   "target": null,
-   "status": "BRAIN-OK (read-only audit; any profile change DAVID-ONLY) (the change step is tagged DAVID-ONLY: account change on David's profile)"
-  },
-  {
-   "id": "G-20261229-GBL-IG-1",
-   "agent": "cg-gbl-ig",
-   "lane": "REVENUE + BRAND & IMAGE (BOLD)",
-   "action": "Mix note for the Decision Desk (10:13 PM ET) and one dated block in handoff/gbl_ig.md, no edit to any team post: a side-by-side of nail-pen vs brow results on all 3 GBL feeds, and one question for the Desk: keep at least 1 brow Reel per night on GBL IG Dec 30-Jan 3. Numbers: nail-pen IG 122 views / ",
-   "target": null,
-   "status": "BRAIN-OK (Desk note only; D-138 (3) stands; Coastalkey edits no team post)"
-  },
-  {
-   "id": "G-20261229-GBL-IG-2",
-   "agent": "cg-gbl-ig",
-   "lane": "GROWTH",
-   "action": "Ready-to-use ask for the team's NYE file (input only): replace \"Team 1 or Team 2? Comment 1 or 2\" with a memory ask, \"What did your brows look like at your first New Year's party?\", and keep one ask per ending. Add it to handoff/gbl_ig.md for any NYE repost or Dec 31 night piece.",
-   "target": null,
-   "status": "BRAIN-OK (team input only)"
-  },
-  {
-   "id": "G-20261229-GBL-FB-1",
-   "agent": "cg-gbl-ig",
-   "lane": "BRAND & IMAGE (check)",
-   "action": "Next evening Chrome run, read-only inside 6 PM-6 AM ET: watch the first 3 s of FB posts 122109645471583013 (NYE \"Brow Habit duel\", 13 impr) and 122109948117583013 (\"Brows in a rush\" duel) and the Dec 30 01:45 UTC booking \"Brows dry and frizzy this winter?\". One question each: realistic AI character,",
-   "target": null,
-   "status": "BRAIN-OK (read-only, 6 PM-6 AM ET; 3-D eyebrow characters are not allowed on Facebook, D-137)"
-  },
-  {
-   "id": "G-20261229-GBL-TT-1",
-   "agent": "cg-gbl-ig",
-   "lane": "GROWTH (measurement fix)",
-   "action": "Correct the TikTok baseline in handoff/gbl_tt.md: filter tiktok_organic by account \"Glow & Brow Lab\" (_000-WMx5nqwnqDpq02_sGKZGR_VHbcTSEeX). Write GBL-only views Dec 22-28 1,554 vs Dec 15-21 3,940, and mark the Dec 28 report's 4,354 / 9,059 as all-account sums.",
-   "target": null,
+   "action": "Stars clock: COMPASS re-reads the Stars page (read only) on Jan 13-15; if it shows 3 of 3, the Decision Desk sends David one card \"Stars is open; sign up?\" Until then nothing to do. Note for the FB-3 Reel decision: Stars pays on on-demand video, live and Reels, not Stories, so Stars income needs a f",
+   "target": "Stars 3 of 3 re-read Jan 13-15",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-GBL-TT-2",
+   "id": "G-20261230-GBL-IG-1",
    "agent": "cg-gbl-ig",
-   "lane": "DEVELOPMENT",
-   "action": "0-credit end fix on v/GBL_W21_TT8_recut.mp4 (7.7 s) before the team uses it: cover or cut the burned \"Part 10: comment 1 or 2\" ask and the \"cartoon characters\" label; end on one follow ask on screen (\"Follow for a 10-second brow fix every day\"), the question goes in the caption; keep the AI label wo",
-   "target": null,
-   "status": "BRAIN-CHANGE: 0 credits; remove the \"cartoon characters\" label and the \"comment 1 or 2\" ask but keep an AI-generated label on screen; re-run video_check + no-cartoon frame check; team input only, no Coastalkey posting"
+   "lane": "GROWTH (BOLD)",
+   "action": "Desk follow-up tonight (10:13 PM ET), no edit to any team post: D-140 (2) is unmet on 2 nights; hand the Marketing team two ready brow pieces they already own for the Dec 31 and Jan 1 ET nights on IG: their unbooked 7.7 s TikTok brow duels 6b313bfcbecfa98201875d4f (\"Still washing with bar soap?\", De",
+   "target": ">= 1 brow Reel per night on GBL IG; >= 600 views at 24 h each; IG >= 40 followers by Jan 5",
+   "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-MSL-IG-1",
+   "id": "G-20261230-GBL-IG-2",
+   "agent": "cg-gbl-ig",
+   "lane": "DEVELOPMENT",
+   "action": "Go card, team input only, no Coastalkey render: \"2026 brows vs 2027 brows\" duel in the 3-D eyebrow look (GBL_A01 characters, allowed on IG, FB and TT). Frame 1: two eyebrow characters, left tag \"2026\" (over-plucked, hard dark line), right \"2027\" (soft, brushed up). Visible change every 3-4 s: tweeze",
+   "target": ">= 1,000 IG views at 48 h, >= 8 s avg watch, >= 3 comments, >= 2 follows",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261230-GBL-FB-1",
+   "agent": "cg-gbl-ig",
+   "lane": "REVENUE + BRAND & IMAGE (flag)",
+   "action": "One line for the Decision Desk and the 4:41 AM Buffer audit, Coastalkey edits nothing: every GBL FB nail-pen post carries the raw link shop.solaecosmetics.com/nails-mindandsleeplab, a Mind & Sleep Lab tracking slug on the Glow & Brow Lab Page. Sales from GBL FB will be counted as MSL. 5 more such po",
+   "target": "logged at the Desk tonight; GBL FB link credits GBL, not MSL",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261230-GBL-TT-1",
+   "agent": "cg-gbl-ig",
+   "lane": "GROWTH + compliance (flag)",
+   "action": "Status line for the 4:41 AM Buffer audit (report only, the posts come from David's own chats): D-140 (1) hand-over is not acted on. 5 scheduled GBL TT nail-pen posts still carry \"#ad\", \"I earn a commission\" and Comment \"PEN\": 6b32d18ebea3262700076028 (Dec 31 01:45), 6b32d18c26472f34b885dc8e (Dec 31 ",
+   "target": "0 GBL TikTok posts with #ad or a comment keyword after Dec 31 6 AM ET; re-cut booked by Jan 1",
+   "status": "BRAIN-OK"
+  },
+  {
+   "id": "G-20261230-MSL-IG-1",
    "agent": "cg-msl-ig",
    "lane": "GROWTH (BOLD)",
-   "action": "hand-over to the Marketing team (advice only): make the 7 PM ET Instagram slot a realistic night-food duel every night Dec 30 ET to Jan 5, numbered \"Night Swap 1/7 ... 7/7\", same table, real food, line down the middle, a hand adding one item every 2 s (L-037), 15-20 s, ends on the good side (L-006),",
-   "target": ">= 500 views per duel, IG followers 90 -> 100 by Jan 6, follows per 1,000 views >= 1.5 (now ~0); stretch 1,000 views each",
-   "status": "BRAIN-OK (advice to the team; no #ad or link in the feed caption, D-109 B / D-138 (3))"
+   "action": "hand-over to the Marketing team (advice only): one realistic night-food go card from today's top MSL spy item SPY-20261230-1 (\"Stop paying deli prices\", 6,662 comments / 4,495 sends in 2 days): labeled AI host Linda in our own kitchen, frame 1 = a store snack box next to a tray of homemade banana-oa",
+   "target": ">= 800 views and >= 5 comments in 72 h; >= 2.5 follows / 1k views",
+   "status": "BRAIN-CHANGE: host must be locked MSL cast (Joan or Ray, Part 5), not Linda; hook without any price wording (Part 6.1, no prices): e.g. \"Skip the 10 PM snack box.\"; structure only from SPY-20261230-1,"
   },
   {
-   "id": "G-20261229-MSL-IG-2",
+   "id": "G-20261230-MSL-IG-2",
    "agent": "cg-msl-ig",
-   "lane": "DEVELOPMENT",
-   "action": "one realistic go card answering spy SPY-20261229-1/-2 (takeout-at-home \"one cupboard secret\", 4,381 and 2,182 comments): labeled AI couple ~60 (Ray + Marisol) in our own kitchen, frame 1 = takeout bag on one side, the pot on the other; \"Ordering takeout at 9 PM? Make this lighter bowl first.\" 4 beat",
-   "target": ">= 800 IG views and >= 3 comments in 72 h",
-   "status": "BRAIN-CHANGE: go card to the team as input only, no Coastalkey render (P-040 / D-119 (2)); our own words, structure only from the spy refs (Part 6.5); no health claims"
+   "lane": "GROWTH (measurement + craft line)",
+   "action": "one dated line in handoff/msl_ig.md: \"Food vs tips on IG, 2 of 2: Dec 28 503 vs 31 / 10; Dec 29 117 vs 23 (+25 h). Night Swap has not started; Dec 31 and Jan 1 hold no duel. When it starts: swap 'Team 1 or Team 2? Comment 1 or 2' for a memory ask (L-005), e.g. 'What did you raid the fridge for as a ",
+   "target": "Night Swap 1/7 live by Jan 1 ET; >= 300 views per duel",
+   "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-MSL-FB-1",
-   "agent": "cg-msl-ig",
-   "lane": "REVENUE / BRAND (compliance flag, read-only)",
-   "action": "to the Digital CEO's 4:41 AM Buffer audit (not David): after the D-138 (3) note, tonight's FB \"#ad Fridge calling your name at 11 PM?\" (Buffer due Dec 30 00:00 UTC, sent) again carries the raw Amazon affiliate URL and the IG twin carries \"#ad\" + magnesium line. Ask the audit to re-send the D-138 (3)",
-   "target": "0 MSL feed captions with an affiliate URL or #ad from Dec 31 ET",
-   "status": "BRAIN-OK (flag only; Coastalkey edits nothing)"
-  },
-  {
-   "id": "G-20261229-MSL-FB-2",
+   "id": "G-20261230-MSL-FB-1",
    "agent": "cg-msl-ig",
    "lane": "GROWTH (measurement)",
-   "action": "at +24 h read tonight's FB food duel (URL in caption) and log one line in handoff/msl_fb.md: \"Dec 28 FB: realistic food duel 69 vs tips 190 / 110; IG same video 503. Brain duels on FB Dec 19-20: 5,116 / 4,815. Next FB duel: no link in the caption, and the brain look if the team has it (D-137).\" Targ",
-   "target": "line written; next link-free FB duel >= 250 viewers (team median)",
+   "action": "at +24 h read the Dec 31 ET 7 PM FB \"Same man, two mornings\" (Ray, 12.1 s side-by-side, now a draft) if the team sends it, against that night's tip, and log one line in handoff/msl_fb.md for L-030 (side-by-side with a realistic character vs presenter). Target: handoff/msl_fb.md by Jan 2 noon ET",
+   "target": ">= 250 viewers; line logged by Jan 2 noon ET",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-MSL-TT-1",
+   "id": "G-20261230-MSL-TT-1",
    "agent": "cg-msl-ig",
    "lane": "GROWTH (hand-over line)",
-   "action": "add one dated line to handoff/msl_tt.md: \"Dec 28 night: food duel 8.0% full watch vs both tips 0%. Dec 22-29: 0 new followers on 17 videos, profile views 6 in 7 days. Your Dec 29-31 lengths (13.9-19.9 s) are right; put the food duel in your first slot each night and end on one on-screen ask, the fol",
-   "target": "first TT follower from a video by Jan 4; full watch >= 8% on every duel",
+   "action": "one dated line in handoff/msl_tt.md: \"Dec 29 night: food duel 98 views / 10.3% full watch vs tip 69 / 1.75%. Dec 28 duel only 21 reach. 0 new followers on 19 videos Dec 23-30; profile views 5 in 7 days. Your next MSL TT slot with food is a Jan 2 draft ('11 PM and the fridge is calling'); a food comp",
+   "target": "first TikTok follower from a video by Jan 4",
    "status": "BRAIN-OK"
   },
   {
-   "id": "G-20261229-MSL-YT-1",
+   "id": "G-20261230-MSL-YT-1",
    "agent": "cg-msl-ig",
    "lane": "GROWTH (flag, read-only)",
-   "action": "to the Digital CEO's 4:41 AM Buffer audit: the one-move Short \"Can you do 5 slow wall press-ups?\" (9.4 s) is still a draft past its 7 PM ET Dec 29 time, and \"Can you rise up slowly 5 times?\" (calf raises, Dec 30 7 PM ET) shows Buffer's \"over this channel's daily posting limit\" error. Ask the audit t",
-   "target": "one one-move Short sent each evening Dec 30-Jan 1; each >= 400 views in 72 h",
-   "status": "BRAIN-OK (flag only; Psalms videos untouched)"
+   "action": "to the Digital CEO's 4:41 AM Buffer audit (not David): the Dec 31 7 PM ET YT slot (Jan 1 00:00 UTC) holds three drafts with the same \"Partner knee lift\" text and nothing scheduled. Ask the audit to get one of them into that slot if the channel limit allows. Delete nothing (deletion is David's); do n",
+   "target": "one one-move Short each evening Dec 31-Jan 2, each >= 400 views in 72 h",
+   "status": "BRAIN-OK"
   }
  ]
 }
