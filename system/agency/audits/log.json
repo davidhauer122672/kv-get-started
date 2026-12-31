@@ -118,7 +118,8 @@
    "fix": "Replace account addresses with labels such as \"RT inbox\" where no script needs them, after checking which runs read them. Old versions stay in the history, so also tell David.",
    "owner": "ck-ops-lead",
    "due": "2026-12-30",
-   "reply": "Desk 2026-12-27: P-052 approved and applied (contact_cleanup.py --check: 0 lines; mailbox names in CEO logs also replaced). au-system re-checks and closes."
+   "reply": "Desk 2026-12-27: P-052 approved and applied (contact_cleanup.py --check: 0 lines; mailbox names in CEO logs also replaced). au-system re-checks and closes.",
+   "closed": "2026-12-30, contact_cleanup.py --check 0 lines after relabelling 6 lines the CEO briefs/log had re-added Dec 29-30; cause step changed (CEO_CHARTER labels-only line, nightly --check in the Desk) (Desk, D-142 (5))"
   },
   {
    "date": "2026-12-27",

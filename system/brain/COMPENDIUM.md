@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.22, 2026-12-30) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.23, 2026-12-30) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -402,7 +402,7 @@ starts #ad, carries the doctor line and the FDA line, ends with the education li
 | GBL | RADIANT | 7-day glow checklist + disclosed NAD+ link | live (EverSell, tested Dec 8) |
 | GBL | HAIRLINE | 7-day hairline checklist + disclosed Solae hairline powder link | EverSell trigger on (Dec 8); live in qa_check after DM test |
 | GBL | NAILPEN | 7-day easy nails checklist + disclosed Solae nail pen link | EverSell trigger on (Dec 8); live in qa_check after DM test |
-| GBL | PEN (Marketing team word) | DM agent only: once, the Solae Cat Eye Nail Pen link + "#ad, affiliate link" (D-138 (2)); whole-word match only | not a Coastalkey keyword: not in KEYWORDS_LIVE, never offered in Coastalkey copy; the team's nail-pen posts ask for it |
+| GBL | PEN (Marketing team word) | DM agent only: once, the Solae Cat Eye Nail Pen link + "#ad, affiliate link" (D-138 (2)); whole-word match only | not a Coastalkey keyword: not in KEYWORDS_LIVE, never offered in Coastalkey copy, except one GBL Instagram reply to a comment that already says PEN: "Thanks for asking! Send us a message that says PEN and we'll reply with the link. #ad, affiliate link" (once per person, D-142 (2)); the team's nail-pen posts ask for it |
 | CEC | UNWIND | calm evening checklist + disclosed magnesium link | PAUSED Dec 22 (D-116 (3)): Page is Calm Evening Club again, UNWIND still paused; not offered; Meta toggle paused by T-16 |
 | MSL | STRONG | free 5-Minute Strength Routine, then (on YES) the disclosed ArtNaturals Creatine Gummies link | live (EverSell, Instagram; D-085) |
 Checklist standard (D-031, SRC-006): every keyword checklist is named in the MAGIC shape (number + interval + goal + who,
@@ -617,6 +617,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.23 | 2026-12-30 | D-142: Decision Desk Dec 30 night: P-057 GBL TikTok Part 6.4 second time (blocked.md line for David + ORDERS block for the nail pen launch chats, no Buffer edit); Part 8 PEN row: one Instagram reply line to a comment that already says PEN; D-140 (2) closed as declined; contact-details fault re-closed (labels only in CEO logs) | Digital CEO (D-110) |
 | 3.22 | 2026-12-30 | D-141: SRC-027 daily intake; lesson spaces quiet; 4 new coach watch items (same numbers in every scene, hook reads as one sentence, then-and-now age hook, outfit-colour double-down) in ck-community-coach-rules 1d; no rule or production change | Brain (D-105) |
 | 3.21 | 2026-12-29 | D-140: Decision Desk Dec 29 night: P-056 GBL TikTok nail-pen captions vs Part 6.4 (hand-over block, no Buffer edit); GBL IG keep >= 1 brow Reel per night Dec 30 - Jan 3 (advice); DAVID-FB-3 feed Reel on David's profile and CEC Page rename -> blocked.md (David's); SRC-026 CEO answers | Digital CEO (D-110) |
 | 3.20 | 2026-12-29 | D-139: SRC-026 daily intake; Solae Cat Eye Nail Pen beat sheets (ck-beauty-product-styles), product-swap prompts and quick fixes (ck-genjutsu-craft), coach watch list 1d (ck-community-coach-rules) | Brain (D-105) |

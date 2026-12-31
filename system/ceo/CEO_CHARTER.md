@@ -44,3 +44,6 @@ decides and what stays with David, in plain words: `system/ceo/AUDIT.md`. Findin
 ## Escalation format (what David receives)
 `ESCALATION <date> <MONEY|CREDENTIAL|EXECUTIVE> | what | why now | options (A/B/C) | CEO recommendation | deadline`
 Logged in system/ceo/decision_log.md with David's answer.
+
+## Public repository (D-142, Dec 30 2026)
+Briefs, logs and reports name accounts by label only (studio Google account, owner inbox, RT inbox), never by address or phone number. The Decision Desk runs `python3 system/ceo/proposals/contact_cleanup.py --check` every night and relabels with `--apply` if it finds any.

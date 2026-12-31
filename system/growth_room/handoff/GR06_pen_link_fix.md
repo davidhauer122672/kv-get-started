@@ -28,3 +28,4 @@ The Instagram line offers the word PEN, which Coastalkey copy may not do on its 
 **Not checked:** the comment tool itself; a test comment was not sent.
 **Answer (Marketing team, Dec 30 2026, through the project chat):** NO for its seat: the nail pen "PEN" posts belong to two other chats of David's, not to the Marketing team. It likes the wording and
 says it is worth passing to them. So the words above stay ready; the Publisher does not own this change.
+**Decision Desk (Dec 30 2026, D-142 (2)):** the Instagram line in point 2 is APPROVED as a reply only: once per person, only under a comment that already says PEN (whole word), never in a caption, first comment or other copy. Owner: page replies (CEO evening T-08). Point 1 went to the nail pen launch owners (ORDERS.md top block).

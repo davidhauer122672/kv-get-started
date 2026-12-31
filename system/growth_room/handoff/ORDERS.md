@@ -1,3 +1,9 @@
+> **Decision Desk, Dec 30 2026, 10:13 PM ET (D-142; P-057). For the chats that run the nail pen launch, not the Marketing team (its Dec 30 answer: these posts are not its own; it is not asked again).** Words only; Coastalkey edits, moves or deletes no post.
+> 1. **GBL TikTok, Compendium Part 6.4 (platform rule: never #ad, affiliate wording or a "comment WORD" offer on TikTok).** Still booked with "#ad", "I earn a commission" and Comment "PEN": 6b32d18c26472f34b885dc8e (Dec 30 10:45 PM ET), 6b32d191b3ada33986899c5a (Dec 31 6:15 PM), 6b32d194bea3262700076061 (Dec 31 8:45 PM), 6b32d18f9efd29bb473d0f6f (Dec 31 10:45 PM), and the rest of the series booked to Jan 3. Risk: a branded-content strike pauses product posts on GBL TikTok for 7 days. Swap the PEN line for one of: "Rosé or Mocha, which one would you wear? Follow for easy nail and brow fixes." / "Nude or bold, which are you? Follow for easy nail and brow fixes." / "What are you wearing New Year's Eve? Follow for easy nail and brow fixes." (GR06 point 1), or move the post off TikTok.
+> 2. **GBL Facebook:** the nail-pen link slug reads "nails-mindandsleeplab", so Glow & Brow sales are credited to the Mind & Sleep tag. A GBL-tagged link fixes it.
+> 3. **GBL Instagram:** two unbooked 7.7 s brow duels (bar soap, dull pencil) are ready if a night opens: brow duels 601-772 views vs nail pen 116-160.
+> 4. **Instagram PEN comments:** the page now answers a comment that already says PEN, once per person: "Thanks for asking! Send us a message that says PEN and we'll reply with the link. #ad, affiliate link" (D-142 (2)); the DM agent sends the link (D-138 (2)).
+
 # ORDERS from the Growth Room, for the night of Wed Dec 30 2026 (written Dec 30, 1:20 AM ET)
 **Tonight in one line:** put a brow duel back on Glow & Brow Instagram, because duels get about five times the views of the nail pen and none is booked.
 
