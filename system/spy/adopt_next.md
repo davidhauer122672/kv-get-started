@@ -24,6 +24,13 @@ The agents work inside runs that already exist; none posts or starts by itself.
 ## Live ideas
 0. **MSL TikTok, "2026 me or 2027 me?"**: MADE Dec 30 by the Marketing team (11.5 s), planned for Dec 31, 7:00 PM ET. Do not make a second one. Shot list removed: parts overlapped the paid plan.
    Proof of the pattern: herdigitalmaya "walking into 2027", 1.2M views, over 99 times usual (Dec 29).
+0p. **MSL TikTok, "Only got 5 minutes?"** (added Dec 30 by the trend watch, 11/12, last day Jan 13). 12 to 15 s, Joan, label "Joan · AI character", realistic avatar.
+   Frame 1: Joan in her kitchen twists a kitchen timer to 5 minutes, kettle on. Then one visible change every 3 s: heel raises holding the counter, counter push-ups,
+   slow sit-to-stand from a kitchen chair, arm circles; last shot: kettle clicks off as the timer rings, loops to the timer.
+   Captions: "Only got 5 minutes?" / "Set a timer" / "Heels up" / "Counter push" / "Sit, stand" / "Still counts".
+   Ask: "Which would you do first? Comment 1 (heel raises) or 2 (counter push-ups)". Habit only: no pain, weight, strength or age claims; no product or link.
+   Proof: ariel.lee.glow "some days my workout lasts five minutes" 2.5M views, over 99 times usual, 1 day old on Dec 30 (Instagram, Ad);
+   graceliangwellness same pattern 81.6K, 3.0 times usual, 2 days old (ViralHunter). Pattern only: not their living room, TV workout, dog or lines.
 1. **MSL TikTok, "Tired by 3pm?"** (was 0; added Dec 28, last day Jan 11). 10 to 14 s, Joan, label "Joan · AI character", realistic avatar.
    Frame 1: Joan slumped at the kitchen table, clock on 3:00. Then one visible change every 3 s: water poured, curtains opened to daylight,
    a short walk out the door, phone face-down. Last shot: Joan upright under the same clock, loops.
