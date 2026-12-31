@@ -76,12 +76,15 @@ Write briefs only for the themes above. Do not write Build Smart, Property Playb
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
 ### Spy briefs for the Story (ck-spy, Dec 30 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
-- CEO T-11 pick for Wed Dec 30 (Day 14, theme "one win"; set Dec 29 21:4x ET): use system/story/FORMATS.md row Wed Dec 30, format I "Guess the number"
-  (water window, phone in hand, white linen camp shirt): "Guess how many people watched one of my pages' videos this week." The number is Glow & Brow Lab
-  Facebook "Brows gone by lunch?" plays, re-read in Windsor facebook_organic that day and rounded down (panel-1 live-number gate, G-20261229-DAVID-FB-1);
-  with no readable number, drop panel 1 and open on the "why it worked" panel. Close: "Follow Glow & Brow Lab." David's Dec 29 text rule wins over the
-  older Wed brief below: no serif banner, no corner tag; one line at a time, 3-4 words, below David, outlined letters, no box. No health claim, no offer
-  card, no paid plan, no real estate. Spare hook if the guess format fails a check: SPY-20261229-6 (three stacked number cards, below the subject).
+- CEO T-11 pick for Thu Dec 31 (Day 15, theme "one tool"; set Dec 30 21:5x ET): FORMATS.md row Thu Dec 31, format C "Over the shoulder"
+  (desk, camera behind David, laptop screen readable; soft coral short-sleeve linen, cream chinos), hook shape SPY-20261230-3:
+  "How one Mind & Sleep Lab video gets made while I sleep." Panel-1 live-number gate (hard from today): open on one Mind & Sleep Lab
+  number re-read in Windsor that day and rounded down (e.g. Instagram views of the newest food duel, or "90 followers"), channel named;
+  no readable number = drop panel 1 and open on the screen inset. Inset: the night's checklist on the real schedule (spy brief -> script ->
+  AI render -> label check), no third-party handle legible. Do NOT open with Wednesday's answer (already given in Day 14's panel).
+  Close: "Follow Mind & Sleep Lab." David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box, no banner, no corner tag.
+  Never copy the gab.10x '$30,000/month' banner or any money promise; no health claim, no offer card, no paid plan, no real estate.
+  Spare if a check fails: SPY-20261228-6 "Claude reads about 3,700 viral videos ... the one list I read" (re-read that day's count: 10,381 on Dec 30).
 - SPY-20261230-1 (Wed Dec 30 spare, if the CEO pick above fails both checks; or a later "one hook technique" day): "The most-commented video I saw today
   opened with four words: 'Stop paying deli prices.' Money first, proof in her hands by second three. That's the shape we use." Then name ONE channel
   (Mind & Sleep Lab Facebook) and one follow ask. Say "over 6,000 comments" (their number, live IG Dec 30); no health claim, no number of ours unless
