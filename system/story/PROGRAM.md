@@ -112,6 +112,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
+| Jan 1 (posted 6:20 PM ET; 1 panel, Public, AI label on) | light gray short-sleeve henley, white linen trousers | silver, white face, navy strap | beach house living room, on a linen sofa behind an empty wood coffee table |
 | Dec 31 (posted 8:02 PM ET; 1 panel, Public, AI label on) | coral short-sleeve linen shirt, cream chinos | gold, cream face, tan strap | home office, over the shoulder at an oak table, laptop open |
 | Dec 30 (posted 7:47 PM ET; 1 panel, Public, AI label on) | white linen camp shirt, light stone shorts | steel bracelet, white face | waterfront kitchen, standing behind a pale stone counter |
 | Dec 29 (posted 9:20 PM ET from the chat session, after the day's decision card went unanswered; 1 panel, Public, AI label on) | pale green linen shirt, light shorts | silver, blue face | water-view home office |
@@ -457,6 +458,14 @@ on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
   birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
   Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
 
+- Jan 1 18:20 ET: Day 16 posted (Fri; "one video taken apart"; format D "Teardown"; 1 panel, 13.6 s). Live Story opened afterwards: Public, "AI content"
+  label, unmuted with audio; Day 15 still beside it at 22 h with 18 viewers (New Year's Eve; Day 13 had 32 at 22 h). The ring never went blank.
+  Line: "18,000 views in two weeks on Glow and Brow Lab. Here's a new one, taken apart. First line: a problem. Next, a close-up of moving hands.
+  Last, one easy question. Follow Glow and Brow Lab on Instagram." (18,053 views on the 32 posts since Dec 20; 37 followers at post; Windsor 18:03 ET.)
+  Changed from the CEO pick: the clip is "Second brow always thicker?" (real-looking, not posted yet); "Brows gone by lunch?" exists as furry characters,
+  which My Story does not show. Flow: 10 credits, 466 left.
+  Lessons: (1) film him at one side of a plain wall: a tall clip window (404 px wide) fits beside his head without touching him at a zoom of 1.15 or less.
+  (2) Show the clip from the first frame. (3) The transcriber can skip a sentence after a cut: transcribe that part alone before calling it a fault.
 - Dec 31 20:02 ET: Day 15 posted (Thu; "one tool"; format C "Over the shoulder"; 1 panel, 13.2 s). Live Story opened afterwards: this one card
   only, Public, "AI content" label, unmuted with audio. Line: "Mind and Sleep Lab has over 130 posts. I filmed none of them. Here's one tool I
   use: Google Flow. Type one scene, it films eight seconds, like this one. Follow Mind and Sleep Lab." (134 posts on Instagram, Windsor 18:03 ET.)
