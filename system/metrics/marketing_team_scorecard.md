@@ -202,3 +202,22 @@ Tally (adding Dec 28 24 h verdicts: +1 OVER, +2 NEAR, +7 UNDER/FAIL): 10 OVER / 
 | Dec 29 18:03 | MKT_MSL_PS1229_YO | Short (Psalm story) | MSL YT | 4 | - | - | ~27 | - | FAIL |
 | Dec 30 18:15-20:48 | MKT_GBL_PP1230, MKT_GBL_MC1230, MKT_MSL_BW1230, MKT_MSL_SF1230, MKT_MSL_MS1230_YO, MKT_MSL_CR1230_YO | reels/Shorts | MSL/GBL | 0-116 | - | - | 1-3 | - | too young; GBL TT PP/MC carry #ad + commission + Comment PEN (Part 6.4) |
 Tally (adding Dec 29 24 h verdicts: +2 OVER, +1 NEAR, +2 RISING under bar, +7 UNDER/FAIL): 12 OVER / 16 NEAR / 54 UNDER; every OVER a reel. GBL IG brow-fix reels 730 / 772 / 754 vs nail-pen #ad reels 122 / 160 / 116 (n=3 a side).
+
+
+## Read 2026-12-31 (evening review 21:13 ET; Buffer includeMetrics ~02:20 UTC Jan 1, Windsor IG/FB 14-day with tonight's posts present)
+| posted (ET) | code | format | channel | views | avg watch s | follows | age h | bar | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 28 20:30 | MKT_MSL_HP1228 | reel (#ad Home from the party) | MSL IG / FB / TT | **503** / 70 / 21 | 6.2 / - / - | - | ~73 | 409 / 230 | **IG OVER holds (1.23x)** (3-day) |
+| Dec 28 19:30 | MKT_GBL_NY1228 | reel (NYE brows) | GBL IG / FB / TT | **731** / 14 / 6 | 8.5 / - / - | - | ~74 | 1,536 / 176 | IG UNDER (0.48x bar, 4.1x page median) (3-day) |
+| Dec 28 19:04 | MKT_MSL_WU1228 | reel (Woke up at 3 AM) | MSL IG / FB / TT | 31 / 199 / 70 | 4.3 / - / - | - | ~74 | 409 / 230 | FB NEAR (0.87x) (3-day) |
+| Dec 28 16:10 | MKT_GBL_PN1228 | reel (nail pen, #ad) | GBL IG / FB / TT | 122 / 164 / 108 | 4.1 / - / - | - | ~77 | 1,536 / 176 | FB NEAR (0.93x); IG FAIL (3-day) |
+| Dec 28 22:15 | MKT_MSL_P31228 | reel (Pick three) | MSL IG / FB | 10 / 111 | 2.5 / - | - | ~71 | 409 / 230 | UNDER (3-day) |
+| Dec 30 22:45 | MKT_GBL_WO1230 | reel (Petal pen, #ad) | GBL IG / FB / TT | 144 / **138** / 64 | 3.9 / - / 2.9 | - | ~23 | 1,536 / 176 | FB NEAR (0.78x); IG FAIL |
+| Dec 30 19:03 | MKT_MSL_BW1230 | reel (Big glass of water) | MSL IG / FB / TT | 8 / 170 / 55 | 0.9 / - / 2.6 | - | ~26 | 409 / 230 | FB UNDER (0.74x); IG FAIL |
+| Dec 30 22:15 | MKT_MSL_DA1230 | carousel / post (Sleep diary visit page) | MSL IG / FB / TT | 0 / 138 / 65 | - | 0 | ~23 | 409 / 230 | FB UNDER (0.60x); IG FAIL |
+| Dec 30 20:45 | MKT_GBL_MC1230 | reel (Mocha pen, #ad) | GBL IG / FB / TT | 121 / 86 / 56 | 3.7 / - / 2.2 | - | ~25 | 1,536 / 176 | FAIL / UNDER |
+| Dec 30 18:15 | MKT_GBL_PP1230 | reel (Pearl pen, #ad) | GBL IG / FB / TT | 122 / 48 / 73 | 3.7 / - / 2.7 | - | ~27 | 1,536 / 176 | FAIL |
+| Dec 30 20:45 | MKT_MSL_SF1230 | reel (Standing at the fridge) | MSL IG / FB / TT | 46 / 27 / 57 | 5.1 / - / 1.7 | - | ~25 | 409 / 230 | FAIL |
+| Dec 30 18:03 / 19:04 | MKT_MSL_MS1230_YO, MKT_MSL_CR1230_YO | Shorts (Marta story, calf raises) | MSL YT | 4 / 21 | - | - | ~26 | - | FAIL |
+| Dec 31 18:04-20:48 | MKT_GBL_CP1231, MKT_GBL_SN1231, MKT_MSL_MO1231, MKT_MSL_WY1231, MKT_MSL_JK1231_YO, MKT_MSL_PK1231_YO | reels/Shorts | MSL/GBL | 0-113 | - | - | 1-3 | - | too young; GBL TT CP/SN carry #ad + commission + Comment PEN (Part 6.4) |
+Tally (adding Dec 30 24 h verdicts: +0 OVER, +1 NEAR, +7 UNDER/FAIL): 12 OVER / 17 NEAR / 61 UNDER; every OVER a reel. GBL IG: 0 brow reels Dec 30-31; 5 nail-pen reels at 121-162 views (median 122) vs 6 brow reels Dec 27-30 at 116-773 (median ~474).

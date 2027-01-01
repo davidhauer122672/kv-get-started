@@ -398,3 +398,18 @@ WATCH (not a lesson)
 - 2026-12-30 · D-140 (1) hand-over not taken up: 3 more GBL TikTok nail-pen posts went out with #ad, "I earn a commission" and Comment PEN (Dec 29 10:45 PM, Dec 30 6:15 PM and 8:45 PM ET); 1 more booked tonight 10:45 PM, 3 on Dec 31 (GR10) -> P-057.
 - 2026-12-30 · MSL TT late-night snack reel 7.0 s avg watch (best MSL TT watch in the last week); views 86.
 - 2026-12-30 · Higgsfield 0.33 unchanged. Keyword comments 0 (20th day); keyword DMs 0 (dm_log 20:25); clicks GBL FB 1.
+
+## Evening review 2026-12-31 (21:13 ET; Windsor IG/FB 14-day (tonight's posts present), TikTok 14-day (per-video views 0 = data gap, 14th night), YouTube unreadable at 21:15 ET (Windsor daily quota used up, 6th evening), Buffer for 84 posts)
+PROVEN
+- (none tonight)
+HELD
+- 2026-12-31 · (ck-ana-analyst) GBL IG brow reels vs nail-pen #ad reels: now 6 brow reels (Dec 27-29: 116, 141, 216, 731, 773, 755; 2,732 views, ~455 a post) vs 5 nail-pen reels (Dec 28-30: 122, 162, 122, 121, 144; 671 views, ~134 a post), 3.4x. The 4-a-side mark is met, but the posts were read at different ages (23-98 h), and D-131 step 4 asks for the same age; nail-pen reels flatten by 24 h on this page, so the gap should hold. Stays HELD tonight; re-read all 11 at 72 h+ on Jan 2 and promote to lessons.json if brow still leads by 2x or more. Note the 3 early brow reels (116-216) were single-tip reels; the 3 strong ones are the 1-or-2 duel captions, so the lead may be the duel caption rather than the brow topic alone.
+- 2026-12-31 · MSL IG late-night food reels (HELD Dec 29-30): no new late-night food reel on MSL IG tonight beyond 'Standing at the fridge' (diary tip, 46); stays 3 of 4 over the bar. HELD.
+- 2026-12-31 · (ck-qac-mgr) read each booked post's Buffer error field in the preflight: 0 Buffer errors in the 84 sent posts tonight; no second sighting. HELD as process.
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2026-12-31 · No follower drop; every channel net 0 (4th day running with 0 follows per 1k on every page).
+- 2026-12-31 · MSL IG 'Sleep diary visit page' carousel 0 views at ~23 h while its FB post drew 138: the free-page carousel again fails on IG (P-014 family).
+- 2026-12-31 · Windsor YouTube quota used up at 21:15 ET, 6th evening -> P-058 (use the 03:13 ET read).
+- 2026-12-31 · Higgsfield 0.33 unchanged. Keyword comments 0 (21st day); keyword DMs 0 (dm_log 20:25); clicks 0 on every page.
