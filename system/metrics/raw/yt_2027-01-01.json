@@ -1,0 +1,111 @@
+{
+ "read": "2027-01-01 08:19 UTC, Windsor youtube last_7dT (improvement shift, after the quota reset); YouTube Analytics data ends Dec 29 (2-3 day lag)",
+ "note": "Mind & Sleep Lab rows with >= 20 views only; Gadget Garage and the 'David Hauer' channel rows (not Coastalkey channels, D-114 / D-133) left out. Dec 29: Psalm 121 4 views, Psalm 92 2; every snack-swap Short 0-4 views a day. Toe raises fell 876 (Dec 27) -> 359 (Dec 28) -> 91 (Dec 29); standing march is the only Short that grew day 2 (24 -> 39). No Dec 29 subscriber gain.",
+ "rows": [
+  {
+   "date": "2026-12-26",
+   "title": "Can you stand up without your hands? Easy move after 50",
+   "views": 758,
+   "subs_gained": 2,
+   "avg_view_s": 27.3
+  },
+  {
+   "date": "2026-12-26",
+   "title": "The Shepherd Who Went Back for One Lamb | Psalm 23",
+   "views": 101,
+   "subs_gained": 4,
+   "avg_view_s": 27.6
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Hate crunches? Try this slow high plank after 50",
+   "views": 112,
+   "subs_gained": 0,
+   "avg_view_s": 20.6
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Can you lift your toes 10 times? Toe raises after 50",
+   "views": 712,
+   "subs_gained": 0,
+   "avg_view_s": 15.6
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Toe raises after 50: count with me (10 reps)",
+   "views": 421,
+   "subs_gained": 0,
+   "avg_view_s": 14.9
+  },
+  {
+   "date": "2026-12-27",
+   "title": "The Shepherd Who Went Back for One Lamb | Psalm 23",
+   "views": 187,
+   "subs_gained": 2,
+   "avg_view_s": 34.2
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Can you stand up without your hands? Easy move after 50",
+   "views": 173,
+   "subs_gained": 1,
+   "avg_view_s": 16.6
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Toe raises after 50: count with me (10 reps)",
+   "views": 195,
+   "subs_gained": 0,
+   "avg_view_s": 20.6
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Can you lift your toes 10 times? Toe raises after 50",
+   "views": 164,
+   "subs_gained": 0,
+   "avg_view_s": 12.4
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Can you stand up without your hands? Easy move after 50",
+   "views": 68,
+   "subs_gained": 0,
+   "avg_view_s": 20.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "The Shepherd Who Went Back for One Lamb | Psalm 23",
+   "views": 39,
+   "subs_gained": 0,
+   "avg_view_s": 43.3
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Can you march slowly for 8 steps? Standing march after 50",
+   "views": 24,
+   "subs_gained": 1,
+   "avg_view_s": 12.0
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Can you lift your toes 10 times? Toe raises after 50",
+   "views": 89,
+   "subs_gained": 0,
+   "avg_view_s": 11.5
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Can you march slowly for 8 steps? Standing march after 50",
+   "views": 39,
+   "subs_gained": 0,
+   "avg_view_s": 12.9
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Can you stand up without your hands? Easy move after 50",
+   "views": 22,
+   "subs_gained": 0,
+   "avg_view_s": 13.3
+  }
+ ]
+}

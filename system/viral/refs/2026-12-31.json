@@ -86,7 +86,8 @@
    "tier": "PROMISING",
    "interaction_score": 11451,
    "is_per_1k": 45.1,
-   "comments_per_1k": 2.5
+   "comments_per_1k": 2.5,
+   "fact_check_0101": "age label = the cast sheet, not a new number: Linda is 60 (Part 5), so the on-screen label reads 60, never '61', and never a spoken or caption age (D-112 (1)); RADIANT is off the GBL IG feed (D-112 (9)) and a glow checklist does not match a brow routine (coach rule 13) -> 'Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist' (live, reward named, D-108.7); no 'look younger' or age-reversal line (6.1), the street reaction stays a scene; length: reference is 169 s and only sampled, so this is a PROMISING structure lead, not a D-100 one-to-one recreate, until the full script is read"
   }
  ],
  "MSL": [
@@ -173,7 +174,8 @@
    "tier": "TOP",
    "interaction_score": 94966,
    "is_per_1k": 37.6,
-   "comments_per_1k": 0.15
+   "comments_per_1k": 0.15,
+   "fact_check_0101": "cast: Dee is Glow & Brow Lab cast, not MSL (Part 5) -> Joan (58) or Linda (60); the pinned top line is an AI age label ('Joan, 58 - AI character'), never first-person 'I'm 61' (D-112 (1) spoken/caption age gate; ages only as on-screen labels, and the number is the locked cast age); 'always tired by 3pm' -> 'Now I feel like myself again' is a feeling line, fine as a scene; it may not credit a product or promise energy (6.1); backing for the habit itself: regular exercise raises feelings of energy and lowers fatigue (Puetz, O'Connor & Dishman 2006, Psychological Bulletin 132(6):866-876, meta-analysis of 70 trials); STRONG is live (free 5-Minute Strength Routine) but its DM turns to the creatine gummy on YES, so the caption stays product-free (D-109 B); the reference's 'Comment ENERGY' and the Thinbi NAD+ ad are not copied"
   },
   {
    "id": "IG-1231-M2",
@@ -290,7 +292,8 @@
    "tier": "PROMISING",
    "interaction_score": 59030,
    "is_per_1k": null,
-   "comments_per_1k": null
+   "comments_per_1k": null,
+   "fact_check_0101": "numbers checked against NIH ODS fact sheets: half a cup of raw red pepper 95 mg vitamin C vs a medium orange 70 mg (true; say 'half a cup of red pepper', not 'half a pepper'); pumpkin seeds 1 oz roasted 156 mg magnesium (37% DV) - 'more than most magnesium supplements' is NOT supportable (supplements commonly carry 100-400 mg), use 'a small handful has about a third of a day's magnesium' or drop; Brazil nut: 1 oz (6-8 nuts) 544 mcg selenium, so one nut (~68-91 mcg) covers the 55 mcg RDA - keep it to ONE nut and add 'not a handful' (upper limit 400 mcg a day); molasses iron line too vague to check (which 'three servings'?) -> drop; 'supplements are hardly absorbed' and 'which is why they feel exhausted' are claims -> never copied (6.1); the price comparison goes (Part 6.1 no prices, a 'costs less than a bottle' line is a price claim); FOOD is not live -> named-reward question; hedge every line (D-055: hedged, fact-checked food facts only)"
   }
  ],
  "shortfall": "GBL: 1 pack (kendallhayesbeauty, format only: 169 s ad, sampled at 8/20/40/80/150 s, the full script was not read). diet.xperts '10 Foods for Strong, Shiny Nails' (6.6M VH views, 520 comments) not opened - open before using. thebrowlune BROWS reel (146 comments in 1 day) still below D-076."

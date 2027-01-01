@@ -63,9 +63,12 @@ def faults(n, sent, booked):
     if 6 <= h < 18: out.append(f'due {due.astimezone(ET):%H:%M} ET, outside 6 PM-6 AM (D-125.2)')
     cap = 1 if night(due) <= D117_END else 3  # D-117: 1 a night to Dec 27; then D-109 C/D: 3 a day per channel
     if n['status'] == 'scheduled' and booked.get((n['channelId'], night(due)), 0) > cap: out.append(f'{cap + 1}+ scheduled feed posts on this channel tonight')
-    for s in sent:
-        if s['channelId'] == n['channelId'] and first(s.get('text')) == first(t) and timedelta(0) < due - ts(s['dueAt']) <= timedelta(days=7):
-            out.append(f'same first line as sent {s["id"]} within 7 days')
+    # D-021: one flag per post, newest match named (Jan 1 2027: 8 matches printed 8 near-identical flags per GBL FB post)
+    same = sorted((s for s in sent if s['channelId'] == n['channelId'] and first(s.get('text')) == first(t)
+                   and timedelta(0) < due - ts(s['dueAt']) <= timedelta(days=7)), key=lambda s: s['dueAt'])
+    if same:
+        more = f' (+{len(same) - 1} more)' if len(same) > 1 else ''
+        out.append(f'same first line as sent {same[-1]["id"]}{more} within 7 days (D-021)')
     return page, c, out
 
 def main(argv):

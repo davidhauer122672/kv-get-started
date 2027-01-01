@@ -3735,3 +3735,13 @@ Follows per 1k: 0.0 on every page. Clicks per 1k: 0 on every page (Buffer FB cli
 **Lessons:** 0 PROVEN, 0 REJECTED, 3 HELD (GBL IG brow vs nail pen now 6 vs 5 posts but read at different ages, re-read at matched age; MSL IG late-night food; qac Buffer error field).
 **Proposals to the Decision Desk:** P-058 (evening review takes MSL/NT YouTube from the 03:13 ET improvement-shift read, yt_<date>.json).
 
+
+## Improvement shift 2027-01-01 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:25 UTC, 51 min before start)
+Queue empty (`qa_check --queue` 0 items, Marketing team books the MSL/GBL feeds), so the checks ran on what is booked in Buffer (read only).
+1. Quality Gate (ck-qac-mgr): Buffer preflight for the nights of Jan 1 and Jan 2 -> `system/growth_room/handoff/GR13_buffer_preflight_jan1-2.md`. Night counts inside the cap; 0 Buffer errors. **3 more GBL TikTok nail-pen posts on Jan 2 break Part 6.4** (no follow line; the 3 Jan 1 ones from GR11 still booked); 6 GBL FB nail-pen posts repeat "Get your kit here" (sent 8 times in 7 days, D-021); MSL wall press-up passes on IG/FB/TT/YT.
+2. Tool (ck-ops-sysadmin): `buffer_preflight.py` prints one D-021 flag per post (newest match + count) instead of one per match; same 10 posts flagged.
+3. Measurement (ck-ana-mgr): Windsor YouTube read after the quota reset (data to Dec 29) -> `system/metrics/raw/yt_2027-01-01.json` for tonight's evening review (D-144 (1)): toe raises 876 -> 359 -> 91 (Dec 27-29); standing march 24 -> 39; stand-up 22 by Dec 29; Psalm 23 +6 subs Dec 26-27; 0 subs Dec 29.
+4. Research Desk (ck-int-comp-mgr): formats_check --write (beauty 22, health_msl 46, health_cec 1, animated 0, transplant 6, nad_dfy 3, longform 0). Dedupe refs Dec 31: 3/3 KNOWN; 497 known reels.
+5. Fact check (ck-int-fact-checker): fact_check_0101 on VH-1231-G1 / VH-1231-M1 / IG-1231-M2 (cast ages 60 / 58 not "61"; Dee is GBL cast; AI age label not "I'm 61"; BROWS not RADIANT on GBL IG; NIH ODS numbers for pepper / pumpkin seeds / Brazil nut; "more than supplements", molasses and price lines out).
+Validation: qa_check --queue 0 items, 0 BLOCK; compendium in sync.
+For the evening review: 1 candidate lesson (ck-int-fact-checker: check every our_version age label against cast.md). 0 credits.
