@@ -187,3 +187,27 @@ Dec 30 21:51 UTC. Lesson spaces: one new batch of long supplement scripts, alrea
 Reels were seen as stills, without sound.
 **Rejected from the coaches:** an AI character saying it takes a product every morning; an invented doctor in the family; leaving out the AI line; starting a new page after a slow month.
 **Not known:** whether Shorts viewers will open a channel link at all (test T7).
+
+## Session 8, 2027-01-01
+**Studied:** the 11 coach review videos of Dec 31 that the lesson intake had not opened (transcripts); it read the other 5, so all are covered. Stamp for next time: after Dec 31 19:45 UTC. Three coach notes had no video and were not read.
+Lesson spaces: nothing newer than Dec 31 04:14 UTC, which is already in the library. ViralHunter: 3,705 videos of the last 7 days, 396 at 3x or more with 15,000 views; 3 opened on Instagram.
+
+**Took from the coaches** (mostly repeats; the work they see is fine and the fixes are small)
+1. A clip that breaks at the end gets cut, not remade.
+2. Name the exact moment in the hook. An hour of the day is clearer than "after lunch", which sounds like a food problem. Our "Tired by 3pm?" already does this.
+3. Key words stay together on one line, without icons or brackets around them.
+
+**Took from our own numbers**
+4. We kept our best subject on one channel. Movement has about 6,750 views on YouTube, and the Marketing team's finished videos have not run on the page's other feeds since Dec 23; those feeds are empty from Jan 2 (GR12, T8).
+5. The offer must fit the video. Tonight's wall exercise offers a sleep page.
+6. New Year jokes did not travel: 15 and 46 views. The one with a clear clock contrast lost far fewer viewers at the start.
+
+**3 viral references (ViralHunter views; likes, comments and sends read on Instagram Jan 1; all three labeled AI)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| mayabryant.wellness, instagram.com/p/Dhh25hzuYDj | 46,000 views, 3.3x normal, 565 comments (about 12 per 1k), 693 sends, 3 days old | Food falling into the bowl in the first frame, one word at a time in italics; a store item made plainly at home. Fourth hit of this shape | The recipe keyword, which drives nearly all comments and which we cannot answer; raw chicken; "follow me first". One viewer noticed the slices did not match the loaf: our pictures must match from shot to shot |
+| kati.magyar.glow, instagram.com/p/DhiU_wGsWNJ | 24,000 views, 6.4x, 171 comments (about 7 per 1k), only 13 sends, 3 days old | A grown woman laughing at herself in her own kitchen, full body, and a real question at the end. No keyword needed for the comments. Ours: GR12 C | The age line as her own; the outfit; the supplement line at the end |
+| agelessangelaglow, instagram.com/p/Dhgodr7hJdv | 79,000 views, 10x, 515 comments (about 6 per 1k), 561 sends, 4 days old | Simple floor and home moves still climb for women over 50, which backs T8 | A result promised in 21 days; the belly before and after picture; the supplement keyword; 20 or more words on screen |
+**No swap or side-by-side reel for our viewers passed both bars again** (third session in a row). GR12 C joins the self-joke to a side-by-side as our own test.
+Reels were seen as stills, without sound. Comment counts are newer than the view counts, so the rates are a little high.
+**Not known:** whether movement works outside YouTube; why the Highlights step is skipped.

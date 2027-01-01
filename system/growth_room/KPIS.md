@@ -40,3 +40,6 @@ Dec 28 are still not explained, so visits stay "unknown"; 0 checkout clicks. The
 **Dec 31:** followers 233. The jump from 224 is Mind & Sleep YouTube: 17 on its public page, against 8 at the last count on Dec 25 (the reading tool was out of quota for five nights). Every other channel is flat. Instagram views for
 7 days 10,487, down from 11,423; half of viewers now skip in the first 3 seconds (50.7%, was 44.3%). Sales page: our test visits were counted, so the counter works, and no real visit was logged on Dec 29 or 30. The 7-day number stays
 "unknown" because of the unexplained views of Dec 27 and 28. 0 checkout clicks. The Facebook numbers came from a copy about a day old.
+
+**Jan 1:** followers 234 (+1: Mind & Sleep Facebook 82). YouTube 17 on its public page, the same as a day ago. Instagram views for 7 days 8,015, down from 10,487: the strong duels of Christmas week are leaving the window and no new duel ran. 55.5% now skip in the
+first 3 seconds (was 50.7%). One reel of 29 reached 1,000 views. Sales page: no real visit logged Dec 29 to Jan 1; only our own test visits. The 7-day number stays "unknown" because of the unexplained views of Dec 27 and 28. 0 checkout clicks. Facebook numbers came from a copy about a day old.
