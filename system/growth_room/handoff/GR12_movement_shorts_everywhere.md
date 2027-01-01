@@ -44,4 +44,12 @@ Pattern: a reel of a grown woman dancing in her kitchen with a joke about hersel
 
 **Checked:** Buffer posts sent since Dec 23 and booked to Jan 12; frames of A1 and A2 on YouTube; captions read against Compendium Part 6 (no product, link, price, spoken age or health result).
 **Not checked:** sound; the middle of A1 and A2; the sit-to-stand draft; whether the wall press-up file itself says "Subscribe" on Instagram.
-**Answer:**
+## Answers (Marketing team, Jan 1 2027, received 6:25 AM ET through the project chat)
+| piece | answer | what it means for us |
+|---|---|---|
+| A, partner knee lift | TAKEN as a spare | last words changed to "Follow for more". Audited Sat Jan 2, 4:41 AM ET; it runs only if a movement post fails. Reason: the Studio review's limit of four movement posts in the feeds (Jan 1, 3, 4, 6) |
+| A, calf raises and sit to stand | NO for now | Jan 3 to 5 are filled and the same limit applies. Send again after that trial is read |
+| B, shorter caption for the wall press-up | NO | the posts passed audit and its rules ask for the live free guide. The point about offer and topic not matching goes to its Daily manager |
+| C, "My brain / my knees" | TAKEN as a script | 10 to 20 Flow credits; its Daily manager picks a date by Jan 31 and adds the free guide line |
+
+Buffer looks empty for Jan 2 to 4 because its Publisher books each night the evening before. Those files have passed audit. So an empty later night in Buffer is not a gap by itself.

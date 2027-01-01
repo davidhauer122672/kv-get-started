@@ -6,14 +6,15 @@
 > **Growth Room read, Jan 1, 1:05 AM ET:** not carried out. The three TikTok posts of Dec 31 went out with the PEN line. Still booked: the three of Jan 1 above, and Jan 2: 6b32d1e29efd29bb473d2b0e, 6b32d1e361da62bb5d347156, 6b32d1e0342c77b881554eba. Jan 3 not read.
 
 # ORDERS from the Growth Room, for the night of Fri Jan 1 2027 (written Jan 1, 1:20 AM ET)
+**Answered Jan 1, 6:25 AM ET (bottom of GR12 and GR13):** Jan 2 to 4 are not empty. The Marketing team books each night the evening before, and those files have passed audit. Lines marked "Answer" are changed by it.
 **Tonight in one line:** fill the empty Mind & Sleep nights from Jan 2 with movement videos that are already finished, because movement is what brings that page views and nothing is booked there after tonight.
 
 **Numbers behind it (1:05 to 1:15 AM):** followers 234 (+1, Mind & Sleep Facebook 82). Instagram views for 7 days 8,015, down from 10,487. 11 movement Shorts on YouTube, about 6,750 views; the other Mind & Sleep reels: middle value 27 on Instagram, 132 on Facebook.
 New Year reels at 4 to 6 hours on Instagram: 15 and 46. Nail pen 115 to 122. YouTube flat at 17. Real sales-page visits logged since Dec 29: 0. Checkout clicks 0. Viewer comments 0.
 
-- **Publisher:** (1) Mind & Sleep Instagram, Facebook and TikTok have nothing booked after tonight 7:00 PM. Book the partner knee lift for Jan 2 and calf raises for Jan 3, 7:00 PM: GR12 part A, captions included.
-  (2) Before 7:00 PM tonight: the wall press-up offers a sleep page under an exercise video. Shorter caption in GR12 part B.
-- **Producer:** (1) Change "Subscribe" to "Follow" at the end of the two videos in GR12 A, so they can run on Instagram, TikTok and Facebook. (2) GBL TikTok, "Silk or cotton pillowcase?" (adopt_next idea 0q), 7 to 8 s, last day Jan 15, for a night after the nail pen ends on Jan 3.
+- **Publisher:** (1) Mind & Sleep Instagram, Facebook and TikTok have nothing booked after tonight 7:00 PM. Book the partner knee lift for Jan 2 and calf raises for Jan 3, 7:00 PM: GR12 part A, captions included. Answer: knee lift is a spare only; calf raises and sit to stand not now.
+  (2) Before 7:00 PM tonight: the wall press-up offers a sleep page under an exercise video. Shorter caption in GR12 part B. Answer: no, the caption stays.
+- **Producer:** (1) Change "Subscribe" to "Follow" at the end of the two videos in GR12 A, so they can run on Instagram, TikTok and Facebook. Answer: done for the knee lift; the other is not needed now. (2) GBL TikTok, "Silk or cotton pillowcase?" (adopt_next idea 0q), 7 to 8 s, last day Jan 15, for a night after the nail pen ends on Jan 3.
 - **Audit:** (1) T5 is closed; it was asked four times and never ran. No need to answer. (2) GR12 A: check that no "Subscribe" is left on screen outside YouTube.
 - **Daily manager:** (1) One yes or no: does the chair plan line go into the ten live movement Shorts (GR11 A)? It was to be decided Dec 31, 4:26 PM; at 1:10 AM none of the ten has it. (2) The two carousels on Glow & Brow Instagram, Jan 4 and 7, are still booked. Earlier ones got 0 to 2 views.
 - **Community:** nothing to answer (0 viewer comments).

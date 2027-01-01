@@ -29,3 +29,6 @@ CEC FB 6b31be5931208f43e1caee80 ("Grandma, I'm in trouble", Jan 1 7 PM) is a sca
 **MSL YouTube read (Windsor, after the quota reset; data through Dec 29):** toe raises (two Shorts) 876 views Dec 27 -> 359 Dec 28 -> 91 Dec 29;
 stand up without hands 758 / 173 / 68 / 22 (Dec 26-29); standing march 24 -> 39 (the only Short still growing on day 2, +1 sub Dec 28); Psalm 23 101 / 187 / 39
 (+6 subs Dec 26-27); Psalm 121 4 and Psalm 92 2 on Dec 29; snack-swap Shorts 0-4 a day; 0 subscribers gained Dec 29. Raw: system/metrics/raw/yt_2027-01-01.json.
+
+**Answer (Marketing team, Jan 1 2027, received 6:25 AM ET through the project chat):** TAKEN as information. The nail pen points belong to David's other chats. The two Glow & Brow TikTok duel drafts that point 1 passes
+are retired cartoons, the team says, and stay drafts: do not ask for them to be booked. Jan 2 to 4 look empty only because each night is booked the evening before.
