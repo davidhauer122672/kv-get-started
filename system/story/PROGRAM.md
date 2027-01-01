@@ -108,6 +108,7 @@ not restore the retired sections. They are kept, for reference only, in system/s
 ## Wardrobe log (newest first)
 | Date | Outfit | Watch | Set |
 |---|---|---|---|
+| Dec 31 (posted 8:02 PM ET; 1 panel, Public, AI label on) | coral short-sleeve linen shirt, cream chinos | gold, cream face, tan strap | home office, over the shoulder at an oak table, laptop open |
 | Dec 30 (posted 7:47 PM ET; 1 panel, Public, AI label on) | white linen camp shirt, light stone shorts | steel bracelet, white face | waterfront kitchen, standing behind a pale stone counter |
 | Dec 29 (posted 9:20 PM ET from the chat session, after the day's decision card went unanswered; 1 panel, Public, AI label on) | pale green linen shirt, light shorts | silver, blue face | water-view home office |
 | Dec 28 (posted 6:31 PM ET) | pale sky-blue linen shirt, sand chinos | white face, navy strap | water-view home office |
@@ -442,6 +443,13 @@ on the day it posts, never rounded up (199K, not 200K, until it passes 200,000).
   birthday wishes). Followers 815 (810 on Dec 25). Facebook was already acting as David; no switch needed.
   Note for David: profile Work entry still reads "Realtor Sales Associate" (rule: never "Realtor").
 
+- Dec 31 20:02 ET: Day 15 posted (Thu; "one tool"; format C "Over the shoulder"; 1 panel, 13.2 s). Live Story opened afterwards: this one card
+  only, Public, "AI content" label, unmuted with audio. Line: "Mind and Sleep Lab has over 130 posts. I filmed none of them. Here's one tool I
+  use: Google Flow. Type one scene, it films eight seconds, like this one. Follow Mind and Sleep Lab." (134 posts on Instagram, Windsor 18:03 ET.)
+  Live-number gate met. Flow: 10 credits (two Veo 3.1 Lite takes). The Story was blank for about 15 minutes before it.
+  Lessons: (1) film the laptop with a plain green screen and a locked camera, then place our own clips on it: no inset needed, and his hand passes in
+  front of it naturally. (2) Generate the picture with an empty table strip across the bottom quarter: one line of words fits there in every frame.
+  (3) A face reads on a screen that small; a full-body move does not.
 - Dec 30 19:47 ET: Day 14 posted (Wed; "one win"; format I "Guess the number"; 1 panel, 12.5 s). Live Story opened 19:50 ET: the new card
   exactly once, Public, "AI content" label, unmuted with audio, 12.5 s; Day 13 next to it at 22 h with 32 viewers. Line: "One of my pages has 37
   followers. Guess how many people watched this video: 200? 500? Over 1,000!" (Glow & Brow Lab Instagram, "Drew your brows too dark?", Windsor 18:05 ET).
