@@ -75,7 +75,7 @@ Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
 Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
-### Spy briefs for the Story (ck-spy, Dec 31 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
+### Spy briefs for the Story (ck-spy, Jan 1 2027; replaced each day; themes above only, numbers re-read in Windsor on the day)
 - CEO T-11 pick for Fri Jan 1 (Day 16, theme "one video taken apart"; set Dec 31 21:4x ET): FORMATS.md row Fri Jan 1, format D "Teardown"
   (sofa, clip in the inset above; light gray henley, white trousers), hook: "First video of the year, taken apart in 12 seconds." Shape from
   SPY-20261231-10 below (one line stays, one line changes). Inset: OUR newest Glow & Brow Lab BROW reel (e.g. "Brows gone by lunch?"), never a
@@ -85,16 +85,20 @@ not restore the retired sections. They are kept, for reference only, in system/s
   18:00-19:45 ET so the ring never goes blank (Day 15 expires ~20:02 ET; G-20261231-DAVID-FB-2). One panel (test graded Sun Jan 3).
   David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box or banner. No health claim, offer card, paid plan,
   money promise or real estate. Spare if a check fails: SPY-20261228-6 ("the one list I read", count re-read that day).
-- SPY-20261231-10 (Fri Jan 1 "one video taken apart", FORMATS.md D Teardown; fits the row's New Year hook): "This video got 13,000 sends with five
+- SPY-20261231-10 (kept for tonight's T-11 pick; Fri Jan 1 "one video taken apart", FORMATS.md D Teardown; fits the row's New Year hook): "This video got 13,000 sends with five
   lines of text. One line stays the whole time. One line changes." -> inset: OUR newest Glow & Brow Lab or Mind & Sleep Lab clip that uses the pinned-line
   layout (if none is posted yet, our own clip with the two lines drawn over it) -> "Follow Glow & Brow Lab." Proof is theirs (ariel.lee.glow 'I'm 59' reel,
   47.9K likes, 13.2K sends, live IG Dec 31); never name or show the creator, no health claim, no product, no number of ours unless Windsor shows it that day.
-- SPY-20261231-3 (Sat Jan 2 "a lesson from a flop", FORMATS.md E Flop file): "Our food video told people the answer in second one. The one with 5,500 comments
-  made them wait for it, one food at a time." -> inset of our own clip -> "Mind & Sleep Lab: follow." Proof: the.theo.fenwick reel, 5,584 comments
-  (live IG Dec 31). Pick a real flop of ours from Windsor that day and use this line only if that flop really opened on the answer; otherwise use a different hook. No health claim, no keyword.
-- SPY-20261231-6 (spare, any "one hook technique" day): "A video has run as a paid ad for 384 days. Its first line: 'Stop wasting your money on these three...'
-  Here's how our Mind & Sleep Lab used that shape without selling anything." -> our 'Stop wasting your evenings on these 3 habits' clip -> "Follow Mind & Sleep Lab."
-  Never name the advertiser; no supplement, no claim.
+- SPY-20270101-10 (Sat Jan 2 "a lesson from a flop", FORMATS.md E Flop file): "The video that got 1,600 comments showed the food in second one.
+  Ours showed a title card." -> inset of our own clip -> "Mind & Sleep Lab: follow." Proof is theirs (susan.healthy soup reel, 1,599 comments, live IG Jan 1).
+  Use only if a real flop of ours (Windsor that day) opened on a title card or text slide; otherwise take the Dec 31 spare below. No health claim, no keyword, never name or show the creator.
+- SPY-20270101-5 (Tue Jan 5 "one hook technique", FORMATS.md K Two first lines): "One first line has run as a paid ad for almost 300 days: 'Can't fall asleep?'
+  Here's the first line Mind & Sleep Lab uses now." -> inset: our 'Can't fall asleep? Try this before you reach for anything.' clip (both lines on screen) -> "Follow Mind & Sleep Lab."
+  Never name the advertiser; no supplement, no sleep claim; the day count is re-read in the Ad Library that day or dropped.
+- SPY-20270101-1 (Mon Jan 4 "what is playing this week", FORMATS.md A Day counter): "Day 30 of building my AI pages. This week Glow & Brow Lab tries the street interview:
+  one question, one age, one ten-second routine." -> inset: our Linda market clip (label 60) -> "Follow Glow & Brow Lab." Only if that clip is posted by Jan 4; otherwise the week's real lineup.
+- Spare (Sat Jan 2, if the flop check fails): SPY-20261231-3: "Our food video told people the answer in second one. The one with 5,500 comments made them
+  wait for it, one food at a time." -> inset of our own clip -> "Mind & Sleep Lab: follow." (the.theo.fenwick, 5,584 comments, live IG Dec 31); only if our flop really opened on the answer.
 
 ### Grading (Growth Council, approved Dec 26 by the CEO, read-only)
 - G-20261226-DAVID-FB-5: frames are graded at about +20 h, not +1 h. The Story run's next-night start reads yesterday's frame views from the Views tab "Recent posts" list (read-only) into posts_log.csv; COMPASS grades on that number.

@@ -291,6 +291,19 @@ HOLD before any send: vet first (T-09: ingredient list, claims in their ads chec
 - Nuvira (239 d x2): nail-condition claims (medical) -> never partner. Glossyboys (296 d), Polishey (170 d), Nuvriva (75 d), Lecdoa (59 d, recheck Jan 5): already drafted or logged.
 - Thinbi Liposomal NAD+ and Jiyu: pay AI-character pages (paid partnerships seen organically, not in the Ad Library search) -> note for the cast-page brand-deal plan; no draft until follower gates are met.
 
+## Pitch drafts - Jan 1 2027 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Pura Vida Moringa (organic moringa leaf powder/capsules, MSL) - ~46 active video ads, oldest running 125 d (since Aug 29 2026, Meta Ad Library Jan 1), new cuts Nov 17-Dec 1
+Why: a supplement brand that already pays disclosed AI-character pages (ken.remedie #puravidapartner: 8,897 likes, 714 comments, 15.7K sends on ~370K views this week)
+and keeps ~46 video ads live for 4 months; our Mind & Sleep Lab cast is the same kind of labeled AI page for the 50+ audience.
+Angle: sponsored MSL reel on a labeled cast member (Joan or Ray), AI label + paid-partnership label: 'the one morning habit I never skip' with their product named only by
+their own approved label lines; no outcome, energy or health claim of ours, no borrowed job title (their ER-nurse testimonial is never copied). Page: Mind & Sleep Lab IG/FB.
+Proof to send: MSL IG/FB follower and engagement numbers re-read in Windsor that day.
+HOLD before any send: vet first (T-09: reviews, billing complaints, real partnerships contact, claims in their ads checked against 6.1); David decides whether we partner with a supplement brand at all, and all rates and terms.
+### Seen and not pitched (Jan 1)
+- BrowPro (304 d): stays HOLD (billing complaints, Dec 13 vetting). Prime Prometics (191 d), Neurolyfe (299 d), Eqqualberry (87 d), Healira, Nordbeauty, True Sea Moss: already drafted.
+- Botanique Paris / The Skin Report / Dietitian With A Mission (micro-infusion eye patch, 122 d), Robert Love NMN (258 d), Jacob Nash cortisol (277 d), Kelly Moore micro-infusion (293 d), Saeskyn (101 d): claim-led -> never partner (6.1).
+- Suavecito texturizing powder (640 d): men's styling, not our audience. Mazenzo (59 d), Doresty (58 d x2): under 60 d; Doresty stays HOLD.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

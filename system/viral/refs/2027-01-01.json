@@ -1,0 +1,304 @@
+{
+ "date": "2027-01-01",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, all pages; 3,836 videos in the last 7 days, 119 pass D-076) + Instagram reels watched (frames sampled while playing, burned lines read; live likes/comments/reposts/sends)",
+ "GBL": [
+  {
+   "id": "IG-0101-G1",
+   "page": "GBL",
+   "url": "https://www.instagram.com/reel/DhYz7Wcui88/",
+   "creator": "ken.remedie",
+   "posted": "2026-12-25",
+   "views": 369762,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 8897,
+   "comments": 714,
+   "shares": 405,
+   "sends": 15700,
+   "length_s": 172.3,
+   "bucket": "street-interview age reveal -> celebrity green-screen -> store selfie -> paid product (#ad synthetic performer, Pura Vida Moringa)",
+   "ai_content": true,
+   "paid_partnership": "#ad #puravidapartner, Amazon link in bio - never copied",
+   "hook_text": "'These are actually' (white italic serif, centre-low) over a young couple carrying twin babies on a city sidewalk, interviewer mic in frame",
+   "hook_spoken": "(street interview) the man: these are actually my grandchildren -> I'm 47",
+   "beats": [
+    {
+     "t": "0-4",
+     "seen": "couple with twin babies in front carriers, city street, mic enters bottom-left",
+     "framing": "street-interview mid shot, handheld",
+     "text": "'These are actually'",
+     "spoken": "interviewer asks about the babies"
+    },
+    {
+     "t": "4-9",
+     "seen": "the man answers, smiling",
+     "framing": "same",
+     "text": "'my grandchildren,'",
+     "spoken": "grandchildren reveal"
+    },
+    {
+     "t": "9-15",
+     "seen": "same, he laughs",
+     "framing": "same",
+     "text": "'I'm 47'",
+     "spoken": "age reveal"
+    },
+    {
+     "t": "15-22",
+     "seen": "same, woman smiles",
+     "framing": "same",
+     "text": "'specialist.'",
+     "spoken": "he says what he does (authority)"
+    },
+    {
+     "t": "22-30",
+     "seen": "the man green-screened below 3 celebrity photos, finger up",
+     "framing": "selfie split screen",
+     "text": "'Never ever get'",
+     "spoken": "what he never does (cosmetic procedures) - real people + claim: never copied"
+    },
+    {
+     "t": "30-172",
+     "seen": "selfie outside a big-box store with a shopping bag, then the routine and the paid product",
+     "framing": "selfie walk-and-talk",
+     "text": "'way better than' ... 2-3 word captions",
+     "spoken": "cheap store routine -> moringa product -> comment GLOW / link in bio"
+    }
+   ],
+   "script": [
+    "These are actually my grandchildren. (street interview)",
+    "I'm 47. [I'm a ... specialist.]",
+    "Never ever get [cosmetic procedure] ... (over celebrity photos)",
+    "[store-bought routine] ... way better than ...",
+    "[paid product, link in bio] (not recorded in full: 172 s, sampled at 3/8/14/22/32 s)"
+   ],
+   "caption": "'Comment GLOW to get my daily wellness routine' + Pura Vida Moringa linked in bio, Amazon Subscribe & Save coupon, #syntheticperformer #puravidapartner #ad",
+   "sales_tactic": "street-interview surprise (grandchildren, age) -> authority -> 'never do X' contrast -> cheap routine -> paid product; keyword comment + link in bio",
+   "psych_trigger": "surprise, curiosity (how), authority, social proof (stranger's reaction)",
+   "pain": "looking older than you feel / spending on procedures",
+   "solution": "a simple daily routine shown step by step",
+   "emotion": "surprise, curiosity, hope",
+   "interaction_ask": "Comment GLOW (routine by DM)",
+   "music": "trending lo-fi ('Idea 22 snowfall version' shown on the neighbouring reel; this reel's sound not read)",
+   "text_style": "white italic serif word-by-word, centre-low, no box",
+   "cut_rhythm": "street part 4 cuts in 22 s, then one long selfie walk",
+   "our_version": "GBL IG/FB 30-40 s: labeled cast Linda (label 60, no spoken age), a daytime market, interviewer mic in frame: 'Grandkids? Both of them?' -> label '60' -> 'Let me show you' -> her home bathroom: 3-step 10-second brow routine (stamp, fill, set) -> 'Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist.' Follow-first line. No celebrities, no store, no product, no 'look younger' line.",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta",
+    "length"
+   ],
+   "hook_id": "SPY-20270101-1",
+   "tier": "PROMISING",
+   "interaction_score": 60797,
+   "is_per_1k": 164.4,
+   "comments_per_1k": 1.9,
+   "note": "Same template as VH-1231-G1 (kendallhayesbeauty). Reference is 172 s and sampled; a 30-40 s structure recreate of the first 22 s + our routine, not a one-to-one D-100 copy."
+  }
+ ],
+ "MSL": [
+  {
+   "id": "IG-0101-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/Dhl9gZlN9ra/",
+   "creator": "susan.healthy",
+   "posted": "2026-12-31",
+   "views": 198546,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 3373,
+   "comments": 1599,
+   "shares": 57,
+   "sends": 3942,
+   "length_s": 48.6,
+   "bucket": "'Did you know' copycat-restaurant recipe -> own cookbook (keyword)",
+   "ai_content": true,
+   "paid_partnership": "none (own cookbook sold by DM)",
+   "hook_text": "'Did you know' (white bold lowercase sans, centre) while the host holds a take-out soup container at the lens above a steaming pot",
+   "hook_spoken": "Did you know [you can make the restaurant's lemon chicken soup at home]",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host close to lens holding a take-out container, big pot of broth below",
+     "framing": "close, slightly low",
+     "text": "'Did you know'",
+     "spoken": "did-you-know opener (restaurant soup)"
+    },
+    {
+     "t": "3-9",
+     "seen": "overhead: broth and a white powder whisked in the pot",
+     "framing": "top-down on stove",
+     "text": "'broth and'",
+     "spoken": "ingredients 1-2"
+    },
+    {
+     "t": "9-15",
+     "seen": "host pours orzo from a glass bowl toward the lens into the pot",
+     "framing": "close, pot fills lower frame",
+     "text": "'chicken, a cup'",
+     "spoken": "chicken, a cup of orzo"
+    },
+    {
+     "t": "15-21",
+     "seen": "two hands drop spinach leaves into the pot",
+     "framing": "top-down",
+     "text": "'two big'",
+     "spoken": "two big handfuls of spinach"
+    },
+    {
+     "t": "21-27",
+     "seen": "host grins, ladle full of soup raised to lens",
+     "framing": "close",
+     "text": "'tastes exactly'",
+     "spoken": "tastes exactly like the restaurant's"
+    },
+    {
+     "t": "27-35",
+     "seen": "white bowl of soup pushed at the lens",
+     "framing": "very close",
+     "text": "'a bowl.'",
+     "spoken": "per-bowl line"
+    },
+    {
+     "t": "35-42",
+     "seen": "host eats a spoonful, smiling",
+     "framing": "mid close",
+     "text": "'[calorie line]'",
+     "spoken": "calorie claim - skipped (6.1)"
+    },
+    {
+     "t": "42-48.6",
+     "seen": "host holds her own printed recipe book next to the bowl",
+     "framing": "mid close",
+     "text": "'or'",
+     "spoken": "comment lemon for my cookbook"
+    }
+   ],
+   "script": [
+    "Did you know [the restaurant lemon chicken soup is easy at home]?",
+    "Broth and [thickener] ...",
+    "Chicken, a cup [of orzo] ...",
+    "Two big [handfuls of spinach] ...",
+    "It tastes exactly [like theirs].",
+    "[... a bowl.]",
+    "[calorie line - never copied]",
+    "Comment lemon [and I'll send the cookbook] ... or [save this]."
+   ],
+   "caption": "'Comment \"lemon\" for my cookbook' (one line)",
+   "sales_tactic": "copycat-restaurant curiosity -> fast cook-along -> bowl to lens -> own digital cookbook by keyword",
+   "psych_trigger": "curiosity (did you know), craving, ease, reward by keyword",
+   "pain": "restaurant comfort food feels out of reach / unhealthy",
+   "solution": "the same soup at home in a few steps",
+   "emotion": "curiosity, comfort, appetite",
+   "interaction_ask": "Comment lemon (cookbook by DM)",
+   "music": "not read (muted sampling)",
+   "text_style": "white bold lowercase sans, word-by-word, centre; no box",
+   "cut_rhythm": "a cut every 5-7 s, each beat a new prop at the lens",
+   "our_version": "Labeled cast Joan (label 58), a different bright kitchen, same 8 beats and prop-at-lens rhythm: 'Did you know you can make the restaurant lemon chicken soup at home?' -> broth -> a cup of orzo -> two handfuls of spinach -> lemon squeeze -> bowl to lens -> 'Warm, simple, done in 20 minutes.' -> 'Which restaurant soup should I make next? Tell me below.' (named reward: we make the top answer). No calorie or health line, no cookbook or paid product (D-125 6).",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20270101-2",
+   "tier": "PROMISING",
+   "interaction_score": 23365,
+   "is_per_1k": 117.7,
+   "comments_per_1k": 8.1
+  },
+  {
+   "id": "IG-0101-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/Dhh2-QLOmCU/",
+   "creator": "mayabryant.wellness",
+   "posted": "2026-12-29",
+   "views": 70821,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 2494,
+   "comments": 508,
+   "shares": 72,
+   "sends": 2046,
+   "length_s": 35.0,
+   "bucket": "'I put it there on purpose' kitchen remedy -> keyword",
+   "ai_content": true,
+   "paid_partnership": "none",
+   "hook_text": "'Put a CLOVE in' (white italic serif + bold caps accent, centre-low) while the host pinches a clove at the lens over a mug of black coffee",
+   "hook_spoken": "There's a clove in my coffee, and I put it there on purpose.",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "host at lens pinching one clove, white mug of coffee and a jar of cloves below",
+     "framing": "close, kitchen window behind",
+     "text": "'Put a CLOVE in'",
+     "spoken": "hook"
+    },
+    {
+     "t": "5-13",
+     "seen": "tea poured into a clear anatomy torso model beside the host",
+     "framing": "mid, model fills right half",
+     "text": "'and strep THROAT.'",
+     "spoken": "health claims - never copied (6.1)"
+    },
+    {
+     "t": "13-19",
+     "seen": "liquid drains through the model's gut into a glass bowl",
+     "framing": "close on model",
+     "text": "'And it DOESN'T stop'",
+     "spoken": "more claims - never copied"
+    },
+    {
+     "t": "19-24",
+     "seen": "host holds one whole clove to the lens",
+     "framing": "close",
+     "text": "'Buy whole dried CLOVES,'",
+     "spoken": "whole, not ground"
+    },
+    {
+     "t": "24-30",
+     "seen": "host drops a clove into coffee grounds in a scoop; tea cup and water bottle on the counter",
+     "framing": "mid close",
+     "text": "'coffee GROUNDS before you [brew]'",
+     "spoken": "3 places: coffee grounds, tea, water bottle"
+    },
+    {
+     "t": "30-35",
+     "seen": "host sips from the mug, calm smile",
+     "framing": "mid",
+     "text": "'REMEDIES and recipes,'",
+     "spoken": "keyword CTA + follow first"
+    }
+   ],
+   "script": [
+    "There's a clove in my coffee, and I put it there on purpose.",
+    "[health claims over the anatomy model - never copied]",
+    "Buy whole dried cloves, not ground.",
+    "One in the coffee grounds before you brew, one in your tea while it steeps, one in every bottle of water.",
+    "My remedies and recipes come to you by message. Comment YES and I'll send it. Follow me first."
+   ],
+   "caption": "list caption: coffee grounds / tea / water bottle / whole not ground -> 'Comment YES and I'll send it' -> follow-first line",
+   "sales_tactic": "odd habit hook -> (claims) -> 3 easy uses -> keyword for the remedy list (lead magnet) + follow first",
+   "psych_trigger": "curiosity (why on purpose), ease, insider habit",
+   "pain": "(implied) getting sick / feeling run down",
+   "solution": "one small daily habit in every drink",
+   "emotion": "curiosity, coziness",
+   "interaction_ask": "Comment YES (remedy list by DM)",
+   "music": "not read",
+   "text_style": "white italic serif with one bold caps word, centre-low, no box",
+   "cut_rhythm": "a cut every 5-6 s",
+   "our_version": "Labeled cast Ray (label 61), a different warm kitchen at night: 'There's a cinnamon stick in my evening tea, and I put it there on purpose.' -> stick to lens -> 3 places it goes (decaf tea, warm milk, a jug of water in the fridge) -> 'Whole sticks, not powder.' -> 'It makes a caffeine-free cup feel like a treat.' -> 'What's in your evening cup? Tell me below.' No health effect, no anatomy model.",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20270101-3",
+   "tier": "PROMISING",
+   "interaction_score": 11388,
+   "is_per_1k": 160.8,
+   "comments_per_1k": 7.2
+  }
+ ],
+ "shortfall": "GBL: 1 pack (ken.remedie, structure recreate of the first 22 s; same template as VH-1231-G1). No new beauty reference passes D-076 in ViralHunter or TikTok this week. MSL leads not opened: mayabryant.wellness Dhh25hzuYDj (547 comments on 46K, 11.8/1k), susan.healthy DhjR-4FR8ft (beans, 331 comments) - open on the next run before production."
+}
