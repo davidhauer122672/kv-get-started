@@ -55,6 +55,7 @@ see system/growth/approved.md D-098-TRIAL-1) and, Dec 17-23, 1 duel per IG page 
 (D-096-BRIDGE-1, `"test": "BRIDGE"`).
 
 ## Evening review 21:13
+**YouTube (P-058, D-144 (1), Desk Dec 31 2026):** use the latest system/metrics/raw/yt_<date>.json from the 03:13 ET improvement-shift read; read Windsor YouTube only if that file is missing (the quota is used up by 21:13 ET).
 **D-108:** save the Windsor IG/FB/TikTok 14-day pulls to system/metrics/raw/<date>_{ig,fb,tt}.json and run
 `python3 system/viral_scoreboard.py ... --write`; name new risers (own_risers.json) and LOSING families in the push.
 ck-ana-lead + ck-ana-analyst (score today) → ck-ana-experiments (test verdicts) → ck-ana-remake (risers) → ck-brain

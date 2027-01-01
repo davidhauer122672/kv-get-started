@@ -119,6 +119,11 @@ def check(it):
         ttcap = it.get('caption_tiktok') or cap
         if re.search(r'instagram|\bIG\b|facebook|on our (ig|insta)', ttcap, re.I): E.append('D-077: TikTok caption sends viewers off TikTok')
         if not re.search(r'follow', ttcap, re.I): E.append('D-077: TikTok caption needs a follow line')
+    # D-125 (4) / D-144 (2) (Decision Desk Dec 31, au-gate finding): Glow & Brow Lab TikTok is 7.0 to 8.0 s only, from Dec 27 2026
+    if page in ('GBL', 'glow') and str(it.get('date') or '') >= '2026-12-27' and (it.get('channel') == 'tiktok' or ('tiktok' in pl and not str(pl['tiktok']).startswith('skip'))):
+        try: ln = float(it.get('length_s') or 0)
+        except (TypeError, ValueError): ln = 0
+        if not 7.0 <= ln <= 8.0: E.append(f"D-125 (4): Glow & Brow Lab TikTok must be 7.0 to 8.0 s (length_s {it.get('length_s')})")
     # G-20261223-MSL-TT-2 (+MSL-FB-2 merged; CEO T-03): the 7-Night Wind-Down Plan is a paid product (David, Dec 23); Coastalkey copy never calls it free
     if page in ('MSL', 'sleep') and str(it.get('date', '')) >= '2026-12-24' and paid_plan_free(' \n'.join(str(it.get(k) or '') for k in ('caption', 'caption_tiktok', 'first_comment', 'first_comment_fb', 'interaction_ask', 'overlay', 'on_screen', 'dm'))):
         E.append('paid Plan called free: "free" in the same line as / within 40 characters of "Wind-Down Plan" (the free DM item is the "7-Night Wind-Down Checklist")')

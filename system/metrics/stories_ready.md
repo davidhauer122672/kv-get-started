@@ -2,6 +2,7 @@
 
 A row marked READY is a finished, checked Story: post that file as it is, on Instagram and Facebook, on its date. Change READY to POSTED afterwards.
 Only realistic people, real objects or an allowed 3-D look (system/agency/LIVE_ANIMATION.md, D-137), with sound, AI label on screen the whole time.
+**No blank page night (D-144 (3), Desk Dec 31 2026, after the Dec 29 GBL gap):** when a page has no READY row (or a row for Instagram only, as on Jan 1 for Facebook), re-share a clip of an already checked, made-ahead file of that page (GBL: GBL_F02 / GBL_F03 clips; MSL: MSL_F14 / MSL_F08) before posting nothing; never a cartoon, never a feed-only file as a feed post.
 
 | date | page | file | source | offer line | length | sound | status |
 |---|---|---|---|---|---|---|---|
@@ -13,3 +14,5 @@ Only realistic people, real objects or an allowed 3-D look (system/agency/LIVE_A
 | 2026-12-30 | Glow & Brow Lab | v/stories/GBL_H1_start_here.mp4 | GBL_F02 clips (Dee, living room); Growth Room GR03, rebuilt Dec 30 to the Dec 29 text rule | Follow for more | 9.0 s | -15.9 dB mean, music | POSTED |
 | 2026-12-31 | Mind & Sleep Lab | v/stories/MSL_H2_free_diary.mp4 | MSL_F14 clips (Joan, living room); Growth Room GR03, rebuilt Dec 30 to the Dec 29 text rule | Free sleep diary, just message us | 9.0 s | -15.9 dB mean, music | POSTED |
 | 2026-12-31 | Glow & Brow Lab | v/stories/GBL_H2_free_checklist.mp4 | GBL_F02 clips (Dee, living room); Growth Room GR03, rebuilt Dec 30 to the Dec 29 text rule | Free brow checklist, DM us BROWS | 9.0 s | -15.9 dB mean, music | POSTED |
+| 2027-01-01 | Mind & Sleep Lab | v/stories/MSL_H3_our_plan.mp4 | MSL_F14 clips (Joan, living room); Growth Room GR03 H3, rebuilt Dec 30; INSTAGRAM ONLY, then add to Highlight "Our Plan" (D-144 (3)) | Paid 30-night plan / See our bio (no price, no link in the video) | 9.0 s | -15.9 dB mean, music | READY |
+| 2027-01-01 | Glow & Brow Lab | v/stories/GBL_H3_our_plan.mp4 | GBL_F02 clips (Dee, living room); Growth Room GR03 H3, rebuilt Dec 30; INSTAGRAM ONLY, then add to Highlight "Our Plan" (D-144 (3)) | Paid 30-day plan / See our bio (no price, no link in the video) | 9.0 s | -15.9 dB mean, music | READY |
