@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.25, 2026-12-31) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.26, 2027-01-01) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -617,6 +617,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.26 | 2027-01-01 | D-145: SRC-029 daily intake; coach rules 20 (short form first until ~$500 in sales) and 21 (main item up to caption line 2-4) in ck-community-coach-rules; 4 watch items | Brain (D-105) |
 | 3.25 | 2026-12-31 | D-144: Decision Desk Dec 31 night: P-058 evening review takes YouTube from the 03:13 ET yt_<date>.json (Windsor only if missing); qa_check blocks a Glow & Brow Lab TikTok item outside 7.0-8.0 s (D-125 (4), au-gate finding); Stories no-blank-night fallback + Jan 1 H3 Instagram rows in stories_ready.md | Digital CEO (D-110) |
 | 3.24 | 2026-12-31 | D-143: SRC-028 daily intake; Dec 30 NAD+ stacked ranking long form (interview -> never evers -> cheap finds -> top 3, NAD+ #1) under D-109 B in ck-supplement-dfy-library; SRC028-NAD-STACKED1 study ref; 3 coach watch items in ck-community-coach-rules 1d | Brain (D-105) |
 | 3.23 | 2026-12-30 | D-142: Decision Desk Dec 30 night: P-057 GBL TikTok Part 6.4 second time (blocked.md line for David + ORDERS block for the nail pen launch chats, no Buffer edit); Part 8 PEN row: one Instagram reply line to a comment that already says PEN; D-140 (2) closed as declined; contact-details fault re-closed (labels only in CEO logs) | Digital CEO (D-110) |

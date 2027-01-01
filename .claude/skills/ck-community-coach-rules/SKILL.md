@@ -1,6 +1,6 @@
 ---
 name: ck-community-coach-rules
-description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026, SRC-023 Dec 22 2026, SRC-025 Dec 26 2026): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
+description: Coastalkey rules taken from the Faceless AI Pages community (facelessaipages.com, SRC-019 Dec 18 2026, SRC-021 Dec 20 2026, SRC-022 Dec 21 2026, SRC-023 Dec 22 2026, SRC-025 Dec 26 2026, SRC-029 Jan 1 2027): the coaches' repeated video-review fixes, the viral-vs-flop detail checklist, the Instagram take-down rule, the $10k page game plan, the December Beauty Bonus and what the wins/interviews show. Use before queueing any MSL/GBL video, when writing captions, and when planning the week's revenue moves.
 ---
 
 # Community coach rules (SRC-019, D-105)
@@ -44,6 +44,13 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
     editor and add the sound there, so the audio runs smooth.
 19. (SRC-025) New page, nothing popping yet: send/post different ANGLES, not several versions of the same video. Only
     once a video pops do variations of it (then follow ck-content-innovation-split-test, the 80/20 rule).
+20. (SRC-029, Dec 31, seen twice the same day) Short form first: a new page starts with recreations of the done-for-you
+    short-form references (cheaper, easier, proven). No talking-to-camera explainer and no long form until the page has
+    made about $500 in sales; then use the long-form training and the DFY long-form scripts. Coastalkey long form is
+    Marketing-team led anyway (D-125 (7)): this goes into the hand-over as the entry rule for any new page.
+21. (SRC-029, second sighting of the SRC-028 watch item) In a long caption list, the main item (under D-109 B on
+    MSL/GBL: the free offer / keyword line) moves up to about line 2-4, so it is on the reader's mind straight away;
+    the keyword line still repeats at the end. Rule 17 still holds when the list is short and the item is last.
 
 ## 1b. Coach notes Dec 20 (SRC-021)
 - New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine
@@ -77,11 +84,18 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 - (SRC-027) Doubling down on a video that works: the next version can keep the same scene and change the outfit colours
   (fits rule 19 and ck-content-innovation-split-test).
 - (SRC-028, Dec 30) On a short list video (3 movements), "Read caption" can come in around 10 s, not only at the end.
-- (SRC-028) In the caption list, move the main item up to the 2nd or 3rd line so readers reach it sooner (only when the
-  list is long; rule 17 still holds when it is the last line). Under D-109 B on MSL/GBL the item is the free offer.
+- (SRC-028) Main item higher in the caption list: PROMOTED to rule 21 (SRC-029).
 - (SRC-028) Skip an extra "this is AI" sentence in the caption when the AI label is on; the label and the two
   #synthetic tags (rule 16) stay on every post.
 - (SRC-028) Rejected: a day-by-day before/after skin edit with "wrinkles gone" text (timed result and result claim).
+- (SRC-029, Dec 31) Put the word "habit" in quotes in habit-list captions (seen on one Loom, three videos).
+- (SRC-029) On a list video, change the footage about every 3 s: a shorter video with better retention.
+- (SRC-029) New Year energy videos: the on-screen text must sell the ENERGY itself (the change the viewer wants going
+  into the new year), not only describe the scene (same outfit, same goal). The coach's "10x more energy" example is a
+  number promise: we write it without numbers ("walking into 2027 with more energy than I had last year").
+- (SRC-029) Check the AI voice says the product word right (one render said "AAD" for NAD+): listen before posting.
+- Repeats seen Dec 31 (no new rule): centre the text (rule 8, D-023), age sized up in the hook (rule 9), send the
+  caption with each video for review, don't post before the fix.
 - Repeats seen Dec 30 (no new rule): pick a trending Instagram audio when posting; mute a glitchy render and add the
   sound in Instagram (rule 18); keep the reference's clip timing, do not cut clips shorter (section 2); comment line
   beats "DM me" (1c); value lines about the product under it (rule 3).
