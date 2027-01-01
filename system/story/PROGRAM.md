@@ -163,6 +163,16 @@ Day 11 (Dec 27) passed every check and was posted at 6:30 PM ET with no stills. 
 - When the daily Story task posts, it (a) adds the posts_log.csv row DAVID_S<mmdd> for that night, (b) back-fills DAVID_S1227 and DAVID_S1228 from
   this file's Log (last David row today: DAVID_S1223), and (c) at its next-night start writes the +20 h panel views into those rows and saves
   system/metrics/david_fb_<date>.json (G-20261225-DAVID-FB-1). Counts only, no names. Target: rows for every Story day from Dec 27.
+- Data source (G-20261230-DAVID-FB-3, approved Dec 30 CEO T-03; written 2026-12-31): Story views are read ONLY from Creator Dashboard >
+  Insights > Views > Recent posts at +24 h, never from the Insights "Stories" tab (it shows 0 / "Not enough data" for profile Stories:
+  Dec 30 it read 0 while Recent posts showed 44 / 28 / 17 / 15 / 23). Target: 100% of Story rows from Dec 31 carry a non-zero +24 h number.
+
+### One panel a day, Dec 31-Jan 3 (G-20261230-DAVID-FB-2, approved Dec 30 CEO T-03; written 2026-12-31) - inside D-133, which wins
+- For the 4 Stories Dec 31, Jan 1, Jan 2 and Jan 3 the set is ONE avatar video panel: the live number first (panel-1 gate below), one channel,
+  one follow ask. Every other rule of this file stays (sound, text along the bottom, new light outfit, AI label, no stills).
+- Graded per Story at +24 h from Views > Recent posts against the 3-panel days. Evidence: Day 13 (one panel) 44 views at ~23.5 h vs Day 12
+  (three panels) 28 / 17 / 15; the follow ask sat on the weakest last panel. Target: each Story >= 40 views at +24 h (4 of 4); average
+  >= 1.5x Day 12's panel average of 20. After Jan 3 the 3-4 panel set above is back unless the Sunday review decides otherwise (D-131: 4 a side).
 
 ### Panel 1 live-number gate (G-20261229-DAVID-FB-1, approved IN PART Dec 29 CEO T-03; written 2026-12-30) - HARD GATE from Thu Dec 31
 - The Story task does not render panel 1 unless it opens on a channel number re-read in Windsor THAT day (rounded down, channel named). No such

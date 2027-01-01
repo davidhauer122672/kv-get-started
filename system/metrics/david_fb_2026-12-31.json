@@ -1,0 +1,31 @@
+{
+  "account": "david_fb_personal_profile",
+  "source": "COMPASS nightly read, read-only Chrome, 2026-12-31 ~20:20-20:24 ET (own tab, closed after)",
+  "note": "Counts only. identity: David Hauer (Creator Dashboard card). Nothing posted, liked, edited or accepted; only the Insights sidebar item and the date dropdown (view filter) were clicked. 7 d = Dec 24-30 via the date dropdown. Story views from Views > Recent posts only (G-20261230-DAVID-FB-3). Day 15 read ~20 min after posting, not final.",
+  "date": "2026-12-31",
+  "identity_check": "David Hauer",
+  "followers_total": 827,
+  "views_28d": 1680,
+  "views_28d_change": "+420%",
+  "three_second_views_28d": 15,
+  "views_7d": 725,
+  "views_7d_change": "+41% vs previous 7 days",
+  "views_prior_7d_derived": 514,
+  "three_second_views_7d": 6,
+  "one_minute_views_7d": 0,
+  "watch_time_7d": "1m 35s (-37%)",
+  "follows_7d": 23,
+  "follows_7d_change": "0% vs previous 7 days",
+  "unfollows_7d": 21,
+  "net_follows_7d": 2,
+  "non_follower_view_share_7d": 0.622,
+  "views_by_type_7d": {"link": 0.360, "photo": 0.225, "text": 0.174, "other": 0.152, "reel": 0.090},
+  "story_frame_views": {
+    "day15_dec31_2002": 0,
+    "day14_dec30_1947": 40,
+    "day13_dec29_2120": 47,
+    "day12_dec28_1836": 15, "day12_dec28_1833": 17, "day12_dec28_1831": 28,
+    "dec27_1831_a": 23, "dec27_1831_b": 28,
+    "read_at": "Day 15 ~+20 min (not final); Day 14 ~+24.6 h (final for grading); Day 13 ~+47 h (final)"
+  }
+}

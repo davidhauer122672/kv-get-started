@@ -52,3 +52,21 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Decision Desk Dec 30 (D-142 (4); input only, Coastalkey edits, moves or deletes no team post)
 - G-20261230-CEC-FB-3: Catch FB Page: nothing scheduled in the Dec 31 6 PM-6 AM ET window, and nothing after Jan 2 00:00 UTC (Buffer read in the Dec 30 Growth Council). Rule 6 asks for the next 48 h plus 2 spares. Booked so far: 12.3 s "Grandma, I'm in trouble" (Jan 2 00:00 UTC). Use, change or skip; your playbook governs your posts.
+
+
+## Growth Council approved Dec 30 (CEO T-03; written 2026-12-31 ~20:25 ET by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
+### Close-type tally (G-20261230-CEC-FB-1; each EMBER run updates it; no call before D-131: 4 posts a side, 200 viewers each)
+| post | close | sentAt UTC | unique viewers (age) | shares | comments | follows |
+|---|---|---|---|---|---|---|
+| "Pay with gift cards?" 7.6 s | SHARE ("Share this with someone...") | Dec 27 20:30 | 33 (~+70 h); 33 (~+101 h, Jan 1 01:23 read) | 0 | 0 | no data |
+| "Just paid someone..." 36.2 s | SHARE ("Send this to someone you love") | Dec 30 01:04 | 20 (+24 h); 22 (~+48.3 h, Jan 1 01:23 read); +72 h due Jan 2 ~01:05 | 0 | 0 | no data |
+| "You owe taxes..." 19.6 s | QUESTION ("Has anyone called you?") | Dec 27 22:15 | 38 (~+70 h); 38 (~+99 h, Jan 1 01:23 read) | 0 | 0 | no data |
+| "A text says your package is stuck?" 12.1 s | QUESTION/FOLLOW ("What did your text say?" + "Follow for one catch at a time") | Dec 31 00:04:59 | 52 (~+25.3 h, Jan 1 01:23 read; 54 impr); +48 h Jan 2 ~00:05; +72 h due Jan 3 ~00:05 | 0 | 0 | no data |
+| "Grandma, I'm in trouble" 12.3 s | QUESTION/FOLLOW ("Who would you call first? Follow...") | booked Jan 2 00:00 | - | - | - | - |
+Per side so far: SHARE 2 posts, 53 viewers, 0 shares / 0 comments per 1,000; QUESTION 1 post read, 38 viewers, 0 / 0. Baseline: 0 shares, 0 comments on 91 viewers (4 Catch posts).
+Update Jan 1 01:23 UTC (EMBER, Dec 31 run; Windsor facebook_organic, cache_age empty; Buffer metrics 2026-12-31 19:40 UTC): SHARE 2 posts, 55 viewers, 0 shares / 0 comments (0 and 0 per 1,000); QUESTION/FOLLOW 2 posts read, 90 viewers, 0 / 0 (0 and 0 per 1,000). All 4 Catch posts: 0 shares, 0 comments, 0 reactions, 0 clicks on 145 viewers; Page follows 1 (day-0 1). D-131 not met (2 posts a side, under 200 viewers): no call. 12.3 s still scheduled Jan 2 00:00 UTC.
+
+### Read anchors from the real sentAt (G-20261230-CEC-FB-2; blank row = "reach: no data", re-read, D-120)
+- 12.1 s package-text video (Buffer 6b31be59da623337d264420b, FB 1513627585163365_122115321711572101), sentAt Dec 31 00:04:59 UTC: +24 h Jan 1 ~00:05, +48 h Jan 2 ~00:05, +72 h Jan 3 ~00:05 UTC.
+- 12.3 s "Grandma, I'm in trouble" (Buffer 6b31be5931208f43e1caee80, dueAt Jan 2 00:00 UTC): +24/+48/+72 h counted from its real sentAt (about Jan 3 00:05 / Jan 4 00:05 / Jan 5 00:05 UTC if it sends on time).
+- Fields each time: unique viewers, impressions, shares (Buffer), comments, follows. Stretch: one of the two passes 38 viewers (the Page's best Catch post) at +72 h.
