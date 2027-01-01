@@ -76,15 +76,15 @@ Write briefs only for the themes above. Do not write Build Smart, Property Playb
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
 ### Spy briefs for the Story (ck-spy, Dec 31 2026; replaced each day; themes above only, numbers re-read in Windsor on the day)
-- CEO T-11 pick for Thu Dec 31 (Day 15, theme "one tool"; set Dec 30 21:5x ET): FORMATS.md row Thu Dec 31, format C "Over the shoulder"
-  (desk, camera behind David, laptop screen readable; soft coral short-sleeve linen, cream chinos), hook shape SPY-20261230-3:
-  "How one Mind & Sleep Lab video gets made while I sleep." Panel-1 live-number gate (hard from today): open on one Mind & Sleep Lab
-  number re-read in Windsor that day and rounded down (e.g. Instagram views of the newest food duel, or "90 followers"), channel named;
-  no readable number = drop panel 1 and open on the screen inset. Inset: the night's checklist on the real schedule (spy brief -> script ->
-  AI render -> label check), no third-party handle legible. Do NOT open with Wednesday's answer (already given in Day 14's panel).
-  Close: "Follow Mind & Sleep Lab." David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box, no banner, no corner tag.
-  Never copy the gab.10x '$30,000/month' banner or any money promise; no health claim, no offer card, no paid plan, no real estate.
-  Spare if a check fails: SPY-20261228-6 "Claude reads about 3,700 viral videos ... the one list I read" (re-read that day's count: 10,381 on Dec 30).
+- CEO T-11 pick for Fri Jan 1 (Day 16, theme "one video taken apart"; set Dec 31 21:4x ET): FORMATS.md row Fri Jan 1, format D "Teardown"
+  (sofa, clip in the inset above; light gray henley, white trousers), hook: "First video of the year, taken apart in 12 seconds." Shape from
+  SPY-20261231-10 below (one line stays, one line changes). Inset: OUR newest Glow & Brow Lab BROW reel (e.g. "Brows gone by lunch?"), never a
+  nail-pen post (those carry #ad and a product; no product in the Story). Panel-1 live-number gate: one Glow & Brow Lab number re-read in
+  Windsor that day, rounded down, channel named; none readable = drop panel 1, open on the inset. Close names channel AND platform
+  (G-20261231-DAVID-FB-1): "Follow Glow & Brow Lab on Instagram."; the Story task logs GBL IG followers at post and +24 h. Post window
+  18:00-19:45 ET so the ring never goes blank (Day 15 expires ~20:02 ET; G-20261231-DAVID-FB-2). One panel (test graded Sun Jan 3).
+  David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box or banner. No health claim, offer card, paid plan,
+  money promise or real estate. Spare if a check fails: SPY-20261228-6 ("the one list I read", count re-read that day).
 - SPY-20261231-10 (Fri Jan 1 "one video taken apart", FORMATS.md D Teardown; fits the row's New Year hook): "This video got 13,000 sends with five
   lines of text. One line stays the whole time. One line changes." -> inset: OUR newest Glow & Brow Lab or Mind & Sleep Lab clip that uses the pinned-line
   layout (if none is posted yet, our own clip with the two lines drawn over it) -> "Follow Glow & Brow Lab." Proof is theirs (ariel.lee.glow 'I'm 59' reel,
