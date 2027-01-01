@@ -22,8 +22,16 @@ night is set in COMPENDIUM.md. Older ideas, with the reason each one left, are a
 The agents work inside runs that already exist; none posts or starts by itself.
 
 ## Live ideas
-0. **MSL TikTok, "2026 me or 2027 me?"**: MADE Dec 30 by the Marketing team (11.5 s), planned for Dec 31, 7:00 PM ET. Do not make a second one. Shot list removed: parts overlapped the paid plan.
-   Proof of the pattern: herdigitalmaya "walking into 2027", 1.2M views, over 99 times usual (Dec 29).
+0r. **GBL TikTok, "Coffee on your face?"** (added Jan 1 2027 by the trend watch, 11/12, last day Jan 15). **7 to 8 s**, real hands and real objects (if a face: Dee, label "Dee · AI character").
+   0 to 2 s: spoon of used coffee grounds into a small bowl beside a mug. 2 to 4 s: honey, a splash of water, stir. 4 to 6 s: soft brush dabs it on a cheek. 6 to 7.5 s: warm rinse, towel pat, loops to the mug.
+   Captions: "Coffee on your face?" / "Grounds + honey" / "Cheeks only" / "Patch test first".
+   Ask: "Would you try it? Comment 1 (yes, tonight) or 2 (my coffee stays in the mug)". Never under the eyes; no glow, wrinkle or age promise; no product or link.
+   Proof: katwellnesslife "My skin eats coffee to glow up" 142.4K views, over 99 times usual, 1 day old on Jan 1 (Instagram, ViralHunter). Pattern only.
+0q. **GBL TikTok, "Silk or cotton pillowcase?"** (added Jan 1 2027 by the trend watch, 11/12, last day Jan 15). **7 to 8 s**, real objects.
+   0 to 2 s: a cotton and a silk pillow side by side. 2 to 5 s: a hand runs over each; hair slides on the silk. 5 to 7.5 s: hair lifts off the silk pillow smooth, loops.
+   Captions: "Silk or cotton?" / "1 = cotton" / "2 = silk". Ask: "What's on your pillow tonight? Comment 1 (cotton) or 2 (silk)".
+   No hair-loss, wrinkle or age promise ("less tug" at most); no product or link.
+   Proof: beauty.nncy numbered routine ("sleep on a silk pillowcase to minimize friction") 408.8K views, 21.4 times usual, 1 day old on Jan 1 (ViralHunter). Pattern only.
 0p. **MSL TikTok, "Only got 5 minutes?"** (added Dec 30 by the trend watch, 11/12, last day Jan 13). 12 to 15 s, Joan, label "Joan · AI character", realistic avatar.
    Frame 1: Joan in her kitchen twists a kitchen timer to 5 minutes, kettle on. Then one visible change every 3 s: heel raises holding the counter, counter push-ups,
    slow sit-to-stand from a kitchen chair, arm circles; last shot: kettle clicks off as the timer rings, loops to the timer.
@@ -45,7 +53,7 @@ The agents work inside runs that already exist; none posts or starts by itself.
 3. **GBL TikTok, "90s brows or now?"** (was 0n; added Dec 27, last day Jan 10). **7 to 8 s**, cut from 16 s to one round. Dee, label "Dee · AI character".
    0 to 2 s: close-up, one brow thin and dark. 2 to 5 s: brushed up, soft taupe strokes on the other brow. 5 to 7.5 s: both brows, small head turn, loops.
    Captions: "90s brows" / "or now?" / "Follow for easy brow fixes". Post caption asks: "Who talked you into thin brows?" Cosmetic only: no product, brand, stamp or link.
-   Proof: thebrowshortcut "Brows left in 1998?" 262.2K views, 43.4 times usual, 5 days; our own 1 or 2 post "Brows gone by lunch?" 14.7% watched to the end (Dec 27).
+   Proof: thebrowshortcut "MILK. EGGS. EYEBROWS. If the 90s took your brows too" 72.8K views, 11.9 times usual, 1 day old on Jan 1, and getbrowlala "after 50 my brows just sort of left" (TikTok, 1 d); earlier thebrowshortcut "Brows left in 1998?" 262.2K views, 43.4 times usual, 5 days; our own 1 or 2 post "Brows gone by lunch?" 14.7% watched to the end (Dec 27).
 4. **GBL TikTok, "Hands look older?"** (was 0e; added Dec 21, last day Jan 4). **7 to 8 s**, real hands only, no face needed.
    0 to 2 s: open on dry hands beside an open face cream. 2 to 6 s: the last dab goes over the backs of both hands. 6 to 7.5 s: hands turn in window light.
    Captions: "Face gets cream" / "Hands get none?" / "Follow for easy hand care". Post caption asks: "Do you do both?" No wrinkle, spot or age promise.
@@ -55,12 +63,12 @@ The agents work inside runs that already exist; none posts or starts by itself.
    Ask: "Save it for tonight." No mobility, pain or hormone claims.
    Proof: Instagram "Two simple stretches" 681K views, 935 comments (Dec 19).
 
-Ideas 0, 3 and 4 were cartoon duels. Their proof is for the topic, not for this realistic form, so treat each as a test and judge it on its own numbers.
+Ideas 3 and 4 were cartoon duels. Their proof is for the topic, not for this realistic form, so treat each as a test and judge it on its own numbers.
 
 ## Left this list on Dec 27 2026
 | Idea | Why |
 |---|---|
-| 0l, 0k, 0i, 0h, 0c | Their dates have passed (Christmas, Boxing Day, longest night) |
+| 0 (2026 me or 2027 me, posted Jan 1), 0l, 0k, 0i, 0h, 0c | Their dates have passed (Christmas, Boxing Day, longest night) |
 | 0b, 1, 3 | 62 s Glow & Brow Lab TikTok lists: the channel only takes 7 to 8 s |
 | 0g, 0f, 2 | 62 s cartoon lists; our long lists hold 0 to 6% to the end. The tired-evening topic lives on in idea 2 above |
 | 0a, 0 | Thin proof when added, and built for cartoon objects |
