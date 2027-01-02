@@ -1,17 +1,17 @@
 {
  "content-innovation": "2026-12-31T04:14",
- "announcements-16f568": "2026-12-28T19:41",
+ "announcements-16f568": "2027-01-01T14:07",
  "claude-skills": "2026-12-18",
  "weekly-testimonials": "2026-12-30T15:15",
  "sales-resources": "2026-12-18",
  "stuck": "2026-12-18",
  "read-this": "2026-12-18",
  "read-this-content-reviews": "2026-12-18T17:32",
- "health-content-reviews": "2027-01-01T03:22",
+ "health-content-reviews": "2027-01-02T01:45",
  "beauty-content-reviews": "2026-12-31T02:01",
  "other-content-reviews": "2026-12-18",
- "wins": "2027-01-01T04:31",
- "general-questions-v": "2027-01-01T00:26",
+ "wins": "2027-01-02T05:00",
+ "general-questions-v": "2027-01-01T19:23",
  "_note": "SRC-019 sweep Dec 18 2026; daily task trig_019aYsXkUHPGquo797rhoyRG reads posts newer than these dates",
  "coverage_pass_2026-12-18": {
   "posts": 13136,
@@ -23,9 +23,10 @@
   "src": "SRC-020"
  },
  "last_check": {
-  "at": "2027-01-01T06:00Z",
-  "result": "27 spaces, none new. No new staff post in content-innovation or any lesson space. wins/general-questions/start-here: member posts only. 18 coach comments Dec 31; 5 newest Looms transcribed: 1 repeated correction (short form first until ~$500 sales) -> rule 20, 1 watch item promoted -> rule 21, 4 new watch items.",
-  "coach_looms_checked_through": "2026-12-31T19:45Z",
-  "src": "SRC-029"
- }
+  "at": "2027-01-02T05:40Z",
+  "result": "27 spaces, none new. content-innovation and other lesson spaces quiet; 1 new announcement (Jan 1 accountability post, motivation only, duplicate). wins/general-questions/start-here: member posts only. 10 coach comments since Dec 31 19:45; 5 newest Looms transcribed: 1 repeated correction (pain point before value line) -> rule 22, 2 new watch items, 1 rejection (FB caption link).",
+  "coach_looms_checked_through": "2027-01-01T23:09Z",
+  "src": "SRC-030"
+ },
+ "start-here-d52987": "2027-01-01T20:02"
 }

@@ -51,6 +51,12 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
 21. (SRC-029, second sighting of the SRC-028 watch item) In a long caption list, the main item (under D-109 B on
     MSL/GBL: the free offer / keyword line) moves up to about line 2-4, so it is on the reader's mind straight away;
     the keyword line still repeats at the end. Rule 17 still holds when the list is short and the item is last.
+22. (SRC-030, Jan 1, seen on 2 Looms the same evening) Pain point before the value line: the caption names one
+    relatable everyday pain the viewer feels (for example "Ever hit that 2 pm slump?" or "Waking up already tired?")
+    and only then gives the reason line ("That's why I do this every morning") and the value lines (rule 3). Build a
+    short list of relatable pain points per product with Claude first and rotate them. Under D-109 B on MSL/GBL the
+    feed still names no product: the pain line leads into the free-offer / keyword line. No cure/treat/prevent words,
+    no numbers promised, "may support" wording only where a benefit is named.
 
 ## 1b. Coach notes Dec 20 (SRC-021)
 - New page, first videos: no product link and no hard sell; the comment ask offers free tips or a free routine
@@ -94,6 +100,15 @@ Announcements, Weekly Interviews (9), Sales Wins (60 latest), Stuck, Read This, 
   into the new year), not only describe the scene (same outfit, same goal). The coach's "10x more energy" example is a
   number promise: we write it without numbers ("walking into 2027 with more energy than I had last year").
 - (SRC-029) Check the AI voice says the product word right (one render said "AAD" for NAD+): listen before posting.
+- (SRC-030, Jan 1) A slow, long list video can be sped up slightly (about 1.15x in CapCut) to keep retention; then mute
+  the render and add the same sound in the app (rule 18). Keeps the reference's clip order; does not cut clips (section 2).
+- (SRC-030) When a page pushes one offer, the video itself should show that offer's item in a scene, not only other
+  items (under D-109 B: an unbranded item, no name on screen).
+- (SRC-030) Rejected: a link in Facebook captions "because it is clickable there" (D-109 B wins; the open Growth Room
+  question on MSL FB free-page links stays David's, D-146 (4)).
+- Repeats seen Jan 1 (no new rule): text a bit smaller and inside the safe zone clear of the app icons (rules 5, 8),
+  copy the reference's text size and spacing (rule 6), black outline (rule 15), age sized up at the top (rule 9),
+  "Read caption" on screen (rule 4), keyword words in quotes (rule 1), send the caption with each video for review.
 - Repeats seen Dec 31 (no new rule): centre the text (rule 8, D-023), age sized up in the hook (rule 9), send the
   caption with each video for review, don't post before the fix.
 - Repeats seen Dec 30 (no new rule): pick a trending Instagram audio when posting; mute a glitchy render and add the

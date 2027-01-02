@@ -1,4 +1,4 @@
-# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.27, 2027-01-01) — LIVING DOCUMENT
+# COASTALKEY CONTENT CREATION GOVERNANCE COMPENDIUM (v3.28, 2027-01-02) — LIVING DOCUMENT
 
 > **D-125 THE AGENCY AND DAVID'S CURRENT RULES (David, Dec 27 2026: "create a complete AI Agency for the Coastalkey
 > Studio"). The rules listed here are David's own decisions of Dec 22 to 27 and win over older lines in this document,
@@ -617,6 +617,7 @@ bots `.claude/agents/ck-*.md`.
 | 1.58 | 2026-12-18 | D-107: Stories ON (ck-dc-stories-nurture active, replaces D-041) | David, Dec 18 6:56 AM |
 | 2.6 | 2026-12-22 | D-115: SRC-023 daily intake; Dec 20 DFY batch (12 SRC023-* refs, New Year 2027 in the TEST slot Dec 26 - Jan 10); ck-supplement-dfy-library Dec 20 block; ck-community-coach-rules items 14-15 | Digital CEO under D-110, Dec 22 |
 | 3.14 | 2026-12-27 | D-133: David's own Story promotes the channels, avatar video only; construction and real estate retired | David, Dec 27 3:48 PM |
+| 3.28 | 2027-01-02 | D-147: SRC-030 daily intake; coach rule 22 (pain point line before the value line in captions) in ck-community-coach-rules; 2 watch items; FB caption link advice rejected (D-109 B) | Brain (D-105) |
 | 3.27 | 2027-01-01 | D-146: Decision Desk Jan 1 night: P-059 evening review takes TikTok per-video views/watch/likes from Buffer includeMetrics (Windsor tiktok_organic only for followers and full-watched rate); memo 2027-01-01 A + B (MSL YouTube as follow feeder, team input only); L-040 ruling in STUDIO_REVIEW.md; MSL FB free-page link question (D-109 B) left to David | Digital CEO (D-110) |
 | 3.26 | 2027-01-01 | D-145: SRC-029 daily intake; coach rules 20 (short form first until ~$500 in sales) and 21 (main item up to caption line 2-4) in ck-community-coach-rules; 4 watch items | Brain (D-105) |
 | 3.25 | 2026-12-31 | D-144: Decision Desk Dec 31 night: P-058 evening review takes YouTube from the 03:13 ET yt_<date>.json (Windsor only if missing); qa_check blocks a Glow & Brow Lab TikTok item outside 7.0-8.0 s (D-125 (4), au-gate finding); Stories no-blank-night fallback + Jan 1 H3 Instagram rows in stories_ready.md | Digital CEO (D-110) |
