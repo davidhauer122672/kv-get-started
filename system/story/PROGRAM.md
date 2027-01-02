@@ -76,15 +76,18 @@ Write briefs only for the themes above. Do not write Build Smart, Property Playb
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
 ### Spy briefs for the Story (ck-spy, Jan 1 2027; replaced each day; themes above only, numbers re-read in Windsor on the day)
-- CEO T-11 pick for Fri Jan 1 (Day 16, theme "one video taken apart"; set Dec 31 21:4x ET): FORMATS.md row Fri Jan 1, format D "Teardown"
-  (sofa, clip in the inset above; light gray henley, white trousers), hook: "First video of the year, taken apart in 12 seconds." Shape from
-  SPY-20261231-10 below (one line stays, one line changes). Inset: OUR newest Glow & Brow Lab BROW reel (e.g. "Brows gone by lunch?"), never a
-  nail-pen post (those carry #ad and a product; no product in the Story). Panel-1 live-number gate: one Glow & Brow Lab number re-read in
-  Windsor that day, rounded down, channel named; none readable = drop panel 1, open on the inset. Close names channel AND platform
-  (G-20261231-DAVID-FB-1): "Follow Glow & Brow Lab on Instagram."; the Story task logs GBL IG followers at post and +24 h. Post window
-  18:00-19:45 ET so the ring never goes blank (Day 15 expires ~20:02 ET; G-20261231-DAVID-FB-2). One panel (test graded Sun Jan 3).
-  David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box or banner. No health claim, offer card, paid plan,
-  money promise or real estate. Spare if a check fails: SPY-20261228-6 ("the one list I read", count re-read that day).
+- CEO T-11 pick for Sat Jan 2 (Day 17, theme "a lesson from a flop"; set Jan 1 21:4x ET, replaces the Fri pick, Day 16 done 18:20 ET): FORMATS.md
+  row Sat Jan 2, format E "Flop file" (light home interior, seated, coffee cup; sand linen shirt, sleeves rolled). Hook: "This one got almost nobody.
+  Here's the one thing I changed." Flop: OUR weakest recent Mind & Sleep Lab Instagram post re-read in Windsor that day (Jan 1 evening review: the
+  Dec 31 "2026 me" post, 21 views, worst post of the 3-day/24 h reads), number rounded down and channel named; none readable = no number, say
+  "almost nobody". Shape: SPY-20270101-10 only if that flop opened on a title card or text slide (check its first frame); otherwise the Dec 31
+  spare SPY-20261231-3 below. The "one thing changed" is a real change we made after it (e.g. the Jan 1 movement post or the Jan 2 Night Swap
+  opening on the food/move in second one), never an invented result. Close names channel AND platform (G-20261231-DAVID-FB-1): "Follow Mind &
+  Sleep Lab on Instagram."; the Story task logs MSL IG followers the evening before (G-20270101-DAVID-FB-3), at post and +24 h. Post as soon after
+  18:00 ET as the checks pass: Day 16 expires ~18:20 ET, so the target is 18:00-18:20 (ring not blank); the 9:07 PM safety net stays. One panel.
+  Meta link sticker (G-20270101-DAVID-FB-1, Brain change): only to our own channel, never over David's avatar or the bottom text; skip if not offered.
+  David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box or banner. No health claim, offer card, paid plan, money promise,
+  product or real estate.
 - SPY-20261231-10 (kept for tonight's T-11 pick; Fri Jan 1 "one video taken apart", FORMATS.md D Teardown; fits the row's New Year hook): "This video got 13,000 sends with five
   lines of text. One line stays the whole time. One line changes." -> inset: OUR newest Glow & Brow Lab or Mind & Sleep Lab clip that uses the pinned-line
   layout (if none is posted yet, our own clip with the two lines drawn over it) -> "Follow Glow & Brow Lab." Proof is theirs (ariel.lee.glow 'I'm 59' reel,
