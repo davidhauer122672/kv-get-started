@@ -94,7 +94,8 @@
    "interaction_score": 60797,
    "is_per_1k": 164.4,
    "comments_per_1k": 1.9,
-   "note": "Same template as VH-1231-G1 (kendallhayesbeauty). Reference is 172 s and sampled; a 30-40 s structure recreate of the first 22 s + our routine, not a one-to-one D-100 copy."
+   "note": "Same template as VH-1231-G1 (kendallhayesbeauty). Reference is 172 s and sampled; a 30-40 s structure recreate of the first 22 s + our routine, not a one-to-one D-100 copy.",
+   "fact_check_0102": "age label = cast sheet: Linda 60 (Part 5), on-screen label only, no spoken or caption age (D-112 (1)) - correct as written; BROWS is live and its reward is named (D-108.7), RADIANT stays off GBL IG (D-112 (9)); the '10-second brow routine (stamp, fill, set)' must not show or name a product in the feed (D-109 B): an unbranded stamp with no pack, logo or shade name, or pencil + gel instead; no 'look younger' or age-reversal line (6.1), 'Grandkids? Both of them?' stays a scene reaction; GBL TikTok takes only a 7-8 s cut of this (D-125 (4)), so the 30-40 s version is IG/FB only; reference is 172 s and sampled, so a PROMISING structure lead, not a D-100 one-to-one recreate"
   }
  ],
  "MSL": [
@@ -205,7 +206,8 @@
    "tier": "PROMISING",
    "interaction_score": 23365,
    "is_per_1k": 117.7,
-   "comments_per_1k": 8.1
+   "comments_per_1k": 8.1,
+   "fact_check_0102": "cast Joan 58 matches cast.md; no restaurant or chain name on screen or in the caption (6.5 no retailer or brand names); 'done in 20 minutes' is true only with cooked (rotisserie or leftover) chicken - orzo itself takes about 8-10 minutes, raw chicken pieces need longer and must reach 165 F inside (USDA FSIS safe minimum) -> show cooked chicken going in, or say 'about 30 minutes'; 'tastes exactly like theirs' is a taste claim about a named dish - keep it as 'tastes like the restaurant one' with no brand; calorie line and cookbook not copied (6.1, D-125 (6)); reward 'we make the top answer' is a named reward, not a keyword (no new keyword, Part 8)"
   },
   {
    "id": "IG-0101-M2",
@@ -297,7 +299,8 @@
    "tier": "PROMISING",
    "interaction_score": 11388,
    "is_per_1k": 160.8,
-   "comments_per_1k": 7.2
+   "comments_per_1k": 7.2,
+   "fact_check_0102": "cast Ray 61 matches cast.md; cinnamon: the usual supermarket cinnamon is cassia, which is high in coumarin (BfR 2006 advice; EFSA 2008 tolerable daily intake 0.1 mg coumarin per kg body weight), so 'three places it goes' every day (tea, warm milk, a water jug) is the wrong habit to model -> ONE cup, 'one stick in tonight's cup', no daily-stack line; 'caffeine-free cup' is not true of decaf tea (decaf still carries a small amount of caffeine) -> 'herbal tea' or 'a decaf cup', never 'caffeine-free' with decaf; no health effect for cinnamon (blood sugar, immunity) in words or on screen (6.1) and the reference's anatomy model and 'remedies' DM are not copied; question close 'What's in your evening cup?' is fine (no keyword)"
   }
  ],
  "shortfall": "GBL: 1 pack (ken.remedie, structure recreate of the first 22 s; same template as VH-1231-G1). No new beauty reference passes D-076 in ViralHunter or TikTok this week. MSL leads not opened: mayabryant.wellness Dhh25hzuYDj (547 comments on 46K, 11.8/1k), susan.healthy DhjR-4FR8ft (beans, 331 comments) - open on the next run before production."

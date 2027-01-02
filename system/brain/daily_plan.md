@@ -3756,3 +3756,13 @@ Follows per 1k: MSL FB 4.0, 0.0 elsewhere. Clicks per 1k: 0. Keyword comments 0;
 **Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended by D-122).
 Credit ledger 2027-01-01 (evening review): Higgsfield 0 spent (balance 0.33, below the 60 floor); Flow 0; 0 renders. Month: 0 Coastalkey spend; January reset pending. By tier: A 0 / B 0 / C 0.
 **Proposals to the Decision Desk:** P-059 (TikTok per-video figures from Buffer in the evening review).
+
+## Improvement shift 2027-01-02 03:13 ET (cloud, unattended; 0 credits; read-write: last commit 07:16 UTC, 57 min before start)
+Queue empty (`qa_check --queue` 0 items, Marketing team books the MSL/GBL feeds), so the checks ran on what is booked in Buffer (read only).
+1. Quality Gate (ck-qac-mgr): Buffer preflight for the nights of Jan 2 and Jan 3 -> `system/growth_room/handoff/GR15_buffer_preflight_jan2-3.md`. Night counts inside the cap; 0 Buffer errors. 3 more GBL TikTok nail-pen posts on Jan 3 break Part 6.4 (known, with David under D-142); 6 GBL FB nail-pen posts repeat "Get your kit here" (sent 11 times in 7 days, D-021); new MSL couple post (IG/FB/TT), "Tired by 3 PM" drafts and the MSL YT side leg lift pass.
+2. Tool (ck-ops-sysadmin): `buffer_preflight.py` ends with the count per channel per ET night (scheduled + drafts), so GR notes no longer count the cap by hand; same 20 flags as before the change.
+3. Measurement (ck-ana-mgr): Windsor YouTube read (data to Dec 30) -> `system/metrics/raw/yt_2027-01-02.json` for tonight's evening review (D-144 (1)): standing march 24 -> 39 -> 27; calf raises 13 on day 1; toe raises 1,133 -> 359 -> 91 -> 5; 0 subs Dec 29-30.
+4. Research Desk (ck-int-comp-mgr): formats_check --write (beauty 21, health_msl 40, health_cec 1, animated 0, transplant 6, nad_dfy 3, longform 0; 14 entries expired, 12 fresh -> expiring). Dedupe refs Jan 1: 3/3 KNOWN; the 2 unopened MSL leads (Dhh25hzuYDj, DhjR-4FR8ft) are NEW for the next Spy run; 500 known reels.
+5. Fact check (ck-int-fact-checker): fact_check_0102 on IG-0101-G1 / M1 / M2 (cast ages all match; brow stamp unbranded or pencil + gel in the feed, D-109 B; soup "20 minutes" only with cooked chicken, 165 F; cinnamon: one cup, not three daily places (cassia coumarin, EFSA TDI); decaf tea is not "caffeine-free").
+Validation: qa_check --queue 0 items, 0 BLOCK; compendium in sync.
+For the evening review: 1 candidate lesson (ck-int-fact-checker: check every "do it in every drink/meal" habit for a daily-amount limit). health_msl usable TOP fell 46 -> 40 in one day; the next Spy run's MSL leads matter. 0 credits.

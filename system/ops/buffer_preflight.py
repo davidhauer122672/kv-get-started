@@ -9,7 +9,7 @@ Prints one line per scheduled/draft post from --from on (default: now), with the
   7 to 8 s only (D-125.4), Facebook feed = video (D-125.3), feed posts only 6 PM to 6 AM ET (D-125.2), more scheduled feed
   posts on a channel in one ET night than the cap (1 to Dec 27 under D-117, then 3 under D-109 C/D), TikTok #ad / affiliate /
   comment-WORD offers (Part 6.4), any Buffer error on the post, and the same first line as a post sent on that channel in 7 days (D-021).
-  A channel that is not one of our 9 is listed and not judged.
+  A channel that is not one of our 9 is listed and not judged. Ends with the count per channel per ET night ("3+1d" = 3 scheduled, 1 draft).
 A flag is a lead for a human or seat to read, not a verdict: e.g. "reverse" in a bank-refund line is not a health claim.
 Marketing team posts are never edited, moved or deleted by Coastalkey (D-116 (2)); findings go to growth_room/handoff/.
 """
@@ -95,6 +95,16 @@ def main(argv):
         bad += bool(out)
         print(f"{n['status']:<9} {ts(n['dueAt']).astimezone(ET):%b %d %H:%M} ET {page} {c} {n['id']} | {first(n.get('text'))[:50]} | {'; '.join(out) or 'ok'}")
     print(f'{bad} post(s) with a flag')
+    # Jan 2 2027: every GR preflight note counted the night cap by hand; print it (scheduled + drafts per channel per ET night)
+    tally = {}
+    for n in nodes.values():
+        if n['status'] not in ('scheduled', 'draft') or ts(n['dueAt']) < frm: continue
+        page, c = CH.get(n['channelId'], ('?', '?'))
+        if page in ('NT', '?'): continue
+        k = (night(ts(n['dueAt'])), f'{page} {c}'); s, dr = tally.get(k, (0, 0))
+        tally[k] = (s + (n['status'] == 'scheduled'), dr + (n['status'] == 'draft'))
+    for nt in sorted({k[0] for k in tally}):
+        print(f'night {nt:%b %d}: ' + ' · '.join(f'{ch} {s}+{dr}d' for (x, ch), (s, dr) in sorted(tally.items()) if x == nt))
 
 if __name__ == '__main__':
     main(sys.argv[1:])
