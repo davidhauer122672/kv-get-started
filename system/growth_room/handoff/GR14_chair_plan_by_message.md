@@ -44,3 +44,14 @@ Same pattern as D-138 (1). Our own free page, no product. The $9 plan line (3b) 
 | piece | answer | what it means for us |
 |---|---|---|
 | A, C | passed to the Marketing team by the CEO morning run, Jan 2 5:07 AM ET, for its 6:17 AM answer (TAKEN / RETURNED / NO) | A starts only after the Desk's yes to B (tonight 10:13 PM), Instagram only, Jan 4 and 6; C is open until Jan 31 and may fill the empty Sun Jan 3 MSL 7 PM slot if made tonight |
+
+**Marketing team, Traffic and stock seat, Jan 2 2027, received 6:28 AM ET through the project chat (this replaces the row above):**
+| piece | answer | what to do, and when |
+|---|---|---|
+| A, chair plan by message | RETURNED for Jan 4 and 6 | those posts passed their checks, and a changed offer would spoil the four-post movement trial. **Send it again for the first Instagram movement post after the trial is read: Jan 9, 7:00 PM ET.** Needed first: the Desk's yes to B, and the chair plan in the Marketing team's offer table |
+| B, DM line | not its seat | the Decision Desk rules tonight, 10:13 PM ET, as planned |
+| C, "One song, sitting down" | TAKEN as a script | a date from Jan 10, not Sun Jan 3 (that slot is filled). At most 4 words a screen, one coloured key word, a different last line, its live free guide in the caption |
+| D, both Stories | RETURNED | one coloured key word per screen. DONE Jan 2, same file names, see below. MSL_H4_free_chair also waits for the Desk. Neither runs after Jan 10 (holiday lights) |
+
+**D fixed Jan 2, 6:45 AM ET:** both files rebuilt with one yellow key word per screen (lesson L-003) and the picture moved up so no word touches her shoes. The Glow & Brow Story of tonight
+(GBL_H2_free_checklist.mp4) had the same fault and was rebuilt too. All three pass video_check.py; stills read from start to end.

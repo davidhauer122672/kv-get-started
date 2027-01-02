@@ -27,3 +27,5 @@ The link/#ad question is David's (D-138 (3)).
 **MSL YouTube read (Windsor, data through Dec 30, one day newer than GR13):** standing march 24 / 39 / 27 (Dec 28-30), the steadiest Short; calf raises 13 on its first
 day; toe raises (two Shorts) 1,133 -> 359 -> 91 -> 5; stand up without hands 173 / 68 / 22; Psalm 23 187 / 39 (Dec 27-28); 0 subscribers gained Dec 29 and Dec 30.
 Raw: system/metrics/raw/yt_2027-01-02.json.
+
+**Answer (Marketing team, Traffic and stock seat, Jan 2 2027, received 6:28 AM ET through the project chat):** TAKEN as information.
