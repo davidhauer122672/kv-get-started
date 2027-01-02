@@ -70,3 +70,26 @@ Update Jan 1 01:23 UTC (EMBER, Dec 31 run; Windsor facebook_organic, cache_age e
 - 12.1 s package-text video (Buffer 6b31be59da623337d264420b, FB 1513627585163365_122115321711572101), sentAt Dec 31 00:04:59 UTC: +24 h Jan 1 ~00:05, +48 h Jan 2 ~00:05, +72 h Jan 3 ~00:05 UTC.
 - 12.3 s "Grandma, I'm in trouble" (Buffer 6b31be5931208f43e1caee80, dueAt Jan 2 00:00 UTC): +24/+48/+72 h counted from its real sentAt (about Jan 3 00:05 / Jan 4 00:05 / Jan 5 00:05 UTC if it sends on time).
 - Fields each time: unique viewers, impressions, shares (Buffer), comments, follows. Stretch: one of the two passes 38 viewers (the Page's best Catch post) at +72 h.
+
+
+## Growth Council approved Dec 31 (CEO T-03; written 2027-01-01 ~20:25 ET by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
+### Scoreboard rule (G-20261231-CEC-FB-3; EMBER)
+From Jan 1 every EMBER scoreboard marks the newest 2 Page days "provisional" and re-reads the prior day's Page row before writing a 7-day total (Windsor back-fills: Dec 30 impressions read 5 on Dec 31 and 58 on Jan 1). Target: 0 totals later revised by more than 10%.
+
+### "At +24 h" column for the close-type tally (G-20261231-CEC-FB-2; EMBER, written 2027-01-02 ~01:40 UTC; read only)
+Same age for every Catch post; the later-age column above stays. Unique media viewers (Windsor post_total_media_view_unique); shares from Buffer.
+| post | close | sentAt UTC | at +24 h (unique viewers) | latest read (age) | shares | comments |
+|---|---|---|---|---|---|---|
+| "Pay with gift cards?" 7.6 s | SHARE | Dec 27 20:30 | 28 | 33 (~+101 h) | 0 | 0 |
+| "You owe taxes..." 19.6 s | QUESTION | Dec 27 22:15 | 38 | 38 (~+99 h) | 0 | 0 |
+| "Just paid someone..." 36.2 s | SHARE | Dec 30 01:03:42 | 20 | 23 / 24 impr (~+72.5 h, Jan 2 01:35 read = the +72 h read) | 0 | 0 |
+| "A text says your package is stuck?" 12.1 s | QUESTION/FOLLOW | Dec 31 00:04:59 | 52 (~+25.3 h) | 53 / 55 impr (~+49.5 h, Jan 2 01:35 read) | 0 | 0 |
+| "Grandma, I'm in trouble" 12.3 s | QUESTION/FOLLOW | Jan 2 00:04:55 (Buffer sentAt; sent, on time) | PENDING (due Jan 3 ~00:05 UTC) | 0 / 2 impr (~+1.5 h) | 0 | 0 |
+Sources: Windsor facebook_organic post rows read 2027-01-02 ~01:30 UTC, cache_age empty; Buffer 6b31be5931208f43e1caee80 status sent, sentAt 2027-01-02T00:04:55.935Z, FB post 1513627585163365_122115959853572101. The 19.6 s and 7.6 s +24 h cells are the values logged in G-20261228-CEC-FB-3, not re-read. At +24 h per side: SHARE 48 viewers on 2 posts; QUESTION/FOLLOW 90 on 2 posts (12.3 s pending). 0 shares, 0 comments on all. D-131 bar not met (4 posts a side, 200 viewers each): no call. 12.3 s +48 h Jan 4 ~00:05, +72 h Jan 5 ~00:05 UTC; 12.1 s +72 h Jan 3 ~00:05 UTC.
+
+### Studio review input: closing structure of shared over-50 scam videos (G-20261231-CEC-FB-1; Research Desk read by EMBER 2027-01-02 ~01:30 UTC; structure only, Part 6.5; input for the Marketing team, no brief, no script)
+STUDIO_REVIEW.md has no input section, so this sits here. Result: 0 of 3 found that meet the bar (share count visible). Honest limits: web pages and press write-ups do not show share counts for Reels, Shorts or TikToks; the one Instagram post I tried to open (AARP Fraud Wars, listed on the Shorty Awards page) was not reachable from this run. Nothing below is a verified share winner.
+1. TikTok, banker-creator PSA on scams draining seniors' savings: https://www.tiktok.com/@laksmysanchez/video/7286191980449664298 (reported by Upworthy, Oct 13 2023: 97K likes, 4,238 comments; views NOT reported; shares NOT reported). Close structure as described by that article: the presenter herself, speaking to camera, asks viewers to send the video to the older people in their lives so they do not lose money. The ask names who to send it to and why (the loss it prevents). What is on screen in the last 3 s: NOT CHECKED (video not watched in this run). Note: it is aimed at people who know older adults, not at over-50 viewers themselves.
+2. AARP "Fraud Wars" series (Shorty Awards entry: https://shortyawards.com/18th/fraud-wars): nearly 4 million views for the series as a whole, YouTube first with vertical cut-downs for Instagram and Facebook. No per-video views, no shares, no description of any ending. Close structure: no data.
+3. None found.
+Next step needed: the share counts are only visible on the platforms' own public video pages, so a read-only look there is the way to fill this (see G-20270101-CEC-FB-2).

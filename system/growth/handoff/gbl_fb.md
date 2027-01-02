@@ -101,3 +101,15 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 - 122109948117583013 (reel 2261552114714637, "Kitchen VS Brow Scissors"): 3-D eyebrow characters.
 - Dec 30 01:45 UTC booking "Brows dry and frizzy this winter?" (Buffer 6b32d18a61da62bb5d345c66, reel 2398031247665732, 10.0 s, "Harsh Toner VS Oil"): 3-D eyebrow characters; 62 reach / 68 impr, 0 reactions at the Buffer read. Its FB caption carries "#ad" and the nail-pen shop link (D-138 (3) flag, report only).
 - Ruling in force: David answered "yes" on Dec 29 2026 9:52 PM ET to eyebrow characters on Facebook (Compendium D-125 item 15), so all 3 are allowed looks. No 2-D cartoon seen. For the Desk: no action needed on the look.
+
+
+## Growth Council approved Dec 31 (CEO T-03; written 2027-01-01 ~20:30 ET by the Growth Council run; read only, Coastalkey edits no team post)
+### First-3-s character check, 6 GBL FB nail-pen posts (G-20261231-GBL-FB-1; Chrome read of the Buffer source files at 0.3 / 1.5 / 2.8 s, 2027-01-01 ~20:28 ET)
+- 6b32d1909efd29bb473d0fe8 (sent Dec 31 23:15 UTC, reel 2898400927227875, Rosé, 9.8 s): "Before" hand, then pen and magnet in hand. NO on-screen AI character.
+- 6b32d19361da62bb5d345fd8 (sent Jan 1 01:45, reel 2220671701864882, pearl, 9.3 s): "3 steps to pearl nails", hands + pen. NO character.
+- 6b32d18f26472f34b885dcb2 (sent Jan 1 03:45, reel 2110927742942480, Amethyst, 9.8 s): "How do they get that line?", nails + magnet. NO character.
+- 6b32d1debea326270007923e (sent Jan 1 23:15, reel 2318084699087690, Rosé/Mocha, 10.4 s): two hands side by side, "Rosé or Mocha?". NO character.
+- 6b32d1dffc98c3714254e878 (scheduled Jan 2 01:45 UTC, Petal, 9.1 s): "Nude nails, but make them shine", hand + pen. NO character.
+- 6b32d1dc26472f34b88601bd (scheduled Jan 2 03:45 UTC, Glacier, 9.4 s): "Winter nails, one pen", hand + pen. NO character.
+- Result 0 of 6 show a realistic AI character or the 3-D eyebrow characters in the first 3 s (hands and product only). All carry an "#ad · AI-generated video" on-screen label and "#ad" + the shop link in the caption.
+- Flag for the Digital CEO's 4:41 AM Buffer audit (report only): D-125 item 3 ("every Facebook feed post on every Page is an avatar video with a realistic character") is not met by these 6 posts. They come from the nail pen launch project (David's own chats); the exception, if any, is David's. Coastalkey edits, moves or deletes nothing. Owner question on YT channel 6b32c771ff36e1dda21968b7 already answered by the Desk (D-144 (4)): not ours, touch nothing.

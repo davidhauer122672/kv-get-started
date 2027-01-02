@@ -185,6 +185,15 @@ Day 11 (Dec 27) passed every check and was posted at 6:30 PM ET with no stills. 
 - REJECTED part: the fixed corner tag "Day N · building 3 channels in public". David's Dec 29 text rule wins (words below him, 3-4 at most, outlined
   letters, no banner, plate or corner block). Target: panel 1 >= 40 views final on Dec 31; 7 d net follows >= +6 for Dec 29-Jan 4.
 
+### Dec 31 approvals (CEO T-03; written 2027-01-01 by the Growth Council run) - inside D-133 and the one-panel standard
+- Named close (G-20261231-DAVID-FB-1): the last spoken line names the channel AND the platform ("Follow Mind & Sleep Lab on Instagram"). The Story
+  task writes that channel's Windsor follower count at post time and again at +24 h into the Log line; COMPASS grades views AND named-channel
+  follows. True ask, no promise. Target: named channel +5 at +24 h; David 7 d net follows >= +10 for Dec 31-Jan 6 (was +2).
+- No blank ring (G-20261231-DAVID-FB-2): post each day's Story before the previous one expires (prior post time minus 15 min), never before 6 PM ET
+  (D-125 item 2). Target: 0 blank minutes Jan 1-3, read from the posted times in the Log.
+- Grade (G-20261231-DAVID-FB-3): at the Sun Jan 3 review, one-panel Days 13-16 vs the Dec 27-28 multi-panel days, 4 a side (D-131), Recent posts at
+  +24 h; COMPASS writes the table into its Jan 4 report; the Sunday review decides whether one panel stays after Jan 3.
+
 > **Flow address (Dec 19 2026):** open https://flow.google.com/ (no /u/1/). After David's Dec 19 re-sign-in the /u/1/ slot shows the signed-out landing page; the plain address opens studio Google account (PRO). Confirm the account menu email before generating.
 David's personal profile (facebook.com/david.hauer.311) is in Professional Mode since Dec 13 (turned on by Claude in
 David's Chrome on his approval): followers public, insights on, Stories schedulable in Meta Business Suite.

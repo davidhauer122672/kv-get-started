@@ -221,3 +221,11 @@ Tally (adding Dec 29 24 h verdicts: +2 OVER, +1 NEAR, +2 RISING under bar, +7 UN
 | Dec 30 18:03 / 19:04 | MKT_MSL_MS1230_YO, MKT_MSL_CR1230_YO | Shorts (Marta story, calf raises) | MSL YT | 4 / 21 | - | - | ~26 | - | FAIL |
 | Dec 31 18:04-20:48 | MKT_GBL_CP1231, MKT_GBL_SN1231, MKT_MSL_MO1231, MKT_MSL_WY1231, MKT_MSL_JK1231_YO, MKT_MSL_PK1231_YO | reels/Shorts | MSL/GBL | 0-113 | - | - | 1-3 | - | too young; GBL TT CP/SN carry #ad + commission + Comment PEN (Part 6.4) |
 Tally (adding Dec 30 24 h verdicts: +0 OVER, +1 NEAR, +7 UNDER/FAIL): 12 OVER / 17 NEAR / 61 UNDER; every OVER a reel. GBL IG: 0 brow reels Dec 30-31; 5 nail-pen reels at 121-162 views (median 122) vs 6 brow reels Dec 27-30 at 116-773 (median ~474).
+
+## Growth Council approved Dec 31 (CEO T-03; written 2027-01-01 by the Growth Council run; input only)
+### Nail pen block (G-20261231-GBL-IG-2; numbers only, no ask, no sales figures)
+| week | channel | posts | median views | avg watch s | skip rate (gone in 3 s) | comments | "PEN" comments | saves / shares | follows |
+|---|---|---|---|---|---|---|---|---|---|
+| Dec 28 - Jan 1 ET | GBL IG (Reels) | 9 | 130 (41-162; 134 without the ~2 h old Jan 1 post) | 3.8 (3.0-4.3) | 65% (49-76%) | 0 | 0 | 1 / 0 | no data (see correction) |
+Same window, GBL IG brow Reels: 3, all Dec 28-29 ET (731 / 773 / 755, skip 36-57%), none since. Every GBL IG Reel over 1,000 views Dec 17-25 (11 posts) had a skip rate of 25-38%.
+Correction: Windsor's IG media_follows is not supported for Reels, so earlier "0 follows" / "-" lines for IG Reels in this file were blank readings, not measured zeros. Only followers_count (37, flat) is real.

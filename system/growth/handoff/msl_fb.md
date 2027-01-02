@@ -82,3 +82,30 @@ Written 2026-12-24 by the Growth Council run (Brain), from approved item(s) G-20
 
 ## Growth Council approved Dec 30 (CEO T-03; written 2026-12-31 ~20:25 ET by the Growth Council run; input only, Coastalkey edits, moves or deletes no team post)
 - Read rule (G-20261230-MSL-FB-1; ATLAS, read-only): if the team sends the Dec 31 ET 7 PM FB "Same man, two mornings" (Ray, 12.1 s side-by-side), read it at +24 h (about Jan 2 00:05 UTC) against that night's tip and log one line here for L-030 (realistic side-by-side vs presenter; a point, not proof, D-131). Not sent = "not sent", no line. Target: line by Jan 2 noon ET; >= 250 unique viewers. Baseline: FB food duels 69 / 211; FB posts Dec 23-29 2,682 unique viewers on 16 posts.
+
+## Growth Council approved Dec 31 (CEO T-03; written 2027-01-01 by the Growth Council run; input only)
+### NYE "two ways" posts on FB, measured for L-030 (G-20261231-MSL-FB-1; ATLAS read 2027-01-01 ~20:30 ET = Jan 2 ~01:30 UTC; Windsor facebook_organic, cache_age empty)
+L-030 point (realistic side-by-side vs presenter; a point, not proof, D-131): "2026 me or 2027 me?" (102648042679059_1175445285400406, Jan 1 00:00 UTC) 106 unique viewers / 121 impr at ~+25 h; "Will you make it to midnight?" (102648042679059_1175529048725363, 01:45 UTC) 29 / 33 at ~+24 h; 0 reactions and 0 comments on both. Against the Dec 30 FB night 170 / 138 / 27 and the FB food duels 71 / 211 (the 69 read is now 71): median 67.5 vs Dec 30 median 138 (~0.5x) and food median 141. Target >= 250 each: missed on both. Page follows 82 on Dec 31 and 82 on Jan 2 (+0). On FB the 7 PM slot beat the 8:45 PM slot again (IG went the other way: 21 vs 133). "Same man, two mornings" is still a draft, so no read.
+
+### Dec 20-24 MSL-FB approved items: went live or not (G-DESK-20261231-1; ATLAS 2027-01-01; sources approved.md, posts_log.csv, Windsor facebook_organic posts Dec 18-Jan 2)
+- G-20261220-MSL-FB-1 (X22 double down in the daily slot Dec 21-23): went live once: MSL_D21_FA21 102648042679059_1164272919850976 (Dec 21 13:24 UTC), 262 unique viewers. Dec 22 and Dec 23: not carried out (no Coastalkey MSL FB feed post Dec 22 01:25 UTC to Dec 23 23:15 UTC in posts_log or Windsor; the feed moved to the Marketing team).
+- G-20261220-MSL-FB-2 (cross-post IG risers R09, RM_A02c, puffy ankles to FB, Dec 22/25): not carried out (no FB row for these in posts_log; no such post in Windsor).
+- G-20261220-MSL-FB-3 (Featured swap to X22_FA19): not carried out (BLOCKED Dec 21: FB web offers only the 6 newest posts).
+- G-20261220-MSL-FB-4 (facebook rows in own_risers.json / viral_scoreboard.py): carried out as code, no post (DONE Dec 21-22).
+- G-20261220-MSL-FB-5 (IG WINDDOWN pointer line on MSL FB duel captions Dec 22-27): not carried out on any post (brief written Dec 21; 0 MSL FB captions Dec 18-Jan 1 contain WINDDOWN in Windsor; the only Coastalkey FB duel in the window, MSL_T21_FA21 102648042679059_1164851456459789, 249 viewers, lacks it).
+- G-20261221-MSL-FB-1 (double-down chain Dec 24-27, 12:2x-13:2x UTC): not carried out (no MSL FB feed post in a 12-13 UTC slot Dec 24-27; Marketing team posts only).
+- G-20261221-MSL-FB-2 (remove off-brand post): not carried out (REJECTED Dec 21; owner traced in G-20261222-MSL-FB-2).
+- G-20261221-MSL-FB-3 (feature any MSL FB post >= 1,000 viewers): not carried out (BLOCKED Dec 31: best reel 351 plays, none >= 1,000).
+- G-20261221-MSL-FB-4 (Dec 26 TEST-slot cross-post of the SPY-20261221-3 recreate): not carried out (no Coastalkey MSL FB post Dec 26; the IG lane did not render it).
+- G-20261221-MSL-FB-5 (queue/format ids in own_risers.json): carried out as code, no post (DONE Dec 22).
+- G-20261222-MSL-FB-2 (trace the native poster): carried out as a trace, no post (DONE Dec 23; nothing hidden or deleted).
+- G-20261222-MSL-FB-4 (read-only monetization check): carried out as a read, no post (DONE Dec 23, system/monetization.md).
+- G-20261223-MSL-FB-1 (MSL_D22_FA22 on Dec 24 if no Marketing post booked): not carried out (Marketing posts went out Dec 24 00:00 and 01:45 UTC; no D22_FA22 row in posts_log).
+- G-20261223-MSL-FB-2 (paid-plan guard): carried out as a qa_check rule merged into MSL-TT-2, no post.
+- G-20261223-MSL-FB-3 (earnings line): carried out as a read, no post (DONE Dec 28; no figure, none written to this public repo).
+- G-20261223-MSL-FB-4 ("what our data says" note): carried out as this file's Dec 24 section, no post.
+- G-20261224-MSL-FB-1 (MSL_D22_FA22 on Dec 26 20:24 ET if unbooked): not carried out (Marketing posts at Dec 27 00:02 and 01:45 UTC; no post near 01:24 UTC; no D22_FA22 row in posts_log).
+- G-20261224-MSL-FB-2 ("Dec 23-24 first reads"): carried out as this file's section, no post.
+- G-20261224-MSL-FB-3 (DM count of sleep-diary asks): carried out as a rule, no post; counts stay no data (Messenger not readable through Windsor).
+- G-20261222-MSL-FB-1 and -3: not listed in approved.md.
+Net: 1 of 19 went live (MSL_D21_FA21, 262; Dec 22-23 of that item not run); 9 not carried out; 9 were reads, code or notes with no post.
