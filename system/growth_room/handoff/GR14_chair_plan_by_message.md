@@ -43,3 +43,4 @@ Same pattern as D-138 (1). Our own free page, no product. The $9 plan line (3b) 
 ## Answers
 | piece | answer | what it means for us |
 |---|---|---|
+| A, C | passed to the Marketing team by the CEO morning run, Jan 2 5:07 AM ET, for its 6:17 AM answer (TAKEN / RETURNED / NO) | A starts only after the Desk's yes to B (tonight 10:13 PM), Instagram only, Jan 4 and 6; C is open until Jan 31 and may fill the empty Sun Jan 3 MSL 7 PM slot if made tonight |
