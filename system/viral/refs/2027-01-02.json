@@ -1,0 +1,382 @@
+{
+ "date": "2027-01-02",
+ "source": "ck-spy daily run: ViralHunter feed API (David's Chrome, read-only GET, all pages; 3,773 videos in the last 7 days, 122 pass D-076) + Instagram reels watched (frames sampled while playing, burned lines read; live likes/comments/reposts/sends)",
+ "GBL": [
+  {
+   "id": "IG-0102-G1",
+   "page": "GBL",
+   "url": "https://www.instagram.com/reel/Dhn2_1zgEpA/",
+   "creator": "laurenbennetthealth",
+   "posted": "2026-12-31",
+   "views": 281000,
+   "views_note": "ViralHunter snapshot; IG hides views",
+   "likes": 4073,
+   "comments": 530,
+   "shares": 182,
+   "sends": 7253,
+   "length_s": 152.4,
+   "bucket": "street-interview age reveal -> 'what I never do' X tracker over green-screen clips -> paid product (#syntheticperformer #jiyupartner #affiliate)",
+   "ai_content": true,
+   "paid_partnership": "#syntheticperformer #jiyupartner #affiliate, link in caption - never copied",
+   "hook_text": "pink box banner at top 'HER BABIES?' (white bold caps in hot-pink box) over a couple holding three babies in snowy Times Square",
+   "hook_spoken": "(street interview) interviewer asks about the babies -> 'grandchildren' -> age",
+   "beats": [
+    {
+     "t": "0-2",
+     "seen": "couple in snowy Times Square, woman holds one baby in red snowsuit, man holds two",
+     "framing": "street-interview mid shot, handheld, night lights",
+     "text": "banner top: 'HER BABIES?'",
+     "spoken": "interviewer question"
+    },
+    {
+     "t": "2-5",
+     "seen": "same, mic enters bottom-left toward the woman",
+     "framing": "same",
+     "text": "banner top: 'GRANDCHILDREN!'; centre-low caption 'and this is'",
+     "spoken": "grandchildren reveal"
+    },
+    {
+     "t": "5-9",
+     "seen": "female interviewer close-up with mic, laughing in disbelief",
+     "framing": "close-up, snow",
+     "text": "badge top '65 vs 25?' (green circle 65, pink box 25); caption 'like twenty-five!' (white bold sans + italic serif accent)",
+     "spoken": "interviewer: you look like twenty-five"
+    },
+    {
+     "t": "9-13",
+     "seen": "the woman answers to the mic",
+     "framing": "close-up",
+     "text": "'from the drugstore.'",
+     "spoken": "her routine is cheap (drugstore)"
+    },
+    {
+     "t": "13-21",
+     "seen": "other women's routine clips (sheet mask, serum), host green-screened bottom-right pointing",
+     "framing": "split: clip full frame + host inset bottom-right",
+     "text": "tracker of 5 circles top, each gets a red X; captions 'a sheet mask', 'anti-aging'",
+     "spoken": "what she never does (list)"
+    },
+    {
+     "t": "21-152",
+     "seen": "rest of the never-list, then the paid toner pads",
+     "framing": "selfie / inset",
+     "text": "2-3 word captions",
+     "spoken": "paid product + link (not recorded: sampled to 21 s)"
+    }
+   ],
+   "script": [
+    "(interviewer) Are those her babies? / (woman) These are my grandchildren.",
+    "(interviewer) You look like twenty-five!",
+    "(woman) I get everything from the drugstore.",
+    "[what I never do: 1) ... a sheet mask ... anti-aging ... 5)]",
+    "[paid product, link] (152 s, sampled at 0/3/7/11/15/19 s)"
+   ],
+   "caption": "#syntheticperformer #jiyupartner #affiliate 'Get Jiyu Toner Pads Here' + short link",
+   "sales_tactic": "street-interview surprise (grandchildren, 65 vs 25) -> cheap routine -> never-list tracker -> affiliate product link",
+   "psych_trigger": "surprise, curiosity gap (how?), identification (65), social proof (stranger's reaction), open loop (5 circles to fill)",
+   "pain": "looking older than you feel; expensive routines that don't work",
+   "solution": "a short simple routine (theirs: product; ours: 3-step brow routine)",
+   "music": "street ambience + light pop bed",
+   "text_style": "hot-pink box banner top with white bold caps; age badge (green circle vs pink box); white bold sans captions with one italic serif accent word, centre-low; 5-circle X tracker at top",
+   "cut_rhythm": "cut every 2-4 s in the interview, longer green-screen segments after",
+   "emotion": "surprise, curiosity, hope",
+   "interaction_ask": "comment BROWS",
+   "our_version": "GBL IG/FB 30-40 s: Dee (label 62) on a snowy city street; pink banner 'HER GRANDKIDS?' -> mic 'Both of them?' -> badge '62' -> 'Let me show you' -> her bathroom: 3-circle tracker (stamp, fill, set) filling with ticks -> 'Comment BROWS and we'll DM you the free 7-Day Soft-Brow Checklist.' TikTok: 7-8 s cut only (banner + one press + mirror). No celebrities, drugstore, product or shade name (D-109 B), no 'look younger' line (6.1).",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20270102-2",
+   "tier": "PROMISING",
+   "note": "D-100 method with D-130 words: copy hook type, beats, pacing, text style and sales move; avatar, background and every spoken/burned line are ours; health lines only approved facts (6.2); never their footage, voice, face or product; ages only as on-screen labels (D-112 (1)). Reference is 152 s and sampled to 21 s: structure recreate of the interview + tracker, not a one-to-one copy; same template as IG-0101-G1 and VH-1231-G1."
+  }
+ ],
+ "MSL": [
+  {
+   "id": "IG-0102-M1",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/Dhn8jryv2g7/",
+   "creator": "abandon.your.bad.habits",
+   "posted": "2026-12-31",
+   "views": 1348000,
+   "views_note": "ViralHunter snapshot",
+   "likes": 49000,
+   "comments": 601,
+   "shares": 1351,
+   "sends": 37200,
+   "length_s": 58.2,
+   "bucket": "surprising kitchen swap (rice -> flatbread), prop at lens, own cookbook close",
+   "ai_content": true,
+   "paid_partnership": "none; own cookbook link in caption - never copied",
+   "hook_text": "'How old were you / when you found' (white bold sans, italic serif accent on 'found', centre) while the host pours a cup of cooked rice into a pan at the lens",
+   "hook_spoken": "How old were you when you found out that if you add one cup [of cooked rice] to a food processor...",
+   "beats": [
+    {
+     "t": "0-5",
+     "seen": "host in white tee and durag pours a Pyrex cup of cooked rice over a pot, leaning to lens",
+     "framing": "close, slightly low, kitchen",
+     "text": "'How old were you / when you found'",
+     "spoken": "hook question"
+    },
+    {
+     "t": "5-10",
+     "seen": "host holds the cup of rice up to the lens, food processor beside",
+     "framing": "close",
+     "text": "'out that if you / add one cup' (accent 'cup')",
+     "spoken": "one cup of rice"
+    },
+    {
+     "t": "10-15",
+     "seen": "overhead: water poured from a measuring cup into rice in the processor",
+     "framing": "overhead",
+     "text": "'to a food processor, / a quarter cup' (accent 'food')",
+     "spoken": "processor + quarter cup water"
+    },
+    {
+     "t": "15-19",
+     "seen": "hand presses the lid, blends",
+     "framing": "mid, processor",
+     "text": "(word-by-word continues)",
+     "spoken": "blend"
+    },
+    {
+     "t": "19-23",
+     "seen": "silicone brush spreads olive oil in a pan",
+     "framing": "overhead pan",
+     "text": "'olive oil,'",
+     "spoken": "oil the pan"
+    },
+    {
+     "t": "23-28",
+     "seen": "spoon spreads white batter into a round",
+     "framing": "overhead pan",
+     "text": "'into an even circle.' (accent 'circle')",
+     "spoken": "spread an even circle"
+    },
+    {
+     "t": "28-33",
+     "seen": "flatbread browned and puffed in the pan, steam",
+     "framing": "overhead pan",
+     "text": "'right'",
+     "spoken": "it puffs right up"
+    },
+    {
+     "t": "33-38",
+     "seen": "host holds a puffed pita over a plate stack, smiling to lens",
+     "framing": "close",
+     "text": "'made with no flour / and no'",
+     "spoken": "no flour, no [yeast]"
+    },
+    {
+     "t": "38-43",
+     "seen": "host holds a filled pita (meat, salad, sauce) to lens",
+     "framing": "close",
+     "text": "'you got' / 'recipes / in my'",
+     "spoken": "payoff + recipes in my book"
+    },
+    {
+     "t": "43-58",
+     "seen": "host holds his printed cookbook to lens, filled pita on the counter",
+     "framing": "mid",
+     "text": "'and bring your / energy' (accent 'energy')",
+     "spoken": "cookbook pitch + link"
+    }
+   ],
+   "script": [
+    "How old were you when you found out that if you add one cup [of cooked rice]",
+    "to a food processor, a quarter cup [of water] ...",
+    "[blend] ... olive oil, [spread it] into an even circle.",
+    "[it puffs] right [up] ... made with no flour and no [yeast].",
+    "[look what] you got ... [more] recipes in my [cookbook] ... and bring your energy [back]. (58 s, sampled while playing; bracketed words inferred from the pictures)"
+   ],
+   "caption": "'www.thefeelgoodcookbook.com - Get my cookbook HERE #usa #health'",
+   "sales_tactic": "surprising swap demo -> payoff held at lens -> own cookbook shown and linked (product reveal at the end)",
+   "psych_trigger": "curiosity gap (question you can't answer no to), surprise (no flour), ease (3 ingredients), identification",
+   "pain": "bread you think you can't make / leftovers that go to waste",
+   "solution": "one cup of rice becomes flatbread in minutes (lands at 28-38 s)",
+   "music": "original audio voiceover + soft bed",
+   "text_style": "white bold sans, word-by-word, centre, one italic serif accent word per line, no box",
+   "cut_rhythm": "cut every 4-5 s, every step at or toward the lens",
+   "emotion": "surprise, curiosity",
+   "interaction_ask": "comment the next leftover-rice idea (named reward)",
+   "our_version": "Ray (label 61), a different bright kitchen, same 10 beats: 'How old were you when you found out leftover rice turns into soft flatbread?' -> one cup of cooked rice -> a splash of water -> blend -> a little olive oil -> an even circle -> it puffs -> 'No flour, just rice.' -> fill it, bite -> 'What should I turn leftover rice into next? Tell me below.' No health, weight or gluten line; no cookbook (D-125 6).",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20270102-1",
+   "tier": "TOP",
+   "note": "D-100 method with D-130 words: copy hook type, beats, pacing, text style and sales move; avatar, background and every spoken/burned line are ours; health lines only approved facts (6.2); never their footage, voice, face or product; ages only as on-screen labels (D-112 (1))."
+  },
+  {
+   "id": "IG-0102-M2",
+   "page": "MSL",
+   "url": "https://www.instagram.com/reel/DhowgC-xYYl/",
+   "creator": "miajoneswellness",
+   "posted": "2027-01-01",
+   "views": 276000,
+   "views_note": "ViralHunter snapshot",
+   "likes": 11400,
+   "comments": 431,
+   "shares": 270,
+   "sends": 838,
+   "length_s": 28.0,
+   "bucket": "pinned age over one continuous dance, 'read the caption' routine",
+   "ai_content": true,
+   "paid_partnership": "none shown; one product in the caption ('one addition to my healthy-aging routine') - never copied",
+   "hook_text": "'I'M 67' (huge white bold caps, centre, stays on screen the whole video) over a silver-haired woman posing in a bright ballet studio",
+   "hook_spoken": "(no voice; music only)",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "woman in burgundy zip set and cream scarf poses, smiles",
+     "framing": "mid-thigh up, studio barre and windows behind",
+     "text": "'I'M 67'",
+     "spoken": "-"
+    },
+    {
+     "t": "3-12",
+     "seen": "she sways and gestures, steps forward",
+     "framing": "same, slight push",
+     "text": "+ below: '2027 is all about energy, confidence and keeping that glow. / My wellness routine?'",
+     "spoken": "-"
+    },
+    {
+     "t": "12-17",
+     "seen": "hands to face, playful",
+     "framing": "same",
+     "text": "+ '(READ THE CAPTION 👇)'",
+     "spoken": "-"
+    },
+    {
+     "t": "17-28",
+     "seen": "she spins, kicks and dances across the wooden floor",
+     "framing": "wide, full body",
+     "text": "all lines stay",
+     "spoken": "-"
+    }
+   ],
+   "script": [
+    "(on screen) I'M 67",
+    "2027 is all about energy, confidence and keeping that glow.",
+    "My wellness routine?",
+    "(READ THE CAPTION)"
+   ],
+   "caption": "'Getting older, but my energy didn't get the memo! Comment GLOW. I'm walking into 2027 with more confidence, more movement and absolutely no plans to slow down. One addition to my healthy-aging [routine] ...' (product, truncated)",
+   "sales_tactic": "pinned age + joyful movement -> routine hidden in the caption -> keyword comment (GLOW) for the routine by DM",
+   "psych_trigger": "identification (age), surprise (moves at 67), curiosity (read the caption), aspiration",
+   "pain": "feeling like age means slowing down",
+   "solution": "a routine in the caption (ours: 3 habits, no product)",
+   "music": "upbeat pop",
+   "text_style": "one giant white bold caps age line centre + 2-3 lines of white bold sans below, no box, all lines stay",
+   "cut_rhythm": "3-4 cuts of one dance, no talking",
+   "emotion": "joy, identification",
+   "interaction_ask": "comment which habit you start",
+   "our_version": "Linda (label 60 as the big pinned line), a different bright studio or living room, same 3 text stages and one easy dance: '60' -> '2027: more movement, more evenings out. My routine?' -> '(it's in the caption)'. Caption: a 10-minute walk after dinner, lights down an hour before bed, one song to dance to every morning + 'Which one are you starting? Tell me below.' No product, no energy or age-reversal claim; ENERGY keyword stays on NAD+ posts.",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20270102-3",
+   "tier": "PROMISING",
+   "note": "D-100 method with D-130 words: copy hook type, beats, pacing, text style and sales move; avatar, background and every spoken/burned line are ours; health lines only approved facts (6.2); never their footage, voice, face or product; ages only as on-screen labels (D-112 (1))."
+  },
+  {
+   "id": "IG-0102-M3",
+   "page": "MSL",
+   "url": "https://www.instagram.com/p/Dhh25hzuYDj/",
+   "creator": "mayabryant.wellness",
+   "posted": "2026-12-29",
+   "views": 46200,
+   "views_note": "ViralHunter snapshot",
+   "likes": 868,
+   "comments": 591,
+   "shares": 39,
+   "sends": 701,
+   "length_s": 38.4,
+   "bucket": "make-it-at-home food, finished thing at the lens first, keyword for the amounts",
+   "ai_content": true,
+   "paid_partnership": "none",
+   "hook_text": "host in a red bandana slicing a pale loaf toward the lens, white bold sans 'how' centre-low",
+   "hook_spoken": "[This is deli meat, and here's] how ...",
+   "beats": [
+    {
+     "t": "0-3",
+     "seen": "host leans in, knife slicing a pale loaf on a board, slices fanned",
+     "framing": "close, slightly high, kitchen window",
+     "text": "'how'",
+     "spoken": "hook"
+    },
+    {
+     "t": "3-7",
+     "seen": "overhead: a bowl of raw chicken pieces tipped into a food processor",
+     "framing": "overhead",
+     "text": "'blend raw' (italic serif 'blend')",
+     "spoken": "raw chicken + egg whites"
+    },
+    {
+     "t": "7-11",
+     "seen": "smooth pink paste in the processor bowl",
+     "framing": "side, processor",
+     "text": "'until' (italic)",
+     "spoken": "blend until smooth"
+    },
+    {
+     "t": "11-16",
+     "seen": "host smooths the paste into a metal pan with a spatula",
+     "framing": "close",
+     "text": "'until'",
+     "spoken": "pack it tight, cover"
+    },
+    {
+     "t": "16-24",
+     "seen": "baked loaf lifted onto a wooden board",
+     "framing": "close, board",
+     "text": "-",
+     "spoken": "bake until the middle hits 165"
+    },
+    {
+     "t": "24-38",
+     "seen": "host holds one thin slice up to the lens, loaf and slices below",
+     "framing": "close",
+     "text": "'that's'",
+     "spoken": "that's deli meat + comment YES"
+    }
+   ],
+   "script": [
+    "[This is deli meat, and here's] how.",
+    "Blend raw [chicken breast and egg whites with salt, garlic and smoked paprika]",
+    "until [smooth]. Pack it tight in a loaf pan and cover it,",
+    "bake until the middle hits 165, fridge overnight, then slice it thin.",
+    "That's deli meat. (38 s; steps as in the caption, lines sampled)"
+   ],
+   "caption": "6 emoji steps (raw chicken breast and egg whites / salt, garlic and smoked paprika / blend to a smooth paste / pack it tight in a loaf pan and cover it / bake until the middle hits 165 / fridge overnight, then slice it thin) + 'That's deli meat. The exact amounts come to you by message. Comment YES and I'll send it. Follow me first so it doesn't land in your hidden requests.'",
+   "sales_tactic": "payoff first -> steps -> amounts withheld -> keyword comment + follow-first (DM delivery)",
+   "psych_trigger": "curiosity (that's homemade?), ease, open loop (the exact amounts)",
+   "pain": "store deli meat feels like a mystery / costs more",
+   "solution": "make it at home in 6 steps (lands by 16 s)",
+   "music": "original audio voiceover",
+   "text_style": "white bold sans with italic serif accent words, word-by-word, centre-low, no box",
+   "cut_rhythm": "cut every 3-5 s, payoff repeated at the end",
+   "emotion": "curiosity, satisfaction",
+   "interaction_ask": "comment the next make-at-home item (named reward)",
+   "our_version": "Joan (label 58), a different kitchen: 'This is homemade sliced turkey, and here's how.' -> turkey breast + egg white into the processor -> smooth paste -> lined loaf pan -> bake until the middle reads 165°F -> chill overnight -> thin slice to lens -> 'What should I make at home instead of buying next? Tell me below.' No health, salt or calorie line.",
+   "copy_changes": [
+    "avatar",
+    "background",
+    "script",
+    "cta"
+   ],
+   "hook_id": "SPY-20270102-5",
+   "tier": "PROMISING",
+   "note": "D-100 method with D-130 words: copy hook type, beats, pacing, text style and sales move; avatar, background and every spoken/burned line are ours; health lines only approved facts (6.2); never their footage, voice, face or product; ages only as on-screen labels (D-112 (1))."
+  }
+ ],
+ "shortfall": "GBL: 1 pack (laurenbennetthealth street interview, structure recreate of the first 21 s; 3rd page on this template). No new beauty reference from a non-paid creator passes D-076 in ViralHunter, TikTok or YouTube this week. MSL: 3 packs. Still not opened: susan.healthy DhjR-4FR8ft (beans, 331 comments)."
+}

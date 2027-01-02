@@ -304,6 +304,18 @@ HOLD before any send: vet first (T-09: reviews, billing complaints, real partner
 - Botanique Paris / The Skin Report / Dietitian With A Mission (micro-infusion eye patch, 122 d), Robert Love NMN (258 d), Jacob Nash cortisol (277 d), Kelly Moore micro-infusion (293 d), Saeskyn (101 d): claim-led -> never partner (6.1).
 - Suavecito texturizing powder (640 d): men's styling, not our audience. Mazenzo (59 d), Doresty (58 d x2): under 60 d; Doresty stays HOLD.
 
+## Pitch drafts - Jan 2 2027 (ck-spy; D-066 drafts; T-09 vetting rule applies before any send; rates/deals stay with David)
+### Lecdoa (lecdoa.com, silicone eyebrow stencil, GBL) - one creative in 2 ads running 61 d (since Nov 2 2026, Meta Ad Library 'brow stencil' Jan 2), new cuts Nov 19 and Dec 8 (15-39 s)
+Why: a stencil brand that keeps buying new cuts for 2 months on the 'one stick, natural brows' promise - the same same-both-sides, no-skill brow routine Glow & Brow Lab shows every day to women 50+.
+Angle: sponsored GBL reel on a labeled cast member (Marisol or Dee), AI label + paid-partnership label: 'one stencil, both brows, 10 seconds' with their product named only by their own approved lines; no price in the feed, no before/after or 'look younger' claim (6.1). Page: Glow & Brow Lab IG/FB (TikTok 7-8 s cut).
+Proof to send: GBL IG/FB follower and engagement numbers re-read in Windsor that day.
+HOLD before any send: vet first (T-09: reviews, billing complaints, a real partnerships contact; logged since Dec 14 with no contact found); David decides all rates and terms.
+### Seen and not pitched (Jan 2)
+- CurvLife (574 d), Polishey (172 d), Glossyboys (298 d), Glamnetic (82 d), LovelySkin (79 d), BrowPro (HOLD, billing complaints), Nuvriva (77 d), Solaray (116 d), Rho Nutrition: already drafted or logged.
+- Clarioy (96 d, nail pens, clarioy.com): store-only brand with no reviews checked yet -> log, vet before any draft.
+- Together Through Menopause (199 d), Nuvira (241 d), ProstaGenix (249 d), Calminity, Herbal Wellness Journal, Clevr Blends creator line ('take this, it is life-changing'), Serene Herbs (AI page, firming claims): claim-led or medical -> never partner (6.1).
+- Jiyu: now seen paying 4 AI pages (kendallhayesbeauty, laurenbennetthealth, thisuseris2pretty, + Dec 31); no Ad Library draft - note for the cast-page brand-deal plan once follower gates are met.
+
 ### Vetting (Dec 13, before any send)
 - Brow Charm: DROPPED. Trustpilot ~1.5/5 with repeated billing/"scam" complaints; partnering would risk the page's trust.
 - BrowPro: HOLD. Long-running ads, but Trustpilot shows billing complaints; recheck before pitching.

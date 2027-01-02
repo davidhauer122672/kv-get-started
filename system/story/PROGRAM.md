@@ -75,7 +75,7 @@ Story, unmute, and confirm sound. Post between 6 PM and 6 AM ET.
 Write briefs only for the themes above. Do not write Build Smart, Property Playbook, credentials, opportunity or CHECKLIST briefs, and do
 not restore the retired sections. They are kept, for reference only, in system/story/ARCHIVE_2026-12-27.md.
 
-### Spy briefs for the Story (ck-spy, Jan 1 2027; replaced each day; themes above only, numbers re-read in Windsor on the day)
+### Spy briefs for the Story (ck-spy, Jan 2 2027; replaced each day; themes above only, numbers re-read in Windsor on the day)
 - CEO T-11 pick for Sat Jan 2 (Day 17, theme "a lesson from a flop"; set Jan 1 21:4x ET, replaces the Fri pick, Day 16 done 18:20 ET): FORMATS.md
   row Sat Jan 2, format E "Flop file" (light home interior, seated, coffee cup; sand linen shirt, sleeves rolled). Hook: "This one got almost nobody.
   Here's the one thing I changed." Flop: OUR weakest recent Mind & Sleep Lab Instagram post re-read in Windsor that day (Jan 1 evening review: the
@@ -88,18 +88,19 @@ not restore the retired sections. They are kept, for reference only, in system/s
   Meta link sticker (G-20270101-DAVID-FB-1, Brain change): only to our own channel, never over David's avatar or the bottom text; skip if not offered.
   David's Dec 29 text rule: 3-4 words a line, below David, outlined letters, no box or banner. No health claim, offer card, paid plan, money promise,
   product or real estate.
-- SPY-20261231-10 (kept for tonight's T-11 pick; Fri Jan 1 "one video taken apart", FORMATS.md D Teardown; fits the row's New Year hook): "This video got 13,000 sends with five
-  lines of text. One line stays the whole time. One line changes." -> inset: OUR newest Glow & Brow Lab or Mind & Sleep Lab clip that uses the pinned-line
-  layout (if none is posted yet, our own clip with the two lines drawn over it) -> "Follow Glow & Brow Lab." Proof is theirs (ariel.lee.glow 'I'm 59' reel,
-  47.9K likes, 13.2K sends, live IG Dec 31); never name or show the creator, no health claim, no product, no number of ours unless Windsor shows it that day.
 - SPY-20270101-10 (Sat Jan 2 "a lesson from a flop", FORMATS.md E Flop file): "The video that got 1,600 comments showed the food in second one.
   Ours showed a title card." -> inset of our own clip -> "Mind & Sleep Lab: follow." Proof is theirs (susan.healthy soup reel, 1,599 comments, live IG Jan 1).
   Use only if a real flop of ours (Windsor that day) opened on a title card or text slide; otherwise take the Dec 31 spare below. No health claim, no keyword, never name or show the creator.
-- SPY-20270101-5 (Tue Jan 5 "one hook technique", FORMATS.md K Two first lines): "One first line has run as a paid ad for almost 300 days: 'Can't fall asleep?'
-  Here's the first line Mind & Sleep Lab uses now." -> inset: our 'Can't fall asleep? Try this before you reach for anything.' clip (both lines on screen) -> "Follow Mind & Sleep Lab."
-  Never name the advertiser; no supplement, no sleep claim; the day count is re-read in the Ad Library that day or dropped.
-- SPY-20270101-1 (Mon Jan 4 "what is playing this week", FORMATS.md A Day counter): "Day 30 of building my AI pages. This week Glow & Brow Lab tries the street interview:
-  one question, one age, one ten-second routine." -> inset: our Linda market clip (label 60) -> "Follow Glow & Brow Lab." Only if that clip is posted by Jan 4; otherwise the week's real lineup.
+- SPY-20270102-10 (Tue Jan 5 "one hook technique", FORMATS.md K Two first lines; replaces SPY-20270101-5): "The video with 37,000 sends opened with a question you
+  can't answer no to: 'How old were you when you found out...' Here's the first line Mind & Sleep Lab uses now." -> inset: OUR rice-flatbread clip (SPY-20270102-1)
+  once posted, else our 'Can't fall asleep? Try this before you reach for anything.' clip -> "Follow Mind & Sleep Lab on Instagram." Proof is theirs (abandon.your.bad.habits,
+  37.2K sends, 1.35M views, live IG Jan 2); never name or show the creator; no health claim, no cookbook, no number of ours unless Windsor shows it that day.
+- SPY-20270102-S2 (Mon Jan 4 "what is playing this week", FORMATS.md A Day counter; replaces SPY-20270101-1): "Day 30 of building my AI pages. Three pages I study opened
+  the same way this month: a street question, a baby, an age. This week Glow & Brow Lab tries it." -> inset: our Dee street clip (label 62, SPY-20270102-2) or Linda market clip
+  (SPY-20270101-1), whichever is posted by Jan 4; otherwise the week's real lineup -> "Follow Glow & Brow Lab." Never name the pages or the brands paying them.
+- SPY-20270102-S3 (any "one video taken apart" day, FORMATS.md D Teardown): "This 28-second video has one line that never moves: an age. 11,000 likes in a day." -> inset:
+  OUR newest pinned-label clip (SPY-20270102-3 Linda '60', or SPY-20261231-1) -> "Follow Mind & Sleep Lab on Instagram." Proof is theirs (miajoneswellness, 11.4K likes,
+  live IG Jan 2); no product, no energy claim, never name or show the creator.
 - Spare (Sat Jan 2, if the flop check fails): SPY-20261231-3: "Our food video told people the answer in second one. The one with 5,500 comments made them
   wait for it, one food at a time." -> inset of our own clip -> "Mind & Sleep Lab: follow." (the.theo.fenwick, 5,584 comments, live IG Dec 31); only if our flop really opened on the answer.
 
