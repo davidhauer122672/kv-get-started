@@ -1,19 +1,6 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "risers": [
-  {
-   "page": "MSL",
-   "platform": "facebook",
-   "queue_id": "MSL_X22_FA19",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "kitchen raid at 10 pm again? \ud83c\udf4c four late-night swaps our car",
-   "posted": "2026-12-19",
-   "views": 5116,
-   "x_median": 25.5,
-   "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
   {
    "page": "MSL",
    "platform": "facebook",
@@ -23,7 +10,7 @@
    "hook": "fridge raid before bed? \ud83c\udf4c pumpkin seeds over sour gummies, a",
    "posted": "2026-12-20",
    "views": 4815,
-   "x_median": 24.0,
+   "x_median": 24.2,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -35,8 +22,8 @@
    "family": "other",
    "hook": "brows gone by lunch? \ud83e\udd0e blot your cream first, use light stro",
    "posted": "2026-12-25",
-   "views": 2543,
-   "x_median": 19.9,
+   "views": 2547,
+   "x_median": 22.4,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -48,8 +35,8 @@
    "family": "duel_series",
    "hook": "hungry again at 10 pm? \ud83c\udf4c",
    "posted": "2026-12-20",
-   "views": 1658,
-   "x_median": 14.1,
+   "views": 1659,
+   "x_median": 14.9,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -62,59 +49,7 @@
    "hook": "fridge raid before bed? \ud83c\udf4c",
    "posted": "2026-12-21",
    "views": 1370,
-   "x_median": 11.6,
-   "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "GBL",
-   "platform": "instagram",
-   "queue_id": "GBL_R34",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "brows looking drawn-on lately? \ud83c\udf84",
-   "posted": "2026-12-19",
-   "views": 2006,
-   "x_median": 11.1,
-   "comments": 1,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "MSL",
-   "platform": "instagram",
-   "queue_id": "MSL_W21",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "kitchen raid at midnight? \ud83c\udf5c",
-   "posted": "2026-12-21",
-   "views": 1304,
-   "x_median": 11.1,
-   "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "MSL",
-   "platform": "instagram",
-   "queue_id": null,
-   "format_id": "",
-   "family": "other",
-   "hook": "fridge raid at 11 pm? \ud83c\udf4c banana over ice cream, oatmeal over ",
-   "posted": "2026-12-26",
-   "views": 1231,
-   "x_median": 10.4,
-   "comments": 0,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "MSL",
-   "platform": "instagram",
-   "queue_id": null,
-   "format_id": "",
-   "family": "other",
-   "hook": "your 10 pm snack, swapped \ud83c\udf19 hot wings for oatmeal. chips for",
-   "posted": "2026-12-24",
-   "views": 1162,
-   "x_median": 9.8,
+   "x_median": 12.3,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -127,8 +62,21 @@
    "hook": "brows looking thinner in every photo? \ud83d\udcf8",
    "posted": "2026-12-20",
    "views": 1748,
-   "x_median": 9.7,
+   "x_median": 11.8,
    "comments": 1,
+   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+  },
+  {
+   "page": "MSL",
+   "platform": "instagram",
+   "queue_id": "MSL_W21",
+   "format_id": "A01",
+   "family": "duel_series",
+   "hook": "kitchen raid at midnight? \ud83c\udf5c",
+   "posted": "2026-12-21",
+   "views": 1305,
+   "x_median": 11.8,
+   "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
@@ -140,8 +88,21 @@
    "hook": "brows looking thinner every year? \ud83e\udeae",
    "posted": "2026-12-22",
    "views": 1723,
-   "x_median": 9.5,
+   "x_median": 11.6,
    "comments": 1,
+   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+  },
+  {
+   "page": "MSL",
+   "platform": "instagram",
+   "queue_id": null,
+   "format_id": "",
+   "family": "other",
+   "hook": "fridge raid at 11 pm? \ud83c\udf4c banana over ice cream, oatmeal over ",
+   "posted": "2026-12-26",
+   "views": 1232,
+   "x_median": 11.1,
+   "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
@@ -153,7 +114,7 @@
    "hook": "brows gone by lunch? \ud83e\udd0e blot your cream first, use light stro",
    "posted": "2026-12-25",
    "views": 1617,
-   "x_median": 9.0,
+   "x_median": 10.9,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -166,7 +127,7 @@
    "hook": "brow habit choices, part 9: flat brows this winter? \u2744\ufe0f",
    "posted": "2026-12-20",
    "views": 1603,
-   "x_median": 8.9,
+   "x_median": 10.8,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -179,8 +140,21 @@
    "hook": "brows looking thinner every holiday season? \ud83c\udf84",
    "posted": "2026-12-21",
    "views": 1562,
-   "x_median": 8.7,
+   "x_median": 10.6,
    "comments": 1,
+   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
+  },
+  {
+   "page": "MSL",
+   "platform": "instagram",
+   "queue_id": null,
+   "format_id": "",
+   "family": "other",
+   "hook": "your 10 pm snack, swapped \ud83c\udf19 hot wings for oatmeal. chips for",
+   "posted": "2026-12-24",
+   "views": 1162,
+   "x_median": 10.5,
+   "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
   {
@@ -192,7 +166,7 @@
    "hook": "brows look uneven again? \ud83e\udee3",
    "posted": "2026-12-21",
    "views": 1496,
-   "x_median": 8.3,
+   "x_median": 10.1,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -205,20 +179,7 @@
    "hook": "brow habit choices, part 10: brows frizzy by noon? \u2744\ufe0f",
    "posted": "2026-12-21",
    "views": 1345,
-   "x_median": 7.5,
-   "comments": 1,
-   "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
-  },
-  {
-   "page": "GBL",
-   "platform": "instagram",
-   "queue_id": "GBL_R65",
-   "format_id": "A01",
-   "family": "duel_series",
-   "hook": "brow habit choices, part 8: brows looking thin by noon? \ud83e\udd0e",
-   "posted": "2026-12-19",
-   "views": 1303,
-   "x_median": 7.2,
+   "x_median": 9.1,
    "comments": 1,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },
@@ -231,7 +192,7 @@
    "hook": "drew your brows too dark? don't wash them off. brush straigh",
    "posted": "2026-12-25",
    "views": 1105,
-   "x_median": 6.1,
+   "x_median": 7.5,
    "comments": 0,
    "double_down": "one change only: outfit colour, background or pairing (D-106); keep motion, text and concept"
   },

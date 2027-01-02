@@ -752,6 +752,25 @@
    "recheck": "2027-01-10",
    "source": "studio review 2026-12-27, evening",
    "match": "for rates, a side of 4 or more posts"
+  },
+  {
+   "id": "L-040",
+   "date": "2027-01-01",
+   "state": "rule",
+   "rule": "On Glow & Brow Lab Instagram, plain brow-fix reels get about 4x the views of the nail-pen 'Comment PEN' reels. Keep at least one brow-fix reel in the nightly GBL IG slots.",
+   "scope": "GBL instagram feed (advice to the Marketing team, who lead the feed, D-125.7)",
+   "owner": "ck-ana-analyst",
+   "uses": [
+    "ck-ana-lead",
+    "ck-str-calendar"
+   ],
+   "check": "Count GBL IG brow reels vs nail-pen reels in the last 7 nights; median views per side at 48 h or more",
+   "auditor": "au-number",
+   "evidence": "Read Jan 1 at 47-125 h: 6 brow reels 116/141/216/731/773/755 (median 474) vs 5 nail-pen reels 122/162/122/121/144 (median 122), 3.9x; the 4 newer pen reels (23-27 h) 130-152 match the pen side. 4-a-side mark met (D-131). Uncontrolled: different hooks and slots.",
+   "strength": "SOME",
+   "recheck": "2027-01-15",
+   "source": "evening review 2027-01-01",
+   "match": "GBL IG brow-fix reels vs nail-pen reels"
   }
  ]
 }

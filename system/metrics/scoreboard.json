@@ -1,15 +1,15 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "days": 14,
  "board": {
   "Calm Evening Club facebook": {
-   "page_median": 28,
-   "posts": 6,
+   "page_median": 23,
+   "posts": 7,
    "families": {
     "other": {
-     "n": 6,
-     "median_views": 28,
-     "best": 52,
+     "n": 7,
+     "median_views": 23,
+     "best": 53,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "PROVEN"
@@ -17,13 +17,13 @@
    }
   },
   "GBL facebook": {
-   "page_median": 128,
+   "page_median": 114,
    "posts": 33,
    "families": {
     "duel_series": {
-     "n": 13,
-     "median_views": 125,
-     "best": 208,
+     "n": 10,
+     "median_views": 112,
+     "best": 213,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
@@ -39,15 +39,15 @@
     "other": {
      "n": 9,
      "median_views": 136,
-     "best": 2543,
+     "best": 2547,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "PROVEN"
     },
     "product": {
-     "n": 7,
-     "median_views": 86,
-     "best": 196,
+     "n": 10,
+     "median_views": 95,
+     "best": 198,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
@@ -55,23 +55,23 @@
    }
   },
   "GBL instagram": {
-   "page_median": 180,
+   "page_median": 148,
    "posts": 34,
    "families": {
     "d100_recreate": {
-     "n": 2,
-     "median_views": 122,
-     "best": 126,
-     "avg_watch_s": 3.2,
-     "comments_per_1k": 8.2,
+     "n": 1,
+     "median_views": 118,
+     "best": 118,
+     "avg_watch_s": 2.6,
+     "comments_per_1k": 8.47,
      "verdict": "TEST"
     },
     "duel_series": {
-     "n": 11,
+     "n": 9,
      "median_views": 1496,
-     "best": 2006,
-     "avg_watch_s": 9.9,
-     "comments_per_1k": 0.53,
+     "best": 1748,
+     "avg_watch_s": 9.5,
+     "comments_per_1k": 0.51,
      "verdict": "PROVEN"
     },
     "host_story": {
@@ -99,31 +99,31 @@
      "verdict": "TEST"
     },
     "product": {
-     "n": 7,
-     "median_views": 122,
+     "n": 10,
+     "median_views": 126,
      "best": 162,
-     "avg_watch_s": 3.7,
+     "avg_watch_s": 3.5,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
     }
    }
   },
   "MSL facebook": {
-   "page_median": 200,
-   "posts": 32,
+   "page_median": 199,
+   "posts": 31,
    "families": {
     "d100_recreate": {
-     "n": 2,
-     "median_views": 93,
+     "n": 1,
+     "median_views": 186,
      "best": 186,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
     },
     "duel_series": {
-     "n": 9,
-     "median_views": 249,
-     "best": 5116,
+     "n": 8,
+     "median_views": 245,
+     "best": 4815,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "PROVEN"
@@ -145,9 +145,9 @@
      "verdict": "TEST"
     },
     "other": {
-     "n": 18,
-     "median_views": 180,
-     "best": 312,
+     "n": 19,
+     "median_views": 170,
+     "best": 313,
      "avg_watch_s": null,
      "comments_per_1k": 0.0,
      "verdict": "TEST"
@@ -155,30 +155,30 @@
    }
   },
   "MSL instagram": {
-   "page_median": 118,
-   "posts": 35,
+   "page_median": 111,
+   "posts": 33,
    "families": {
     "d100_recreate": {
-     "n": 4,
-     "median_views": 141,
-     "best": 204,
-     "avg_watch_s": 4.1,
-     "comments_per_1k": 4.97,
-     "verdict": "PROVEN"
+     "n": 1,
+     "median_views": 133,
+     "best": 133,
+     "avg_watch_s": 4.0,
+     "comments_per_1k": 0.0,
+     "verdict": "TEST"
     },
     "duel_series": {
      "n": 8,
      "median_views": 515,
-     "best": 1658,
+     "best": 1659,
      "avg_watch_s": 8.5,
      "comments_per_1k": 0.0,
      "verdict": "PROVEN"
     },
     "host_story": {
      "n": 6,
-     "median_views": 29,
-     "best": 111,
-     "avg_watch_s": 3.6,
+     "median_views": 52,
+     "best": 133,
+     "avg_watch_s": 4.2,
      "comments_per_1k": 0.0,
      "verdict": "LOSING"
     },
@@ -191,10 +191,10 @@
      "verdict": "TEST"
     },
     "other": {
-     "n": 16,
-     "median_views": 35,
-     "best": 1231,
-     "avg_watch_s": 6.2,
+     "n": 17,
+     "median_views": 39,
+     "best": 1232,
+     "avg_watch_s": 6.0,
      "comments_per_1k": 0.0,
      "verdict": "LOSING"
     }

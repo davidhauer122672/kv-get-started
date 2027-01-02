@@ -3745,3 +3745,14 @@ Queue empty (`qa_check --queue` 0 items, Marketing team books the MSL/GBL feeds)
 5. Fact check (ck-int-fact-checker): fact_check_0101 on VH-1231-G1 / VH-1231-M1 / IG-1231-M2 (cast ages 60 / 58 not "61"; Dee is GBL cast; AI age label not "I'm 61"; BROWS not RADIANT on GBL IG; NIH ODS numbers for pepper / pumpkin seeds / Brazil nut; "more than supplements", molasses and price lines out).
 Validation: qa_check --queue 0 items, 0 BLOCK; compendium in sync.
 For the evening review: 1 candidate lesson (ck-int-fact-checker: check every our_version age label against cast.md). 0 credits.
+
+
+## Evening review 2027-01-01 21:13 ET (cloud, unattended)
+Data: Windsor instagram (cache ~50 min), facebook_organic (tonight's posts present), tiktok_organic (per-video views 0, 15th night; account totals MSL 2,527, GBL 3,324) last_14dT; YouTube from system/metrics/raw/yt_2027-01-01.json (03:13 ET read, data to Dec 29; P-058); Buffer includeMetrics for 96 sent posts. Raw in system/metrics/raw/{ig,fb,tt}_2027-01-01.json; `viral_scoreboard.py --write` run (no new riser; medians MSL IG 111, GBL IG 148, MSL FB 199, GBL FB 114, CEC FB 23); `system/metrics/2027-01-01.json` 71 rows.
+**Three numbers (followers.csv):** MSL IG 90 (0) · GBL IG 37 (0) · MSL FB 82 (0 vs the 1:14 AM row; +1 vs Dec 31 evening) · GBL FB 5 (0) · CEC FB 1 (dormant) · CEC IG 0 · MSL TT 2 (0) · GBL TT 0 · MSL YT 17 (last read, 1:08 AM ET) · NT YT unreadable.
+Follows per 1k: MSL FB 4.0, 0.0 elsewhere. Clicks per 1k: 0. Keyword comments 0; keyword DMs 0. Sales: none logged.
+**3-day (Dec 29):** no WINNER; BR1229 GBL IG 773 (0.50x bar), FB 213 OVER; DF1229 IG 755; PK1229 FB 196 OVER; FC1229 MSL FB 211 NEAR; SO1229 FAIL. **24 h (Dec 31):** HG1231 GBL FB 198 OVER; SN1231 152 / 102; WY1231 MSL IG 133 / 6.3 s; MO1231 MSL IG 21 FAIL. Best BR1229 773; worst MO1231 IG 21.
+**Tests:** no running A/B (ab_score 0 pairs). Matched-age GBL IG brow vs nail pen settled -> L-040 PROVEN. **G5 (0 credits):** 3 briefs in learning/ck-ana-remake.md.
+**Kids:** no episode (D-122), no changeover proposal, coloring-book gate not met (D-089 suspended by D-122).
+Credit ledger 2027-01-01 (evening review): Higgsfield 0 spent (balance 0.33, below the 60 floor); Flow 0; 0 renders. Month: 0 Coastalkey spend; January reset pending. By tier: A 0 / B 0 / C 0.
+**Proposals to the Decision Desk:** P-059 (TikTok per-video figures from Buffer in the evening review).

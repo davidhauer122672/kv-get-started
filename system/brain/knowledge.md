@@ -413,3 +413,19 @@ WATCH (not a lesson)
 - 2026-12-31 · MSL IG 'Sleep diary visit page' carousel 0 views at ~23 h while its FB post drew 138: the free-page carousel again fails on IG (P-014 family).
 - 2026-12-31 · Windsor YouTube quota used up at 21:15 ET, 6th evening -> P-058 (use the 03:13 ET read).
 - 2026-12-31 · Higgsfield 0.33 unchanged. Keyword comments 0 (21st day); keyword DMs 0 (dm_log 20:25); clicks 0 on every page.
+
+## Evening review 2027-01-01 (21:13 ET; Windsor IG/FB/TT 14-day (TikTok per-video views 0, 15th night), YouTube from the 03:13 ET read (P-058), Buffer for 96 posts)
+PROVEN
+- 2027-01-01 · (ck-ana-analyst -> L-040) On GBL IG, plain brow-fix reels get ~4x the views of nail-pen 'Comment PEN' reels: read at matched 47-125 h, 6 brow reels (116, 141, 216, 731, 773, 755; median 474) vs 5 nail-pen reels (122, 162, 122, 121, 144; median 122); 4 newer pen reels at 23-27 h (130-152) fit the pen side. 4-a-side mark met (D-131). Advice to the Marketing team, who lead the feed.
+HELD
+- 2027-01-01 · MSL IG late-night food reels: no new one tonight; stays 3 of 4 over the bar. HELD.
+- 2027-01-01 · (ck-qac-mgr) read each booked post's Buffer error field in the preflight: 0 errors in 96 sent posts; no second sighting. HELD as process.
+- 2027-01-01 · (ck-int-fact-checker, improvement shift) check every our_version age label against cast.md: 1 sighting (VH-1231 ages 60 / 58, not 61). HELD until a second sighting.
+REJECTED
+- (none tonight)
+WATCH (not a lesson)
+- 2027-01-01 · No follower drop; MSL FB +1 (82), the first follow in 5 days; every other channel 0.
+- 2027-01-01 · GBL IG: 0 brow reels Dec 30-Jan 1 (9 nail-pen reels in a row, 41-162 views); GBL FB nail pen is the one place the pen does well (HG1231 198, PK1229 196: OVER the 176 bar).
+- 2027-01-01 · MSL FB wall press-up (MKT_MSL_WP0101) 115 reach at ~2 h, the fastest MSL FB start since Dec 29.
+- 2027-01-01 · Windsor TikTok per-video video_views 0 for the 15th night while Buffer shows 56-101 per video -> P-059.
+- 2027-01-01 · Higgsfield 0.33 unchanged. Keyword comments 0 (22nd day); keyword DMs 0 (dm_log 20:25); clicks 0 on every page.

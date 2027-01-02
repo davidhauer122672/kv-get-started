@@ -229,3 +229,19 @@ Tally (adding Dec 30 24 h verdicts: +0 OVER, +1 NEAR, +7 UNDER/FAIL): 12 OVER / 
 | Dec 28 - Jan 1 ET | GBL IG (Reels) | 9 | 130 (41-162; 134 without the ~2 h old Jan 1 post) | 3.8 (3.0-4.3) | 65% (49-76%) | 0 | 0 | 1 / 0 | no data (see correction) |
 Same window, GBL IG brow Reels: 3, all Dec 28-29 ET (731 / 773 / 755, skip 36-57%), none since. Every GBL IG Reel over 1,000 views Dec 17-25 (11 posts) had a skip rate of 25-38%.
 Correction: Windsor's IG media_follows is not supported for Reels, so earlier "0 follows" / "-" lines for IG Reels in this file were blank readings, not measured zeros. Only followers_count (37, flat) is real.
+
+## Evening review 2027-01-01 (24 h Dec 31 ET posts; 3-day Dec 29 ET posts)
+| when (ET) | code | type | channel | views IG / FB / TT | avg watch s | age h | bar IG / FB | verdict |
+|---|---|---|---|---|---|---|---|---|
+| Dec 29 18:15 | MKT_GBL_BR1229 | brow reel | GBL | 773 / 213 / 99 | 6.1 | ~75 | 1,536 / 176 | FB OVER 1.21x; IG UNDER 0.50x |
+| Dec 29 20:45 | MKT_GBL_DF1229 | brow reel | GBL | 755 / 64 / 80 | 4.0 | ~73 | 1,536 / 176 | UNDER / FAIL |
+| Dec 29 22:45 | MKT_GBL_PK1229 | nail pen | GBL | 162 / 196 / 86 | 4.2 | ~71 | 1,536 / 176 | FB OVER 1.11x; IG FAIL |
+| Dec 29 19:03 | MKT_MSL_FC1229 | #ad food reel | MSL | 117 / 211 / 101 | 4.5 | ~74 | 409 / 230 | FB NEAR 0.92x; IG UNDER |
+| Dec 29 20:45 | MKT_MSL_SO1229 | reel | MSL | 23 / 74 / 69 | 4.8 | ~73 | 409 / 230 | FAIL |
+| Dec 31 22:45 | MKT_GBL_HG1231 | nail pen | GBL | 138 / 198 / 91 | 4.3 | ~23 | 1,536 / 176 | FB OVER 1.13x; IG FAIL |
+| Dec 31 20:45 | MKT_GBL_SN1231 | nail pen | GBL | 152 / 102 / 91 | 3.4 | ~25 | 1,536 / 176 | UNDER |
+| Dec 31 18:15 | MKT_GBL_CP1231 | nail pen | GBL | 130 / 33 / 77 | 3.0 | ~27 | 1,536 / 176 | FAIL |
+| Dec 31 20:48 | MKT_MSL_WY1231 | reel (midnight) | MSL | 133 / 29 / 59 | 6.3 | ~25 | 409 / 230 | UNDER |
+| Dec 31 19:01 | MKT_MSL_MO1231 | reel (2026 me) | MSL | 21 / 106 / 62 | 1.8 | ~26 | 409 / 230 | UNDER / FAIL |
+| Dec 31 | MKT_MSL_PK1231_YO, MKT_MSL_JK1231_YO | Shorts | MSL YT | 0 / 0 | - | ~26 | - | FAIL |
+Tally (+3 OVER, +1 NEAR, +11 UNDER/FAIL): 15 OVER / 18 NEAR / 72 UNDER; every OVER a reel. GBL IG brow vs nail pen at matched 47-125 h: median 474 vs 122 (6 vs 5 posts) -> L-040.
