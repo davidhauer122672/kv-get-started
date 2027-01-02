@@ -43,3 +43,7 @@ Dec 28 are still not explained, so visits stay "unknown"; 0 checkout clicks. The
 
 **Jan 1:** followers 234 (+1: Mind & Sleep Facebook 82). YouTube 17 on its public page, the same as a day ago. Instagram views for 7 days 8,015, down from 10,487: the strong duels of Christmas week are leaving the window and no new duel ran. 55.5% now skip in the
 first 3 seconds (was 50.7%). One reel of 29 reached 1,000 views. Sales page: no real visit logged Dec 29 to Jan 1; only our own test visits. The 7-day number stays "unknown" because of the unexplained views of Dec 27 and 28. 0 checkout clicks. Facebook numbers came from a copy about a day old.
+
+**Jan 2:** followers 234, no change in a day (Mind & Sleep Facebook 82, Instagram 90 and 37, YouTube 17 on its public page). Instagram views for 7 days 6,079, down from 8,015, and no reel reached 1,000: the last Christmas duels left the
+window. Facebook plays for 7 days 6,068, down from 8,941 (copy about a day old). Skip rate 55.6%, flat. Sales page: no real visit logged Dec 29 to Jan 2; the one untagged home page view of Jan 2 is our own check. The 7-day number
+stays "unknown" because of the unexplained views of Dec 27 and 28. 0 checkout clicks. TikTok (Buffer, 24 h or older): 56 to 99 views a post on Glow & Brow since Dec 29, 57 to 101 on most Mind & Sleep posts.

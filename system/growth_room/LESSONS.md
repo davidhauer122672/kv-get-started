@@ -211,3 +211,28 @@ Lesson spaces: nothing newer than Dec 31 04:14 UTC, which is already in the libr
 **No swap or side-by-side reel for our viewers passed both bars again** (third session in a row). GR12 C joins the self-joke to a side-by-side as our own test.
 Reels were seen as stills, without sound. Comment counts are newer than the view counts, so the rates are a little high.
 **Not known:** whether movement works outside YouTube; why the Highlights step is skipped.
+
+## Session 9, 2027-01-02
+**Studied:** the 5 coach review videos of Jan 1, 12:23 to 22:47 UTC, that fall outside the lesson intake's five newest (transcripts). One of them may overlap with the intake, which keeps no video list. Two coach notes had no video and were not read. Stamp for next time: after Jan 1 23:09 UTC.
+Lesson spaces: nothing newer than Dec 31 04:14 UTC. ViralHunter: 3,655 videos of the last 7 days, 417 at 3x or more with 15,000 views; 3 opened on Instagram.
+
+**Took from the coaches** (mostly repeats)
+1. Reach is not the same as the right viewers. Before repeating a hit, check that it brought the people we want. Our brow duels are the example: 700 views and more, 0 follows.
+2. Tie the joke or the scene to the subject of the offer, so the next step feels natural.
+3. When a video copies a shape, change the place completely, not only the clothes.
+
+**Took from our own numbers**
+4. Every Mind & Sleep caption offers a sleep page, exercise videos too. The chair plan has no way in from Instagram (GR14, T9).
+5. YouTube movement slowed: 401 to 1,353 views for the eight older Shorts, 94, 64, 28 and 8 for the last four. The new ones are young, so this is a lead.
+6. On TikTok the two sleep duels held people 5.2 and 6.2 seconds; most other Mind & Sleep videos held them 1.0 to 2.6. Two posts only, and one had just 21 views.
+
+**3 viral references (ViralHunter views; likes, comments and sends read on Instagram Jan 2; all three labeled AI)**
+| Reference | Numbers | We take | We reject |
+|---|---|---|---|
+| grace.fully.whole, instagram.com/p/DhjWsz_g472 | 92,000 views, 33x normal, 217 comments (about 2 per 1k), 306 sends, 3 days old | A plain room, one person moving from the first frame, a warm line, and a free easy routine for people who ask. We have that routine: the chair plan. Ours: GR14 A and C | The one-word comment keyword (ours would need a tested trigger and David's yes); words over the body; a memory told as the character's own |
+| dianemercer.glow.back, instagram.com/p/DhlWpmkBGq1 | 112,000 views, 28x, 506 comments (about 4.5 per 1k), only 65 sends, 2 days old | Learning something new and a little silly at home, full body. Her second hit with this shape in a week | The age line as her own; "energy secret" and the supplement; three lines of text over the body |
+| liangsvitality, instagram.com/p/DhdOCUrSKOi | 110,000 views, 3.9x, 5,283 comments (about 48 per 1k), 3,287 sends, 5 days old | Two people close to the lens with the pot between them, one or two words at a time; take-out food made at home. Fifth hit of this shape | The recipe keyword, which drives nearly all comments and which we cannot answer |
+**No swap or side-by-side reel for our viewers passed both bars** (fourth session in a row), so the table holds movement and kitchen shapes instead.
+Reels were seen as stills, without sound. Comment counts are newer than the view counts, so the rates are a little high.
+**Rejected from the coaches:** an AI character saying it takes a product every morning; selling more on what a supplement fixes; leaving out the AI line in the caption.
+**Not known:** whether anyone will write to us at all; why new Shorts get fewer views.
