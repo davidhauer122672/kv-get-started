@@ -47,6 +47,7 @@ KEEP: carry on. DROP: stop using it from the next piece; delete no files. LATER:
 | Dec 27 | CHANGE: one ask per ending | judgement |
 | Dec 27 | CHANGE: one night's gap is a lead. A winner needs 4 posts a side. For watch time, completion, comments or follows per view, a post under 200 views is unclear. For views there is no minimum: count every post, flops included, and compare medians at the same age | judgement |
 | Dec 27 | KEEP side view for movement, slow movement, music only | SOME: own results |
+| Jan 1 | KEEP at least one plain brow-fix reel in the nightly GBL IG slots (advice to the Marketing team, who lead the feed). GBL IG brow-fix reels vs nail-pen reels: about 4x the views | SOME: matched 47-125 h, 6 brow reels median 474 vs 5 nail-pen reels median 122 (L-040; uncontrolled hooks and slots) |
 
 ## Saved for later (one side test each)
 **Next: full-screen movement Short**, Mind & Sleep Lab YouTube, Jan 11 to 18, after the opening test ends. The mover fills the frame against our usual wider shot, 4 a side, alternating. Win: 1.5 times the median views at 72 h, share watched not lower. Verdict Jan 21.
